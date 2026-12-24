@@ -1,6 +1,7 @@
 # Lint: only what is a mistake (unused or undefined names, syntax errors),
 # no style rules. CI runs `ruff check` with this file (workflow `test`, job `lint`).
-target-version = "py310"
+target-version = "py312"
+extend-exclude = ["library"]   # checked in its own repository
 
 [lint]
 select = ["F", "E9"]

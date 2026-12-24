@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{lang}}"{{first}}>
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{theme}}
+{{indexing}}
+<link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{root}}assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{{root}}assets/apple-touch-icon.png">
+<link rel="preload" href="{{root}}assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{root}}assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}assets/boreale.css">
+<link rel="stylesheet" href="{{root}}assets/landscape.css">
+<link rel="stylesheet" href="{{root}}assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bivouac">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+{{share_image}}
+<meta property="og:locale" content="{{og_locale}}">
+<script src="{{root}}assets/lang.js"></script>
+<script src="{{root}}assets/boreale.js" defer></script>
+<script src="{{root}}assets/chrome.js" defer></script>
+<script src="{{root}}assets/site.js" defer></script>
+{{audience}}
+</head>
+<body class="reset-margins" data-root="{{root}}" data-lang="{{lang}}" data-page="{{page}}">
+{{skip}}
+{{sky}}
+  {{header}}
+  {{hero}}
+</div>
+<main id="main">
+{{body}}
+</main>
+{{footer}}
+</body>
+</html>

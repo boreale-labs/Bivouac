@@ -1,0 +1,42 @@
+# Bivouac's website built from the data branch and checked: its links, texts
+# and policy, then the layout of its pages on phones to desktops, with axe.
+# Called by site.yml, which deploys it, and by test.yml on a pull request.
+name: site (build and check)
+
+on:
+  workflow_call:
+    inputs:
+      ref:
+        description: "The ref to check out; empty is the event's own."
+        type: string
+        default: ""
+      pages_artifact:
+        description: "Keep the built folder for GitHub Pages."
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    permissions:
+      contents: read
+      pages: read   # asked by the reusable workflow (the site's address)
+    uses: boreale-labs/boreale-site/.github/workflows/site.yml@61f68df2027cfa1c2728e9fe4b4514719317ffba # main, 2026-12-24
+    with:
+      ref: ${{ inputs.ref }}
+      address: url
+      setup: git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/data"
+      build: python3 tools/build_site.py build "$RUNNER_TEMP/data"
+      check: python3 tools/check_site.py build
+      # The sheets are one page, drawn some sixty times: a few of them, one for
+      # each answer, rather than all in fifteen languages.
+      skip: '["app"]'
+      extra: '["app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/"]'
+      wide: '["", "apps/"]'
+      axe_english: true
+      browsers: '["chromium", "webkit"]'
+      timeout_minutes: 40
+      layout_timeout_minutes: 25
+      pages_artifact: ${{ inputs.pages_artifact }}

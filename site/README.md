@@ -1,0 +1,42 @@
+# Bivouac's website
+
+Served at `https://boreale-labs.github.io/Bivouac/` until `bivouac.boreale.dev` is set. Every link inside it is relative, so it works at both; the build asks GitHub Pages for its address.
+
+## Build and checks
+
+```sh
+git submodule update --init                # library/boreale-site, what Boréale's sites share
+git clone --depth 1 -b data https://github.com/boreale-labs/Bivouac data
+python3 tools/build_site.py build data     # 4 pages and a sheet for each homebrew, in 15 languages
+python3 tools/check_site.py build          # links, texts, policy; warns of a summary with no translation
+python3 -m http.server -d build
+python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/sphaira/   # phones to desktop (Playwright)
+```
+
+[`site.yml`](../.github/workflows/site.yml) publishes it after each daily run, at each push to `main` that touches it, and on demand. A pull request that touches it runs the same build and checks.
+
+## Files
+
+| Path | Content |
+|---|---|
+| `template.html` | every page's frame |
+| `home.html`, `apps.html`, `sheet.html`, `how.html` | the home page, the catalogue, a homebrew's sheet, how we check |
+| `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates |
+| `i18n/<language>.json` | the texts, the same keys in each |
+| `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
+| `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
+
+The drawings (the camp, the tents, the categories' tiles) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon is never shown: it is its author's.
+
+## Rules
+
+- A page says what the file says, never more: "up to date", "may crash", "not verifiable" ([rules](../docs/rules.md)).
+- Every download goes to the author's file on GitHub. The build stops on any other address.
+- Notes are shown as plain text, without their links ([`notes.py`](../tools/notes.py)).
+- Without script, the catalogue is the whole list and each page reads whole.
+
+## When bivouac.boreale.dev is set
+
+1. Settings › Pages: the custom domain, then *Enforce HTTPS*. Run the `site` workflow: the new address is read from there.
+2. boreale-site names Bivouac (`sites.json`, `assets/marks/`, `i18n/`). With that commit in the submodule, remove here `ENTRY` and `groups()` of `tools/build_site.py`, `assets/marks/bivouac.svg` and the `sites_bivouac` texts.
+3. The address in the two READMEs, the repository's website field and `boreale.dev`.

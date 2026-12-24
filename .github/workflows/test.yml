@@ -22,6 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          submodules: true   # the site's tests build it with library/boreale-site
       - uses: ./.github/actions/seven
       - run: python3 tools/check.py
       - run: python3 -m unittest discover -s tests -v
@@ -35,7 +36,7 @@ jobs:
 
   # The sheets a pull request adds or changes, read at their source: the
   # repository, the release files and what they say. Every sheet when the
-  # tools change.
+  # tools that read them change.
   sheets:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-26.04
@@ -50,7 +51,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -q '^tools/'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|notes|programs|sheets|table)\.py$'; then
             mapfile -t ids < <(find apps -name '*.json' -printf '%f\n' | sed 's/\.json$//' | sort)
           else
             mapfile -t ids < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- apps | sed 's|^apps/||; s/\.json$//')
@@ -60,6 +61,33 @@ jobs:
           python3 tools/collect.py out --only "${ids[@]}" || status=$?
           if [ -f out/README.md ]; then cat out/README.md >> "$GITHUB_STEP_SUMMARY"; fi
           exit "$status"
+
+  # The site, when a pull request touches it: a page that would stop the
+  # deployment is seen before the merge.
+  changes:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    outputs:
+      site: ${{ steps.diff.outputs.site }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - id: diff
+        run: |
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/site_art\.py$|\.github/workflows/site)'; then
+            echo "site=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  site:
+    needs: changes
+    if: needs.changes.outputs.site == 'true'
+    permissions:
+      contents: read
+      pages: read
+    uses: ./.github/workflows/site-build.yml
 
   # The workflows themselves: a mistake there stops the daily run
   workflows:
@@ -83,7 +111,7 @@ jobs:
 
   ci-ok:
     if: always()
-    needs: [test, sheets, workflows]
+    needs: [test, sheets, changes, site, workflows]
     runs-on: ubuntu-slim
     timeout-minutes: 5
     steps:

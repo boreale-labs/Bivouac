@@ -23,7 +23,7 @@ def asset(name: str, data: bytes, digest: str | None = "") -> dict:
 
 def release(tag: str, *assets: dict, early: bool = False, draft: bool = False) -> dict:
     return {"tagName": tag, "url": f"https://example.org/{tag}", "publishedAt": "2026-12-01T00:00:00Z",
-            "isPrerelease": early, "isDraft": draft, "releaseAssets": {"nodes": list(assets)}}
+            "isPrerelease": early, "isDraft": draft, "description": "## New\n- A **lamp**", "releaseAssets": {"nodes": list(assets)}}
 
 
 def repository(*releases: dict, **changes) -> dict:
@@ -72,6 +72,10 @@ class App(unittest.TestCase):
         self.assertEqual(again["files"], first["files"])
         self.assertEqual(again["repository"]["stars"], 9)
 
+    def test_what_the_author_wrote_of_the_release(self):
+        file = self.look(nro())["files"][0]
+        self.assertEqual((file["notes"], len(file["versions"])), ("New\n\u2022 A lamp", 1))
+
     def test_a_repository_that_changed_hides_the_homebrew(self):
         for facts in (None, repository(databaseId=8), repository(nameWithOwner="other/lamp")):
             with self.assertRaises(collect.Problem) as caught:
@@ -91,6 +95,14 @@ class Pick(unittest.TestCase):
         self.assertEqual(collect.pick(found, "lamp-*.nro")[0]["tagName"], "v2")
         with self.assertRaises(collect.Problem):
             collect.pick(found, "torch.nro")
+
+
+    def test_the_last_releases_that_have_the_file(self):
+        found = [release(f"v{n}", asset(f"lamp-{n}.nro", b""), early=n == 9) for n in range(9, 1, -1)]
+        found[2]["releaseAssets"]["nodes"][0]["name"] = "lamp.exe"
+        named = collect.versions(found, "lamp-*.nro")
+        self.assertEqual([one["version"] for one in named], ["v9", "v8", "v6", "v5", "v4"])
+        self.assertEqual([one["prerelease"] for one in named][:2], [True, False])
 
 
 class Collect(unittest.TestCase):
