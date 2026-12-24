@@ -11,7 +11,13 @@
   "files": [
     {
       "console": "switch",
-      "file": "sphaira.zip"
+      "file": "sphaira.zip",
+      "programs": "switch/*"
+    },
+    {
+      "console": "switch2",
+      "file": "sphaira.zip",
+      "programs": "nx2/*"
     }
   ],
   "reviewed": "2026-12-25"
