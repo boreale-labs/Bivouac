@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "switchfin",
+  "name": "Switchfin",
+  "summary": "Client for a Jellyfin media server",
+  "category": "media",
+  "repository": {
+    "id": 652522172,
+    "name": "dragonflylee/switchfin"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Switchfin.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

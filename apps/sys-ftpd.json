@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sys-ftpd",
+  "name": "sys-ftpd",
+  "summary": "FTP server that runs in the background",
+  "category": "network",
+  "repository": {
+    "id": 226903296,
+    "name": "cathery/sys-ftpd"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-ftpd-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

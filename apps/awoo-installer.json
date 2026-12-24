@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "awoo-installer",
+  "name": "Awoo Installer",
+  "summary": "Installs the user's own packages from the SD card, USB or the network",
+  "category": "files",
+  "repository": {
+    "id": 215877724,
+    "name": "Huntereb/Awoo-Installer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Awoo-Installer.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

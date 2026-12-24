@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "edizon-overlay",
+  "name": "EdiZon Overlay",
+  "summary": "Turns cheats on and off and edits memory from an overlay",
+  "category": "overlays",
+  "repository": {
+    "id": 432856132,
+    "name": "proferabg/EdiZon-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ovlEdiZon.ovl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

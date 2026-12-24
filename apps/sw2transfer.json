@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sw2transfer",
+  "name": "SW2Transfer",
+  "summary": "File server reached from a browser, a command line or FTP",
+  "category": "network",
+  "repository": {
+    "id": 1462043758,
+    "name": "Rodpad/SW2Transfer"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2transfer.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

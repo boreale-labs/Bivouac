@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "status-monitor",
+  "name": "Status Monitor Overlay",
+  "summary": "Shows clocks, temperatures, load and frame rate over a game",
+  "category": "overlays",
+  "repository": {
+    "id": 241732567,
+    "name": "masagrator/Status-Monitor-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Status-Monitor-Overlay.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

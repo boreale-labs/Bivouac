@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sw2nes",
+  "name": "SW2NES",
+  "summary": "NES emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 1454598530,
+    "name": "Rodpad/SW2NES"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2nes.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

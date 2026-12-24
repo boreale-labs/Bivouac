@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fheroes2",
+  "name": "fheroes2",
+  "summary": "Heroes of Might and Magic II on a rebuilt engine",
+  "category": "games",
+  "repository": {
+    "id": 205404938,
+    "name": "ihhub/fheroes2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fheroes2_switch.zip"
+    }
+  ],
+  "needs": "The data files of the game or of its demo",
+  "reviewed": "2026-12-25"
+}

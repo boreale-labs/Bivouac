@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "mgba",
+  "name": "mGBA",
+  "summary": "Game Boy, Game Boy Color and Game Boy Advance emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 27788471,
+    "name": "mgba-emu/mgba"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mGBA-*-switch.7z"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ounce-mtp",
+  "name": "ounce-mtp",
+  "summary": "Opens the console's files on a computer over USB (MTP)",
+  "category": "files",
+  "repository": {
+    "id": 1480866247,
+    "name": "asuasu/ounce-mtp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounce-mtp.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "90dns-tester",
+  "name": "Switch 90DNS tester",
+  "summary": "Tests whether the console's DNS blocks Nintendo's servers",
+  "category": "network",
+  "repository": {
+    "id": 196391150,
+    "name": "meganukebmp/Switch_90DNS_tester"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Switch_90DNS_tester.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

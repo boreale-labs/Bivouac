@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "reversenx-rt",
+  "name": "ReverseNX-RT",
+  "summary": "Switches a game between handheld and docked mode while it runs",
+  "category": "overlays",
+  "repository": {
+    "id": 270008444,
+    "name": "masagrator/ReverseNX-RT"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ReverseNX-RT-ovl.ovl"
+    }
+  ],
+  "needs": "SaltyNX",
+  "reviewed": "2026-12-25"
+}

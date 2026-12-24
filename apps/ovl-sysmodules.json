@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ovl-sysmodules",
+  "name": "ovl-sysmodules",
+  "summary": "Turns system modules on and off from an overlay",
+  "category": "overlays",
+  "repository": {
+    "id": 237924757,
+    "name": "WerWolv/ovl-sysmodules"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ovlSysmodules.ovl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fpslocker",
+  "name": "FPSLocker",
+  "summary": "Sets a game's frame rate and the screen's refresh rate",
+  "category": "overlays",
+  "repository": {
+    "id": 610834223,
+    "name": "masagrator/FPSLocker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FPSLocker.ovl"
+    }
+  ],
+  "needs": "SaltyNX",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,17 @@
+name: Correct a sheet
+description: Something a sheet says is wrong or out of date.
+title: "Correct: "
+labels: [correction]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Which homebrew
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and where the right information can be read
+    validations:
+      required: true

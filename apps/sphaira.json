@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sphaira",
+  "name": "Sphaira",
+  "summary": "Homebrew menu with a file browser, themes and an installer",
+  "category": "launchers",
+  "repository": {
+    "id": 904411506,
+    "name": "NaGaa95/sphaira"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sphaira.zip",
+      "programs": "switch/*"
+    },
+    {
+      "console": "switch2",
+      "file": "sphaira.zip",
+      "programs": "nx2/*"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nx-hbmenu",
+  "name": "Homebrew Menu",
+  "summary": "The menu that starts homebrew",
+  "category": "launchers",
+  "repository": {
+    "id": 121178203,
+    "name": "switchbrew/nx-hbmenu"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-hbmenu_v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

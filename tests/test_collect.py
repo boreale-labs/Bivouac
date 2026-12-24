@@ -1,0 +1,134 @@
+import copy
+import hashlib
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from tests.builders import LIBNX, SWITCH2, archive, nro, nsp
+
+import collect
+import table
+
+SHEET = {"schema": 1, "id": "lamp", "name": "Lamp", "summary": "Lights a | lamp", "category": "system",
+         "repository": {"id": 7, "name": "someone/lamp"}, "files": [{"console": "switch", "file": "lamp-*.nro"}],
+         "reviewed": "2026-12-25"}
+
+
+def asset(name: str, data: bytes, digest: str | None = "") -> dict:
+    return {"name": name, "size": len(data), "downloadUrl": f"https://example.org/{name}", "updatedAt": "2026-12-01T00:00:00Z",
+            "digest": "sha256:" + hashlib.sha256(data).hexdigest() if digest == "" else digest}
+
+
+def release(tag: str, *assets: dict, early: bool = False, draft: bool = False) -> dict:
+    return {"tagName": tag, "url": f"https://example.org/{tag}", "publishedAt": "2026-12-01T00:00:00Z",
+            "isPrerelease": early, "isDraft": draft, "releaseAssets": {"nodes": list(assets)}}
+
+
+def repository(*releases: dict, **changes) -> dict:
+    return {"databaseId": 7, "nameWithOwner": "someone/lamp", "url": "https://example.org/lamp", "isArchived": False,
+            "pushedAt": "2026-12-01T00:00:00Z", "stargazerCount": 3, "licenseInfo": {"spdxId": "MIT"},
+            "releases": {"nodes": list(releases)}, **changes}
+
+
+class App(unittest.TestCase):
+    def look(self, data: bytes, sheet=SHEET, before=None, name="lamp-1.nro", **changes) -> dict:
+        facts = repository(release("v1", asset(name, data)), **changes)
+        with mock.patch.object(collect, "download", return_value=data) as self.download, \
+                mock.patch.object(collect, "attested", return_value=False):
+            return collect.app(sheet, facts, before)
+
+    def test_statuses(self):
+        self.assertEqual(self.look(nro())["files"][0]["status"], "up-to-date")
+        self.assertEqual(self.look(nro(LIBNX))["files"][0]["status"], "may-crash")
+        self.assertEqual(self.look(nro(()))["files"][0]["status"], "not-verifiable")
+
+    def test_one_old_program_is_enough(self):
+        sheet = {**SHEET, "files": [{"console": "switch", "file": "lamp-*.zip"}]}
+        for other, status in ((nsp(LIBNX), "may-crash"), (nsp(()), "not-verifiable"), (nsp(), "up-to-date")):
+            data = archive({"lamp.nro": nro(), "exefs.nsp": other})
+            self.assertEqual(self.look(data, sheet, name="lamp-1.zip")["files"][0]["status"], status)
+
+    def test_an_unread_archive_is_not_verifiable(self):
+        sheet = {**SHEET, "files": [{"console": "switch", "file": "lamp-*.zip"}]}
+        self.assertEqual(self.look(b"nothing", sheet, name="lamp-1.zip")["files"][0]["status"], "not-verifiable")
+
+    def test_the_file_is_the_published_one(self):
+        facts = repository(release("v1", asset("lamp-1.nro", b"other")))
+        with mock.patch.object(collect, "download", return_value=nro()), self.assertRaisesRegex(collect.Problem, "SHA-256"):
+            collect.app(SHEET, facts, None)
+
+    def test_the_console_is_the_one_said(self):
+        with self.assertRaisesRegex(collect.Problem, "console"):
+            self.look(nro(SWITCH2))
+        sheet = {**SHEET, "files": [{"console": "switch2", "file": "lamp-*.nro"}]}
+        self.assertEqual(self.look(nro(SWITCH2), sheet)["files"][0]["status"], "up-to-date")
+
+    def test_a_file_already_read_is_not_downloaded_again(self):
+        first = self.look(nro())
+        again = self.look(nro(), before=first, stargazerCount=9)
+        self.download.assert_not_called()
+        self.assertEqual(again["files"], first["files"])
+        self.assertEqual(again["repository"]["stars"], 9)
+
+    def test_a_repository_that_changed_hides_the_homebrew(self):
+        for facts in (None, repository(databaseId=8), repository(nameWithOwner="other/lamp")):
+            with self.assertRaises(collect.Problem) as caught:
+                collect.app(SHEET, facts, None)
+            self.assertTrue(caught.exception.gone)
+
+
+class Pick(unittest.TestCase):
+    def test_the_newest_release_that_has_the_file(self):
+        found = [release("v3", asset("lamp.exe", b"")), release("v2", asset("lamp-2.nro", b"")), release("v1", asset("lamp-1.nro", b""))]
+        self.assertEqual(collect.pick(found, "lamp-*.nro")[0]["tagName"], "v2")
+
+    def test_a_pre_release_comes_last_and_a_draft_never(self):
+        found = [release("v4", asset("lamp-4.nro", b""), draft=True), release("v3", asset("lamp-3.nro", b""), early=True)]
+        self.assertEqual(collect.pick(found, "lamp-*.nro")[0]["tagName"], "v3")
+        found.append(release("v2", asset("lamp-2.nro", b"")))
+        self.assertEqual(collect.pick(found, "lamp-*.nro")[0]["tagName"], "v2")
+        with self.assertRaises(collect.Problem):
+            collect.pick(found, "torch.nro")
+
+
+class Collect(unittest.TestCase):
+    def test_a_failure_keeps_the_last_facts_unless_the_repository_is_gone(self):
+        last = {"lamp": {"id": "lamp", "files": []}}
+        with mock.patch.object(collect, "repositories", return_value={}):
+            found, wrong = collect.collect([SHEET], last)
+        self.assertEqual((found, wrong[0]["shown"]), ([last["lamp"]], True))
+        with mock.patch.object(collect, "repositories", return_value={"someone/lamp": None}):
+            found, wrong = collect.collect([SHEET], last)
+        self.assertEqual((found, wrong[0]["shown"]), ([], False))
+
+    def test_the_last_run_of_another_schema_counts_as_absent(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "index.json"
+            self.assertEqual(collect.previous(Path(folder)), {})
+            path.write_text(json.dumps({"schema": 1, "more": 1, "apps": [{"id": "lamp"}]}))
+            self.assertEqual(list(collect.previous(Path(folder))), ["lamp"])
+            path.write_text(json.dumps({"schema": 2, "apps": [{"id": "lamp"}]}))
+            self.assertEqual(collect.previous(Path(folder)), {})
+
+    def test_nothing_is_written_when_the_source_is_at_fault(self):
+        with tempfile.TemporaryDirectory() as folder, mock.patch("sys.argv", ["collect.py", folder + "/out"]), \
+                mock.patch.object(collect.sheets, "load", return_value=[SHEET]), \
+                mock.patch.object(collect, "repositories", return_value={}), mock.patch("builtins.print"):
+            self.assertEqual(collect.main(), 1)
+            self.assertFalse(Path(folder, "out").exists())
+
+
+class Table(unittest.TestCase):
+    def test_a_text_stays_in_its_cell(self):
+        data = nro()
+        with mock.patch.object(collect, "download", return_value=data), mock.patch.object(collect, "attested", return_value=None):
+            app = collect.app(copy.deepcopy(SHEET), repository(release("v1", asset("lamp-1.nro", data))), None)
+        page = table.page([app], "2026-12-25")
+        self.assertIn(r"| [Lamp](https://example.org/lamp) | Lights a \| lamp | 🟢 up to date | [v1]", page)
+        self.assertNotIn("## Nintendo Switch 2", page)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,23 @@
+name: Withdraw a homebrew
+description: For its author or a rights holder. No reason is needed from its author.
+title: "Withdraw: "
+labels: [withdrawal]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Which homebrew
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: You are
+      description: As its author, open this issue from the account that owns the repository (or a public member of the organization that does).
+      options: [Its author, A rights holder]
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything to add (not required from its author)

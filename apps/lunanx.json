@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lunanx",
+  "name": "LunaNX",
+  "summary": "Client for Amazon Luna cloud gaming",
+  "category": "streaming",
+  "repository": {
+    "id": 1439830964,
+    "name": "kazar-root/LunaNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "LunaNX.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "LunaNX-Switch2.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
