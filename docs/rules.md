@@ -1,0 +1,52 @@
+# The rules
+
+What gets a sheet in Bivouac, what does not, and what a sheet claims. They are the same for every homebrew, Boréale's included.
+
+## What Bivouac is
+
+An index. It describes homebrew and links to the file its author published. It hosts, copies and changes no program.
+
+## To get in
+
+- The source code is public. The license is shown; a homebrew without a clear one can be listed, and its sheet says none was found.
+- The file is published by its author, in a GitHub release.
+- It installs without any of the files refused below.
+- A person has read the request. Nothing is accepted automatically.
+
+## Refused
+
+- Firmware, keys, sigpatches, tickets, game files, other people's saves, and tools that fetch them.
+- Links to shops of copied games, and programs that come with the address of one.
+- Tools whose main use is to extract keys or get around a protection: custom firmware, bootloaders and exploits, and loaders that run copies of games, are not listed either.
+- Switch and Switch 2 emulators.
+- Ports that come with a commercial game's files, or with its code recompiled. A port on a rebuilt engine that asks for the user's own files is accepted.
+- Malware, and programs that send data without saying so.
+
+A tool that installs or reads files **the user provides** is accepted if it does not say where to find copied games. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence.
+
+## Boréale's own apps
+
+Same checks, same order in every list, and "by Boréale" on their sheet. Never put forward. An app without a published release is not listed.
+
+## What a sheet claims
+
+| Words | Exact condition |
+|---|---|
+| Up to date | every program read in the file carries libnx's `LNY2` mark |
+| May crash | at least one program was read, was built with libnx, and does not carry it |
+| Not verifiable | the file could not be read, or a program was not built with libnx's start code |
+
+Never "compatible", "safe" or "virus-free": none of these checks proves it.
+
+The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
+
+## Correct, withdraw
+
+- **An author corrects** their sheet with a pull request or an issue.
+- **An author withdraws** it with an issue from the account that owns the repository, without giving a reason. The sheet goes, and the repository enters [`withdrawn.json`](../withdrawn.json) so that nobody adds it again.
+- **A rights holder** opens an issue. The sheet is taken down first and discussed after.
+- **A repository that disappears or changes name** hides its homebrew until a person has looked at it again.
+
+## Other catalogues
+
+No text, picture or data is taken from another catalogue. Each sheet is written from the project's own repository. For the 3DS and the DS, see [Universal-DB](https://db.universal-team.net); for the Wii, [Open Shop Channel](https://oscwii.org).

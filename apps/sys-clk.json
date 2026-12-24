@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sys-clk",
+  "name": "sys-clk",
+  "summary": "Sets the clocks of the processor, graphics and memory for each game",
+  "category": "system",
+  "repository": {
+    "id": 170715573,
+    "name": "retronx-team/sys-clk"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-clk-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

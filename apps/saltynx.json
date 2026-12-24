@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "saltynx",
+  "name": "SaltyNX",
+  "summary": "Loads plugins and patches into games; other tools need it",
+  "category": "system",
+  "repository": {
+    "id": 198485782,
+    "name": "masagrator/SaltyNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SaltyNX.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

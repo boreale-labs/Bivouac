@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "hekate-toolbox",
+  "name": "Hekate Toolbox",
+  "summary": "Edits Hekate's settings and restarts to a payload",
+  "category": "system",
+  "repository": {
+    "id": 149828567,
+    "name": "WerWolv/Hekate-Toolbox"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HekateToolbox.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

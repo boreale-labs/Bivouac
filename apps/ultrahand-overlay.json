@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ultrahand-overlay",
+  "name": "Ultrahand Overlay",
+  "summary": "Overlay menu with packages of commands written by its users",
+  "category": "overlays",
+  "repository": {
+    "id": 645524681,
+    "name": "ppkantorski/Ultrahand-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ovlmenu.ovl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

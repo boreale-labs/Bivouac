@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "jksv-ns2",
+  "name": "JKSV-NS2",
+  "summary": "Backs up and restores game saves; a port of JKSV",
+  "category": "saves",
+  "repository": {
+    "id": 1457443899,
+    "name": "Aster145/JKSV-NS2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "JKSV-NS2-*.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

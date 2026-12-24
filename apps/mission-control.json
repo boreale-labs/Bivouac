@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "mission-control",
+  "name": "MissionControl",
+  "summary": "Connects other consoles' controllers over Bluetooth, without an adapter",
+  "category": "controllers",
+  "repository": {
+    "id": 245268140,
+    "name": "ndeadly/MissionControl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MissionControl-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

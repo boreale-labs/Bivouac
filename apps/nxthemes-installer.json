@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nxthemes-installer",
+  "name": "NXThemes Installer",
+  "summary": "Installs custom themes for the HOME menu",
+  "category": "themes",
+  "repository": {
+    "id": 150124830,
+    "name": "exelix11/SwitchThemeInjector"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXThemesInstaller.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "flycast",
+  "name": "Flycast",
+  "summary": "Dreamcast, Naomi and Atomiswave emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 131286494,
+    "name": "flyinghead/flycast"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "flycast-*.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

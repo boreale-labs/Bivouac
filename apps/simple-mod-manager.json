@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "simple-mod-manager",
+  "name": "SimpleModManager",
+  "summary": "Turns game mods on and off",
+  "category": "mods",
+  "repository": {
+    "id": 210142249,
+    "name": "nadrino/SimpleModManager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SimpleModManager.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

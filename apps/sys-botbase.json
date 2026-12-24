@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sys-botbase",
+  "name": "sys-botbase",
+  "summary": "Lets a computer send button presses and read memory over the network",
+  "category": "system",
+  "repository": {
+    "id": 234868047,
+    "name": "olliz0r/sys-botbase"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-botbase*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

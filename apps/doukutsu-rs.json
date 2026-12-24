@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "doukutsu-rs",
+  "name": "doukutsu-rs",
+  "summary": "Cave Story on a rebuilt engine",
+  "category": "games",
+  "repository": {
+    "id": 288316523,
+    "name": "doukutsu-rs/doukutsu-rs"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "doukutsu-rs_switch_*.nro"
+    }
+  ],
+  "needs": "The data files of Cave Story",
+  "reviewed": "2026-12-25"
+}

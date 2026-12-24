@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ftpd",
+  "name": "ftpd",
+  "summary": "FTP server for the SD card",
+  "category": "network",
+  "repository": {
+    "id": 27050869,
+    "name": "mtheall/ftpd"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ftpd.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

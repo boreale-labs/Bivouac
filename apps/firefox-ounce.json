@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "firefox-ounce",
+  "name": "firefox-ounce",
+  "summary": "The Firefox web browser, run through Linux as a library",
+  "category": "network",
+  "repository": {
+    "id": 1467099366,
+    "name": "shodowlo/firefox-ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "*.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

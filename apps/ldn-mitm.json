@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ldn-mitm",
+  "name": "ldn_mitm",
+  "summary": "Carries local wireless play over a network",
+  "category": "network",
+  "repository": {
+    "id": 153454028,
+    "name": "spacemeowx2/ldn_mitm"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ldn_mitm_v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

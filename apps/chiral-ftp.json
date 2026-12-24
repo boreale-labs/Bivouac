@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chiral-ftp",
+  "name": "chiral-ftp",
+  "summary": "File manager and FTP client and server",
+  "category": "files",
+  "repository": {
+    "id": 1422848207,
+    "name": "Herbrax/Chiral-FTP"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "chiral-ftp.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "chiral-ftp-switch2.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

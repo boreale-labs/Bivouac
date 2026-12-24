@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "devilutionx",
+  "name": "DevilutionX",
+  "summary": "Diablo and Hellfire on a rebuilt engine",
+  "category": "games",
+  "repository": {
+    "id": 143324737,
+    "name": "diasurgical/DevilutionX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "devilutionx-switch.*"
+    }
+  ],
+  "needs": "The data files of Diablo or of its shareware version",
+  "reviewed": "2026-12-25"
+}

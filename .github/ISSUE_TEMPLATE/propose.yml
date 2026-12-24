@@ -1,0 +1,33 @@
+name: Propose a homebrew
+description: Yours or someone else's. A person reads it against the rules before anything is published.
+title: "Add: "
+labels: [proposal]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Its repository on GitHub
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console
+      options: [Nintendo Switch, Nintendo Switch 2, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does, in a sentence, and which release file to read
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: It follows [the rules](https://github.com/boreale-labs/Bivouac/blob/main/docs/rules.md) (public source, files published by its author, nothing on the refused list).
+          required: true
+        - label: I am its author.

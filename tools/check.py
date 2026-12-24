@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Checks every sheet, without asking anything of the network.
+
+    tools/check.py
+"""
+import json
+import sys
+
+import sheets
+
+
+def main() -> int:
+    wrong, repositories = [], {}
+    refused = sheets.withdrawn()
+    for path in sorted((sheets.ROOT / "apps").iterdir()):
+        try:
+            if path.suffix != ".json":
+                raise ValueError("only sheets go in apps/")
+            text = path.read_text(encoding="utf-8")
+            sheet = json.loads(text)
+        except ValueError as error:
+            wrong.append(f"{path.name}: {error}")
+            continue
+        found = sheets.problems(path.stem, sheet)
+        if not found:
+            if text != json.dumps(sheet, indent=2, ensure_ascii=False) + "\n":
+                found.append("is not written as `json.dumps(indent=2)` writes it")
+            number = sheet["repository"]["id"]
+            if number in refused:
+                found.append("its author asked to be left out (withdrawn.json)")
+            if number in repositories:
+                found.append(f"is the same repository as {repositories[number]}")
+            repositories[number] = path.name
+        wrong += [f"{path.name}: {problem}" for problem in found]
+    print("\n".join(wrong) or f"{len(repositories)} sheets, nothing wrong")
+    return 1 if wrong else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

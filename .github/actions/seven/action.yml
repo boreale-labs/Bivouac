@@ -1,0 +1,7 @@
+name: 7z
+description: The `7z` command, installed when the runner has none (tools/programs.py opens .7z files with it)
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: command -v 7z || { sudo apt-get update -qq && sudo apt-get install -y -qq 7zip; }

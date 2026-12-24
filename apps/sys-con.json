@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sys-con",
+  "name": "sys-con",
+  "summary": "Supports third-party USB controllers",
+  "category": "controllers",
+  "repository": {
+    "id": 218828789,
+    "name": "cathery/sys-con"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-con-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
