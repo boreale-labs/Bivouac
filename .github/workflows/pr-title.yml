@@ -1,0 +1,46 @@
+name: pr-title
+
+# PRs are squash-merged, so the PR title becomes the commit message: it must be a
+# conventional commit with a scope (feat(apps): …, fix(collect): …).
+on:
+  pull_request:
+    types: [ opened, edited, synchronize, reopened ]
+  # In the merge queue the title was already checked: the job is skipped,
+  # which a required check counts as passed, rather than never reporting.
+  merge_group:
+
+permissions:
+  pull-requests: read
+
+concurrency:
+  group: pr-title-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  conventional-title:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5 # v6.1.4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          types: |
+            feat
+            fix
+            perf
+            refactor
+            style
+            build
+            chore
+            ci
+            test
+            docs
+            revert
+            deps
+            security
+            change
+            deprecate
+            remove
+          requireScope: true
