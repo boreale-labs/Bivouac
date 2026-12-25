@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "webos-chromium",
+  "name": "WebOS Chromium",
+  "summary": "The Chromium browser with its full desktop interface",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1441575409,
+    "name": "sarahahzub/WebOS-Chromium"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.sarahahzub.chromium_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.4",
+        "source": "webOS 4.4 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Tabs, bookmarks and extensions",
+    "Videos decoded by the TV itself",
+    "The remote's pointer works as a mouse"
+  ],
+  "reviewed": "2026-12-25"
+}

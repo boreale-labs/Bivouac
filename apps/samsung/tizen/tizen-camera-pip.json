@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tizen-camera-pip",
+  "name": "Tizen Camera PiP",
+  "summary": "Shows a camera on the TV when the doorbell rings, then goes back to what was on",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1352895777,
+    "name": "dzikus/tizen-camera-pip"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "CameraPip.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested on one TV, with Tizen 4.0. It may not install on newer ones.",
+  "features": [
+    "Up to four cameras, with sound",
+    "Started by Home Assistant or any other system"
+  ],
+  "reviewed": "2026-12-25"
+}

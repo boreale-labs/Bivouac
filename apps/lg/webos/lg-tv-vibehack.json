@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lg-tv-vibehack",
+  "name": "LG TV Vibehack",
+  "summary": "Home screen without ads, with a dock, the weather and your own wallpaper",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1432039605,
+    "name": "hoangvya19/lg-tv-webos-vibehack"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "lg-tv-vibehack.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "On a rooted TV, opens with the Home button and at start-up",
+    "On a rooted TV, takes a wallpaper sent from a phone"
+  ],
+  "shots_elsewhere": "https://github.com/hoangvya19/lg-tv-webos-vibehack#readme",
+  "reviewed": "2026-12-25"
+}

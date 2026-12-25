@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "punktfunk-webos",
+  "name": "Punktfunk for webOS",
+  "summary": "Streams games or the desktop of a computer to the TV, with Punktfunk",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1298266244,
+    "name": "punktfunk/client-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.unom.punktfunk.client-webos_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "Targets webOS 5 and later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The computer needs the Punktfunk host. On webOS 3.5 to 4, the picture is limited to H.264 without HDR.",
+  "features": [
+    "Up to 4K at 120 frames per second, with HDR",
+    "Adjusts the bitrate to the network"
+  ],
+  "shots_elsewhere": "https://github.com/punktfunk/client-webos#readme",
+  "reviewed": "2026-12-25"
+}

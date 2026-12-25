@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ytnative",
+  "name": "ytnative",
+  "summary": "YouTube without ads, in a native app inspired by SmartTube",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1455619379,
+    "name": "danzig666/ytnative"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.danzig666.ytnative_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "An LG TV with webOS 4 or newer."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "On webOS 4, videos play without HDR for now.",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Videos decoded by the TV itself"
+  ],
+  "shots_elsewhere": "https://github.com/danzig666/ytnative#screenshots",
+  "reviewed": "2026-12-25"
+}

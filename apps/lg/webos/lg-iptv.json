@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "lg-iptv",
+  "name": "LG-IPTV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1236722719,
+    "name": "sharktie/lg-iptv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sharktie.iptv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "features": [
+    "Up to four channels at once",
+    "Programme guide and catch-up",
+    "Favourites and search"
+  ],
+  "reviewed": "2026-12-25"
+}

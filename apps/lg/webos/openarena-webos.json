@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "openarena-webos",
+  "name": "OpenArena",
+  "summary": "Free arena shooter, online or against the computer",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1502071292,
+    "name": "tolgakurtuluss/openarena-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.openarena_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A controller is needed. Tested on webOS 5.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "webos-entware-installer",
+  "name": "Entware Installer",
+  "summary": "Installs Entware on the TV, for hundreds of Linux command line programs",
+  "category": "system",
+  "purposes": [
+    "linux",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 974554886,
+    "name": "ohmybahgosh/WEBOS-ENTWARE-INSTALLER"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.ohmybahgosh.entware_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Keep Telnet on in Homebrew Channel, as a way back in.",
+  "features": [
+    "Add-ons ready to use, such as Tailscale, Samba or Syncthing",
+    "Can be removed without a trace"
+  ],
+  "shots": [
+    "images/app-status.png",
+    "images/app-packages.png"
+  ],
+  "reviewed": "2026-12-25"
+}

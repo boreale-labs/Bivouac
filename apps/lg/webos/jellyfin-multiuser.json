@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jellyfin-multiuser",
+  "name": "Jellyfin-Multiuser",
+  "summary": "Jellyfin client that switches from one user to another",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1451724403,
+    "name": "OudeKaas69/jellyfin-multiuser"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "nl.timsas.jellyfin.multiuser_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It installs beside the official Jellyfin app, without replacing it.",
+  "reviewed": "2026-12-25"
+}

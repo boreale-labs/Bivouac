@@ -44,6 +44,7 @@ class Read(unittest.TestCase):
         self.assertEqual(television.read(archive({"config.xml": widget("icon.svg"), "icon.svg": b"<svg/>"})), ("wgt", None))
         native = {"tizen-manifest.xml": b"<manifest><ui-application><icon>lamp.png</icon></ui-application></manifest>", "shared/res/lamp.png": square}
         self.assertEqual(television.read(archive(native)), ("tpk", square))
+        self.assertEqual(television.read(archive(web | native)), ("wgt", square))   # a web app with a native part
 
     def test_another_file_is_not_one(self):
         for data in (b"", bytes(64), b"!<arch>\n", archive({"readme.txt": b"x"}), archive({"config.xml": b"<other/>"}), b"\x7fELF" + bytes(64)):

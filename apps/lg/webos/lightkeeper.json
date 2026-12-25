@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "lightkeeper",
+  "name": "Lightkeeper",
+  "summary": "Calm home screen for older TVs: the time, the weather and a few apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1430925525,
+    "name": "chiotas/lightkeeper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "lightkeeper.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Set up from a phone",
+    "Opens with the Home button and when the TV starts"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "glasshouse"
+      ],
+      "quote": "[GlassHouse](https://github.com/rorygallagher2024/glasshouse) installed and running",
+      "source": "https://github.com/chiotas/lightkeeper/blob/d9badd415ac203d705f1b81cf35343186846ae87/README.md?plain=1#L34"
+    }
+  ],
+  "shots": [
+    "docs/screenshots/home.jpg"
+  ],
+  "reviewed": "2026-12-25"
+}

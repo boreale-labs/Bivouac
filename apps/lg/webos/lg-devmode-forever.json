@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lg-devmode-forever",
+  "name": "LG Dev Mode Forever",
+  "summary": "Keeps LG's Developer Mode on, so that the apps you installed stay",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1436670175,
+    "name": "lennylxx/lg-devmode-forever"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.lennylxx.devmodeforever_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Keep LG's own Developer Mode app installed. This one restarts the TV when it resets the count.",
+  "features": [
+    "Renews the Developer Mode session",
+    "Resets the count of power-offs that turns it off"
+  ],
+  "reviewed": "2026-12-25"
+}

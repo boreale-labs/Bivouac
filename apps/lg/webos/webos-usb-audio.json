@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "webos-usb-audio",
+  "name": "USB Audio",
+  "summary": "Plays the TV's sound on a USB headset, speaker or converter",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1476553030,
+    "name": "ohmybahgosh/WEBOS-USB-AUDIO"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.ohmybahgosh.usbaudio_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It turns on an output that LG hides. The change can stay after you remove the app.",
+  "shots_elsewhere": "https://github.com/ohmybahgosh/WEBOS-USB-AUDIO#readme",
+  "reviewed": "2026-12-25"
+}

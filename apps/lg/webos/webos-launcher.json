@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webos-launcher",
+  "name": "webOS Launcher",
+  "summary": "Minimalist home screen: a clock, your apps and your inputs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1383773272,
+    "name": "partridgeworks/webos-launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "works.partridge.webos-launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for webOS 6. It does not take over the Home button, and its author no longer maintains it.",
+  "features": [
+    "Apps in the order of your choice",
+    "Nothing runs in the background"
+  ],
+  "reviewed": "2026-12-25"
+}

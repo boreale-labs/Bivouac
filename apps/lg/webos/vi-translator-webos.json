@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vi-translator-webos",
+  "name": "VI Translator for webOS",
+  "summary": "Shows live translations of a console game's subtitles over the game",
+  "category": "media",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1462204664,
+    "name": "vi-translator/vi-translator-webos-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "vi-translator-webos-tv-*.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs a capture card and the VI Translator program, on a computer or a phone.",
+  "reviewed": "2026-12-25"
+}

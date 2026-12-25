@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "atlauncher-webos",
+  "name": "ATLauncher",
+  "summary": "Native home screen that can replace LG's",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1433430912,
+    "name": "ratelimits/atlauncher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ratelimits.atlauncher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Still in testing: before you replace LG's home screen, check that you can reach the TV over SSH, to undo it.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) (elevated)",
+      "source": "https://github.com/ratelimits/atlauncher/blob/66dc1369f7713f380d3f7e515596b2cfed5fba1d/README.md?plain=1#L84"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/ratelimits/atlauncher#readme",
+  "reviewed": "2026-12-25"
+}

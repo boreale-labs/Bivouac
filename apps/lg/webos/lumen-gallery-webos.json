@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lumen-gallery-webos",
+  "name": "Lumen Gallery",
+  "summary": "Shows paintings and Islamic art in a frame, as a screensaver",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1413024367,
+    "name": "ammar027/lumen-gallery-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ammar027.lumen.gallery_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "About 7,000 works in the public domain",
+    "Slideshow"
+  ],
+  "shots_elsewhere": "https://github.com/ammar027/lumen-gallery-webos#screenshots",
+  "reviewed": "2026-12-25"
+}

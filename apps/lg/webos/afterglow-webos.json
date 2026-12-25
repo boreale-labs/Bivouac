@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "afterglow-webos",
+  "name": "Afterglow",
+  "summary": "Shows and controls the music of your Music Assistant server",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1419872267,
+    "name": "HaydenGriffin/afterglow"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.haydengriffin.afterglow_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Lyrics in time with the music",
+    "Visuals that follow the sound",
+    "Browses and plays from the remote"
+  ],
+  "shots_elsewhere": "https://github.com/HaydenGriffin/afterglow#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "openlauncher-webos",
+  "name": "OpenLauncher",
+  "summary": "Home screen with video or photo wallpapers, folders and your own icons",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1375119689,
+    "name": "Shantil-K/OpenLauncher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homebrew.openlauncher_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "Requires webOS 6 or newer."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Protects an OLED panel: moves, dims or hides the picture",
+    "On a rooted TV, replaces LG's home screen"
+  ],
+  "shots_elsewhere": "https://github.com/Shantil-K/OpenLauncher#readme",
+  "reviewed": "2026-12-25"
+}

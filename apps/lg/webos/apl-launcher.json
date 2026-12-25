@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "apl-launcher",
+  "name": "APL Launcher",
+  "summary": "Home screen in the style of the Apple TV's, with folders and what you were watching",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1440955004,
+    "name": "Knikt/APL-Launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "apl-launcher-v*-lg-webos.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "apl-launcher-v*[0-9].wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Opening it with the Home button needs a rooted TV. The release has other files for Samsung TVs on Tizen 6 and 6.5.",
+  "shots_elsewhere": "https://github.com/Knikt/APL-Launcher#readme",
+  "reviewed": "2026-12-25"
+}

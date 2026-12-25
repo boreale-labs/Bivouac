@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "wren",
+  "name": "Wren",
+  "summary": "Recent web browser, driven with the arrows of any LG remote",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1451963526,
+    "name": "sostk/webos-wpe-browser"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.sostk.wpebrowser_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version.",
+  "features": [
+    "Tabs, bookmarks and page zoom",
+    "Videos decoded by the TV itself"
+  ],
+  "shots_elsewhere": "https://github.com/sostk/webos-wpe-browser#readme",
+  "reviewed": "2026-12-25"
+}

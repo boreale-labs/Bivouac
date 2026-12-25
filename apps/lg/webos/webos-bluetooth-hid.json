@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-bluetooth-hid",
+  "name": "Bluetooth HID for webOS",
+  "summary": "Pairs Bluetooth controllers, keyboards and mice with the TV",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 520221824,
+    "name": "Superd22/webos-gamepad"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.superd22.bluetoothhid_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version: controllers do not always work.",
+  "reviewed": "2026-12-25"
+}
