@@ -142,7 +142,7 @@ Bivouac's own captures, before they are made small: `{schema, apps}`, each homeb
 | `why` | The project |
 |---|---|
 | `rules` | does something [the rules](rules.md) refuse |
-| `no-file` | publishes no file for a console |
+| `no-file` | publishes no file for a console, or only one too large to be read and without a SHA-256 |
 | `not-homebrew` | runs elsewhere, or is a library, a theme or a list |
 | `duplicate` | copies another one that has a sheet, without a change of its own |
 | `unfinished` | is a test or a sketch |
