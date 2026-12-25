@@ -21,15 +21,18 @@
   "know": "It does not update itself, unlike the original.",
   "relations": [
     {
-      "kind": "fork_of",
+      "kind": "port_of",
       "to": [
         "checkpoint"
       ],
-      "adds": "Runs on the Switch 2, and backs up saves with very deep folders",
-      "quote": "Saves with folders nested deeper than the system's path limit, such as Seedsow's, can be backed up and restored.",
-      "source": "https://github.com/wowilookgood/Checkpoint/blob/656840ad85e1c31b93cf34e01f0e1baf830cb501/README.md?plain=1#L10"
+      "quote": "This fork adds an unofficial build of [Checkpoint](https://github.com/BernardoGiordano/Checkpoint) for a Switch 2 running [kaiHEN]",
+      "source": "https://github.com/wowilookgood/Checkpoint/blob/656840ad85e1c31b93cf34e01f0e1baf830cb501/README.md?plain=1#L3"
     }
   ],
   "shots_elsewhere": "https://github.com/wowilookgood/Checkpoint#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "features": [
+    "Finds the games' saves by itself, without a list to keep up to date",
+    "Backs up saves with very deep folders"
+  ]
 }

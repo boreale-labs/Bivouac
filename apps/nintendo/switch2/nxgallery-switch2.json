@@ -20,12 +20,11 @@
   "needs": "kaiHEN",
   "relations": [
     {
-      "kind": "fork_of",
+      "kind": "port_of",
       "to": [
         "nxgallery"
       ],
-      "adds": "Runs on the Switch 2, and reads its screenshots and videos",
-      "quote": "It adds `NXGallery-hen.nro` for a Switch 2 running kaiHEN",
+      "quote": "This fork is an unofficial Switch 2 homebrew build of [NXGallery](https://github.com/iUltimateLP/NXGallery)",
       "source": "https://github.com/wowilookgood/NXGallery/blob/6e678a82dc8df17ebfd198bb30777d93492bc454/README.md?plain=1#L3"
     }
   ],

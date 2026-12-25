@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "botw-unexplored-sklart",
+  "name": "BotW Unexplored (sklart)",
+  "summary": "Shows on a map what is left to find in Zelda: Breath of the Wild",
+  "category": "saves",
+  "purposes": [
+    "game-map"
+  ],
+  "repository": {
+    "id": 1344649798,
+    "name": "sklart/botw-unexplored"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "botw-unexplored.nro"
+    }
+  ],
+  "needs": "Zelda: Breath of the Wild and its save",
+  "features": [
+    "Can show only what is missing, or only what is found",
+    "Koroks, shrines, places and some monsters"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "botw-unexplored"
+      ],
+      "adds": "Is used with the controller, in English, Russian or Spanish",
+      "quote": "Controller cursor: D-Pad moves the cursor, `A` opens the nearest visible object",
+      "source": "https://github.com/sklart/botw-unexplored/blob/51bdd747ce29b35d74a7f8ba21f40d3419d0eb1b/README.md?plain=1#L18"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/sklart/botw-unexplored#readme",
+  "reviewed": "2026-12-25"
+}

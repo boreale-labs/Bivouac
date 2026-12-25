@@ -20,17 +20,17 @@
   ],
   "know": "The project provides no games.",
   "features": [
+    "Its menus are made for the controller",
     "Sharpens and enlarges the picture",
     "Reads games from a USB drive or a network folder",
     "Saves at any moment, and has cheats"
   ],
   "relations": [
     {
-      "kind": "fork_of",
+      "kind": "port_of",
       "to": [
         "flycast"
       ],
-      "adds": "Runs on the PS5, with menus made for the controller",
       "quote": "PSFlyCast is an independent, unofficial PlayStation 5 port of [Flycast](https://github.com/flyinghead/flycast)",
       "source": "https://github.com/Press5elect/PSFlycast/blob/31c6b596cd5e24e79c656b6eaa9b93d687a83bc5/README.md?plain=1#L26"
     }

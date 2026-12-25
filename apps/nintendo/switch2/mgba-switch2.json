@@ -21,13 +21,12 @@
   "know": "The project provides no games.",
   "relations": [
     {
-      "kind": "fork_of",
+      "kind": "port_of",
       "to": [
         "mgba"
       ],
-      "adds": "Runs on the Switch 2, in 1080p docked and in handheld mode",
-      "quote": "The picture is 1080p docked and handheld.",
-      "source": "https://github.com/wowilookgood/mgba/blob/81fa9f4205b5c4256fe7c069540d6f3d7f399814/README.md?plain=1#L12"
+      "quote": "This fork is an unofficial Switch 2 homebrew build of [mGBA](https://github.com/mgba-emu/mgba) 0.10.5",
+      "source": "https://github.com/wowilookgood/mgba/blob/81fa9f4205b5c4256fe7c069540d6f3d7f399814/README.md?plain=1#L4"
     }
   ],
   "reviewed": "2026-12-25"
