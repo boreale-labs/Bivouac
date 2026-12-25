@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5vr",
+  "name": "PS5VR",
+  "summary": "Plays VR, 3D and flat films in the PlayStation VR2 headset",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1493322324,
+    "name": "theghostonline1/PS5VR"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA97350.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "needs": "A PlayStation VR2 headset",
+  "reviewed": "2026-12-25"
+}

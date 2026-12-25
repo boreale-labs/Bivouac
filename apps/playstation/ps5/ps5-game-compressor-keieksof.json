@@ -43,5 +43,18 @@
       "source": "https://github.com/keieksof/PS5-Game-Compressor/blob/ce2f160fc7aa4ae85c5a1de32a0038dd15a61846/README.md?plain=1#L7"
     }
   ],
+  "touches": {
+    "read": "ce2f160fc7aa4ae85c5a1de32a0038dd15a61846",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/gc_app_installer.c#L223"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/gc_websrv.c#L499"
+    }
+  },
   "reviewed": "2026-12-25"
 }

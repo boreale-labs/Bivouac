@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps4-download-manager",
+  "name": "PS4 Download Manager",
+  "summary": "Downloads, on the PS4, the links pasted on a phone or a computer",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "package-installer",
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1499949951,
+    "name": "kelvinries/PS4-Download-Manager"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PS4DM.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-25"
+}

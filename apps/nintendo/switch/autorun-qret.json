@@ -35,5 +35,14 @@
     }
   ],
   "shots_elsewhere": "https://github.com/qret/autorun#readme",
+  "touches": {
+    "read": "bfb58f8b77fce70d6bee5cdb9bd19df1ab8b36fa",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "horizon-wine/source/forwarder.c#L1251"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

@@ -34,5 +34,26 @@
       "source": "https://github.com/leolovenet/sys-agent/blob/80ad14004a24dcfb7e47abd5c92fc462742b32e4/README.md?plain=1#L7"
     }
   ],
+  "touches": {
+    "read": "80ad14004a24dcfb7e47abd5c92fc462742b32e4",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "sys-agent/source/system_commands.c#L344"
+      },
+      {
+        "what": "modules",
+        "where": "sys-agent/source/system_commands.c#L2573"
+      },
+      {
+        "what": "memory",
+        "where": "sys-agent/source/process_memory.c#L256"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sys-agent/source/util.c#L74"
+    }
+  },
   "reviewed": "2026-12-25"
 }

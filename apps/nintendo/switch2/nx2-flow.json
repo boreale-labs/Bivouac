@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "nx2-flow",
+  "name": "nx2-flow",
+  "summary": "Shows games on a shelf of covers, and starts them from their files",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1472501087,
+    "name": "Olmectron/nx2-flow"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-flow-*.zip"
+    },
+    {
+      "console": "switch",
+      "file": "nxflow-*-switch1.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

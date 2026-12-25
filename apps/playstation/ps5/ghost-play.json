@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ghost-play",
+  "name": "Ghost Play",
+  "summary": "Plays films and music from drives, the network and online sources, in 4K HDR",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client",
+    "live-tv",
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1493406198,
+    "name": "theghostonline1/Ghost-Play"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Ghost-Play-PPSA99461.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "sources",
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

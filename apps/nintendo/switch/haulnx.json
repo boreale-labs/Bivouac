@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "haulnx",
+  "name": "HaulNX",
+  "summary": "Sorts and checks the files that emulators read",
+  "category": "files",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1309245721,
+    "name": "digdat0/HaulNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HaulNX.nro"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "features": [
+    "Receives files from a computer, by USB or Wi-Fi",
+    "Updates the emulators and apps already installed"
+  ],
+  "reviewed": "2026-12-25"
+}

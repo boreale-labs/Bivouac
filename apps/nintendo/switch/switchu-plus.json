@@ -35,5 +35,22 @@
     }
   ],
   "shots_elsewhere": "https://github.com/paparys/switchu-plus#readme",
+  "touches": {
+    "read": "4f9824b1a468f5adac2416f93b55e795e4aa80f6",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "projects/menu/src/core/WiiUMenuAppSettings.cpp#L7106"
+      },
+      {
+        "what": "settings",
+        "where": "projects/menu/src/settings/tabs/AudioTab.cpp#L57"
+      },
+      {
+        "what": "home",
+        "where": "projects/manager/src/SwitchUInstallation.hpp#L44"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

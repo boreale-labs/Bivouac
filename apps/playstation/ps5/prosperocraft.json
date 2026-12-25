@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prosperocraft",
+  "name": "ProsperoCraft",
+  "summary": "Runs Minecraft: Java Edition on the PS5, with the user's own account",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1417702446,
+    "name": "mateo-cogeanu/ProsperoCraft"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99874.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "needs": "A Minecraft: Java Edition license",
+  "reviewed": "2026-12-25"
+}

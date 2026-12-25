@@ -36,5 +36,18 @@
       "source": "https://github.com/RuiNelson/ftpsrv-streamextract/releases/tag/1.0.0"
     }
   ],
+  "touches": {
+    "read": "f664c6ec494a8d2c0324e2cbbf567141e988f1f7",
+    "changes": [
+      {
+        "what": "system",
+        "where": "cmd-orbis.c#L83"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "cmd.c#L6706"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -60,7 +60,8 @@ def sheet(app: dict) -> dict:
     out["repository"] = {key: value for key, value in app["repository"].items() if key not in MOVING}
     out["owner"] = app.get("owner") or {"login": app["repository"]["name"].split("/")[0]}
     # A wrong step with what unlocks a console can stop it from starting: its author's guide is to be read first.
-    out["files"] = [{**file, "install": None if app.get("unlocks") else install(file)} for file in app["files"]]
+    # What warns of what belongs to others is chosen by a person, on its sheet or its project's page.
+    out["files"] = [{**file, "install": None if app.get("unlocks") or app.get("warns") else install(file)} for file in app["files"]]
     return out
 
 

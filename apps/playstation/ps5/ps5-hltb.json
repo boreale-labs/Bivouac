@@ -34,5 +34,22 @@
       "source": "https://github.com/natkokrasevac/PS5-HLTB/blob/2d3f194020af4faa606915be996ad2d7b58c6c0e/README.md?plain=1#L12"
     }
   ],
+  "touches": {
+    "read": "2d3f194020af4faa606915be996ad2d7b58c6c0e",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/games.c#L781"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/shortcut.c#L134"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/server.c#L159"
+    }
+  },
   "reviewed": "2026-12-25"
 }

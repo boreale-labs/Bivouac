@@ -24,5 +24,9 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "It sends its author a random number, the app version and the Tizen version at each start.",
+  "warns": [
+    "sources",
+    "channels"
+  ],
   "reviewed": "2026-12-25"
 }

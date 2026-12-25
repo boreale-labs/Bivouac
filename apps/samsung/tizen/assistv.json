@@ -21,5 +21,8 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "It needs its add-on on your Home Assistant. TVs from 2017 to 2020 need the special build with Legacy in its name.",
+  "warns": [
+    "sources"
+  ],
   "reviewed": "2026-12-25"
 }

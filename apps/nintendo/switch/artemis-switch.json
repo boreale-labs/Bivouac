@@ -34,5 +34,18 @@
     }
   ],
   "shots_elsewhere": "https://github.com/antoinebou12/Artemis-Switch#readme",
+  "touches": {
+    "read": "75e15aeabc1496a5ffd24e4e434370a412e8a015",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/forwarder_maker.cpp#L1562"
+      },
+      {
+        "what": "clocks",
+        "where": "app/src/streaming/switch/Switch2Clocks.cpp#L140"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

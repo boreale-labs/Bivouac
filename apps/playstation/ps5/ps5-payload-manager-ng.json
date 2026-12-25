@@ -36,5 +36,18 @@
     }
   ],
   "shots_elsewhere": "https://github.com/corgan2222/ps5-payload-manager#readme",
+  "touches": {
+    "read": "cbe43dd452a1d7501c92a86f0660db37062fd189",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/app_installer.c#L102"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L55"
+    }
+  },
   "reviewed": "2026-12-25"
 }

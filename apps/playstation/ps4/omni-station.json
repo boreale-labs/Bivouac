@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "omni-station",
+  "name": "Omni-Station",
+  "summary": "A Switch emulator for the PS4, with its own game library",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch"
+  ],
+  "repository": {
+    "id": 1481481011,
+    "name": "OlusenBg/Omni-Station"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OMNI-STATION-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

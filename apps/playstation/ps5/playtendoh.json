@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "playtendoh",
+  "name": "Playtendoh",
+  "summary": "Emulates Nintendo's consoles on the PS5, from the oldest to the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch",
+    "emulator-wii-u",
+    "emulator-3ds",
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 395383178,
+    "name": "premohq/PlayTendoh"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-ECAM-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

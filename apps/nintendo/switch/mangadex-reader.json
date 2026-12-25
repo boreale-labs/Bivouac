@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mangadex-reader",
+  "name": "MangaDex Reader",
+  "summary": "Reads manga from the MangaDex site, on the console",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1308268879,
+    "name": "gomprime/mangadex-reader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mangadex-reader.nro"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

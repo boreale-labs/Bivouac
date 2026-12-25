@@ -31,5 +31,22 @@
       "source": "https://github.com/znichka-apps/ps4-save-sync/blob/e29d6a8ebd53d6998db9718f479860e554364cb2/README.md?plain=1#L3"
     }
   ],
+  "touches": {
+    "read": "e29d6a8ebd53d6998db9718f479860e554364cb2",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "source/offline_act.c#L42"
+      },
+      {
+        "what": "saves",
+        "where": "source/exec_cmd.c#L302"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/exec_cmd.c#L1094"
+    }
+  },
   "reviewed": "2026-12-25"
 }
