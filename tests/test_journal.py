@@ -14,6 +14,7 @@ import quality
 
 if LIBRARY:
     import build_site
+    import news_page
     import open_data
     import site_art
 
@@ -150,6 +151,19 @@ class Told(Building):
         self.assertEqual(page.count('<symbol id="tile-system"'), 1)
         self.assertEqual(page.count(site_art.TILES["system"]), 1)
         self.assertGreater(page.count('<use href="#tile-system"/>'), 2)
+
+    def test_a_busy_day_names_some_and_counts_all(self):
+        many = [app(f"lamp-{n}", file()) for n in range(news_page.ARRIVED + 5)] + [app("torch", file("ps5", None, kind="elf"))]
+        history = {"schema": 1, "at": "2026-12-24T05:00:00Z", "weeks": [], "changes": [{"at": "2026-12-24T05:00:00Z", "id": one["id"], "kind": "arrived"} for one in many]}
+        read = journal.read
+        with mock.patch.object(journal, "read", side_effect=lambda data, index: (data / "history.json").write_text(json.dumps(history), encoding="utf-8") and read(data, index)):
+            page = (self.build(*many) / "news" / "index.html").read_text(encoding="utf-8")
+        came = page[page.index('class="arrivals"'):]
+        came = came[:came.index("arrived-lists")]
+        self.assertIn(f"New in Bivouac: {len(many)}<", came)
+        self.assertEqual(came.count("data-id="), news_page.ARRIVED + 1)
+        self.assertIn('data-id="torch"', came)
+        self.assertEqual(re.findall(r'<li data-consoles="(\w+)"><a href="../apps/(\w+)/">', page), [("switch", "switch")])
 
     def test_nothing_changed_yet(self):
         page = (self.build(app()) / "news" / "index.html").read_text(encoding="utf-8")

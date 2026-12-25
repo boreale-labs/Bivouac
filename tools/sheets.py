@@ -8,6 +8,7 @@ from pathlib import Path
 import quality
 import relations
 import source
+import threads
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -52,7 +53,7 @@ WARNS = ("copies", "emulates", "fetches", "firmware", "keys", "borrowed", "other
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
-MORE = ("know", "features", "controls", "docs", "purposes", "authors")
+MORE = ("know", "features", "controls", "docs", "purposes", "authors", "threads")
 FIELDS = REQUIRED | {"needs", "ours", "unlocks", "warns", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", "warns", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
@@ -129,6 +130,7 @@ def more(sheet: dict) -> list[str]:
         wrong.append("each of `relations` is {kind, to, quote, source} (docs/relations.md)")
     if "authors" in sheet and not (isinstance(sheet["authors"], list) and sheet["authors"] and all(relations.author(one) for one in sheet["authors"])):
         wrong.append("each of `authors` is {login, quote, source}: a co-author, besides the repository's owner")
+    wrong += threads.wrong(sheet)
     shots, logo = sheet.get("shots", []), sheet.get("logo", False)
     if not isinstance(shots, list) or len(shots) > 4 or not all(picture(one) for one in shots):
         wrong.append("`shots` is four pictures at most, each a path in the repository, or {path or url, version} (docs/format.md)")

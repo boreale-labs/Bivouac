@@ -47,7 +47,10 @@
       tucked.hidden = open === some.length;
     }
     for (const part of all("#risks, .arrivals, .turned, .day-what > .first-ones, .day-what > .apps, .day, .week")) part.hidden = !left(part);
-    for (const title of all(".arrivals h4")) title.textContent = title.dataset.words.replace("{n}", left(title.parentElement));
+    // The page has only some of those that came in on a busy day: the title counts them all.
+    for (const title of all(".arrivals h4")) {
+      title.textContent = title.dataset.words.replace("{n}", own ? left(title.parentElement) : JSON.parse(title.dataset.counts)[console] ?? 0);
+    }
     // Nothing in the open week: the latest one that has something.
     const seen = weeks.filter((week) => !week.hidden);
     if (seen.length && !seen.some((week) => week.matches("div, [open]"))) seen[0].open = true;
