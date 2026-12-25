@@ -54,6 +54,8 @@ class Discover(unittest.TestCase):
         def together(query, asked, size):
             if query == discover.FORKED:
                 return [(("a/lamp",), {"nameWithOwner": "a/lamp", "forks": {"nodes": [*made.values(), None]}})]
+            if query == discover.QUERY:
+                return [(one, next(about for about in made.values() if about["nameWithOwner"] == one[0])) for one in asked]
             return [(one, {"defaultBranchRef": {"compare": ahead[one[1]]}}) for one in asked]
         with mock.patch.object(discover, "together", side_effect=together):
             found, empty = discover.forks(listed, {14}, datetime.date(2026, 1, 1))

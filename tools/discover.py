@@ -56,7 +56,7 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
 nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}"""
 QUERY = "r%d:repository(owner:%s,name:%s){" + FACTS + "}"
-FORKED = "r%d:repository(owner:%s,name:%s){nameWithOwner forks(first:" + str(FORKS) + ",orderBy:{field:PUSHED_AT,direction:DESC}){nodes{" + FACTS + "}}}"
+FORKED = "r%d:repository(owner:%s,name:%s){nameWithOwner forks(first:" + str(FORKS) + ",orderBy:{field:PUSHED_AT,direction:DESC}){nodes{nameWithOwner pushedAt releases{totalCount}}}}"
 AHEAD = "r%d:repository(owner:%s,name:%s){defaultBranchRef{compare(headRef:%s){aheadBy}}}"
 
 
@@ -107,14 +107,14 @@ def releases(names: list[str]) -> dict[str, dict]:
 def forks(listed: list[dict], known: set[int], since: datetime.date | None) -> tuple[list[dict], set[int]]:
     """The forks of the homebrews with a sheet (`listed`) that publish a file for a console, with their original and how many
     commits of their own their release has; and the numbers of those with none: they add nothing. A person judges the rest."""
-    met, sheet_of = {}, {sheet["repository"]["name"]: sheet for sheet in listed}
-    for (name,), original in together(FORKED, [(name,) for name in sheet_of], FORKED_BATCH):
-        like = {entry["console"]: entry["file"] for entry in sheet_of[name]["files"]}
-        for about in filter(None, original["forks"]["nodes"]):
-            if since and about["pushedAt"][:10] < str(since):
-                continue
-            for one in ranked([told(about, {console}, like.get(console, "")) for console in FILES], known):
-                met[one["repository"]["id"]] = {**one, "fork_of": original["nameWithOwner"], "ahead": None}
+    met, of, likes = {}, {}, {sheet["repository"]["name"]: {entry["console"]: entry["file"] for entry in sheet["files"]} for sheet in listed}
+    for (name,), original in together(FORKED, [(name,) for name in likes], FORKED_BATCH):       # Few facts: GitHub counts what is asked.
+        of |= {fork["nameWithOwner"]: (name, original["nameWithOwner"]) for fork in filter(None, original["forks"]["nodes"])
+               if fork["releases"]["totalCount"] and not (since and fork["pushedAt"][:10] < str(since))}
+    for name, about in releases(list(of)).items():
+        sheet, original = of[name]
+        for one in ranked([told(about, {console}, likes[sheet].get(console, "")) for console in FILES], known):
+            met[one["repository"]["id"]] = {**one, "fork_of": original, "ahead": None}
     asked = [(one["fork_of"], f"{one['repository']['name'].split('/')[0]}:refs/tags/{one['files'][0]['version']}") for one in met.values()]
     ahead = {one: (answer["defaultBranchRef"] or {}).get("compare") for one, answer in together(AHEAD, asked, BATCH)}
     for one, question in zip(met.values(), asked, strict=True):
