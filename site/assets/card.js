@@ -94,8 +94,12 @@ const line = (found, page, why) => {
   const state = one(".app-state", row);
   const latest = all(".state, .danger", state).filter((mark) => mark.matches(".state") || app.state === "risk").at(-1);
   latest?.remove();
-  state.prepend(element("span", `mine-is ${found.state}`, words[BADGES[found.state]]));
-  if (found.risk) state.append(Object.assign(element("span", "danger crash", words.state_risk)));
+  // A risk comes before the rest, as everywhere on the site.
+  const mine = element("span", `mine-is ${found.state}`, words[BADGES[found.state]]);
+  const risk = all(".danger", state).at(-1);
+  if (risk) risk.after(mine);
+  else state.prepend(mine);
+  if (found.risk) state.prepend(element("span", "danger crash", words.state_risk));
   const said = element("div", "camp-line");
   said.append(...why);
   const have = element("p", "have");
