@@ -129,7 +129,7 @@
 .news-notes .notes :is(ul, ol) { padding-left: 1.2em; }
 .news-notes .notes p { color: inherit; } .news-notes .notes-title { font-weight: 600; }
 .news-before { font-size: 0.9375rem; }
-.app .news-before a { margin-inline: 6px; } .app .news-before a::after { content: none; }
+.app .news-before a { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; min-height: 24px; margin-inline: 6px; } .app .news-before a::after { content: none; }
 @media (max-width: 56.25em) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h3 { padding-left: 0; } .day > h3::before { left: -28px; } }
 @media (max-width: 37.5em) { .day { padding-left: 22px; } .day > h3::before { left: -22px; } }
 
