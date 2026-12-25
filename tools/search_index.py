@@ -16,12 +16,12 @@ from pathlib import Path
 import quality
 import site_art as art
 from boreale_site import attribute, html_lang
-from site_parts import CLOSEST, CONSOLES, STATES, left, on, order, rank
+from site_parts import CLOSEST, CONSOLES, STATES, left, on, order
 from starting import STARTS
 
 SCHEMA = 1
 PURPOSES = Path(__file__).resolve().parent.parent / "site" / "purposes"
-# What the search says, besides the names, the levels and the risks.
+# What the search says, besides the names and the grades.
 WORDS = ("find_consoles", "find_other", "find_close", "find_none", "find_order", "find_missing",
          "find_move", "find_open", "find_leave", "found", "needs_title", "none_title", "s_rest", "console_all", "qual_word")
 
@@ -49,12 +49,6 @@ def stamp(apps: list) -> str:
     return hashlib.sha256("\n".join(f'{app["id"]} {app["summary"]}' for app in apps).encode()).hexdigest()[:12]
 
 
-def documented(app: dict) -> list:
-    """The kinds of risk somebody wrote about. The one read in a file goes with its console's answer."""
-    kinds = {risk["kind"] for risk in app.get("risks") or [] if not risk.get("read")}
-    return [kind for kind in quality.RISKS if kind in kinds]
-
-
 def picture(app: dict) -> str | int:
     """Its icon's address; 1 when it is where they all are, 0 when it has none."""
     icon = (app.get("pictures") or {}).get("icon")
@@ -62,7 +56,7 @@ def picture(app: dict) -> str | int:
 
 
 def facts(index: dict) -> dict:
-    """Id, name, author, category, icon, the answer for each console, level, documented risks, what it can change (the least first), downloads, changes with words of their own,
+    """Id, name, author, category, icon, the answer for each console, grade, 1 when it goes deep, what it can change (the least first), downloads, changes with words of their own,
     purposes (their places in `purposes`), 1 when nobody looks after it any more."""
     apps = ordered(index)
     uses = sorted({one for app in apps for one in app.get("purposes") or []})
@@ -70,7 +64,7 @@ def facts(index: dict) -> dict:
     return {"schema": SCHEMA, "stamp": stamp(apps), "consoles": {key: name for key, name in CONSOLES.items() if on(apps, key)},
             "categories": {key: art.TILES.get(key, art.TILES["system"]) for key in kept}, "purposes": uses,
             "apps": [[app["id"], app["name"], app["repository"]["name"].split("/")[0], app["category"], picture(app),
-                      {file["console"]: STATES.get(file["status"], "") for file in app["files"]}, rank(app), documented(app), order(app) % 10,
+                      {file["console"]: STATES.get(file["status"], "") for file in app["files"]}, quality.grade(app), int(bool(quality.deep(app))), order(app) % 10,
                       (app.get("life") or {}).get("downloads", 0),
                       [one for one in CHANGES if app["category"] == "system" and any(change["what"] == one for change in (app.get("touches") or {}).get("changes") or [])],
                       [uses.index(one) for one in app.get("purposes") or []], int(left(app))] for app in apps]}
@@ -96,8 +90,7 @@ def words(index: dict, language: str, catalog: dict, english: dict, known: dict,
                       for key in (*needs, *sorted({app["category"] for app in apps} - set(needs))) if any(app["category"] == key for app in apps)},
             "purposes": [asked.get(key, [key.replace("-", " ")]) for key in sorted({one for app in apps for one in app.get("purposes") or []})],
             "changes": {key: near(key) for key in CHANGES},
-            "levels": [catalog[f"qual_{level}"] for level in quality.LEVELS],
-            "risks": {**{kind: catalog[f"risk_{kind}"] for kind in quality.RISKS}, "may": catalog["state_risk"]},
+            "grades": [catalog[f"grade_{at}"] for at in range(quality.BEST + 1)], "deep": catalog["deep_mark"], "may": catalog["state_risk"],
             "apps": [told(app) for app in apps]}
 
 

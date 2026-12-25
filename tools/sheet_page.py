@@ -78,7 +78,7 @@ def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
     read_on = catalog["answer_read"].replace("{date}", day(index["date"], language))
     lines = [(state(files[0]["status"], catalog, f'{CONSOLES[files[0]["console"]]}: ' if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
         (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
-    words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" and not (status == "may-crash" and app.get("risks")) else "")
+    words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" else "")
                     for line, status in lines)
     # The same words once, when both consoles have them.
     same = len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog)) for file in stations}) == 1
@@ -148,8 +148,8 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
 
 
 def own_level(app: dict, catalog: dict, home: str) -> str:
-    """Its level, to what the levels mean; once the rest of the sheet is there, to its rules (sheet.js).
-    Its mountain is frame.js's to draw, like the tent of keep(): the same few on every sheet."""
+    """Its grade, to what the grades mean; once the rest of the sheet is there, to its rules (sheet.js).
+    Its crests are frame.js's to draw, like the tent of keep(): the same few on every sheet."""
     found = level_mark(app, catalog, drawn=False)
     return f'<p class="own-level"><a href="{home}quality/">{found}</a></p>' if found else ""
 
@@ -165,8 +165,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    {quality_page.risks(app, language, catalog, known)}
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}{quality_page.before(app, language, catalog, known)}</div>
     <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, index, language, catalog)}</div>
@@ -500,7 +499,7 @@ def talk(app: dict, language: str, catalog: dict) -> str:
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
-    """What a page holds in its own language, for site/sheet.html: what it is, its risks, its file, what it does, and the
+    """What a page holds in its own language, for site/sheet.html: what it is, what to know first, its file, what it does, and the
     way to those like it. It reads without a script."""
     names = "".join(f'<li data-said="{one["id"]}"><a href="{home}app/{one["id"]}/">{text(one["name"])}</a> <span>{said(one, known, language)}</span></li>'
                     for one in also(app, index)[:relations_page.SHOWN])
@@ -546,7 +545,7 @@ PARTS = (("does", "does", "toc_does"), ("forks", "forks", "s_forks"), ("games", 
 
 def summary(app: dict, parts: dict, catalog: dict) -> str:
     """The way to each part there is. What it does and its forks are in the page's own half; what it changes and what it touches are one place.
-    The risks are not in it: they are above it, before the download, and nothing folds them."""
+    What to know before the download is not in it: it is above it."""
     there = {**parts, "does": any(app.get(key) for key in ("features", "know", "controls", "docs"))}
     names = {}
     for part, section_, name in PARTS:

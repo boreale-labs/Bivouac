@@ -83,7 +83,7 @@ class Site(Building):
         self.assertIn('<p class="notes-title">New</p><p>Fixed &lt;b&gt;it&lt;/b&gt; <strong>&lt;i&gt;now&lt;/i&gt;</strong>x</p>'
                       '<ul><li>One</li><li><code>--a &lt;b&gt;</code></li></ul><ol><li value="2">Two</li></ol>', page)
 
-    def test_where_to_begin_keeps_risks_in_sight(self):
+    def test_where_to_begin_puts_no_author_aside_for_a_risk_it_documents(self):
         life = {"downloads": 5000, "releases": [], "created": "2025-01-01", "languages": [], "people": 1, "commits_year": 1, "forks": 0, "origin": None}
         ridge = {"level": "ridge", "rules": []}
         risk = lambda kind: [{**self.RISK, "kind": kind}]   # noqa: E731
@@ -95,9 +95,7 @@ class Site(Building):
                          saver("new", downloads=10), saver("low", quality={"level": "valley", "rules": []}), saver("editor", purposes=["save-editor"]))
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
         shelf = re.search(r'<section class="starts".*?</section>', page, re.S)[0]
-        self.assertEqual(re.findall(r'app/([a-z]+)/"', shelf), ["loved", "calm", "risky"])
-        self.assertIn("Its page has &lt;no&gt; password.", shelf)
-        self.assertIn('class="danger security"', shelf)
+        self.assertEqual(re.findall(r'app/([a-z]+)/"', shelf), ["risky", "loved", "brick"])
         self.assertEqual(re.findall(r'<li class="app" data-id="([a-z]+)"', page)[:2], ["risky", "loved"])      # The list: the most downloaded first.
         self.assertNotIn('class="starts"', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
@@ -127,31 +125,53 @@ class Site(Building):
     RISK = {"kind": "security", "what": "Its page has <no> password", "protect": "Use it at home", "quote": "There is no password",
             "source": "https://github.com/example/lamp#security", "date": "2026-12-20", "system": {"max": "21.0.0"}}
 
+    DOWNLOAD = 'class="button primary" href="https://github.com/example/lamp/releases/download/'
+
+    def before(self, page: str) -> str:
+        """What the sheet says before the download, which it does come before."""
+        at = page.index('<div class="before">')
+        self.assertLess(at, page.index(self.DOWNLOAD))
+        return page[at:page.index("</ul></div>", at)]
+
     def test_a_risk_comes_before_the_download_whatever_the_level(self):
-        page = self.sheet(self.rated(level="summit", risks=[self.RISK]))
-        self.assertLess(page.index('<ul class="risks"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
-        for words in ("Security risk", "Its page has &lt;no&gt; password", "Use it at home", "There is no password", "2026-12-20"):
-            self.assertIn(words, page)
-        self.assertNotIn('<ul class="risks"', self.sheet(self.rated()))
-        page = self.sheet(self.rated() | {"unlocks": True})
-        self.assertLess(page.index('<li class="unlocks"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
+        told = self.before(self.sheet(self.rated(level="summit", risks=[self.RISK])))
+        for words in ("<summary>", "Its page has &lt;no&gt; password", "Use it at home", "There is no password", "2026-12-20"):
+            self.assertIn(words, told)
+        self.assertNotIn('<div class="before">', self.sheet(self.rated()))
+        self.assertIn("ban", self.before(self.sheet(self.rated() | {"unlocks": True})))
+
+    def test_what_it_does_is_told_whether_or_not_its_author_does(self):
+        changes = {"read": "a" * 40, "changes": [{"what": "system", "where": "a.c#L1", "source": "https://github.com/example/lamp/blob/main/a.c#L1"}], "reach": "storage"}
+        silent = self.rated() | {"touches": changes}
+        brick = {**self.RISK, "kind": "brick", "what": "It can stop the console"}
+        bare, said = (self.before(self.sheet(one)) for one in (silent, silent | {"risks": [brick]}))
+        title = re.search(r"<summary>.*?</summary>", bare, re.S)[0]
+        self.assertIn(title, said)
+        self.assertEqual((bare.count("<summary>"), said.count("<summary>")), (1, 1))      # What its author adds is inside the same line.
+        self.assertIn("It can stop the console", said)
+
+    def test_an_open_door_is_told_once_with_its_proof(self):
+        door = {"read": "a" * 40, "listens": {"how": "open", "where": "src/web.c#L3"}}
+        told = self.before(self.sheet(self.rated() | {"touches": door}))
+        self.assertIn(f"/blob/{'a' * 40}/src/web.c#L3", told)
+        self.assertNotIn("src/web.c", self.before(self.sheet(self.rated(risks=[self.RISK]) | {"touches": door})))
 
     def test_a_warning_comes_before_the_download(self):
         page = self.sheet(self.rated() | {"warns": ["copies", "later"]})
-        self.assertLess(page.index('<li class="warns"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
+        self.assertLess(page.index('<div class="before">'), page.index(self.DOWNLOAD))
         self.assertIn("It runs game files", page)
-        self.assertEqual(page.count('<li class="warns"'), 1)       # A kind of a newer index is not shown.
+        self.assertEqual(self.before(page).count("<summary>"), 1)       # A kind of a newer index is not shown.
 
-    def test_a_risk_is_told_in_words_on_each_card(self):
-        out = self.build(self.rated(risks=[self.RISK]), self.rated("moth", "valley"))
+    def test_a_card_marks_what_goes_deep_and_not_who_documents(self):
+        out = self.build(self.rated(risks=[self.RISK]), self.rated("moth", "valley") | {"unlocks": True})
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
         lamp, moth = (next(row for row in page.split("<li") if f"app/{name}/" in row) for name in ("lamp", "moth"))
-        self.assertIn("Security risk", lamp)
-        self.assertNotIn("risk", moth)
+        self.assertNotIn('class="deep"', lamp)
+        self.assertNotIn("password", lamp)
+        self.assertIn('class="deep"', moth)
         facts = {one["id"]: one for one in whole.read(out / "apps" / "switch" / "rows.json")["apps"]}
-        self.assertEqual((facts["lamp"]["level"], facts["lamp"]["danger"]), (2, True))
-        self.assertNotIn("danger", facts["moth"])
-        self.assertIn('name="risk"', page)
+        self.assertEqual((facts["lamp"]["level"], facts["lamp"]["grade"], facts["lamp"]["depth"] < 10, facts["moth"]["depth"] >= 10), (2, 4, True, True))
+        self.assertIn('name="does"', page)
         self.assertIn('value="level"', page)
 
     def test_what_we_do_not_know_is_said_as_ours(self):
@@ -209,7 +229,7 @@ class Site(Building):
     def test_the_way_to_the_content_passes_over_no_risk(self):
         page = self.sheet(self.rated(risks=[self.RISK]))
         self.assertIn('class="skip" href="#opening"', page)
-        self.assertLess(page.index('id="opening"'), page.index('<ul class="risks"'))
+        self.assertLess(page.index('id="opening"'), page.index('<div class="before">'))
         self.assertIn('aria-labelledby="opening-title"', page)
         self.assertEqual(page.count('id="opening-title"'), 1)
 
@@ -221,7 +241,7 @@ class Site(Building):
     def test_the_summary_names_what_the_sheet_has_and_comes_after_the_risks(self):
         page = self.sheet(self.rated(risks=[self.RISK]))
         listed = page.split('<nav class="summary"')[1].split("</nav>")[0]
-        self.assertLess(page.index('<ul class="risks"'), page.index('<nav class="summary"'))
+        self.assertLess(page.index('<div class="before">'), page.index('<nav class="summary"'))
         leads = re.findall(r'href="#([\w-]+)"', listed)
         self.assertGreater(len(leads), 1)
         for one in leads:
@@ -289,7 +309,7 @@ class Site(Building):
 
     def test_the_scale_has_its_page(self):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
-        for words in ("Valley", "Trail", "Ridge", "Summit", "Brick risk", "docs/quality.md"):
+        for words in ("Valley", "Trail", "Ridge", "Summit", "Very good", "5 out of 5", "Acts on the system", "docs/quality.md"):
             self.assertIn(words, page)
 
     def test_each_console_has_its_answer(self):

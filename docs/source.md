@@ -49,7 +49,7 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
 
 ### A list, `apps-<console>.json`
 
-`{schema, console, apps}`. Each line has `id`, `rev`, `name`, `summary`, `version` and `installs`, and, when known, `category`, `author`, `icon`, `level` ([the scale](quality.md)), `risk` (the gravest one's kind), `unlocks`, `upkeep`, `replaced_by` (an id of the same source, never a mere alternative), `date`, `status`, `firmware` (`{min, max}`), `size` and `sha256` (of the file to download).
+`{schema, console, apps}`. Each line has `id`, `rev`, `name`, `summary`, `version` and `installs`, and, when known, `category`, `author`, `icon`, `level` and `grade` (1 to 5, 0 when not rated yet: [the scale](quality.md)), `deep` (why it asks for care, from what it does: [the list](quality.md#what-asks-for-care)), `risk` (the gravest one's kind), `unlocks`, `upkeep`, `replaced_by` (an id of the same source, never a mere alternative), `date`, `status`, `firmware` (`{min, max}`), `size` and `sha256` (of the file to download).
 
 - `rev`, the first 16 digits of the SHA-256 of the homebrew's own file, says whether that file is to be read again.
 - `sha256` says whether an installed homebrew has an update: compare it with the one kept at the install, never the versions, which authors write as they like.
@@ -81,6 +81,7 @@ Every path is relative to the card's root, without `..`, a drive or a backslash.
 | `owner` | who publishes it: `login` |
 | `closed` | `true` when its source code is not public |
 | `unlocks` | `true` when it unlocks the console, starts it another way or works before its system does. Say so before the download: a mistake can stop the console from starting, and its maker can ban it. Bivouac gives these files no `install` |
+| `deep[]` | why it asks for care, worked out from what it does and the same for every homebrew: `start`, `firmware`, `hardware`, `system` ([the list](quality.md#what-asks-for-care)). An open list. Absent: not worked out. Empty: no sign found, which promises nothing |
 | `warns` | what it may fetch, read or hold that belongs to others, a list of kinds ([the format](format.md)). Say so before the download; a kind you do not know still asks for care. Bivouac gives these files no `install` |
 | `repository` | `host` (`github.com` when absent), `id` (the host's own number), `name`, `url`. The pair (`host`, `id`) recognises a project across two sources |
 | `pictures` | `icon` and `shots[]`, with their `file` and, for a capture, a `small` one, `width` and `height`. A capture may also say who made it (`by`: `author`, or the id of whoever did), the `page` to credit, the `version` it shows, the day it was `taken` and whether a stable version came since (`behind`), each `null` when not known; `elsewhere` is a page where the author shows others. A reader ignores a `by` it does not know |
@@ -112,7 +113,7 @@ An app that reads sources:
 - **always says where a homebrew comes from** when it is not the default source, in the list, on its page and before the install.
 - **knows a source by its address, not by its `id`.** Another address that says `dev.boreale.bivouac` is another source. It never updates what a first one installed: an update comes from the source of the install, or the person chooses.
 - **checks the SHA-256 and the size of every file before writing anything**, and has no button to go on without. A different file may be a newer version published since the last reading: say so, and read the source again.
-- **shows the risks before the download**, whatever the source. When `risks` is absent, it says that nobody looked, not that there are none.
+- **shows the risks before the download**, whatever the source, calmly: a documented risk is information its author gave, not a fault. To ask for a confirmation, or to mark a homebrew in a list, use `deep` and not `risk`: `deep` is worked out the same way for all, when a risk exists only where somebody wrote it down. When `risks` is absent, it says that nobody looked, not that there are none.
 - **shows what will be written outside `switch/`** and asks; keeps a file of `config/` that the person already has; removes only what it wrote.
 - treats every text as plain text and every address as `https` or nothing.
 

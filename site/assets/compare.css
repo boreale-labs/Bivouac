@@ -3,7 +3,7 @@
 /* ---- Each stands on a mountain as high as its level, at night in both themes. */
 [data-page="compare"] #compared { padding-top: 8px; }
 [data-page="compare"] :is(.section, .actions, .button, .pick, .like, .heights, .more-of)[hidden] { display: none; }
-.heights { position: relative; isolation: isolate; overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 62%); color: #eef3fb; color-scheme: dark; --risk: #ffbd66; --brick: #ff9a8a; --accent: #3fe0bd; --muted: #a9b8d0; --bg: #0e1d38; }
+.heights { position: relative; isolation: isolate; overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 62%); color: #eef3fb; color-scheme: dark; --risk: #ffbd66; --accent: #3fe0bd; --muted: #a9b8d0; --bg: #0e1d38; }
 .heights .clearing { bottom: auto; top: 0; height: 300px; }
 .heights ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0 clamp(6px, 2vw, 28px); list-style: none; }
 .heights .of-1 { grid-template-columns: minmax(0, 420px); justify-content: center; } .heights .of-2 { grid-template-columns: repeat(2, minmax(0, 420px)); justify-content: center; }
@@ -26,14 +26,14 @@
   .at-1 .height { height: 62px; } .at-2 .height { height: 96px; } .at-3 .height { height: 130px; }
   .heights .of-3 .out { top: 4px; right: 4px; }
   .who-is { padding-inline: 4px; font-size: 0.9375rem; } .of-3 .who-is a { font-size: 1rem; }
-  .who-is .danger { flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
+  .who-is .deep { flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
 }
 .compare-said { max-width: 62ch; color: var(--text); font-weight: 500; }
 .section > .compare-said:empty, .between:empty { display: none; }
 .between { display: grid; gap: 12px; padding: 0; list-style: none; }
 .between li { display: flex; gap: 14px; padding: 18px 22px; border-radius: var(--round-card); background: var(--surface); }
-.between .risky { border: 2px solid var(--risk); background: color-mix(in srgb, var(--risk) 10%, var(--bg)); }
-.between .warning { width: 26px; height: 24px; margin-top: 2px; color: var(--risk); }
+.between .risky { border: 1px solid var(--edge); }
+.between .note-sign { width: 20px; height: 20px; margin-top: 4px; color: var(--muted); }
 #compared > * + .actions { margin-top: 24px; }
 
 /* ---- What sets them apart. */
@@ -63,7 +63,7 @@
 .versus td small { color: var(--muted); font-size: 0.9375rem; }
 .versus em { padding: 2px 9px; border: 1px solid var(--edge); border-radius: 999px; font-style: normal; font-size: 0.875rem; font-weight: 400; white-space: nowrap; }
 .versus .answer-sign { font-weight: 500; } .versus .left { min-height: 0; line-height: inherit; vertical-align: top; }
-.versus td :is(.tile, .danger) { max-width: 100%; }
+.versus td :is(.tile, .deep) { max-width: 100%; }
 .versus td a:not(.button) { color: var(--text); font-weight: 600; }
 .whose { display: none; }
 .versus .button { min-height: 44px; }

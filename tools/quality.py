@@ -1,5 +1,5 @@
 """The quality scale (docs/quality.md): the rules a homebrew follows, the level
-they give, and the documented risks, which no level hides.
+and the grade they give, what a homebrew does that asks for care, and the documented risks.
 
 Everything here is worked out from what the index already says of a homebrew:
 no opinion, no weight, no average. A rule has one of four answers. MET and
@@ -28,6 +28,9 @@ CHANGES = {"system": "storage", "titles": "storage", "shortcut": "storage", "acc
            "home": "running", "modules": "running", "services": "running", "memory": "running", "clocks": "running"}
 REACHES = ("storage", "data", "running", "files")
 RISKS = ("brick", "crash", "security")          # the gravest first
+# What a homebrew does that can stop a device from starting or damage it, the deepest first (deep()).
+DEPTHS = ("start", "firmware", "hardware", "system")
+BEST = 5                    # the highest grade
 # The one risk read in the file itself: it goes by itself with the first version built again.
 OLD_TOOLS = {"kind": "crash", "what": "Built before system 21.0.0 changed a rule homebrew relied on, it can crash since then; many like it still work",
              "protect": "If it crashes, remove it and look for a newer version", "system": {"min": "21.0.0"},
@@ -154,6 +157,34 @@ def reach(app: dict) -> str | None:
     if changes is None:
         return None
     return min((CHANGES[one["what"]] for one in changes), key=REACHES.index, default="files")
+
+
+def grade(app: dict) -> int | None:
+    """Out of BEST, from the level: 5 on the Summit, 4 on the Ridge, 3 on the Trail; below, 2 when a single rule of the Trail is
+    missing and 1 when several are. 0: not rated yet, as an answer nobody has could change it. None: no scale at all."""
+    found = app.get("quality") or {}
+    if found.get("level") not in LEVELS:
+        return None
+    at = LEVELS.index(found["level"])
+    if at:
+        return at + 2
+    asked = [one["status"] for one in found["rules"] if one["level"] == LEVELS[1]]
+    missing = asked.count(MISSING)
+    return 1 if missing > 1 else 2 if missing and UNKNOWN not in asked else 0
+
+
+def deep(app: dict) -> list[str]:
+    """Why it asks for care, from what it does: the same signs for every homebrew, whatever its author says of them. What
+    nobody has read in its code is not guessed: an empty list promises nothing."""
+    changes = {one["what"] for one in (app.get("touches") or {}).get("changes") or []}
+    signs = {
+        "start": bool(app.get("unlocks")),
+        "firmware": "firmware" in (app.get("warns") or []),
+        # A player that raises the clocks to play stays within the console's own: only a tool made for it counts.
+        "hardware": "fan-control" in (app.get("purposes") or []) or ("clocks" in changes and app["category"] == "system"),
+        "system": "system" in changes,
+    }
+    return [one for one in DEPTHS if signs[one]]
 
 
 def risks(sheet: dict, files: list[dict], today: str) -> list[dict]:

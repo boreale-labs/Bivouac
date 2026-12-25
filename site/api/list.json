@@ -60,6 +60,19 @@
      "level": {
       "type": "string"
      },
+     "grade": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5,
+      "description": "Out of five, from the level; 0 when not rated yet"
+     },
+     "deep": {
+      "type": "array",
+      "description": "Why it asks for care, worked out from what it does and the same for all: start, firmware, hardware or system. An open list: skip a value you do not know. Empty: no sign found, which promises nothing",
+      "items": {
+       "type": "string"
+      }
+     },
      "risk": {
       "type": "string",
       "description": "The gravest documented risk: brick, security, crash"

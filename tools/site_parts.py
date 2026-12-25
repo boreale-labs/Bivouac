@@ -145,8 +145,6 @@ def said(app: dict, known: dict, language: str, field: str = "summary") -> str:
 
 def state(status: str, catalog: dict, before: str = "") -> str:
     kind = STATES.get(status, "unknown")
-    if kind == "risk":          # A documented one: the mark every risk has.
-        return f'<span class="danger crash">{art.WARNING}{before}{catalog["state_risk"]}</span>'
     return f'<span class="state {kind}"><i aria-hidden="true"></i>{before}{catalog[f"state_{kind}"]}</span>'
 
 
@@ -182,18 +180,21 @@ def rank(app: dict) -> int | None:
 
 
 def level_mark(app: dict, catalog: dict, drawn: bool = True) -> str:
-    """A level: a mountain filled up to it, and its name."""
-    at = rank(app)
+    """Its grade: crests filled up to it, and one word."""
+    at = quality.grade(app)
     if at is None:
         return ""
-    mark = "" if drawn else f' data-draw="peak-{at}"'
-    return f'<span class="level"{mark}>{art.peak(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}: </span>{catalog[f"qual_{quality.LEVELS[at]}"]}</span>'
+    mark = "" if drawn else f' data-draw="crests-{at}"'
+    return f'<span class="level{"" if at else " unrated"}"{mark}>{art.crests(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}: </span><span>{catalog[f"grade_{at}"]}{f'<span class="sr">, {out_of(at, catalog)}</span>' if at else ""}</span></span>'
 
 
-def marks(app: dict, catalog: dict, without_read: bool = False) -> str:
-    """On a card: one mark for each kind of risk. The one read in a file is already the file's answer there."""
-    kinds = [risk["kind"] for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS and not (without_read and risk.get("read"))]
-    return "".join(f'<span class="danger {kind}">{art.WARNING}{catalog[f"risk_{kind}"]}</span>' for kind in dict.fromkeys(kinds))
+def out_of(grade: int, catalog: dict) -> str:
+    return catalog["grade_of"].replace("{n}", str(grade))
+
+
+def marks(app: dict, catalog: dict) -> str:
+    """On a card: one quiet sign when what it does goes deep. What its author documents is on its sheet, and marks nobody."""
+    return f'<span class="deep">{art.DEEP}{catalog["deep_mark"]}</span>' if quality.deep(app) else ""
 
 
 def left(app: dict) -> bool:
@@ -202,11 +203,9 @@ def left(app: dict) -> bool:
 
 
 def order(app: dict) -> int:
-    """For the sort by risk, the least first: a documented one outweighs whatever the homebrew changes."""
-    kinds = [risk["kind"] for risk in app.get("risks") or []]
-    graves = {"brick": 30, "crash": 20, "security": 10}
+    """For the sort by what it changes on the device, the least first; 10 or more when it goes deep. A documented risk counts for nothing."""
     far = (app.get("touches") or {}).get("reach")
-    return max((graves.get(kind, 0) for kind in kinds), default=0) + {"files": 0, "running": 1, "data": 3, "storage": 4}.get(far, 2)
+    return (10 if quality.deep(app) else 0) + {"files": 0, "running": 1, "data": 3, "storage": 4}.get(far, 2)
 
 
 def site_root(home: str, language: str) -> str:
@@ -240,7 +239,7 @@ def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, l
     under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     return (f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
             f'<p>{said(app, known, language)}</p></div>'
-            f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{f'<span class="left"><i aria-hidden="true"></i>{catalog["rel_left"]}</span>' if left(app) else ""}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
+            f'<div class="app-state">{states(app, catalog, console)}{f'<span class="left"><i aria-hidden="true"></i>{catalog["rel_left"]}</span>' if left(app) else ""}{level_mark(app, catalog)}{marks(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
             f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small>')
 
 
