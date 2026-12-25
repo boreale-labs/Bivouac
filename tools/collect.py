@@ -52,7 +52,7 @@ from github import API, ask, room
 
 SCHEMA = 1
 READER = 1                          # raised when more is read of a file: each is then opened again
-BATCH = 15                          # repositories in one request
+BATCH = 5                           # repositories in one request: with more, GitHub leaves files out ("Resource limits for this query exceeded")
 RELEASES = 20                       # the last ones looked at, to find a file for each console
 LARGEST = 400 * 1024 * 1024         # a release file larger than this is not downloaded
 VERSIONS = 5                        # the last ones named, for each console
