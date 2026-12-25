@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "itls-enso",
+  "name": "iTLS-Enso",
+  "summary": "Lets the console's browser and apps open today's secure sites, with TLS 1.2",
+  "category": "network",
+  "purposes": [
+    "system-settings",
+    "web-browser"
+  ],
+  "repository": {
+    "id": 142764010,
+    "name": "SKGleba/iTLS-Enso"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "iTLS-Enso.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Ensō",
+  "features": [
+    "Adds TLS 1.2 to the system",
+    "Installs newer root certificates, alone if you prefer"
+  ],
+  "reviewed": "2026-12-25"
+}

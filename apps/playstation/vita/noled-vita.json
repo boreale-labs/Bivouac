@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "noled-vita",
+  "name": "noled",
+  "summary": "Turns off the light of the PS button",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 89161259,
+    "name": "rereprep/noled"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "noled.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

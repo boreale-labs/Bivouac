@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nosleep-vita",
+  "name": "nosleep",
+  "summary": "Stops the console from going to sleep by itself",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 96223748,
+    "name": "NamelessGhoul0/nosleep"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nosleep.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

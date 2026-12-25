@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kubridge-bythos14",
+  "name": "kubridge, version 0.3 and later",
+  "summary": "A base that the ports of Android games need",
+  "category": "system",
+  "purposes": [
+    "kernel-patches",
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 488418562,
+    "name": "bythos14/kubridge"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kubridge.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

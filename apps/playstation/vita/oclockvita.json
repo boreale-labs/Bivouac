@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "oclockvita",
+  "name": "oclockvita",
+  "summary": "Raises the console's clocks, for the games you choose",
+  "category": "overlays",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 77699686,
+    "name": "frangarcj/oclockvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "oclockvita.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

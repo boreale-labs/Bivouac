@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "accountswitcher-vita",
+  "name": "Account Switcher",
+  "summary": "Switches between several PSN accounts on one console",
+  "category": "system",
+  "purposes": [
+    "profile-pictures"
+  ],
+  "repository": {
+    "id": 66170832,
+    "name": "elpendor/accountswitcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AccountSwitcher.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

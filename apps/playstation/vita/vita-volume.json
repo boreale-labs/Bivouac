@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-volume",
+  "name": "Vita Volume",
+  "summary": "Sets the volume without the console's buttons",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 200051834,
+    "name": "inthecatsdreams/vita-volume"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaVolume.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

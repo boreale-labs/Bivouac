@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mk9hook-vita",
+  "name": "MK9 Hook Vita",
+  "summary": "Mods for Mortal Kombat on the Vita: arenas, characters, camera",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 376483449,
+    "name": "ermaccer/MK9HookVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mk9hook_vita.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "For the European version of the game only.",
+  "reviewed": "2026-12-25"
+}

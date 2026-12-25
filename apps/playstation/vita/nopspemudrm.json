@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nopspemudrm",
+  "name": "NoPspEmuDrm",
+  "summary": "Runs your own PSP and PS1 games without a license check, outside Adrenaline",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 654985463,
+    "name": "LiEnby/NoPspEmuDrm"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NoPspEmuDrm_kern.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "warns": [
+    "keys",
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

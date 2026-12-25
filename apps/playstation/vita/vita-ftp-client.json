@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-ftp-client",
+  "name": "FTP Client for Vita",
+  "summary": "Moves files to and from an FTP server",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 400336239,
+    "name": "cy33hc/vita-ftp-client"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ftpclient.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "know": "Its author has replaced it with another client.",
+  "reviewed": "2026-12-25"
+}

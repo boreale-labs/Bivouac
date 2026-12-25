@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ff4-vita",
+  "name": "Final Fantasy IV",
+  "summary": "Runs the Android version of Final Fantasy IV, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 394722945,
+    "name": "Rinnegatamante/ff4_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FF4.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

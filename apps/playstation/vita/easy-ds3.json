@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "easy-ds3",
+  "name": "Easy DS3",
+  "summary": "Helps to pair a DualShock 3 controller, step by step",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 148824947,
+    "name": "DavisDev/Easy-Ds3"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Easy-Ds3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The ds3vita plugin",
+  "reviewed": "2026-12-25"
+}

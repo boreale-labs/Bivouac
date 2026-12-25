@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nopowerlimits-vita",
+  "name": "NoPowerLimits",
+  "summary": "Removes limits the system sets to save power, such as 77 % brightness",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 214178257,
+    "name": "Electry/NoPowerLimitsVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NoPowerLimits.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

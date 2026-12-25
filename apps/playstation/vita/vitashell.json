@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "vitashell",
+  "name": "VitaShell",
+  "summary": "File manager that also installs apps, with an FTP server and USB transfer",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "package-installer",
+    "ftp-server",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 66739335,
+    "name": "TheOfficialFloW/VitaShell"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaShell.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Copies, moves, renames and deletes files, and opens archives",
+    "Installs VPK files",
+    "Moves files over Wi-Fi or USB",
+    "Reads text, pictures and music"
+  ],
+  "reviewed": "2026-12-25"
+}

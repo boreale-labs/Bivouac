@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-savemgr",
+  "name": "Vita Save Manager",
+  "summary": "Backs up and restores the saves of Vita games",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 68198103,
+    "name": "d3m3vilurr/vita-savemgr"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "savemgr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

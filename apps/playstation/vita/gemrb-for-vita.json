@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gemrb-for-vita",
+  "name": "GemRB for Vita",
+  "summary": "Plays Baldur's Gate, Icewind Dale and Planescape: Torment on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 283960805,
+    "name": "Northfear/gemrb-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gemrb.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of one of these games, and rePatch or FdFix",
+  "reviewed": "2026-12-25"
+}

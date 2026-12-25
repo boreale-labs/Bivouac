@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "whatsapp-for-vita",
+  "name": "WhatsApp for Vita",
+  "summary": "Unofficial WhatsApp client, with pictures, voice messages and notifications",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1414406185,
+    "name": "figarocool/whatsapp-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "whatsapp-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its notifications work on firmware 3.60 and 3.65 only.",
+  "reviewed": "2026-12-25"
+}

@@ -36,6 +36,11 @@
       "console": "ps4",
       "file": "IV0001-GMCA00000_00-*.pkg",
       "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "GMCA.vpk",
+      "kind": "vpk"
     }
   ],
   "needs": "A Plex, Jellyfin or Emby server",

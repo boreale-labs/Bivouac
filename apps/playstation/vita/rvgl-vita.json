@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rvgl-vita",
+  "name": "RVGL",
+  "summary": "Runs the Android version of RVGL, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 514686100,
+    "name": "Rinnegatamante/rvgl-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RVGL.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

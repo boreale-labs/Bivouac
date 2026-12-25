@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "threadoptimizer",
+  "name": "ThreadOptimizer",
+  "summary": "Shares a game's work among the processor cores, to make it faster",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 273791348,
+    "name": "GrapheneCt/ThreadOptimizer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ThreadOptimizer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

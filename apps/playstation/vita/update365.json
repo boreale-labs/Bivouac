@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "update365",
+  "name": "update365",
+  "summary": "Updates a console on firmware 3.60 to 3.65 while keeping HENkaku Ensō",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 124800392,
+    "name": "TheOfficialFloW/update365"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "updater.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it outdated, and sends you to Ensō's own installer.",
+  "warns": [
+    "firmware"
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "A plugin left on during the update can stop the console",
+      "protect": "Turn every plugin off before the update",
+      "quote": "But plugins are dangerous since they can interfere with the update process which can lead to a brick in the worst case.",
+      "source": "https://github.com/TheOfficialFloW/update365/blob/2d175c3d2cb6618ba048aee5776acace68ac4493/README.md?plain=1#L35",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

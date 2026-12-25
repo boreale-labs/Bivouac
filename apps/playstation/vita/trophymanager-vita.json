@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trophymanager-vita",
+  "name": "Trophy Manager",
+  "summary": "Lists the trophies of each game, and deletes those you do not want",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 162592925,
+    "name": "ONElua/TrophyManager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TrophyManager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

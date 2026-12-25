@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hbinjector",
+  "name": "HBInjector",
+  "summary": "Puts VitaShell in place of a system app, so that it survives a format",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 125444506,
+    "name": "emiyl/HBInjector"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HBInjector.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it obsolete.",
+  "reviewed": "2026-12-25"
+}

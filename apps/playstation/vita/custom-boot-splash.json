@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "custom-boot-splash",
+  "name": "Custom Boot Splash",
+  "summary": "Shows your own picture when the console starts",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 147559344,
+    "name": "Princess-of-Sleeping/PSP2-CustomBootSplash"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "custom_boot_splash.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "Ensō",
+  "reviewed": "2026-12-25"
+}

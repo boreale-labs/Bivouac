@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ds34vita",
+  "name": "ds34vita",
+  "summary": "Connects DualShock 3, DualShock 4 and DualSense controllers, two at a time",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 291544522,
+    "name": "MERLev/ds34vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ds34vita.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ds4vita"
+      ],
+      "adds": "Adds the DualShock 3, the DualSense and a second controller",
+      "quote": "Combines functionality of xerpi's ds4vita and ds3vita.",
+      "source": "https://github.com/MERLev/ds34vita/blob/a82f79f6f2bdd43bcf3ce01a8f431d45eb5b4b30/README.md?plain=1#L2"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

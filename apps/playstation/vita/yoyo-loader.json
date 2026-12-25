@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "yoyo-loader",
+  "name": "YoYo Loader",
+  "summary": "Runs the Android versions of GameMaker games, from the user's own copies",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 478217717,
+    "name": "Rinnegatamante/yoyoloader_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "YoYoLoader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "kubridge and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

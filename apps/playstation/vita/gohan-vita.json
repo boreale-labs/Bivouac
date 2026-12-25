@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gohan-vita",
+  "name": "GoHAN",
+  "summary": "Changes the values in a Vita game's save",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "cheats"
+  ],
+  "repository": {
+    "id": 70971273,
+    "name": "OneRice07/GoHAN"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GoHAN_2.10.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

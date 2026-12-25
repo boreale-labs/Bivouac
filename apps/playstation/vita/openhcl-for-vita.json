@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openhcl-for-vita",
+  "name": "OpenHCL for Vita",
+  "summary": "Hydra Castle Labyrinth, an action game, on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 280700303,
+    "name": "JeffRuLz/OpenHCL"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OpenHCL_Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

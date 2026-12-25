@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pfba-mod-vita",
+  "name": "PFBA mod",
+  "summary": "Arcade emulator on Final Burn Alpha",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 79960723,
+    "name": "rsn8887/pfba"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pfba_mod_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vita-account-manager",
+  "name": "Vita Account Manager",
+  "summary": "Switches between several PSN accounts, and keeps each one's settings",
+  "category": "system",
+  "purposes": [
+    "profile-pictures",
+    "play-times"
+  ],
+  "repository": {
+    "id": 203167468,
+    "name": "windsurfer1122/Vita-Account-Manager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-account-manager-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Saves an account and restores it",
+    "Saves and restores the Wi-Fi settings",
+    "Keeps the list of started games"
+  ],
+  "reviewed": "2026-12-25"
+}

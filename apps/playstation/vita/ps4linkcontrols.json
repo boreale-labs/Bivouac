@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps4linkcontrols",
+  "name": "PS4 Link Controls",
+  "summary": "Chooses the buttons used by the console's own Remote Play app",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping",
+    "remote-play"
+  ],
+  "repository": {
+    "id": 105187878,
+    "name": "nowrep/vita-ps4linkcontrols"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ps4linkcontrols.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "handyvita",
+  "name": "HandyVITA",
+  "summary": "Atari Lynx emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 38057649,
+    "name": "frangarcj/HandyVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HandyVITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

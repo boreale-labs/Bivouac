@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "repatch-reloaded",
+  "name": "rePatch reLoaded",
+  "summary": "Loads mods over a game, and keeps homebrew data on another device",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 358178247,
+    "name": "SonicMastr/rePatch-reLoaded"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "repatch_ex.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "repatch-redux0"
+      ],
+      "adds": "Also works on homebrew, and moves its data to another device",
+      "quote": "Modification of rePatch that adds Homebrew app0: and ux0:/data migration to other partitions, allowing you to play games with data on different storage.",
+      "source": "https://github.com/SonicMastr/rePatch-reLoaded/blob/70e87de66050225a7fc40fe9e23506ae312310ff/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

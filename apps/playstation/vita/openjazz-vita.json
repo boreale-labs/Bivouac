@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openjazz-vita",
+  "name": "OpenJazz for Vita",
+  "summary": "Jazz Jackrabbit on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 128272637,
+    "name": "usineur/openjazz"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OpenJazz.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Jazz Jackrabbit",
+  "reviewed": "2026-12-25"
+}

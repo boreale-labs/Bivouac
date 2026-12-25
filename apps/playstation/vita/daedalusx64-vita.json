@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "daedalusx64-vita",
+  "name": "DaedalusX64 for Vita",
+  "summary": "Nintendo 64 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 254365512,
+    "name": "Rinnegatamante/DaedalusX64-vitaGL"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DaedalusX64.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "reviewed": "2026-12-25"
+}

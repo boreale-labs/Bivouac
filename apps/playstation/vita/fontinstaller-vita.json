@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fontinstaller-vita",
+  "name": "Font Installer",
+  "summary": "Changes the font of the system",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 105259589,
+    "name": "cxziaho/fontInstaller"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fontInstaller.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

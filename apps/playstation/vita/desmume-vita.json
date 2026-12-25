@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "desmume-vita",
+  "name": "DeSmuME for Vita",
+  "summary": "DS emulator, slow in most games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 64719154,
+    "name": "masterfeizz/DeSmuME-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "desmume.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

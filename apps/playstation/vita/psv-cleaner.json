@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psv-cleaner",
+  "name": "PSV Cleaner",
+  "summary": "Deletes temporary files, and shows what fills the memory card",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1060630276,
+    "name": "theheroGAC/PSV-Cleaner"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSV_Cleaner.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bookr-mod-vita",
+  "name": "Bookr Mod",
+  "summary": "Reads PDF, EPUB and other books",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 79551869,
+    "name": "pathway27/bookr-mod-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bookr-mod-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it a work in progress.",
+  "reviewed": "2026-12-25"
+}

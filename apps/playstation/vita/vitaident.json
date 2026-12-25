@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaident",
+  "name": "VITAident",
+  "summary": "Shows the console's model, firmware, motherboard and storage",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 64992142,
+    "name": "joel16/VITAident"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VITAident_GUI.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-idu",
+  "name": "IDU Mode",
+  "summary": "Turns the demo mode of shop consoles on or off",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 65939101,
+    "name": "xyzz/vita-idu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "idu-mode.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "baba-is-you-vita",
+  "name": "Baba Is You",
+  "summary": "Runs the Android version of Baba Is You, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 497706875,
+    "name": "v-atamanenko/baba-is-you-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BABAISYOU.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

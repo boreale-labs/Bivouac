@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vitadb-downloader",
+  "name": "VitaDB Downloader",
+  "summary": "Browses, installs and updates the homebrew listed on VitaDB",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 532985271,
+    "name": "Rinnegatamante/VitaDB-Downloader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDB.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Installs an app with its data files",
+    "Finds apps by name, author or category",
+    "Installs plugins and themes"
+  ],
+  "reviewed": "2026-12-25"
+}

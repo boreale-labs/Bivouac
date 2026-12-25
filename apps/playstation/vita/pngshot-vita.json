@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pngshot-vita",
+  "name": "pngshot",
+  "summary": "Takes screenshots in PNG, in any app",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 96715117,
+    "name": "xyzz/pngshot"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pngshot.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ddlc-vita",
+  "name": "Doki Doki Literature Club for Vita",
+  "summary": "Runs the PC version of Doki Doki Literature Club, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 406908871,
+    "name": "SonicMastr/Doki-Doki-Literature-Club-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Doki.Doki.Literature.Club-0*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

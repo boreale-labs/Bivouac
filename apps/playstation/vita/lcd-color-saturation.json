@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lcd-color-saturation",
+  "name": "LCD Color Saturation",
+  "summary": "Makes the colours of a PS Vita 2000's screen stronger",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 272282727,
+    "name": "Electric1447/lcd-color-saturation"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "lcdsat.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

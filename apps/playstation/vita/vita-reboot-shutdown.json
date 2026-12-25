@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-reboot-shutdown",
+  "name": "Reboot Shutdown",
+  "summary": "Restarts or turns off the console, and rebuilds its list of games",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 143896124,
+    "name": "McCallum99/PSVitaRebootShutdown"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaRebootShutdown.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

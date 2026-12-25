@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "psvgamesd",
+  "name": "Virtual Game Card",
+  "summary": "Copies your own game cards to files, and mounts them",
+  "category": "files",
+  "purposes": [
+    "game-dumper",
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 93949043,
+    "name": "motoharu-gosuto/psvgamesd"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psvgamesd.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

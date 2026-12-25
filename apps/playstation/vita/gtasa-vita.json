@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gtasa-vita",
+  "name": "Grand Theft Auto: San Andreas",
+  "summary": "Runs the Android version of Grand Theft Auto: San Andreas, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 330361381,
+    "name": "TheOfficialFloW/gtasa_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GTASA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

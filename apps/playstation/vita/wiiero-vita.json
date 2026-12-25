@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiero-vita",
+  "name": "Wiiero for Vita",
+  "summary": "Two worms fight in caves, in the style of Liero",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 164296370,
+    "name": "Grzybojad/wiiero-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "wiiero.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "For two players with controllers: on a PS TV.",
+  "reviewed": "2026-12-25"
+}

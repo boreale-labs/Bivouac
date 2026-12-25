@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitabackup",
+  "name": "VitaBackup",
+  "summary": "Backs up and restores the console's settings, saves and activation files",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 119499128,
+    "name": "joel16/VitaBackup"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaBackup.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

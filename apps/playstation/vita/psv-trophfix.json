@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psv-trophfix",
+  "name": "Trophies Fixer",
+  "summary": "Repairs the trophies when the console shows an error",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 112329473,
+    "name": "Yoti/psv_trophfix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "trophies_fixer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
