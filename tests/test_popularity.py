@@ -26,7 +26,7 @@ class Counting(unittest.TestCase):
     def test_a_project_for_computers_too_counts_in_proportion(self):
         for name in ("lamp-win64.zip", "Lamp.AppImage", "lamp-3ds.7z", "lamp_android.apk", "lamp-macos.tar.gz"):
             self.assertEqual(popularity.share(repository(("lamp-1.nro", 10), (name, 90)), ["lamp-*.nro"]), .1, name)
-        for name in ("lamp-sd.zip", "lamp-1.nro.sha256", "darwinia.ovl", "windowed.nro", "lamp-ps5.elf"):
+        for name in ("lamp-sd.zip", "lamp-1.nro.sha256", "darwinia.ovl", "windowed.nro", "lamp-ps5.elf", "linux-1gb.elf"):
             self.assertEqual(popularity.share(repository(("lamp-1.nro", 10), (name, 90)), ["lamp-*.nro"]), 1, name)
 
     def test_robots_alone_make_nothing_popular(self):
@@ -57,6 +57,11 @@ class Counting(unittest.TestCase):
 
 
 class Asking(unittest.TestCase):
+    def setUp(self):                    # Whatever the other tests left of the allowance.
+        patch = mock.patch.object(popularity, "room", return_value=True)
+        patch.start()
+        self.addCleanup(patch.stop)
+
     def test_the_days_end_today(self):
         sunday = int(datetime.datetime(2026, 12, 20, tzinfo=datetime.UTC).timestamp())
         with mock.patch.object(popularity, "ask", return_value=[{"week": sunday, "total": 6, "days": [1, 0, 0, 0, 2, 3, 0]}, {"week": sunday - 604800, "total": 1, "days": [0] * 6 + [1]}]):

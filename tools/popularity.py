@@ -18,6 +18,8 @@ CALM = 20                   # added to the older stars, so that a handful of new
 # A release file for a system Bivouac does not list, by its name. One that does not say is taken for the console's.
 ELSEWHERE = re.compile(r"\.(exe|msi|msix|dmg|appimage|deb|rpm|flatpak|snap|apk|ipa|vpk|cia|3dsx|wad|dol|wuhb|rpx|xbe|nds)$"
                        r"|(?<![a-z])(win(dows)?(32|64)?|mac(os)?(x|64)?|osx|darwin|linux|ubuntu|debian|fedora|android|ios|vita|psvita|psp|n?3ds|wiiu?|gamecube|xbox|raspberry|rpi)(?![a-z])", re.IGNORECASE)
+# What only the consoles and the televisions run, whatever its name says: a PS4 payload can be called linux.elf.
+HERE = re.compile(r"\.(nro|nsp|ovl|elf|bin|ipk|wgt|tpk)$", re.IGNORECASE)
 # Neither for one nor for the other: what comes with a file.
 BESIDE = re.compile(r"\.(sha\d+(sum)?|md5|asc|sig|minisig|blockmap|ya?ml|json|txt)$", re.IGNORECASE)
 
@@ -36,7 +38,7 @@ def share(repository: dict, patterns: list[str]) -> float:
         own = any(fnmatchcase(asset["name"], pattern) for pattern in patterns)
         if not own and BESIDE.search(asset["name"]):
             continue
-        if own or not ELSEWHERE.search(asset["name"]):
+        if own or HERE.search(asset["name"]) or not ELSEWHERE.search(asset["name"]):
             here += asset["downloadCount"]
         else:
             there += asset["downloadCount"]
