@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kittenhats",
+  "name": "KittenHATS",
+  "summary": "A start screen for children, with the settings behind a PIN code",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "parental-control",
+    "bootloader"
+  ],
+  "repository": {
+    "id": 1290892586,
+    "name": "Farmeobaasje/KittenHATS"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "KittenHATS-v*-overlay.zip"
+    }
+  ],
+  "needs": "Hekate and a working emuMMC",
+  "reviewed": "2026-12-25"
+}

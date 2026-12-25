@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "n-launcher",
+  "name": "N Launcher",
+  "summary": "Starts Switch and Switch 2 games from their files, with their mods",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1472006328,
+    "name": "davidkalil10/n-launcher"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "N-Launcher-v*-Switch2.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

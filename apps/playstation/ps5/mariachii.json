@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mariachii",
+  "name": "Mariachii",
+  "summary": "A Switch 2 emulator for the PS5, written from scratch, for unencrypted software",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch"
+  ],
+  "repository": {
+    "id": 1503983509,
+    "name": "mihawk-99/PS5_Mariachii"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99021.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

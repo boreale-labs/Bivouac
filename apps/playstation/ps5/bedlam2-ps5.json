@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bedlam2-ps5",
+  "name": "Bedlam 2",
+  "summary": "The robot shooter Bedlam 2, from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1430411387,
+    "name": "ChaDea1/Bedlam2-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA94003.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The original game's files",
+  "reviewed": "2026-12-25"
+}

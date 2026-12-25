@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nx2-brerun",
+  "name": "NX2 BreRun",
+  "summary": "Starts Switch and Switch 2 games from one library, with updates and mods",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1473471962,
+    "name": "byizmysh/nx2-brerun"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-brerun-v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

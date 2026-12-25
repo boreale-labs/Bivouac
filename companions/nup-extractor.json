@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nup-extractor",
+  "name": "NUP Extractor",
+  "summary": "Opens, checks and packs the user's own Switch game archives",
+  "repository": {
+    "id": 1446282490,
+    "name": "SPIN0ZAi/nup-extractor"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NUP_Extractor-windows-x64.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

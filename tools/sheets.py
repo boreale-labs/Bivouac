@@ -27,8 +27,8 @@ PURPOSES = ("account-activation", "achievements", "ambient-lighting", "android-g
             "emulator-atari", "emulator-chip-8", "emulator-commodore", "emulator-dreamcast", "emulator-ds", "emulator-flash", "emulator-game-boy",
             "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-n64",
             "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
-            "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi", "emulator-virtual-boy",
-            "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
+            "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-switch", "emulator-tamagotchi", "emulator-virtual-boy",
+            "emulator-vita", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
             "fighting-game", "figure-emulation", "file-manager", "file-server", "file-transfer", "for-children", "frame-rate", "ftp-server",
             "game-dumper", "game-engine", "game-hiding", "game-images", "game-language", "game-map", "game-mods", "game-mounter",
             "game-news", "game-patches", "game-picker", "game-plugins", "game-translation", "game-updates", "home-automation",
@@ -46,12 +46,15 @@ PURPOSES = ("account-activation", "achievements", "ambient-lighting", "android-g
             "video-sites", "visual-novels", "volume", "vpn", "weather", "web-browser", "windows", "windows-games", "youtube")
 # What unlocks a console or starts it another way. Such a sheet says `unlocks`: it warns, and no app installs its file.
 UNLOCKING = ("bootloader", "custom-firmware", "exploit-launcher", "homebrew-enabler")
+# What a sheet warns of before its download, in the site's own words (site/i18n/, `warns_*`): what it may fetch, read or
+# hold that belongs to others. No app installs the file of such a homebrew.
+WARNS = ("copies", "emulates", "fetches", "firmware", "keys", "borrowed", "others", "discs", "sources", "channels")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors")
-FIELDS = REQUIRED | {"needs", "ours", "unlocks", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
-SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", *MORE, "reviewed")      # What the index repeats.
+FIELDS = REQUIRED | {"needs", "ours", "unlocks", "warns", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", "warns", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
@@ -74,6 +77,11 @@ def load(folder: Path = ROOT / "apps") -> list[dict]:
     """Every sheet, by id. One of a newer schema counts as absent."""
     found = [json.loads(path.read_text(encoding="utf-8")) for path in paths(folder)]
     return [sheet for sheet in found if sheet.get("schema") == SCHEMA]
+
+
+def warned(value: object) -> bool:
+    """Whether it is a good `warns`: at least one of the kinds, none twice."""
+    return isinstance(value, list) and bool(value) and all(isinstance(one, str) and one in WARNS for one in value) and len(set(value)) == len(value)
 
 
 def told(sheet: dict) -> list[str]:
@@ -209,6 +217,8 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append("`ours` is true or absent")
     if sheet.get("unlocks", True) is not True:
         wrong.append("`unlocks` is true or absent")
+    if "warns" in sheet and not warned(sheet["warns"]):
+        wrong.append(f"`warns` is a list of {', '.join(WARNS)}, each once")
     purposes = sheet.get("purposes")
     if "unlocks" not in sheet and isinstance(purposes, list) and any(purpose in UNLOCKING for purpose in purposes):
         wrong.append("`unlocks` is missing: what its `purposes` say needs the warning on its sheet")

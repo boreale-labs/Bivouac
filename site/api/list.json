@@ -68,6 +68,14 @@
       "const": true,
       "description": "Unlocks the console, or starts it another way: warn before anything else"
      },
+     "warns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string"
+      },
+      "description": "What it may fetch, read or hold that belongs to others: warn before the download. copies, emulates, fetches, firmware, keys, borrowed, others, discs, sources, channels. A kind you do not know still asks for care"
+     },
      "upkeep": {
       "type": "string"
      },

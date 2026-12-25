@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "eglantineps5",
+  "name": "EglantinePS5",
+  "summary": "A Switch and Switch 2 emulator for the PS5, still an early version",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch"
+  ],
+  "repository": {
+    "id": 1440235022,
+    "name": "heydemoura/EglantinePS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "EglantinePS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kaivesper",
+  "name": "KaiVesper",
+  "summary": "Starts unencrypted Switch and Switch 2 games, each with its own saves",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1473703729,
+    "name": "Sank-kab/KaiVesper"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaivesper.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2026-12-25"
+}

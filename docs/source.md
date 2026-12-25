@@ -81,6 +81,7 @@ Every path is relative to the card's root, without `..`, a drive or a backslash.
 | `owner` | who publishes it: `login` |
 | `closed` | `true` when its source code is not public |
 | `unlocks` | `true` when it unlocks the console, starts it another way or works before its system does. Say so before the download: a mistake can stop the console from starting, and its maker can ban it. Bivouac gives these files no `install` |
+| `warns` | what it may fetch, read or hold that belongs to others, a list of kinds ([the format](format.md)). Say so before the download; a kind you do not know still asks for care. Bivouac gives these files no `install` |
 | `repository` | `host` (`github.com` when absent), `id` (the host's own number), `name`, `url`. The pair (`host`, `id`) recognises a project across two sources |
 | `pictures` | `icon` and `shots[]`, with their `file` and, for a capture, a `small` one, `width` and `height`. A capture may also say who made it (`by`: `author`, or the id of whoever did), the `page` to credit, the `version` it shows, the day it was `taken` and whether a stable version came since (`behind`), each `null` when not known; `elsewhere` is a page where the author shows others. A reader ignores a `by` it does not know |
 | `category`, `needs`, `know`, `features`, `controls`, `quality`, `upkeep`… | as in Bivouac's index: [the formats](format.md) |

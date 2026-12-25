@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "eapdumper",
+  "name": "EAPDumper",
+  "summary": "Backs up the key that opens the PS4's hard drive on a computer",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1238096058,
+    "name": "seregonwar/EAPDumper"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "EAPDumper.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "needs": "A recent version of GoldHEN",
+  "reviewed": "2026-12-25"
+}

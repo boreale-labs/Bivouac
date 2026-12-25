@@ -6,6 +6,7 @@ An index made before the scale has none of its fields: nothing is shown then.
 from itertools import groupby
 
 import quality
+import sheets
 import site_art as art
 from boreale_site import attribute, landscape
 from site_parts import GITHUB, day, limits, link, rank, said, text, when
@@ -21,10 +22,16 @@ def stop(language: str) -> str:
     return "。" if language[:2] in ("ja", "zh") else "."
 
 
+def warnings(kinds: list, catalog: dict) -> list[str]:
+    """What it may fetch, read or hold that belongs to others. A kind of a newer index is not shown."""
+    return [f'''<li class="warns">{art.WARNING}<div><h2>{catalog[f"warns_{kind}_title"]}</h2>
+      <p class="risk-what">{catalog[f"warns_{kind}_text"]}</p></div></li>''' for kind in kinds if kind in sheets.WARNS]
+
+
 def risks(app: dict, language: str, catalog: dict, known: dict) -> str:
     """Before anything can be downloaded: what can happen, to whom, what to do, and who says so."""
     found = [risk for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS]
-    if not found and not app.get("unlocks"):
+    if not found and not app.get("unlocks") and not app.get("warns"):
         return ""
     lines, end = [], stop(language)
     for risk in found:
@@ -39,6 +46,7 @@ def risks(app: dict, language: str, catalog: dict, known: dict) -> str:
         lines.append(f'''<li class="unlocks">{art.WARNING}<div><h2>{catalog["unlocks_title"]}</h2>
       <p class="risk-what">{catalog["unlocks_text"]}</p>
       <p><strong>{catalog["risk_protect"]}</strong> {catalog["unlocks_protect"]}</p></div></li>''')
+    lines += warnings(app.get("warns") or [], catalog)
     return f'<ul class="risks" aria-label="{attribute(catalog["qual_risks_title"])}">{"".join(lines)}</ul>'
 
 

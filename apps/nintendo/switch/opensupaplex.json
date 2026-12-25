@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "opensupaplex",
+  "name": "OpenSupaplex",
+  "summary": "The 1991 puzzle game Supaplex, rebuilt identically",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 245294022,
+    "name": "sergiou87/open-supaplex"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenSupaplex-switch.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "m33",
+  "name": "M33",
+  "summary": "Plays PSP games on the PS4, with the PSP's own menu",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1423970846,
+    "name": "iHaiDeeZ/M33"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "M33-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "features": [
+    "Saves the game anywhere, with a picture",
+    "Goes back in time in a game"
+  ],
+  "reviewed": "2026-12-25"
+}

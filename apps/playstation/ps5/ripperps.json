@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ripperps",
+  "name": "RipperPS",
+  "summary": "Copies game, film and music discs with the PS5's drive or a USB one",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1433737970,
+    "name": "s0liton/RipperPS"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA76700.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

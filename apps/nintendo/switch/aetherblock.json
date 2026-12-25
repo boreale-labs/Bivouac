@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "aetherblock",
+  "name": "AetherBlock",
+  "summary": "Blocks Nintendo's servers, and updates Atmosphère and the console",
+  "category": "system",
+  "purposes": [
+    "update-blocker",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1188064121,
+    "name": "hexbyt3/AetherBlock"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AetherBlock.zip"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

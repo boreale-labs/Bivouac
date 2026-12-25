@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "modkitnx",
+  "name": "ModKitNX",
+  "summary": "Runs games made for a newer system, and loads game mods",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1451701902,
+    "name": "qret/ModKitNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ModKitNX.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

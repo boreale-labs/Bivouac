@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx-on-orbis",
+  "name": "NX on Orbis",
+  "summary": "Tries the Eden Switch emulator on a PS4 Pro",
+  "repository": {
+    "id": 1409026484,
+    "name": "alechurri/nx-on-orbis"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "ps4"
+  ],
+  "works": [
+    "Starts real games"
+  ],
+  "missing": [
+    "Speed: 13 to 16 images per second",
+    "Correct colours: red and blue are swapped"
+  ],
+  "quote": "It is not a way to play Switch games on a PS4.",
+  "source": "https://github.com/alechurri/nx-on-orbis#readme",
+  "warns": [
+    "emulates"
+  ]
+}

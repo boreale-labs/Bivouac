@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "henkaku-ps4",
+  "name": "HENkaku",
+  "summary": "Plays PS Vita games on the PS4, from a home screen like the Vita's",
+  "category": "emulators",
+  "purposes": [
+    "emulator-vita"
+  ],
+  "repository": {
+    "id": 1429266021,
+    "name": "iHaiDeeZ/HENkaku-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "HENkaku-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies",
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,4 +1,5 @@
 """The two pages beside the catalogue, the companions and the lab (aside.py), and what a sheet says of the companions of its homebrew."""
+import sheets
 import site_art as art
 from boreale_site import attribute
 from site_parts import CONSOLES, said, text, link, when
@@ -40,10 +41,11 @@ def card(one: dict, part: str, names: dict, language: str, catalog: dict, known:
     if one.get("docs"):
         actions.append(f'<a href="{link(one["docs"])}">{catalog["mates_docs"]}<span class="sr">: {text(one["name"])}</span></a>')
     does = listed(lines("features")) if one.get("features") else ""
+    warns = "".join(f'<p class="aside-know">{art.WARNING}<span><strong>{catalog[f"warns_{kind}_title"]}</strong><br>{catalog[f"warns_{kind}_text"]}</span></p>' for kind in one.get("warns", []) if kind in sheets.WARNS)
     know = f'<p class="aside-know">{said(one, known, language, "know")}</p>' if one.get("know") else ""
     left = f'<p class="aside-know">{art.WARNING}{catalog["rel_archived"]}</p>' if repository["archived"] else ""
     owner = catalog["by"].replace("{author}", text(repository["name"].split("/")[0]))
-    return (f'<li class="aside" id="{attribute(one["id"])}"><h3>{text(one["name"])}</h3><p class="aside-by">{owner}</p><p>{said(one, known, language)}</p>{left}{know}{does}'
+    return (f'<li class="aside" id="{attribute(one["id"])}"><h3>{text(one["name"])}</h3><p class="aside-by">{owner}</p><p>{said(one, known, language)}</p>{left}{warns}{know}{does}'
             f'<dl>{"".join(f"<div><dt>{name}</dt><dd>{what}</dd></div>" for name, what in facts)}</dl><p class="aside-to">{"".join(actions)}</p></li>')
 
 
