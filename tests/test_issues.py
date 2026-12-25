@@ -145,7 +145,7 @@ class Issues(unittest.TestCase):
 
     def test_a_proposal_for_a_television(self):
         self.releases = [release("org.lamp_1.2_all.ipk", "lamp-1.2.tpk", "lamp-1.2.wgt")]
-        for asked, file, kind in (("LG TV (webOS)", "org.lamp_*_all.ipk", "ipk"), ("Samsung TV (Tizen)", "lamp-*.wgt", "wgt")):
+        for asked, file, kind in (("webOS", "org.lamp_*_all.ipk", "ipk"), ("Tizen", "lamp-*.wgt", "wgt")):
             sheet = self.sheet(self.proposed(CONSOLE=asked))
             self.assertEqual([(one["file"], one["kind"]) for one in sheet["files"]], [(file, kind)])
             self.assertEqual(sheets.problems("lamp", sheet), [])
