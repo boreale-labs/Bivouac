@@ -124,4 +124,4 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `duplicate` | copies another one that has a sheet, without a change of its own |
 | `unfinished` | is a test or a sketch |
 
-`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
+`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. Started by hand with `names`, it looks at those repositories only, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
