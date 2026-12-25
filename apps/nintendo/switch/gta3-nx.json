@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gta3-nx",
+  "name": "Grand Theft Auto III",
+  "summary": "Runs the Android version of Grand Theft Auto III, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1342767335,
+    "name": "mariob0y/gta3-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gta3.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

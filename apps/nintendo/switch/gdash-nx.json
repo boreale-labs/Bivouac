@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gdash-nx",
+  "name": "Geometry Dash",
+  "summary": "Runs the Android version of Geometry Dash, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1290419816,
+    "name": "NaGaa95/gdash_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gdash_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

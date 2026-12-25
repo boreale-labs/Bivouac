@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "angrybirdsjourney-nx",
+  "name": "Angry Birds Journey",
+  "summary": "Runs the Android version of Angry Birds Journey, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1323919357,
+    "name": "NaGaa95/angrybirdsjourney_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "angrybirdsjourney_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

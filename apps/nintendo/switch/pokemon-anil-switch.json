@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pokemon-anil-switch",
+  "name": "Pokémon Añil",
+  "summary": "Plays Pokémon Añil with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1354047224,
+    "name": "randygil/pokemon-anil-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "anil-switch-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

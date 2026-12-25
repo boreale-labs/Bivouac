@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gizmoduck-nx-modern",
+  "name": "Gizmoduck NX Modern",
+  "summary": "Runs the Android version of Gizmoduck, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1372383752,
+    "name": "Thorhax/Gizmoduck-NX-Modern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Gizmoduck-NX-Modern-v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

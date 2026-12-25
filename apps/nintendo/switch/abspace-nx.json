@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "abspace-nx",
+  "name": "Angry Birds Space HD",
+  "summary": "Runs the Android version of Angry Birds Space HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1397891289,
+    "name": "aks796/abspace_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "abspace_nx.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

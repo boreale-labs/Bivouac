@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nton",
+  "name": "NTON",
+  "summary": "Makes a HOME menu shortcut that opens a homebrew",
+  "repository": {
+    "id": 564689838,
+    "name": "rlaphoenix/NTON"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NTON-v*-portable.exe"
+    }
+  ],
+  "serves": [
+    "switch"
+  ],
+  "warns": [
+    "keys"
+  ]
+}

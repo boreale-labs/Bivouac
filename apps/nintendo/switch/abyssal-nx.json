@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "abyssal-nx",
+  "name": "Abyssal",
+  "summary": "Runs the Android version of Deep 3D: Submarine Odyssey, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1374286140,
+    "name": "artslay/abyssal_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "abyssal_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

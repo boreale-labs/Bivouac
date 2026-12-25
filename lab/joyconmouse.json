@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "joyconmouse",
+  "name": "JoyConMouse",
+  "summary": "Moves a mouse pointer with the Joy-Con stick",
+  "repository": {
+    "id": 210048705,
+    "name": "KranKRival/JoyConMouse"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "switch"
+  ],
+  "missing": [
+    "An app that uses the pointer"
+  ],
+  "quote": "this is a proof of concept of a mouse created with sdl2",
+  "source": "https://github.com/KranKRival/JoyConMouse/blob/356f1c8480d0eddaf02d7ddb943b59f0e40ff1e4/README.md?plain=1"
+}

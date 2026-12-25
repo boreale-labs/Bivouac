@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "a8retry-nx",
+  "name": "Asphalt 8: Retry",
+  "summary": "Runs the Android version of Asphalt 8: Airborne Retry, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1397892437,
+    "name": "aks796/a8retry_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "a8retry_nx.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

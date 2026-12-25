@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lswtfa-nx",
+  "name": "LEGO Star Wars: The Force Awakens",
+  "summary": "Runs the Android version of LEGO Star Wars: The Force Awakens, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1279921872,
+    "name": "NaGaa95/lswtfa_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "lswtfa_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

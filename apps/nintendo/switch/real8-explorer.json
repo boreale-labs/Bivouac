@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "real8-explorer",
+  "name": "Real8 Explorer",
+  "summary": "Browses and plays PICO-8 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pico-8"
+  ],
+  "repository": {
+    "id": 1120049361,
+    "name": "natureglass/real8-explorer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "REAL8-Switch.zip"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

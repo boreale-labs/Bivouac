@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-homebrew-ui",
+  "name": "Homebrew UI Lab",
+  "summary": "Shows ready-made screens and themes for people who write PS5 homebrew",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1471249254,
+    "name": "BlackBearRevived/ps5-homebrew-ui"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99050.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

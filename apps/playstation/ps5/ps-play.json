@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps-play",
+  "name": "PS Play",
+  "summary": "Plays films from USB, the home network, TV lists and Stremio add-ons",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "live-tv",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1332307779,
+    "name": "MounirHero/PS-Play"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PSPlay-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

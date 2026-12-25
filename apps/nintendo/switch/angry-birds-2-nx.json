@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "angry-birds-2-nx",
+  "name": "Angry Birds 2",
+  "summary": "Runs the Android version of Angry Birds 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1318994573,
+    "name": "NaGaa95/angrybirds2_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "angrybird2_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

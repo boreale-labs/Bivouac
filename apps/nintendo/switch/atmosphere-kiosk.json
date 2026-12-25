@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "atmosphere-kiosk",
+  "name": "Atmosphère Kiosk",
+  "summary": "Atmosphère for the demo consoles once shown in shops",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 697228603,
+    "name": "DefenderOfHyrule/Atmosphere-Kiosk"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "atmosphere-*-master-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

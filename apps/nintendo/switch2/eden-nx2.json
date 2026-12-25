@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "eden-nx2",
+  "name": "Eden-NX2",
+  "summary": "A Switch emulator for the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch"
+  ],
+  "repository": {
+    "id": 1464941702,
+    "name": "davidkalil10/eden-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "eden-switch2.nro"
+    }
+  ],
+  "warns": [
+    "emulates",
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

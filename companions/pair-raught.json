@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "pair-raught",
+  "name": "Pair-Raught",
+  "summary": "Connects a Steam Controller to the Switch 2 through a small board",
+  "repository": {
+    "id": 1378739612,
+    "name": "Inriconus/pair-raught"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "switch2_ll.uf2"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ]
+}

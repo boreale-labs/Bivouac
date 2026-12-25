@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vice-suite",
+  "name": "Vice Suite",
+  "summary": "Adds a menu of cheats and tools to Grand Theft Auto VI, in story mode",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1476848254,
+    "name": "voidgrain/vice-suite"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "vice_suite.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

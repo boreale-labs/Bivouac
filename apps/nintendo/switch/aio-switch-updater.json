@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "aio-switch-updater",
+  "name": "AIO-Switch-Updater",
+  "summary": "Updates the custom firmware, the cheats and more, from the console",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "cheats"
+  ],
+  "repository": {
+    "id": 296964325,
+    "name": "HamletDuFromage/aio-switch-updater"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "aio-switch-updater.zip"
+    }
+  ],
+  "warns": [
+    "fetches",
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps-neighborhood",
+  "name": "PS Neighborhood",
+  "summary": "Reads a running game's memory, and manages a PS4 or a PS5 from Windows",
+  "repository": {
+    "id": 1393112100,
+    "name": "GronedWaffel/ps-neighborhood"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS-Neighborhood-*-win-x64.zip"
+    }
+  ],
+  "serves": [
+    "ps5",
+    "ps4"
+  ]
+}

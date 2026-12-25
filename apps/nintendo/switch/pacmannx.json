@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pacmannx",
+  "name": "PacManNX",
+  "summary": "A fan remake of Pac-Man",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 211901115,
+    "name": "KranKRival/PacManNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PacManNX.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

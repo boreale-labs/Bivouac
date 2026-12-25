@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vestavia-hills-classic",
+  "name": "Vestavia Hills Classic",
+  "summary": "The small independent game Vestavia Hills Classic",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 477252042,
+    "name": "MD-Wade/Vestavia-Hills-Classic-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "*Vestavia.Hills.Classic*.nsp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
