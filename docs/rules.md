@@ -24,6 +24,8 @@ An index. It describes homebrew and links to the file its author published. It h
 
 A tool that installs or reads files **the user provides** is accepted if it does not say where to find copied games. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence.
 
+One exception, for sigpatches only: a tool accepted for its main use can stay when it also offers to fetch them, as Awoo Installer does. Its sheet does not present that function, and Bivouac never links to the files. A tool made for fetching them is still refused.
+
 ## Boréale's own apps
 
 Same checks, same order in every list, and "by Boréale" on their sheet. Never put forward. An app without a published release is not listed.
