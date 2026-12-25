@@ -17,12 +17,26 @@ body:
       options: [Nintendo Switch, Nintendo Switch 2, Both]
     validations:
       required: true
-  - type: textarea
-    id: what
+  - type: dropdown
+    id: category
     attributes:
-      label: What it does, in a sentence, and which release file to read
+      label: Category
+      options: [controllers, emulators, files, games, launchers, media, mods, network, overlays, saves, stores, streaming, system, themes]
     validations:
       required: true
+  - type: input
+    id: summary
+    attributes:
+      label: What it does, in one line
+      description: In English, 120 characters at most, no praise.
+      placeholder: Backs up and restores game saves
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Which release file to read
+      description: Only if its releases have several.
   - type: checkboxes
     id: rules
     attributes:

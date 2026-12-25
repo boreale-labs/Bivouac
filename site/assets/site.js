@@ -1,5 +1,5 @@
 // Bivouac's own script: the console remembered, the catalogue's filters, dates
-// said from today, and a fingerprint copied. Every page reads whole without it.
+// said from today, a fingerprint copied, and an author's repository looked up. Every page reads whole without it.
 (() => {
   "use strict";
   const { page, lang } = document.body.dataset;
@@ -51,7 +51,7 @@
   };
 
   // The home page's search: the last console, and an address without what was not chosen.
-  const finder = document.querySelector(".finder");
+  const finder = document.querySelector(".finder:not(.own)");
   if (finder) {
     choose(finder, "console", kept.get());
     finder.addEventListener("change", () => kept.set(finder.elements.console.value));
@@ -60,6 +60,43 @@
       const query = new URLSearchParams([...new FormData(finder)].filter(([, value]) => value.trim()));
       kept.set(finder.elements.console.value);
       location.href = finder.action + (query.size ? `?${query}` : "");
+    });
+  }
+
+  // For authors: the sheet a repository already has, or else the form, told which repository.
+  const own = document.querySelector(".own");
+  if (own) {
+    const apps = JSON.parse(own.dataset.apps);
+    const said = own.querySelector(".own-said");
+    const known = own.querySelector(".own-known");
+    const field = own.elements.repository;
+    const note = said.textContent;
+    const told = (form, fields) => `${form}&${new URLSearchParams(fields)}`;
+    own.hidden = false;
+    own.addEventListener("input", () => {
+      said.textContent = note;
+      field.removeAttribute("aria-invalid");
+      known.hidden = true;
+    });
+    own.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const [, repository] = field.value.trim().match(/^(?:https?:\/\/)?(?:www\.)?(?:github\.com\/)?([a-z\d-]+\/[\w.-]+?)(?:\.git)?\/?(?:[/?#]\S*)?$/i) ?? [];
+      if (!repository) {
+        said.textContent = said.dataset.wrong;
+        field.setAttribute("aria-invalid", "true");
+        field.focus();
+        return;
+      }
+      const [id, name] = apps[repository.toLowerCase()] ?? [];
+      if (!id) {
+        location.href = told(own.dataset.add, { title: `Add: ${repository.split("/")[1]}`, repository: `https://github.com/${repository}` });
+        return;
+      }
+      said.textContent = said.dataset.known.replace("{name}", () => name);
+      known.querySelector("[data-way=sheet]").href = `${own.dataset.sheet}${id}/`;
+      known.querySelector("[data-way=fix]").href = told(own.dataset.fix, { title: `Correct: ${name}`, id });
+      known.querySelector("[data-way=remove]").href = told(own.dataset.remove, { title: `Withdraw: ${name}`, id });
+      known.hidden = false;
     });
   }
 

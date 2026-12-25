@@ -43,7 +43,8 @@ The mark exists because system 21.0.0 started to write to memory homebrew used. 
 ## Correct, withdraw
 
 - **An author corrects** their sheet with a pull request or an issue.
-- **An author withdraws** it with an issue from the account that owns the repository, without giving a reason. The sheet goes, and the repository enters [`withdrawn.json`](../withdrawn.json) so that nobody adds it again.
+- **An author withdraws** it with an issue from the account that owns the repository, without giving a reason. The sheet leaves the site at once, before anyone has read the issue. A person then removes it for good, and the repository enters [`withdrawn.json`](../withdrawn.json) so that nobody adds it again.
+- **How an author is known**: the issue comes from the account that owns the repository, or from a public member of the organization that does. Failing that, from whoever creates in that repository the branch the issue's answer names, which takes the right to write to it.
 - **A rights holder** opens an issue. The sheet is taken down first and discussed after.
 - **A repository that disappears or changes name** hides its homebrew until a person has looked at it again.
 

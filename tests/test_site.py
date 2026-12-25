@@ -55,8 +55,20 @@ class Site(unittest.TestCase):
         self.assertIn('href="https://github.com/example/lamp/releases/tag/v2"', page)
 
     def test_notes_are_text(self):
-        page = self.sheet(app("lamp", file(notes="Fixed <b>it</b>\n\u2022 One\n\u2022 Two")))
-        self.assertIn("<p>Fixed &lt;b&gt;it&lt;/b&gt;</p><ul><li>One</li><li>Two</li></ul>", page)
+        def block(kind, *spans, **more):
+            return {"kind": kind, "spans": [{"text": words, **({"style": style} if style else {})} for words, style in spans], **more}
+
+        page = self.sheet(app("lamp", file(notes_blocks=[
+            block("title", ("New", None)), block("text", ("Fixed <b>it</b> ", None), ("<i>now</i>", "strong"), ("x", "script")),
+            block("point", ("One", None)), block("point", ("--a <b>", "code")), block("step", ("Two", None), number=2)])))
+        self.assertIn('<p class="notes-title">New</p><p>Fixed &lt;b&gt;it&lt;/b&gt; <strong>&lt;i&gt;now&lt;/i&gt;</strong>x</p>'
+                      '<ul><li>One</li><li><code>--a &lt;b&gt;</code></li></ul><ol><li value="2">Two</li></ol>', page)
+
+    def test_authors_find_their_sheet_and_the_forms(self):
+        page = (self.build(app()) / "yours" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('data-apps="{&quot;example/lamp&quot;:[&quot;lamp&quot;,&quot;Lamp&quot;]}"', page)
+        for template in ("propose", "correct", "withdraw"):
+            self.assertIn(f'<a class="button" href="https://github.com/boreale-labs/Bivouac/issues/new?template={template}.yml"', page)
 
     def test_text_of_the_index_is_escaped(self):
         self.assertIn("Lights the &lt;lamp&gt;", self.sheet(app()))
