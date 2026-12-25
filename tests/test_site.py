@@ -91,7 +91,7 @@ class Site(Building):
         def saver(name, *files, downloads=5000, **more):
             return app(name, *files, **{"category": "saves", "purposes": ["save-manager"], "quality": ridge, "life": {**life, "downloads": downloads}, **more})
         out = self.build(saver("calm"), saver("loved", downloads=9000), saver("risky", downloads=90000, risks=risk("security")),
-                         saver("brick", risks=risk("brick")), saver("old", file(status="may-crash")), saver("left", upkeep={"state": "unmaintained", "crashes": False}),
+                         saver("brick", risks=risk("brick")), saver("opener", unlocks=True), saver("old", file(status="may-crash")), saver("left", upkeep={"state": "unmaintained", "crashes": False}),
                          saver("new", downloads=10), saver("low", quality={"level": "valley", "rules": []}), saver("editor", purposes=["save-editor"]))
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
         shelf = re.search(r'<section class="starts".*?</section>', page, re.S)[0]
@@ -133,6 +133,8 @@ class Site(Building):
         for words in ("Security risk", "Its page has &lt;no&gt; password", "Use it at home", "There is no password", "2026-12-20"):
             self.assertIn(words, page)
         self.assertNotIn('<ul class="risks"', self.sheet(self.rated()))
+        page = self.sheet(self.rated() | {"unlocks": True})
+        self.assertLess(page.index('<li class="unlocks"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
 
     def test_a_risk_is_told_in_words_on_each_card(self):
         out = self.build(self.rated(risks=[self.RISK]), self.rated("moth", "valley"))

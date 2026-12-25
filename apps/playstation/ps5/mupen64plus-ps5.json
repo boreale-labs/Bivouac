@@ -46,9 +46,10 @@
     },
     {
       "kind": "needs",
-      "to": {
-        "name": "kstuff"
-      },
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
       "quote": "Requirements: a jailbroken PS5 with **kstuff** (or kstuff-lite), **ShadowMountPlus**, and an **ELF loader**",
       "source": "https://github.com/TheRealRetro/mupen64plus-ps5/blob/a915117cad9f93d9cda2ec78915366bb29b90883/README.md?plain=1#L16"
     },

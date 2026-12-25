@@ -24,7 +24,7 @@ def stop(language: str) -> str:
 def risks(app: dict, language: str, catalog: dict, known: dict) -> str:
     """Before anything can be downloaded: what can happen, to whom, what to do, and who says so."""
     found = [risk for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS]
-    if not found:
+    if not found and not app.get("unlocks"):
         return ""
     lines, end = [], stop(language)
     for risk in found:
@@ -35,6 +35,10 @@ def risks(app: dict, language: str, catalog: dict, known: dict) -> str:
       <p class="risk-what">{tell("what")}{end} <span>{catalog["risk_versions"].replace("{versions}", whom)}</span></p>
       <p><strong>{catalog["risk_protect"]}</strong> {tell("protect")}{end}</p>
       <details><summary>{catalog["risk_source"]}</summary>{quote}<p><a href="{link(risk["source"])}">{catalog["qual_proof"]}</a>, {when(risk["date"], language)}</p></details></div></li>''')
+    if app.get("unlocks"):         # What it is, not what its author says of it: no proof to show.
+        lines.append(f'''<li class="unlocks">{art.WARNING}<div><h2>{catalog["unlocks_title"]}</h2>
+      <p class="risk-what">{catalog["unlocks_text"]}</p>
+      <p><strong>{catalog["risk_protect"]}</strong> {catalog["unlocks_protect"]}</p></div></li>''')
     return f'<ul class="risks" aria-label="{attribute(catalog["qual_risks_title"])}">{"".join(lines)}</ul>'
 
 

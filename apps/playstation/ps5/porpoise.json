@@ -38,17 +38,18 @@
     },
     {
       "kind": "needs",
-      "to": {
-        "name": "etaHEN"
-      },
+      "to": [
+        "etahen"
+      ],
       "quote": "A PS5 able to run homebrew, with **etaHEN** and **kstuff** loaded and",
       "source": "https://github.com/elripalda/Porpoise/blob/eade082a340f266694db6b80b5008fe5b39f272f/README.md?plain=1#L370"
     },
     {
       "kind": "needs",
-      "to": {
-        "name": "kstuff"
-      },
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
       "quote": "A PS5 able to run homebrew, with **etaHEN** and **kstuff** loaded and",
       "source": "https://github.com/elripalda/Porpoise/blob/eade082a340f266694db6b80b5008fe5b39f272f/README.md?plain=1#L370"
     }

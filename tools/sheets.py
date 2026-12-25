@@ -20,19 +20,19 @@ CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consol
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
 PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
-            "bluetooth-controllers", "book-reader", "boot-logos", "bootloader-settings", "button-remapping", "calculator", "chat",
+            "bluetooth-controllers", "book-reader", "boot-logos", "bootloader", "bootloader-settings", "button-remapping", "calculator", "chat",
             "cheats", "clocks", "cloud-gaming", "cloud-storage", "console-details", "console-language", "console-lights",
-            "controller-lights", "controller-tester", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
+            "controller-lights", "controller-tester", "custom-firmware", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
             "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds", "emulator-amiga", "emulator-arcade",
             "emulator-atari", "emulator-chip-8", "emulator-dreamcast", "emulator-ds", "emulator-flash", "emulator-game-boy",
             "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-n64",
             "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
             "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi", "emulator-virtual-boy",
-            "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "fan-control",
+            "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
             "fighting-game", "file-manager", "file-server", "file-transfer", "for-children", "frame-rate", "ftp-server",
             "game-dumper", "game-engine", "game-hiding", "game-images", "game-language", "game-map", "game-mods", "game-mounter",
             "game-news", "game-patches", "game-picker", "game-plugins", "game-translation", "game-updates", "home-automation",
-            "home-replacement", "home-shortcuts", "home-themes", "homebrew-loader", "homebrew-menu",
+            "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu",
             "homebrew-store", "image-generator", "input-display", "internet-radio", "joy-con-camera", "kernel-patches",
             "language-model", "linux", "live-broadcast", "live-tv", "local-play", "media-requests", "media-server-client",
             "memory-editor", "message-blocker", "mii-editor", "module-manager", "motion-aiming", "motion-cues", "music-maker",
@@ -44,12 +44,14 @@ PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extrac
             "strategy-game", "system-libraries", "system-log", "system-monitor", "system-settings", "text-editor", "timer",
             "title-manager", "torrent-client", "update-blocker", "usb-controllers", "usb-keyboard", "usb-transfer", "video-player",
             "video-sites", "visual-novels", "volume", "vpn", "weather", "web-browser", "windows-games", "youtube")
+# What unlocks a console or starts it another way. Such a sheet says `unlocks`: it warns, and no app installs its file.
+UNLOCKING = ("bootloader", "custom-firmware", "exploit-launcher", "homebrew-enabler")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors")
-FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
-SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
+FIELDS = REQUIRED | {"needs", "ours", "unlocks", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
@@ -204,6 +206,11 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append(f"`category` must be one of {', '.join(CATEGORIES)}")
     if sheet.get("ours", True) is not True:
         wrong.append("`ours` is true or absent")
+    if sheet.get("unlocks", True) is not True:
+        wrong.append("`unlocks` is true or absent")
+    purposes = sheet.get("purposes")
+    if "unlocks" not in sheet and isinstance(purposes, list) and any(purpose in UNLOCKING for purpose in purposes):
+        wrong.append("`unlocks` is missing: what its `purposes` say needs the warning on its sheet")
     if not re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(sheet["reviewed"])):
         wrong.append("`reviewed` must be a day, YYYY-MM-DD")
     repository = sheet["repository"]

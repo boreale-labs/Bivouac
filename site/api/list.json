@@ -64,6 +64,10 @@
       "type": "string",
       "description": "The gravest documented risk: brick, security, crash"
      },
+     "unlocks": {
+      "const": true,
+      "description": "Unlocks the console, or starts it another way: warn before anything else"
+     },
      "upkeep": {
       "type": "string"
      },

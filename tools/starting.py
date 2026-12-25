@@ -25,7 +25,7 @@ USED = 1000                 # downloads: with fewer, too early to send a newcome
 def fit(app: dict, console: str) -> bool:
     """Looked after, built for today's system, on the Trail at least, and nothing that can brick a console."""
     return (not left(app) and lit(app, console) and (rank(app) or 0) >= quality.LEVELS.index("trail") and downloads(app) >= USED
-            and all(risk["kind"] != "brick" for risk in app.get("risks") or []))
+            and not app.get("unlocks") and all(risk["kind"] != "brick" for risk in app.get("risks") or []))
 
 
 def picks(apps: list, console: str) -> dict:

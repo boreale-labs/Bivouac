@@ -59,7 +59,8 @@ def sheet(app: dict) -> dict:
     out = {key: value for key, value in app.items() if key != "life"}
     out["repository"] = {key: value for key, value in app["repository"].items() if key not in MOVING}
     out["owner"] = app.get("owner") or {"login": app["repository"]["name"].split("/")[0]}
-    out["files"] = [{**file, "install": install(file)} for file in app["files"]]
+    # A wrong step with what unlocks a console can stop it from starting: its author's guide is to be read first.
+    out["files"] = [{**file, "install": None if app.get("unlocks") else install(file)} for file in app["files"]]
     return out
 
 

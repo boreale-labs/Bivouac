@@ -1,6 +1,6 @@
 # The rules
 
-What gets a sheet in Bivouac, what does not, and what a sheet claims. They are the same for every homebrew, Boréale's included.
+What gets a sheet in Bivouac, what does not, and what a sheet claims. They are the same for every homebrew, Boréale's included, and for every console.
 
 ## What Bivouac is
 
@@ -8,37 +8,37 @@ An index. It describes homebrew and links to the file its author published. It h
 
 ## To get in
 
-- The source code is public. The license is shown; a homebrew without a clear one can be listed, and its sheet says none was found.
+- The source code is public, on GitHub: the code itself, not a page that describes the program or a folder of finished files. When a project keeps it elsewhere than on its main branch (another branch, an archive beside the release), that counts. The license is shown; a homebrew without a clear one can be listed, and its sheet says none was found.
+- A tool is judged like a game: what unlocks a console, or works on the user's own games, gets in by the same rule.
 - The file is published by its author, in a GitHub release.
 - It installs without any of the files refused below.
 - A person has read the request. Nothing is accepted automatically.
 
 ## Refused
 
-- Firmware, keys, sigpatches, tickets, game files, other people's saves, and tools that fetch them.
+- Programs whose source code is not public, however well known.
+- Firmware, keys, sigpatches, tickets, game files, other people's saves, and tools made for fetching them.
 - Links to shops of copied games, and programs that come with the address of one.
 - Tools whose main use is to extract keys.
-- What unlocks a console, whichever it is: custom firmware, homebrew enablers, the kernel patches that come with them, exploits and their launchers, bootloaders, and what starts another system in place of the console's own.
-- On a Switch, loaders that run copies of games. For a PlayStation, see [what is accepted there](#on-a-playstation).
+- Programs whose main use is to run copies of games.
 - Emulators of the consoles listed here: Switch, Switch 2, PS4 and PS5.
 - Ports that come with a commercial game's files, or with its code recompiled. A port on a rebuilt engine that asks for the user's own files is accepted.
-- On a PlayStation too: catalogues and download clients that list copied games, or name sites that offer them.
+- Catalogues and download clients that list copied games, or name sites that offer them.
 - Malware, and programs that send data without saying so.
 
-A tool that installs or reads files **the user provides** is accepted if it does not say where to find copied games. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence.
+A tool that installs or reads files **the user provides** is accepted if it does not say where to find copied games. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence, and so are the tools that copy the user's games from the console, mount, compress, convert or patch them.
 
-One exception, for sigpatches only: a tool accepted for its main use can stay when it also offers to fetch them, as Awoo Installer does. Its sheet does not present that function, and Bivouac never links to the files. A tool made for fetching them is still refused.
+A tool accepted for its main use can stay when it can also do something refused: Awoo Installer offers to fetch sigpatches, Apollo saves other people share. Its sheet does not present that function, and Bivouac never links to the files. A tool made for it is still refused.
 
-## On a PlayStation
+## What unlocks a console
 
-Nothing runs on a PS4 or a PS5 before it is unlocked. What unlocks it is refused like a Switch's custom firmware: a sheet names what its homebrew needs, without a link, and explains no way to open a console. These are accepted:
+Custom firmware, homebrew enablers, the kernel patches that come with them, exploits and their launchers, bootloaders, and what starts another system or works before the console's own does: they are accepted on every console, with three conditions.
 
-- **What starts programs on a console already unlocked**: ELF loaders, payload menus and homebrew stores.
-- **What works on the user's own games**: tools that copy them from the console, mount, compress, convert or patch them, or install packages the user has. They are judged by the sentence above: they do not say where to find copied games.
-- **What fetches a game's official updates** from Sony's servers, for a game already on the console.
-- **A tool accepted for its main use** that can also do something refused, such as Apollo, which can fetch saves other people share. Its sheet does not present that function.
+- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a notice stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#risks) is shown besides, with its proof.
+- **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
+- **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 
-Their sheets put the documented risks before the download, like every other.
+Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
 
 ## Boréale's own apps
 

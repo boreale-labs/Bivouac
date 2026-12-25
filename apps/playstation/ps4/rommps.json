@@ -33,9 +33,9 @@
   "relations": [
     {
       "kind": "works_with",
-      "to": {
-        "name": "etaHEN"
-      },
+      "to": [
+        "etahen"
+      ],
       "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
       "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
     },

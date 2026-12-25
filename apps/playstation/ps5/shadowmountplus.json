@@ -28,9 +28,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": {
-        "name": "kstuff-lite"
-      },
+      "to": [
+        "kstuff-lite"
+      ],
       "quote": "Jailbroken PlayStation 5 with **[kstuff-lite v1.07 or newer](https://github.com/EchoStretch/kstuff-lite)** (including supported firmware 2.00 configurations).",
       "source": "https://github.com/drakmor/ShadowMountPlus/blob/34206a50bd8513c71a6a95fed8e721b6de957696/README.md?plain=1#L40"
     }

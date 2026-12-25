@@ -32,6 +32,7 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
 | `ours` | optional, `true`: made by Boréale |
+| `unlocks` | `true` on what unlocks a console, starts it another way or works before its system does ([the rule](rules.md#what-unlocks-a-console)): the sheet warns before the download, and no app installs the file. Asked for by the purposes `bootloader`, `custom-firmware`, `exploit-launcher` and `homebrew-enabler` |
 | `reviewed` | the day a person last read it |
 
 These are optional too. A person writes them from the project's own repository, and leaves out what it does not say:
@@ -70,7 +71,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `know`, `features`, `controls`, `docs`, `purposes`, `authors` and `reviewed`, and:
+`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `know`, `features`, `controls`, `docs`, `purposes`, `authors` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
@@ -156,6 +157,7 @@ Bivouac's own captures, before they are made small: `{schema, apps}`, each homeb
 | `why` | The project |
 |---|---|
 | `rules` | does something [the rules](rules.md) refuse |
+| `no-source` | does not publish its source code |
 | `no-file` | publishes no file for a console, or only one too large to be read and without a SHA-256 |
 | `not-homebrew` | runs elsewhere, or is a library, a theme or a list |
 | `duplicate` | copies another one that has a sheet, without a change of its own |

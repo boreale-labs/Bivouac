@@ -39,9 +39,9 @@
     },
     {
       "kind": "works_with",
-      "to": {
-        "name": "etaHEN"
-      },
+      "to": [
+        "etahen"
+      ],
       "quote": "`zftpd` requires a payload loader to run on console (WebKit / PPPwn / GoldHEN on PS4; etaHEN or equivalent on PS5).",
       "source": "https://github.com/seregonwar/zftpd/blob/b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c/README.md?plain=1#L217"
     }

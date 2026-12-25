@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "ps5-hen",
+  "name": "ps5-hen",
+  "summary": "Lets the PS5 run homebrew, on old firmware",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1185205780,
+    "name": "cragson/ps5-hen"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-hen.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Firmware from 1.00 to 4.51",
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "699870d16ca4cd5cd70fc88f8cf61b3953d4a292",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "gpu_dma.cpp#L270"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

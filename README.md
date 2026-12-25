@@ -53,7 +53,7 @@ Programs are read, never run. "Up to date" does not mean that a homebrew works, 
 
 - Only homebrew released on GitHub.
 - A system module that is not an `exefs.nsp` (a `.kip`, for instance) is not read.
-- Ports made of a commercial game's recompiled code, what unlocks a console (custom firmware, homebrew enablers, exploits, bootloaders), and catalogues of copied games are not listed ([rules](docs/rules.md)).
+- Ports made of a commercial game's recompiled code, catalogues of copied games and programs without public source code are not listed. What unlocks a console is, with a warning ([rules](docs/rules.md)).
 
 ## Run it
 
