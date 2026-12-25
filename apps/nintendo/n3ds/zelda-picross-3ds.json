@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "zelda-picross-3ds",
+  "name": "Zelda Picross",
+  "summary": "Picture puzzles inside a Zelda fan game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 75609036,
+    "name": "nop90/ZeldaPicross"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ZeldaPicross.*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

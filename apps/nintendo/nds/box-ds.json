@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "box-ds",
+  "name": "Box",
+  "summary": "Shut the box, the game of dice and numbers",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 396600244,
+    "name": "Garhoogin/Box"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "box.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ludonds",
+  "name": "LudoNDS",
+  "summary": "Ludo, the board game",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 328633112,
+    "name": "SuperSaiyajinStackZ/LudoNDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "LudoNDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its interface is in German. Its author presents it as an early version.",
+  "reviewed": "2026-12-25"
+}

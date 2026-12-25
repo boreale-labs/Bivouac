@@ -19,5 +19,16 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "snes9x-3ds"
+      ],
+      "adds": "RetroAchievements, MSU-1 sound and an updater",
+      "quote": "This project is a fork of the legacy snes9x_3ds codebase",
+      "source": "https://github.com/matbo87/snes9x_3ds/blob/557e66255c4d00ab60843cf29d43018183ed9432/README.md?plain=1#L5"
+    }
+  ]
 }

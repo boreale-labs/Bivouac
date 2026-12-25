@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "petpal",
+  "name": "PetPal",
+  "summary": "Raise a pet that meets those of other players",
+  "category": "games",
+  "purposes": [
+    "desktop-pets"
+  ],
+  "repository": {
+    "id": 1275356825,
+    "name": "PetPal-Team/PetPal"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PetPal.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

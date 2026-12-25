@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "topos",
+  "name": "topos",
+  "summary": "Plays the videos on the SD card",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1204912235,
+    "name": "mockmodular/topos_3ds-video-player"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "topos.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "video-player-for-3ds"
+      ],
+      "adds": "A picture in full colour on both screens",
+      "quote": "The entire render pipeline runs at RGBA8.",
+      "source": "https://github.com/mockmodular/topos_3ds-video-player/blob/06019d12959a11b1d5a67227dc93ab310db2b901/README.md?plain=1#L65"
+    }
+  ]
+}

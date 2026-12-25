@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pdrpse",
+  "name": "Pokémon Dream Radar Pocket Save Editor",
+  "summary": "Edits the saves of Pokémon Dream Radar",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 44255121,
+    "name": "suloku/pdrpse"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pdrpse_*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

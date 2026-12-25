@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "supertux-3ds",
+  "name": "SuperTux Milestone 1",
+  "summary": "Platform game with a penguin, in its first version",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 85881299,
+    "name": "nop90/Supertux-Milestone1-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Supertux_M1_v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

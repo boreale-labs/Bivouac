@@ -15,6 +15,16 @@
     {
       "console": "switch",
       "file": "ftpd.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "ftpd.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "ftpd.nds",
+      "kind": "nds"
     }
   ],
   "features": [

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "comet-3ds",
+  "name": "Comet",
+  "summary": "Shows, sorts and deletes the screenshots of the console, in 3D",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1344967976,
+    "name": "verypedro/Comet"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Comet.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "meteo3ds",
+  "name": "Meteo3DS",
+  "summary": "Weather by the hour and the week, with air quality and pollen",
+  "category": "network",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1274942212,
+    "name": "xPsycho999/Meteo3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Meteo3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pixelnaute",
+  "name": "Pixelnaute",
+  "summary": "Web browser that builds the pages on the console itself",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1414291689,
+    "name": "dodosiiii/Pixelnaute"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "N3DSWeb.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

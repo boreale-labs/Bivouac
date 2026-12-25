@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsi-camera",
+  "name": "DSi Camera",
+  "summary": "Takes pictures with the DSi's two cameras",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 284630224,
+    "name": "Epicpkmn11/dsi-camera"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-camera.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

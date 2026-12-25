@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pistol-pong-ds",
+  "name": "Pistol Pong DS",
+  "summary": "Pong with guns, against the console or a friend on the same DS",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 344137639,
+    "name": "Jonatan6/Pistol-Pong-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Pistol-Pong-DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

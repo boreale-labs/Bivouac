@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "microcity-nds",
+  "name": "MicroCity NDS",
+  "summary": "Small city to build and keep running",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1040295069,
+    "name": "AzizBgBoss/MicroCityNDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "MicroCityNDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

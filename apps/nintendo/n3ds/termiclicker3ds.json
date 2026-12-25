@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "termiclicker3ds",
+  "name": "termiclicker3ds",
+  "summary": "Clicking game in a terminal",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 924754425,
+    "name": "necanna/termiclicker3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TerminalClicker.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

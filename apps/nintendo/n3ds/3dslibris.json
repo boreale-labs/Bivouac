@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "3dslibris",
+  "name": "3dslibris",
+  "summary": "Reads books and manga, with a library and bookmarks",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1179766845,
+    "name": "RigleGit/3dslibris"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dslibris.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "dslibris"
+      ],
+      "quote": "based on the original Nintendo DS project",
+      "source": "https://github.com/RigleGit/3dslibris/blob/110b86118abe8fc055b05aaa6cf4e74367cd2782/README.md?plain=1#L20"
+    }
+  ]
+}

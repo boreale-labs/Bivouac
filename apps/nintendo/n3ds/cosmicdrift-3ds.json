@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cosmicdrift-3ds",
+  "name": "CosmicDrift",
+  "summary": "Shoot enemies and rocks in space, wave after wave",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1237689943,
+    "name": "lartodor/CosmicDrift-for-the-Nintendo-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CosmicDrift.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

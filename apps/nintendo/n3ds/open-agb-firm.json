@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "open-agb-firm",
+  "name": "open_agb_firm",
+  "summary": "Runs Game Boy Advance games on the 3DS's own hardware",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 256044470,
+    "name": "profi200/open_agb_firm"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "open_agb_firm_beta_*.7z",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

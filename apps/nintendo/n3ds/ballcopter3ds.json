@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ballcopter3ds",
+  "name": "Ballcopter",
+  "summary": "Remake of Flappy Bird",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1005646737,
+    "name": "impi5h/Ballcopter3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Ballcopter.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

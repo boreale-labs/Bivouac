@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dvier",
+  "name": "3DVier",
+  "summary": "Connect Four, against a friend or the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 261350301,
+    "name": "Universal-Team/3DVier"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DVier.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

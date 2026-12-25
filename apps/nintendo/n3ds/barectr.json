@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "barectr",
+  "name": "BareCTR",
+  "summary": "Hosts a small Minecraft server on the console",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1258095230,
+    "name": "DotNetttt/BareCTR"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "BareCTR.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "a7800ds",
+  "name": "A7800DS",
+  "summary": "Plays Atari 7800 games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 319957986,
+    "name": "wavemotion-dave/A7800DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "A7800DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

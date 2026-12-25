@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "b9s-check",
+  "name": "b9s_check",
+  "summary": "Tells which version of boot9strap the console holds",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 495794992,
+    "name": "zoogie/b9s_check"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "b9s_check.firm",
+      "kind": "firm"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

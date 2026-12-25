@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-vjoy-controller",
+  "name": "3DS vJoy Controller",
+  "summary": "Joins several 3DS into one controller for a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 773941758,
+    "name": "StringJan/3ds-vJoy-controller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "vJoyController.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

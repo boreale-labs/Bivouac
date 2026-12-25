@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dbbs",
+  "name": "3dBBS",
+  "summary": "Terminal for bulletin board systems, with scenes in 3D",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1315382983,
+    "name": "hmderdoc/3dBBS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dBBS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

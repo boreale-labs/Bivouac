@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-httpd",
+  "name": "3ds-httpd",
+  "summary": "Web server that shows files and details of the console",
+  "category": "network",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 536958749,
+    "name": "dimaguy/3ds-httpd"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-httpd.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

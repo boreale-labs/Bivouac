@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-filebrowser",
+  "name": "3DS File Browser",
+  "summary": "Manages the SD card from a web page on your computer or phone",
+  "category": "network",
+  "purposes": [
+    "file-server",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1158099487,
+    "name": "ZIXT233/3DS-FileBrowser"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-filebrowser.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

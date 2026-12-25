@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kavita-3ds",
+  "name": "Kavita 3DS",
+  "summary": "Reads the comics and manga of a Kavita server",
+  "category": "media",
+  "purposes": [
+    "book-reader",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1201656593,
+    "name": "ellio86/kavita-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "kavita-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A Kavita server",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

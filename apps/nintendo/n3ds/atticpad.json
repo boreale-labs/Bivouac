@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "atticpad",
+  "name": "AtticPad",
+  "summary": "Turns old consoles into controllers for a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1333211301,
+    "name": "atticpad/atticpad"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "atticpad-3ds.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "atticpad-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "roku-remote-3ds",
+  "name": "Roku Remote 3DS",
+  "summary": "Remote control for a Roku player on your network",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1378815974,
+    "name": "nohsaidnottoplay-blip/Roku-Remote-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

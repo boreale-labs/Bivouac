@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ntr-launcher",
+  "name": "NTR Launcher",
+  "summary": "Starts DS cartridges and flashcards on a DSi",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 81756178,
+    "name": "ApacheThunder/NTR_Launcher"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NTR_Launcher.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

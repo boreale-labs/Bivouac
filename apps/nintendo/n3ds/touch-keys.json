@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "touch-keys",
+  "name": "Touch-Keys",
+  "summary": "Rhythm game on the touch screen, with songs you add",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 935929567,
+    "name": "LuMariGames/Touch-Keys"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Touch-Keys.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Japanese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

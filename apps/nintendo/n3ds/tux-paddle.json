@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tux-paddle",
+  "name": "Tux Paddle!",
+  "summary": "Ping pong between Tux and Konqi, the mascots of Linux and KDE",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1300924356,
+    "name": "git-effl/Tux-Paddle"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tuxpaddle.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

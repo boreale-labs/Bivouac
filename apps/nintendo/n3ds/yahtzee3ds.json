@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yahtzee3ds",
+  "name": "Yahtzee3DS",
+  "summary": "Yahtzee, alone or on several consoles",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 138519431,
+    "name": "LiquidFenrir/Yahtzee3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Yahtzee3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "seedminer",
+  "name": "seedminer",
+  "summary": "Proof of concept that finds the key a 3DS is unlocked with",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 118312465,
+    "name": "zoogie/seedminer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "seedstarter.cia",
+      "kind": "cia"
+    }
+  ],
+  "unlocks": true,
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

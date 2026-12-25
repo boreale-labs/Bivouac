@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tor3ds",
+  "name": "Tor3DS",
+  "summary": "Shows a Tor browser that runs on your computer",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1259750425,
+    "name": "DisLoPik/Tor3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Tor3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its author no longer works on it.",
+  "reviewed": "2026-12-25"
+}

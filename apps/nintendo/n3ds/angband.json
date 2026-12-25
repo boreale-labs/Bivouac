@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "angband",
+  "name": "Angband",
+  "summary": "Dungeon game played in letters and symbols",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1033705,
+    "name": "angband/angband"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Angband-*-3ds.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "Angband-*-nds.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

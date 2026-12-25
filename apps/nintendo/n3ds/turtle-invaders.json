@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "turtle-invaders",
+  "name": "Turtle Invaders",
+  "summary": "Shooter in the style of Space Invaders, with turtles",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 41580027,
+    "name": "TurtleP/TurtleInvaders"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TurtleInvaders.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

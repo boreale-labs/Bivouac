@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drider",
+  "name": "Drider",
+  "summary": "Reads EPUB books",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 57380539,
+    "name": "ingolemo/drider"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "drider.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

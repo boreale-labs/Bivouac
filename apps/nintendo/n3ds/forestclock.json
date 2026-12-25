@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "forestclock",
+  "name": "ForestClock",
+  "summary": "Clock over a forest that follows the seasons",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1354524890,
+    "name": "Michele-3ds/ForestClock"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ForestClock.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gridlauncher",
+  "name": "GridLauncher",
+  "summary": "Homebrew menu in a grid, with folders and pictures",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1254472887,
+    "name": "SuperDubious-SmallLabs/GridLauncher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "gridlauncher.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

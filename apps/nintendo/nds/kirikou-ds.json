@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kirikou-ds",
+  "name": "Kirikou DS",
+  "summary": "Fan game based on Kirikou",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 413178953,
+    "name": "rayasticot/kirikou"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "kirikou.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

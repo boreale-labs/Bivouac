@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "satellazone",
+  "name": "SatellaZone",
+  "summary": "Brings back Nintendo Zone, which shops and restaurants once offered",
+  "category": "network",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 485857309,
+    "name": "Aftendo/SatellaZone"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SatellaZone.zip",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

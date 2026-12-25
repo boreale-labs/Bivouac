@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blargspc",
+  "name": "blargSpc",
+  "summary": "Plays SPC files, the music of Super Nintendo games",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 52555307,
+    "name": "DiscostewSM/blargSpc"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "blargSpc.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
