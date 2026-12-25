@@ -66,6 +66,18 @@ jobs:
           python3 tools/collect.py out --only "${ids[@]}" || status=$?
           if [ -f out/README.md ]; then cat out/README.md >> "$GITHUB_STEP_SUMMARY"; fi
           exit "$status"
+      # New releases for real, when what looks for them changes: a few of those found are read too.
+      - name: Look for new releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|github|watch)\.py$' || exit 0
+          mkdir last
+          git fetch --quiet --depth 1 origin data
+          git archive FETCH_HEAD | tar -x -C last
+          GITHUB_OUTPUT=looked python3 tools/watch.py look last
+          read -ra ids <<< "$(sed -n 's/^ids=//p' looked)"
+          if [ ${#ids[@]} -gt 0 ]; then python3 tools/watch.py read watched --last last "${ids[@]:0:5}"; fi
       # What the site would show of them, to be looked at before the merge.
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

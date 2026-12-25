@@ -74,12 +74,12 @@ class Problem(Exception):
         self.gone = gone
 
 
-def repositories(names: list[str]) -> dict[str, dict | None]:
+def repositories(names: list[str], what: str = QUERY, releases: int = RELEASES, size: int = BATCH) -> dict[str, dict | None]:
     """GitHub's facts on each repository; None for one that is gone."""
     found = {}
-    for start in range(0, len(names), BATCH):
-        batch = names[start:start + BATCH]
-        query = "{" + " ".join(QUERY % (i, *map(json.dumps, name.split("/")), RELEASES) for i, name in enumerate(batch)) + "}"
+    for start in range(0, len(names), size):
+        batch = names[start:start + size]
+        query = "{" + " ".join(what % (i, *map(json.dumps, name.split("/")), releases) for i, name in enumerate(batch)) + "}"
         answer = ask(f"{API}/graphql", {"query": query})
         missing = {str(error.get("path", [""])[0]) for error in answer.get("errors", []) if error.get("type") == "NOT_FOUND"}
         for i, name in enumerate(batch):
@@ -108,6 +108,11 @@ def versions(releases: list[dict], pattern: str) -> list[dict]:
              and any(fnmatchcase(asset["name"], pattern) for asset in release["releaseAssets"]["nodes"])]
     return [{"version": release["tagName"], "date": release["publishedAt"][:10], "prerelease": release["isPrerelease"],
              "page": release["url"]} for release in found[:VERSIONS]]
+
+
+def newest(repository: dict) -> str:
+    """When the last of its release files was sent; empty without any."""
+    return max((asset["updatedAt"] for release in repository["releases"]["nodes"] for asset in release["releaseAssets"]["nodes"]), default="")
 
 
 def download(url: str) -> bytes:
@@ -329,22 +334,22 @@ def whole(folder: Path | None) -> dict:
     return data if data.get("schema") == SCHEMA else {}
 
 
-def due(wanted: list[dict], last: dict[str, dict], today: datetime.date) -> list[str]:
+def due(wanted: list[dict], last: dict[str, dict], today: datetime.date, fresh: int = FRESH) -> list[str]:
     """The repositories whose life is asked for in this run: those never read, then those read the longest ago.
-    A life read less than FRESH days ago waits: each change to a sheet starts a run, and one life takes two or three of
+    A life read less than `fresh` days ago waits: each change to a sheet starts a run, and one life takes two or three of
     the thousand requests an hour that the publication of the site needs too (github.RESERVE)."""
     read = {sheet["repository"]["name"]: last.get(sheet["id"], {}).get("life", {}).get("read", "") for sheet in wanted}
-    return sorted((name for name, date in read.items() if date <= f"{today - datetime.timedelta(days=FRESH)}"), key=lambda name: (read[name], name))[:LIVES]
+    return sorted((name for name, date in read.items() if date <= f"{today - datetime.timedelta(days=fresh)}"), key=lambda name: (read[name], name))[:LIVES]
 
 
 def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None,
-            captures: Path | None = None) -> tuple[list[dict], list[dict]]:
+            captures: Path | None = None, fresh: int = FRESH) -> tuple[list[dict], list[dict]]:
     """The homebrews read, and the problems met. A file that could not be read
     today leaves the last run's facts; a repository gone or renamed hides the
     homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`."""
     found, wrong = [], []
     facts, today = repositories([sheet["repository"]["name"] for sheet in wanted]), datetime.datetime.now(datetime.UTC).date()
-    lives = life.read([name for name in due(wanted, last, today) if facts.get(name)], today)
+    lives = life.read([name for name in due(wanted, last, today, fresh) if facts.get(name)], today)
     stars = popularity.read(popularity.due(wanted, facts, last, today), today)
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
     again = AGAIN
@@ -367,11 +372,31 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
             wrong += [{"id": sheet["id"], "problem": f"{what} is no longer written where it was read: does it still stand?", "shown": True} for what in unsaid(sheet)]
         except Problem as problem:
             kept = before if before and not problem.gone else None
-            wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept)})
+            tried = {"tried": newest(facts[name])} if facts.get(name) else {}
+            wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept), **tried})
             if kept:
                 enrich(sheet, kept, None, lives, kept, out, folder, *more)
                 found.append(kept)
     return found, wrong
+
+
+def complete(found: list[dict], wanted: list[dict], before: dict[str, dict], today: str) -> None:
+    """What is only known once every homebrew is: written again in each, the last run's included."""
+    relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
+    atlas.add(found, before)
+
+
+def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None, before: dict[str, dict], now: datetime.datetime) -> None:
+    """The files of a run, but the pictures. `before` is the last run's homebrews, `asked` how many sheets there are."""
+    write(out / "index.json", index)
+    write(out / "report.json", {"schema": SCHEMA, "date": index["date"], "sheets": asked, "problems": wrong})
+    write(out / "history.json", journal.add(history(index["apps"], last, index["date"]), before, index["apps"], now.strftime("%Y-%m-%dT%H:%M:%SZ")))
+    told = lambda problem: {key: value for key, value in problem.items() if key != "tried"}   # noqa: E731
+    known = [told(problem) for problem in previous(last, "report.json", "problems").values()]
+    (out / "new.md").write_text("".join(
+        f"- **{problem['id']}**: {problem['problem']} ({'its last facts are kept' if problem['shown'] else 'hidden'})\n"
+        for problem in wrong if told(problem) not in known), encoding="utf-8")
+    (out / "README.md").write_text(table.page(index["apps"], index["date"]), encoding="utf-8")
 
 
 def main() -> int:
@@ -406,22 +431,12 @@ def main() -> int:
         return 1
     now = datetime.datetime.now(datetime.UTC)
     today = now.strftime("%Y-%m-%d")
-    relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
-    atlas.add(found, before)
+    complete(found, wanted, before, today)
     options.out.mkdir(parents=True, exist_ok=True)
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
     beside, unsure = aside.collect(repositories, whole(options.last), refused) if not options.only else ({}, [])
-    wrong += unsure
-    write(options.out / "index.json", {"schema": SCHEMA, "date": today, "apps": found, **beside})
-    write(options.out / "report.json", {"schema": SCHEMA, "date": today, "sheets": len(wanted), "problems": wrong})
-    write(options.out / "history.json", journal.add(history(found, options.last, today), before, found, now.strftime("%Y-%m-%dT%H:%M:%SZ")))
-    known = previous(options.last, "report.json", "problems")
-    new = [problem for problem in wrong if problem != known.get(problem["id"])]
-    (options.out / "new.md").write_text("".join(
-        f"- **{problem['id']}**: {problem['problem']} ({'its last facts are kept' if problem['shown'] else 'hidden'})\n"
-        for problem in new), encoding="utf-8")
-    (options.out / "README.md").write_text(table.page(found, today), encoding="utf-8")
+    put(options.out, {"schema": SCHEMA, "date": today, "apps": found, **beside}, len(wanted), wrong + unsure, options.last, before, now)
     return 1 if options.only and wrong else 0
 
 
