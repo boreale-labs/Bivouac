@@ -265,6 +265,16 @@ class Collect(unittest.TestCase):
             self.assertEqual(self.run_main(folder, [lamp, torch])[1]["apps"][1]["id"], "torch")             # The daily run: all of them.
             self.assertEqual(self.run_main(folder, [lamp, torch], "--changed")[0], [])
 
+    def test_the_day_s_runs_share_the_catalogue(self):
+        lamp, torch, moon = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch", "moon"))
+        known = {"lamp": {"at": "2026-12-25T01:30:00Z", "sheet": collect.digest(lamp)}, "torch": {"at": "2026-12-24T03:30:00Z", "sheet": collect.digest(torch)},
+                 "moon": {"at": "2026-12-24T01:30:00Z", "sheet": collect.digest(moon)}}
+        order = lambda *since: [sheet["id"] for sheet in collect.first([lamp, torch, moon], dict.fromkeys(known, {}), known, *since)]   # noqa: E731
+        self.assertEqual(order("2026-12-24T07:30:00Z"), ["moon", "torch"])
+        self.assertEqual((order(), order("")), (["moon", "torch", "lamp"], []))
+        with mock.patch.object(collect, "SHEETS", 1):
+            self.assertEqual(order(), ["moon"])
+
     def test_a_run_cut_short_keeps_what_it_read(self):
         lamp, torch = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch"))
         with tempfile.TemporaryDirectory() as name:

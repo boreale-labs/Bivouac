@@ -162,8 +162,8 @@ The journal tells what happened to a homebrew, not to us: a level that moves bec
 
 ### What a run reads
 
-- **Once a day**, every homebrew: the new and changed sheets first, then those read the longest ago.
-- **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last whole run; when that day is older than yesterday, the merge's run is a whole one.
+- **Once a day**, every homebrew, in four runs two hours apart (1 to 7 o'clock UTC): each reads up to 1,500 of those not read for twenty hours, the new and changed sheets first, then those read the longest ago. One run for all would need more than GitHub allows in an hour.
+- **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last scheduled run; when that day is older than yesterday, the merge's run does what a scheduled one does.
 - **A run that lasts too long** (35 minutes), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
 
 A change to a tool shows in the facts that need GitHub or a file with the next daily run, or when `daily` is started by hand.
@@ -177,7 +177,7 @@ A change to a tool shows in the facts that need GitHub or a file with the next d
 - **A file it cannot read**: for an hour, nothing is said, since its author may still be sending it. After that, it is a problem as in a daily run, said once.
 - **The site**: made again when the data has something new, thirty minutes at least after it last was. Releases close to each other go together.
 - **What waits for the daily run**: a repository renamed, gone or archived, notes rewritten, companions and the lab.
-- **What it costs**: two of the thousand points an hour GitHub gives the repository, for fifty homebrews. It stops when less than 400 are left, and does nothing while a daily run is on its way.
+- **What it costs**: two of the thousand points an hour GitHub gives the repository, for fifty homebrews, and 2,500 homebrews at most in one run: with more, the next run goes on with the others. It stops when less than 400 are left, and does nothing while a daily run is on its way.
 
 ## `captures.json`, on the `captures` branch
 
