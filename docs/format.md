@@ -2,6 +2,8 @@
 
 The sheets people write (`apps/`, on `main`), the list of those withdrawn, and the files the daily run writes (the `data` branch). Each carries an integer `schema`. A field can be added without changing it; a field that changes meaning raises it. A reader skips what it does not know, and treats a newer `schema` as absent.
 
+An app that shows or installs homebrew reads the same facts cut in small files, in a format others can publish too: [the open format](source.md).
+
 ## A sheet, `apps/<id>.json`
 
 ```json
@@ -38,6 +40,7 @@ These are optional too. A person writes them from the project's own repository, 
 | Field | Content |
 |---|---|
 | `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”) |
+| `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles |
 | `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
@@ -64,6 +67,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `.kind` | the sheet's, checked in the file; `null` for a Switch |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
 | `.firmware` | the sheet's, or `null` |
+| `.install` | the sheet's, or `null`; the open format works it out when it can |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
 | `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or blocks of code; `null` when there is nothing to show |
 | `.described` | the author wrote something of that release, even when `notes` has nothing to show |

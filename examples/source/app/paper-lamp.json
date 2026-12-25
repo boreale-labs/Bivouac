@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "paper-lamp",
+  "name": "Paper Lamp",
+  "summary": "Turns the screen into a reading light",
+  "category": "system",
+  "files": [
+    {
+      "console": "switch",
+      "version": "1.2.0",
+      "date": "2026-12-01",
+      "page": "https://homebrew.example.org/paper-lamp/",
+      "name": "paper-lamp.nro",
+      "url": "https://homebrew.example.org/files/paper-lamp-1.2.0.nro",
+      "size": 262144,
+      "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "install": {
+        "how": "file",
+        "to": "switch/paper-lamp.nro"
+      }
+    }
+  ],
+  "risks": []
+}
