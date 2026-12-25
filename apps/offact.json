@@ -4,6 +4,9 @@
   "name": "OffAct",
   "summary": "Activates a local account on the console, without the internet",
   "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
   "repository": {
     "id": 827551579,
     "name": "ps5-payload-dev/offact"
@@ -17,8 +20,15 @@
   ],
   "needs": "websrv",
   "know": "It gives no access to online play.",
-  "goes_with": [
-    "websrv"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "websrv"
+      ],
+      "quote": "A jailbroken PS5 that runs [ps5-payload-websrv][websrv].",
+      "source": "https://github.com/ps5-payload-dev/offact/blob/8c870eb809cc46f96835e977cae3354b4cf70247/README.md?plain=1#L10"
+    }
   ],
   "touches": {
     "read": "8c870eb809cc46f96835e977cae3354b4cf70247",

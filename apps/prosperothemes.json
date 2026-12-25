@@ -4,6 +4,9 @@
   "name": "ProsperoThemes",
   "summary": "Theme manager for the home screen",
   "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
   "repository": {
     "id": 1423388157,
     "name": "Darkatek7/ProsperoThemes"
@@ -24,9 +27,23 @@
     "Restores the original look at any time",
     "Mixes parts of several themes"
   ],
-  "goes_with": [
-    "shadowmountplus",
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "An ELF loader on port **9021** (elfldr).",
+      "source": "https://github.com/Darkatek7/ProsperoThemes/blob/980bd579feae3d3520f7a2e9822505887be7164e/README.md?plain=1#L35"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus), which registers apps from `/data/homebrew/`.",
+      "source": "https://github.com/Darkatek7/ProsperoThemes/blob/980bd579feae3d3520f7a2e9822505887be7164e/README.md?plain=1#L34"
+    }
   ],
   "touches": {
     "read": "980bd579feae3d3520f7a2e9822505887be7164e",

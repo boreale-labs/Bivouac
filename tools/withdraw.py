@@ -20,6 +20,13 @@ def withdraw(name: str, issue: int, root: Path = sheets.ROOT) -> None:
     path = root / "apps" / f"{name}.json"
     repository = json.loads(path.read_text(encoding="utf-8"))["repository"]["id"]
     path.unlink()
+    for other in sheets.load(root / "apps"):
+        # Nobody names it any more. A need that something else also meets stays.
+        kept = [{**one, "to": to} for one in other.get("relations", [])
+                if (to := [target for target in one["to"] if target != name] if isinstance(one["to"], list) else one["to"])]
+        if kept != other.get("relations", []):
+            other.pop("relations")
+            write(root / "apps" / f"{other['id']}.json", {**{key: value for key, value in other.items() if key != "reviewed"}, **({"relations": kept} if kept else {}), "reviewed": other["reviewed"]})
     listed = json.loads((root / "withdrawn.json").read_text(encoding="utf-8"))
     if repository not in {entry["repository"] for entry in listed["withdrawn"]}:
         listed["withdrawn"].append({"repository": repository, "issue": issue})

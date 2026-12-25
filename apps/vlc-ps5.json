@@ -4,6 +4,10 @@
   "name": "VLC for PS5",
   "summary": "Media player, a port of VLC",
   "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
   "repository": {
     "id": 1410828894,
     "name": "ZiZc3/VLC"
@@ -21,9 +25,32 @@
     "Decodes H.264 and HEVC on the console's video chip",
     "Can enlarge small videos to 4K"
   ],
-  "goes_with": [
-    "shadowmountplus",
-    "kstuff-lite"
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "VLC"
+      },
+      "quote": "A port of <a href=\"https://www.videolan.org/vlc/\">VLC</a> 3.0 as a native PS5 app, with a controller-first interface.",
+      "source": "https://github.com/ZiZc3/VLC/blob/7f104abb5a88dd675b60261769dc86d5dfb0a0d4/README.md?plain=1#L9"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "You need a PS5 with **kstuff** running, plus **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**.",
+      "source": "https://github.com/ZiZc3/VLC/blob/7f104abb5a88dd675b60261769dc86d5dfb0a0d4/README.md?plain=1#L39"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "You need a PS5 with **kstuff** running, plus **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**.",
+      "source": "https://github.com/ZiZc3/VLC/blob/7f104abb5a88dd675b60261769dc86d5dfb0a0d4/README.md?plain=1#L39"
+    }
   ],
   "touches": {
     "read": "7f104abb5a88dd675b60261769dc86d5dfb0a0d4",

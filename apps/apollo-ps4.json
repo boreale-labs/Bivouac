@@ -4,6 +4,9 @@
   "name": "Apollo Save Tool",
   "summary": "Manages, changes and copies the PS4's saves",
   "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
   "repository": {
     "id": 427692744,
     "name": "bucanero/apollo-ps4"
@@ -22,9 +25,6 @@
     "Applies cheats to saves",
     "Reads PS1, PS2 and Dreamcast memory cards",
     "Backs up trophies"
-  ],
-  "goes_with": [
-    "goldhen"
   ],
   "touches": {
     "read": "1bded535053614fcb5c405715a25330bace8b517",

@@ -4,6 +4,9 @@
   "name": "nanoDNS",
   "summary": "DNS server on the console that answers for the domains you choose",
   "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
   "repository": {
     "id": 1179134210,
     "name": "drakmor/nanoDNS"
@@ -25,9 +28,6 @@
     "Sends the other requests to the servers you set",
     "Keeps a log of requests and answers",
     "Domains can be left out of the rules"
-  ],
-  "goes_with": [
-    "elfldr"
   ],
   "reviewed": "2026-12-25"
 }

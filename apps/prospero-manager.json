@@ -4,6 +4,12 @@
   "name": "Prospero Manager",
   "summary": "Manages the console's files, apps and payloads from a web page",
   "category": "files",
+  "purposes": [
+    "file-manager",
+    "payload-launcher",
+    "package-installer",
+    "save-manager"
+  ],
   "repository": {
     "id": 1337568989,
     "name": "notmaj0r/ProsperoMgr"
@@ -22,8 +28,16 @@
     "Temperatures and fan settings",
     "Installs the user's own packages"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "to the PS5 using your preferred ELF loader.",
+      "source": "https://github.com/notmaj0r/ProsperoMgr/blob/231363b2439eab1b3561f276bacecce2b147d6b9/README.md?plain=1#L107"
+    }
   ],
   "touches": {
     "read": "231363b2439eab1b3561f276bacecce2b147d6b9",

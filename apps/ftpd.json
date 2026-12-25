@@ -4,6 +4,9 @@
   "name": "ftpd",
   "summary": "FTP server for the SD card",
   "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
   "repository": {
     "id": 27050869,
     "name": "mtheall/ftpd"
@@ -32,9 +35,6 @@
       "press": "Y",
       "does": "Open the menu"
     }
-  ],
-  "goes_with": [
-    "sys-ftpd"
   ],
   "touches": {
     "read": "8cd5e109fedcdc087744338ce73aea5266650a0b",

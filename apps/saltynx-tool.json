@@ -4,6 +4,9 @@
   "name": "SaltyNX-Tool",
   "summary": "Changes the settings of SaltyNX",
   "category": "system",
+  "purposes": [
+    "game-plugins"
+  ],
   "repository": {
     "id": 243605214,
     "name": "masagrator/SaltyNX-Tool"
@@ -23,5 +26,15 @@
       "how": "no"
     }
   },
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "saltynx"
+      ],
+      "quote": "To manage functions of this SaltyNX fork min. 2.1.0",
+      "source": "https://github.com/masagrator/SaltyNX-Tool/blob/587caebea03e3fd174a807b5dfea84481cc96649/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

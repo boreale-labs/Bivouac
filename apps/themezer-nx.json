@@ -4,6 +4,9 @@
   "name": "Themezer-NX",
   "summary": "Browses and installs the themes of themezer.net",
   "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
   "repository": {
     "id": 287271987,
     "name": "ThemezerNX/Themezer-NX"
@@ -20,11 +23,18 @@
     "Manages those already on the SD card",
     "Hands them to NXThemes Installer"
   ],
-  "goes_with": [
-    "nxthemes-installer"
-  ],
   "shots": [
     "docs/screenshots/4.0.0/themes-grid.jpg"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "nxthemes-installer"
+      ],
+      "quote": "[NXThemesInstaller](https://github.com/exelix11/SwitchThemeInjector/releases). If it isn't on the SD card, Themezer-NX offers to download it for you.",
+      "source": "https://github.com/ThemezerNX/Themezer-NX/blob/484253e2ff5144531b9226ebe7d0d09120508627/README.md?plain=1#L22"
+    }
   ],
   "touches": {
     "read": "484253e2ff5144531b9226ebe7d0d09120508627",

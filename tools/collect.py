@@ -37,6 +37,7 @@ import pictures
 import playstation
 import programs
 import quality
+import relations
 import sheets
 import table
 from github import API, ask
@@ -50,7 +51,7 @@ VERSIONS = 5                        # the last ones named, for each console
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
-QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner url isArchived pushedAt stargazerCount
+QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner owner{__typename login ... on User{databaseId} ... on Organization{databaseId}} url isArchived pushedAt stargazerCount
 licenseInfo{spdxId} releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{tagName url publishedAt
 isPrerelease isDraft description releaseAssets(first:60){nodes{name size downloadUrl digest updatedAt}}}}}"""
 
@@ -135,21 +136,25 @@ def by_workflow(repository: str, tag: str, name: str) -> bool | None:
 
 
 def unsaid(sheet: dict) -> list[str]:
-    """The risks whose sentence is no longer where it was read: a person looks again at whether they still stand."""
-    gone = []
-    for risk in sheet.get("risks", []):
-        found = re.fullmatch(r"https://github\.com/([^/]+/[^/]+)/blob/[0-9a-f]{40}/([^?#]+)(\?plain=1)?(#.*)?", risk["source"])
+    """The risks, relations and co-authors whose sentence is no longer where it was read: a person looks again at whether they still stand."""
+    gone, pages = [], {}
+    written = [(f"the {risk['kind']} risk", risk) for risk in sheet.get("risks", [])]
+    written += [(f"the relation `{one['kind']}`", one) for one in sheet.get("relations", [])] + [(f"the co-author {one['login']}", one) for one in sheet.get("authors", [])]
+    for what, one in written:
+        found = re.fullmatch(r"https://github\.com/([^/]+/[^/]+)/blob/[0-9a-f]{40}/([^?#]+)(\?plain=1)?(#.*)?", one["source"])
         if not found:
             continue
-        try:
-            page = download(f"https://raw.githubusercontent.com/{found[1]}/HEAD/{found[2]}").decode("utf-8", "replace")
-        except Problem as problem:
-            if "404" not in str(problem):           # Not read today: nothing to conclude.
-                continue
-            page = ""
+        address = f"https://raw.githubusercontent.com/{found[1]}/HEAD/{found[2]}"
+        if address not in pages:
+            try:
+                pages[address] = download(address).decode("utf-8", "replace")
+            except Problem as problem:
+                pages[address] = "" if "404" in str(problem) else None
+        if pages[address] is None:                  # Not read today: nothing to conclude.
+            continue
         flat = lambda words: " ".join(re.sub(r"[*_`>]", "", words).split()).lower()   # noqa: E731
-        if flat(risk["quote"]) not in flat(page):
-            gone.append(risk["kind"])
+        if flat(one["quote"]) not in flat(pages[address]) and what not in gone:
+            gone.append(what)
     return gone
 
 
@@ -237,6 +242,8 @@ def app(sheet: dict, repository: dict | None, before: dict | None, icons: list[b
     licence = (repository["licenseInfo"] or {}).get("spdxId")
     kept = {key: sheet[key] for key in sheets.SHOWN if key in sheet}
     icons = icons if icons is not None else []
+    owner = repository.get("owner")
+    kept |= {"owner": {"id": owner["databaseId"], "login": owner["login"], "kind": "organisation" if owner["__typename"] == "Organization" else "person"}} if owner else {}
     return {**kept, "repository": {
         "id": known["id"], "name": repository["nameWithOwner"], "url": repository["url"],
         "archived": repository["isArchived"], "pushed": repository["pushedAt"][:10],
@@ -258,6 +265,9 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
     # Once all the rest is known. What a person wrote is the sheet's of today, even when the last run's facts are kept.
     one.pop("touches", None)
     one |= {"touches": sheet["touches"]} if "touches" in sheet else {}
+    for field in ("purposes", "authors"):
+        one.pop(field, None)
+        one |= {field: sheet[field]} if field in sheet else {}
     quality.add(one, sheet, datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d"))
 
 
@@ -287,7 +297,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
             one = app(sheet, facts[name], before, icons)
             enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder)
             found.append(one)
-            wrong += [{"id": sheet["id"], "problem": f"the {kind} risk is no longer written where it was read: does it still stand?", "shown": True} for kind in unsaid(sheet)]
+            wrong += [{"id": sheet["id"], "problem": f"{what} is no longer written where it was read: does it still stand?", "shown": True} for what in unsaid(sheet)]
         except Problem as problem:
             kept = before if before and not problem.gone else None
             wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept)})
@@ -324,6 +334,7 @@ def main() -> int:
         print("too many sheets failed: nothing written")
         return 1
     today = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
+    relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
     options.out.mkdir(parents=True, exist_ok=True)
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
