@@ -27,7 +27,6 @@
 /* What is said of each, and its two buttons, above the link that covers the row. */
 .camp-line { grid-column: 2 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .app .camp-why { flex: 1 1 100%; margin: 0; color: var(--text); font-weight: 500; }
-.app .camp-why.danger { color: var(--risk); font-weight: 600; } .app .camp-why.brick { color: var(--brick); }
 .camp-tools { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
 .button.small { min-height: 44px; padding: 0 18px; font-size: 1rem; }
 

@@ -1,10 +1,9 @@
 """Where to begin: for each need, the few homebrews of a console most people use, above
 its list; then those that gain the most stars. Nobody chooses them (site/README.md, "Where to
-begin" and "Rising"): they come from the sheets' `purposes`, the quality scale, the risks,
+begin" and "Rising"): they come from the sheets' `purposes`, the quality scale, what each does,
 the downloads and the new stars, each day.
 """
 import quality
-from quality_page import stop
 from site_parts import art, by_popularity, by_use, downloads, left, lit, marks, number, on, rank, rising, said, text, tile
 
 # A need, by its category, and the purposes that answer it best: what most people look for there. None: all of the category.
@@ -24,26 +23,31 @@ SHOWN = 6                   # homebrews that rise
 USED = 1000                 # downloads: with fewer, too early to send a newcomer there
 
 
+def gentle(app: dict) -> bool:
+    """Nothing it does can by itself stop a device from starting or damage it: a file manager that can open the system's files
+    stays, a bootloader does not. A risk its author explains keeps nobody out."""
+    return not set(quality.deep(app)) - {"system"}
+
+
 def fit(app: dict, console: str) -> bool:
-    """Looked after, built for today's system, on the Trail at least, and nothing that can brick a console."""
+    """Looked after, built for today's system, on the Trail at least, and gentle with the device."""
     return (not left(app) and lit(app, console) and (rank(app) or 0) >= quality.LEVELS.index("trail") and downloads(app) >= USED
-            and not app.get("unlocks") and not app.get("warns") and all(risk["kind"] != "brick" for risk in app.get("risks") or []))
+            and not app.get("warns") and gentle(app))
 
 
 def picks(apps: list, console: str) -> dict:
-    """{category: its few homebrews}: those with no documented risk first, then the most downloaded."""
+    """{category: its few homebrews}: the most downloaded."""
     found = {}
     for category, purposes in STARTS.items():
         inside = [app for app in on(apps, console) if app["category"] == category and fit(app, console) and (not purposes or set(purposes) & set(app.get("purposes") or []))]
         if inside:
-            found[category] = sorted(by_use(inside), key=lambda app: bool(app.get("risks")))[:EACH]
+            found[category] = by_use(inside)[:EACH]
     return found
 
 
 def shown(app: dict, language: str, catalog: dict, known: dict, home: str, root: str) -> str:
-    risks = "".join(f'<span>{said(risk, known, language, "what")}{stop(language)}</span>' for risk in app.get("risks") or [])
     return (f'<li>{tile(app, root)}<div><h4><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h4><p>{said(app, known, language)}</p>'
-            f'{f'<p class="start-risk">{marks(app, catalog)} {risks}</p>' if risks else ""}</div></li>')
+            f'{f'<p class="start-deep">{sign}</p>' if (sign := marks(app, catalog)) else ""}</div></li>')
 
 
 def shelf(apps: list, console: str, language: str, catalog: dict, known: dict, home: str, root: str) -> str:
@@ -59,10 +63,9 @@ def shelf(apps: list, console: str, language: str, catalog: dict, known: dict, h
 
 
 def risen(apps: list, console: str) -> list:
-    """Those of a console that gain the most stars for their size. What unlocks a console or can brick it is left to the
+    """Those of a console that gain the most stars for their size. What is not gentle with the device is left to the
     list, where the same order can be asked for: nobody is sent there from the top of a page."""
-    found = [app for app in by_popularity(on(apps, console)) if rising(app) and not left(app) and not app.get("unlocks")
-             and all(risk["kind"] != "brick" for risk in app.get("risks") or [])]
+    found = [app for app in by_popularity(on(apps, console)) if rising(app) and not left(app) and gentle(app)]
     return sorted(found, key=lambda app: -rising(app))[:SHOWN]
 
 
@@ -70,7 +73,7 @@ def rise(apps: list, console: str, language: str, catalog: dict, known: dict, ho
     """What rises, on one line, each with its new stars."""
     cards = "".join(
         f'<li>{tile(app, root)}<div><h4><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h4><p>{said(app, known, language)}</p>'
-        f'{f'<p class="start-risk">{marks(app, catalog)}</p>' if app.get("risks") else ""}'
+        f'{f'<p class="start-deep">{sign}</p>' if (sign := marks(app, catalog)) else ""}'
         f'<p class="new-stars"><b>+{number(app["popularity"]["recent"], language)}</b> {catalog["rise_new"]}</p></div></li>' for app in risen(apps, console))
     if not cards:
         return ""

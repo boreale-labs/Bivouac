@@ -36,7 +36,7 @@ New stars, divided by the square root of the older ones plus 20. Thirty new star
 ## On the site
 
 - A console's list starts in the order of the points. *Rising* is another order. Both work with a category, so for a need.
-- Above the list, a shelf shows up to six that rise. Those that unlock a console, those with a documented `brick` risk and those nobody looks after any more are not put there: a newcomer is not sent to them from the top of a page. They stay in the list, in both orders.
+- Above the list, a shelf shows up to six that rise. Those that unlock a console, those that [touch its system software or its hardware](quality.md#what-asks-for-care) and those nobody looks after any more are not put there: a newcomer is not sent to them from the top of a page. They stay in the list, in both orders.
 - A sheet says its place on each device when it is in the first quarter. Further down it only gives the counts: a place there would say little, and would be unfair to small projects.
 
 ## What it misses

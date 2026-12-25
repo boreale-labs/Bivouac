@@ -120,10 +120,10 @@ class Told(Building):
         with mock.patch.object(journal, "read", side_effect=lambda data, index: (data / "history.json").write_text(json.dumps(history), encoding="utf-8") and read(data, index)):
             return self.build(app(risks=[RISK]), app("torch", file("ps5", None, kind="elf"), risks=[READ]))
 
-    def test_the_page_says_the_risks_first(self):
+    def test_the_page_says_the_days_then_the_precautions(self):
         page = (self.told() / "news" / "index.html").read_text(encoding="utf-8")
-        self.assertLess(page.index('id="risks"'), page.index('id="news"'))
-        risks = page[page.index('id="risks"'):page.index('id="news"')]
+        self.assertLess(page.index('id="news"'), page.index('id="risks"'))
+        risks = page[page.index('id="risks"'):]
         self.assertEqual(re.findall(r'data-id="(\w+)"', risks), ["torch", "lamp"])          # The latest day first.
         self.assertIn("Use it at home.", risks)
         self.assertEqual(re.findall(r'<h3><time datetime="([\d-]+)"', page), ["2026-12-24", "2026-12-23", "2026-12-01"])
@@ -136,7 +136,7 @@ class Told(Building):
         self.assertIn('datetime="2026-12-23"', before)
         self.assertNotIn('datetime="2026-12-01"', before)
         self.assertIn('datetime="2026-12-01"', old)
-        self.assertIn("Noted: ", before[before.index('id="risks"'):before.index('id="news"')])
+        self.assertIn("Noted: ", page[page.index('id="risks"'):])
 
     def test_an_authors_notes_are_written_once(self):
         notes = [{"kind": "text", "spans": [{"text": "The lamp turns."}]}]

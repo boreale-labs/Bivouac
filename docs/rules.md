@@ -50,7 +50,7 @@ No app installs such a file from here: in [the open source](source.md) it has no
 
 Custom firmware, homebrew enablers, the kernel patches that come with them, exploits and their launchers, bootloaders, and what starts another system or works before the console's own does: they are accepted on every console, with three conditions.
 
-- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a notice stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#risks) is shown besides, with its proof.
+- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a line that opens stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#what-asks-for-care) is shown besides, with its proof.
 - **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
 - **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 
@@ -108,7 +108,7 @@ These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Pla
 
 ## Quality and risks
 
-Each homebrew has a level, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation.
+Each homebrew has a level and a grade out of five, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation: it lowers no grade and no place in a list, since an author who says nothing would gain by it. What asks for care is marked from what a homebrew does, by the same signs for all ([the list](quality.md#what-asks-for-care)).
 
 [Popularity](popularity.md) stands apart: it orders the lists, from GitHub's public counts, and says nothing of quality or safety.
 

@@ -1,4 +1,4 @@
-"""The page of the news: the risks first, then day after day the homebrews that came in, those
+"""The page of the news: day after day the homebrews that came in, those
 whose project stopped or whose level moved (journal.py), and the releases, each on two lines. The
 latest week is open, those before it wait behind a button each. The authors' words are the same in every
 language: they are written once (notes()), and news.js asks for them when one is opened. It also filters
@@ -79,7 +79,7 @@ def folded(items: list, shown: int, css: str, catalog: dict) -> str:
 
 @kept
 def dangers(index: dict) -> list:
-    """[(day, homebrew, its risks of that day)]: the latest day first, then the gravest. A documented risk has its own day; the
+    """[(day, homebrew, its risks of that day)]: the latest day first. A documented risk has its own day; the
     one read in a file, the day of the run that saw it."""
     found, first = {}, start(index)
     seen = {one["id"]: one["at"][:10] for one in reversed(index["journal"]["changes"]) if one["kind"] == journal.RISK and one.get("read")}
@@ -88,8 +88,7 @@ def dangers(index: dict) -> list:
             day = seen.get(app["id"]) if risk.get("read") else risk["date"]
             if day and day >= first and risk["kind"] in quality.RISKS:
                 found.setdefault((day, app["id"]), (day, app, []))[2].append(risk)
-    grave = lambda one: min(quality.RISKS.index(risk["kind"]) for risk in one[2])   # noqa: E731
-    return sorted(sorted(found.values(), key=lambda one: (grave(one), one[1]["name"].lower())), key=lambda one: one[0], reverse=True)
+    return sorted(sorted(found.values(), key=lambda one: one[1]["name"].lower()), key=lambda one: one[0], reverse=True)
 
 
 def danger(day: str, app: dict, risks: list, language: str, catalog: dict, known: dict, home: str) -> str:
@@ -99,8 +98,9 @@ def danger(day: str, app: dict, risks: list, language: str, catalog: dict, known
     what = "".join(f'<p>{said(risk, known, language, "what")}{stop}</p>' for risk in risks)
     safe = "".join(f'<p>{said(risk, known, language, "protect")}{stop}</p>' for risk in risks)
     consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
+    kinds = "".join(f'<span class="noted">{art.NOTE}{catalog[f"risk_{kind}"]}</span>' for kind in dict.fromkeys(risk["kind"] for risk in risks))
     return (f'<li class="app" {data(app)}>{tile(app, site_root(home, language))}<div class="app-what"><h3><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h3>{what}</div>'
-            f'<div class="app-state">{marks({"risks": risks}, catalog)}<small class="consoles">{consoles}</small></div><small class="app-version"><span>{catalog["news_noted"].replace("{date}", when(day, language))}</span></small>'
+            f'<div class="app-state">{kinds}<small class="consoles">{consoles}</small></div><small class="app-version"><span>{catalog["news_noted"].replace("{date}", when(day, language))}</span></small>'
             f'<div class="app-more safe"><strong>{catalog["risk_protect"]}</strong>{safe}</div></li>')
 
 
@@ -120,7 +120,7 @@ def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
     own = f' data-notes="{app["id"]}"' if file.get("notes_blocks") else ""
     crash = [one["console"] for one in app["files"] if one["status"] == "may-crash"]
     where = "" if len(crash) == len(app["files"]) else ", ".join(CONSOLES[one] for one in crash) + ": "
-    risky = marks(app, catalog, without_read=True) + (state("may-crash", catalog, where) if crash else "")
+    risky = marks(app, catalog) + (state("may-crash", catalog, where) if crash else "")
     consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     return (f'<li class="app brief" {data(app)} data-key="{app["id"]}@{file["console"]}" data-version="{text(file["version"])}">{tile(app, site_root(home, language))}'
             f'<div class="app-what"><h4><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h4><p>{said(app, known, language)}</p></div>'

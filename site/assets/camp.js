@@ -162,7 +162,7 @@
     const empty = !Object.keys(read().apps).length;
     follow();
     const [now, told] = empty ? [{}, { at: "", of: new Map() }] : await Promise.all([latest(), changes()]);
-    // Its sheet is read: what changed is seen, its risks are at the top.
+    // Its sheet is read: what changed is seen, what to know is at the top.
     const here = told.at && !kept ? all(".keep").flatMap((button) => button.dataset.keys.split(" ")).filter(has) : [];
     if (here.some((key) => read().looked[key] !== told.at)) change((_, looked) => { for (const key of here) looked[key] = told.at; });
     started(told);
@@ -175,7 +175,7 @@
     for (const link of all(".nav-camp, .nav-button")) link.querySelector(".camp-dot")?.remove();
     if (fresh.size) {
       for (const link of all(".nav-camp, .nav-button")) {
-        const mark = element("i", risks ? "camp-dot risk" : "camp-dot");
+        const mark = element("i", "camp-dot");
         if (link.matches(".nav-camp")) mark.append(element("span", "sr", words));
         link.append(mark);
       }
@@ -236,7 +236,7 @@
     return url.href;
   };
 
-  // What changed since the visitor's last look, in words: a new risk before anything else.
+  // What changed since the visitor's last look, in words: a new precaution before anything else.
   let told = { at: "", of: new Map() };
   let risks = {};
   // What the page shows, when it is not the site's own answer: the copy, and those of the camp or of the link it lacks.
@@ -245,8 +245,8 @@
   const changed = (key) => unseen(told, read().looked, key);
   const since = (key) => {
     const said = { risk: ({ risk }) => words[`risk_${risk}`], left: () => words.rel_left, back: () => words.news_back, cleared: ({ risk }) => words.news_cleared.replace("{risk}", () => words[`risk_${risk}`] ?? risk) };
-    return [...changed(key)].sort((a, b) => TOLD.indexOf(a.kind) - TOLD.indexOf(b.kind)).map((one) => [one.kind === "risk" ? one.risk : "", said[one.kind](one)]).filter(([, what]) => what)
-      .map(([risk, what]) => ({ risk, said: words.camp_since.replace("{what}", () => what) }));
+    return [...changed(key)].sort((a, b) => TOLD.indexOf(a.kind) - TOLD.indexOf(b.kind)).map((one) => said[one.kind](one)).filter(Boolean)
+      .map((what) => words.camp_since.replace("{what}", () => what));
   };
 
   const line = (key, why, visiting) => {
@@ -254,7 +254,7 @@
     const row = app.make("h3");
     const { apps } = read();
     const said = element("div", "camp-line");
-    for (const one of why) said.append(element("p", one.risk ? `camp-why danger ${one.risk}` : "camp-why", one.said ?? one));
+    for (const one of why) said.append(element("p", "camp-why", one));
     // What can happen, and what to do about it, on the page itself: it is there to be read without internet too.
     for (const [what, protect] of risks[app.id] ?? []) {
       const line = element("p", "camp-risk");
@@ -296,10 +296,10 @@
         ...(row.after ? [`${words.camp_after.replace("{name}", () => row.after)}${row.too ? ` ${words.rel_too_quiet}` : ""}`] : []),
         ...(row.instead ? [words.rel_camp.replace("{names}", () => row.instead)] : [])];
     };
-    // The gravest first (site_parts.py, order): a brick before a crash, a crash before a pair that does not go together.
-    const grave = (key) => Math.floor((rows.get(key).risk ?? 0) / 10);
-    const alarming = (key) => Number(!visiting && changed(key).some(({ kind }) => kind === "risk"));
-    const attention = keys.filter((key) => reasons(key).length || rows.get(key).danger || rows.get(key).state === "risk").sort((a, b) => alarming(b) - alarming(a) || grave(b) - grave(a));
+    // What is new to the visitor first, then a file that may crash. A risk its author documents is in its row, and moves nothing.
+    const crash = (key) => Number(rows.get(key).state === "risk");
+    const news = (key) => Number(!visiting && changed(key).some(({ kind }) => kind === "risk"));
+    const attention = keys.filter((key) => reasons(key).length || news(key) || crash(key)).sort((a, b) => news(b) - news(a) || crash(b) - crash(a));
     const fresh = visiting ? [] : keys.filter((key) => (apps[key] !== rows.get(key).version || changed(key).length) && !attention.includes(key));
     const rest = keys.filter((key) => !attention.includes(key) && !fresh.includes(key));
     const why = (key) => [...(visiting ? [] : since(key)), ...(visiting || apps[key] === rows.get(key).version ? [] : [words.camp_new_for.replace("{version}", () => rows.get(key).version)]), ...reasons(key)];

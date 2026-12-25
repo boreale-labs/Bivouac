@@ -42,8 +42,8 @@ def rows(index: dict, console: str, catalog: Words) -> list:
         file = newest(app, console)
         facts = {
             "id": app["id"], "name": app["name"], "version": file["version"], "category": app["category"], "words": english(app),
-            "date": file["date"], "downloads": (app.get("life") or {}).get("downloads"), "state": STATES.get(file["status"]), "level": rank(app), "risk": order(app), "rising": rising(app),
-            "reach": (app.get("touches") or {}).get("reach"), "rivals": apart[app["id"]], **relations_page.after(app, names), "danger": bool(app.get("risks")),
+            "date": file["date"], "downloads": (app.get("life") or {}).get("downloads"), "state": STATES.get(file["status"]), "level": rank(app), "grade": quality.grade(app), "depth": order(app), "rising": rising(app),
+            "reach": (app.get("touches") or {}).get("reach"), "rivals": apart[app["id"]], **relations_page.after(app, names),
         }
         lines.append({**{key: value for key, value in facts.items() if value}, "tile": tile(app, ROOT), "row": facts_row(app, EVERY, catalog, {}, HOME, level=2, console=console)})
     return lines
