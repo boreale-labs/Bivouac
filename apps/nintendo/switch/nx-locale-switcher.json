@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nx-locale-switcher",
+  "name": "NX Locale Switcher",
+  "summary": "Sets the language and the region of each game",
+  "category": "system",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 347497591,
+    "name": "HamletDuFromage/nx-locale-switcher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-locale-switcher.nro"
+    }
+  ],
+  "know": "Only works with Atmosphère.",
+  "touches": {
+    "read": "3cc1456bd7f6ea6ad3fd92b986fefa6b8fb001a5",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/HamletDuFromage/nx-locale-switcher#readme"
+}

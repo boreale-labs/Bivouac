@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "autorun",
+  "name": "Autorun",
+  "summary": "Runs Windows games and programs",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1371675550,
+    "name": "autorunhq/autorun"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "autorun-*.zip"
+    }
+  ],
+  "needs": "Your own PC games",
+  "know": "Experimental: some games run well, many start and then stop, say its authors.",
+  "features": [
+    "Translates PC programs, 32-bit and 64-bit",
+    "Downloads the Windows files that the games need",
+    "Offers a fix for the games that need one"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/autorunhq/autorun#readme"
+}

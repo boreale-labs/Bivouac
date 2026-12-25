@@ -4,7 +4,7 @@ The sheets people write (`apps/`, on `main`), the list of those withdrawn, and t
 
 An app that shows or installs homebrew reads the same facts cut in small files, in a format others can publish too: [the open format](source.md).
 
-## A sheet, `apps/<id>.json`
+## A sheet, `apps/<family>/<console>/<id>.json`
 
 ```json
 {
@@ -48,7 +48,8 @@ These are optional too. A person writes them from the project's own repository, 
 | `purposes` | one or more codes from the list in `tools/sheets.py` (`PURPOSES`): what one uses it for. Two homebrews with a purpose in common are [similar](relations.md#similar) |
 | `relations[]` | what its author says of another homebrew: `kind`, `to`, the `quote`, word for word, and its `source` ([the relations](relations.md)) |
 | `authors[]` | `{login, quote, source}`: a GitHub account the project names as an author, beside the one that owns the repository |
-| `shots` | up to four captures, by their path in the repository ([the rules](rules.md#pictures)) |
+| `shots` | up to four captures ([the rules](rules.md#pictures)): each a path in the repository, or `{path, version}` when the picture shows its version. `{url, version}` for one the README shows from GitHub's attachments or Imgur; it is left out once the README no longer has that address |
+| `shots_elsewhere` | the address of a page of its repository where the author shows pictures, when Bivouac cannot take them |
 | `logo` | a picture's path in the repository, when the program carries no icon of its own; `false`: draw Bivouac's tile |
 | `touches` | what a person read in its source code, at the commit `read`: `changes[]`, each a `what` and `where` (`path#L12`), empty when nothing was found and absent when nobody has looked; `listens`, `how` it is reachable from the network (`no`, `guarded` by a password or a pairing, or `open`) and `where`. `what` is one of `system`, `titles`, `shortcut`, `accounts`, `saves`, `settings`, `home`, `modules`, `services`, `memory` and `clocks` ([the scale](quality.md#what-it-changes-on-the-console)) |
 | `risks[]` | a documented risk ([the scale](quality.md#risks)): its `kind` (`brick`, `crash` or `security`), `what` can happen and how to `protect` oneself (130 characters each at most, no full stop), the `quote` it rests on, word for word, its `source` and `date`, and the `system` versions concerned (`{min, max}`) when it is not all |
@@ -56,6 +57,17 @@ These are optional too. A person writes them from the project's own repository, 
 `summary`, `needs`, `know`, `features`, what each control does and a risk's `what` and `protect` are translated in `site/summaries/`.
 
 Versions, dates, licenses and what follows are not written by hand: the daily run reads them.
+
+### Its folder
+
+| Family | Folders |
+|---|---|
+| `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/` |
+| `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/` |
+
+A homebrew has one sheet, even for several consoles or two families: it goes in the folder of **the first console of its `files`**, and the site lists it under each of them. Adding a console after the first does not move it. An `id` is used once, whatever the folder: it makes the page's address, which does not depend on where the sheet is.
+
+`tools/check.py` refuses a sheet in another folder, and `tools/check.py --move` puts each one in its place. One more family is a line in `FAMILIES` of `tools/sheets.py`.
 
 ## `index.json`, on the `data` branch
 
@@ -94,15 +106,26 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `..modules[]` | the system modules: `id` (their number), `path`, `kernel` (the oldest accepted, or `null`), `boot` (starts with the console) |
 | `..places[]` | where the archive's files go on the SD card: `path`, `files`, `size` |
 | `..files`, `..unpacked` | how many files, and their size once unpacked |
-| `life` | the repository's life, absent when GitHub never gave it. Two hundred are read in one run, those read the longest ago first, so it may be a few days old: `read` is the day (absent before 25 December 2026). Then `created`, `forks`, `people` (accounts with a commit; `null`: not said), `commits_year`, `issues` (open, `null` when closed to all), `discussions`, `answered` (of the last issues others opened, over a month old: how many were `asked`, and `given` an answer or closed; `null`: not said), `languages[]` (`name`, `share`), `origin` (the repository it was forked from), `downloads`, and `releases[]`, oldest first: `version`, `date`, `prerelease`, `downloads` (of the files the sheet names; `null` when it has none) |
+| `life` | the repository's life, absent when GitHub never gave it. Two hundred are read in one run, those read the longest ago first, and none twice in three days, so it may be a few days old: `read` is the day (absent before 25 December 2026). Then `created`, `forks`, `people` (accounts with a commit; `null`: not said), `commits_year`, `issues` (open, `null` when closed to all), `discussions`, `answered` (of the last issues others opened, over a month old: how many were `asked`, and `given` an answer or closed; `null`: not said), `languages[]` (`name`, `share`), `origin` (the repository it was forked from), `downloads`, and `releases[]`, oldest first: `version`, `date`, `prerelease`, `downloads` (of the files the sheet names; `null` when it has none) |
 | `quality` | the [quality scale](quality.md): its `level` (`valley`, `trail`, `ridge` or `summit`) and `rules[]`, in the order to show: `id`, the `level` that asks for it, `area` (`security`, `compatibility`, `upkeep` or `openness`), `status` (`met`, `missing`, `exempt` or `unknown`), and maybe a `value`, a `source` and a `date` |
 | `touches` | the sheet's, each change with the address of its proof (`source`), and `reach`: `storage`, `data`, `running` or `files`, the furthest it goes. Absent when nobody has looked |
 | `risks[]` | the sheet's, the gravest first, and the one read in a file that may crash (`read` is `true`). Show them before any download, whatever the level; empty when none is documented |
-| `pictures` | absent without any: `icon` (`file`, its `source` in the repository or `null` for the program's own, `hue` in degrees of OKLCH or `null` for a grey one) and `shots[]` (`file`, `small`, `source`, `width`, `height`). The files are in `pictures/`, on the same branch |
+| `pictures` | absent without any: `icon` (`file`, its `source` in the repository or `null` for the program's own, `hue` in degrees of OKLCH or `null` for a grey one), `shots[]` and maybe `elsewhere`, the page where the author shows others. The files are in `pictures/`, on the same branch, and their paths start from its root |
+| `pictures.shots[]` | four at most, those of the current version first |
+| `.file`, `.small` | the capture, WebP: 1120 pixels wide at most, and 640 for a phone or a console (40 KB at most). The same file when the original is no wider |
+| `.width`, `.height` | of `file`, to keep its place before it loads |
+| `.by` | `author`, or `bivouac` for one Bivouac made from the program's PC version. More may come: a reader ignores a value it does not know |
+| `.source`, `.page` | where it is in the author's repository, or its address in the README (`null` for Bivouac's own), and the page to credit |
+| `.version`, `.taken` | the version it shows and the day it was made or last changed; `null`: not known |
+| `.behind` | whether a stable version came since. By the version when it is known; failing that by the date, more than 30 days before the last stable release. `null`: not known |
 
 `history.json` is `{schema, weeks}`: one point a week, `{date, apps}`, each homebrew's `downloads` and `stars` that day. GitHub only gives today's.
 
 `report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index).
+
+## `captures.json`, on the `captures` branch
+
+Bivouac's own captures, before they are made small: `{schema, apps}`, each homebrew's `version`, day (`taken`), `files[]` and the fingerprint of its `recipe`. `tools/capture.py` writes it; the daily run reads it.
 
 ## `authors.json`, on `main`
 

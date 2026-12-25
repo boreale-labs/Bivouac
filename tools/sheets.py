@@ -1,4 +1,4 @@
-"""The sheets (apps/<id>.json): one homebrew each, accepted by a person.
+"""The sheets (apps/<family>/<console>/<id>.json): one homebrew each, accepted by a person.
 Their format is in docs/format.md; tools/check.py says what is wrong with them.
 """
 import json
@@ -13,7 +13,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
-CONSOLES = ("switch", "switch2", "ps4", "ps5")
+# The folders of apps/: a family, then a console.
+FAMILIES = {"nintendo": ("switch", "switch2"), "playstation": ("ps4", "ps5")}
+CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
@@ -45,15 +47,29 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors")
-FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "touches", "risks", "relations", *MORE}
+FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", "closed", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
+HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
+
+
+def place(sheet: dict) -> str:
+    """Where a sheet goes: the folder of the first console of its `files`. A homebrew
+    for several consoles has one sheet, and a console added later does not move it."""
+    console = sheet["files"][0]["console"]
+    family = next(family for family, consoles in FAMILIES.items() if console in consoles)
+    return f"apps/{family}/{console}/{sheet['id']}.json"
+
+
+def paths(folder: Path = ROOT / "apps") -> list[Path]:
+    """Every sheet's file, by id, whatever its folder."""
+    return sorted(folder.rglob("*.json"), key=lambda path: path.name)
 
 
 def load(folder: Path = ROOT / "apps") -> list[dict]:
     """Every sheet, by id. One of a newer schema counts as absent."""
-    found = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(folder.glob("*.json"))]
+    found = [json.loads(path.read_text(encoding="utf-8")) for path in paths(folder)]
     return [sheet for sheet in found if sheet.get("schema") == SCHEMA]
 
 
@@ -102,8 +118,13 @@ def more(sheet: dict) -> list[str]:
     if "authors" in sheet and not (isinstance(sheet["authors"], list) and sheet["authors"] and all(relations.author(one) for one in sheet["authors"])):
         wrong.append("each of `authors` is {login, quote, source}: a co-author, besides the repository's owner")
     shots, logo = sheet.get("shots", []), sheet.get("logo", False)
-    if not isinstance(shots, list) or len(shots) > 4 or not all(path(one) for one in shots) or not (logo is False or path(logo)):
-        wrong.append("`shots` (four at most) and `logo` are pictures' paths in the repository; `logo` may be false")
+    if not isinstance(shots, list) or len(shots) > 4 or not all(picture(one) for one in shots):
+        wrong.append("`shots` is four pictures at most, each a path in the repository, or {path or url, version} (docs/format.md)")
+    if not (logo is False or path(logo)):
+        wrong.append("`logo` is a picture's path in the repository, or false")
+    if "shots_elsewhere" in sheet and not (isinstance(sheet["repository"], dict) and re.fullmatch(
+            rf"https://github\.com/{re.escape(str(sheet['repository'].get('name')))}[/#]\S+", str(sheet["shots_elsewhere"]))):
+        wrong.append("`shots_elsewhere` is the address of a page of its repository that shows pictures")
     if "touches" in sheet and not touches(sheet["touches"]):
         wrong.append("`touches` is {read, changes, listens} (docs/format.md)")
     if "risks" in sheet and not (isinstance(sheet["risks"], list) and sheet["risks"] and all(risk(one) for one in sheet["risks"])):
@@ -140,6 +161,19 @@ def path(value) -> bool:
 def plain(install):
     """An `install` whose `from` may have a `*`, for a folder named after the version."""
     return {**install, "from": str(install["from"]).replace("*", "x")} if isinstance(install, dict) and "from" in install else install
+
+
+def shot(value: str | dict) -> dict:
+    """A capture as a sheet names it: {path} in the repository or {url} its README shows, and maybe the `version` it shows."""
+    return value if isinstance(value, dict) else {"path": value}
+
+
+def picture(value) -> bool:
+    if isinstance(value, str):
+        return path(value)
+    if not isinstance(value, dict) or set(value) - {"version"} not in ({"path"}, {"url"}) or not line(value.get("version", "-"), 40):
+        return False
+    return path(value["path"]) if "path" in value else bool(re.fullmatch(rf"https://({HOSTS})/[\w./-]+", str(value["url"])))
 
 
 def problems(name: str, sheet: dict) -> list[str]:

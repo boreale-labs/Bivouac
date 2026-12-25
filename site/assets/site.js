@@ -2,7 +2,7 @@
 // said from today, a fingerprint copied, and an author's repository looked up. Every page reads whole without it.
 (() => {
   "use strict";
-  const { page, lang } = document.body.dataset;
+  const { page, lang, root } = document.body.dataset;
   const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
   const still = matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -24,55 +24,81 @@
       time.textContent = said.format(-days, "day");
     }
   };
-  recent(document);
-  // The camp's rows come after the page (camp.js).
-  document.addEventListener("rows", (event) => recent(event.detail));
 
-  for (const button of all(".copy")) {
-    if (!navigator.clipboard) break;
-    const label = button.textContent;
-    button.hidden = false;
-    button.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(button.dataset.copy); } catch { return; }
-      button.textContent = button.dataset.done;
-      button.classList.add("done");
-      setTimeout(() => { button.textContent = label; button.classList.remove("done"); }, 1800);
-    });
-  }
+  const copies = (inside) => {
+    for (const button of navigator.clipboard ? all(".copy", inside) : []) {
+      const label = button.textContent;
+      button.hidden = false;
+      button.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(button.dataset.copy); } catch { return; }
+        button.textContent = button.dataset.done;
+        button.classList.add("done");
+        setTimeout(() => { button.textContent = label; button.classList.remove("done"); }, 1800);
+      });
+    }
+  };
 
   // The tile of the homebrew opened goes to its sheet, and back.
-  for (const link of all(".app a")) {
-    link.addEventListener("click", () => {
-      if (page === "sheet") return;                 // Its own tile has the name already.
-      for (const tile of all(".app .tile")) tile.style.viewTransitionName = "";
-      link.closest(".app").querySelector(".tile").style.viewTransitionName = "tile";
-    });
-  }
+  const tiles = (inside) => {
+    if (page === "sheet") return;                   // Its own tile has the name already.
+    for (const link of all(".app-what a", inside)) {
+      link.addEventListener("click", () => {
+        for (const tile of all(".app .tile")) tile.style.viewTransitionName = "";
+        link.closest(".app").querySelector(".tile").style.viewTransitionName = "tile";
+      });
+    }
+  };
 
-  // A capture, whole, over the page: the arrows go to the next one, any press closes it.
+  const ready = (inside) => { recent(inside); copies(inside); tiles(inside); };
+  ready(document);
+  // What comes after the page: a row of a list, the rest of a sheet (once.js).
+  document.addEventListener("rows", (event) => ready(event.detail));
+
+  // A capture, whole, over the page: the arrows, the keys or a finger go to the next one, a press beside it closes it.
   const shots = document.querySelector("#shots");
-  if (shots && window.HTMLDialogElement) {
-    const links = all("a", shots);
+  const links = shots ? all("a.shot", shots) : [];
+  if (links.length && window.HTMLDialogElement) {
     const viewer = document.createElement("dialog");
     const picture = document.createElement("img");
-    const close = document.createElement("button");
+    const said = document.createElement("div");
+    const button = (name, sign, press) => {
+      const one = document.createElement("button");
+      one.type = "button";
+      one.className = name;
+      one.textContent = sign;
+      one.setAttribute("aria-label", shots.dataset[name]);
+      one.addEventListener("click", press);
+      return one;
+    };
     let at = 0;
+    let from = null;
     const show = (index) => {
       at = (index + links.length) % links.length;
       const small = links[at].firstElementChild;
-      Object.assign(picture, { src: links[at].href, alt: small.alt, width: small.getAttribute("width"), height: small.getAttribute("height") });
+      const facts = links[at].nextElementSibling;
+      // The small one, already here, holds the place until the whole one is.
+      picture.style.backgroundImage = `url("${small.currentSrc || small.src}")`;
+      picture.removeAttribute("src");
+      Object.assign(picture, { alt: small.alt, width: small.getAttribute("width"), height: small.getAttribute("height"), src: links[at].href });
+      said.replaceChildren(...(facts ? [facts.cloneNode(true)] : []));
       viewer.setAttribute("aria-label", small.alt);
     };
     viewer.className = "viewer";
-    close.type = "button";
-    close.textContent = "×";
-    close.setAttribute("aria-label", shots.dataset.close);
-    viewer.append(picture, close);
+    viewer.append(picture, said, button("close", "×", () => viewer.close()));
+    if (links.length > 1) viewer.append(button("before", "‹", () => show(at - 1)), button("next", "›", () => show(at + 1)));
     document.body.append(viewer);
-    viewer.addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", (event) => {
+      if (event.target === viewer) viewer.close();
+    });
     viewer.addEventListener("keydown", (event) => {
       const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
       if (step) show(at + step);
+    });
+    viewer.addEventListener("touchstart", (event) => { from = event.touches.length === 1 ? event.touches[0].clientX : null; }, { passive: true });
+    viewer.addEventListener("touchend", (event) => {
+      const moved = from === null ? 0 : event.changedTouches[0].clientX - from;
+      from = null;
+      if (Math.abs(moved) > 48 && links.length > 1) show(at + (moved < 0 ? 1 : -1));
     });
     links.forEach((link, index) => link.addEventListener("click", (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
@@ -135,7 +161,7 @@
   // For authors: the sheet a repository already has, or else the form, told which repository.
   const own = document.querySelector(".own");
   if (own) {
-    const apps = JSON.parse(own.dataset.apps);
+    const sheets = () => fetch(`${root}apps/repositories.json`).then((answer) => answer.json()).then((found) => (found.schema === 1 ? found.apps : {})).catch(() => ({}));
     const said = own.querySelector(".own-said");
     const known = own.querySelector(".own-known");
     const field = own.elements.repository;
@@ -147,7 +173,7 @@
       field.removeAttribute("aria-invalid");
       known.hidden = true;
     });
-    own.addEventListener("submit", (event) => {
+    own.addEventListener("submit", async (event) => {
       event.preventDefault();
       const [, repository] = field.value.trim().match(/^(?:https?:\/\/)?(?:www\.)?(?:github\.com\/)?([a-z\d-]+\/[\w.-]+?)(?:\.git)?\/?(?:[/?#]\S*)?$/i) ?? [];
       if (!repository) {
@@ -156,7 +182,7 @@
         field.focus();
         return;
       }
-      const [id, name] = apps[repository.toLowerCase()] ?? [];
+      const [id, name] = (await sheets())[repository.toLowerCase()] ?? [];
       if (!id) {
         location.href = told(own.dataset.add, { title: `Add: ${repository.split("/")[1]}`, repository: `https://github.com/${repository}` });
         return;
@@ -175,10 +201,21 @@
   const none = document.querySelector(".none");
   const found = document.querySelector(".found");
   const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  const apps = all(".app", list).map((item, index) => ({
-    item, index, words: plain(item.dataset.words), name: item.querySelector("h2").textContent, downloads: Number(item.dataset.downloads), category: item.dataset.category,
-    state: item.dataset.state, level: Number(item.dataset.level), risk: Number(item.dataset.risk), reach: item.dataset.reach,
-  }));
+  // The page has the first rows; the others, and what they are all sorted and searched by, come when something is asked of the list.
+  const rows = new Map(all(".app", list).map((row) => [row.dataset.id, row]));
+  const total = Number(filters.dataset.total);
+  let apps = null;
+  let telling = null;
+  const load = async (words) => {
+    apps ??= (await window.once.rows(filters.dataset.console)).map((app, index) => ({ downloads: 0, level: 0, risk: 0, ...app, index }));
+    if (!words || telling) return;
+    telling = await window.once.found();
+    for (const app of apps) app.said = plain(telling(app));
+  };
+  const rowOf = (app) => {
+    if (!rows.has(app.id)) rows.set(app.id, app.make());
+    return rows.get(app.id);
+  };
   const chips = all(".chip", filters).map((chip) => ({ chip, value: chip.querySelector("input").value, count: chip.querySelector("small") }));
 
   const read = () => ({
@@ -188,16 +225,28 @@
   });
   // A documented risk weighs 10 or more (site_parts.py, order).
   const risky = { none: (app) => app.risk < 10, known: (app) => app.risk >= 10, files: (app) => app.risk < 10 && app.reach === "files" };
-  const fits = (app, now, words) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true) && words.every((word) => app.words.includes(word));
+  const fits = (app, now, words) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true) && words.every((word) => app.said.includes(word));
 
   const more = document.querySelector(".more-of");
-  let most = 40;
-  more.addEventListener("click", () => {
-    const next = most;
+  const FIRST = 40;
+  let most = FIRST;
+  more.addEventListener("click", async (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    const next = Math.min(most, list.children.length);
     most = Infinity;
-    show();
-    all(".app:not([hidden])", list)[next]?.querySelector("a").focus();
+    if (await update()) list.children[next]?.querySelector("a").focus();
   });
+
+  // Shows what is asked, once what it takes is here; only the last thing asked. Without the network, the page with every name.
+  let asked = 0;
+  async function update(smooth = false) {
+    const mine = ++asked;
+    try { await load(Boolean(filters.elements.q.value.trim())); } catch { location.href = more.querySelector("a").href; return false; }
+    if (mine !== asked) return false;
+    if (smooth && document.startViewTransition && !still.matches) document.startViewTransition(show); else show();
+    return true;
+  }
 
   function show() {
     const now = read();
@@ -208,8 +257,7 @@
       level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index }[now.sort]
       ?? ((a, b) => a.index - b.index);
     // The first ones, then all: several hundred rows are heavy for a phone.
-    let place = 0;
-    list.append(...[...apps].sort(order).map((app) => { app.item.hidden = !shown.has(app) || ++place > most; return app.item; }));
+    list.replaceChildren(...[...shown].sort(order).slice(0, most).map(rowOf));
     more.hidden = shown.size <= most;
     for (const { chip, value, count } of chips) {
       const number = value ? matching.filter((app) => app.category === value).length : matching.length;
@@ -248,18 +296,21 @@
   kept.set(filters.dataset.console);
   reset(new URLSearchParams(location.search));
   filters.classList.add("ready");
-  show();
+  more.hidden = total <= FIRST;
+  if (Object.values(read()).some(Boolean)) update();
   filters.querySelector(".chip input:checked").closest(".chip").scrollIntoView({ block: "nearest", inline: "center" });
   filters.addEventListener("submit", (event) => { event.preventDefault(); document.activeElement.blur(); });
-  filters.addEventListener("input", (event) => { if (event.target.name === "q") show(); });
+  filters.addEventListener("input", (event) => { if (event.target.name === "q") update(); });
+  // The words to search are on their way before the first letter.
+  filters.elements.q.addEventListener("focus", () => load(true).catch(() => {}), { once: true });
   filters.addEventListener("change", (event) => {
     if (event.target.name === "q") return;
     // A choice: the list goes from one to the other. Not for each letter typed.
-    if (document.startViewTransition && !still.matches) document.startViewTransition(show); else show();
+    update(true);
   });
   none.querySelector("button").addEventListener("click", () => {
     reset(new URLSearchParams());
-    show();
+    update();
     filters.elements.q.focus();
   });
 })();

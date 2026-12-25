@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "xpsemu",
+  "name": "XPSemu",
+  "summary": "Emulator of the first Xbox",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1399188224,
+    "name": "ZiZc3/XPSemu"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA97358.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "features": [
+    "Runs the game's code directly on the console's processor",
+    "Resolution up to 10 times the original"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "You need a PS5 with **kstuff** running, and **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**.",
+      "source": "https://github.com/ZiZc3/XPSemu/blob/eb2704be22792747adee08779bb6fb3a65f69a0c/README.md?plain=1#L112"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "You need a PS5 with **kstuff** running, and **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**.",
+      "source": "https://github.com/ZiZc3/XPSemu/blob/eb2704be22792747adee08779bb6fb3a65f69a0c/README.md?plain=1#L112"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/ZiZc3/XPSemu/tree/HEAD/ps5/screenshots"
+}

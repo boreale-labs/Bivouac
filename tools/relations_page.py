@@ -6,14 +6,12 @@ An index made before the relations has none of its fields: nothing is shown then
 """
 import json
 import re
-from datetime import date
 from pathlib import Path
 
-import boreale_site as boreale
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, GITHUB, author_address, level_mark, link, listing, on, site_root, text, tile
+from site_parts import CONSOLES, GITHUB, day, kept, level_mark, link, listing, on, site_root, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -25,6 +23,7 @@ def links(app: dict, kind: str) -> list:
     return (app.get("links") or {}).get(kind, [])
 
 
+@kept
 def by_id(index: dict) -> dict:
     return {app["id"]: app for app in index["apps"]}
 
@@ -79,7 +78,7 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
     if left:
         named = any(one["how"] == "successor" for one in found)
         key = "rel_archived" if state["state"] == "archived" else "rel_ended" if named else "rel_quiet"
-        why = f'<p>{catalog[key].replace("{date}", boreale.day(date.fromisoformat(app["repository"]["pushed"]), language))}</p>'
+        why = f'<p>{catalog[key].replace("{date}", day(app["repository"]["pushed"], language))}</p>'
     lines, root = [], site_root(home, language)
     for one in found:
         if f"rel_how_{one['how']}" not in catalog:
@@ -138,10 +137,14 @@ def needs(app: dict, index: dict, language: str, catalog: dict, home: str) -> st
 
 # ---- Those like it.
 
-def similar(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+def alike(app: dict, index: dict) -> list:
     """The best rated first, then the closest: the index gives the order."""
     apps = by_id(index)
-    found = [apps[one["id"]] for one in links(app, "similar") if one["id"] in apps]
+    return [apps[one["id"]] for one in links(app, "similar") if one["id"] in apps]
+
+
+def similar(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    found = alike(app, index)
     if not found:
         return ""
     consoles = {file["console"] for file in app["files"]}
@@ -168,6 +171,7 @@ def login_of(app: dict) -> str:
     return app["repository"]["name"].split("/")[0]
 
 
+@kept
 def authors(index: dict) -> dict:
     """{address: {login, kind, own, others, shared}}: their projects, those made from someone else's, those they had a hand in."""
     found = {}
@@ -190,14 +194,26 @@ def all_of(one: dict) -> list:
     return [*one["own"], *one["others"], *one["shared"]]
 
 
-def with_pages(everyone: dict) -> dict:
-    """Those with a page of their own: two homebrews at least. A page for one would only repeat its sheet."""
-    return {name: one for name, one in everyone.items() if len(all_of(one)) > 1}
+@kept
+def paged(index: dict) -> dict:
+    """The authors with a page: those of several homebrews. One homebrew is what its sheet already says."""
+    return {name: one for name, one in authors(index).items() if len(all_of(one)) > 1}
 
 
-def co_authors(app: dict, catalog: dict, home: str) -> str:
+def moves(index: dict) -> dict:
+    """{an account's former name: the author who has a page under today's}."""
+    everyone = authors(index)
+    return {slug(old): one for name, one in paged(index).items() for old in former().get(name, []) if slug(old) not in everyone}
+
+
+def to(login: str, index: dict, home: str) -> str:
+    """Where an author's name leads: their page, or their account."""
+    return f"{home}author/{slug(login)}/" if slug(login) in paged(index) else f"https://github.com/{text(login)}"
+
+
+def co_authors(app: dict, index: dict, catalog: dict, home: str) -> str:
     """Those the project names beside its owner."""
-    named = [f'<a href="{author_address(app, one["login"], home)}">{text(one["login"])}</a>' for one in app.get("authors", []) if slug(one["login"]) != slug(login_of(app))]
+    named = [f'<a href="{to(one["login"], index, home)}">{text(one["login"])}</a>' for one in app.get("authors", []) if slug(one["login"]) != slug(login_of(app))]
     return f' <span class="with">{catalog["rel_with"].replace("{names}", ", ".join(named))}</span>' if named else ""
 
 
@@ -224,12 +240,11 @@ def author_page(one: dict, index: dict, language: str, catalog: dict, known: dic
 def authors_page(index: dict, language: str, catalog: dict, home: str) -> dict:
     """Those with several homebrews first, with their icons; then everyone else, by name."""
     everyone, root = authors(index), site_root(home, language)
-    paged = with_pages(everyone)
-    many = sorted(paged.values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))
+    many = sorted(paged(index).values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))
     cards = "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in all_of(one)[:CARD])}</span>'
                     f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(all_of(one))))}</span></a></li>' for one in many)
-    single = "".join(f'<li><a href="https://github.com/{text(one["login"])}">{text(one["login"])}</a> <a class="made" href="{home}app/{all_of(one)[0]["id"]}/">{text(all_of(one)[0]["name"])}</a></li>'
-                     for name, one in everyone.items() if name not in paged)
+    single = "".join(f'<li>{text(one["login"])} <a class="made" href="{home}app/{all_of(one)[0]["id"]}/">{text(all_of(one)[0]["name"])}</a></li>'
+                     for name, one in everyone.items() if name not in paged(index))
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["aut_title"]}</h1>\n    <p class="lede">{catalog["aut_lede"]}</p>\n  </section>',
         "many": f'<section class="section" id="many">\n    <h2 class="sr">{catalog["aut_many"]}</h2>\n    <ul class="author-cards">{cards}</ul>\n  </section>' if cards else "",

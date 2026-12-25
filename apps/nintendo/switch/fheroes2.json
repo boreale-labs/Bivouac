@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "fheroes2",
+  "name": "fheroes2",
+  "summary": "Heroes of Might and Magic II on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 205404938,
+    "name": "ihhub/fheroes2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fheroes2_switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/fheroes2/",
+        "take": [
+          "fheroes2.nro",
+          "files/",
+          "maps/"
+        ]
+      }
+    }
+  ],
+  "needs": "The data files of the game or of its demo",
+  "features": [
+    "High-resolution graphics and an improved interface",
+    "Stronger computer opponents and many fixes",
+    "Also works with the free demo of the game"
+  ],
+  "shots_elsewhere": "https://github.com/ihhub/fheroes2#readme",
+  "touches": {
+    "read": "89bd46b86b7f9f42447938fe8bbc6bcef5de831b",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

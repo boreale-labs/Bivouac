@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "2048",
+  "name": "2048",
+  "summary": "The number puzzle 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 130474292,
+    "name": "BernardoGiordano/2048"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "2048.nro"
+    }
+  ],
+  "know": "The game under way is saved when you quit with +.",
+  "controls": [
+    {
+      "press": "B",
+      "does": "Start a new game"
+    },
+    {
+      "press": "+",
+      "does": "Quit"
+    }
+  ],
+  "touches": {
+    "read": "d282ee4e5e77475b33606c7b994ad2629d78c795",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25",
+  "shots": [
+    {
+      "url": "https://i.imgur.com/hbFCs2w.png"
+    }
+  ]
+}
