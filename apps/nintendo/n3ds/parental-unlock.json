@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "parental-unlock",
+  "name": "3DS Parental Unlock",
+  "summary": "Removes the parental control lock of the console",
+  "category": "system",
+  "purposes": [
+    "parental-control",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 172618945,
+    "name": "MechanicalDragon0687/3DS-ParentalUnlock"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ParentalUnlock.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

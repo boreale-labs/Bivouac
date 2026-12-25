@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "zelda-roth-3ds-hungarian",
+  "name": "Zelda: Return of the Hylian (Hungarian)",
+  "summary": "Zelda fan game, seen from above",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 322453345,
+    "name": "vargaviktor/ZeldaROTH"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ZeldaROTH_3dsx.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "zelda-roth-3ds"
+      ],
+      "adds": "A translation into Hungarian",
+      "quote": "Hungarian translation added by vargaviktor.",
+      "source": "https://github.com/vargaviktor/ZeldaROTH/blob/ad657a530182729fd944184d549c1c1a9f5112fb/README.md?plain=1#L19"
+    }
+  ]
+}

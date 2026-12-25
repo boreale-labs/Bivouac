@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fspds",
+  "name": "FSPDS",
+  "summary": "Plays Flipnote Studio drawings that move",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 333435354,
+    "name": "NotImplementedLife/FSPDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "FSPDS-V*.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

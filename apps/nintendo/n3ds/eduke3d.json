@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "eduke3d",
+  "name": "EDuke3D",
+  "summary": "Plays Duke Nukem 3D, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 45782054,
+    "name": "masterfeizz/EDuke3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "EDuke3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

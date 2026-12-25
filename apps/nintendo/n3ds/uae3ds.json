@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "uae3ds",
+  "name": "uae3DS",
+  "summary": "Plays Amiga 500 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-amiga"
+  ],
+  "repository": {
+    "id": 241486564,
+    "name": "badda71/uae3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "uae3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

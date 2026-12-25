@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-n3ds",
+  "name": "Moonlight N3DS",
+  "summary": "Plays the PC's games on the console over the network",
+  "category": "network",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 706378263,
+    "name": "zoeyjodon/moonlight-N3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "moonlight.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

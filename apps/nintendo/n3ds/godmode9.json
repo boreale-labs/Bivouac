@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "godmode9",
+  "name": "GodMode9",
+  "summary": "File manager that runs before the system and reads the whole console",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 50198094,
+    "name": "d0k3/GodMode9"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GodMode9-v*.zip",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "warns": [
+    "keys",
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-playcoin-tool",
+  "name": "3DSx Play Coin Setter",
+  "summary": "Sets the number of Play Coins of the console",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 946688129,
+    "name": "fthomys/3ds-playcoin-tool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-coinset.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -26,8 +26,8 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `summary` | what it does, in English, 120 characters at most, no full stop, no praise |
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
-| `files[].console` | `switch`, `switch2`, `ps4`, `ps5`, `vita` (the PS Vita and the PS TV), `webos` (LG) or `tizen` (Samsung), one entry each |
-| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a PS Vita, `vpk` (an app, alone or in a zip), `app` (a zip with an app's folder), `skprx` (a plugin of the system's kernel) or `suprx` (a plugin of an app), alone or in a zip; one with both kinds is `skprx`. On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
+| `files[].console` | `switch`, `switch2`, `n3ds` (Nintendo 3DS), `nds` (Nintendo DS), `ps4`, `ps5`, `vita` (the PS Vita and the PS TV), `webos` (LG) or `tizen` (Samsung), one entry each |
+| `files[].kind` | on a 3DS, what the file is, alone or in a zip or a 7z: `cia` (a title to install), `3dsx` (for the Homebrew Launcher), `3gx` (a plugin of Luma3DS) or `firm` (what starts before the system). On a DS, `nds`. On a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a PS Vita, `vpk` (an app, alone or in a zip), `app` (a zip with an app's folder), `skprx` (a plugin of the system's kernel) or `suprx` (a plugin of an app), alone or in a zip; one with both kinds is `skprx`. On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
@@ -64,7 +64,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 
 | Family | Folders |
 |---|---|
-| `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/` |
+| `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/`, `apps/nintendo/n3ds/`, `apps/nintendo/nds/` |
 | `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/`, `apps/playstation/vita/` |
 | `lg` | `apps/lg/webos/` |
 | `samsung` | `apps/samsung/tizen/` |
@@ -114,7 +114,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
-| `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on a PlayStation or a television, where no such mark exists |
+| `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on every other device, where no such mark exists |
 | `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known); `size` and `sha256`, the program's own even inside an archive; `said`, the `name`, `author` and `version` it gives itself (`null`: none). The last three are missing from a file read before December 2026, until it is opened again |
 | `.wanted` | the sheet's `programs` |
 | `.reader` | the version of the reading: a file read by another one is opened again |
@@ -204,4 +204,4 @@ Bivouac's own captures, before they are made small: `{schema, apps}`, each homeb
 | `duplicate` | copies another one that has a sheet, without a change of its own ([what a fork must add](relations.md#what-a-fork-must-add)) |
 | `unfinished` | is a test or a sketch |
 
-`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It also looks at the forks of the homebrews listed here, and names apart those whose release has commits of their own. Started by hand with `names`, it looks at those repositories only, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
+`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It also looks at the forks of the homebrews listed here, and names apart those whose release has commits of their own. Started by hand with `names`, it looks at those repositories only, with the other consoles of what has a sheet and what the others published, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.

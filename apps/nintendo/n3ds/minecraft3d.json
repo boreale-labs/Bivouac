@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "minecraft3d",
+  "name": "Minecraft 3D",
+  "summary": "Adds 3D to Minecraft: New Nintendo 3DS Edition",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1438984018,
+    "name": "mattvideoproductions/Minecraft3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Minecraft3D.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

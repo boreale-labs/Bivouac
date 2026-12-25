@@ -15,6 +15,11 @@
     {
       "console": "switch",
       "file": "daemoon-switch-*.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "daemoon-3ds-*.cia",
+      "kind": "cia"
     }
   ],
   "needs": "A server of your own, to run the project's program",

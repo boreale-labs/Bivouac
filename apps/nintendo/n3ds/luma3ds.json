@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "luma3ds",
+  "name": "Luma3DS",
+  "summary": "Custom firmware that opens the 3DS to homebrew, with a menu over games",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 51275984,
+    "name": "LumaTeam/Luma3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Luma3DSv*.zip",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

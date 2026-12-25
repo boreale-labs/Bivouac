@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "friendmii",
+  "name": "FriendMii",
+  "summary": "Shows the console's friend list and codes",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 102166355,
+    "name": "joel16/FriendMii"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FriendMii.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

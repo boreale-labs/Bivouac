@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vapecord-achhd",
+  "name": "Vapecord ACHHD Plugin",
+  "summary": "Adds a cheat menu to Animal Crossing: Happy Home Designer",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 281107995,
+    "name": "RedShyGuy/Vapecord-ACHHD-Plugin"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Vapecord-ACHHD.zip",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

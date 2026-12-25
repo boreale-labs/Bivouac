@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kekatsu-ds",
+  "name": "Kekatsu DS",
+  "summary": "Downloads apps and games from the lists its user adds",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 947634374,
+    "name": "cavv-dev/Kekatsu-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Kekatsu.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "picodrive-3ds",
+  "name": "PicoDrive for 3DS",
+  "summary": "Plays Mega Drive, Master System and Mega-CD games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 116499002,
+    "name": "bubble2k16/picodrive_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "picodrive_3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its code is in another repository of its author, emus3ds.",
+  "reviewed": "2026-12-25"
+}

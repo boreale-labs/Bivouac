@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "magic-draw",
+  "name": "Magic Draw",
+  "summary": "Drawing app with layers, brushes and PNG export",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1156744424,
+    "name": "natsuneco/magic-draw"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "magic-draw.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It may lack memory on the first 3DS. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

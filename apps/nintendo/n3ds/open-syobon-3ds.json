@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "open-syobon-3ds",
+  "name": "Open Syobon Action 3DS",
+  "summary": "Platform game full of traps, with a cat as its hero",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 56935433,
+    "name": "nop90/OpenSyobon3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "OpenSyobon3DS_v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

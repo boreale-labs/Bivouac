@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "video-player-for-3ds",
+  "name": "Video player for 3DS",
+  "summary": "Plays the videos on the SD card",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 353882108,
+    "name": "Core-2-Extreme/Video_player_for_3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Video_player_for_3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

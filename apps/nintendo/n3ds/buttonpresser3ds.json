@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "buttonpresser3ds",
+  "name": "ButtonPresser3DS",
+  "summary": "A button to press on the touch screen, and nothing else",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 94701218,
+    "name": "trainboy2019/ButtonPresser3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ButtonPresser3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

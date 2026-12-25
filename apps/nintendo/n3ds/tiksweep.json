@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tiksweep",
+  "name": "tikSweep",
+  "summary": "Removes the tickets of titles that are no longer installed",
+  "category": "system",
+  "purposes": [
+    "storage-space",
+    "title-manager"
+  ],
+  "repository": {
+    "id": 65257006,
+    "name": "DanTheMan827/tikSweep"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tikSweep.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

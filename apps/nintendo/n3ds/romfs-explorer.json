@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "romfs-explorer",
+  "name": "RomFS Explorer",
+  "summary": "Lists and extracts the files inside a title",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 63265417,
+    "name": "Ryuzaki-MrL/RomFS-Explorer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RomFSExplorer.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "better-nfcreader",
+  "name": "Better-NFCReader",
+  "summary": "Reads the number of an NFC tag, and shows it as a QR code",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1086403719,
+    "name": "cylin577/Better-NFCReader"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Better-NFCReader.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wumiibo",
+  "name": "Wumiibo",
+  "summary": "Stands in for amiibo figures in games",
+  "category": "system",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 289001886,
+    "name": "hax0kartik/wumiibo"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "wumiibohelper.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

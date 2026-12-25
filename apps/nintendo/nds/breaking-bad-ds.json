@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "breaking-bad-ds",
+  "name": "Breaking Bad DS",
+  "summary": "Fan game based on Breaking Bad, alone or with friends nearby",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 662811090,
+    "name": "WiIIiam278/breaking-bad-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "breaking-bad-ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

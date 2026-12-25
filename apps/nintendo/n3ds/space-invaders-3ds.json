@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "space-invaders-3ds",
+  "name": "Space Invaders 3DS",
+  "summary": "Remake of Space Invaders",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 905487059,
+    "name": "ConstantinZpher/Space-Invaders-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "space_invaders.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

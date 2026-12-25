@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "griffon-legend-3ds",
+  "name": "The Griffon Legend",
+  "summary": "Adventure seen from above, first written for computers",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 75607575,
+    "name": "nop90/Griffon-Legend-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GriffonLegend.v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dshell",
+  "name": "3DShell",
+  "summary": "File manager that also opens pictures, music and texts",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "picture-viewer",
+    "music-player"
+  ],
+  "repository": {
+    "id": 92087222,
+    "name": "joel16/3DShell"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DShell.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

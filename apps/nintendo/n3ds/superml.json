@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "superml",
+  "name": "SuperML",
+  "summary": "Writes and runs small programs in Caml",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1098156275,
+    "name": "CharlesAverill/SuperML"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SuperML.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

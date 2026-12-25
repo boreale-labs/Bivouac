@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "omnispeak-3ds",
+  "name": "Omnispeak",
+  "summary": "Plays Commander Keen 4, 5 and 6, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 638719912,
+    "name": "RetroGamer02/omnispeak-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "OmniSpeak-3ds.V*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "twilight-boxart",
+  "name": "TwilightBoxart",
+  "summary": "Finds the cover pictures of the games on the card, for DS menus",
+  "category": "themes",
+  "purposes": [
+    "game-images"
+  ],
+  "repository": {
+    "id": 209316445,
+    "name": "KirovAir/TwilightBoxart"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "TwilightBoxart-DS-DSi.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

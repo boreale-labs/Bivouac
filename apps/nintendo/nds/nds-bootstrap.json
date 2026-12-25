@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nds-bootstrap",
+  "name": "nds-bootstrap",
+  "summary": "Runs DS and DSi games from the SD card or a flashcard",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 67950895,
+    "name": "DS-Homebrew/nds-bootstrap"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-bootstrap.zip",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

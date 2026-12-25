@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-fastfetch",
+  "name": "3ds-fastfetch",
+  "summary": "Shows the console's details, as Linux terminals do",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1274877886,
+    "name": "xPsycho999/3ds-fastfetch"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-fastfetch.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

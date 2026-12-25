@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsdi",
+  "name": "3DSDI",
+  "summary": "Shows the maker, the model and the age of the SD card",
+  "category": "system",
+  "purposes": [
+    "storage-space",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1117825690,
+    "name": "Aeplet/3DSDI"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSDI.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

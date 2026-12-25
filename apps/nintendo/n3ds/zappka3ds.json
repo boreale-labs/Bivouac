@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "zappka3ds",
+  "name": "Żappka3DS",
+  "summary": "Unofficial app of the Żabka shops' loyalty card, in Poland",
+  "category": "network",
+  "repository": {
+    "id": 794294139,
+    "name": "TehFridge/Zappka3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Zappka3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Its interface is in Polish. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

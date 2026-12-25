@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bugdom-3ds",
+  "name": "Bugdom",
+  "summary": "Adventure of a bug in a 3D garden, from Pangea Software",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 581391549,
+    "name": "carrotcreamsoup/Bugdom"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Bugdom.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

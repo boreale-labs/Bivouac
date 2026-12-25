@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cyberplayer3ds",
+  "name": "CyberPlayer3DS",
+  "summary": "Music player dressed as an old car stereo",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1285575142,
+    "name": "Taifuoguru/CyberPlayer3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CyberPlayer3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

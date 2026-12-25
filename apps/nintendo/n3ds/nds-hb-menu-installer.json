@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nds-hb-menu-installer",
+  "name": "nds-hb-menu installer",
+  "summary": "Installs the DS homebrew menu on a 3DS",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 98836348,
+    "name": "zoogie/Stuff"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "nds-hb-menu.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

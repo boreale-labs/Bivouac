@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "witb-3d",
+  "name": "WITB 3D",
+  "summary": "Small 3D game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 88426804,
+    "name": "Manurocker95/WITB_3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "WITB_3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

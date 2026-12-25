@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nintv-ds",
+  "name": "NINTV-DS",
+  "summary": "Plays Intellivision games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-intellivision"
+  ],
+  "repository": {
+    "id": 402567542,
+    "name": "wavemotion-dave/NINTV-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NINTV-DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs the Intellivision's own start-up files.",
+  "reviewed": "2026-12-25"
+}

@@ -63,6 +63,13 @@ Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise
 - **An app or a plugin.** An app is installed. A plugin is added to the system by hand, and changes how it works: one that loads in the kernel (`skprx`) can stop the console from starting. The sheet says which of the two it is.
 - **A port that asks for a game's own files** is accepted like any other: it holds nothing of the game, and `needs` says whose files it wants.
 
+## On a 3DS or a DS
+
+- **3DS.** Nothing here runs on a console as it is sold: it needs custom firmware (Luma3DS), or at least the Homebrew Launcher. A sheet says what its file is (a title to install, a program for the launcher, a plugin of Luma3DS, or what starts before the system), and names in `needs` only what comes on top of that. When a release has the same program as a title and for the launcher, the sheet leads to the title.
+- **DS.** A program opens from a flashcard, or on a DSi or a 3DS from a menu such as TWiLight Menu++. One that only runs on a DSi says so.
+- A homebrew made for the DS is listed for the DS alone, though a 3DS can open it.
+- A program made from a commercial game's own code, by decompiling or recompiling the whole game, is refused even when it asks for the user's copy: the published file holds that code. An engine rebuilt to read the user's files is accepted, as everywhere.
+
 ## On a television
 
 LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns on Developer Mode, which the maker offers. Some homebrew asks for more: a *rooted* television, whose system lets a program do anything. A sheet names which of the two it needs, in `needs`.
@@ -95,7 +102,7 @@ Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
 
-These words are for the Switch and the Switch 2. Homebrew for a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
+These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
 
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 
@@ -121,7 +128,7 @@ A sheet links to its project on GitHub, and to the manual the project itself nam
 
 ### Forum threads
 
-A sheet can also lead to the threads where a homebrew is talked about. On GBAtemp only, for now: another forum, for the PlayStation or the televisions, is a line in [`tools/threads.py`](../tools/threads.py) once someone has read its rules.
+A sheet can also lead to the threads where a homebrew is talked about. On GBAtemp only, for now: another forum, for the other consoles or the televisions, is a line in [`tools/threads.py`](../tools/threads.py) once someone has read its rules.
 
 - **The author's thread first.** The project's own page on GitHub names it as its own, or the account that opened it has the name of the repository's owner or of a co-author the sheet names, and its first message leads to that repository.
 - **A discussion** opened by someone else gets in only when the project's page names it.
@@ -141,4 +148,4 @@ A sheet can also lead to the threads where a homebrew is talked about. On GBAtem
 
 ## Other catalogues
 
-No text, picture or data is taken from another catalogue. Each sheet is written from the project's own repository. For the 3DS and the DS, see [Universal-DB](https://db.universal-team.net); for the Wii, [Open Shop Channel](https://oscwii.org).
+No text, picture or data is taken from another catalogue. Each sheet is written from the project's own repository. They help to find projects, never to describe them. For the Wii, [Open Shop Channel](https://oscwii.org).

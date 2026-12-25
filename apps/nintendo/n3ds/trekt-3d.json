@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trekt-3d",
+  "name": "TRekt 3D",
+  "summary": "Run and jump with a dinosaur, in 3D",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 101485879,
+    "name": "Manurocker95/TRekt_3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TRekt_3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

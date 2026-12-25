@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mpr-connect",
+  "name": "mpr-connect",
+  "summary": "Links Pokémon Diamond, Pearl or Platinum to My Pokémon Ranch",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1263349589,
+    "name": "taxicat1/mpr-connect"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mpr-connect.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "mpr-connect.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

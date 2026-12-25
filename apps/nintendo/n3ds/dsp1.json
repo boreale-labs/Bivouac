@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsp1",
+  "name": "DSP1",
+  "summary": "Copies the console's sound firmware, which homebrew needs for sound",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 90095493,
+    "name": "zoogie/DSP1"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DSP1.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

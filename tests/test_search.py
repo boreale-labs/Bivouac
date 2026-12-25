@@ -94,6 +94,8 @@ class Finding(Building):
         named("hearth", "Hearth", file("webos", None, kind="ipk", programs=[], opened=True), category="launchers", summary="Another home screen", quality=level("valley")),
         named("lantern", "Lantern", file("vita", None, kind="vpk", programs=[], opened=True), category="files", summary="Another file manager", quality=level("valley")),
         named("websrv", "websrv", file("ps5", None, kind="elf", programs=[], opened=True), category="launchers", summary="Homebrew launcher in a web page", quality=level("trail")),
+        named("lantern-fish", "Lantern Fish", file("n3ds", None, kind="cia", programs=[], opened=True), category="media", summary="Lights the room", quality=level("trail")),
+        named("pocket-lamp", "Pocket Lamp", file("nds", None, kind="nds", programs=[], opened=True), category="media", summary="Lights a pocket", quality=level("trail")),
     )
 
     @classmethod
@@ -124,6 +126,10 @@ class Finding(Building):
 
     def test_a_television_by_its_maker(self):
         self.assertEqual([one["ids"][:1] for one in self.find("webos", "lg", "LG TV")], [["hearth"]] * 3)
+
+    def test_a_console_by_its_short_name(self):
+        self.assertEqual([one["ids"] for one in self.find("3ds", "3 DS", "Nintendo 3DS")], [["lantern-fish"]] * 3)
+        self.assertEqual([one["ids"] for one in self.find("ds", "dsi")], [["pocket-lamp"]] * 2)
 
     def test_a_vita_by_its_names(self):
         self.assertEqual([one["ids"][:1] for one in self.find("vita", "PS Vita", "PSVita", "PlayStation Vita", "PS TV")], [["lantern"]] * 5)

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "leafedit-pattern-editor",
+  "name": "LeafEdit Pattern Editor",
+  "summary": "Edits the patterns of Animal Crossing: New Leaf and Wild World",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "drawing"
+  ],
+  "repository": {
+    "id": 287124482,
+    "name": "SuperSaiyajinStackZ/LeafEdit-Pattern-Editor"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LeafEdit-Pattern-Editor.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -11,6 +11,7 @@ import zlib
 from datetime import date
 from itertools import groupby
 
+import quality
 import quality_page
 import relations_page
 import site_art as art
@@ -360,7 +361,7 @@ def hash_row(file: dict, catalog: dict, name: str = "") -> str:
 
 def firmware_line(file: dict, catalog: dict, name: str = "") -> str:
     """The system versions its author gives, and the sentence they come from. Where no file carries a mark, that none is given
-    is said too: it is the first thing to know there."""
+    is said too: it is the first thing to know there, unless the system no longer changes."""
     limits = file.get("firmware") or {}
     line = ""
     if "min" in limits or "max" in limits:
@@ -368,7 +369,7 @@ def firmware_line(file: dict, catalog: dict, name: str = "") -> str:
         line = f'<p>{name}{catalog[key].replace("{min}", text(limits.get("min", ""))).replace("{max}", text(limits.get("max", "")))}</p>'
     if limits.get("source"):
         return line + f'<blockquote class="fw-said" lang="en">“{text(limits["source"])}”</blockquote>'
-    return line or (f'<p>{name}{catalog["fw_none"]}</p>' if file["console"] not in MARKED else "")
+    return line or (f'<p>{name}{catalog["fw_none"]}</p>' if file["console"] not in MARKED + quality.SETTLED else "")
 
 
 def firmware(files: list, catalog: dict) -> str:
@@ -376,7 +377,7 @@ def firmware(files: list, catalog: dict) -> str:
 
 
 def kinds_of(files: list, catalog: dict) -> str:
-    """What each PlayStation or television file is, and how we know."""
+    """What each file is, on a device other than a Switch, and how we know."""
     lines = []
     for file in files:
         how = "kind_large" if not file.get("opened", True) else "kind_told" if file["kind"] == "bin" else "kind_read"
@@ -407,7 +408,8 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
         found += [(catalog["built"], "".join(f"<p>{line}</p>" for line in built.values()) + programs(marks, catalog)),
                   (catalog["console"], f'<p>{catalog["console_both" if len(marks) > 1 else f"""console_{marks[0]["console"]}"""]}</p>' + firmware(marks, catalog))]
     if stations:
-        found += [(catalog["kind_title"], kinds_of(stations, catalog)), (catalog["fw_title"], firmware(stations, catalog))]
+        versions = firmware(stations, catalog)
+        found += [(catalog["kind_title"], kinds_of(stations, catalog)), *([(catalog["fw_title"], versions)] if versions else [])]
     spoken = sorted({code for one in insides(app) for code in one["languages"]}, key=lambda code: OWN.get(code, code).lower())
     if spoken:
         found.append((catalog["s_languages"], ", ".join(f'<span lang="{code}">{OWN.get(code, code)}</span>' for code in spoken)))

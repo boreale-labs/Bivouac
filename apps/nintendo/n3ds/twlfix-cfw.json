@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "twlfix-cfw",
+  "name": "TWLFix-CFW",
+  "summary": "Removes damaged DS-mode system apps so that the console installs them again",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 170935096,
+    "name": "MechanicalDragon0687/TWLFix-CFW"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TWLFix-CFW.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

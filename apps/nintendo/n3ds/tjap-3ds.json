@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tjap-3ds",
+  "name": "TJAP_3DS",
+  "summary": "Drum rhythm game, with songs you add",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 834419161,
+    "name": "LuMariGames/TJAP_3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TJAP_3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Japanese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

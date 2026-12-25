@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "a5200ds",
+  "name": "A5200DS",
+  "summary": "Plays Atari 5200 games on a DSi",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 324204629,
+    "name": "wavemotion-dave/A5200DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "A5200DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

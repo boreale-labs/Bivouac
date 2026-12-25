@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mspa-3ds",
+  "name": "MSPA-3DS",
+  "summary": "Reads Homestuck and the other MS Paint Adventures comics",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1235859736,
+    "name": "Animalino5/MSPA-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MSPA-3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

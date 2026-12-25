@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "smilebasic-file-manager",
+  "name": "SmileBASIC File Manager",
+  "summary": "Moves files between SmileBASIC and the SD card",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "programming"
+  ],
+  "repository": {
+    "id": 54241670,
+    "name": "Trinitro21/lpp-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sbfm.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

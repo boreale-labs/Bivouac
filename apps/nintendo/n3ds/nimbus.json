@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nimbus",
+  "name": "Nimbus",
+  "summary": "Switches between Nintendo's network and Pretendo",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 445697211,
+    "name": "PretendoNetwork/nimbus"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsx.*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

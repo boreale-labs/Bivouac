@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "universal-updater",
+  "name": "Universal-Updater",
+  "summary": "Finds, installs and updates homebrew on the console",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 218666678,
+    "name": "Universal-Team/Universal-Updater"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Universal-Updater.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fourthtube",
+  "name": "FourthTube",
+  "summary": "Plays YouTube videos",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "video-player"
+  ],
+  "repository": {
+    "id": 854380335,
+    "name": "erievs/FourthTube"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FourthTube.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

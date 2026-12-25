@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gravity-ds",
+  "name": "Gravity",
+  "summary": "Game where gravity moves the bodies you place",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 423000550,
+    "name": "Garhoogin/Gravity"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gravity.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

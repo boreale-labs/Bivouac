@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nesds",
+  "name": "nesDS",
+  "summary": "Plays NES games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 578437027,
+    "name": "DS-Homebrew/NesDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nesDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

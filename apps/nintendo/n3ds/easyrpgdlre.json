@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "easyrpgdlre",
+  "name": "easyrpgdlre",
+  "summary": "Downloads and updates EasyRPG Player on a 3DS",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 56877693,
+    "name": "gnmmarechal/easyrpgdlre"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "easyrpg-updater-re-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

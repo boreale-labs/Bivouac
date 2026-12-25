@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "pixeldoodle",
+  "name": "Pixel Doodle",
+  "summary": "Draws and animates pixel art, with layers",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1420193991,
+    "name": "ArmstrongThomas/PixelDoodle"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PixelDoodle.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "PixelDoodle.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

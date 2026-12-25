@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "supra-mayro-bross-3ds",
+  "name": "Supra Mayro Bross 3DS",
+  "summary": "Remake of a parody of Super Mario Bros",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1423653834,
+    "name": "Misakii-P/supra-mayro-bross-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mayro.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

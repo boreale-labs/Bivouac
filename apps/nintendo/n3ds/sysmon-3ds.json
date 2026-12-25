@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sysmon-3ds",
+  "name": "SysMon",
+  "summary": "Shows how hard a computer works, and controls it",
+  "category": "network",
+  "purposes": [
+    "system-monitor",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 930055624,
+    "name": "Just-a-Spider/SysMon"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sysmon-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

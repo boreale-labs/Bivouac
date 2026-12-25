@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ctrquake",
+  "name": "ctrQuake",
+  "summary": "Plays Quake, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 44574270,
+    "name": "masterfeizz/ctrQuake"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctrQuake.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The data files of Quake",
+  "reviewed": "2026-12-25"
+}

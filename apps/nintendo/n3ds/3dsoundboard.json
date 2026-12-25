@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsoundboard",
+  "name": "3DSoundboard",
+  "summary": "Plays your own sounds at the press of a button",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 975669276,
+    "name": "Sunrase/3DSoundboard"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSoundboard.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

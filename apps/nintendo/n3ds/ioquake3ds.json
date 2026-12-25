@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ioquake3ds",
+  "name": "ioQuake3DS",
+  "summary": "Plays Quake III Arena, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 172413691,
+    "name": "masterfeizz/ioQuake3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Quake3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of the game",
+  "know": "The release has another file for OpenArena, a free game. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

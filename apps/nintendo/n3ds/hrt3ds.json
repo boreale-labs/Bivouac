@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hrt3ds",
+  "name": "hrt3DS",
+  "summary": "Remake of Horse Race Tests, where horses bounce to the finish by themselves",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 976941208,
+    "name": "vinegar77/hrt-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "hrt3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

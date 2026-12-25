@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "monty-hall-ds",
+  "name": "Monty Hall DS",
+  "summary": "Three doors and one prize: the Monty Hall problem",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 798640260,
+    "name": "Rph-nsmb/MontyHallDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Monty.Hall.DS.v*.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

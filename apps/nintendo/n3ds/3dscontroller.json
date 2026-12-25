@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dscontroller",
+  "name": "3DSController",
+  "summary": "Turns the 3DS into a wireless controller for Windows",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 27600858,
+    "name": "CTurt/3DSController"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSController0.6.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fbi-nh",
+  "name": "FBI-NH",
+  "summary": "Installs and removes titles, and manages files and saves",
+  "category": "system",
+  "purposes": [
+    "package-installer",
+    "title-manager",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 768167265,
+    "name": "nh-server/FBI-NH"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FBI.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}
