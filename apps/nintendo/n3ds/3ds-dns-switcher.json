@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-dns-switcher",
+  "name": "3DS DNS Switcher",
+  "summary": "Changes the DNS of the console's Wi-Fi connections",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1350985097,
+    "name": "quatric/3DS-DNS-Switcher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS-DNS-Switcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

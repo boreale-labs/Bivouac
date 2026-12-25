@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "collab-doodle-3ds",
+  "name": "Collab Doodle",
+  "summary": "Draws with others on the same canvas, online",
+  "category": "network",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 903009402,
+    "name": "ArmstrongThomas/Doodle"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CollabDoodle-update.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

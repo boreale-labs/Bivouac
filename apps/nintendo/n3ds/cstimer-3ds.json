@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cstimer-3ds",
+  "name": "CSTimer-3DS",
+  "summary": "Timer for solving Rubik's Cubes, with scrambles and averages",
+  "category": "system",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 1050389356,
+    "name": "Menshion01/CSTimer-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "cstimer.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cirrus",
+  "name": "Cirrus",
+  "summary": "Switches between Nintendo's network and Samtendo",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1331937395,
+    "name": "SamtendoNetwork/cirrus"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsx.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

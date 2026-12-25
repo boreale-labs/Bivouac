@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ds-micpassthrough",
+  "name": "ds-micpassthrough",
+  "summary": "Turns a DS into a microphone for a computer, with an audio cable",
+  "category": "system",
+  "repository": {
+    "id": 930057883,
+    "name": "korbosoft/ds-micpassthrough"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ds-micpassthrough.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ip-webcam-viewer-3ds",
+  "name": "IP-Cam Viewer",
+  "summary": "Shows the camera of an Android phone on the console",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1056490414,
+    "name": "MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Viewer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ipwebcv.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

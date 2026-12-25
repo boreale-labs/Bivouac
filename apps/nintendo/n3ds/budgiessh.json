@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "budgiessh",
+  "name": "budgieSSH",
+  "summary": "SSH terminal with a budgie",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 929499083,
+    "name": "Maxbrick/budgieSSH"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "budgieSSH.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-25"
+}

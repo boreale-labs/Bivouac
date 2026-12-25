@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gameyob",
+  "name": "GameYob",
+  "summary": "Plays Game Boy and Game Boy Color games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 8361958,
+    "name": "Stewmath/GameYob"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gameyob.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

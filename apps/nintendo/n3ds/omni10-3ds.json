@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "omni10-3ds",
+  "name": "Omni10",
+  "summary": "File manager that runs before the system, with scripts",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1351228426,
+    "name": "Omni-3DS/Omni10-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Omni10.firm",
+      "kind": "firm"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

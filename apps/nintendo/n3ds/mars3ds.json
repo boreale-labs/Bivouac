@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mars3ds",
+  "name": "Mars3DS",
+  "summary": "Shooter in the style of old arcade machines",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 739063031,
+    "name": "BotRandomness/Mars3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Mars3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

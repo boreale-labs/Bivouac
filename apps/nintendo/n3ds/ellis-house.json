@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ellis-house",
+  "name": "Elli's House",
+  "summary": "Small game made for a game jam",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1367693978,
+    "name": "glacialmoongames/EllisHouseCpp"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "EllisHouse-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

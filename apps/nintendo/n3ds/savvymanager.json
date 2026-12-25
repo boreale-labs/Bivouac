@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "savvymanager",
+  "name": "SavvyManager",
+  "summary": "Edits the saves of the Style Boutique games",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 221546987,
+    "name": "RocketRobz/SavvyManager"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SavvyManager.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

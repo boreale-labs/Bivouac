@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "antibounce",
+  "name": "Antibounce",
+  "summary": "Small arcade game made for a game jam",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 47949398,
+    "name": "TurtleP/Antibounce"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Antibounce.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "switch",
+      "file": "Antibounce.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

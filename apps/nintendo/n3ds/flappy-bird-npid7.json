@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flappy-bird-npid7",
+  "name": "Flappy Bird 3DS",
+  "summary": "Remake of Flappy Bird",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 479011532,
+    "name": "npid7/Flappy-Bird"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Flappy-Bird.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "counter-strike-ds",
+  "name": "Counter Strike DS",
+  "summary": "Remake of Counter-Strike, to play alone",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 431161951,
+    "name": "Fewnity/Counter-Strike-Nintendo-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Counter.Strike.DS.1.0.0.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its online server is closed.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

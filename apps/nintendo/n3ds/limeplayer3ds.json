@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "limeplayer3ds",
+  "name": "LimePlayer3DS",
+  "summary": "Plays music, MIDI files included",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 162072842,
+    "name": "oreo639/LimePlayer3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LimePlayer3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

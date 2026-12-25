@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fmsx3ds",
+  "name": "fMSX3DS",
+  "summary": "Plays MSX, MSX2 and MSX2+ games",
+  "category": "emulators",
+  "repository": {
+    "id": 798678176,
+    "name": "TomiokaH01/fMSX3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "fMSX3DS-*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

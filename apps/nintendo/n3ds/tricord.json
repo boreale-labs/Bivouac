@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tricord",
+  "name": "TriCord",
+  "summary": "Discord client with servers, messages and pictures",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1158581623,
+    "name": "2b-zipper/TriCord"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TriCord.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

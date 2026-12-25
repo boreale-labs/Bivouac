@@ -15,6 +15,16 @@
     {
       "console": "switch",
       "file": "mzx*-switch.zip"
+    },
+    {
+      "console": "n3ds",
+      "file": "mzx*-3ds.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "mzx*-nds-blocksds.zip",
+      "kind": "nds"
     }
   ],
   "reviewed": "2026-12-25",

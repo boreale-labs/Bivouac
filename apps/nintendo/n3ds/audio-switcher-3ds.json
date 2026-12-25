@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "audio-switcher-3ds",
+  "name": "Audio Switcher",
+  "summary": "Sends the sound to the headphone socket, or back to the speakers",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1225516604,
+    "name": "Sunrase/AudioSwitcher3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "AudioSwitcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

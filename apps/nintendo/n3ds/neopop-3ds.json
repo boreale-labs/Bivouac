@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "neopop-3ds",
+  "name": "NeoPop",
+  "summary": "Plays Neo Geo Pocket Color games",
+  "category": "emulators",
+  "repository": {
+    "id": 93102840,
+    "name": "nop90/Neopop-SDL"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "neopop_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

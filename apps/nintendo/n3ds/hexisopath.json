@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hexisopath",
+  "name": "HexIsoPath",
+  "summary": "Board game on hexagons, against another player",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 100779210,
+    "name": "LiquidFenrir/HexIsoPath"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HexIsoPath.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

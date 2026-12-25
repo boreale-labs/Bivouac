@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "zelda-3t-3ds",
+  "name": "Zelda: Time to Triumph",
+  "summary": "Zelda fan game, seen from above",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 100635435,
+    "name": "nop90/Zelda3T"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Zelda3T_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

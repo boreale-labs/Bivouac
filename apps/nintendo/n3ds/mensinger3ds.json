@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mensinger3ds",
+  "name": "Mensinger 3DS",
+  "summary": "Sends messages to a friend, by the code of the app",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1312308290,
+    "name": "GABXRIEL/Mensinger3DS-Backend"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Mensinger3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Spanish. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

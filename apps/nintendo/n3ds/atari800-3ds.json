@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "atari800-3ds",
+  "name": "Atari800 3DS",
+  "summary": "Plays Atari 8-bit computer and Atari 5200 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 391243522,
+    "name": "RandomMan25XX/atari800-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "atari800-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "roseverse-3ds-patcher",
+  "name": "Roséverse 3DS Patcher",
+  "summary": "Opens Roséverse, the community's take on Miiverse",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1354011024,
+    "name": "Project-Rose/Roseverse3DSPatcher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Roseverse3DSPatcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

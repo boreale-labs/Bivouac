@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "tmfh",
+  "name": "Title Manager for hiyaCFW",
+  "summary": "Installs and removes the titles of hiyaCFW",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 148533440,
+    "name": "JeffRuLz/TMFH"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "TMFH.*.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi. Its author no longer works on it.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "successor",
+      "to": [
+        "ntm"
+      ],
+      "quote": "This project has been superseded by NTM",
+      "source": "https://github.com/JeffRuLz/TMFH/blob/55b35e10a3cafc795d14476f886bee1341817842/README.md?plain=1#L1"
+    }
+  ]
+}

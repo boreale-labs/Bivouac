@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tinyvnc",
+  "name": "TinyVNC",
+  "summary": "Shows and controls a computer from the console",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 287929528,
+    "name": "badda71/TinyVNC"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TinyVNC.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

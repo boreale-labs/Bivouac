@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ndsforwarder-dsi",
+  "name": "NDSForwarder DSi",
+  "summary": "Puts shortcuts to DS games in the menu of a DSi or a flashcard",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 447739069,
+    "name": "lifehackerhansol/NDSForwarder-DSi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NDSForwarder.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

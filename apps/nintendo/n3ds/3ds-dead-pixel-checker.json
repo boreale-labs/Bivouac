@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-dead-pixel-checker",
+  "name": "3DS Dead Pixel Checker",
+  "summary": "Fills the screens with plain colours to find dead pixels",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 946831582,
+    "name": "classyham/3DS_DeadPixelChecker"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DeadPixelChecker.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

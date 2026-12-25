@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "multidownload",
+  "name": "Multidownload",
+  "summary": "Downloads files from an address straight to the SD card",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 85284194,
+    "name": "hax0kartik/Multidownload"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Multidownload.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

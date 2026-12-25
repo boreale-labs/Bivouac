@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dspotify",
+  "name": "3DSpotify",
+  "summary": "Plays the songs of Spotify",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1131227101,
+    "name": "davidabejon/3DSpotify"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSpotify.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Its author warns that some Premium accounts can no longer play songs. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-donut",
+  "name": "3ds-donut",
+  "summary": "A donut that turns, drawn in letters",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 923977309,
+    "name": "Buggem/3ds-donut"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-donut.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

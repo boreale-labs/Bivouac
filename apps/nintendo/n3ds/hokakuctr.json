@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hokakuctr",
+  "name": "HokakuCTR",
+  "summary": "Records what a game says to its online server, for developers",
+  "category": "network",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 460061708,
+    "name": "PretendoNetwork/HokakuCTR"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HokakuCTR.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

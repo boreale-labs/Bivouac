@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "portalds",
+  "name": "portalDS",
+  "summary": "Remake of Portal for the DS, with a level editor",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 17070313,
+    "name": "smealum/portalDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ASDS_r*.zip",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

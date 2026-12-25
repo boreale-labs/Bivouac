@@ -24,7 +24,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 SCHEMA = 1
-CONSOLES = ("switch", "switch2", "ps4", "ps5", "vita", "webos", "tizen")          # those with readers today; another one is allowed
+CONSOLES = ("switch", "switch2", "n3ds", "nds", "ps4", "ps5", "vita", "webos", "tizen")          # those with readers today; another one is allowed
 CARDS = ("switch", "switch2")                           # where `install` says a place on the SD card
 WAYS = ("file", "archive")
 SOURCE_ID = re.compile(r"[a-z][a-z0-9-]*(\.[a-z0-9][a-z0-9-]*)+")

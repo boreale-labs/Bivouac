@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sonic-cd-3ds-redux",
+  "name": "Sonic CD 3DS Redux",
+  "summary": "Plays Sonic CD (2011), from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 596427796,
+    "name": "Voxel9/Sonic-CD-11-3DS-Redux"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SonicCD.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of the game",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

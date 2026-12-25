@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "citrahold",
+  "name": "Citrahold",
+  "summary": "Keeps saves the same on several consoles and emulators",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 715315766,
+    "name": "regimensocial/Citrahold-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Citrahold-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

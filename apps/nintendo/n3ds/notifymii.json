@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "notifymii",
+  "name": "NotifyMii",
+  "summary": "Creates your own notifications, with a text and a picture",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 56483164,
+    "name": "Ryuzaki-MrL/NotifyMii"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "NotifyMii.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kartdlphax",
+  "name": "kartdlphax",
+  "summary": "Opens an unmodified 3DS to homebrew, from another one that runs Mario Kart 7",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 362609961,
+    "name": "PabloMK7/kartdlphax"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "plugin.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

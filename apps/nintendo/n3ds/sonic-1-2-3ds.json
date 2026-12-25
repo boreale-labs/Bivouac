@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sonic-1-2-3ds",
+  "name": "Sonic 1 & 2 for New 3DS",
+  "summary": "Plays Sonic 1 and 2 (2013), from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 333603057,
+    "name": "JeffRuLz/Sonic-1-2-2013-Decompilation"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Sonic1.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of the game",
+  "know": "The release has another file for Sonic 2. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

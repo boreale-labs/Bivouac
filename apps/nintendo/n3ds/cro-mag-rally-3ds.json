@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cro-mag-rally-3ds",
+  "name": "Cro-Mag Rally",
+  "summary": "Racing game of the Stone Age, from Pangea Software",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 509547739,
+    "name": "carrotcreamsoup/CroMagRally"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CroMagRally.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

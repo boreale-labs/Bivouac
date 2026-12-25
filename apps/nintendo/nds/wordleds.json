@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wordleds",
+  "name": "WordleDS",
+  "summary": "Word of the day to guess in six tries",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 459033016,
+    "name": "Epicpkmn11/WordleDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "WordleDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

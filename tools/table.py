@@ -1,7 +1,7 @@
 """The data branch's README.md: the index as a table people can read."""
 
 WORDS = {"up-to-date": "🟢 up to date", "may-crash": "🔶 may crash", "not-verifiable": "⚪ not verifiable"}
-CONSOLES = {"switch": "Nintendo Switch", "switch2": "Nintendo Switch 2", "ps4": "PlayStation 4", "ps5": "PlayStation 5", "vita": "PlayStation Vita", "webos": "LG webOS", "tizen": "Samsung Tizen"}
+CONSOLES = {"switch": "Nintendo Switch", "switch2": "Nintendo Switch 2", "n3ds": "Nintendo 3DS", "nds": "Nintendo DS", "ps4": "PlayStation 4", "ps5": "PlayStation 5", "vita": "PlayStation Vita", "webos": "LG webOS", "tizen": "Samsung Tizen"}
 KINDS = {"pkg": "package", "elf": "ELF program", "bin": "payload", "prx": "plugin", "app": "app folder", "ipk": "webOS app", "wgt": "web app", "tpk": "native app",
          "vpk": "app", "skprx": "kernel plugin", "suprx": "plugin"}
 REPOSITORY = "https://github.com/boreale-labs/Bivouac"

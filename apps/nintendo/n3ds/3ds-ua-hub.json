@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "3ds-ua-hub",
+  "name": "3DS UA Hub",
+  "summary": "Installs and updates Ukrainian translations of games",
+  "category": "mods",
+  "purposes": [
+    "game-translation",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1435256725,
+    "name": "BolgarMaxym97/3ds-ua-hub"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in Ukrainian. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}
