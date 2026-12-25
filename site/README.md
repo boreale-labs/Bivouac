@@ -158,13 +158,13 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
 | `<language>/risks.json` | the documented risks and how to be safe, for the camp |
 | `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
-| `<language>/frame.js` | the header, the footer, the scripts and the audience counter of the slim pages, and the part of their `<head>` that no search engine nor link preview reads |
+| `<language>/frame.js` | the header, the footer, the scripts and the audience counter of the slim pages, the part of their `<head>` that no search engine nor link preview reads, and the drawings of the categories and the levels |
 
 [`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
 
 `sheet.json.gz` is compressed in the site itself: GitHub Pages compresses what it sends, not what it stores. The browser opens it (`DecompressionStream`), or `assets/inflate.js` does for Safari before 16.4. Until it is there, `sheet.css` keeps the room of what is to come at the top of a sheet, so that nothing moves under a finger.
 
-`check_site.py` adds up the site's files, as GitHub counts a published site, and says what `AIM` homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
+`check_site.py` adds up the site's files, as GitHub counts a published site, and says what `AIM` homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. A page as long as the index (the authors, the news, every name of a console) only warns too when it loads too much. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
 ## The first address
 

@@ -85,6 +85,15 @@ def counted(errors: list) -> list:
     return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
 
 
+# The pages whose length follows the index, not what somebody wrote.
+LONGER = re.compile(r"^([\w-]+/)?(authors|news|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
+
+
+def longer(errors: list) -> tuple:
+    """(the errors, the warnings): a page too heavy because the index grew must not keep the site from being published."""
+    return [error for error in errors if not LONGER.match(error)], [error for error in errors if LONGER.match(error)]
+
+
 def weight(out: Path) -> tuple:
     """(errors, warnings, a line that says it): what the site's files weigh, and what they would with AIM homebrews like these.
     The archive sent to Pages adds up to a kilobyte to each file and is compressed: neither is the published site."""
@@ -127,6 +136,8 @@ def main() -> None:
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
         found = misled(out, counted(found) + whole_ones.result())
     heavy, warnings, line = weight(out)
+    found, long = longer(found)
+    warnings += long
     errors += found + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))

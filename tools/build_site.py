@@ -295,7 +295,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
     own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"]},
-           "drawn": {f"peak-{at}": art.peak(at) for at in range(4)}, "audience": site.audience("@root@"),
+           "drawn": {**{f"peak-{at}": art.peak(at) for at in range(4)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
            "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
@@ -345,7 +345,12 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     own["body"] = fill(body, everything) if body else ""
     whole = site.links_out(fill(template("slim.html" if slim else "template.html"), everything))
     # Thousands of pages: no indent and no empty line.
-    return re.sub(r"\s*\n\s*", "\n", whole) if slim else whole
+    if not slim:
+        return whole
+    # A category's drawing is the same on thousands of pages: frame.js puts it in its tile.
+    for name, drawing in art.TILES.items():
+        whole = whole.replace(f' viewBox="0 0 56 56" aria-hidden="true">{drawing}</svg>', f' viewBox="0 0 56 56" aria-hidden="true" data-draw="tile-{name}"></svg>')
+    return re.sub(r"\s*\n\s*", "\n", whole)
 
 
 def pictures(out: Path, index: dict, data: Path) -> None:

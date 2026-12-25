@@ -15,6 +15,7 @@ import source  # noqa: E402
 LIBRARY = (ROOT / "library" / "boreale-site" / "boreale_site").is_dir()
 if LIBRARY:
     import build_site
+    import check_site
     import once
     import whole
 
@@ -286,6 +287,10 @@ class Site(Building):
         # What those like it do comes in the page's language.
         self.assertIn('<span lang="en">Lights the &lt;lamp&gt;</span>', whole.read(out / "app/lamp/sheet.json.gz")["said"]["torch"]["fr"])
         self.assertEqual(whole.read(out / "app/lamp/sheet.json.gz")["said"]["torch"].keys(), {build_site.html_lang(code) for code in build_site.CODES if code != "en-US"})
+
+    def test_a_page_as_long_as_the_index_never_stops_the_site(self):
+        long, own = "fr/authors/index.html: 834 KB loaded at once (23 files", "how/index.html: 834 KB loaded at once (23 files"
+        self.assertEqual(check_site.longer([long, own]), ([own], [long]))
 
     def test_a_list_has_its_first_rows_and_the_way_to_the_others(self):
         many = [app(f"lamp-{at}") for at in range(build_site.FIRST + 2)]

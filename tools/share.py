@@ -19,7 +19,7 @@ except ImportError:
     Image = None
 
 WIDE, HIGH = boreale.SHARE_SIZE
-SHOWN = (800, 400)          # what is written, from what is drawn: a large card asks for 600 pixels of width
+SHOWN = (640, 320)          # what is written, from what is drawn: a large card asks for 600 by 315 pixels
 QUALITY = 52                # of the JPEG: flat colours stand it, and there is one for each homebrew
 LAND = 470                  # where the ground starts
 FONTS = Path(boreale.__file__).resolve().parent.parent / "assets" / "fonts"
