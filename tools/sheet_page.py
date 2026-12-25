@@ -14,6 +14,7 @@ from itertools import groupby
 import quality_page
 import relations_page
 import site_art as art
+import threads
 from boreale_site import attribute, landscape
 from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
@@ -483,6 +484,17 @@ def games(app: dict, catalog: dict) -> str:
             f'    {landscape.rows(rows)}\n  </section>')
 
 
+def talk(app: dict, language: str, catalog: dict) -> str:
+    """The forum threads about it: their title, whose they are, and the day a person opened them. No text of theirs, no count."""
+    # An address that is not a known forum's is never linked, whatever the index holds.
+    found = [(one, known) for one in app.get("threads") or [] if (known := threads.forum(one["url"]))]
+    line = lambda one, known: (f'<li><a href="{text(one["url"])}" lang="und">{text(one["title"])}</a> '    # noqa: E731
+                               f'<span class="proof">{known[0]} · {catalog["thr_read"].replace("{date}", day(one["read"], language))}</span></li>')
+    rows = [(catalog[f"thr_{kind}"], f'<ul class="mates">{"".join(those)}</ul>') for kind in threads.KINDS
+            if (those := [line(one, known) for one, known in found if one["kind"] == kind])]
+    return section("threads", catalog["thr_title"], landscape.rows(rows), f'<p>{catalog["thr_text"]}</p>') if rows else ""
+
+
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
@@ -516,6 +528,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "notes": notes_of(newest(app), catalog),
         "games": games(app, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
+        "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog),
         "also": relations_page.similar(app, index, language, catalog, {}, home) or (
             section("also", catalog["also_title"], listing(found, language, catalog, {}, home, console=console), split=False) if found else ""),
@@ -525,7 +538,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
 
 
 # The parts of a sheet its summary leads to, in the page's order: (the part, its section, its short name).
-PARTS = (("does", "does", "toc_does"), ("forks", "forks", "s_forks"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
+PARTS = (("does", "does", "toc_does"), ("forks", "forks", "s_forks"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("threads", "threads", "toc_threads"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
          ("quality", "quality", "qual_word"), ("notes", "notes", "toc_notes"), ("life", "life", "toc_life"), ("popularity", "popularity", "pop_title"), ("file_facts", "file", "toc_file"), ("also", "also", "toc_also"))
 
 
