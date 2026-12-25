@@ -1,6 +1,7 @@
 import copy
 import hashlib
 import json
+import shutil
 import tempfile
 import unittest
 import urllib.error
@@ -229,6 +230,48 @@ class Collect(unittest.TestCase):
                     mock.patch.object(collect, "repositories", return_value={}) as repositories:
                 collect.main()
                 self.assertEqual(repositories.call_args.args[0], read)
+
+    def run_main(self, folder: Path, sheets: list[dict], *options: str, spent: bool = False) -> tuple[list[str], dict, dict]:
+        """The repositories asked for, then the index and the report written. What it writes is the next run's last."""
+        asked = []
+
+        def repositories(names, *_):
+            asked.extend(names)
+            return {name: repository(release("v1", asset("lamp-1.nro", nro())), nameWithOwner=name) for name in names}
+        with mock.patch("sys.argv", ["collect.py", f"{folder}/out", "--last", f"{folder}/last", *options]), mock.patch("builtins.print"), \
+                mock.patch.object(collect.sheets, "load", return_value=copy.deepcopy(sheets)), mock.patch.object(collect.issues, "withdrawals", return_value={}), \
+                mock.patch.object(collect.aside, "load", return_value=[]), mock.patch.object(collect, "download", return_value=nro()), \
+                mock.patch.object(collect, "attested", return_value=False), mock.patch.object(collect, "by_workflow", return_value=False), \
+                mock.patch.object(collect.atlas, "add"), mock.patch.object(collect, "SLICE", 1), mock.patch.object(collect, "room", side_effect=lambda *_: not (spent and asked)), \
+                mock.patch.object(collect, "repositories", side_effect=repositories):
+            self.assertEqual(collect.main(), 0)
+        index, report = (json.loads((folder / "out" / name).read_text(encoding="utf-8")) for name in ("index.json", "report.json"))
+        shutil.rmtree(folder / "last", ignore_errors=True)
+        (folder / "out").rename(folder / "last")
+        return [name.split("/")[1] for name in asked], index, report
+
+    def test_a_merge_only_reads_the_sheets_it_changes(self):
+        lamp, torch, moon = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch", "moon"))
+        with tempfile.TemporaryDirectory() as name:
+            folder = Path(name)
+            self.assertEqual(self.run_main(folder, [lamp, torch], "--changed")[0], ["lamp", "torch"])       # No last run: a whole one.
+            (folder / "last" / "pictures" / "torch").mkdir(parents=True)
+            (folder / "last" / "pictures" / "torch" / "icon.webp").write_bytes(b"icon")
+            asked, index, report = self.run_main(folder, [{**lamp, "summary": "Lights two lamps"}, moon, torch], "--changed")
+            self.assertEqual(asked, ["moon", "lamp"])
+            self.assertEqual([one["id"] for one in index["apps"]], ["lamp", "moon", "torch"])
+            self.assertEqual(sorted(report["read"]), ["lamp", "moon", "torch"])
+            self.assertTrue((folder / "last" / "pictures" / "torch" / "icon.webp").is_file())
+            self.assertEqual(self.run_main(folder, [lamp, torch])[1]["apps"][1]["id"], "torch")             # The daily run: all of them.
+            self.assertEqual(self.run_main(folder, [lamp, torch], "--changed")[0], [])
+
+    def test_a_run_cut_short_keeps_what_it_read(self):
+        lamp, torch = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch"))
+        with tempfile.TemporaryDirectory() as name:
+            asked, index, _ = self.run_main(Path(name), [lamp, torch], spent=True)
+            self.assertEqual((asked, [one["id"] for one in index["apps"]]), (["lamp"], ["lamp"]))
+            asked, index, _ = self.run_main(Path(name), [lamp, torch], spent=True)
+            self.assertEqual((asked, [one["id"] for one in index["apps"]]), (["torch"], ["lamp", "torch"]))
 
     def test_nothing_is_written_when_the_source_is_at_fault(self):
         with tempfile.TemporaryDirectory() as folder, mock.patch("sys.argv", ["collect.py", folder + "/out"]), \

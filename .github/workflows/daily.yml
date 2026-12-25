@@ -1,5 +1,5 @@
-# Every day, every homebrew read again at its source (tools/collect.py), and the
-# result put on the `data` branch, served by jsDelivr.
+# Every day, every homebrew read again at its source (tools/collect.py), after a
+# merge the sheets it changed only, and the result put on the `data` branch, served by jsDelivr.
 name: daily
 
 on:
@@ -43,10 +43,12 @@ jobs:
             mkdir captures
             git archive FETCH_HEAD | tar -x -C captures
           fi
-      - name: Read every homebrew
+      - name: Read the homebrews
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 tools/collect.py out --last last --captures captures
+          # A merge only reads the sheets it changes; the others keep their facts until the day's whole run.
+          CHANGED: ${{ github.event_name == 'push' && '--changed' || '' }}
+        run: python3 tools/collect.py out --last last --captures captures ${CHANGED:+"$CHANGED"}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: out
