@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "sys-tune-ost",
+  "name": "sys-tune-ost",
+  "summary": "Plays your own music in the console's menus",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1367578657,
+    "name": "anastaci1a/sys-tune-ost"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-tune-ost-*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "know": "Experimental: a freeze when choosing a user is still to be fixed, says its author.",
+  "features": [
+    "Can play a sound when the console starts or wakes",
+    "Stops during games"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-tune"
+      ],
+      "adds": "Gives each screen of the system its own music",
+      "quote": "**Separate soundtracks:** give each screen its own playlist.",
+      "source": "https://github.com/anastaci1a/sys-tune-ost/blob/1132f941970d87f89fff644380bc2fe084666e71/README.md?plain=1#L8"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/anastaci1a/sys-tune-ost#readme",
+  "reviewed": "2026-12-25"
+}

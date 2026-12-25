@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "nxgallery-switch2",
+  "name": "NXGallery (Switch 2)",
+  "summary": "Sends the console's screenshots to a phone",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1457261433,
+    "name": "wowilookgood/NXGallery"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NXGallery-hen.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "nxgallery"
+      ],
+      "quote": "This fork is an unofficial Switch 2 homebrew build of [NXGallery](https://github.com/iUltimateLP/NXGallery)",
+      "source": "https://github.com/wowilookgood/NXGallery/blob/6e678a82dc8df17ebfd198bb30777d93492bc454/README.md?plain=1#L3"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/wowilookgood/NXGallery#readme",
+  "reviewed": "2026-12-25"
+}

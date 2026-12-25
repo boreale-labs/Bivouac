@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "sys-clk-ppkantorski",
+  "name": "sys-clk-overlay (ppkantorski)",
+  "summary": "Changes the settings of sys-clk during a game",
+  "category": "overlays",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 876030248,
+    "name": "ppkantorski/sys-clk"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-clk-overlay.ovl"
+    }
+  ],
+  "needs": "sys-clk and an overlay menu",
+  "features": [
+    "Sets the clocks for each game, docked, in handheld mode or charging",
+    "Shows the real clocks, the temperatures and the power drawn"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-clk"
+      ],
+      "adds": "Also sets the processor and graphics governors of Horizon OC",
+      "quote": "CPU and GPU governors: per game, globally or as a temporary override",
+      "source": "https://github.com/ppkantorski/sys-clk/blob/7e3d68a54c61c1414c599bcd585b030d0570d2e1/README.md?plain=1#L38"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "sys-clk",
+        "horizon-oc"
+      ],
+      "quote": "It works with the [official sys-clk](https://github.com/retronx-team/sys-clk)",
+      "source": "https://github.com/ppkantorski/sys-clk/blob/7e3d68a54c61c1414c599bcd585b030d0570d2e1/README.md?plain=1#L13"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "horizon-oc"
+      ],
+      "quote": "Pair it with `hoc.kip` from [Horizon OC](https://github.com/Horizon-OC/Horizon-OC/releases/latest) for RAM overclocking, undervolting and the voltage features.",
+      "source": "https://github.com/ppkantorski/sys-clk/blob/7e3d68a54c61c1414c599bcd585b030d0570d2e1/README.md?plain=1#L56"
+    }
+  ],
+  "touches": {
+    "read": "7e3d68a54c61c1414c599bcd585b030d0570d2e1",
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

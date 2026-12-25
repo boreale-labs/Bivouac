@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ps5-hltb",
+  "name": "PS5-HLTB",
+  "summary": "Shows how long you have played each game",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1439648119,
+    "name": "natkokrasevac/PS5-HLTB"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-HLTB-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "For each user of the console",
+    "Play times can be corrected"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "playtime-ps5"
+      ],
+      "adds": "Sends your play times to HowLongToBeat, and shows how long each game takes to finish",
+      "quote": "native background HowLongToBeat (HLTB) synchronization, interactive completion progress tracking",
+      "source": "https://github.com/natkokrasevac/PS5-HLTB/blob/2d3f194020af4faa606915be996ad2d7b58c6c0e/README.md?plain=1#L12"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

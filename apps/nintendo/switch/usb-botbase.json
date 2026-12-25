@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "usb-botbase",
+  "name": "usb-botbase",
+  "summary": "Lets a computer send button presses and read memory, over USB or the network",
+  "category": "system",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 252264932,
+    "name": "Koi-3088/usb-botbase"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "atmosphere.7z"
+    }
+  ],
+  "know": "Its authors take no responsibility for a ban.",
+  "features": [
+    "Presses buttons and touches the screen from a computer",
+    "Reads and writes a running game's memory",
+    "Sends pictures of the screen"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-botbase"
+      ],
+      "adds": "Also connects with a USB cable",
+      "quote": "remote control their Switch via sockets or USB via a config file",
+      "source": "https://github.com/Koi-3088/usb-botbase/blob/73a0e75f3537b3280e464ce811c8804121a7db5c/README.md?plain=1#L2"
+    }
+  ],
+  "touches": {
+    "read": "73a0e75f3537b3280e464ce811c8804121a7db5c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sys-botbase/source/commands.c#L258"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sys-botbase/source/util.c#L65"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

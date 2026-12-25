@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "mission-control-grid",
+  "name": "MissionControl GRID edition",
+  "summary": "Connects other consoles' controllers over Bluetooth, without an adapter",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1234188156,
+    "name": "jonnylitten/MissionControl-GRID-edition"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MissionControl-*.zip"
+    }
+  ],
+  "know": "Its author has only tried the triggers with a DualShock 4.",
+  "features": [
+    "Set for each game and for each controller",
+    "Ready for Grid Autosport"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "mission-control"
+      ],
+      "adds": "Turns the analogue triggers into a stick, for racing games that ask for one",
+      "quote": "adds **configurable analog-trigger → stick remapping** for Bluetooth controllers on Nintendo Switch.",
+      "source": "https://github.com/jonnylitten/MissionControl-GRID-edition/blob/c53b33699dd8f559ce2bba0edc5b843427363f1b/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

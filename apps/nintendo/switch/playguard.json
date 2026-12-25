@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "playguard",
+  "name": "PlayGuard",
+  "summary": "Sets the parental controls on the console itself",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1408642618,
+    "name": "boreale-labs/PlayGuard"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "playguard.zip"
+    }
+  ],
+  "know": "To be opened over a game, with a parent's user. Not for the Switch 2.",
+  "features": [
+    "A play time limit for each day, and extra time in one press",
+    "Shows the time spent on each game, for each account",
+    "Keeps a history of the changes, which can be undone",
+    "Works without Nintendo's app or internet",
+    "Can connect to Home Assistant"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx-pctl-manager"
+      ],
+      "adds": "Adds breaks and a play time limit for the whole week",
+      "quote": "weekly budget, extra time, *Stop for today*, *Block all games*. When the time is up, the console suspends the game or only warns. - **Bedtime and breaks**: one bedtime or one per day, periodic pauses",
+      "source": "https://github.com/boreale-labs/PlayGuard/blob/c0cb71aece6306af9ffca494301bd329a64c66b5/README.md?plain=1#L41-L42"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "switchu"
+      ],
+      "quote": "A replacement HOME menu has to support the limits itself: [SwitchU](https://github.com/PoloNX/SwitchU) does from 1.4.2",
+      "source": "https://github.com/boreale-labs/PlayGuard/blob/c0cb71aece6306af9ffca494301bd329a64c66b5/README.md?plain=1#L96"
+    }
+  ],
+  "touches": {
+    "read": "ff85eec101839380dc4306c94be54010bc135722",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/tab/restrictions_tab.cpp#L348"
+      }
+    ]
+  },
+  "ours": true,
+  "shots": [
+    {
+      "path": "images/screenshots/dashboard.png",
+      "version": "1.4.0"
+    },
+    {
+      "path": "images/screenshots/play_timer.png",
+      "version": "1.4.0"
+    },
+    {
+      "path": "images/screenshots/activity.png",
+      "version": "1.4.0"
+    },
+    {
+      "path": "images/screenshots/breaks.png",
+      "version": "1.4.0"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

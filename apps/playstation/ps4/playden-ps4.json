@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "playden-ps4",
+  "name": "Playden for PS4",
+  "summary": "Installs and plays the user's own Steam games",
+  "category": "launchers",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1450587132,
+    "name": "plastikman/playden-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-PLDN10001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "An alpha, tried on one PS4 Pro only, and no longer developed.",
+  "features": [
+    "The whole library, with search and collections",
+    "Saves in the Steam cloud"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "playden-ps5"
+      ],
+      "quote": "This is a PS4 port of [Playden for PS5](https://github.com/leolobato/playden-ps5) by Leo Lobato.",
+      "source": "https://github.com/plastikman/playden-ps4/blob/027676dc1ee9e4407c46ac49374022ad687638f2/README.md?plain=1#L9"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

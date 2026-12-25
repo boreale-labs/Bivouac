@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ftpsrv-se",
+  "name": "ftpsrv (RuiNelson)",
+  "summary": "FTP server for the console's files",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1415635878,
+    "name": "RuiNelson/ftpsrv-streamextract"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ftpsrv-se-ps4.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "ftpsrv-se-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Needs an FTP client that knows these functions. The others work as before.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ftpsrv-drakmor"
+      ],
+      "adds": "Splits a file across up to 16 connections, and sends small files over one",
+      "quote": "A single file transfer can now be split across up to 16 parallel connections",
+      "source": "https://github.com/RuiNelson/ftpsrv-streamextract/releases/tag/1.0.0"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
