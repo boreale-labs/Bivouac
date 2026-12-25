@@ -371,10 +371,14 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     """The homebrews read, and the problems met. A file that could not be read
     today leaves the last run's facts; a repository gone or renamed hides the
     homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`."""
-    found, wrong = [], []
+    found, wrong, began = [], [], time.monotonic()
+    took = lambda what: print(f"{what}: {time.monotonic() - began:.0f} s since the start", flush=True)   # noqa: E731
     facts, today = repositories([sheet["repository"]["name"] for sheet in wanted]), datetime.datetime.now(datetime.UTC).date()
+    took(f"{len(facts)} repositories read")
     lives = life.read([name for name in due(wanted, last, today, fresh) if facts.get(name)], today)
+    took(f"{len(lives)} lives read")
     stars = popularity.read(popularity.due(wanted, facts, last, today), today)
+    took(f"{len(stars)} star histories read")
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
     again = AGAIN
     for sheet in wanted:
@@ -401,6 +405,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
             if kept:
                 enrich(sheet, kept, None, lives, kept, out, folder, *more)
                 found.append(kept)
+    took(f"{len(found)} homebrews done")
     return found, wrong
 
 

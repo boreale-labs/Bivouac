@@ -4,12 +4,14 @@ every homebrew.
 """
 import datetime
 import re
+import time
 from fnmatch import fnmatchcase
 
 from github import API, ask, room
 
 WINDOW = 28                 # days in which a star is new
 HISTORIES = 300             # repositories whose new stars are asked for in one run: one request each
+LONGEST = 300               # seconds given to them: the run also has every homebrew to read before it is stopped
 FEW = 5                     # stars: with fewer, nothing is asked. It is also the fewest new ones that make a homebrew rise
 NEW = 10                    # what a new star counts for, against 1 for an old one
 DOWNLOADS = 100             # as many as a star
@@ -67,9 +69,9 @@ def due(wanted: list[dict], facts: dict, last: dict[str, dict], today: datetime.
 
 def read(names: list[str], today: datetime.date) -> dict[str, list[int]]:
     """The stars each repository got on each of the last days, the oldest first. One GitHub does not give is left out."""
-    found = {}
+    found, began = {}, time.monotonic()
     for name in names:
-        if not room():
+        if not room() or time.monotonic() - began > LONGEST:       # The others are asked by the next run.
             break
         try:
             weeks = ask(f"{API}/repos/{name}/stargazers/history?per_page={WINDOW // 7 + 1}", tries=1)
