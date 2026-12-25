@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "regie5",
+  "name": "Régie5",
+  "summary": "Watches over your own media servers from the TV",
+  "category": "media",
+  "repository": {
+    "id": 1417365945,
+    "name": "viviandsx/regie5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99520.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "firmware **13.60**."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and your own media server",
+  "features": [
+    "For Jellyfin, Emby, Plex, Sonarr, Radarr and Seerr",
+    "Approves a request, or stops a playback"
+  ],
+  "reviewed": "2026-12-25"
+}

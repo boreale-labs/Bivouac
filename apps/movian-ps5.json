@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "movian-ps5",
+  "name": "Movian for PS5",
+  "summary": "Media centre for files and network shares",
+  "category": "media",
+  "repository": {
+    "id": 1436579605,
+    "name": "brinza666/movian_ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99455.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "A preview, says its author.",
+  "features": [
+    "Reads network shares and FTP servers",
+    "Accepts Movian's plugins"
+  ],
+  "reviewed": "2026-12-25"
+}

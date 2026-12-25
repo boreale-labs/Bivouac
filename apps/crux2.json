@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "crux2",
+  "name": "Crux2",
+  "summary": "PS2 emulator, based on PCSX2",
+  "category": "emulators",
+  "repository": {
+    "id": 1430504705,
+    "name": "Press5elect/Crux2"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Crux2-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and the BIOS of a PS2",
+  "know": "The project provides no games.",
+  "features": [
+    "Reads games from the console, USB drives, the network and discs",
+    "Menus made for the television and the controller"
+  ],
+  "reviewed": "2026-12-25"
+}

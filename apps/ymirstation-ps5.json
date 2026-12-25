@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ymirstation-ps5",
+  "name": "YmirStation-PS5",
+  "summary": "Saturn emulator, based on Ymir",
+  "category": "emulators",
+  "repository": {
+    "id": 1473623218,
+    "name": "JJBurtenshaw/YmirStation-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "YmirStation-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and the BIOS of a Saturn",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25"
+}

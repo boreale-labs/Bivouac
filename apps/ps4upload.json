@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps4upload",
+  "name": "PS4Upload",
+  "summary": "Sends files and packages from a computer or a phone",
+  "category": "files",
+  "repository": {
+    "id": 1488200501,
+    "name": "phantomptr/ps4upload"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4upload-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "GoldHEN or nexHEN, and the project's program on another device",
+  "features": [
+    "Goes on where it stopped after a cut",
+    "Unpacks archives on the way"
+  ],
+  "reviewed": "2026-12-25"
+}

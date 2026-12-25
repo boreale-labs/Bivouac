@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "cheatspecter",
+  "name": "CheatSpecter",
+  "summary": "Finds and turns on cheats from a browser",
+  "category": "system",
+  "repository": {
+    "id": 1413463657,
+    "name": "TiagoVal97/cheatspecter"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "cheatspecter-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "ps5debug-NG",
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "It changes the running game's memory, which can crash it or damage a save",
+      "protect": "Back up the save first, and do not use it online",
+      "quote": "> which can crash it or damage a save.",
+      "source": "https://github.com/TiagoVal97/cheatspecter/blob/589c74e9065881ab0fa00a519677341d0d8d3e73/README.md?plain=1#L11",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5sd",
+  "name": "PS5SD",
+  "summary": "Makes pictures with Stable Diffusion on the console",
+  "category": "system",
+  "repository": {
+    "id": 1425678941,
+    "name": "Darkatek7/PS5SD"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99576.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on firmware 13.00 (etaHEN, ShadowMountPlus)"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "features": [
+    "Used from a phone's or a computer's browser",
+    "Downloads the models itself",
+    "Can start from a picture, or change a part of it"
+  ],
+  "reviewed": "2026-12-25"
+}

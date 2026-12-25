@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "cannonball-ps5",
+  "name": "CannonBall PS5",
+  "summary": "OutRun on the rebuilt CannonBall engine",
+  "category": "games",
+  "repository": {
+    "id": 1469315516,
+    "name": "JJBurtenshaw/CannonBall-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "CannonBall-PS5-v*.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Developed and tested on real PS5 hardware using firmware 13.40 and ShadowMountPlus 1.7 Beta 12."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and the files of the arcade game",
+  "features": [
+    "Widescreen, at 60 frames per second",
+    "Automatic or manual gears"
+  ],
+  "reviewed": "2026-12-25"
+}

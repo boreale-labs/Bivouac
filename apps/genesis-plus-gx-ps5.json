@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "genesis-plus-gx-ps5",
+  "name": "Genesis Plus GX PS5",
+  "summary": "Mega Drive, Mega-CD, Master System and Game Gear emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 1406540536,
+    "name": "MisterTemaki/genplusgxPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "GenesisPlusGXPS5-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25"
+}

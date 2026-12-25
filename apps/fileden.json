@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fileden",
+  "name": "FileDen",
+  "summary": "File manager for the controller or a phone",
+  "category": "files",
+  "repository": {
+    "id": 1444560904,
+    "name": "realLesiedd/FileDen"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "FileDen-PPSA99923.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "features": [
+    "Opens ZIP, 7z, RAR, TAR and ISO archives",
+    "Undoes the last rename or move",
+    "Shows pictures and edits text files"
+  ],
+  "reviewed": "2026-12-25"
+}

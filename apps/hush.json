@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hush",
+  "name": "Hush",
+  "summary": "Stops the PS5's constant recording of your games",
+  "category": "system",
+  "repository": {
+    "id": 1433019129,
+    "name": "disco-trooper/hush"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "hush.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Saves wear on the internal storage",
+    "Everything is back after a restart"
+  ],
+  "reviewed": "2026-12-25"
+}

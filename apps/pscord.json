@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pscord",
+  "name": "PSCord",
+  "summary": "An unofficial Discord client",
+  "category": "network",
+  "repository": {
+    "id": 1434408872,
+    "name": "desstannsoftware/pscord"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99190.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "Discord does not allow unofficial clients: the risk is yours, says its author.",
+  "features": [
+    "Servers, private messages, replies and reactions",
+    "Shows pictures, GIFs and custom emoji"
+  ],
+  "reviewed": "2026-12-25"
+}

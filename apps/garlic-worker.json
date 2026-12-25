@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "garlic-worker",
+  "name": "garlic-worker",
+  "summary": "Lends the console to garlicsaves.com, to process game saves",
+  "category": "saves",
+  "repository": {
+    "id": 1169459998,
+    "name": "earthonion/garlic-worker"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "garlic-worker-ps4.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "garlic-worker-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and a garlicsaves.com account",
+  "features": [
+    "Decrypts, encrypts and signs saves for an account or a region",
+    "Works in the background while you play, on the PS5"
+  ],
+  "reviewed": "2026-12-25"
+}

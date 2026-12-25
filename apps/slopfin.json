@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "slopfin",
+  "name": "SlopFin",
+  "summary": "Client for a Jellyfin server",
+  "category": "media",
+  "repository": {
+    "id": 1403116560,
+    "name": "BeLikeBrett/SlopFin"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "SlopFin-*-folder.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Console testing currently centres on firmware **8.20**."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and a Jellyfin server",
+  "features": [
+    "Plays up to 4K, with HDR10",
+    "Goes straight on to the next episode"
+  ],
+  "reviewed": "2026-12-25"
+}

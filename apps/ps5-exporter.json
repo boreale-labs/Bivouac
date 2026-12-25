@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-exporter",
+  "name": "ps5-exporter",
+  "summary": "Sends the console's measures to Prometheus",
+  "category": "system",
+  "repository": {
+    "id": 1404694608,
+    "name": "Marice/ps5-exporter"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-exporter.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Temperatures, fan, power and frame rate",
+    "Comes with a Grafana dashboard"
+  ],
+  "reviewed": "2026-12-25"
+}

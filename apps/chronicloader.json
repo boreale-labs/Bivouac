@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "chronicloader",
+  "name": "ChronicLoader",
+  "summary": "Updates your payloads from their GitHub pages",
+  "category": "system",
+  "repository": {
+    "id": 1204306982,
+    "name": "StonedModder/ChronicLoader-PS5-Payload"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "chronicloader.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Keeps the same file names, for the automatic start",
+    "Checks each file against its fingerprint"
+  ],
+  "reviewed": "2026-12-25"
+}

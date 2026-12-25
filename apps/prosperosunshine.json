@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prosperosunshine",
+  "name": "ProsperoSunshine",
+  "summary": "Streams the PS5 to Moonlight on another device",
+  "category": "streaming",
+  "repository": {
+    "id": 1440122937,
+    "name": "Darkatek7/ProsperoSunshine"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA47989.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, and Moonlight on another device",
+  "features": [
+    "Up to 4K at 60 frames per second, with HDR",
+    "Passes on the controller, the keyboard and the mouse"
+  ],
+  "reviewed": "2026-12-25"
+}

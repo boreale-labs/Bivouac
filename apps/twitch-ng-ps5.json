@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "twitch-ng-ps5",
+  "name": "twitch-ng for PS5",
+  "summary": "Streams live from the console to Twitch or YouTube",
+  "category": "streaming",
+  "repository": {
+    "id": 1490157282,
+    "name": "Tenno6/ps5-twitch-ng"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "twitch-ng.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Up to 1440p at 60 frames per second",
+    "Shows the chat on the phone",
+    "Works without a computer or a capture card"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "**The control page has no password.** Anyone on your network can open it.",
+      "source": "https://github.com/Tenno6/ps5-twitch-ng/blob/7c5b0989331be60b20a49beee22bb0e7bd62c6f8/README.md?plain=1#L275",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

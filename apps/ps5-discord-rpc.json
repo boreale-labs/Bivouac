@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps5-discord-rpc",
+  "name": "ps5-discord-rpc",
+  "summary": "Shows the game you play on your Discord profile",
+  "category": "network",
+  "repository": {
+    "id": 1416149359,
+    "name": "azurejelly/ps5-discord-rpc"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-discord-rpc.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and a computer with Discord",
+  "reviewed": "2026-12-25"
+}

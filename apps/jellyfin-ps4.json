@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "jellyfin-ps4",
+  "name": "JellyFin [PS] for PS4",
+  "summary": "Client for a Jellyfin server",
+  "category": "media",
+  "repository": {
+    "id": 1433199492,
+    "name": "jw-notes/JellyFin-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-JFPS40000_00-JELLYFINPS400000.pkg",
+      "kind": "pkg",
+      "firmware": {
+        "source": "A PS4 that runs homebrew (GoldHEN), on firmware 13.52 or 14.00."
+      }
+    }
+  ],
+  "needs": "GoldHEN and a Jellyfin server",
+  "features": [
+    "Plays films, series, music and live TV",
+    "Skips intros and credits"
+  ],
+  "reviewed": "2026-12-25"
+}

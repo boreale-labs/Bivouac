@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "clanbomber-ps5",
+  "name": "Clan Bomber for PS5",
+  "summary": "A bomb and maze game for several players",
+  "category": "games",
+  "repository": {
+    "id": 1450662436,
+    "name": "GUMMIBRI/ClanBomber-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ClanBomber-*-r32-v1.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Against the computer, on the same console",
+    "A choice of characters"
+  ],
+  "reviewed": "2026-12-25"
+}

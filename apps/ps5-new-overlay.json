@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-new-overlay",
+  "name": "PS5 Overlay (KUS Edition)",
+  "summary": "Shows temperatures, load and frame rate over a game",
+  "category": "overlays",
+  "repository": {
+    "id": 1378398185,
+    "name": "smoxa/ps5-new-overlay"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "overlay_payload.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Twelve measures, from the frame rate to the fan",
+    "Set from a phone's or a computer's browser"
+  ],
+  "reviewed": "2026-12-25"
+}
