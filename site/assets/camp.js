@@ -215,55 +215,7 @@
   };
   if (usable) signal();
   // For the page that reads a card (card.js): {key: version} to pitch at once, and the versions, asked for beforehand.
-  window.camp = { usable, ready: latest, take: (found) => { const kept = change((apps) => Object.assign(apps, found)); refresh(); signal(); return kept; }, has };
-
-  // ---- The news: a console, or the camp's alone, and the latest first.
-  const news = document.querySelector(".news-filters");
-  if (news) {
-    news.querySelector(".only").hidden = !usable;
-    const more = document.querySelector(".more-of");
-    let most = 15;
-    const main = document.querySelector("main");
-    const left = (inside) => all("[data-consoles]:not([hidden])", inside).length;
-    let filtered = false;
-    const show = () => {
-      let shown = 0;
-      const chosen = news.elements.console.value;
-      const { apps } = read();
-      const mine = news.elements.mine.checked;
-      for (const row of all("[data-consoles]", main)) {
-        const consoles = row.dataset.consoles.split(" ");
-        const { id } = row.dataset;
-        row.hidden = (chosen && !consoles.includes(chosen)) || (mine && !consoles.some((name) => Object.hasOwn(apps, `${id}@${name}`)));
-      }
-      // A choice leaves few of them: what was behind a button is shown with the rest.
-      const choice = Boolean(chosen || mine);
-      if (choice !== filtered) for (const more of all(".tucked", main)) more.open = choice;
-      filtered = choice;
-      main.classList.toggle("chosen", choice);
-      for (const part of all("#risks, .arrivals, .turned", main)) part.hidden = !left(part);
-      for (const title of all(".arrivals h4", main)) title.textContent = count(title.dataset.words, left(title.parentElement));
-      for (const day of all(".day")) {
-        // A day is never cut in two.
-        const late = shown >= most;
-        shown += all(".app:not([hidden])", day).length;
-        day.hidden = late || !left(day);
-      }
-      more.hidden = !all(".day[hidden]").some(left);
-      document.querySelector(".news-none").hidden = Boolean(document.querySelector(".day:not([hidden])"));
-    };
-    news.classList.add("ready");
-    news.addEventListener("change", () => { most = 15; show(); });
-    more.addEventListener("click", () => {
-      const last = all(".day:not([hidden])").at(-1);
-      most = Infinity;
-      show();
-      last.nextElementSibling?.querySelector("[data-consoles]:not([hidden]) a")?.focus();
-    });
-    news.addEventListener("submit", (event) => event.preventDefault());
-    toggles.push(() => { if (news.elements.mine.checked) show(); });
-    show();
-  }
+  window.camp = { usable, keys: () => Object.keys(read().apps), onchange: (then) => toggles.push(then), ready: latest, take: (found) => { const kept = change((apps) => Object.assign(apps, found)); refresh(); signal(); return kept; }, has };
 
   // ---- The camp itself.
   const ground = document.querySelector("#ground");

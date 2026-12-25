@@ -101,5 +101,5 @@ window.once = (() => {
   const said = () => read(`${home}texts.json`).then((texts) => texts.said);
   // What a homebrew's documented risks are, and how to be safe: {id: [[what, protect]]}.
   const risks = () => read(`${home}risks.json`).then((found) => found.risks);
-  return { told, made, rows, found, said, risks, search };
+  return { told, made, read, rows, found, said, risks, search };
 })();

@@ -194,8 +194,25 @@ class Site(Building):
 
     def test_the_files_facts_are_all_there_to_open(self):
         block = self.sheet(app()).split('class="file-facts"')[1]
-        self.assertIn("<details open><summary>", block)
+        self.assertIn('<details class="tight" open><summary>', block)
         self.assertIn("ab" * 32, block)
+
+    def test_the_summary_names_what_the_sheet_has_and_comes_after_the_risks(self):
+        page = self.sheet(self.rated(risks=[self.RISK]))
+        listed = page.split('<nav class="summary"')[1].split("</nav>")[0]
+        self.assertLess(page.index('<ul class="risks"'), page.index('<nav class="summary"'))
+        leads = re.findall(r'href="#([\w-]+)"', listed)
+        self.assertGreater(len(leads), 1)
+        for one in leads:
+            self.assertEqual(page.count(f'id="{one}"'), 1, one)
+
+    def test_the_card_page_asks_for_nothing_by_itself(self):
+        page = (self.build(app()) / "card" / "index.html").read_text(encoding="utf-8")
+        for path in ("known.json", "icons.webp", "rows.json", "versions.json"):
+            self.assertNotRegex(page, rf'<link[^>]*{re.escape(path)}')
+        script = (ROOT / "site" / "assets" / "card.js").read_text(encoding="utf-8")
+        calls = [line for line in script.splitlines() if re.match(r"(load|prepare)\(\)", line)]
+        self.assertEqual(calls, [])             # Only inside what answers a press or a card held over the page.
 
     def test_the_consoles_of_one_project_are_a_switch(self):
         out = self.build(app("four", file("ps4", None, kind="pkg"), links={"versions": [{"id": "five"}]}), app("five", file("ps5", None, kind="elf")))
@@ -217,7 +234,9 @@ class Site(Building):
         self.assertIn('href="../../author/example/"', whole.page(out, "app/lamp/"))
         out = self.build(app(authors=[{"login": "Friend"}]), app("torch", authors=[{"login": "Friend"}]))
         self.assertIn('id="shared"', whole.page(out, "author/friend/"))
-        self.assertIn('author/example/"', (out / "authors/index.html").read_text(encoding="utf-8"))
+        page = (out / "authors/index.html").read_text(encoding="utf-8")
+        self.assertIn('author/example/"', page)
+        self.assertRegex(page, r'<li data-find="Lamp Torch"><a href="[^"]*author/friend/">Friend</a>')    # Found by what they made too.
 
     def test_what_is_written_once_reads_as_each_language_would_write_it(self):
         lamp = app("lamp", file(inside=self.INSIDE, notes_blocks=[{"kind": "text", "spans": [{"text": "50 % \x91of\x94 {n}"}]}]), file("switch2", "may-crash"), life=self.LIFE, authors=[{"login": "Friend"}],

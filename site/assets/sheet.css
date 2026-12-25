@@ -138,11 +138,28 @@
 .area-none p { margin-top: 4px; color: var(--muted); }
 .changes { display: grid; gap: 12px; padding: 0; list-style: none; font-size: 1.125rem; }
 .changes li { padding-left: 18px; border-left: 3px solid var(--accent); }
+.changes a, .proof { display: inline-block; min-height: 24px; } .who p a { display: inline-block; min-height: 24px; }
 .changes a { margin-left: 6px; font-size: 0.9375rem; }
 .backup { margin-bottom: 20px; padding: 16px 20px; border-radius: var(--round-card); background: var(--surface); font-weight: 500; }
 
+/* ---- Its summary, right under the header while one reads: a row, moved with a finger on a phone. */
+.js #summary { height: 60px; margin-top: 24px; }
+html:has(.summary) { scroll-padding-top: calc(var(--top) + 76px); }
+.summary { position: sticky; z-index: 3; top: var(--top); height: 60px; margin-top: 24px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.summary ul { position: relative; display: flex; gap: 4px; max-width: calc(var(--content) + var(--gutter-l) + var(--gutter-r)); height: 100%; margin: 0 auto; padding: 0 calc(var(--gutter-r) - 14px) 0 calc(var(--gutter-l) - 14px); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; list-style: none; }
+.summary ul::-webkit-scrollbar { display: none; }
+.summary li { flex: none; }
+.summary a { position: relative; display: flex; align-items: center; height: 100%; padding: 0 14px; color: var(--muted); font-weight: 500; text-decoration: none; white-space: nowrap; }
+.summary a::after { content: ""; position: absolute; inset: auto 14px 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--accent); opacity: 0; transition: opacity 0.2s; }
+.summary [aria-current] { color: var(--text); } .summary [aria-current]::after { opacity: 1; }
+.summary a:focus-visible { outline-offset: -4px; }
+@media (hover: hover) { .summary a:hover { color: var(--text); } }
+@media (max-width: 37.5em) { .summary, .js #summary { height: 52px; margin-top: 20px; } html:has(.summary) { scroll-padding-top: calc(var(--top) + 68px); } }
+@media (max-height: 30em) { .summary { position: static; } }
+@media print { .summary { display: none; } }
+
 /* The first block, when there is no capture before it. */
-[data-page="sheet"] main > .section:first-child:not(.shots) { padding-top: clamp(44px, 5vw, 72px); }
+[data-page="sheet"] main > :is(.summary, #summary) + .section:not(.shots) { padding-top: clamp(44px, 5vw, 72px); }
 
 /* ---- Its captures: a row, swiped through on a phone; each opens whole. */
 .section.shots { padding-top: 40px; }
@@ -162,7 +179,7 @@
   .shots li { scroll-snap-align: start; }
 }
 .shots li p { margin: 10px 2px 0; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
-.shots li p a { color: inherit; text-underline-offset: 0.2em; }
+.shots li p a { display: inline-block; padding: 2px 0; color: inherit; text-underline-offset: 0.2em; }
 .late { display: block; color: var(--ink); font-weight: 600; }
 .shots .elsewhere { margin: 0; }
 .shots ul + .elsewhere { margin-top: 20px; }
@@ -204,8 +221,8 @@ kbd { display: inline-grid; place-items: center; min-width: 34px; min-height: 34
 .r.on { color: var(--accent); }
 .r.on .r-fill { opacity: 0.16; }
 .r-card.on { color: var(--link); }
-.reached { display: flex; flex-wrap: wrap; gap: 10px 28px; padding: 0; list-style: none; }
-.reached li { flex: 1 1 100%; position: relative; padding-left: 24px; font-size: 1.0625rem; font-weight: 500; }
+.reached { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 10px 24px; padding: 0; list-style: none; }
+.reached li { position: relative; padding-left: 24px; font-size: 1.0625rem; font-weight: 500; }
 .reached li::before { content: ""; position: absolute; left: 2px; top: 0.52em; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
 .touch-words { display: grid; gap: 16px; }
 .reach-note { color: var(--muted); }
@@ -257,7 +274,9 @@ kbd { display: inline-grid; place-items: center; min-width: 34px; min-height: 34
 .life-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; }
 .life-facts dt { color: var(--muted); font-size: 0.9375rem; line-height: 1.4; }
 .life-facts dd { font: 600 1.125rem/1.4 var(--display); letter-spacing: -0.02em; overflow-wrap: anywhere; }
-#life h3 + .versions { margin-top: 10px; }
+#life summary + .versions { margin-top: 10px; }
+[data-page="sheet"] :is(#life, #yours) .tight > summary { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
+#yours .badge-fold { margin-top: 28px; }
 .versions { padding: 0; list-style: none; }
 .versions li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; min-height: 56px; padding: 4px 0; border-top: 1px solid var(--line); }
 .versions a { display: inline-flex; align-items: center; min-height: 44px; min-width: 0; font-weight: 600; overflow-wrap: anywhere; }

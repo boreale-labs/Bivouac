@@ -1,6 +1,8 @@
 """The page of the news: the risks first, then day after day the homebrews that came in, those
-whose project stopped or whose level moved (journal.py), and the releases, with their authors'
-words. camp.js filters it by console and by the visitor's camp.
+whose project stopped or whose level moved (journal.py), and the releases, each on two lines. The
+latest week is open, those before it wait behind a button each. The authors' words are the same in every
+language: they are written once (notes()), and news.js asks for them when one is opened. It also filters
+the page by console and by the visitor's camp.
 """
 from datetime import date, timedelta
 
@@ -13,14 +15,16 @@ import site_art as art
 from boreale_site import attribute
 from releases import address, releases, turned
 from sheet_page import written
-from site_parts import CONSOLES, by_date, kept, link, marks, newest, on, row, said, site_root, text, tile, when
+from site_parts import CONSOLES, by_date, by_use, kept, link, marks, newest, on, said, site_root, state, text, tile, when
 from site_parts import day as shown_day
 
 DAYS = 60                   # how far back the page goes
 SHOWN = 120                 # homebrews of the page at most: the feeds and the lists have the others
-RISKS = 4                   # shown before the button that opens the others
-ARRIVALS = 8
-TURNS = 6
+WEEK = 7                    # days open at first, then behind each button
+RISKS = 3                   # shown before the button that opens the others
+ARRIVALS = 6
+TURNS = 3
+OUT = 3                     # releases of a day
 FIRST = (journal.LEFT, journal.CLEARED, journal.BACK, journal.LEVEL)       # in a day
 
 
@@ -60,11 +64,13 @@ def data(app: dict) -> str:
 
 
 def folded(items: list, shown: int, css: str, catalog: dict) -> str:
-    """A list, its first items open and the others behind a button."""
+    """A list, its first items open and the others behind a button. Under a filter, news.js shares them out again."""
     line = lambda those: f'<ul class="{css}">{"".join(those)}</ul>'   # noqa: E731
     if len(items) <= shown + 1:             # A button for one more would take its place.
         return line(items)
-    return f'{line(items[:shown])}<details class="tucked"><summary>{catalog["s_more"].replace("{n}", str(len(items) - shown))}</summary>{line(items[shown:])}</details>'
+    words = catalog["s_more"]
+    return (f'<div class="first-ones" data-first="{shown}">{line(items[:shown])}<details class="tucked"><summary data-words="{attribute(words)}">{words.replace("{n}", str(len(items) - shown))}</summary>'
+            f'{line(items[shown:])}</details></div>')
 
 
 # ---- The risks.
@@ -85,32 +91,44 @@ def dangers(index: dict) -> list:
 
 
 def danger(day: str, app: dict, risks: list, language: str, catalog: dict, known: dict, home: str) -> str:
-    """One homebrew and what is said of it: what can happen, then how to be safe."""
+    """One homebrew and what is said of it: what can happen, then how to be safe. Its day is the one it was written down here,
+    and says so: the risk itself is often older."""
     stop = quality_page.stop(language)
     what = "".join(f'<p>{said(risk, known, language, "what")}{stop}</p>' for risk in risks)
     safe = "".join(f'<p>{said(risk, known, language, "protect")}{stop}</p>' for risk in risks)
     consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     return (f'<li class="app" {data(app)}>{tile(app, site_root(home, language))}<div class="app-what"><h3><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h3>{what}</div>'
-            f'<div class="app-state">{marks({"risks": risks}, catalog)}<small class="consoles">{consoles}</small></div><small class="app-version">{when(day, language)}</small>'
+            f'<div class="app-state">{marks({"risks": risks}, catalog)}<small class="consoles">{consoles}</small></div><small class="app-version"><span>{catalog["news_noted"].replace("{date}", when(day, language))}</span></small>'
             f'<div class="app-more safe"><strong>{catalog["risk_protect"]}</strong>{safe}</div></li>')
 
 
 # ---- A day.
 
+def notes(index: dict) -> dict:
+    """{homebrew: its author's words on the latest release}, for news/notes.json."""
+    return {app["id"]: written(newest(app)["notes_blocks"]) for app in latest(index) if newest(app).get("notes_blocks")}
+
+
 def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    """A homebrew's latest release, its author's words folded, and the ones just before it."""
+    """A homebrew's latest release: what it is, what there is to be careful of, and behind its version its author's words
+    and the ones just before it. The rest (its level, its upkeep) is on its sheet."""
     file, first = newest(app), since(index)
-    before = [one for one in releases(app)[1:] if one["date"] >= first]
-    others = ", ".join(f'<a href="{link(one["page"])}">{text(one["version"])}</a>' for one in before)
-    more = f'<p class="news-before">{catalog["news_before"].replace("{versions}", others)}</p>' if before else ""
-    if file.get("notes_blocks"):
-        more = (f'<details class="news-notes"><summary>{catalog["notes_title"].replace("{version}", text(file["version"]))}</summary>'
-                f'<blockquote class="notes" lang="und" translate="yes">{written(file["notes_blocks"])}</blockquote>{more}</details>')
-    return row(app, language, catalog, known, home, level=4, more=more, data={"consoles": names(app)})
+    before = "".join(f'<a href="{link(one["page"])}">{text(one["version"])}</a>' for one in releases(app)[1:] if one["date"] >= first)
+    before = f'<p class="news-before">{catalog["news_before"].replace("{versions}", before)}</p>' if before else ""
+    own = f' data-notes="{app["id"]}"' if file.get("notes_blocks") else ""
+    crash = [one["console"] for one in app["files"] if one["status"] == "may-crash"]
+    where = "" if len(crash) == len(app["files"]) else ", ".join(CONSOLES[one] for one in crash) + ": "
+    risky = marks(app, catalog, without_read=True) + (state("may-crash", catalog, where) if crash else "")
+    consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
+    return (f'<li class="app brief" {data(app)} data-key="{app["id"]}@{file["console"]}" data-version="{text(file["version"])}">{tile(app, site_root(home, language))}'
+            f'<div class="app-what"><h4><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h4><p>{said(app, known, language)}</p></div>'
+            f'{f'<div class="app-state">{risky}</div>' if risky else ""}'
+            f'<details class="news-notes"{own}><summary>{catalog["notes_title"].replace("{version}", f"<b>{text(file["version"])}</b>")} <small class="consoles">{consoles}</small></summary>'
+            f'<div>{before}<p><a href="{link(file["page"])}">{catalog["notes_link"]}</a></p></div></details></li>')
 
 
 def arrivals(apps: list, catalog: dict, home: str, root: str) -> str:
-    """Those that came in that day, by name; an icon each."""
+    """Those that came in that day, the most downloaded first; an icon each."""
     items = [f'<li {data(app)}><a href="{home}app/{app["id"]}/">{tile(app, root)}<span>{text(app["name"])}</span></a></li>' for app in apps]
     words = catalog["news_arrived"]
     return f'<div class="arrivals"><h4 data-words="{attribute(words)}">{words.replace("{n}", str(len(apps)))}</h4>{folded(items, ARRIVALS, "arrived", catalog)}</div>'
@@ -143,29 +161,52 @@ def by_day(index: dict) -> list:
     for app in latest(index):
         at(newest(app)["date"])[2].append(app)
     for new, turns, _ in found.values():
-        new.sort(key=lambda app: app["name"].lower())
+        new[:] = by_use(new)
         turns.sort(key=lambda one: (FIRST.index(one[0]["kind"]), one[1]["name"].lower()))
-    return [(day, *found[day]) for day in sorted(found, reverse=True)]
+    return [(day, new, turns, by_use(out)) for day, (new, turns, out) in sorted(found.items(), reverse=True)]
 
 
 def one_day(day: str, new: list, turns: list, out: list, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
     root = site_root(home, language)
     parts = [arrivals(new, catalog, home, root)] if new else []
     parts += [f'<div class="turned">{folded([turn(one, app, index, catalog, home, root) for one, app in turns], TURNS, "turns", catalog)}</div>'] if turns else []
-    parts += [f'<ul class="apps">{"".join(entry(app, index, language, catalog, known, home) for app in out)}</ul>'] if out else []
+    parts += [folded([entry(app, index, language, catalog, known, home) for app in out], OUT, "apps", catalog)] if out else []
     return f'<li class="day"><h3><time datetime="{day}">{shown_day(day, language)}</time></h3><div class="day-what">{"".join(parts)}</div></li>'
+
+
+def weeks(index: dict) -> list:
+    """The days by seven, counted back from the index's: [[a day of by_day(), …]], without the weeks nothing happened in."""
+    found, today = {}, date.fromisoformat(index["date"])
+    for one in by_day(index):
+        found.setdefault(max(0, (today - date.fromisoformat(one[0])).days) // WEEK, []).append(one)
+    return [found[at] for at in sorted(found)]
+
+
+def one_week(those: list, index: dict, language: str, catalog: dict, known: dict, home: str, opened: bool) -> str:
+    """A week's days; but for the latest, behind its dates and the number of its releases."""
+    inside = f'<ol class="days">{"".join(one_day(*one, index, language, catalog, known, home) for one in those)}</ol>'
+    if opened:
+        return f'<div class="week">{inside}</div>'
+    first, last = shown_day(those[-1][0], language), shown_day(those[0][0], language)
+    out = sum(len(one[3]) for one in those)
+    count = f' <small>{catalog["news_out"].replace("{n}", str(out))}</small>' if out else ""
+    return f'<details class="week"><summary><span>{first if first == last else f"{first} – {last}"}</span>{count}</summary>{inside}</details>'
 
 
 def page(index: dict, language: str, catalog: dict, known: dict, home: str, site: boreale.Site) -> dict:
     there = [key for key in CONSOLES if on(index["apps"], key)]
     picks = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if key else " checked"}><span>{name}</span></label>'
                     for key, name in [("", catalog["flt_all"]), *((key, CONSOLES[key]) for key in there)])
-    feeds = "".join(f'<div><dt>{name}</dt><dd>{address(site.address(language, path), catalog)}</dd></div>'
-                    for name, path in [(catalog["flt_all"], "feed.xml"), *((CONSOLES[key], f"apps/{key}/feed.xml") for key in there)])
+    feed = lambda name, path: f'<div><dt>{name}</dt><dd>{address(site.address(language, path), catalog)}</dd></div>'   # noqa: E731
+    each = "".join(feed(CONSOLES[key], f"apps/{key}/feed.xml") for key in there)
+    feeds = (f'<div><dl class="rows feeds">{feed(catalog["flt_all"], "feed.xml")}</dl>'
+             f'<details class="tucked"><summary>{catalog["s_more"].replace("{n}", str(len(there)))}</summary><dl class="rows feeds">{each}</dl></details></div>')
     risks = folded([danger(*one, language, catalog, known, home) for one in dangers(index)], RISKS, "apps", catalog)
+    days_told = "".join(one_week(those, index, language, catalog, known, home, not at) for at, those in enumerate(weeks(index)))
+    drawings, risks, days_told = art.shared(risks, days_told)   # A tile weighs 380 bytes, hundreds of times over.
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"].replace("{n}", str(days(index)))}</p>\n  </section>',
         "news_picks": f'<fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{picks}</fieldset>',
         "risks": f'<section class="section" id="risks">\n    <div class="section-head"><h2>{catalog["news_risks"]}</h2><p>{catalog["news_risks_text"]}</p></div>\n    {risks}\n  </section>' if dangers(index) else "",
-        "days": f'<ol class="days">{"".join(one_day(*one, index, language, catalog, known, home) for one in by_day(index))}</ol>', "feeds": f'<dl class="rows feeds">{feeds}</dl>',
+        "days": days_told, "feeds": feeds, "drawings": drawings,
     }

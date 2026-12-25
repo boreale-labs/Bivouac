@@ -2,12 +2,12 @@
     <form class="news-filters" aria-label="{{filters_label}}">{{news_picks}}<label class="only"><input type="checkbox" name="mine"><span>{{news_mine}}</span></label></form>
   </section>
 
+  {{drawings}}
   {{risks}}
 
   <section class="section" id="news">
     <div class="section-head"><h2>{{news_days}}</h2></div>
-    {{days}}
-    <p class="more-of" hidden><button class="button" type="button">{{s_rest}}</button></p>
+    <div class="weeks">{{days}}</div>
     <p class="news-none" hidden>{{news_none}}</p>
   </section>
 
@@ -15,3 +15,4 @@
     <div class="section-head"><h2>{{follow_all}}</h2><p>{{follow_all_text}}</p></div>
     {{feeds}}
   </section>
+  <script src="{{root}}assets/news.js" defer></script>

@@ -35,9 +35,10 @@ const visit = async ({ path, site, kept, mode = "navigate" }) => {
     setTimeout: (done) => { if (site === "silent") done(); },
     caches: { match: async (address) => found(address), open: async () => ({ put: async (address, answer) => held.set(address, await answer.text()) }) },
     addEventListener: (name, does) => { heard[name] = does; },
-    fetch: async (request) => {
+    fetch: async (request, { cache } = {}) => {
       asks.push((request.url ?? request.href).slice(root.length));
-      if (site === "gone") throw new TypeError("no internet");
+      if (site === "just seen" && cache !== "no-cache" && request.url?.endsWith("/camp/")) return new Response("the browser's");
+      if (site === "gone" || site === "just seen") throw new TypeError("no internet");
       if (site === "silent") return new Promise(() => {});
       if (site === "moved") return request.url ? { type: "opaqueredirect", status: 0 } : { redirected: true, url: "https://new.example.org/api/1/versions.json" };
       return new Response("the site's", { status: site });
@@ -127,7 +128,7 @@ class Worker(Running):
         self.assertEqual(self.visit("fr/app/lamp/", 404)["body"], "the site's")
 
     def test_the_copy_when_the_site_is_out_of_reach(self):
-        for site in ("gone", "silent", 503):
+        for site in ("gone", "just seen", "silent", 503):
             self.assertEqual(self.visit("fr/camp/", site)["body"], "the camp", site)
         self.assertEqual(self.visit("fr/app/lamp/?from=camp", "gone")["body"], "a sheet")
         self.assertEqual(self.visit("assets/site.css", "gone", mode="no-cors")["body"], "the look")

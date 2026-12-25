@@ -264,9 +264,9 @@ def versions_of(app: dict, language: str, catalog: dict) -> str:
 
 
 def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = "") -> str:
-    life, versions = app.get("life"), versions_of(app, language, catalog) + follow
+    life, versions = app.get("life"), versions_of(app, language, catalog)
     if not life:
-        return section("life", catalog["versions_title"], versions)
+        return section("life", catalog["versions_title"], f"<div>{versions}{follow}</div>")
     points, end = life["releases"], date.fromisoformat(index["date"])
     start = min(date.fromisoformat(day) for day in [life["created"], *(point["date"] for point in points)])
     drawn = len(points) > 1 and (end - start).days >= TIGHT
@@ -278,7 +278,7 @@ def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = ""
              (catalog["s_origin"], f'<a href="{link(life["origin"]["url"])}">{text(life["origin"]["name"])}</a>' if life["origin"] else "")]
     told = "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in facts if value)
     return section("life", catalog["s_life"], (f'<div class="life">{chart(points, start, end, catalog, language)}</div>' if drawn else "")
-                   + f'<dl class="life-facts">{told}</dl><h3>{catalog["versions_title"]}</h3>{versions}',
+                   + f'<dl class="life-facts">{told}</dl><details class="tight" open><summary>{catalog["versions_title"]}</summary>{versions}</details>{follow}',
                    f'<p>{catalog["s_life_text"]}</p>' if drawn else "", split=False)
 
 
@@ -397,15 +397,15 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
 def file_facts(app: dict, language: str, catalog: dict) -> str:
     """All of it on a wide screen. A phone has the first two, the rest is behind a button (sheet.js closes it)."""
     found = facts_of(app, language, catalog)
-    return (f'<div class="file-facts">{landscape.rows(found[:2])}<details open><summary>{catalog["s_rest"]}</summary>{landscape.rows(found[2:])}</details></div>')
+    return (f'<div class="file-facts">{landscape.rows(found[:2])}<details class="tight" open><summary>{catalog["s_rest"]}</summary>{landscape.rows(found[2:])}</details></div>')
 
 
 def badge(app: dict, home: str, language: str, catalog: dict, url: str) -> str:
     """For its author's README: the picture, and the line of Markdown to paste."""
     line = f'[![{app["name"]} on Bivouac]({url}badge/{app["id"]}-card.svg)]({url}app/{app["id"]}/)'
-    return (f'<div class="badge"><img src="{site_root(home, language)}badge/{app["id"]}-card.svg" width="400" height="112" alt="{attribute(catalog["badge_alt"].replace("{name}", text(app["name"])))}" loading="lazy">'
-            f'<div><h3>{catalog["badge_title"]}</h3><p>{catalog["badge_text"]}</p><div class="actions"><button class="button copy" type="button" data-copy="{text(line)}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["badge_copy"]}</button>'
-            f'<a class="button" href="{home}data/#badges">{catalog["badge_more"]}</a></div></div></div>')
+    return (f'<details class="badge-fold tight" open><summary>{catalog["badge_title"]}</summary><div class="badge"><img src="{site_root(home, language)}badge/{app["id"]}-card.svg" width="400" height="112" alt="{attribute(catalog["badge_alt"].replace("{name}", text(app["name"])))}" loading="lazy">'
+            f'<div><p>{catalog["badge_text"]}</p><div class="actions"><button class="button copy" type="button" data-copy="{text(line)}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["badge_copy"]}</button>'
+            f'<a class="button" href="{home}data/#badges">{catalog["badge_more"]}</a></div></div></div></details>')
 
 
 @kept
@@ -475,11 +475,11 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
     """What is written once for every language (once.py), for site/rest.html: the scale, what it changes and touches, its
     life, its notes, its file. `url` is the site's address, `follow` its feed's."""
     console, found = app["files"][0]["console"], also(app, index)
-    return {
+    parts = {
         "quality": quality_page.scale(app, language, catalog, home),
         "changes": quality_page.changes(app, language, catalog),
         "touches": touches(app, language, catalog),
-        "life": lives(app, index, language, catalog, follow and f'<div class="follow"><h3>{catalog["follow_title"]}</h3><p>{catalog["follow_text"]}</p>{follow}</div>'),
+        "life": lives(app, index, language, catalog, follow and f'<details class="follow tight" open><summary>{catalog["follow_title"]}</summary><p>{catalog["follow_text"]}</p>{follow}</details>'),
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(newest(app), catalog),
         "games": games(app, catalog),
@@ -489,3 +489,21 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
             section("also", catalog["also_title"], listing(found, language, catalog, {}, home, console=console), split=False) if found else ""),
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }
+    return {**parts, "summary": summary(app, parts, catalog)}
+
+
+# The parts of a sheet its summary leads to, in the page's order: (the part, its section, its short name).
+PARTS = (("does", "does", "toc_does"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
+         ("quality", "quality", "qual_word"), ("notes", "notes", "toc_notes"), ("life", "life", "toc_life"), ("file_facts", "file", "toc_file"), ("also", "also", "toc_also"))
+
+
+def summary(app: dict, parts: dict, catalog: dict) -> str:
+    """The way to each part there is. What it does is in the page's own half; what it changes and what it touches are one place.
+    The risks are not in it: they are above it, before the download, and nothing folds them."""
+    there = {**parts, "does": any(app.get(key) for key in ("features", "know", "controls", "docs"))}
+    names = {}
+    for part, section_, name in PARTS:
+        if there[part]:
+            names.setdefault(name, section_)
+    links = "".join(f'<li><a href="#{section_}">{catalog[name]}</a></li>' for name, section_ in names.items())
+    return f'<nav class="summary" aria-label="{catalog["toc_label"]}"><ul>{links}</ul></nav>'

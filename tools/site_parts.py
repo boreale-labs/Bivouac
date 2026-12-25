@@ -3,6 +3,7 @@ or a number is written, a homebrew's icon and answer, and the list of homebrews.
 """
 import html
 import sys
+import unicodedata
 from datetime import date
 from urllib.parse import quote, urlparse
 
@@ -244,6 +245,26 @@ def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: 
 
 def listing(apps: list, *arguments, css: str = "", level: int = 3, console: str = "") -> str:
     return f'<ul class="apps{css}">' + "\n".join(row(app, *arguments, level=level, console=console) for app in apps) + "</ul>"
+
+
+def letter(name: str) -> str:
+    """The place of a name from A to Z: its first letter without its accent, or "0 – 9" for all that is not one."""
+    first = unicodedata.normalize("NFKD", name)[:1].upper()
+    return first if "A" <= first <= "Z" else "0 – 9"
+
+
+def by_letter(names: list, catalog: dict, looking: str, count: str) -> str:
+    """Many names, [(name, its line)] in their order: a field that looks among them (names.js), then a tile for each letter,
+    which opens on its own. Each line is in the page: it reads without a script. `looking` is what the field asks for,
+    `count` how what it finds is counted."""
+    letters = {}
+    for name, line in names:
+        letters.setdefault(letter(name), []).append(line)
+    tiles = "".join(f'<details><summary>{key} <small>{len(lines)}</small></summary><ul class="names">{"".join(lines)}</ul></details>' for key, lines in sorted(letters.items()))
+    label = html.escape(looking, quote=True)
+    return (f'<div class="by-letter"><form class="filters-words names-find" role="search" hidden><input type="search" name="q" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
+            f'spellcheck="false" enterkeyhint="search"></form><p class="names-said" role="status" data-found="{html.escape(count, quote=True)}" data-none="{html.escape(catalog["names_none"], quote=True)}"></p>'
+            f'<ul class="names names-found" hidden></ul><div class="letters">{tiles}</div></div>')
 
 
 def form(template: str, **fields) -> str:
