@@ -19,12 +19,12 @@ CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consol
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
-PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
+PURPOSES = ("account-activation", "achievements", "android-games", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
             "bluetooth-controllers", "book-reader", "boot-logos", "bootloader", "bootloader-settings", "button-remapping", "calculator", "chat",
             "cheats", "clocks", "cloud-gaming", "cloud-storage", "console-details", "console-language", "console-lights",
-            "controller-lights", "controller-tester", "custom-firmware", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
+            "controller-lights", "controller-tester", "cryptocurrency", "custom-firmware", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
             "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds", "emulator-amiga", "emulator-arcade",
-            "emulator-atari", "emulator-chip-8", "emulator-dreamcast", "emulator-ds", "emulator-flash", "emulator-game-boy",
+            "emulator-atari", "emulator-chip-8", "emulator-commodore", "emulator-dreamcast", "emulator-ds", "emulator-flash", "emulator-game-boy",
             "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-n64",
             "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
             "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi", "emulator-virtual-boy",
@@ -43,7 +43,7 @@ PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extrac
             "screen-colours", "screen-lights", "screen-test", "screenshot-sharing", "shooter-game", "storage-space",
             "strategy-game", "system-libraries", "system-log", "system-monitor", "system-settings", "text-editor", "timer",
             "title-manager", "torrent-client", "update-blocker", "usb-controllers", "usb-keyboard", "usb-transfer", "video-player",
-            "video-sites", "visual-novels", "volume", "vpn", "weather", "web-browser", "windows-games", "youtube")
+            "video-sites", "visual-novels", "volume", "vpn", "weather", "web-browser", "windows", "windows-games", "youtube")
 # What unlocks a console or starts it another way. Such a sheet says `unlocks`: it warns, and no app installs its file.
 UNLOCKING = ("bootloader", "custom-firmware", "exploit-launcher", "homebrew-enabler")
 SUMMARY = 120

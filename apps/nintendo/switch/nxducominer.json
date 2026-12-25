@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxducominer",
+  "name": "nxducominer",
+  "summary": "Mines Duino-Coin, a small cryptocurrency, with the console's processor",
+  "category": "network",
+  "purposes": [
+    "cryptocurrency"
+  ],
+  "repository": {
+    "id": 978328996,
+    "name": "tbwcjw/nxducominer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "*.zip"
+    }
+  ],
+  "needs": "A Duino-Coin account",
+  "reviewed": "2026-12-25"
+}

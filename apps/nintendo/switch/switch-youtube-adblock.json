@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-youtube-adblock",
+  "name": "YouTube Ad-Block",
+  "summary": "Removes the ads from the official YouTube app",
+  "category": "mods",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1303241476,
+    "name": "mikey820/switch-youtube-adblock"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-youtube-adblock-atmosphere-v*.zip"
+    }
+  ],
+  "know": "It only works with one version of YouTube, v4.",
+  "reviewed": "2026-12-25"
+}
