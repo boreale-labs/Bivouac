@@ -16,7 +16,7 @@
 .pitched .tent { transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
 @media (hover: hover) { .pitched a:hover .tent { translate: 0 -4px; } .pitched a:hover span { text-decoration: underline; } }
 .pitched a:focus-visible { outline-color: #6fd0ff; }
-@media (max-width: 600px) { .pitched { gap: 4px 0; } .pitched li { width: 25%; } .pitched a { width: auto; } .pitched .tent { width: 48px; height: 36px; } .pitched .size-0 { width: 42px; height: 32px; } .pitched .size-2 { width: 54px; height: 41px; } }
+@media (max-width: 37.5em) { .pitched { gap: 4px 0; } .pitched li { width: 25%; } .pitched a { width: auto; } .pitched .tent { width: 48px; height: 36px; } .pitched .size-0 { width: 42px; height: 32px; } .pitched .size-2 { width: 54px; height: 41px; } }
 [data-page="camp"] #ground { padding-top: 8px; }
 /* A shared camp is one list: what deserves a look, then the others without a title. */
 [data-page="camp"] #rest:has(> .section-head[hidden]) { padding-top: 0; }
@@ -41,7 +41,7 @@
 .pick-one[aria-pressed="true"]::after { content: ""; position: absolute; top: 9px; right: 11px; width: 7px; height: 13px; border: solid var(--accent); border-width: 0 3px 3px 0; rotate: 42deg; }
 .pick-one:active { scale: 0.97; }
 @media (hover: hover) { .pick-one:hover { border-color: var(--edge); } .pick-one[aria-pressed="true"]:hover { border-color: var(--accent); } }
-@media (max-width: 480px) { .pick-all { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .pick-one { padding-inline: 4px; font-size: 0.875rem; } }
+@media (max-width: 30em) { .pick-all { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .pick-one { padding-inline: 4px; font-size: 0.875rem; } }
 
 /* ---- The news: a trail, a mark for each day. */
 .news-filters { display: none; flex-wrap: wrap; gap: 12px; }
@@ -90,7 +90,7 @@
 .turns a { color: var(--text); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
 .turn-what { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
 .turn-what .level { color: var(--text); }
-@media (max-width: 480px) { .arrived { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; } }
+@media (max-width: 30em) { .arrived { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; } }
 .news-notes { position: relative; }
 .news-notes summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; cursor: pointer; }
 .news-notes .notes { margin: 4px 0 10px; padding-left: 18px; border-left: 2px solid var(--line); color: var(--text); overflow-wrap: anywhere; }
@@ -100,5 +100,5 @@
 .news-before { font-size: 0.9375rem; }
 .app .news-before a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
 .app .news-before a::after { content: none; }
-@media (max-width: 900px) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h3 { padding-left: 0; } .day > h3::before { left: -28px; } }
-@media (max-width: 600px) { .day { padding-left: 22px; } .day > h3::before { left: -22px; } }
+@media (max-width: 56.25em) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h3 { padding-left: 0; } .day > h3::before { left: -28px; } }
+@media (max-width: 37.5em) { .day { padding-left: 22px; } .day > h3::before { left: -22px; } }
