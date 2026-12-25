@@ -9,7 +9,8 @@ have commits of their own. Nothing it finds enters the index by itself.
 Writes found.json (every one, the most downloaded first) and found.md, the
 first of them, for the issue tools/found.sh keeps. --days: only the projects
 that moved in that many days. --names: those, whatever they are about, in place
-of a search: an old project often has neither topic nor description. What has a sheet, was withdrawn, or was read and
+of a search: an old project often has neither topic nor description; and the
+other consoles of what has a sheet. Otherwise, what has a sheet, was withdrawn, or was read and
 left out (left-out.json) is not named again. Needs GITHUB_TOKEN (public access
 is enough).
 """
@@ -169,10 +170,17 @@ def discover(known: set[int], since: datetime.date | None) -> list[dict]:
     return ranked([told(facts[one["full_name"]], one["consoles"]) for one in met.values() if one["full_name"] in facts], known)
 
 
-def named(names: list[str], known: set[int]) -> list[dict]:
-    """The same, for repositories a person names. One that was renamed has its name of today."""
+def named(names: list[str], known: set[int], listed: dict[int, set[str]] | None = None) -> list[dict]:
+    """The same, for repositories a person names. One that was renamed has its name of today. One with a sheet (`listed`: its
+    number, and the consoles of its files) is told for the other consoles; one with no file for a console, with all it published."""
+    listed = listed or {}
     asked = [name for name in dict.fromkeys(name.lower() for name in names) if re.fullmatch(r"[\w.-]+/[\w.-]+", name)]
-    return ranked([told(about, {console}) for about in releases(asked).values() for console in FILES], known)
+    found, known = [], known - set(listed)
+    for about in releases(asked).values():
+        number = about["databaseId"]
+        several = [one for console in FILES if console not in listed.get(number, ()) and (one := told(about, {console}))["files"]]
+        found += several or ([] if number in listed else [told(about, set(), "*")])
+    return ranked(found, known, files=False)
 
 
 def told(about: dict, consoles: set[str], like: str = "") -> dict:
@@ -182,12 +190,12 @@ def told(about: dict, consoles: set[str], like: str = "") -> dict:
             "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles, like)}
 
 
-def ranked(projects: list[dict], known: set[int]) -> list[dict]:
-    """Those with a file and no sheet, each once, the most downloaded first."""
+def ranked(projects: list[dict], known: set[int], files: bool = True) -> list[dict]:
+    """Those with a file (or not, without `files`) and no sheet, each once, the most downloaded first."""
     found = {}
     for one in projects:
         number = one["repository"]["id"]
-        if one["files"] and number not in known:
+        if (one["files"] or not files) and number not in known:
             before = found.setdefault(number, one)
             before["consoles"] = sorted({*before["consoles"], *one["consoles"]})
             before["files"] += [file for file in one["files"] if file not in before["files"]]
@@ -225,7 +233,8 @@ def main() -> int:
     known = {sheet["repository"]["id"] for sheet in (*sheets.load(), *aside.load("companions"), *aside.load("lab"))} | sheets.withdrawn() | left_out()
     since = today - datetime.timedelta(days=options.days) if options.days else None
     if options.names:
-        found = named(options.names, known)
+        listed = {sheet["repository"]["id"]: {entry["console"] for entry in sheet["files"]} for sheet in sheets.load()}
+        found = named(options.names, known, listed)
     else:
         apart, empty = forks(sheets.load(), known, since)
         found = ranked([*apart, *discover(known | empty, since)], known)
