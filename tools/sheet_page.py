@@ -15,7 +15,7 @@ import quality_page
 import relations_page
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, MARKED, STATES, author, by_date, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
+from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
@@ -87,12 +87,26 @@ def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
     return f'<div class="answer">{words}{f'<p class="read">{read_on}</p>' if read else ""}</div>'
 
 
-def figures(app: dict, language: str, catalog: dict) -> str:
-    """Its three numbers, under the buttons."""
+@kept
+def places(index: dict) -> dict:
+    """{console: {id: its place by popularity}}, for the first quarter of each: further down, a place says little and helps nobody."""
+    return {console: {app["id"]: at for at, app in enumerate(by_popularity(inside)[:len(inside) // 4], 1) if (app.get("popularity") or {}).get("points")}
+            for console in CONSOLES if (inside := on(index["apps"], console))}
+
+
+def place(app: dict, console: str, index: dict, language: str) -> str:
+    at = places(index).get(console, {}).get(app["id"])
+    return f'{number(at, language)}\u00a0/\u00a0{number(len(on(index["apps"], console)), language)}' if at else ""
+
+
+def figures(app: dict, index: dict, language: str, catalog: dict) -> str:
+    """Its numbers, under the buttons."""
     file, life = newest(app), app.get("life") or {}
     found = [(catalog["s_downloads"], number(life["downloads"], language))] if life.get("downloads") else []
     if app["repository"].get("stars") is not None:
         found.append((catalog["s_stars"], number(app["repository"]["stars"], language)))
+    if at := place(app, app["files"][0]["console"], index, language):
+        found.append((catalog["pop_title"], at))
     found += [(catalog["version"].replace("{version}", text(file["version"])), when(file["date"], language))]
     return '<dl class="figures">' + "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in found) + "</dl>"
 
@@ -153,7 +167,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}</div>
     <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
-      {figures(app, language, catalog)}</div>
+      {figures(app, index, language, catalog)}</div>
   </section>'''
 
 
@@ -280,6 +294,22 @@ def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = ""
     return section("life", catalog["s_life"], (f'<div class="life">{chart(points, start, end, catalog, language)}</div>' if drawn else "")
                    + f'<dl class="life-facts">{told}</dl><details class="tight" open><summary>{catalog["versions_title"]}</summary>{versions}</details>{follow}',
                    f'<p>{catalog["s_life_text"]}</p>' if drawn else "", split=False)
+
+
+def popularity(app: dict, index: dict, language: str, catalog: dict) -> str:
+    """How followed it is, and how that is worked out; nothing for one nobody has starred nor downloaded."""
+    known, consoles = app.get("popularity") or {}, [file["console"] for file in app["files"]]
+    if not known.get("points"):
+        return ""
+    facts = [(catalog["pop_place"].replace("{console}", CONSOLES[console]), place(app, console, index, language)) for console in consoles]
+    facts += [(catalog["s_stars"], number(app["repository"]["stars"], language)),
+              (catalog["pop_new"], number(known["recent"], language) if known.get("recent") is not None else ""),
+              (catalog["s_downloads"], number((app.get("life") or {}).get("downloads") or 0, language))]
+    told = "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in facts if value)
+    part = max(1, round(known["share"] * 100))
+    shared = f'<p class="section-text">{catalog["pop_shared"].replace("{n}%", f"{part}{percent(language)}%")}</p>' if part < 95 else ""
+    return section("popularity", catalog["pop_title"], f'<div class="popularity"><dl class="life-facts">{told}</dl>{shared}<p><a href="{GITHUB}/blob/main/docs/popularity.md">{catalog["pop_how"]}</a></p></div>',
+                   f'<p>{catalog["pop_text"]}</p>')
 
 
 # ---- Its last version's notes.
@@ -481,6 +511,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "changes": quality_page.changes(app, language, catalog),
         "touches": touches(app, language, catalog),
         "life": lives(app, index, language, catalog, follow and f'<details class="follow tight" open><summary>{catalog["follow_title"]}</summary><p>{catalog["follow_text"]}</p>{follow}</details>'),
+        "popularity": popularity(app, index, language, catalog),
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(newest(app), catalog),
         "games": games(app, catalog),
@@ -495,7 +526,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
 
 # The parts of a sheet its summary leads to, in the page's order: (the part, its section, its short name).
 PARTS = (("does", "does", "toc_does"), ("forks", "forks", "s_forks"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
-         ("quality", "quality", "qual_word"), ("notes", "notes", "toc_notes"), ("life", "life", "toc_life"), ("file_facts", "file", "toc_file"), ("also", "also", "toc_also"))
+         ("quality", "quality", "qual_word"), ("notes", "notes", "toc_notes"), ("life", "life", "toc_life"), ("popularity", "popularity", "pop_title"), ("file_facts", "file", "toc_file"), ("also", "also", "toc_also"))
 
 
 def summary(app: dict, parts: dict, catalog: dict) -> str:

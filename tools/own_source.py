@@ -56,7 +56,7 @@ def install(file: dict) -> dict | None:
 
 def sheet(app: dict) -> dict:
     """A homebrew as a source says it."""
-    out = {key: value for key, value in app.items() if key != "life"}
+    out = {key: value for key, value in app.items() if key not in ("life", "popularity")}
     out["repository"] = {key: value for key, value in app["repository"].items() if key not in MOVING}
     out["owner"] = app.get("owner") or {"login": app["repository"]["name"].split("/")[0]}
     # A wrong step with what unlocks a console can stop it from starting: its author's guide is to be read first.
@@ -75,7 +75,8 @@ def wrong(app: dict) -> list[str]:
 def stats(index: dict) -> dict:
     """What moves every day, for those who want it."""
     return {"schema": source.SCHEMA, "date": index["date"], "apps": {
-        app["id"]: {"stars": app["repository"].get("stars"), "downloads": (app.get("life") or {}).get("downloads")} for app in index["apps"]}}
+        app["id"]: {"stars": app["repository"].get("stars"), "downloads": (app.get("life") or {}).get("downloads"),
+                    **{key: (app.get("popularity") or {}).get(key) for key in ("points", "recent", "rising")}} for app in index["apps"]}}
 
 
 def publish(folder: Path, index: dict, texts: dict[str, dict[str, str]], home: str) -> None:

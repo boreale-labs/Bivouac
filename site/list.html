@@ -5,11 +5,12 @@
       </div>
       <fieldset class="chips"><legend class="sr">{{filter_category}}</legend>{{chips}}</fieldset>
       {{starts}}
+      {{rising}}
       <div class="filters-end">
         <p class="found" role="status">{{found_all}}</p>
         <button class="refine" type="button" aria-expanded="false" aria-controls="refine" hidden>{{refine}} <b></b></button>
         <button class="choose-start" type="button" aria-pressed="false" hidden>{{cmp_do}}</button>
-        <div class="picks" id="refine">{{only}}{{quality_filters}}<label class="sort"><span>{{sort_label}}</span><select name="sort"><option value="" data-asked="{{sort_close}}">{{s_sort}}</option><option value="date">{{sort_date}}</option><option value="name">{{sort_name}}</option>{{quality_sorts}}</select></label></div>
+        <div class="picks" id="refine">{{only}}{{quality_filters}}<label class="sort"><span>{{sort_label}}</span><select name="sort"><option value="" data-asked="{{sort_close}}">{{s_sort}}</option><option value="rising">{{sort_rising}}</option><option value="date">{{sort_date}}</option><option value="name">{{sort_name}}</option>{{quality_sorts}}</select></label></div>
       </div>
     </form>
     {{list}}
