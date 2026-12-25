@@ -304,6 +304,10 @@ class Site(Building):
                 page = (out / language / path / "index.html").read_text(encoding="utf-8")
                 for one in ("<h1", 'rel="canonical"', 'property="og:description"', *words):
                     self.assertIn(one, page)
+        # Its grade and what to know before the download are in the page itself.
+        page = (self.build(self.rated(risks=[self.RISK])) / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertLess(page.index('class="own-level"'), page.index('<div class="before">'))
+        self.assertLess(page.index('<div class="before">'), page.index("releases/download/v2/"))
         # What those like it do comes in the page's language.
         self.assertIn('<span lang="en">Lights the &lt;lamp&gt;</span>', whole.read(out / "app/lamp/sheet.json.gz")["said"]["torch"]["fr"])
         self.assertEqual(whole.read(out / "app/lamp/sheet.json.gz")["said"]["torch"].keys(), {build_site.html_lang(code) for code in build_site.CODES if code != "en-US"})
