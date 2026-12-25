@@ -15,7 +15,7 @@ import quality_page
 import relations_page
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, MARKED, STATES, author, by_date, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, rank, said, said_of, site_root, size,
+from site_parts import (CONSOLES, MARKED, STATES, author, by_date, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
@@ -134,8 +134,8 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
 def own_level(app: dict, catalog: dict, home: str) -> str:
     """Its level, to what the levels mean; once the rest of the sheet is there, to its rules (sheet.js).
     Its mountain is frame.js's to draw, like the tent of keep(): the same few on every sheet."""
-    found, at = level_mark(app, catalog, drawn=False), rank(app)
-    return f'<p class="own-level"><a href="{home}quality/" data-draw="peak-{at}">{found}</a></p>' if found else ""
+    found = level_mark(app, catalog, drawn=False)
+    return f'<p class="own-level"><a href="{home}quality/">{found}</a></p>' if found else ""
 
 
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:

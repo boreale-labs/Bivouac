@@ -163,7 +163,8 @@ def level_mark(app: dict, catalog: dict, drawn: bool = True) -> str:
     at = rank(app)
     if at is None:
         return ""
-    return f'<span class="level">{art.peak(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}: </span>{catalog[f"qual_{quality.LEVELS[at]}"]}</span>'
+    mark = "" if drawn else f' data-draw="peak-{at}"'
+    return f'<span class="level"{mark}>{art.peak(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}: </span>{catalog[f"qual_{quality.LEVELS[at]}"]}</span>'
 
 
 def marks(app: dict, catalog: dict, without_read: bool = False) -> str:
