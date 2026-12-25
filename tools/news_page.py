@@ -202,9 +202,11 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str, site
     feeds = (f'<div><dl class="rows feeds">{feed(catalog["flt_all"], "feed.xml")}</dl>'
              f'<details class="tucked"><summary>{catalog["s_more"].replace("{n}", str(len(there)))}</summary><dl class="rows feeds">{each}</dl></details></div>')
     risks = folded([danger(*one, language, catalog, known, home) for one in dangers(index)], RISKS, "apps", catalog)
+    days_told = "".join(one_week(those, index, language, catalog, known, home, not at) for at, those in enumerate(weeks(index)))
+    drawings, risks, days_told = art.shared(risks, days_told)   # A tile weighs 380 bytes, hundreds of times over.
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"].replace("{n}", str(days(index)))}</p>\n  </section>',
         "news_picks": f'<fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{picks}</fieldset>',
         "risks": f'<section class="section" id="risks">\n    <div class="section-head"><h2>{catalog["news_risks"]}</h2><p>{catalog["news_risks_text"]}</p></div>\n    {risks}\n  </section>' if dangers(index) else "",
-        "days": "".join(one_week(those, index, language, catalog, known, home, not at) for at, those in enumerate(weeks(index))), "feeds": feeds,
+        "days": days_told, "feeds": feeds, "drawings": drawings,
     }

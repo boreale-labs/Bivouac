@@ -15,6 +15,7 @@ import quality
 if LIBRARY:
     import build_site
     import open_data
+    import site_art
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 RISK = {"kind": "security", "what": "Its page has no password", "protect": "Use it at home", "quote": "There is no password",
@@ -143,6 +144,12 @@ class Told(Building):
         self.assertNotIn("The lamp turns.", page)
         self.assertIn('data-notes="lamp"', page)
         self.assertIn("The lamp turns.", json.loads((out / "news" / "notes.json").read_text(encoding="utf-8"))["notes"]["lamp"])
+
+    def test_a_drawing_repeated_is_in_the_page_once(self):
+        page = (self.told() / "news" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(page.count('<symbol id="tile-system"'), 1)
+        self.assertEqual(page.count(site_art.TILES["system"]), 1)
+        self.assertGreater(page.count('<use href="#tile-system"/>'), 2)
 
     def test_nothing_changed_yet(self):
         page = (self.build(app()) / "news" / "index.html").read_text(encoding="utf-8")

@@ -69,6 +69,7 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - The news open on the latest seven days; each week before is behind its dates. A day shows its three most downloaded releases first. A risk's day there is the one it was noted on, and the page says "Noted": the risk itself is often older.
 - A sheet has a summary under its answer, made from the parts it has (`summary()` in `tools/sheet_page.py`). The risks and the download come before it. On a phone, what a sheet marks `tight` starts closed.
 - The authors and a console's names are put by letter (`by_letter()` in `tools/site_parts.py`), with a field to find one. An author is found by the name of a homebrew of theirs too.
+- The news draw each category's tile once (`shared()` in `tools/site_art.py`): hundreds of homebrews can come in on one day, and the page has to stay under what `check_site.py` lets it load.
 - What a finger presses is 24 pixels high at least.
 - The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
 - It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
