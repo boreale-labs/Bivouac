@@ -53,6 +53,20 @@ class App(unittest.TestCase):
         self.assertEqual(self.look(nro(LIBNX))["files"][0]["status"], "may-crash")
         self.assertEqual(self.look(nro(()))["files"][0]["status"], "not-verifiable")
 
+    def test_a_file_too_large_is_not_downloaded(self):
+        data, large = nro(), collect.LARGEST + 1
+        for digest in (asset("lamp-1.nro", data)["digest"], None):
+            facts = repository(release("v1", {**asset("lamp-1.nro", data), "size": large, "digest": digest}))
+            with mock.patch.object(collect, "download") as download, mock.patch.object(collect, "attested", return_value=False):
+                if digest:
+                    file = collect.app(SHEET, facts, None)["files"][0]
+                    self.assertEqual((file["opened"], file["status"], file["programs"], file["sha256"]),
+                                     (False, "not-verifiable", [], hashlib.sha256(data).hexdigest()))
+                else:
+                    with self.assertRaisesRegex(collect.Problem, "too large"):
+                        collect.app(SHEET, facts, None)
+            download.assert_not_called()
+
     def test_one_old_program_is_enough(self):
         sheet = {**SHEET, "files": [{"console": "switch", "file": "lamp-*.zip"}]}
         for other, status in ((nsp(LIBNX), "may-crash"), (nsp(()), "not-verifiable"), (nsp(), "up-to-date")):

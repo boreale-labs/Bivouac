@@ -10,7 +10,14 @@
 @media (prefers-color-scheme: light) { :root { --risk: #8a4b00; --brick: #b3261e; --tile: 0.925 0.04; --tile-ink: 0.41 0.1; } }
 
 /* A long word (German's, Russian's) cut where the browser can, else broken rather than wider than a phone. */
-h1, h2, h3 { hyphens: auto; }
+.needs a { overflow-wrap: anywhere; }
+h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; hyphenate-limit-chars: 9 4 4; }
+/* A homebrew's name is not a word of the page's language. */
+.app :is(h2, h3, h4), .sheet h1, .author h1 { hyphens: manual; overflow-wrap: anywhere; }
+/* The size a visitor asks for is for every text: the shared look gives the body its own in pixels. */
+body { font-size: 1.0625rem; }
+:is(.danger, .left, .state, .refine, .camp-why) { overflow-wrap: anywhere; }
+#top:focus { outline: none; }
 .defs { position: absolute; }
 
 /* From one page to the next, a short fade; a homebrew's tile goes to its sheet (site.js names it). */
@@ -48,10 +55,10 @@ h1, h2, h3 { hyphens: auto; }
 .own-said { color: var(--text); font-size: 0.9375rem; }
 .own:has([aria-invalid]) .finder-words { border-color: var(--risk); }
 .own .own-known { margin-top: 0; }
-#ways .rows .button { margin-top: 6px; }
+#ways .rows .button { margin-top: 14px; }
 
 /* A choice of one: the console. */
-.pick { display: inline-flex; min-width: 0; margin: 0; padding: 4px; border: 1px solid var(--edge); border-radius: 999px; background: color-mix(in srgb, var(--menu) 82%, transparent); }
+.pick { display: inline-flex; flex-wrap: wrap; min-width: 0; margin: 0; padding: 4px; border: 1px solid var(--edge); border-radius: 27px; background: color-mix(in srgb, var(--menu) 82%, transparent); }
 .pick label { position: relative; cursor: pointer; }
 .pick span { display: grid; place-items: center; min-height: 40px; padding: 0 20px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 1rem; white-space: nowrap; transition: background-color 0.18s, color 0.18s; }
 .pick a { display: grid; place-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 1rem; text-decoration: none; white-space: nowrap; }
@@ -94,12 +101,12 @@ h1, h2, h3 { hyphens: auto; }
 #levels .rows .level { font: 600 1.25rem/1.3 var(--display); }
 #levels .rows .peak { width: 44px; height: 33px; stroke-width: 1.2; }
 #levels .rows small { display: block; margin-top: 6px; color: var(--muted); font: 400 0.9375rem var(--body); }
-.asks { display: grid; gap: 6px; margin-top: 12px; padding-left: 1.1em; }
+.asks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin-top: 12px; padding-left: 1.1em; }
 .asks li::marker { color: var(--accent); }
 
 /* ---- The homebrews, one to a row. */
 .apps { padding: 0; list-style: none; }
-.app { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr) minmax(150px, auto) 150px; align-items: center; gap: 4px 24px; padding: 18px 0; border-top: 1px solid var(--line); }
+.app { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr) clamp(176px, 18vw, 216px) 150px; align-items: center; gap: 4px 24px; padding: 18px 0; border-top: 1px solid var(--line); }
 .app:last-child { border-bottom: 1px solid var(--line); }
 .app[hidden] { display: none; }
 .apps .app :is(h2, h3) { max-width: none; font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
@@ -111,6 +118,14 @@ h1, h2, h3 { hyphens: auto; }
 .app .tile { transition: scale 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
 @media (hover: hover) { .app:hover a::after { background: var(--hover); } .app:hover .tile { scale: 1.06; } }
 .app-state { display: grid; gap: 3px; }
+/* Nobody looks after it any more: a line that stops. */
+.left { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 500; }
+.left i { flex: none; width: 12px; height: 3px; border-radius: 2px; background: currentcolor; }
+/* One under the other, the marks have the same width: their words start on one line. */
+@media (min-width: 761px) {
+  .apps:not(.short) .app-state .state i { margin-inline: 6.5px; } .apps:not(.short) .app-state .state { gap: 8px; }
+  .apps:not(.short) .app-state .warning { margin-inline: 2px; } .apps:not(.short) .app-state .left i { margin-inline: 6px; }
+}
 .app small { color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
 .consoles span + span::before { content: ", "; }
 .app-version { display: grid; justify-items: end; text-align: right; }
@@ -248,7 +263,7 @@ h1, h2, h3 { hyphens: auto; }
 @media (hover: hover) { .names a:hover { text-decoration: underline; text-underline-offset: 0.18em; } }
 
 /* ---- The camp (camp.js): a tent beside each homebrew, pitched when the visitor keeps it. */
-.app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) minmax(150px, auto) 150px 44px; }
+.app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) clamp(176px, 18vw, 216px) 150px 44px; }
 .app.with-pitch .pitch { grid-area: 1 / 5; }
 .pitch { position: relative; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: 50%; background: none; cursor: pointer; }
 .pitch .tent, .keep .tent { width: 24px; height: 18px; }
@@ -291,7 +306,7 @@ h1, h2, h3 { hyphens: auto; }
 .needs small { color: var(--muted); font: 500 1rem var(--body); font-variant-numeric: tabular-nums; }
 .needs .tile { width: 48px; height: 48px; transition: scale 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
 @media (hover: hover) { .needs a:hover .tile { scale: 1.08; } .needs a:hover span { text-decoration: underline; text-underline-offset: 0.2em; } }
-@media (max-width: 600px) { .needs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; } .needs a { gap: 12px; min-height: 72px; font-size: 1rem; hyphens: auto; } .needs .tile { width: 40px; height: 40px; border-radius: 11px; } .needs small { display: none; } }
+@media (max-width: 600px) { .needs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; } .needs a { gap: 12px; min-height: 72px; font-size: 1rem; } .needs .tile { width: 40px; height: 40px; border-radius: 11px; } .needs small { display: none; } }
 .needs a { height: 100%; }
 .more-of { display: flex; justify-content: center; margin-top: 28px; }
 .more-of[hidden] { display: none; }
@@ -299,12 +314,13 @@ h1, h2, h3 { hyphens: auto; }
 
 .read-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .read-card span { flex: 1 1 280px; max-width: 56ch; color: var(--muted); }
+@media (max-width: 600px) { .read-card span { flex-basis: 100%; order: -1; } :is(.read-card, .console) > .button { width: 100%; } }
 
 /* ---- A phone's filters: what is less used, behind a button. */
 .refine { display: none; }
 .picks .only span { min-height: 44px; padding: 0 16px; }
 @media (max-width: 600px) {
-  .refine { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--edge); border-radius: 999px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
+  .refine { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--edge); border-radius: 22px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
   .refine[hidden] { display: none; }
   .refine b { min-width: 22px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 0.875rem; line-height: 22px; text-align: center; }
   .refine b:empty { display: none; }
@@ -314,15 +330,12 @@ h1, h2, h3 { hyphens: auto; }
 }
 
 /* ---- An address to copy; a badge. */
-.hash { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
-.hash strong { flex-basis: 100%; color: var(--text); }
-.hash code { flex: 1 1 260px; min-width: 0; color: var(--text); font: 400 0.875rem/1.55 var(--mono); overflow-wrap: anywhere; }
+.hash { display: grid; grid-template-columns: minmax(0, max-content) auto; justify-content: start; align-items: center; gap: 6px 14px; }
+.hash strong { grid-column: 1 / -1; color: var(--text); }
+.hash code { min-width: 0; color: var(--text); font: 400 0.875rem/1.55 var(--mono); overflow-wrap: anywhere; }
 .copy { min-height: 44px; padding: 0 18px; border: 1px solid var(--edge); border-radius: 999px; background: none; color: var(--text); font: 600 1rem var(--body); cursor: pointer; transition: color 0.15s, border-color 0.15s; }
 .copy.done { border-color: var(--accent); color: var(--accent); }
 .address, .hash.feed { max-width: 100%; }
-.hash.feed { flex-wrap: nowrap; }
-.hash.feed code { flex: 1 1 0; }
-.hash.feed .copy { flex: none; }
 .rows .hash.feed, .section-text + .hash.feed { margin-top: 14px; }
 .badge { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 40px; }
 .follow > * + * { margin-top: 12px; } .follow p { color: var(--muted); }

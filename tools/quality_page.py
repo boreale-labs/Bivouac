@@ -81,7 +81,10 @@ def changes(app: dict, language: str, catalog: dict) -> str:
         first = f'<p class="backup">{catalog["chg_backup_switch"]}</p>'
     elif deep & {"system", "titles", "saves", "accounts"}:
         first = f'<p class="backup">{catalog["chg_backup"]}</p>'
-    body = f'{first}<ul class="changes">{lines}</ul>' if lines else f'<p class="section-text">{catalog["chg_none"]}</p>'
+    if not lines:           # Good news is short: the answer, then how it was looked for.
+        said_on = catalog["chg_text"].replace("{date}", day(app["reviewed"], language))
+        return f'<section class="section split" id="changes">\n    {head}</div>\n    <div><p class="section-text">{catalog["chg_none"]}</p><p class="reach-note">{said_on}</p></div>\n  </section>'
+    body = f'{first}<ul class="changes">{lines}</ul>'
     said_on = catalog["chg_text"].replace("{date}", day(app["reviewed"], language))
     return f'<section class="section split" id="changes">\n    {head}<p>{said_on}</p></div>\n    <div>{body}</div>\n  </section>'
 
