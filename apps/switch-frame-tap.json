@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "switch-frame-tap",
+  "name": "Switch Frame Tap",
+  "summary": "Streams the console's picture and sound to a computer",
+  "category": "streaming",
+  "repository": {
+    "id": 1364777430,
+    "name": "TomasUribe/switch-frame-tap"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-frame-tap-*-switch.zip",
+      "firmware": {
+        "min": "21.0.0",
+        "source": "(firmware 21 to 23; tested on 22.5.0 with Atmosphère 1.11.2, users run 23.0.0 and 23.0.1 with 1.12)"
+      }
+    }
+  ],
+  "know": "1080p over USB also needs ReverseNX-RT.",
+  "features": [
+    "Up to 1080p at 60 frames per second, over USB or the network",
+    "Plays the console from the computer, with a controller or a keyboard",
+    "Records videos and takes screenshots",
+    "Also has an Android viewer"
+  ],
+  "shots": [
+    "docs/app-home.jpg",
+    "docs/viewer-home.jpg"
+  ],
+  "touches": {
+    "read": "11501c847e58c86b729b37c6e7f7c3be77898d5a",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "manager/source/main.cpp#L51"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "switch-stream/switch/source/transport.c#L59"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

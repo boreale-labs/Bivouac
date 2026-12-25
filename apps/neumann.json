@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "neumann",
+  "name": "Neumann",
+  "summary": "Backs up and restores game saves",
+  "category": "saves",
+  "repository": {
+    "id": 144137785,
+    "name": "turtle-insect/Neumann"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Neumann.nro"
+    }
+  ],
+  "touches": {
+    "read": "70ec00296bc028291fe59ed2f2084c14dbebd022",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/SaveData.cpp#L105"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

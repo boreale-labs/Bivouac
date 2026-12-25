@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nx-hbloader",
+  "name": "nx-hbloader",
+  "summary": "Starts the homebrew menu, from the album or from a game",
+  "category": "launchers",
+  "repository": {
+    "id": 131913065,
+    "name": "switchbrew/nx-hbloader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hbl.nsp"
+    }
+  ],
+  "know": "Atmosphère already includes it.",
+  "reviewed": "2026-12-25"
+}

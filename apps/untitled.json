@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "untitled",
+  "name": "untitled",
+  "summary": "Uninstalls several games at once",
+  "category": "files",
+  "repository": {
+    "id": 318365782,
+    "name": "ITotalJustice/untitled"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "untitled.zip"
+    }
+  ],
+  "touches": {
+    "read": "85b453a632def439f8bd5b6c2f9e275c4b2977b6",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/app.cpp#L41"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

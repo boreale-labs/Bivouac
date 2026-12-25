@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pkdex",
+  "name": "pkDex",
+  "summary": "An encyclopedia of Pokémon",
+  "category": "games",
+  "repository": {
+    "id": 817224770,
+    "name": "Insektaure/pkDex"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pkDex.nro"
+    }
+  ],
+  "features": [
+    "Covers the Switch games, up to Legends: Z-A",
+    "Marks the Pokémon you have caught"
+  ],
+  "touches": {
+    "read": "db769c686fe0ea7da35799ba1054ffaa1aff7b70",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

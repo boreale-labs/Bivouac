@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "tetriswitch",
+  "name": "tetriswitch",
+  "summary": "A falling blocks game",
+  "category": "games",
+  "repository": {
+    "id": 124210691,
+    "name": "Ryuzaki-MrL/tetriswitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tetriswitch.nro"
+    }
+  ],
+  "know": "It does not keep the best scores.",
+  "features": [
+    "Shows the next pieces, and can hold one",
+    "Pieces turn against the walls and the floor"
+  ],
+  "controls": [
+    {
+      "press": "A / B",
+      "does": "Turn the piece"
+    },
+    {
+      "press": "Up",
+      "does": "Drop the piece at once"
+    },
+    {
+      "press": "L / R",
+      "does": "Hold the piece"
+    },
+    {
+      "press": "+",
+      "does": "Pause"
+    }
+  ],
+  "touches": {
+    "read": "875a20d832bca455d7cc9ca9905403bc6e3ed79d",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}
