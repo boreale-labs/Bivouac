@@ -297,7 +297,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .names { columns: 3 260px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
 .letters .names { margin: 6px 0 18px; }
 .names li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; min-height: 48px; border-bottom: 1px solid var(--line); break-inside: avoid; }
-.names a { display: flex; align-items: center; min-height: 44px; color: var(--text); font-weight: 500; text-decoration: none; overflow-wrap: anywhere; }
+.names a { display: flex; align-items: center; min-width: 24px; min-height: 44px; color: var(--text); font-weight: 500; text-decoration: none; overflow-wrap: anywhere; }
 .names :is(a:only-child, a:has(+ small)) { flex: 1; min-width: 0; }
 .names li > span { font-weight: 500; overflow-wrap: anywhere; } .names .made { color: var(--link); font-weight: 400; } .names small { color: var(--muted); font-size: 1rem; }
 @media (hover: hover) { .names a:hover { text-decoration: underline; text-underline-offset: 0.18em; } }
