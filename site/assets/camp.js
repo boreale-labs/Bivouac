@@ -71,7 +71,13 @@
     row.classList.add("with-pitch");
     toggle(button, [key], [version], () => button.setAttribute("aria-pressed", String(has(key))));
   };
-  if (usable && page !== "camp") for (const row of all(".app[data-key]")) pitchable(row);
+  if (usable && page !== "camp") {
+    for (const row of all(".app[data-key]")) pitchable(row);
+    // Those that come after the page: a list's other rows, the rest of a sheet (once.js).
+    document.addEventListener("rows", ({ detail }) => {
+      for (const row of detail.matches?.(".app[data-key]") ? [detail] : all(".app[data-key]", detail)) pitchable(row);
+    });
+  }
 
   // A sheet's own button. With a file for several consoles, the console chosen last says which.
   for (const button of usable ? all(".keep") : []) {
@@ -189,13 +195,14 @@
   };
 
   const line = (key, why, visiting) => {
-    const row = rows.get(key).cloneNode(true);
+    const app = rows.get(key);
+    const row = app.make("h3");
     const { apps } = read();
     const said = element("div", "camp-line");
     for (const one of why) said.append(element("p", "camp-why", one));
     if (!visiting) {
       const tools = element("div", "camp-tools");
-      const name = row.dataset.name;
+      const { name, version } = app;
       const press = (label, run) => {
         const button = element("button", "button small", label);
         button.type = "button";
@@ -203,7 +210,7 @@
         button.addEventListener("click", () => { change(run); draw(); signal(); });
         tools.append(button);
       };
-      if (apps[key] !== row.dataset.version) press(words.camp_seen, (kept) => { kept[key] = row.dataset.version; });
+      if (apps[key] !== version) press(words.camp_seen, (kept) => { kept[key] = version; });
       press(words.camp_out, (kept) => { delete kept[key]; });
       said.append(tools);
     }
@@ -218,18 +225,18 @@
     const { apps } = read();
     const keys = visiting ? visit : Object.keys(apps).filter((key) => rows.has(key));
     const inside = new Set(keys);
-    const lit = (row) => !["risk", "unknown"].includes(row.dataset.state);
+    const lit = (row) => !["risk", "unknown"].includes(row.state);
     const reasons = (key) => {
       const row = rows.get(key);
-      const clash = row.dataset.rivals.split(" ").filter((other) => inside.has(other)).map((other) => rows.get(other).dataset.name);
+      const clash = (row.rivals ?? []).map((id) => `${id}@${row.console}`).filter((other) => inside.has(other)).map((other) => rows.get(other).name);
       return [...(clash.length ? [words.camp_clash.replace("{names}", () => clash.join(", "))] : []),
-        ...(row.dataset.after ? [words.camp_after.replace("{name}", () => row.dataset.after)] : []),
-        ...(row.dataset.instead ? [words.rel_camp.replace("{names}", () => row.dataset.instead)] : [])];
+        ...(row.after ? [words.camp_after.replace("{name}", () => row.after)] : []),
+        ...(row.instead ? [words.rel_camp.replace("{names}", () => row.instead)] : [])];
     };
-    const attention = keys.filter((key) => reasons(key).length || rows.get(key).dataset.danger || rows.get(key).dataset.state === "risk");
-    const fresh = visiting ? [] : keys.filter((key) => apps[key] !== rows.get(key).dataset.version && !attention.includes(key));
+    const attention = keys.filter((key) => reasons(key).length || rows.get(key).danger || rows.get(key).state === "risk");
+    const fresh = visiting ? [] : keys.filter((key) => apps[key] !== rows.get(key).version && !attention.includes(key));
     const rest = keys.filter((key) => !attention.includes(key) && !fresh.includes(key));
-    const why = (key) => [...(visiting || apps[key] === rows.get(key).dataset.version ? [] : [words.camp_new_for.replace("{version}", () => rows.get(key).dataset.version)]), ...reasons(key)];
+    const why = (key) => [...(visiting || apps[key] === rows.get(key).version ? [] : [words.camp_new_for.replace("{version}", () => rows.get(key).version)]), ...reasons(key)];
     for (const [name, list] of Object.entries({ attention, fresh, rest })) {
       box[name].hidden = !list.length;
       box[name].querySelector(".apps").replaceChildren(...list.map((key) => line(key, why(key), visiting)));
@@ -240,8 +247,8 @@
       const row = rows.get(key);
       const item = document.createElement("li");
       const link = element("a", "");
-      link.href = `${home}app/${row.dataset.id}/`;
-      link.append(tent(`${lit(row) ? "lit" : "dark"}${fresh.includes(key) ? " fresh" : ""} size-${(row.dataset.id.length + at) % 3}`), element("span", "", row.dataset.name));
+      link.href = `${home}app/${row.id}/`;
+      link.append(tent(`${lit(row) ? "lit" : "dark"}${fresh.includes(key) ? " fresh" : ""} size-${(row.id.length + at) % 3}`), element("span", "", row.name));
       item.append(link);
       return item;
     }));
@@ -260,60 +267,83 @@
   const title = document.querySelector("#camp-title").textContent;
   const lede = document.querySelector("#camp-lede").textContent;
 
-  // Every homebrew, as a row and as a tile, comes apart: the page stays light however many there are.
+  // A console's homebrews come when they are asked for: those of the camp, then those to choose from.
+  const loaded = new Map();
+  const load = (console) => {
+    if (!loaded.has(console)) {
+      loaded.set(console, window.once.rows(console).then((apps) => { for (const app of apps) rows.set(app.key, app); return apps; }));
+      loaded.get(console).catch(() => loaded.delete(console));
+    }
+    return loaded.get(console);
+  };
+  const there = all('[name="camp-console"]').map((one) => one.value);
+  const needed = () => {
+    const wanted = new Set([...Object.keys(read().apps).map((key) => key.split("@")[1]), ...new URLSearchParams(location.hash.slice(1)).keys()]);
+    return Promise.all(there.filter((name) => wanted.has(name)).map(load));
+  };
   async function start() {
-    const answer = await fetch("rows.json");
-    const every = answer.ok ? await answer.json() : {};
-    if (every.schema !== 1) throw new Error("rows.json is not of schema 1");
-    const inside = document.createElement("template");
-    inside.innerHTML = every.rows;
-    document.dispatchEvent(new CustomEvent("rows", { detail: inside.content }));
-    for (const row of all(".app", inside.content)) rows.set(row.dataset.key, row);
-    document.querySelector(".picker").innerHTML = every.picker;
-    choose();
-    addEventListener("hashchange", draw);
-    addEventListener("storage", (event) => { if (event.key === KEY) draw(); });
+    const again = () => needed().then(draw).catch(closed);
+    addEventListener("hashchange", again);
+    addEventListener("storage", (event) => { if (event.key === KEY) again(); });
+    await needed();
     draw();
+    await choose();
   }
 
   // The tiles to press, a console at a time.
-  function choose() {
+  async function choose() {
     const consoles = all('[name="camp-console"]');
+    const list = document.querySelector(".pick-all");
     const find = document.querySelector("#pick-find");
     const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-    const shelf = () => {
-      const chosen = consoles.find((one) => one.checked)?.value;
-      const wanted = plain(find.value).split(/\s+/).filter(Boolean);
-      let left = 0;
-      for (const list of all(".pick-all")) {
-        list.hidden = list.dataset.console !== chosen;
-        for (const button of all(".pick-one", list)) {
-          const words = plain(rows.get(button.dataset.key).dataset.words ?? button.textContent);
-          button.parentElement.hidden = !wanted.every((word) => words.includes(word));
-          if (!list.hidden && !button.parentElement.hidden) left += 1;
-        }
-      }
-      document.querySelector(".pick-none").textContent = left ? "" : words.none_title;
-    };
-    find.addEventListener("input", shelf);
-    let last = "";
-    try { last = localStorage.getItem("bivouac-console") || ""; } catch { /* None kept. */ }
-    for (const one of consoles) {
-      if (one.value === last) one.checked = true;
-      one.addEventListener("change", shelf);
-    }
-    shelf();
-    for (const button of all(".pick-one")) {
+    let tiles = [];
+    const press = (app) => {
+      const item = document.createElement("li");
+      const button = element("button", "pick-one");
+      button.type = "button";
+      button.dataset.key = app.key;
+      button.setAttribute("aria-pressed", String(has(app.key)));
+      button.append(app.picture(), element("span", "", app.name));
       button.addEventListener("click", () => {
-        const { key } = button.dataset;
         // The page grows above the tiles: the one pressed stays under the finger.
         const before = button.getBoundingClientRect().top;
-        change((apps) => { if (key in apps) delete apps[key]; else apps[key] = rows.get(key).dataset.version; });
+        change((apps) => { if (app.key in apps) delete apps[app.key]; else apps[app.key] = app.version; });
         draw();
         signal();
         scrollBy({ top: button.getBoundingClientRect().top - before, behavior: "instant" });
       });
+      item.append(button);
+      return { app, item };
+    };
+    let telling = null;
+    const shelf = async () => {
+      const wanted = plain(find.value).split(/\s+/).filter(Boolean);
+      if (wanted.length) telling ??= await window.once.found();
+      let left = 0;
+      for (const { app, item } of tiles) {
+        if (wanted.length) app.said ??= plain(telling(app));
+        item.hidden = !wanted.every((word) => app.said.includes(word));
+        if (!item.hidden) left += 1;
+      }
+      document.querySelector(".pick-none").textContent = left ? "" : words.none_title;
+    };
+    const open = async () => {
+      const chosen = consoles.find((one) => one.checked).value;
+      const apps = await load(chosen);
+      if (chosen !== consoles.find((one) => one.checked).value) return;
+      tiles = [...apps].sort((a, b) => a.name.localeCompare(b.name)).map(press);
+      list.setAttribute("aria-label", consoles.find((one) => one.checked).parentElement.textContent);
+      list.replaceChildren(...tiles.map(({ item }) => item));
+      await shelf();
+    };
+    find.addEventListener("input", () => shelf().catch(closed));
+    let last = "";
+    try { last = localStorage.getItem("bivouac-console") || ""; } catch { /* None kept. */ }
+    for (const one of consoles) {
+      if (one.value === last) one.checked = true;
+      one.addEventListener("change", () => open().catch(closed));
     }
+    await open();
   }
 
   const said = (button, text) => {
@@ -323,10 +353,10 @@
   };
   const escape = (text) => text.replace(/[&<>"]/g, (one) => `&#${one.charCodeAt(0)};`);
   const doing = {
-    "seen-all": () => { change((apps) => { for (const key of Object.keys(apps)) if (rows.has(key)) apps[key] = rows.get(key).dataset.version; }); draw(); signal(); },
+    "seen-all": () => { change((apps) => { for (const key of Object.keys(apps)) if (rows.has(key)) apps[key] = rows.get(key).version; }); draw(); signal(); },
     take: () => {
       const keys = shared();
-      change((apps) => { for (const key of keys) apps[key] ??= rows.get(key).dataset.version; });
+      change((apps) => { for (const key of keys) apps[key] ??= rows.get(key).version; });
       history.replaceState(null, "", location.pathname);
       draw();
       signal();
@@ -345,7 +375,7 @@
     },
     // The feeds of the camp, as every feed reader takes a list of them.
     opml: () => {
-      const names = new Map(Object.keys(read().apps).filter((key) => rows.has(key)).map((key) => [rows.get(key).dataset.id, rows.get(key).dataset.name]));
+      const names = new Map(Object.keys(read().apps).filter((key) => rows.has(key)).map((key) => [rows.get(key).id, rows.get(key).name]));
       const base = new URL(home, location.href).href;
       const lines = [...names].map(([id, name]) => `<outline type="rss" text="${escape(name)}" xmlUrl="${base}app/${id}/feed.xml" htmlUrl="${base}app/${id}/"/>`);
       const link = document.createElement("a");

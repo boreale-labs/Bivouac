@@ -4,6 +4,7 @@ and its consoles. No sentence, so one picture serves every language.
 Needs Pillow. Without it the site is built all the same, and a sheet's link shows
 the site's own picture.
 """
+import functools
 import io
 from pathlib import Path
 
@@ -19,6 +20,8 @@ except ImportError:
     Image = None
 
 WIDE, HIGH = boreale.SHARE_SIZE
+SHOWN = (1024, 512)         # what is written, from what is drawn: a card is no wider on a phone or on a screen
+QUALITY = 68                # of the JPEG: flat colours stand it, and there is one for each homebrew
 LAND = 470                  # where the ground starts
 FONTS = Path(boreale.__file__).resolve().parent.parent / "assets" / "fonts"
 
@@ -26,11 +29,18 @@ FONTS = Path(boreale.__file__).resolve().parent.parent / "assets" / "fonts"
 def meta(site: boreale.Site, app: dict) -> str:
     """The <meta>s, like Site.share_image()'s."""
     return "\n".join(f'<meta {kind}="{key}" content="{value}">' for kind, key, value in (
-        ("property", "og:image", f"{site.url}share/{app['id']}.jpg"), ("property", "og:image:type", "image/jpeg"),
-        ("property", "og:image:width", WIDE), ("property", "og:image:height", HIGH),
+        ("property", "og:image", f"{site.url}share/{app['id']}.jpg"),
+        ("property", "og:image:width", SHOWN[0]), ("property", "og:image:height", SHOWN[1]),
         ("property", "og:image:alt", attribute(text(f"{app['name']} · {', '.join(CONSOLES[one['console']] for one in app['files'])}"))), ("name", "twitter:card", "summary_large_image")))
 
 
+@functools.lru_cache(maxsize=None)
+def badge(out: Path):
+    """The site's own mark."""
+    return Image.open(out / "assets" / "icon-192.png").convert("RGBA").resize((52, 52), Image.LANCZOS)
+
+
+@functools.lru_cache(maxsize=None)
 def font(name: str, size: int, weight: int):
     found = ImageFont.truetype(io.BytesIO((FONTS / f"{name}.woff2").read_bytes()), size)
     found.set_variation_by_axes([weight])
@@ -95,17 +105,21 @@ def picture(app: dict, icon: Path, mark):
     return image
 
 
-def draw(out: Path, index: dict) -> set:
-    """share/<id>.jpg for each homebrew; the ids of those drawn."""
+def drawn(work: tuple) -> None:
+    """One homebrew's picture, share/<id>.jpg."""
+    out, app = work
+    icon = (app.get("pictures") or {}).get("icon")
+    try:
+        found = picture(app, out / icon["file"] if icon else Path("none"), badge(out))
+    except OSError:                      # An icon Pillow cannot read: the picture goes without it.
+        found = picture(app, Path("none"), badge(out))
+    found.resize(SHOWN, Image.LANCZOS).save(out / "share" / f"{app['id']}.jpg", quality=QUALITY, optimize=True, progressive=True)
+
+
+def draw(out: Path, index: dict, run=map) -> set:
+    """share/<id>.jpg for each homebrew; the ids of those drawn. `run` is map, or one that works side by side."""
     if Image is None:
         return set()
     (out / "share").mkdir()
-    mark = Image.open(out / "assets" / "icon-192.png").convert("RGBA").resize((52, 52), Image.LANCZOS)
-    for app in index["apps"]:
-        icon = (app.get("pictures") or {}).get("icon")
-        try:
-            found = picture(app, out / icon["file"] if icon else Path("none"), mark)
-        except OSError:                  # An icon Pillow cannot read: the picture goes without it.
-            found = picture(app, Path("none"), mark)
-        found.save(out / "share" / f"{app['id']}.jpg", quality=86, optimize=True, progressive=True)
+    list(run(drawn, [(out, app) for app in index["apps"]]))
     return {app["id"] for app in index["apps"]}

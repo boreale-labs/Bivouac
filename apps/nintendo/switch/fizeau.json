@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "fizeau",
+  "name": "Fizeau",
+  "summary": "Changes the screen's colours, by time of day",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 227097355,
+    "name": "averne/Fizeau"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Fizeau-*.zip",
+      "firmware": {
+        "min": "9.0.0"
+      }
+    }
+  ],
+  "know": "Only the latest version of Atmosphère is supported.",
+  "features": [
+    "Sets temperature, saturation, hue, contrast and gamma",
+    "Moves from the day's settings to the night's in a smooth transition",
+    "Dims the screen after a delay",
+    "Has an overlay, to change everything in a game"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "If you want to use the overlay, you will need to set up Tesla (install [Tesla-Menu](https://github.com/WerWolv/Tesla-Menu) and [ovlloader](https://github.com/WerWolv/nx-ovlloader)).",
+      "source": "https://github.com/averne/Fizeau/blob/5bf3f0dcb5f9fc5f09f71a5cc522422fa286fbc0/README.md?plain=1#L25"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/averne/Fizeau#readme",
+  "reviewed": "2026-12-25"
+}

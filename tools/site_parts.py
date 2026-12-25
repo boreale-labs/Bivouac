@@ -10,6 +10,7 @@ import boreale_site as boreale
 import quality
 import site_art as art
 from boreale_site import folder
+from once import EVERY, ROOT, Mark
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
@@ -22,24 +23,42 @@ def text(value) -> str:
     return html.escape(str(value), quote=True)
 
 
+def units(language: str) -> list:
+    return {"fr": ["Ko", "Mo"], "fr-CA": ["Ko", "Mo"], "ru": ["КБ", "МБ"]}.get(language, ["KB", "MB"])
+
+
 def size(number: int, language: str) -> str:
     """A file's size as the language writes it."""
-    units = {"fr": ("Ko", "Mo"), "fr-CA": ("Ko", "Mo"), "ru": ("КБ", "МБ")}.get(language, ("KB", "MB"))
-    amount, unit = (number / 1024, units[0]) if number < 1024 * 1024 else (number / 1024 / 1024, units[1])
-    written = f"{amount:.0f}" if amount >= 100 or unit == units[0] else f"{amount:.1f}"
+    if language == EVERY:
+        return Mark(f"%{number}")
+    small, large = units(language)
+    amount, unit = (number / 1024, small) if number < 1024 * 1024 else (number / 1024 / 1024, large)
+    written = f"{amount:.0f}" if amount >= 100 or unit == small else f"{amount:.1f}"
     return (written if language in ("en-US", "es-419", "ja", "ko", "zh-Hans", "zh-Hant") else written.replace(".", ",")) + f"\u00a0{unit}"
 
 
 def number(value: int, language: str) -> str:
     """A whole number, its thousands apart as the language does."""
+    if language == EVERY:
+        return Mark(f"#{value}")
     mark = {"en-US": ",", "es-419": ",", "ja": ",", "ko": ",", "zh-Hans": ",", "zh-Hant": ",",
             "fr": "\u202f", "fr-CA": "\u00a0", "ru": "\u00a0", "es": "\u00a0"}.get(language, ".")
     return f"{value:,}".replace(",", mark)
 
 
-def when(day: str, language: str) -> str:
-    """A day, which site.js says from today where it is close."""
-    return f'<time datetime="{text(day)}">{boreale.day(date.fromisoformat(day), language)}</time>'
+def percent(language: str) -> str:
+    """What stands between a number and its percent sign."""
+    return Mark("&") if language == EVERY else "\u00a0" if language in ("fr", "de", "es", "ru", "fr-CA") else ""
+
+
+def day(written: str, language: str) -> str:
+    """A day of the index (2026-12-25) as the language writes it."""
+    return Mark(f"@{written}") if language == EVERY else boreale.day(date.fromisoformat(written), language)
+
+
+def when(written: str, language: str) -> str:
+    """The same, which site.js says from today where it is close."""
+    return f'<time datetime="{text(written)}">{day(written, language)}</time>'
 
 
 def link(address: str) -> str:
@@ -74,20 +93,27 @@ def lit(app: dict, console: str = "") -> bool:
     return all(file["status"] == "up-to-date" for file in marked(app) if console in ("", file["console"]))
 
 
-def author_address(app: dict, login: str, home: str) -> str:
-    """Their page here, or their account when this is their only homebrew (`paged`, build_site.py)."""
-    return f"{home}author/{login.lower()}/" if login.lower() in app.get("paged", ()) else f"https://github.com/{text(login)}"
+def kept(make):
+    """What is worked out once from an index, however many pages ask for it: build() gives them all the same one."""
+    last = {}
+
+    def get(index: dict):
+        if last.get("of") is not index:
+            last.update(of=index, got=make(index))
+        return last["got"]
+    return get
 
 
-def author(app: dict, catalog: dict, home: str) -> str:
+def author(app: dict, catalog: dict, address: str) -> str:
     """Whose it is, and the way to their other homebrews."""
     login = app["repository"]["name"].split("/")[0]
-    address = author_address(app, login, home)
     return f'<a href="{address}">{catalog["by_us"]}</a>' if app.get("ours") else catalog["by"].replace("{author}", f'<a href="{address}">{text(login)}</a>')
 
 
 def said(app: dict, known: dict, language: str, field: str = "summary") -> str:
     """What the sheet says, in the page's language, or in English and marked so."""
+    if language == EVERY:
+        return Mark(f"~{app['id']}")              # Of a homebrew, only its summary is in what is written once.
     english = app[field]
     if language == "en-US" or english in known:
         return text(known.get(english, english))
@@ -132,12 +158,13 @@ def rank(app: dict) -> int | None:
     return quality.LEVELS.index(found) if found in quality.LEVELS else None
 
 
-def level_mark(app: dict, catalog: dict) -> str:
+def level_mark(app: dict, catalog: dict, drawn: bool = True) -> str:
     """A level: a mountain filled up to it, and its name."""
     at = rank(app)
     if at is None:
         return ""
-    return f'<span class="level">{art.peak(at)}<span class="sr">{catalog["qual_word"]}: </span>{catalog[f"qual_{quality.LEVELS[at]}"]}</span>'
+    mark = "" if drawn else f' data-draw="peak-{at}"'
+    return f'<span class="level"{mark}>{art.peak(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}: </span>{catalog[f"qual_{quality.LEVELS[at]}"]}</span>'
 
 
 def marks(app: dict, catalog: dict, without_read: bool = False) -> str:
@@ -156,7 +183,10 @@ def order(app: dict) -> int:
 
 def site_root(home: str, language: str) -> str:
     """The way to the site's root, from the way to the language's own pages."""
-    return home.removesuffix(folder(language))
+    if language == EVERY:
+        return ROOT
+    own = folder(language)
+    return home if not own else home.removesuffix(own) if home.endswith(own) else f"{home}../"
 
 
 def tint(app: dict) -> str:
@@ -176,35 +206,24 @@ def tile(app: dict, root: str, css: str = "") -> str:
     return f'<img class="tile logo{" " + css if css else ""}" src="{root}{text(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
 
 
-def looked_for(app: dict, catalog: dict, known: dict) -> str:
-    """The words a search finds it by: its name, its author, what it does and the need it answers, in English and in the page's language."""
-    said_ = [app["summary"], *app.get("features", [])]
-    return " ".join([app["name"], app["repository"]["name"], *said_, *(known.get(one, "") for one in said_), app["category"],
-                     catalog.get(f"cat_{app['category']}", ""), catalog.get(f"need_{app['category']}", "")]).lower()
-
-
-def rivals(app: dict, apps: list, console: str) -> list:
-    """The homebrews of a console that cannot stay with this one: a background program of each has the same number."""
-    numbers = lambda one: {module["id"] for file in one["files"] if file["console"] == console and file.get("inside") for module in file["inside"]["modules"]}   # noqa: E731
-    mine = numbers(app)
-    return [one for one in apps if one["id"] != app["id"] and mine & numbers(one)]
+def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "") -> str:
+    """A homebrew's row after its icon."""
+    file = newest(app, console)
+    under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
+    return (f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
+            f'<p>{said(app, known, language)}</p></div>'
+            f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
+            f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small>')
 
 
 def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "", more: str = "", data: dict = None) -> str:
     """A homebrew in a list: in a console's own, only what is said of its file for that console. `more` comes under it,
-    `data` with its attributes; camp.js keeps it by its `key`."""
-    file, extra = newest(app, console), data or {}
-    under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
-    data = {"id": app["id"], "category": app["category"], "date": file["date"],
-            "words": looked_for(app, catalog, known), "key": f'{app["id"]}@{file["console"]}', "version": file["version"],
-            "downloads": (app.get("life") or {}).get("downloads", 0), "state": STATES.get(file["status"], ""), "level": rank(app) or 0, "risk": order(app),
-            "reach": (app.get("touches") or {}).get("reach", ""), **extra}
+    `data` with its attributes; camp.js keeps it by its `key`. What a list is sorted and searched by is in rows.json (lists.py)."""
+    file = newest(app, console)
+    data = {"id": app["id"], "key": f'{app["id"]}@{file["console"]}', "version": file["version"], **(data or {})}
     attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
-    return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}'
-            f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
-            f'<p>{said(app, known, language)}</p></div>'
-            f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
-            f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small>{f'<div class="app-more">{more}</div>' if more else ""}</li>')
+    return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}{facts_row(app, language, catalog, known, home, level, console)}'
+            f'{f'<div class="app-more">{more}</div>' if more else ""}</li>')
 
 
 def listing(apps: list, *arguments, css: str = "", level: int = 3, console: str = "") -> str:

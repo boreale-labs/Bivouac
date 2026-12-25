@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>{{title}}</title>
+<meta name="description" property="og:description" content="{{description}}">
+{{theme}}
+{{indexing}}
+<link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="{{root}}assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{root}}assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}assets/boreale.css">
+<link rel="stylesheet" href="{{root}}assets/landscape.css">
+<link rel="stylesheet" href="{{root}}assets/site.css">
+<link rel="stylesheet" href="{{root}}assets/search.css">
+<link rel="stylesheet" href="{{root}}assets/sheet.css">
+<meta property="og:title" content="{{title}}">
+{{share_image}}
+<script src="{{root}}assets/lang.js"></script>
+{{extra}}
+{{audience}}
+</head>
+<body class="reset-margins" data-page="{{page}}">
+{{skip}}
+{{sky}}
+  <script src="{{home}}frame.js"></script>
+  {{hero}}
+</div>
+<main id="main">
+{{body}}
+</main>
+<script src="{{home}}frame.js"></script>
+</body>
+</html>

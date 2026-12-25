@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "slaunch",
+  "name": "sLaunch",
+  "summary": "Replaces the HOME menu with a themeable one",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1217509224,
+    "name": "etonedemid/slaunch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "slaunch-*-sd.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "atmosphere/",
+          "lib/",
+          "qlaunch-ext/",
+          "slaunch/",
+          "switch/"
+        ]
+      }
+    }
+  ],
+  "features": [
+    "Themes, animated wallpapers, icons and fonts",
+    "Settings for each user of the console",
+    "Copies files to the SD card over USB while it is open"
+  ],
+  "touches": {
+    "read": "a4b36b7fcf10f8acded733be94f3d1d705538fca",
+    "changes": [
+      {
+        "what": "home",
+        "where": "projects/sInstaller/source/main.cpp#L298"
+      },
+      {
+        "what": "settings",
+        "where": "projects/sMenu/source/sl/menu/ui/Menu_Screens.cpp#L2460"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/etonedemid/slaunch#readme"
+}

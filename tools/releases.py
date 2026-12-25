@@ -13,9 +13,10 @@ import boreale_site as boreale
 import quality
 from boreale_site import attribute, folder, html_lang
 from sheet_page import written
-from site_parts import CONSOLES, link, newest, row, said, text
+from site_parts import CONSOLES, by_date, day as shown_day, kept, link, newest, row, said, text
 
 DAYS = 60                   # how far back the page goes
+SHOWN = 120                 # homebrews of the page at most: the feeds and the lists have the others
 KEPT = 60                   # entries of a feed
 TAG = "tag:boreale.dev,2026:bivouac"
 
@@ -111,12 +112,27 @@ def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
     return row(app, language, catalog, known, home, level=3, more=more, data={"consoles": consoles})
 
 
+@kept
+def latest(index: dict) -> list:
+    """The homebrews of the page, the latest release first: whole days, no more than SHOWN homebrews."""
+    since = str(date.fromisoformat(index["date"]) - timedelta(days=DAYS))
+    recent = [app for app in by_date(index["apps"]) if newest(app)["date"] >= since]
+    if len(recent) > SHOWN:
+        cut = newest(recent[SHOWN])["date"]
+        recent = [app for app in recent if newest(app)["date"] > cut] or recent[:SHOWN]
+    return recent
+
+
+def days(index: dict) -> int:
+    """How far back the page goes, in days."""
+    recent = latest(index)
+    cut = len(recent) < sum(newest(app)["date"] >= str(date.fromisoformat(index["date"]) - timedelta(days=DAYS)) for app in index["apps"])
+    return max(1, (date.fromisoformat(index["date"]) - date.fromisoformat(newest(recent[-1])["date"])).days) if cut else DAYS
+
+
 def page(index: dict, language: str, catalog: dict, known: dict, home: str, site: boreale.Site) -> dict:
-    today = date.fromisoformat(index["date"])
-    recent = [app for app in index["apps"] if newest(app)["date"] >= str(today - timedelta(days=DAYS))]
-    recent.sort(key=lambda app: app["name"].lower())
-    recent.sort(key=lambda app: newest(app)["date"], reverse=True)
-    days = "".join(f'<li class="day"><h2><time datetime="{day}">{boreale.day(date.fromisoformat(day), language)}</time></h2>'
+    recent = latest(index)
+    told = "".join(f'<li class="day"><h2><time datetime="{day}">{shown_day(day, language)}</time></h2>'
                    f'<ul class="apps">{"".join(entry(app, index, language, catalog, known, home) for app in inside)}</ul></li>'
                    for day, inside in groupby(recent, key=lambda app: newest(app)["date"]))
     there = [key for key in CONSOLES if any(file["console"] == key for app in index["apps"] for file in app["files"])]
@@ -125,7 +141,7 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str, site
     feeds = "".join(f'<div><dt>{name}</dt><dd>{address(site.address(language, path), catalog)}</dd></div>'
                     for name, path in [(catalog["flt_all"], "feed.xml"), *((CONSOLES[key], f"apps/{key}/feed.xml") for key in there)])
     return {
-        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"].replace("{n}", str(DAYS))}</p>\n  </section>',
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"].replace("{n}", str(days(index)))}</p>\n  </section>',
         "news_picks": f'<fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{picks}</fieldset>',
-        "days": f'<ol class="days">{days}</ol>', "feeds": f'<dl class="rows feeds">{feeds}</dl>',
+        "days": f'<ol class="days">{told}</ol>', "feeds": f'<dl class="rows feeds">{feeds}</dl>',
     }

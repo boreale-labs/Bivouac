@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "doukutsu-rs",
+  "name": "doukutsu-rs",
+  "summary": "Cave Story on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 288316523,
+    "name": "doukutsu-rs/doukutsu-rs"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "doukutsu-rs_switch_*.nro"
+    }
+  ],
+  "needs": "The data files of Cave Story",
+  "know": "The project provides no game data.",
+  "features": [
+    "Plays the free 2004 version of the game, and Cave Story+",
+    "Also reads the data files of the Nintendo Switch version",
+    "Adds comfort options to the original game"
+  ],
+  "shots_elsewhere": "https://github.com/doukutsu-rs/doukutsu-rs#readme",
+  "touches": {
+    "read": "3a0f571449af1861bebfafabf01fe53c327aa98a",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

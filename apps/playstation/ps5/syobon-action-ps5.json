@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "syobon-action-ps5",
+  "name": "Syobon Action",
+  "summary": "The unfair platform game also known as Cat Mario",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1416094558,
+    "name": "kvaps/syobon-action-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA47402.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on one console, firmware 13.42 with kstuff-lite and ShadowMountPlus."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "features": [
+    "You can choose the level",
+    "A pause menu made for the controller"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Syobon Action"
+      },
+      "quote": "A native PS5 homebrew port of [Syobon Action](https://en.wikipedia.org/wiki/Syobon_Action)",
+      "source": "https://github.com/kvaps/syobon-action-ps5/blob/946936228f626412be6e962f563b10544cffe2be/README.md?plain=1#L5"
+    }
+  ],
+  "shots": [
+    "docs/images/title.png"
+  ]
+}
