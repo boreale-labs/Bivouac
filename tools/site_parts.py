@@ -101,6 +101,16 @@ def by_use(apps: list) -> list:
     return sorted(apps, key=lambda app: (-downloads(app), app["name"].lower()))
 
 
+def by_popularity(apps: list) -> list:
+    """The most followed and downloaded first (tools/popularity.py); before the index says it, the most downloaded."""
+    return sorted(by_use(apps), key=lambda app: -(app.get("popularity") or {}).get("points", 0))
+
+
+def rising(app: dict) -> float:
+    """How fast it gains stars for its size; 0 when it does not stand out."""
+    return (app.get("popularity") or {}).get("rising") or 0
+
+
 def lit(app: dict, console: str = "") -> bool:
     """A tent is lit when all its files are up to date, or have no such answer to give."""
     return all(file["status"] == "up-to-date" for file in marked(app) if console in ("", file["console"]))

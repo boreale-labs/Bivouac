@@ -40,6 +40,7 @@ import notes
 import own_source
 import pictures
 import playstation
+import popularity
 import programs
 import quality
 import relations
@@ -63,7 +64,7 @@ UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiab
 
 QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner owner{__typename login ... on User{databaseId} ... on Organization{databaseId}} url isArchived pushedAt stargazerCount
 licenseInfo{spdxId} releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{tagName url publishedAt
-isPrerelease isDraft description releaseAssets(first:60){nodes{name size downloadUrl digest updatedAt}}}}}"""
+isPrerelease isDraft description releaseAssets(first:60){nodes{name size downloadUrl digest updatedAt downloadCount}}}}}"""
 
 
 class Problem(Exception):
@@ -355,6 +356,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     found, wrong = [], []
     facts, today = repositories([sheet["repository"]["name"] for sheet in wanted]), datetime.datetime.now(datetime.UTC).date()
     lives = life.read([name for name in due(wanted, last, today, fresh) if facts.get(name)], today)
+    stars = popularity.read(popularity.due(wanted, facts, last, today), today)
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
     again = AGAIN
     for sheet in wanted:
@@ -371,6 +373,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
                     with contextlib.suppress(Problem):      # Tried again by the next run.
                         tell_apart(file)
             enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder, *more)
+            popularity.add(one, facts[name], [entry["file"] for entry in sheet["files"]], stars.get(name), before, today)
             found.append(one)
             wrong += [{"id": sheet["id"], "problem": f"{what} is no longer written where it was read: does it still stand?", "shown": True} for what in unsaid(sheet)]
         except Problem as problem:

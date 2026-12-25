@@ -20,7 +20,7 @@ SHEET = {"schema": 1, "id": "lamp", "name": "Lamp", "summary": "Lights a | lamp"
 
 
 def asset(name: str, data: bytes, digest: str | None = "") -> dict:
-    return {"name": name, "size": len(data), "downloadUrl": f"https://example.org/{name}", "updatedAt": "2026-12-01T00:00:00Z",
+    return {"name": name, "size": len(data), "downloadCount": 0, "downloadUrl": f"https://example.org/{name}", "updatedAt": "2026-12-01T00:00:00Z",
             "digest": "sha256:" + hashlib.sha256(data).hexdigest() if digest == "" else digest}
 
 

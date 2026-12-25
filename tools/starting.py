@@ -1,10 +1,11 @@
 """Where to begin: for each need, the few homebrews of a console most people use, above
-its list. Nobody chooses them (site/README.md, "Where to begin"): they come from the
-sheets' `purposes`, the quality scale, the risks and the downloads, each day.
+its list; then those that gain the most stars. Nobody chooses them (site/README.md, "Where to
+begin" and "Rising"): they come from the sheets' `purposes`, the quality scale, the risks,
+the downloads and the new stars, each day.
 """
 import quality
 from quality_page import stop
-from site_parts import art, by_use, downloads, left, lit, marks, on, rank, said, text, tile
+from site_parts import art, by_popularity, by_use, downloads, left, lit, marks, number, on, rank, rising, said, text, tile
 
 # A need, by its category, and the purposes that answer it best: what most people look for there. None: all of the category.
 STARTS = {
@@ -19,6 +20,7 @@ STARTS = {
     "emulators": (),
 }
 EACH = 3                    # homebrews for a need
+SHOWN = 6                   # homebrews that rise
 USED = 1000                 # downloads: with fewer, too early to send a newcomer there
 
 
@@ -54,3 +56,23 @@ def shelf(apps: list, console: str, language: str, catalog: dict, known: dict, h
     if not cards:
         return ""
     return f'<section class="starts" aria-labelledby="starts"><h2 id="starts">{catalog["start_go"]}</h2><p>{catalog["start_how"]}</p><ul class="starts-row">{"".join(cards)}</ul></section>'
+
+
+def risen(apps: list, console: str) -> list:
+    """Those of a console that gain the most stars for their size. What unlocks a console or can brick it is left to the
+    list, where the same order can be asked for: nobody is sent there from the top of a page."""
+    found = [app for app in by_popularity(on(apps, console)) if rising(app) and not left(app) and not app.get("unlocks")
+             and all(risk["kind"] != "brick" for risk in app.get("risks") or [])]
+    return sorted(found, key=lambda app: -rising(app))[:SHOWN]
+
+
+def rise(apps: list, console: str, language: str, catalog: dict, known: dict, home: str, root: str) -> str:
+    """What rises, on one line, each with its new stars."""
+    cards = "".join(
+        f'<li>{tile(app, root)}<div><h4><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h4><p>{said(app, known, language)}</p>'
+        f'{f'<p class="start-risk">{marks(app, catalog)}</p>' if app.get("risks") else ""}'
+        f'<p class="new-stars"><b>+{number(app["popularity"]["recent"], language)}</b> {catalog["rise_new"]}</p></div></li>' for app in risen(apps, console))
+    if not cards:
+        return ""
+    return (f'<section class="starts rising" aria-labelledby="rising"><h2 id="rising">{catalog["sort_rising"]}</h2><p>{catalog["rise_text"]} <a href="?sort=rising">{catalog["s_rest"]}</a></p>'
+            f'<ul class="starts-row">{cards}</ul></section>')
