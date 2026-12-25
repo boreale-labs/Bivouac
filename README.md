@@ -9,7 +9,7 @@
 
 # Bivouac
 
-An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U and Wii), the PS4, the PS5 and the televisions of LG (webOS) and Samsung (Tizen): a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for the others, what kind of file it is. It hosts no program: every link goes to the author's own file.
+An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U and Wii), the PS4, the PS5 and televisions under webOS (LG) or Tizen (Samsung): a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for the others, what kind of file it is. It hosts no program: every link goes to the author's own file.
 
 [![status: early preview](https://img.shields.io/badge/status-early%20preview-orange)](README.md)
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)

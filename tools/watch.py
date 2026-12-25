@@ -25,6 +25,7 @@ from github import API, PROJECT, ask, room
 
 RECENT = 3                  # releases looked at in each repository
 BATCH = 50                  # repositories in one request: two points of GitHub's thousand an hour
+LOOKED = 2500               # homebrews looked at in one run, a hundred points: with more, each run goes on where the last one stopped
 MOST = 60                   # homebrews read in one run; the others wait for the next
 SENDING = 60                # minutes an author has to finish a release before a file that cannot be read is a problem
 GAP = 30                    # minutes between two publications of the site asked for here
@@ -70,11 +71,19 @@ def kept() -> list[dict]:
     return [sheet for sheet in sheets.load() if sheet["repository"]["id"] not in refused]
 
 
+def turn(wanted: list[dict], now: datetime.datetime) -> list[dict]:
+    """Those looked at in this quarter of an hour: all of them, or LOOKED, each quarter the next ones."""
+    if len(wanted) <= LOOKED:
+        return wanted
+    start = int(now.timestamp()) // 900 * LOOKED % len(wanted)
+    return (wanted[start:] + wanted[:start])[:LOOKED]
+
+
 def look(last: Path) -> list[str] | None:
     """The homebrews to read again; None when GitHub answered nothing."""
     before = collect.previous(last)
     tried = {name: problem["tried"] for name, problem in collect.previous(last, "report.json", "problems").items() if "tried" in problem}
-    wanted, found, answered = [sheet for sheet in kept() if sheet["id"] in before], [], False
+    wanted, found, answered = turn([sheet for sheet in kept() if sheet["id"] in before], datetime.datetime.now(datetime.UTC)), [], False
     for start in range(0, len(wanted), BATCH):
         if not room("graphql"):
             print(f"::notice::GitHub's allowance is nearly spent: {len(wanted) - start} homebrews wait for the next run")

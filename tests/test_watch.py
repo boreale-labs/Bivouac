@@ -111,6 +111,12 @@ class Run(unittest.TestCase):
         # Read again, there is nothing left to see.
         self.assertEqual(watch.look(self.out), [])
 
+    def test_a_large_catalogue_is_looked_at_in_turns(self):
+        with mock.patch.object(watch, "LOOKED", 2):
+            turns = [watch.turn([1, 2, 3], NOW + datetime.timedelta(minutes=15 * at)) for at in range(3)]
+        self.assertEqual(sorted(sum(turns, [])), [1, 1, 2, 2, 3, 3])
+        self.assertEqual(watch.turn([1, 2, 3], NOW), [1, 2, 3])
+
     def test_nothing_new_writes_nothing(self):
         self.assertFalse(self.run_read("torch"))
         self.assertFalse(self.out.exists())

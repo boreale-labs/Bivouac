@@ -62,6 +62,8 @@ LIVES = 200                         # repositories whose life is asked for in on
 FRESH = 3                           # days before it is asked for again
 AGAIN = 150                         # files read before their programs were told apart, opened again in one run
 SLICE = 100                         # sheets whose repositories are asked for before the clock is looked at
+SHEETS = 1500                       # the most a run reads: with their lives, some 560 of the thousand points GitHub gives in an hour
+AGED = 20                           # hours after which one is read again by the day's runs
 SECONDS = 35 * 60                   # after which a run stops reading and writes what it has (daily.yml is stopped at 60 minutes)
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
@@ -396,13 +398,14 @@ def reading(folder: Path | None) -> dict[str, dict]:
     return data.get("read", {}) if data.get("schema") == SCHEMA else {}
 
 
-def first(wanted: list[dict], last: dict[str, dict], known: dict[str, dict], changed: bool = False) -> list[dict]:
-    """The sheets to read, in the order they are: new ones and those that changed, then those read the longest ago, so that
-    a run stopped by the clock leaves the most recent for the next. With `changed`, the first ones only."""
+def first(wanted: list[dict], last: dict[str, dict], known: dict[str, dict], since: str | None = None) -> list[dict]:
+    """The sheets to read, in the order they are, SHEETS at most: new ones and those that changed, then those read the longest
+    ago, so that what a run leaves is for the next. With `since`, not those read after it; with an empty one, none of them."""
     new = lambda sheet: sheet["id"] not in last or known.get(sheet["id"], {}).get("sheet") != digest(sheet)   # noqa: E731
     fresh = [sheet for sheet in wanted if new(sheet)]
     fresh.sort(key=lambda sheet: sheet["id"] in last)
-    return fresh if changed else fresh + sorted((sheet for sheet in wanted if not new(sheet)), key=lambda sheet: known[sheet["id"]]["at"])
+    old = [sheet for sheet in wanted if not new(sheet) and (since is None or known[sheet["id"]]["at"] < since)]
+    return (fresh + sorted(old, key=lambda sheet: known[sheet["id"]]["at"]))[:SHEETS]
 
 
 def keep(sheet: dict, before: dict, out: Path, last: Path | None) -> dict:
@@ -498,6 +501,7 @@ def main() -> int:
     parser.add_argument("--captures", type=Path)
     parser.add_argument("--only", nargs="+", metavar="ID")
     parser.add_argument("--changed", action="store_true", help="read the sheets added or changed since they were read; the others keep their facts")
+    parser.add_argument("--due", action="store_true", help=f"read those too that were read more than {AGED} hours ago")
     options = parser.parse_args()
     refused = sheets.withdrawn()
     wanted = [sheet for sheet in sheets.load() if sheet["repository"]["id"] not in refused
@@ -512,9 +516,11 @@ def main() -> int:
     made = Path(tempfile.mkdtemp())
     before = previous(options.last)             # Its own copy: collect() writes in the facts it keeps.
     now, waiting = datetime.datetime.now(datetime.UTC), []
-    # A day without a whole run, which a push can take the place of: this one is.
+    # A day without a scheduled run, which a push can take the place of: this one is.
     changed = options.changed and whole(options.last).get("date", "") >= f"{now.date() - datetime.timedelta(days=1)}"
-    asked_for = wanted if options.only else first(wanted, before, reading(options.last), changed)
+    aged = f"{now - datetime.timedelta(hours=AGED):%Y-%m-%dT%H:%M:%SZ}"
+    since = "" if changed else aged if options.due or options.changed else None
+    asked_for = wanted if options.only else first(wanted, before, reading(options.last), since)
     print(f"{len(asked_for)} homebrews to read, of {len(wanted)}")
     last = previous(options.last)
     found, wrong = collect(asked_for, last, made, options.last, options.captures, seconds=None if options.only else SECONDS, waiting=waiting)
@@ -526,7 +532,7 @@ def main() -> int:
             print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")
     for problem in wrong:
         print(f"::{'error' if options.only else 'warning'} title={problem['id']}::{problem['problem']}")
-    count = len(wanted if changed else tried)
+    count = len(tried if len(tried) >= min(100, len(wanted)) else wanted)       # Among a few, one that fails says nothing of the source.
     if count - len(wrong) < KEEP * count:
         print("too many sheets failed: nothing written")
         return 1
@@ -549,7 +555,7 @@ def main() -> int:
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
     beside, unsure = aside.collect(repositories, whole(options.last), refused) if not options.only else ({}, [])
-    day = whole(options.last)["date"] if changed else today         # The day of the last whole run.
+    day = whole(options.last)["date"] if changed else today         # The day of the last scheduled run.
     put(options.out, {"schema": SCHEMA, "date": day, "apps": found, **beside}, len(wanted), wrong + unsure, options.last, before, now, read)
     return 1 if options.only and wrong else 0
 
