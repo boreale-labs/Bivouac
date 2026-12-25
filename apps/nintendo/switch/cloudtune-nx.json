@@ -24,5 +24,18 @@
     "Controlled in an overlay"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/tiansongyu/cloudtune-nx#readme"
+  "shots_elsewhere": "https://github.com/tiansongyu/cloudtune-nx#readme",
+  "touches": {
+    "read": "c05bc2a8df41f6a2493127dc746690345ec216ae",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "background/client/playback_client.c#L172"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "airplay/receiver.cpp#L284"
+    }
+  }
 }

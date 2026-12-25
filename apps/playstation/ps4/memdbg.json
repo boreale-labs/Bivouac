@@ -30,5 +30,18 @@
     "Used from a program on a computer or a phone",
     "Finds values in memory and makes cheats from them"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6e31144b9a4de8fabdafb8dbff61de5a5b8a0188",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/core/daemon/handlers/kernel.c#L158"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/core/daemon/capability_manager.c#L498"
+    }
+  }
 }

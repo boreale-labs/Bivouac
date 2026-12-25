@@ -27,5 +27,14 @@
     "Installs the game without changing your copy",
     "Downloads nothing"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "12294b11f1a97b043e5d2eef82fd8fedeb5bd278",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "launcher/helper/main.cpp#L165"
+      }
+    ]
+  }
 }

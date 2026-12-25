@@ -42,5 +42,13 @@
     "docs/images/guide.jpg",
     "docs/images/queue.jpg",
     "docs/images/requests.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "53beed1bae06b95891057bdf6bde9048c693030b",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "src/platform/posix/config_server.cpp#L338"
+    }
+  }
 }

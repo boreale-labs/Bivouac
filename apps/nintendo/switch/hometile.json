@@ -22,5 +22,17 @@
     }
   ],
   "know": "To be opened from a game, not from the album, to have all the memory.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "19c429496501e6565489f2790461b794f562f613",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "native/source/main.cpp#L895"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

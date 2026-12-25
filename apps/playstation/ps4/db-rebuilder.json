@@ -18,5 +18,17 @@
       "kind": "bin"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a7e99eb50f65114d032692fb9900b48db44a9341",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/sqlite_db.c#L69"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

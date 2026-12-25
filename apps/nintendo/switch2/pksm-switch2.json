@@ -36,5 +36,14 @@
       "source": "https://github.com/wowilookgood/PKSM/blob/8023816671eaa2f114b37f20fc5e1c0916a2e4fa/README.md?plain=1#L3"
     }
   ],
-  "shots_elsewhere": "https://github.com/wowilookgood/PKSM#readme"
+  "shots_elsewhere": "https://github.com/wowilookgood/PKSM#readme",
+  "touches": {
+    "read": "8023816671eaa2f114b37f20fc5e1c0916a2e4fa",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "switch/source/data/providers/SwitchSaveDataProvider.cpp#L69"
+      }
+    ]
+  }
 }

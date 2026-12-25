@@ -18,5 +18,17 @@
     }
   ],
   "know": "It dates from 2018 and was never finished. Back up your saves first.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "86159d3dbdf5ac29f918d8daf0ec91f2c30ce37e",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/mount.c#L10"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

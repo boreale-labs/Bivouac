@@ -26,5 +26,14 @@
   "shots": [
     "docs/images/connection-and-server.jpg",
     "docs/images/appearance-and-theme.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "c3db774f8448867ccbd3b482d559a8cd9b127811",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.cpp#L120"
+      }
+    ]
+  }
 }

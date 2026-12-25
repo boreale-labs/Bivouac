@@ -23,6 +23,15 @@
     "Remote Play without opening your router",
     "Streams from a computer far away"
   ],
+  "touches": {
+    "read": "872a4e9e9b25fa2605ed21a0c59161654cd24715",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "appicon/main.c#L181"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

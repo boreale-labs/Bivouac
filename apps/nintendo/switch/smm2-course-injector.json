@@ -19,5 +19,17 @@
   ],
   "needs": "Super Mario Maker 2, with one course already saved",
   "know": "Back up the save first.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "81d28449650371a6b33014d4b5c1abf3e6d36369",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/main.cpp#L122"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

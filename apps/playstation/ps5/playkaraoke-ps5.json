@@ -29,5 +29,18 @@
   "shots": [
     "docs/screenshots/tv-home.jpg",
     "docs/screenshots/tv-search.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "127f969589dd0592f3ca4f9db2314cf0330a5c3e",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/launcher/launcher.c#L362"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/app/server.c#L268"
+    }
+  }
 }

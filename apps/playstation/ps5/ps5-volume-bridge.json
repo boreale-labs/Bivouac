@@ -29,5 +29,14 @@
     "docs/assets/settings-page.png",
     "docs/assets/output-setup.png",
     "docs/assets/outputs-manager.png"
-  ]
+  ],
+  "touches": {
+    "read": "05832cdbc1c42bb56324d1135e733ccc47aa6fd7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "upstream/source/libNineS/src/injector.c#L210"
+      }
+    ]
+  }
 }

@@ -23,5 +23,14 @@
     "Twelve measures, from the frame rate to the fan",
     "Set from a phone's or a computer's browser"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "42b8ddfe7a037c56ffdc9aa4d65b40143933b30b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "loader/injector.c#L422"
+      }
+    ]
+  }
 }

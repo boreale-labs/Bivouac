@@ -19,5 +19,14 @@
   ],
   "needs": "kaiHEN",
   "know": "The project provides no games.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "40a70550387d2d37b0eaa3834f7b2d48b843db68",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "UI/SwitchForwarderInstaller.cpp#L1131"
+      }
+    ]
+  }
 }

@@ -18,5 +18,18 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0bafa5f4bb2b5c77307a83cc62580ce1e8d74e05",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "RPI/installer.c#L96"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "RPI/sandbird.c#L945"
+    }
+  }
 }

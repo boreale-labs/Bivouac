@@ -22,6 +22,15 @@
     "Name and icon of the game, and time played",
     "Signs in with your phone"
   ],
+  "touches": {
+    "read": "382bb23e3881b44af979ff240ee148c418b0e306",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/source/main.c#L534"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

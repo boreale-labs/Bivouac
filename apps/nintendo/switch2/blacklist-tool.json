@@ -19,5 +19,17 @@
   ],
   "needs": "kaiHEN",
   "know": "One of its functions can lead to a ban, says its author.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bc5e382193af26eaa24c193834c0edee3daf452c",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/bcatsave.c#L63"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

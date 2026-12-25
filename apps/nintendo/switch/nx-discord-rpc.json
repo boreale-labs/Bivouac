@@ -25,5 +25,14 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/switch/settings.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "59bbaff9aa04892c91813d2f7d89b59bb5ce00e1",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/source/boot_flag.cpp#L32"
+      }
+    ]
+  }
 }

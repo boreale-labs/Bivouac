@@ -30,5 +30,18 @@
   "reviewed": "2026-12-25",
   "shots": [
     "screenshots/windowsappuiupdate.png"
-  ]
+  ],
+  "touches": {
+    "read": "b672633016ec967236b3e972e8123bd84dd26cd1",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "source/renderer.c#L66"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/network.c#L64"
+    }
+  }
 }

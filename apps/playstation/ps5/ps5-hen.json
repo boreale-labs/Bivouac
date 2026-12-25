@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Firmware from 1.00 to 4.51",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "699870d16ca4cd5cd70fc88f8cf61b3953d4a292",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "gpu_dma.cpp#L270"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -27,6 +27,19 @@
     "Rumble, aiming by motion and buttons to choose",
     "Settings for each game"
   ],
+  "touches": {
+    "read": "78460113ef7c48502c765a1f83ba34d53c977134",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "payload/shellui_pad.c#L226"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "payload/webui.c#L295"
+    }
+  },
   "risks": [
     {
       "kind": "security",

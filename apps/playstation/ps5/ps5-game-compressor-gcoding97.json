@@ -33,5 +33,14 @@
       "quote": "mounted through ShadowMountPlus: pick a title, choose an action",
       "source": "https://github.com/gcoding97/PS5-Game-Compressor/blob/7769e8526e286a354f25c77ca64ebb27981c0228/README.md?plain=1#L7"
     }
-  ]
+  ],
+  "touches": {
+    "read": "7769e8526e286a354f25c77ca64ebb27981c0228",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/gc_app_installer.c#L143"
+      }
+    ]
+  }
 }

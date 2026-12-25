@@ -28,5 +28,21 @@
     "screenshot0.jpg",
     "screenshot1.jpg",
     "screenshot2.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "e7ed3cbbd85700c57dfc6176977223af429421e9",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/source/main.cpp#L320"
+      },
+      {
+        "what": "services",
+        "where": "sysmodule/source/main.cpp#L118"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

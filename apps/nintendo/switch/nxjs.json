@@ -19,5 +19,22 @@
   ],
   "know": "Made for developers.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/TooTallNate/nx.js/tree/HEAD/docs/screenshots"
+  "shots_elsewhere": "https://github.com/TooTallNate/nx.js/tree/HEAD/docs/screenshots",
+  "touches": {
+    "read": "1f0e898b79550433ab9761f141a44943e571da54",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "packages/install-title/src/index.ts#L23"
+      },
+      {
+        "what": "system",
+        "where": "source/fsdev.cc#L82"
+      },
+      {
+        "what": "saves",
+        "where": "source/fsdev.cc#L255"
+      }
+    ]
+  }
 }

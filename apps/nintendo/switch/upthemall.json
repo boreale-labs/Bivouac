@@ -17,5 +17,17 @@
       "file": "UpThemAll.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "93f8bdbacee18e19bfcd1ae6b52473a94e997185",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/ns.cpp#L113"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

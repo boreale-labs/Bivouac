@@ -34,5 +34,17 @@
       "source": "https://github.com/Raytwo/ARCropolis/blob/8988af14d87cb5acae75871fcbddf8fff8b005a7/README.md?plain=1#L3"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8988af14d87cb5acae75871fcbddf8fff8b005a7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/fixes.rs#L13"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

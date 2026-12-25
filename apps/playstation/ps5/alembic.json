@@ -30,5 +30,18 @@
     "docs/screenshots/files.png",
     "docs/screenshots/convert.png",
     "docs/screenshots/queue.png"
-  ]
+  ],
+  "touches": {
+    "read": "63978d4f5d863e4f625061c8f416737b59fbc91b",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/engine/platform_ps5.cpp#L1408"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/engine/platform_ps5.cpp#L1166"
+      }
+    ]
+  }
 }

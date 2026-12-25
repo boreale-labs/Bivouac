@@ -25,5 +25,14 @@
     "Other homebrew can add its own tiles"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/stupiditytries/kabuki-ps5#readme"
+  "shots_elsewhere": "https://github.com/stupiditytries/kabuki-ps5#readme",
+  "touches": {
+    "read": "187180b39c5490c1cbc1ed5979bd8d8f9ea6e9a1",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/daemon/controller.cpp#L492"
+      }
+    ]
+  }
 }

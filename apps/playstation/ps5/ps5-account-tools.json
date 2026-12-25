@@ -25,5 +25,22 @@
     "Changes the picture of a profile"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/MangoScango/ps5-account-tools#readme"
+  "shots_elsewhere": "https://github.com/MangoScango/ps5-account-tools#readme",
+  "touches": {
+    "read": "00c939f403b800b47576b4dad8ca83d46aaa6ce5",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/offact.c#L56"
+      },
+      {
+        "what": "settings",
+        "where": "src/npsignin.c#L31"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/websrv.c#L243"
+    }
+  }
 }

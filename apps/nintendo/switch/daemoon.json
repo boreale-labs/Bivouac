@@ -19,5 +19,14 @@
   ],
   "needs": "A server of your own, to run the project's program",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/mirusu400/DaeMoon#readme"
+  "shots_elsewhere": "https://github.com/mirusu400/DaeMoon#readme",
+  "touches": {
+    "read": "d6d6ff390a292baf2f5aed42551d3f21245034e0",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "platform/nx/source/save_backend.c#L214"
+      }
+    ]
+  }
 }

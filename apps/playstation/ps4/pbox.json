@@ -25,5 +25,14 @@
   ],
   "needs": "An Xbox subscription with cloud gaming",
   "know": "It is not made by Microsoft.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f8bb59dd5225f216e4612e674a52700e6f1248be",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/trophy/trophy_db.cpp#L646"
+      }
+    ]
+  }
 }

@@ -23,5 +23,26 @@
     "Goes on where it stopped after a cut",
     "Unpacks archives on the way"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5a2f3a7f28aa4000a5c29d6b10f7e5d25ab1b0b9",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "payload/src/install.c#L172"
+      },
+      {
+        "what": "memory",
+        "where": "payload/src/cheats_mem.c#L361"
+      },
+      {
+        "what": "accounts",
+        "where": "payload/src/accounts.c#L294"
+      },
+      {
+        "what": "settings",
+        "where": "payload/src/accounts.c#L294"
+      }
+    ]
+  }
 }

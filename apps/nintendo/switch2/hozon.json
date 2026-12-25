@@ -24,5 +24,14 @@
     "Also syncs RetroArch saves"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/theOcarinaGuy/hozon-switch2#readme"
+  "shots_elsewhere": "https://github.com/theOcarinaGuy/hozon-switch2#readme",
+  "touches": {
+    "read": "6fd578434770bc11ba3654e7e7083a2486f13ead",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "switch/source/main.c#L142"
+      }
+    ]
+  }
 }

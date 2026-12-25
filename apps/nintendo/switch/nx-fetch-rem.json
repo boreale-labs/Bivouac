@@ -33,5 +33,17 @@
       "source": "https://github.com/qupe/NX-Fetch-Rem/blob/fdd4b9544087ff74abb75f867e97c5f958ce7fc3/README.md?plain=1#L5"
     }
   ],
-  "shots_elsewhere": "https://github.com/qupe/NX-Fetch-Rem#readme"
+  "shots_elsewhere": "https://github.com/qupe/NX-Fetch-Rem#readme",
+  "touches": {
+    "read": "fdd4b9544087ff74abb75f867e97c5f958ce7fc3",
+    "changes": [
+      {
+        "what": "system",
+        "where": "switch/src/main.c#L1592"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

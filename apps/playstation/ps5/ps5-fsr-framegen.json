@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An ELF loader",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a82576b3632d2269cfc4de98281243e21b7440e5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "lpz/source/mihawk/ptwalk.c#L220"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,21 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/JostenSyon/OpenHomeNX#readme"
+  "shots_elsewhere": "https://github.com/JostenSyon/OpenHomeNX#readme",
+  "touches": {
+    "read": "e7bd518463bd9cb66c4ae3471d3efbc756f07e14",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/account.cpp#L136"
+      },
+      {
+        "what": "shortcut",
+        "where": "source/forwarder.cpp#L73"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

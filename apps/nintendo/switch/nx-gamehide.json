@@ -42,5 +42,17 @@
       "source": "https://github.com/chuthree/nx-gamehide/blob/33855bd3b50d37a8bc07b6be5575547aa24743b7/README.md?plain=1#L18"
     }
   ],
-  "shots_elsewhere": "https://github.com/chuthree/nx-gamehide#readme"
+  "shots_elsewhere": "https://github.com/chuthree/nx-gamehide#readme",
+  "touches": {
+    "read": "33855bd3b50d37a8bc07b6be5575547aa24743b7",
+    "changes": [
+      {
+        "what": "services",
+        "where": "backend/source/main.cpp#L493"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

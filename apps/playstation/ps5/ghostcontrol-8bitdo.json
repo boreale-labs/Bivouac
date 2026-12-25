@@ -28,5 +28,14 @@
     "docs/page-light.png",
     "docs/page-dark.png",
     "docs/picker-dark.png"
-  ]
+  ],
+  "touches": {
+    "read": "2891f832231b3396bacc0c4c0a55a8a0a514b8ff",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/shortcut.c#L93"
+      }
+    ]
+  }
 }

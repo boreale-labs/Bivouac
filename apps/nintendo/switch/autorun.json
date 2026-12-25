@@ -25,5 +25,14 @@
     "Offers a fix for the games that need one"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/autorunhq/autorun#readme"
+  "shots_elsewhere": "https://github.com/autorunhq/autorun#readme",
+  "touches": {
+    "read": "19945cb65bf28a13173b7db3564eafbe00f47c9d",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "horizon-wine/source/launcher.c#L1802"
+      }
+    ]
+  }
 }

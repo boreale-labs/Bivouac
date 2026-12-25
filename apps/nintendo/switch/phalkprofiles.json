@@ -25,5 +25,17 @@
     }
   ],
   "needs": "A phalk.net account",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1897bdf52712b26c6a323bdcc7f35de2fba48700",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.cpp#L603"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

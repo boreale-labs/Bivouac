@@ -27,5 +27,22 @@
   "shots": [
     "docs/images/dashboard.png",
     "docs/images/dashboard-mobile.png"
-  ]
+  ],
+  "touches": {
+    "read": "74c23e1722215b0039c069168a5f820f428a256d",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/launcher.c#L86"
+      },
+      {
+        "what": "memory",
+        "where": "src/shellui_inject.c#L199"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/tcp_stream.c#L42"
+    }
+  }
 }

@@ -18,5 +18,26 @@
       "file": "SwitchInfoNX.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "842dbf6c8674539409fd35969d1293afdf951240",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "overlay/source/main.cpp#L402"
+      },
+      {
+        "what": "clocks",
+        "where": "source/main.c#L3018"
+      },
+      {
+        "what": "system",
+        "where": "source/main.c#L7844"
+      },
+      {
+        "what": "saves",
+        "where": "source/save_manager.cpp#L172"
+      }
+    ]
+  }
 }

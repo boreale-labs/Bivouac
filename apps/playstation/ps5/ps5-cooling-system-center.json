@@ -30,5 +30,26 @@
     "docs/images/en/vollbild-kuehlung.jpg",
     "docs/images/en/spielzeit.jpg",
     "docs/images/en/payloads.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "3527db7a9c14aa8b012d1d56fcbeebf96e8667e6",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/account.c#L265"
+      },
+      {
+        "what": "titles",
+        "where": "src/helper/pkginst_helper.c#L381"
+      },
+      {
+        "what": "saves",
+        "where": "src/savemnt.c#L406"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/tile.c#L130"
+      }
+    ]
+  }
 }

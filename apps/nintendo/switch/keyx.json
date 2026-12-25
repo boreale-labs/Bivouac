@@ -25,5 +25,17 @@
     "Plays a series of buttons again"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/TOM-BadEN/KeyX#readme"
+  "shots_elsewhere": "https://github.com/TOM-BadEN/KeyX#readme",
+  "touches": {
+    "read": "102331739681c6726617dabfac019e40ef091d2f",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "ovl-KeyX/source/util/sysmodule.cpp#L34"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

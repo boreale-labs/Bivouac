@@ -19,5 +19,17 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/natureglass/Brewser#readme"
+  "shots_elsewhere": "https://github.com/natureglass/Brewser#readme",
+  "touches": {
+    "read": "8040580e92e40a60f704a6478ee296b105212f1b",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/forwarder/generate.ts#L306"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -30,5 +30,17 @@
       "quote": "- GoldHEN running with its FTP server enabled on the console.",
       "source": "https://github.com/Pauloxzak/atlas-trophy-tool/blob/9d54476711be00ea82a5a0654cc4d37f7a206aa5/README.md?plain=1#L10"
     }
-  ]
+  ],
+  "touches": {
+    "read": "9d54476711be00ea82a5a0654cc4d37f7a206aa5",
+    "changes": [
+      {
+        "what": "system",
+        "where": "ps4/trophy_readonly/main.cpp#L651"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

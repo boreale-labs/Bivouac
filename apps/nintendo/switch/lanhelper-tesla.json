@@ -18,5 +18,17 @@
     }
   ],
   "needs": "An overlay menu, Tesla or Ultrahand",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bac72192938a4257c2932d4d5eadc885d4428973",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/xlink.cpp#L54"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

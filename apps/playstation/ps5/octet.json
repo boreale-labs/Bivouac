@@ -25,5 +25,12 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/settings-page.png"
-  ]
+  ],
+  "touches": {
+    "read": "9ba8d57d42abb976e56f8bfa05108b0c6f8b25cf",
+    "listens": {
+      "how": "open",
+      "where": "src/web.c#L43"
+    }
+  }
 }

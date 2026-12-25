@@ -31,5 +31,17 @@
       "source": "https://github.com/reemporat/ps4-hebrew/blob/d3345a1e1a73dddf7b845aa81baaaa10195eaa4e/README.md?plain=1#L12"
     }
   ],
-  "shots_elsewhere": "https://github.com/reemporat/ps4-hebrew#readme"
+  "shots_elsewhere": "https://github.com/reemporat/ps4-hebrew#readme",
+  "touches": {
+    "read": "d3345a1e1a73dddf7b845aa81baaaa10195eaa4e",
+    "changes": [
+      {
+        "what": "system",
+        "where": "app/src/installer.cpp#L157"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

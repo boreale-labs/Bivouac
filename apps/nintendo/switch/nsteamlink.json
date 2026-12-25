@@ -28,5 +28,14 @@
     "Adds shortcuts to the home menu"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/kxn/nsteamlink#readme"
+  "shots_elsewhere": "https://github.com/kxn/nsteamlink#readme",
+  "touches": {
+    "read": "442b0c501626306c8acda4009e498f84d9834a05",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/platforms/switch/shortcut.c#L211"
+      }
+    ]
+  }
 }

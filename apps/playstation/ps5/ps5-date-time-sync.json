@@ -18,5 +18,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "272ad9b8df16fc0c1d5ab3a7321ecd23d784253d",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "main.cpp#L406"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

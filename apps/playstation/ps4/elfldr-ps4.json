@@ -18,5 +18,18 @@
       "kind": "bin"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7c06abbf6e645ba8522a63c61dca1976c2961c32",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "bootstrap-elf.c#L163"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "socksrv.c#L322"
+    }
+  }
 }

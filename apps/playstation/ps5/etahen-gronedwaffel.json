@@ -19,5 +19,38 @@
     }
   ],
   "know": "It is not an official version of etaHEN. The files are named after the firmware they are for.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "401836e7b30a7c5ffb4e498e05e473e678f5fdcc",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Source Code/bootstrapper/Byepervisor/src/main.cpp#L83"
+      },
+      {
+        "what": "system",
+        "where": "Source Code/bootstrapper/source/main.cpp#L512"
+      },
+      {
+        "what": "settings",
+        "where": "Source Code/daemon/source/commands.cpp#L612"
+      },
+      {
+        "what": "titles",
+        "where": "Source Code/shellui/src/prx.cpp#L746"
+      },
+      {
+        "what": "accounts",
+        "where": "Source Code/shellui/src/AccountActivator.cpp#L101"
+      },
+      {
+        "what": "shortcut",
+        "where": "port/toolbox-card.cpp#L62"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "Source Code/bootstrapper/source/main.cpp#L574"
+    }
+  }
 }

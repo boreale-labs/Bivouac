@@ -35,5 +35,17 @@
     "docs/screenshots/discover-genres.jpg",
     "docs/screenshots/collection.jpg",
     "docs/screenshots/genres.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "3684f7477eb574f70979d2eced777753e3a9ee79",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "tsvitch/source/activity/hint_activity.cpp#L18"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

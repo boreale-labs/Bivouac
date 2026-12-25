@@ -19,5 +19,38 @@
     }
   ],
   "know": "Experimental.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "21948a05c49c4239059af4eb697f9a577348a899",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Source Code/bootstrapper/Byepervisor/src/main.cpp#L83"
+      },
+      {
+        "what": "titles",
+        "where": "Source Code/bootstrapper/source/main.cpp#L649"
+      },
+      {
+        "what": "system",
+        "where": "Source Code/bootstrapper/source/main.cpp#L1245"
+      },
+      {
+        "what": "shortcut",
+        "where": "Source Code/bootstrapper/source/main.cpp#L641"
+      },
+      {
+        "what": "settings",
+        "where": "Source Code/daemon/source/commands.cpp#L606"
+      },
+      {
+        "what": "accounts",
+        "where": "Source Code/shellui/src/AccountActivator.cpp#L101"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "Source Code/bootstrapper/source/main.cpp#L1307"
+    }
+  }
 }

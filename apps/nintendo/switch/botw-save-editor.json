@@ -25,5 +25,17 @@
   "reviewed": "2026-12-25",
   "shots": [
     "screenshots/ss (5).jpg"
-  ]
+  ],
+  "touches": {
+    "read": "da6fc7184487a4deeb95c0bbcbf40245b01a957e",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/mount.c#L10"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

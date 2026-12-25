@@ -57,5 +57,12 @@
       "path": ".github/media/installer.png",
       "version": "v1.0"
     }
-  ]
+  ],
+  "touches": {
+    "read": "f52241b35181157247d9b2dd622ab75551dc56f9",
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L115"
+    }
+  }
 }

@@ -19,5 +19,17 @@
   ],
   "needs": "Portal Collection",
   "know": "Portal 2 has a file of its own in the same release, Portal2-NXSideLoader.zip.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "95b7d2801a7a7d550657a87532f1680d54bf289f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/Portal/main_patch.cpp#L327"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

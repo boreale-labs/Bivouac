@@ -23,6 +23,15 @@
     "When you close a game or every night",
     "Keeps two PS5s in step"
   ],
+  "touches": {
+    "read": "b85b99c082243212e613b68790736348c75d448e",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "ps5/common/mount.c#L62"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

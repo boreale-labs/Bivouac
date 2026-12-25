@@ -33,5 +33,14 @@
   "shots": [
     "assets/screenshots/web-studio.png",
     "assets/screenshots/quick-menu.png"
-  ]
+  ],
+  "touches": {
+    "read": "516745604c695aba49dc2b4e74c8c75fa347323d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/orbiscast_audio_tap.c#L878"
+      }
+    ]
+  }
 }

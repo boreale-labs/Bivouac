@@ -21,6 +21,15 @@
     }
   ],
   "needs": "GoldHEN",
+  "touches": {
+    "read": "19e59033800cc6e1d77094ad49822baf0cca04f2",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/pkginst.c#L168"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

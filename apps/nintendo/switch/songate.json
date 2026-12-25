@@ -46,5 +46,18 @@
       "source": "https://github.com/AndryTheBeast/Songate/blob/6c9210b80d0420da66850688ac0afd4934d393be/README.md?plain=1#L54"
     }
   ],
-  "shots_elsewhere": "https://github.com/AndryTheBeast/Songate#readme"
+  "shots_elsewhere": "https://github.com/AndryTheBeast/Songate#readme",
+  "touches": {
+    "read": "6c9210b80d0420da66850688ac0afd4934d393be",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "platform/switch/platform_switch.cpp#L262"
+      },
+      {
+        "what": "modules",
+        "where": "overlay/source/main.cpp#L56"
+      }
+    ]
+  }
 }

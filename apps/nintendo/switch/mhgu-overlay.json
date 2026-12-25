@@ -19,6 +19,18 @@
   ],
   "needs": "An overlay menu, Tesla or Ultrahand",
   "know": "Avoid it online, says its author.",
+  "touches": {
+    "read": "d31b94379ae89e6e65b33170f484fd4ad10b13ab",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/platform/switch/game_patches.cpp#L151"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "risks": [
     {
       "kind": "crash",

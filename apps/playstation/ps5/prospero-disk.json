@@ -26,5 +26,14 @@
   "shots": [
     "docs/images/explore.png",
     "docs/images/volumes.png"
-  ]
+  ],
+  "touches": {
+    "read": "2b4a65ef12474620f4dcf7b421a84af3101779cb",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "tools/title-remover/main.c#L121"
+      }
+    ]
+  }
 }

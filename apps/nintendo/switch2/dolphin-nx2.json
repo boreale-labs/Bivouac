@@ -39,5 +39,14 @@
       "quote": "An unofficial port of [Dolphin](https://dolphin-emu.org/), the GameCube and Wii emulator, to",
       "source": "https://github.com/MegaCadeDev/dolphin-nx2/blob/dbc233de18f02d34225d0f0ec08474c6b81bb236/README.md?plain=1#L3"
     }
-  ]
+  ],
+  "touches": {
+    "read": "dbc233de18f02d34225d0f0ec08474c6b81bb236",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "Source/Core/DolphinSwitch/Forwarder.cpp#L939"
+      }
+    ]
+  }
 }

@@ -34,5 +34,14 @@
   "shots": [
     "docs/img/showcase.png",
     "docs/img/pages.png"
-  ]
+  ],
+  "touches": {
+    "read": "7f9b08ea8f5a6b070b328c44847b1734a2e6c607",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/hearbridge_game_tap.c#L1423"
+      }
+    ]
+  }
 }

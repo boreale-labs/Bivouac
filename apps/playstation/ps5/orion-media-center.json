@@ -30,5 +30,14 @@
     "docs/screenshots/list.jpg",
     "docs/screenshots/settings.jpg",
     "docs/screenshots/setup.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "95f38800a5a73aad736c5df3985a21c80b4643ef",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "payload/pkginstall/main.c#L300"
+      }
+    ]
+  }
 }

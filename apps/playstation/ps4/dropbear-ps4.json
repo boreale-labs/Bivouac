@@ -19,6 +19,15 @@
     }
   ],
   "know": "Experimental.",
+  "touches": {
+    "read": "0c1f0140b5332bcc8226c3a329e9b788bb40e23b",
+    "changes": [
+      {
+        "what": "system",
+        "where": "packaging/installer-v107/main_install.c#L114"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

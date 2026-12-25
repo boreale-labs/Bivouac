@@ -36,5 +36,26 @@
     "docs/screenshots/player.jpg",
     "docs/screenshots/subtitles.jpg",
     "docs/screenshots/music.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "047a02463f82bacedd05d8172253029a8fced6a8",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "source/forwarder.cpp#L272"
+      },
+      {
+        "what": "settings",
+        "where": "source/platform_switch.cpp#L518"
+      },
+      {
+        "what": "clocks",
+        "where": "source/platform_switch.cpp#L664"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "source/webserver.cpp#L693"
+    }
+  }
 }

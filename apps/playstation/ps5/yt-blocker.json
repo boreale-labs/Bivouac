@@ -19,5 +19,17 @@
     }
   ],
   "know": "It changes the console's list of apps: its author asks to back it up first.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bce33c8815021bcf80ffab56f6173dad0b861f5d",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.c#L180"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

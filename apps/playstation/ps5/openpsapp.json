@@ -25,5 +25,14 @@
     "Can sync with a website, to follow them on a phone"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/marcelorsdd/OpenPSApp#readme"
+  "shots_elsewhere": "https://github.com/marcelorsdd/OpenPSApp#readme",
+  "touches": {
+    "read": "974a78ae2db3342e6d803245ae5f5f8d79ed4472",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "payload/src/platform/ps5.cpp#L158"
+      }
+    ]
+  }
 }

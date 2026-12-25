@@ -19,5 +19,22 @@
     }
   ],
   "know": "This file is for firmware 6.72; the release has another for 5.05.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "11523f7b0f8cf1c3d78ca9d2b17f3e6d226a224e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/src/Plugins/FakePkg/FakePkgManager.cpp#L278"
+      },
+      {
+        "what": "settings",
+        "where": "kernel/src/Plugins/BrowserActivator/BrowserActivator.cpp#L40"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "daemon/src/Rpc/Server.cpp#L98"
+    }
+  }
 }

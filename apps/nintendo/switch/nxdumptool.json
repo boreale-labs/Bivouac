@@ -18,5 +18,21 @@
     }
   ],
   "know": "Its author has stopped working on it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5ca8cd5e491fb0d7c196b06e7ceeee5c0dcc6a26",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/core/bis_storage.c#L209"
+      },
+      {
+        "what": "clocks",
+        "where": "source/core/services.c#L182"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -38,5 +38,17 @@
       "quote": "Atmosphère, Tesla Menu, and nx-ovlloader.",
       "source": "https://github.com/Cameudis/SWOTS/blob/3d34c11a6132cc6eefb43804b8ef8d665c797cce/README.md?plain=1#L11"
     }
-  ]
+  ],
+  "touches": {
+    "read": "3d34c11a6132cc6eefb43804b8ef8d665c797cce",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "tesla-overlay/source/main.cpp#L202"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

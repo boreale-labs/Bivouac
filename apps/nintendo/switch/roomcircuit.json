@@ -22,5 +22,14 @@
     "Finds rooms on several servers",
     "Plans a game in advance"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "829c6cd1b68ca4666582d8c3905ea2f2ca7f468d",
+    "changes": [
+      {
+        "what": "services",
+        "where": "console/ldn_mitm/source/ldnmitm_main.cpp#L356"
+      }
+    ]
+  }
 }

@@ -28,5 +28,14 @@
     "Installs the game without changing your copy",
     "Downloads the mods the game uses"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8e4c7e60e323f261cc3f06af8c065cf203cc007c",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "launcher/helper/main.cpp#L165"
+      }
+    ]
+  }
 }

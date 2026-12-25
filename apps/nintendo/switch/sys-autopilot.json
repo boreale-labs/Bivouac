@@ -22,6 +22,27 @@
     "Takes screenshots and presses buttons",
     "Reads and writes files on the SD card"
   ],
+  "touches": {
+    "read": "052602995adcde32fa7dbf8c13ada1d3f4296c7b",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/common/install.c#L283"
+      },
+      {
+        "what": "settings",
+        "where": "source/common/network.c#L92"
+      },
+      {
+        "what": "saves",
+        "where": "source/common/saves.c#L323"
+      },
+      {
+        "what": "system",
+        "where": "source/common/saves.c#L629"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

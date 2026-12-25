@@ -37,5 +37,14 @@
       "path": "docs/glui-main-menu.jpg",
       "version": "1.8.4"
     }
-  ]
+  ],
+  "touches": {
+    "read": "424b87a773a5e6122903302d84abe5f22fe03cd2",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "frontend/drivers/platform_switch.c#L174"
+      }
+    ]
+  }
 }

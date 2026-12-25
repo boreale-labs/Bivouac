@@ -19,5 +19,11 @@
     }
   ],
   "needs": "An ELF loader",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c7357571a30b9eb9bb191b063126ec191f8e2ed5",
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -29,5 +29,14 @@
     "docs/screenshots/send.png",
     "docs/screenshots/incoming.png",
     "docs/screenshots/receiving.png"
-  ]
+  ],
+  "touches": {
+    "read": "a953d5c56b871d888a30e05baee4fc56e042c434",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/switch/nsp_install.cpp#L490"
+      }
+    ]
+  }
 }

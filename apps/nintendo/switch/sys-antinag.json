@@ -20,5 +20,17 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/overlay.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "163310128ed0c70341f8e4edd15ee03e5b9258e9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sysmod/src/main.c#L141"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

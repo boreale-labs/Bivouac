@@ -18,5 +18,14 @@
       "file": "switch-drive*.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "59e92821c44f4225d1298355486ca4717f421361",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "switch/source/installer.cpp#L491"
+      }
+    ]
+  }
 }

@@ -20,5 +20,14 @@
   "needs": "A Plex server",
   "know": "In its early stages, says its author.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/xlanor/saffron#readme"
+  "shots_elsewhere": "https://github.com/xlanor/saffron#readme",
+  "touches": {
+    "read": "019f49f35a12347c2ae307ebfe96053bb0bb6eb9",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "saffron/source/util/overclock.cpp#L142"
+      }
+    ]
+  }
 }

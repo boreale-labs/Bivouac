@@ -28,5 +28,14 @@
     "docs/images/usage-en/child/child-light.png",
     "docs/images/usage-en/parent/today-planning-dark.png",
     "docs/images/usage-en/overlay/overlay-console-details.png"
-  ]
+  ],
+  "touches": {
+    "read": "05d12d5e82b2c1d2b5cffc56e3a822f7728fcf49",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "companion/nro/hot_reload.c#L365"
+      }
+    ]
+  }
 }

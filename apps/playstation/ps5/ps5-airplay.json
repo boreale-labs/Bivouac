@@ -21,5 +21,18 @@
     "Can ask for a passcode"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/rodri0x/ps5-airplay#readme"
+  "shots_elsewhere": "https://github.com/rodri0x/ps5-airplay#readme",
+  "touches": {
+    "read": "c4a250a45209db32ae556153d8e2a98234d215db",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/app_install.c#L126"
+      },
+      {
+        "what": "system",
+        "where": "src/display_carrier.c#L116"
+      }
+    ]
+  }
 }

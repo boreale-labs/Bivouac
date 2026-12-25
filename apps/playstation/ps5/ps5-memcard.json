@@ -25,5 +25,18 @@
     "Puts a save back in any profile"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/heydemoura/ps5-memcard#readme"
+  "shots_elsewhere": "https://github.com/heydemoura/ps5-memcard#readme",
+  "touches": {
+    "read": "a0a82653d05dc030eb57ef04853eae1c373641b8",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/homescreen.c#L84"
+      },
+      {
+        "what": "saves",
+        "where": "src/main.c#L1800"
+      }
+    ]
+  }
 }

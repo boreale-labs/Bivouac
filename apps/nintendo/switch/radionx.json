@@ -27,5 +27,21 @@
     "docs/home.jpg",
     "docs/globe.jpg",
     "docs/radio-stations.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "3b2121e51c9dc11738e2cf925f36489284103162",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "ipc/rnx_client.c#L74"
+      },
+      {
+        "what": "settings",
+        "where": "src/main.cpp#L4630"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

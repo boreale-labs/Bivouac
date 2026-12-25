@@ -18,6 +18,19 @@
       "file": "Ferry.nro"
     }
   ],
+  "touches": {
+    "read": "a305fb47a6fbfb11a036a47a971d9dfb035e6bbd",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/ftp_server.cpp#L287"
+      },
+      {
+        "what": "saves",
+        "where": "source/ftp_server.cpp#L695"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

@@ -27,5 +27,17 @@
     "Downloads the covers"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/R2two/R2RETRO#readme"
+  "shots_elsewhere": "https://github.com/R2two/R2RETRO#readme",
+  "touches": {
+    "read": "6881d53f78f2de6cba99b26064817c3311cc7c08",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/update_installer.cpp#L83"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

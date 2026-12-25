@@ -35,5 +35,18 @@
   ],
   "shots": [
     "docs/images/connections.png"
-  ]
+  ],
+  "touches": {
+    "read": "b5afa2f30dbd628e78e93a3c82289e643dfbf211",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "switch/overlay/source/main.cpp#L382"
+      },
+      {
+        "what": "services",
+        "where": "switch/sysmodule/source/bsd_mitm.cpp#L1147"
+      }
+    ]
+  }
 }

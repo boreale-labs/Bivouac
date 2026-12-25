@@ -24,5 +24,14 @@
     "Encrypted private folders",
     "Password manager that works with the Bitwarden apps"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6efb820a90802d8e7f1a9dbe287e22ad95ec59f1",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/fan.c#L116"
+      }
+    ]
+  }
 }

@@ -22,5 +22,18 @@
     "Hides the console's apps that you do not use",
     "Can be removed from the home screen"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3ee1e3fc0da106ef92fd6ec7b78163bd5683caf8",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main.c#L682"
+      },
+      {
+        "what": "shortcut",
+        "where": "main.c#L543"
+      }
+    ]
+  }
 }

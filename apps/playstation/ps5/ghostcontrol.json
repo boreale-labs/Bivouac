@@ -21,5 +21,14 @@
   ],
   "needs": "An ELF loader",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher#readme"
+  "shots_elsewhere": "https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher#readme",
+  "touches": {
+    "read": "34b0c72662542aec28336ae5e2dc5c6551543071",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "core/src/gc_remote.c#L386"
+      }
+    ]
+  }
 }

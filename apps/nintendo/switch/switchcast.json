@@ -20,5 +20,14 @@
   ],
   "needs": "Atmosphère and a TV with Google Cast",
   "know": "Games that forbid video capture need a patch.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b4cc6a48665bbb7676ede4e2417670c6084a311c",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "SwitchCastConfig/source/ipc.c#L58"
+      }
+    ]
+  }
 }

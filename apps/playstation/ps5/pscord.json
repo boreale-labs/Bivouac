@@ -25,5 +25,14 @@
     "Shows pictures, GIFs and custom emoji"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/desstannsoftware/pscord#readme"
+  "shots_elsewhere": "https://github.com/desstannsoftware/pscord#readme",
+  "touches": {
+    "read": "fa17804512e4a11b480a09e6c354970209fb4875",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "payload/party-audio-pump.c#L162"
+      }
+    ]
+  }
 }

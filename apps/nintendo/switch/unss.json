@@ -21,5 +21,17 @@
   "reviewed": "2026-12-25",
   "shots": [
     "resources/clientscreen.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "7e56125e0778a510a0ec1a6a7bc1832f1467f5d1",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "client/source/fileio.cpp#L152"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,14 @@
     }
   ],
   "know": "An adaptation of Ethiquema's project, with a page in Spanish.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4a56465b59e458110f4c559a6995e80084c4b202",
+    "changes": [
+      {
+        "what": "services",
+        "where": "sysmodule/source/main.cpp#L475"
+      }
+    ]
+  }
 }

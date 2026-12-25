@@ -23,5 +23,26 @@
     "On the console or in a browser"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/consolecenterstudio/ps5-backup-center#readme"
+  "shots_elsewhere": "https://github.com/consolecenterstudio/ps5-backup-center#readme",
+  "touches": {
+    "read": "9b13d857d44bc527cfc200f1f792b0771f6cd682",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "engine/src/accounts/activation.cpp#L94"
+      },
+      {
+        "what": "titles",
+        "where": "engine/src/images/pkg_install.cpp#L76"
+      },
+      {
+        "what": "saves",
+        "where": "engine/src/saves/garlic_core.c#L1304"
+      },
+      {
+        "what": "system",
+        "where": "engine/src/images/smp_bridge.c#L162"
+      }
+    ]
+  }
 }

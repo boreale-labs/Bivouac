@@ -20,5 +20,17 @@
   "needs": "Atmosphère",
   "know": "It has not moved since 2019.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/Dcnigma/DC-uLaunch_Updater#readme"
+  "shots_elsewhere": "https://github.com/Dcnigma/DC-uLaunch_Updater#readme",
+  "touches": {
+    "read": "3bd1bcd71a8c760005e256af9a45e744ec73df64",
+    "changes": [
+      {
+        "what": "home",
+        "where": "source/util.c#L272"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

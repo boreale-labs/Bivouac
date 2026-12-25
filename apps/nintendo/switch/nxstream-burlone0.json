@@ -27,5 +27,22 @@
     ".github/screenshots/launcher.png",
     ".github/screenshots/options.png",
     ".github/screenshots/menu.png"
-  ]
+  ],
+  "touches": {
+    "read": "dfd4570169d018dfdd7d60a50722772563f959db",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "switch/manager/source/module.cpp#L25"
+      },
+      {
+        "what": "services",
+        "where": "switch/tap/applet-mitm/source/applet_mitm_am.cpp#L162"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "switch/sysmodule/source/net/viewer_link.cpp#L148"
+    }
+  }
 }

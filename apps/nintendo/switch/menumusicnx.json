@@ -33,5 +33,17 @@
       "source": "https://github.com/Fimochi/MenuMusicNX/blob/944da736406159544fd3550a0a0b0b8339828799/README.md?plain=1#L18"
     }
   ],
-  "shots_elsewhere": "https://github.com/Fimochi/MenuMusicNX/tree/HEAD/sample"
+  "shots_elsewhere": "https://github.com/Fimochi/MenuMusicNX/tree/HEAD/sample",
+  "touches": {
+    "read": "944da736406159544fd3550a0a0b0b8339828799",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "overlay/source/main.cpp#L38"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -23,5 +23,22 @@
     "Lyrics in time with the music"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/noesio582/NXtify#readme"
+  "shots_elsewhere": "https://github.com/noesio582/NXtify#readme",
+  "touches": {
+    "read": "b6d49166cc64a417dca22e5d08df5d5f6047cea7",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/platform/switch/platform_switch.cpp#L418"
+      },
+      {
+        "what": "settings",
+        "where": "app/platform/switch/platform_switch.cpp#L310"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "targets/switch/ZeroconfHttpServer.cpp#L39"
+    }
+  }
 }

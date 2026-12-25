@@ -39,5 +39,29 @@
       "source": "https://github.com/tomvita/EdiZon-SE/blob/3e06cff1fb7c4de34126fd8f9eda2283e525e558/README.md?plain=1#L3"
     }
   ],
-  "shots_elsewhere": "https://github.com/tomvita/EdiZon-SE/tree/HEAD/assets"
+  "shots_elsewhere": "https://github.com/tomvita/EdiZon-SE/tree/HEAD/assets",
+  "touches": {
+    "read": "3e06cff1fb7c4de34126fd8f9eda2283e525e558",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/guis/gui_cheats.cpp#L3586"
+      },
+      {
+        "what": "modules",
+        "where": "source/guis/gui_sysmodule.cpp#L133"
+      },
+      {
+        "what": "clocks",
+        "where": "source/helpers/util.c#L82"
+      },
+      {
+        "what": "saves",
+        "where": "source/helpers/save.cpp#L209"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

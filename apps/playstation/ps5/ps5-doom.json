@@ -23,5 +23,13 @@
     "Analog sticks and rumble"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/lowbit/ps5-doom#readme"
+  "shots_elsewhere": "https://github.com/lowbit/ps5-doom#readme",
+  "touches": {
+    "read": "2c5a0561ee3b3197a05b2167db89274ccdcde5a7",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "src/launcher/upload.c#L506"
+    }
+  }
 }

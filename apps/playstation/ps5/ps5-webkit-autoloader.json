@@ -49,5 +49,12 @@
       "path": ".github/screenshots/webkit_autoloader_installer.jpeg",
       "version": "v0.4.0"
     }
-  ]
+  ],
+  "touches": {
+    "read": "8736becf670a0471a24cad09dee19c393d63e8a4",
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L118"
+    }
+  }
 }

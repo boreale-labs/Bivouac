@@ -29,5 +29,14 @@
     "Shows every change before writing it"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/mrissaoussama/SaveTinker#readme"
+  "shots_elsewhere": "https://github.com/mrissaoussama/SaveTinker#readme",
+  "touches": {
+    "read": "66042e5647f72154ea7a4458b56694d19b93bd47",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "platform/switch/switch_platform.cpp#L136"
+      }
+    ]
+  }
 }

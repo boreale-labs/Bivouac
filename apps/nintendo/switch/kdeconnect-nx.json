@@ -37,5 +37,22 @@
   "shots": [
     "screenshots/overlay_device_crop.jpg",
     "screenshots/overlay_commands_crop.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "3bd27da55dd901353ced60d0369f15c3e6d3feb6",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "overlay/src/gui/main_gui.cpp#L75"
+      },
+      {
+        "what": "settings",
+        "where": "sysmodule/src/plugins/mousepad_plugin.cpp#L209"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "sysmodule/src/net/kdeconnect_client.cpp#L979"
+    }
+  }
 }

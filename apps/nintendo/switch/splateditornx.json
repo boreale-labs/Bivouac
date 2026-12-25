@@ -19,6 +19,15 @@
   ],
   "needs": "Splatoon 2",
   "know": "To be opened from a game, holding R.",
+  "touches": {
+    "read": "1aed7962cc30eddc28ffb1d9c7c391bd7c905c45",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/core/utilities.cpp#L6"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

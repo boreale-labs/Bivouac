@@ -22,5 +22,12 @@
     "The Xbox button works as the PS button",
     "The controller can be unplugged and plugged back in a game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7931988466356ad0a7cc9cabeb03538dbe325256",
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L378"
+    }
+  }
 }

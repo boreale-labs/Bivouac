@@ -18,5 +18,14 @@
     }
   ],
   "needs": "The data files of Doom 3",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "920e7593da5b329e2b976edbcef004412ffc0f51",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "neo/sys/nx/nx_main.cpp#L93"
+      }
+    ]
+  }
 }
