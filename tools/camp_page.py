@@ -5,22 +5,23 @@ theirs. Nothing is sent, and there is no account.
 """
 import json
 
+import relations_page
 import site_art as art
 from boreale_site import attribute
 from site_parts import CONSOLES, by_date, on, rivals, row, text, tile, site_root
 
 # What camp.js says, besides what the page already holds.
-WORDS = ("camp_lit_of", "camp_new_for", "camp_seen", "camp_out", "camp_clash", "camp_after", "camp_shared_title", "camp_shared_text", "copied", "none_title")
+WORDS = ("camp_lit_of", "camp_new_for", "camp_seen", "camp_out", "camp_clash", "camp_after", "rel_camp", "camp_shared_title", "camp_shared_text", "copied", "none_title")
 
 
 def every(index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
     """One row for each homebrew of each console, with the version of the day."""
-    lines = []
+    lines, names = [], {app["id"]: app["name"] for app in index["apps"]}
     for console in CONSOLES:
         apps = on(index["apps"], console)
         for app in by_date(apps, console):
             more = {"console": console, "name": app["name"], "rivals": " ".join(f'{one["id"]}@{console}' for one in rivals(app, apps, console)),
-                    "after": (app.get("replaced_by") or {}).get("name", ""), "danger": " ".join(dict.fromkeys(risk["kind"] for risk in app.get("risks") or []))}
+                    **relations_page.after(app, names), "danger": " ".join(dict.fromkeys(risk["kind"] for risk in app.get("risks") or []))}
             lines.append(row(app, language, catalog, known, home, level=3, console=console, data=more))
     return "\n".join(lines)
 

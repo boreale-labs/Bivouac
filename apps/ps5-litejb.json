@@ -4,6 +4,9 @@
   "name": "PS5 LiteJB",
   "summary": "Runs the exploit and a short list of payloads from the home screen, offline",
   "category": "launchers",
+  "purposes": [
+    "exploit-launcher"
+  ],
   "repository": {
     "id": 1487284051,
     "name": "Edigax/PS5-LiteJB"
@@ -26,8 +29,23 @@
     "Works without the internet nor someone else's server",
     "Starts PS5 Payload Manager, or a list of payloads"
   ],
-  "goes_with": [
-    "ps5-payload-manager"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "ps5-payload-manager"
+      ],
+      "quote": "launches your essential `autoload.txt` payloads (like `kstuff-ng` or `ShadowMount+`) or **Payload Manager v0.6.6** automatically.",
+      "source": "https://github.com/Edigax/PS5-LiteJB/blob/f52241b35181157247d9b2dd622ab75551dc56f9/README.md?plain=1#L27"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "kstuff-ng"
+      ],
+      "quote": "launches your essential `autoload.txt` payloads (like `kstuff-ng` or `ShadowMount+`) or **Payload Manager v0.6.6** automatically.",
+      "source": "https://github.com/Edigax/PS5-LiteJB/blob/f52241b35181157247d9b2dd622ab75551dc56f9/README.md?plain=1#L27"
+    }
   ],
   "reviewed": "2026-12-25",
   "shots": [

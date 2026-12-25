@@ -4,6 +4,9 @@
   "name": "MiiPort",
   "summary": "Imports and exports Miis",
   "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
   "repository": {
     "id": 355459598,
     "name": "Genwald/MiiPort"
@@ -15,5 +18,6 @@
     }
   ],
   "know": "Reading a Mii's QR code needs a key that the project does not provide.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/Genwald/MiiPort#readme"
 }

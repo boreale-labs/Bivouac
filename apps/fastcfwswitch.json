@@ -4,6 +4,9 @@
   "name": "fastCFWswitch",
   "summary": "Restarts the console into the payload you choose",
   "category": "overlays",
+  "purposes": [
+    "payload-launcher"
+  ],
   "repository": {
     "id": 255711180,
     "name": "Hartie95/fastCFWswitch"
@@ -20,5 +23,18 @@
     "Reads its list from a file on the SD card",
     "Can go straight to an entry of hekate's menu"
   ],
-  "reviewed": "2026-12-25"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "Setup the [tesla menu](https://github.com/WerWolv/Tesla-Menu) and [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader)",
+      "source": "https://github.com/Hartie95/fastCFWswitch/blob/20ecac04c118ed3300d7fa49df8509e22cb1914b/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "media/exampleMenu.jpg"
+  ]
 }

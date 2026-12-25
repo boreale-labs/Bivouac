@@ -4,6 +4,9 @@
   "name": "NXQuake",
   "summary": "Quake on the TyrQuake engine",
   "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
   "repository": {
     "id": 145340343,
     "name": "fgsfdsfgs/nxquake"
@@ -16,5 +19,15 @@
   ],
   "needs": "The data files of Quake or of its shareware version",
   "know": "Also plays the two expansions, and mods.",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "TyrQuake"
+      },
+      "quote": "Switch port of [TyrQuake](https://disenchant.net/tyrquake/) (only the NetQuake part).",
+      "source": "https://github.com/fgsfdsfgs/nxquake/blob/fb7287f457ee5626967521c9a5ab82d845cfb78d/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

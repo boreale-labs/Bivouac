@@ -4,6 +4,9 @@
   "name": "Mupen64Plus for PS5",
   "summary": "Nintendo 64 emulator, a port of Mupen64Plus",
   "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
   "repository": {
     "id": 1408158211,
     "name": "TheRealRetro/mupen64plus-ps5"
@@ -22,10 +25,42 @@
     "Save states and rumble",
     "Shows the games by their box art"
   ],
-  "goes_with": [
-    "shadowmountplus",
-    "kstuff-lite",
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "ps5-payload-manager"
+      ],
+      "quote": "running (elfldr, etaHEN or PS5 Payload Manager's: the usual setup).",
+      "source": "https://github.com/TheRealRetro/mupen64plus-ps5/blob/a915117cad9f93d9cda2ec78915366bb29b90883/README.md?plain=1#L17"
+    },
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Mupen64Plus",
+        "url": "https://github.com/mupen64plus/mupen64plus-core"
+      },
+      "quote": "**mupen64plus-core 2.6.0, the Nintendo 64 emulator, as a native PS5 home-screen app** for jailbroken consoles:",
+      "source": "https://github.com/TheRealRetro/mupen64plus-ps5/blob/a915117cad9f93d9cda2ec78915366bb29b90883/README.md?plain=1#L5"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "Requirements: a jailbroken PS5 with **kstuff** (or kstuff-lite), **ShadowMountPlus**, and an **ELF loader**",
+      "source": "https://github.com/TheRealRetro/mupen64plus-ps5/blob/a915117cad9f93d9cda2ec78915366bb29b90883/README.md?plain=1#L16"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Requirements: a jailbroken PS5 with **kstuff** (or kstuff-lite), **ShadowMountPlus**, and an **ELF loader**",
+      "source": "https://github.com/TheRealRetro/mupen64plus-ps5/blob/a915117cad9f93d9cda2ec78915366bb29b90883/README.md?plain=1#L16"
+    }
   ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/TheRealRetro/mupen64plus-ps5#readme"

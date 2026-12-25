@@ -4,6 +4,9 @@
   "name": "Awoo Installer",
   "summary": "Installs the user's own packages from the SD card, USB or the network",
   "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
   "repository": {
     "id": 215877724,
     "name": "Huntereb/Awoo-Installer"
@@ -19,8 +22,15 @@
     "Accepts packages cut into several files",
     "Checks the signature of each content before installing it"
   ],
-  "goes_with": [
-    "goldleaf"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "goldleaf"
+      ],
+      "quote": "If you want to do other things like manage installed tickets, titles, and user accounts, check out [Goldleaf](https://github.com/XorTroll/Goldleaf)!",
+      "source": "https://github.com/Huntereb/Awoo-Installer/blob/28364422c35efbf0c0ddff196458a6f49b8dff44/README.md?plain=1#L19"
+    }
   ],
   "touches": {
     "read": "28364422c35efbf0c0ddff196458a6f49b8dff44",

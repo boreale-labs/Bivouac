@@ -4,6 +4,11 @@
   "name": "EdiZon",
   "summary": "Save manager, save editor and memory editor",
   "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cheats",
+    "memory-editor"
+  ],
   "repository": {
     "id": 133274339,
     "name": "WerWolv/EdiZon"
@@ -22,10 +27,6 @@
     "Loads and updates cheats for Atmosphère"
   ],
   "docs": "https://github.com/WerWolv/EdiZon/wiki",
-  "goes_with": [
-    "edizon-overlay"
-  ],
-  "shots_elsewhere": "https://github.com/WerWolv/EdiZon#readme",
   "touches": {
     "read": "dc14c3abb05b6ea0d203b7741e1320aa4417c4a6",
     "changes": [
@@ -42,5 +43,6 @@
       "how": "no"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/WerWolv/EdiZon#readme"
 }

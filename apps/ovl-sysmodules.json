@@ -4,6 +4,9 @@
   "name": "ovl-sysmodules",
   "summary": "Turns system modules on and off from an overlay",
   "category": "overlays",
+  "purposes": [
+    "module-manager"
+  ],
   "repository": {
     "id": 237924757,
     "name": "WerWolv/ovl-sysmodules"
@@ -18,9 +21,15 @@
     "Lists the installed system modules",
     "Starts or stops one without a restart"
   ],
-  "goes_with": [
-    "tesla-menu",
-    "ultrahand-overlay"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "A Tesla overlay that allows you to toggle sysmodules on the fly",
+      "source": "https://github.com/WerWolv/ovl-sysmodules/blob/9b114b3ceb1d2d343c66454c5734135d6dde2bc2/README.md?plain=1#L3"
+    }
   ],
   "touches": {
     "read": "9b114b3ceb1d2d343c66454c5734135d6dde2bc2",

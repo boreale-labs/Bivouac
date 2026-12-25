@@ -4,6 +4,9 @@
   "name": "sLaunch",
   "summary": "Replaces the HOME menu with a themeable one",
   "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
   "repository": {
     "id": 1217509224,
     "name": "etonedemid/slaunch"
@@ -32,5 +35,6 @@
       }
     ]
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/etonedemid/slaunch#readme"
 }

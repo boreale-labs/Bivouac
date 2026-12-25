@@ -4,6 +4,9 @@
   "name": "EVO Player",
   "summary": "Video player for USB drives, shared folders and media servers",
   "category": "media",
+  "purposes": [
+    "video-player"
+  ],
   "repository": {
     "id": 1328654186,
     "name": "sainsaji/EVO-PLAYER-PS5"
@@ -26,8 +29,15 @@
     "A phone can be the remote",
     "Can update itself"
   ],
-  "goes_with": [
-    "shadowmountplus"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "You need a jailbroken PS5 on firmware **13.60 or below** with **ShadowMountPlus**.",
+      "source": "https://github.com/sainsaji/EVO-PLAYER-PS5/blob/3d7804bf9cd7b08857f9b75057950193ef70df48/README.md?plain=1#L83"
+    }
   ],
   "touches": {
     "read": "3d7804bf9cd7b08857f9b75057950193ef70df48",

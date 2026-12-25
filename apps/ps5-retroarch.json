@@ -4,6 +4,23 @@
   "name": "PS5 RetroArch",
   "summary": "RetroArch and EmulationStation, with their cores",
   "category": "emulators",
+  "purposes": [
+    "emulator-snes",
+    "emulator-nes",
+    "emulator-n64",
+    "emulator-game-boy",
+    "emulator-playstation",
+    "emulator-ps2",
+    "emulator-ds",
+    "emulator-3ds",
+    "emulator-psp",
+    "emulator-dreamcast",
+    "emulator-mega-drive",
+    "emulator-saturn",
+    "emulator-arcade",
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
   "repository": {
     "id": 1376032408,
     "name": "mihawk-99/PS5_RetroArch"
@@ -22,8 +39,24 @@
     "Up to four controllers",
     "Games and settings managed from a web page"
   ],
-  "goes_with": [
-    "shadowmountplus"
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "RetroArch",
+        "url": "https://github.com/libretro/RetroArch"
+      },
+      "quote": "# RetroArch for PS5",
+      "source": "https://github.com/mihawk-99/PS5_RetroArch/blob/d5e2fd2868e44c1dbfdc2eb0f2c05443e6850d6d/README.md?plain=1#L3"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "**Designed around ShadowMountPlus 1.7beta4 or later.**",
+      "source": "https://github.com/mihawk-99/PS5_RetroArch/blob/d5e2fd2868e44c1dbfdc2eb0f2c05443e6850d6d/README.md?plain=1#L40"
+    }
   ],
   "touches": {
     "read": "d5e2fd2868e44c1dbfdc2eb0f2c05443e6850d6d",

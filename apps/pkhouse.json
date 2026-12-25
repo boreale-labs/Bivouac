@@ -4,6 +4,10 @@
   "name": "pkHouse",
   "summary": "Stores Pokémon outside the game, on the SD card",
   "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-manager"
+  ],
   "repository": {
     "id": 1154887246,
     "name": "Insektaure/pkHouse"

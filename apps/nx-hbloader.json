@@ -4,6 +4,9 @@
   "name": "nx-hbloader",
   "summary": "Starts the homebrew menu, from the album or from a game",
   "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
   "repository": {
     "id": 131913065,
     "name": "switchbrew/nx-hbloader"

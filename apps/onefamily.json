@@ -4,13 +4,14 @@
   "name": "OneFamily",
   "summary": "Connects other controllers, the DualSense included",
   "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "usb-controllers"
+  ],
   "repository": {
     "id": 1435760299,
     "name": "ChiricoG/OneFamily"
   },
-  "goes_with": [
-    "goldhen"
-  ],
   "logo": false,
   "files": [
     {
@@ -26,11 +27,15 @@
     "Up to four DualSense controllers over Bluetooth",
     "Can start with the console"
   ],
-  "shots": [
-    "assets/screenshots/04_settings_tab.jpg",
-    "assets/screenshots/05_tester_calibration.jpg",
-    "assets/screenshots/06_HID_configuration.jpg",
-    "assets/screenshots/03_setup_guide.jpg"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "companion homebrew application for jailbroken PlayStation 4 consoles running **GoldHEN**.",
+      "source": "https://github.com/ChiricoG/OneFamily/blob/a70823a13237b9056677ed13901a15c5a1009f6d/README.md?plain=1#L39"
+    }
   ],
   "touches": {
     "read": "a70823a13237b9056677ed13901a15c5a1009f6d",
@@ -44,5 +49,11 @@
       "how": "no"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    "assets/screenshots/04_settings_tab.jpg",
+    "assets/screenshots/05_tester_calibration.jpg",
+    "assets/screenshots/06_HID_configuration.jpg",
+    "assets/screenshots/03_setup_guide.jpg"
+  ]
 }

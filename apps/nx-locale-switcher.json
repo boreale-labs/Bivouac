@@ -4,6 +4,9 @@
   "name": "NX Locale Switcher",
   "summary": "Sets the language and the region of each game",
   "category": "system",
+  "purposes": [
+    "game-language"
+  ],
   "repository": {
     "id": 347497591,
     "name": "HamletDuFromage/nx-locale-switcher"
@@ -22,5 +25,6 @@
       "how": "no"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/HamletDuFromage/nx-locale-switcher#readme"
 }

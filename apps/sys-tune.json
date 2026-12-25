@@ -4,6 +4,9 @@
   "name": "sys-tune",
   "summary": "Plays music in the background",
   "category": "media",
+  "purposes": [
+    "music-player"
+  ],
   "repository": {
     "id": 254748511,
     "name": "HookedBehemoth/sys-tune"
@@ -18,9 +21,15 @@
     "Plays MP3, FLAC and WAV files from the SD card",
     "Is controlled from an overlay, without leaving the game"
   ],
-  "goes_with": [
-    "tesla-menu",
-    "ultrahand-overlay"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "You can manage playback via the Tesla overlay in the release.",
+      "source": "https://github.com/HookedBehemoth/sys-tune/blob/24132cfa26e569011a2028790575cd474f32cf95/README.md?plain=1#L9"
+    }
   ],
   "shots_elsewhere": "https://github.com/HookedBehemoth/sys-tune#readme",
   "touches": {

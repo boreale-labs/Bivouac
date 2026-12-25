@@ -4,6 +4,9 @@
   "name": "ProsperoLight",
   "summary": "Streams a computer's games to the console, with Moonlight",
   "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
   "repository": {
     "id": 1350039488,
     "name": "BlackBearRevived/ProsperoLight"
@@ -21,10 +24,21 @@
     "Search, favorites and sorting",
     "Can update itself"
   ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Moonlight",
+        "url": "https://github.com/moonlight-stream/moonlight-qt"
+      },
+      "quote": "<strong>Moonlight game streaming, natively on PlayStation 5.</strong>",
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/blob/f1bc69adc15162287b853329e294d0e2292d0540/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2026-12-25",
   "shots": [
     "docs/images/prosperolight.png",
     "docs/images/settings-stream.png",
     "docs/images/settings-topics.png"
-  ],
-  "reviewed": "2026-12-25"
+  ]
 }

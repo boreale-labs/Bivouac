@@ -4,6 +4,9 @@
   "name": "2048",
   "summary": "The number puzzle 2048",
   "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
   "repository": {
     "id": 130474292,
     "name": "BernardoGiordano/2048"
@@ -32,5 +35,10 @@
       "how": "no"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    {
+      "url": "https://i.imgur.com/hbFCs2w.png"
+    }
+  ]
 }

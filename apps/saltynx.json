@@ -4,6 +4,9 @@
   "name": "SaltyNX",
   "summary": "Loads plugins and patches into games; other tools need it",
   "category": "system",
+  "purposes": [
+    "game-plugins"
+  ],
   "repository": {
     "id": 198485782,
     "name": "masagrator/SaltyNX"
@@ -23,9 +26,12 @@
     "Lets a tool switch a game between handheld and docked mode",
     "Applies patches written for one game or for all of them"
   ],
-  "goes_with": [
-    "fpslocker",
-    "reversenx-rt"
+  "authors": [
+    {
+      "login": "shinyquagsire23",
+      "quote": "Original sysmodule was created by: https://github.com/shinyquagsire23",
+      "source": "https://github.com/masagrator/SaltyNX/blob/eb78f4b0d0e0a1eec243d82355052e74216c7bfa/README.md?plain=1#L7"
+    }
   ],
   "touches": {
     "read": "eb78f4b0d0e0a1eec243d82355052e74216c7bfa",

@@ -4,6 +4,9 @@
   "name": "klogsrv",
   "summary": "Sends the system's log over the network, for developers",
   "category": "system",
+  "purposes": [
+    "system-log"
+  ],
   "repository": {
     "id": 784444314,
     "name": "ps5-payload-dev/klogsrv"
@@ -22,9 +25,6 @@
   ],
   "needs": "An ELF loader",
   "know": "It listens on port 3232.",
-  "goes_with": [
-    "elfldr"
-  ],
   "touches": {
     "read": "c1b64bd3d3b069a09b1a173a82858cba97a5656f",
     "changes": [],

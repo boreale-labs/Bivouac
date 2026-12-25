@@ -4,6 +4,9 @@
   "name": "PS5 Home Screen Manager",
   "summary": "Folders, tile order, icons and wallpapers for the home screen",
   "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
   "repository": {
     "id": 1453545748,
     "name": "lazyboy6791/PS5HomeScreenManager"
@@ -24,7 +27,16 @@
     "Fonts, music and avatars",
     "Every change can be undone"
   ],
-  "shots_elsewhere": "https://github.com/lazyboy6791/PS5HomeScreenManager#readme",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "ps5-payload-manager"
+      ],
+      "quote": "[Payload Manager](https://github.com/itsPLK/ps5-payload-manager) and/or [ShadowMount+](https://github.com/drakmor/ShadowMountPlus)",
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/blob/39e92fdb28aa75866b3d06ca6577e26bb990803c/README.md?plain=1#L88"
+    }
+  ],
   "touches": {
     "read": "39e92fdb28aa75866b3d06ca6577e26bb990803c",
     "changes": [
@@ -38,5 +50,6 @@
       "where": "src/main.c#L4454"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/lazyboy6791/PS5HomeScreenManager#readme"
 }

@@ -4,6 +4,9 @@
   "name": "BTAudio4",
   "summary": "Sends the console's sound to Bluetooth headphones and speakers",
   "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
   "repository": {
     "id": 1457934523,
     "name": "alexutzusoft/btaudio4"
@@ -23,8 +26,15 @@
     "Uses the console's own Bluetooth, without a dongle",
     "Finds its place in the system without a list of firmwares"
   ],
-  "goes_with": [
-    "goldhen"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "Homebrew for a **jailbroken PS4** running GoldHEN.",
+      "source": "https://github.com/alexutzusoft/btaudio4/blob/2c8d7f78e35bfacc474ed37a6fc03958ed810932/README.md?plain=1#L6"
+    }
   ],
   "touches": {
     "read": "2c8d7f78e35bfacc474ed37a6fc03958ed810932",

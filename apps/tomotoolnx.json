@@ -4,6 +4,9 @@
   "name": "TomoToolNX",
   "summary": "Edits the save of Tomodachi Life",
   "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
   "repository": {
     "id": 1224900862,
     "name": "miiazertyy/TomoToolNX"
@@ -31,5 +34,6 @@
       "where": "source/http_server.cpp#L1691"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/miiazertyy/TomoToolNX#readme"
 }

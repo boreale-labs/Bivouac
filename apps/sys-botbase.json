@@ -4,6 +4,9 @@
   "name": "sys-botbase",
   "summary": "Lets a computer send button presses and read memory over the network",
   "category": "system",
+  "purposes": [
+    "remote-control"
+  ],
   "repository": {
     "id": 234868047,
     "name": "olliz0r/sys-botbase"

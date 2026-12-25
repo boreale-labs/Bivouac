@@ -4,6 +4,9 @@
   "name": "ShadowMountPlus",
   "summary": "Finds the games and homebrew on the drives and puts them on the home screen",
   "category": "system",
+  "purposes": [
+    "game-mounter"
+  ],
   "repository": {
     "id": 1156887604,
     "name": "drakmor/ShadowMountPlus"
@@ -22,8 +25,15 @@
     "Settings for each game",
     "Reads shared folders on the network"
   ],
-  "goes_with": [
-    "kstuff-lite"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-lite"
+      ],
+      "quote": "Jailbroken PlayStation 5 with **[kstuff-lite v1.07 or newer](https://github.com/EchoStretch/kstuff-lite)** (including supported firmware 2.00 configurations).",
+      "source": "https://github.com/drakmor/ShadowMountPlus/blob/34206a50bd8513c71a6a95fed8e721b6de957696/README.md?plain=1#L40"
+    }
   ],
   "risks": [
     {
