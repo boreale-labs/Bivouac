@@ -11,7 +11,7 @@
     const { told, made, said } = window.once;
     const known = Object.fromEntries([...document.querySelectorAll("[data-said]")].map((one) => [one.dataset.said, one.querySelector("span").innerHTML]));
     const inside = made(told(sheet.rest, words, known));
-    if (matchMedia("(max-width: 600px)").matches) inside.querySelector(".file-facts details")?.removeAttribute("open");
+    if (matchMedia("(max-width: 37.5em)").matches) inside.querySelector(".file-facts details")?.removeAttribute("open");
     document.querySelector(".sky").insertAdjacentHTML("afterbegin", sheet.land);
     // Those folded away have their words when they are looked at.
     for (const folded of inside.querySelectorAll("details")) {

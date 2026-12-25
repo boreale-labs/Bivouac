@@ -308,7 +308,7 @@
     const find = document.querySelector("#pick-find");
     const more = list.parentElement.querySelector(".more-of");
     // Before one looks for a name: the most downloaded, and those of the camp; then all the others.
-    const FIRST = matchMedia("(max-width: 600px)").matches ? 18 : 36;
+    const FIRST = matchMedia("(max-width: 37.5em)").matches ? 18 : 36;
     let whole = false;
     const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
     let tiles = [];
