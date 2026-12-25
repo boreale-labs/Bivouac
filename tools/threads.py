@@ -1,7 +1,7 @@
 """The forum threads a sheet leads to (docs/format.md, `threads`). Which ones may be there is in docs/rules.md, "Forum threads".
 
-No forum is ever asked anything from here: GBAtemp answers a program with a check meant for browsers, which is not to be
-got round. What the daily run can see is on GitHub, where the project names the thread, and the day a person last opened it.
+No forum is ever asked anything from here: GBAtemp answers a program with a check meant for browsers, so what
+runs on its own leaves it alone. What the daily run can see is on GitHub, where the project names the thread, and the day it was last opened.
 """
 import datetime
 import re

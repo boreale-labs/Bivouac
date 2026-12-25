@@ -60,6 +60,8 @@ VERSIONS = 5                        # the last ones named, for each console
 LIVES = 200                         # repositories whose life is asked for in one run (life.py)
 FRESH = 3                           # days before it is asked for again
 AGAIN = 150                         # files read before their programs were told apart, opened again in one run
+SLICE = 100                         # sheets whose repositories are asked for before the clock is looked at
+SECONDS = 35 * 60                   # after which a run stops reading and writes what it has (daily.yml is stopped at 60 minutes)
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
@@ -332,7 +334,11 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
             one["pictures"] = made
         else:
             one.pop("pictures", None)
-    # Once all the rest is known. What a person wrote is the sheet's of today, even when the last run's facts are kept.
+    written(sheet, one)
+
+
+def written(sheet: dict, one: dict) -> None:
+    """Once all the rest is known: what a person wrote is the sheet's of today, even when the last run's facts are kept."""
     one.pop("touches", None)
     one |= {"touches": sheet["touches"]} if "touches" in sheet else {}
     for field in ("purposes", "authors", "threads"):
@@ -367,18 +373,64 @@ def due(wanted: list[dict], last: dict[str, dict], today: datetime.date, fresh: 
     return sorted((name for name, date in read.items() if date <= f"{today - datetime.timedelta(days=fresh)}"), key=lambda name: (read[name], name))[:LIVES]
 
 
+def digest(sheet: dict) -> str:
+    """What tells a sheet that changed since it was read."""
+    return hashlib.sha256(json.dumps(sheet, sort_keys=True).encode()).hexdigest()[:16]
+
+
+def reading(folder: Path | None) -> dict[str, dict]:
+    """When each homebrew was last read without a problem (`at`), and the digest of its sheet then (`sheet`)."""
+    try:
+        data = json.loads((folder / "report.json").read_text(encoding="utf-8")) if folder else {}
+    except (OSError, ValueError):
+        return {}
+    return data.get("read", {}) if data.get("schema") == SCHEMA else {}
+
+
+def first(wanted: list[dict], last: dict[str, dict], known: dict[str, dict], changed: bool = False) -> list[dict]:
+    """The sheets to read, in the order they are: new ones and those that changed, then those read the longest ago, so that
+    a run stopped by the clock leaves the most recent for the next. With `changed`, the first ones only."""
+    new = lambda sheet: sheet["id"] not in last or known.get(sheet["id"], {}).get("sheet") != digest(sheet)   # noqa: E731
+    fresh = [sheet for sheet in wanted if new(sheet)]
+    fresh.sort(key=lambda sheet: sheet["id"] in last)
+    return fresh if changed else fresh + sorted((sheet for sheet in wanted if not new(sheet)), key=lambda sheet: known[sheet["id"]]["at"])
+
+
+def keep(sheet: dict, before: dict, out: Path, last: Path | None) -> dict:
+    """A homebrew that is not read in this run: its last facts, with the levels as today's rules give them."""
+    if last and (last / "pictures" / sheet["id"]).is_dir():
+        shutil.copytree(last / "pictures" / sheet["id"], out / "pictures" / sheet["id"], dirs_exist_ok=True)
+    written(sheet, before)
+    return before
+
+
 def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None,
-            captures: Path | None = None, fresh: int = FRESH) -> tuple[list[dict], list[dict]]:
+            captures: Path | None = None, fresh: int = FRESH, seconds: float | None = None, waiting: list[str] | None = None) -> tuple[list[dict], list[dict]]:
     """The homebrews read, and the problems met. A file that could not be read
     today leaves the last run's facts; a repository gone or renamed hides the
-    homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`."""
-    found, wrong = [], []
-    facts, today = repositories([sheet["repository"]["name"] for sheet in wanted]), datetime.datetime.now(datetime.UTC).date()
+    homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`.
+    After `seconds`, or when GitHub's allowance is nearly spent, the ids of those not read are put in `waiting`."""
+    found, wrong, began = [], [], time.monotonic()
+    took = lambda what: print(f"{what}: {time.monotonic() - began:.0f} s since the start", flush=True)   # noqa: E731
+    late = lambda: seconds is not None and time.monotonic() - began > seconds   # noqa: E731
+    facts, today, every = {}, datetime.datetime.now(datetime.UTC).date(), wanted
+    for start in range(0, len(every), SLICE):
+        # Half of the time is for the files.
+        if seconds is not None and (time.monotonic() - began > seconds / 2 or not room("graphql")):
+            wanted = every[:start]
+            break
+        facts |= repositories([sheet["repository"]["name"] for sheet in every[start:start + SLICE]])
+    took(f"{len(facts)} repositories read")
     lives = life.read([name for name in due(wanted, last, today, fresh) if facts.get(name)], today)
+    took(f"{len(lives)} lives read")
     stars = popularity.read(popularity.due(wanted, facts, last, today), today)
+    took(f"{len(stars)} star histories read")
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
     again = AGAIN
-    for sheet in wanted:
+    for at, sheet in enumerate(wanted):
+        if late():
+            wanted = wanted[:at]
+            break
         more = shown.get(sheet["id"]), own.get(sheet["id"], {"files": []} if own else None)
         name, before = sheet["repository"]["name"], last.get(sheet["id"])
         try:
@@ -402,6 +454,9 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
             if kept:
                 enrich(sheet, kept, None, lives, kept, out, folder, *more)
                 found.append(kept)
+    if waiting is not None:
+        waiting += [sheet["id"] for sheet in every[len(wanted):]]
+    took(f"{len(found)} homebrews done, {len(every) - len(wanted)} wait for the next run")
     return found, wrong
 
 
@@ -411,10 +466,13 @@ def complete(found: list[dict], wanted: list[dict], before: dict[str, dict], tod
     atlas.add(found, before)
 
 
-def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None, before: dict[str, dict], now: datetime.datetime) -> None:
-    """The files of a run, but the pictures. `before` is the last run's homebrews, `asked` how many sheets there are."""
+def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None, before: dict[str, dict], now: datetime.datetime,
+        read: dict[str, dict] | None = None) -> None:
+    """The files of a run, but the pictures. `before` is the last run's homebrews, `asked` how many sheets there are, `read` what this run read."""
+    listed = {app["id"] for app in index["apps"]}
     write(out / "index.json", index)
-    write(out / "report.json", {"schema": SCHEMA, "date": index["date"], "sheets": asked, "problems": wrong})
+    write(out / "report.json", {"schema": SCHEMA, "date": index["date"], "sheets": asked, "problems": wrong,
+                                 "read": {name: one for name, one in sorted({**reading(last), **(read or {})}.items()) if name in listed}})
     write(out / "history.json", journal.add(history(index["apps"], last, index["date"]), before, index["apps"], now.strftime("%Y-%m-%dT%H:%M:%SZ")))
     told = lambda problem: {key: value for key, value in problem.items() if key != "tried"}   # noqa: E731
     known = [told(problem) for problem in previous(last, "report.json", "problems").values()]
@@ -430,6 +488,7 @@ def main() -> int:
     parser.add_argument("--last", type=Path)
     parser.add_argument("--captures", type=Path)
     parser.add_argument("--only", nargs="+", metavar="ID")
+    parser.add_argument("--changed", action="store_true", help="read the sheets added or changed since they were read; the others keep their facts")
     options = parser.parse_args()
     refused = sheets.withdrawn()
     wanted = [sheet for sheet in sheets.load() if sheet["repository"]["id"] not in refused
@@ -443,7 +502,14 @@ def main() -> int:
         wanted = [sheet for sheet in wanted if sheet["id"] not in asked]
     made = Path(tempfile.mkdtemp())
     before = previous(options.last)             # Its own copy: collect() writes in the facts it keeps.
-    found, wrong = collect(wanted, previous(options.last), made, options.last, options.captures)
+    now, waiting = datetime.datetime.now(datetime.UTC), []
+    # A day without a whole run, which a push can take the place of: this one is.
+    changed = options.changed and whole(options.last).get("date", "") >= f"{now.date() - datetime.timedelta(days=1)}"
+    asked_for = wanted if options.only else first(wanted, before, reading(options.last), changed)
+    print(f"{len(asked_for)} homebrews to read, of {len(wanted)}")
+    last = previous(options.last)
+    found, wrong = collect(asked_for, last, made, options.last, options.captures, seconds=None if options.only else SECONDS, waiting=waiting)
+    tried = {sheet["id"] for sheet in asked_for} - set(waiting)
     if options.only:                            # A pull request: what would stop the site is said before the merge.
         wrong += [{"id": entry["id"], "problem": problem, "shown": True} for entry in found for problem in own_source.wrong(entry)]
     for entry in found:
@@ -451,11 +517,20 @@ def main() -> int:
             print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")
     for problem in wrong:
         print(f"::{'error' if options.only else 'warning'} title={problem['id']}::{problem['problem']}")
-    if len(wanted) - len(wrong) < KEEP * len(wanted):
+    count = len(wanted if changed else tried)
+    if count - len(wrong) < KEEP * count:
         print("too many sheets failed: nothing written")
         return 1
-    now = datetime.datetime.now(datetime.UTC)
     today = now.strftime("%Y-%m-%d")
+    done = {one["id"] for one in found if one is not last.get(one["id"])}       # Not those whose last facts were kept.
+    read = {sheet["id"]: {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "sheet": digest(sheet)} for sheet in wanted if sheet["id"] in done}
+    if not options.only:
+        rest = [sheet for sheet in wanted if sheet["id"] not in tried and sheet["id"] in last]
+        found += [keep(sheet, last[sheet["id"]], made, options.last) for sheet in rest]
+        place = {sheet["id"]: at for at, sheet in enumerate(wanted)}
+        found.sort(key=lambda one: place[one["id"]])
+        known = previous(options.last, "report.json", "problems")
+        wrong += [known[sheet["id"]] for sheet in rest if sheet["id"] in known]
     # Said after the count above: a thread nobody has opened for long is no fault of the source.
     said = {problem["id"] for problem in wrong}
     wrong += [{"id": sheet["id"], "problem": f"nobody has opened {' and '.join(old)} for {threads.AGAIN} days: is it still there, and still within the rules?", "shown": True}
@@ -465,7 +540,8 @@ def main() -> int:
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
     beside, unsure = aside.collect(repositories, whole(options.last), refused) if not options.only else ({}, [])
-    put(options.out, {"schema": SCHEMA, "date": today, "apps": found, **beside}, len(wanted), wrong + unsure, options.last, before, now)
+    day = whole(options.last)["date"] if changed else today         # The day of the last whole run.
+    put(options.out, {"schema": SCHEMA, "date": day, "apps": found, **beside}, len(wanted), wrong + unsure, options.last, before, now, read)
     return 1 if options.only and wrong else 0
 
 
