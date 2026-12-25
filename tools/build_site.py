@@ -21,6 +21,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import boreale_site as boreale  # noqa: E402
+import own_source  # noqa: E402
 import quality_page  # noqa: E402
 import relations_page  # noqa: E402
 import site_art as art  # noqa: E402
@@ -269,6 +270,8 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
     pictures(out, index, data)
+    own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
+    shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
     authors = relations_page.authors(index)
     paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "how/", "quality/", "yours/", "authors/", *(f"author/{name}/" for name in authors), *(f"app/{app['id']}/" for app in index["apps"])]
@@ -309,6 +312,8 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     (out / "llms.txt").write_text(site.llms(
         catalogs["en-US"]["title_home"], catalogs["en-US"]["description_home"], {code: catalogs[code]["description_home"] for code in CODES},
         [("index.json", "https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json", "the whole index, made again every day"),
+         ("source.json", f"{site.url}api/1/source.json", "the same facts for an app: a list for each console, a file for each homebrew"),
+         ("The open format", f"{GITHUB}/blob/main/docs/source.md", "how to read source.json, and how to publish a source of one's own"),
          ("Its format", f"{GITHUB}/blob/main/docs/format.md", "the fields of index.json"),
          ("The quality scale", f"{GITHUB}/blob/main/docs/quality.md", "the levels, their rules and the risks"),
          ("The rules", f"{GITHUB}/blob/main/docs/rules.md", "what is listed, what is not, and what a sheet claims")]), encoding="utf-8")

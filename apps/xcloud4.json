@@ -27,5 +27,15 @@
     "Can stay signed in",
     "Downloads its own updates"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "**Console:** PlayStation 4 running **GoldHEN**.",
+      "source": "https://github.com/asp11edgr/XCloud4/blob/eb1fcba315fc768797b5398b97826506bf21ea04/README.md?plain=1#L57"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "ps5-game-compressor",
+  "name": "PS5 Game Compressor",
+  "summary": "Compresses the games ShadowMountPlus uses, to save space",
+  "category": "files",
+  "purposes": [
+    "game-images"
+  ],
+  "repository": {
+    "id": 1261592913,
+    "name": "juma-sayeh/PS5-Game-Compressor"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "game-compressor.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Checks the result and can undo it",
+    "Moves games between the console and a USB drive",
+    "Goes on when the page is closed"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "mounted through ShadowMountPlus: pick a title, choose an action, and let the PS5",
+      "source": "https://github.com/juma-sayeh/PS5-Game-Compressor/blob/5a040799eed7a8355ae9194608f353717b6634d5/README.md?plain=1#L7"
+    }
+  ],
+  "touches": {
+    "read": "5a040799eed7a8355ae9194608f353717b6634d5",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/gc_app_installer.c#L211"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/gc_websrv.c#L498"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

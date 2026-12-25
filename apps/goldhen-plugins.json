@@ -24,6 +24,16 @@
     "Frame rate: limit it, free it or record it",
     "Each plugin can be set for one game or for all"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "Load [GoldHEN 2.3](https://github.com/GoldHEN/GoldHEN/releases/latest) or newer on your PS4.",
+      "source": "https://github.com/GoldHEN/GoldHEN_Plugins_Repository/blob/998fe03fe0275b59310511187ba8550ed475a003/.github/README.md?plain=1#L18"
+    }
+  ],
   "touches": {
     "read": "998fe03fe0275b59310511187ba8550ed475a003",
     "changes": [

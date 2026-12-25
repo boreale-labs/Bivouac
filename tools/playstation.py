@@ -2,7 +2,7 @@
 
 A package (pkg) names its entries in a table that is not encrypted; an app for the PS5 (app) is a zip whose
 folder holds eboot.bin and sce_sys/; a plugin (prx) comes alone or in a zip; a payload is an ELF program (elf),
-or raw code (bin), which nothing marks.
+alone or in a zip too, or raw code (bin), which nothing marks.
 """
 import io
 import struct
@@ -29,6 +29,11 @@ def package_icon(data: bytes) -> bytes | None:
     return None
 
 
+def starts(archive: zipfile.ZipFile, entry: zipfile.ZipInfo, magic: bytes) -> bool:
+    with archive.open(entry) as file:
+        return file.read(len(magic)) == magic
+
+
 def in_zip(data: bytes) -> tuple[str | None, bytes | None]:
     try:
         with zipfile.ZipFile(io.BytesIO(data)) as archive:
@@ -36,7 +41,9 @@ def in_zip(data: bytes) -> tuple[str | None, bytes | None]:
             folders = {name[:-len("eboot.bin")] for name in entries if name.rsplit("/", 1)[-1] == "eboot.bin"}
             apps = sorted((folder for folder in folders if any(name.startswith(f"{folder}sce_sys/") for name in entries)), key=lambda one: (one.count("/"), one))
             if not apps:
-                return ("prx" if any(name.lower().endswith(".prx") for name in entries) else None), None
+                if any(name.lower().endswith(".prx") for name in entries):
+                    return "prx", None
+                return ("elf" if any(starts(archive, entry, ELF) for name, entry in entries.items() if name.lower().endswith(".elf")) else None), None
             icon = entries.get(f"{apps[0]}sce_sys/icon0.png")
             if not icon or icon.file_size > LARGEST:
                 return "app", None

@@ -1,0 +1,67 @@
+"""Bivouac's index as a source in the open format (docs/source.md), under
+api/1/ of the site: the same facts, cut so that a console loads little."""
+from pathlib import Path
+
+import source
+from content import ROOTS
+
+ABOUT = {
+    "id": "dev.boreale.bivouac",
+    "name": "Bivouac",
+    "about": "Homebrew for the Switch, the Switch 2, the PS4 and the PS5, each accepted by a person and read again every day",
+}
+# What moves every day without anything new to say: left to stats.json, so that a sheet's `rev` only
+# changes with something to show.
+MOVING = ("stars", "pushed")
+
+
+def install(file: dict) -> dict | None:
+    """Where a file goes on the SD card: its sheet's word, else what its
+    kind or its folders say; None when they do not."""
+    if file.get("install"):
+        return file["install"]
+    if file["console"] not in source.CARDS:
+        return None
+    name = file["name"].lower()
+    if name.endswith(".nro"):
+        return {"how": "file", "to": f"switch/{file['name']}"}
+    if name.endswith(".ovl"):
+        return {"how": "file", "to": f"switch/.overlays/{file['name']}"}
+    # An archive for two consoles does not say what of it is shared: a person does, in the sheet.
+    if not name.endswith((".zip", ".7z")) or file.get("wanted") or not file.get("programs") or not file.get("inside"):
+        return None
+    starts = set()
+    for program in file["programs"]:
+        parts = program["path"].split("/")
+        at = next((i for i, part in enumerate(parts[:-1][:3]) if part.lower() in ROOTS), None)
+        starts.add(None if at is None else "".join(part + "/" for part in parts[:at]))
+    if len(starts) != 1 or None in starts:
+        return None
+    start = starts.pop()
+    top = start.split("/")[0]
+    # The folders only: a README or a license at the archive's root has no place on the card.
+    take = sorted({place["path"].split("/")[0] + "/" for place in file["inside"]["places"] if "/" in place["path"]} - {f"{top}/"})
+    return {"how": "archive", "from": start, "take": take} if take else None
+
+
+def sheet(app: dict) -> dict:
+    """A homebrew as a source says it."""
+    out = {key: value for key, value in app.items() if key != "life"}
+    out["repository"] = {key: value for key, value in app["repository"].items() if key not in MOVING}
+    out["owner"] = app.get("owner") or {"login": app["repository"]["name"].split("/")[0]}
+    out["files"] = [{**file, "install": install(file)} for file in app["files"]]
+    return out
+
+
+def stats(index: dict) -> dict:
+    """What moves every day, for those who want it."""
+    return {"schema": source.SCHEMA, "date": index["date"], "apps": {
+        app["id"]: {"stars": app["repository"].get("stars"), "downloads": (app.get("life") or {}).get("downloads")} for app in index["apps"]}}
+
+
+def publish(folder: Path, index: dict, texts: dict[str, dict[str, str]], home: str) -> None:
+    """api/1/ in `folder`; `home` is the site's address, `texts` each language's translations by their English text."""
+    about = {**ABOUT, "home": home, "rules": "https://github.com/boreale-labs/Bivouac/blob/main/docs/rules.md",
+             "contact": "https://github.com/boreale-labs/Bivouac/issues", "pictures": "../../"}
+    source.write(folder, about, [sheet(app) for app in index["apps"]], texts, index["date"])
+    (folder / "stats.json").write_bytes(source.dump(stats(index)))

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "goldhen",
+  "name": "GoldHEN",
+  "summary": "Homebrew enabler for the PS4, with cheats, plugins and an FTP server",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 412169605,
+    "name": "GoldHEN/GoldHEN"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "GoldHEN_v*.7z",
+      "kind": "bin"
+    }
+  ],
+  "needs": "An exploit that suits the console's firmware",
+  "closed": true,
+  "know": "Its source code is not public. This is the last stable version: newer betas are on its page.",
+  "features": [
+    "Installs the user's own packages",
+    "Menu for cheats, frame rate counter",
+    "Works with rest mode",
+    "Blocks system updates"
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A badly made payload sent to it can crash the console",
+      "protect": "Send it only payloads from their own authors",
+      "quote": "there are several payloads around, some even not very well done, which can also be harmful",
+      "source": "https://github.com/GoldHEN/GoldHEN/blob/3bb36e7a9fdc3f38147f7c59c6cbc464c9ca395c/README.md?plain=1#L48",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -20,6 +20,7 @@ class Read(unittest.TestCase):
                 (b"\x7fELF" + bytes(64), "elf", None), (b"\x4f\x15\x3d\x1d" + bytes(64), "prx", None),
                 (archive(APP), "app", PNG), (archive({name[5:]: data for name, data in APP.items()}), "app", PNG),
                 (archive({"plugins/lamp.prx": b"x"}), "prx", None), (archive({"eboot.bin": b"x"}), None, None),
+                (archive({"Lamp/lamp.elf": b"\x7fELF" + bytes(64), "config.ini": b"x"}), "elf", None), (archive({"lamp.elf": b"x"}), None, None),
                 (archive({"readme.txt": b"x"}), None, None), (bytes(64), None, None), (b"", None, None)):
             self.assertEqual(playstation.read(data), (kind, icon), data[:8])
 

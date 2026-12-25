@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "zftpd",
+  "name": "zftpd",
+  "summary": "Fast FTP server, with a file manager in the browser",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1157251302,
+    "name": "seregonwar/zftpd"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "zftpd-ps4-zhttp-v*.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "zftpd-ps5-zhttp-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Up to the full speed of the network cable",
+    "Also runs on Linux and macOS"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "`zftpd` requires a payload loader to run on console (WebKit / PPPwn / GoldHEN on PS4; etaHEN or equivalent on PS5).",
+      "source": "https://github.com/seregonwar/zftpd/blob/b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c/README.md?plain=1#L217"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "etahen"
+      ],
+      "quote": "`zftpd` requires a payload loader to run on console (WebKit / PPPwn / GoldHEN on PS4; etaHEN or equivalent on PS5).",
+      "source": "https://github.com/seregonwar/zftpd/blob/b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c/README.md?plain=1#L217"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "ZHTTP has no authentication beyond network access.",
+      "source": "https://github.com/seregonwar/zftpd/blob/b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c/README.md?plain=1#L455",
+      "date": "2026-12-25"
+    }
+  ],
+  "touches": {
+    "read": "b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c",
+    "listens": {
+      "how": "open",
+      "where": "src/ftp/commands/control.c#L53"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "shadowmountplus",
+  "name": "ShadowMountPlus",
+  "summary": "Finds the games and homebrew on the drives and puts them on the home screen",
+  "category": "system",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1156887604,
+    "name": "drakmor/ShadowMountPlus"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ShadowMountPlus_*.zip",
+      "kind": "elf"
+    }
+  ],
+  "needs": "kstuff-lite 1.07 or newer",
+  "features": [
+    "Reads folders and disk images, on internal and USB drives",
+    "Library and files managed from a web page",
+    "Settings for each game",
+    "Reads shared folders on the network"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-lite"
+      ],
+      "quote": "Jailbroken PlayStation 5 with **[kstuff-lite v1.07 or newer](https://github.com/EchoStretch/kstuff-lite)** (including supported firmware 2.00 configurations).",
+      "source": "https://github.com/drakmor/ShadowMountPlus/blob/34206a50bd8513c71a6a95fed8e721b6de957696/README.md?plain=1#L40"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Mounting disk images can damage data or keep the console from turning off properly, above all on older systems",
+      "protect": "Back up important files and saves first",
+      "quote": "Mounting disk images can cause shutdown issues or data corruption, particularly on older firmware.",
+      "source": "https://github.com/drakmor/ShadowMountPlus/blob/34206a50bd8513c71a6a95fed8e721b6de957696/README.md?plain=1#L8",
+      "date": "2026-12-25"
+    },
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "use a trusted LAN only, and never expose it directly to the internet",
+      "source": "https://github.com/drakmor/ShadowMountPlus/blob/34206a50bd8513c71a6a95fed8e721b6de957696/README.md?plain=1#L74",
+      "date": "2026-12-25"
+    }
+  ],
+  "touches": {
+    "read": "34206a50bd8513c71a6a95fed8e721b6de957696",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/sm_api_service.c#L5249"
+      },
+      {
+        "what": "system",
+        "where": "src/main.c#L645"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "include/sm_api_protocol.h#L4"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

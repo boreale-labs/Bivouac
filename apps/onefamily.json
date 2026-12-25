@@ -27,6 +27,16 @@
     "Up to four DualSense controllers over Bluetooth",
     "Can start with the console"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "companion homebrew application for jailbroken PlayStation 4 consoles running **GoldHEN**.",
+      "source": "https://github.com/ChiricoG/OneFamily/blob/a70823a13237b9056677ed13901a15c5a1009f6d/README.md?plain=1#L39"
+    }
+  ],
   "touches": {
     "read": "a70823a13237b9056677ed13901a15c5a1009f6d",
     "changes": [

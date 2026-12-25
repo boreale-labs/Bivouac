@@ -27,6 +27,33 @@
     "Up to 16 times the original resolution",
     "Save states, cheats and RetroAchievements"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "[etaHEN](https://github.com/etaHEN/etaHEN) and kstuff loaded.",
+      "source": "https://github.com/SynoPiia/PSXS5/blob/5c17ea31aec5791c12451e915386fa98d670adb4/README.md?plain=1#L112"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "[etaHEN](https://github.com/etaHEN/etaHEN) and kstuff loaded.",
+      "source": "https://github.com/SynoPiia/PSXS5/blob/5c17ea31aec5791c12451e915386fa98d670adb4/README.md?plain=1#L112"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "**[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**, loaded at every boot.",
+      "source": "https://github.com/SynoPiia/PSXS5/blob/5c17ea31aec5791c12451e915386fa98d670adb4/README.md?plain=1#L113"
+    }
+  ],
   "touches": {
     "read": "5c17ea31aec5791c12451e915386fa98d670adb4",
     "listens": {

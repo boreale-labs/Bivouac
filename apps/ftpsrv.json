@@ -29,6 +29,17 @@
     "Tested with FileZilla, gFTP, curl and Thunar",
     "Has its own commands for the PS4 and the PS5"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "Playstation 5 that has been jailbroken and is running an ELF loader.",
+      "source": "https://github.com/ps5-payload-dev/ftpsrv/blob/0bda5c683eb6f880a948ae3406f70db34cfee346/README.md?plain=1#L3"
+    }
+  ],
   "touches": {
     "read": "0bda5c683eb6f880a948ae3406f70db34cfee346",
     "changes": [

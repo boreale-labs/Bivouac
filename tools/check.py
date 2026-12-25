@@ -6,6 +6,7 @@
 import json
 import sys
 
+import discover
 import relations
 import sheets
 
@@ -37,6 +38,10 @@ def main() -> int:
     wrong += relations.between(linked)
     if aimless := [name for name, sheet in linked.items() if not sheet.get("purposes")]:
         print(f"::warning::no `purposes`, so nothing similar to show: {', '.join(aimless)}")
+    aside = json.loads((sheets.ROOT / "left-out.json").read_text(encoding="utf-8"))["left_out"]
+    wrong += [f"left-out.json: {entry} is not {{repository, why}}" for entry in aside
+              if set(entry) != {"repository", "why"} or not isinstance(entry["repository"], int) or entry["why"] not in discover.REASONS]
+    wrong += [f"left-out.json: {number} has a sheet, {repositories[number]}" for number in sorted({entry.get("repository") for entry in aside} & set(repositories))]
     print("\n".join(wrong) or f"{len(repositories)} sheets, nothing wrong")
     return 1 if wrong else 0
 

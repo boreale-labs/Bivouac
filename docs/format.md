@@ -2,6 +2,8 @@
 
 The sheets people write (`apps/`, on `main`), the list of those withdrawn, and the files the daily run writes (the `data` branch). Each carries an integer `schema`. A field can be added without changing it; a field that changes meaning raises it. A reader skips what it does not know, and treats a newer `schema` as absent.
 
+An app that shows or installs homebrew reads the same facts cut in small files, in a format others can publish too: [the open format](source.md).
+
 ## A sheet, `apps/<id>.json`
 
 ```json
@@ -25,11 +27,12 @@ The sheets people write (`apps/`, on `main`), the list of those withdrawn, and t
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
 | `files[].console` | `switch`, `switch2`, `ps4` or `ps5`, one entry each |
-| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
+| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
 | `ours` | optional, `true`: made by Boréale |
+| `closed` | optional, `true`: its source code is not public ([the rules](rules.md#unlocking-a-playstation)). The sheet then links to “GitHub”, not to “Source code” |
 | `reviewed` | the day a person last read it |
 
 These are optional too. A person writes them from the project's own repository, and leaves out what it does not say:
@@ -37,6 +40,7 @@ These are optional too. A person writes them from the project's own repository, 
 | Field | Content |
 |---|---|
 | `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”) |
+| `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles |
 | `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
@@ -55,7 +59,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `know`, `features`, `controls`, `docs`, `purposes`, `authors` and `reviewed`, and:
+`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `closed`, `know`, `features`, `controls`, `docs`, `purposes`, `authors` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
@@ -67,6 +71,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `.kind` | the sheet's, checked in the file; `null` for a Switch |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
 | `.firmware` | the sheet's, or `null` |
+| `.install` | the sheet's, or `null`; the open format works it out when it can |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
 | `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or blocks of code; `null` when there is nothing to show |
 | `.described` | the author wrote something of that release, even when `notes` has nothing to show |
@@ -106,3 +111,17 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 ## `withdrawn.json`, on `main`
 
 `{schema, withdrawn}`: the repositories whose author asked to be left out, each with its GitHub number (`repository`) and the `issue` that asked. `tools/withdraw.py` writes it.
+
+## `left-out.json`, on `main`
+
+`{schema, left_out}`: the repositories a person read and did not keep, so that [`tools/discover.py`](../tools/discover.py) does not name them again. Each has its GitHub number (`repository`) and `why`:
+
+| `why` | The project |
+|---|---|
+| `rules` | does something [the rules](rules.md) refuse |
+| `no-file` | publishes no file for a console |
+| `not-homebrew` | runs elsewhere, or is a library, a theme or a list |
+| `duplicate` | copies another one that has a sheet, without a change of its own |
+| `unfinished` | is a test or a sketch |
+
+`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.

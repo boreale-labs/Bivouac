@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "tide-clock",
+  "name": "Tide Clock",
+  "summary": "Shows the hour of the next tide over a game",
+  "category": "overlays",
+  "files": [
+    {
+      "console": "switch",
+      "version": "0.4",
+      "page": "https://homebrew.example.org/tide-clock/",
+      "name": "tide-clock.zip",
+      "url": "https://homebrew.example.org/files/tide-clock-0.4.zip",
+      "size": 98304,
+      "sha256": "e6d9ba65d6f2ae9a4cbfd8ea4ebdc9f4b1d9d2dcdbd1cbd8f5ca3ad5b3de1f07",
+      "firmware": {
+        "min": "18.0.0"
+      },
+      "install": {
+        "how": "archive",
+        "from": "",
+        "take": [
+          "config/",
+          "switch/"
+        ]
+      }
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "May freeze a game that is loading",
+      "protect": "Open it once the game has started"
+    }
+  ],
+  "links": {
+    "works_with": [
+      {
+        "id": "paper-lamp"
+      }
+    ]
+  }
+}

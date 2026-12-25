@@ -29,5 +29,15 @@
     "Uses the console's own Bluetooth",
     "The TV's sound can be muted or kept"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "You need a jailbroken PS4 on firmware 13.520.001 running GoldHEN, with its FTP server",
+      "source": "https://github.com/XB-01/ps4-bt-audio/blob/628163a24dc3bd77ef78eaa1c5c6e61f8c69140a/README.md?plain=1#L63"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

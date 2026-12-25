@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "nexhen",
+  "name": "nexHEN",
+  "summary": "Homebrew enabler for the PS4 and the PS5, with the same toolbox on both",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1404221918,
+    "name": "ItsJokerZz/nexHEN"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "nexHEN-PS4.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "4.74",
+        "max": "14.04",
+        "source": "4.74 to 14.04 (Usable 5.xx+)"
+      }
+    },
+    {
+      "console": "ps5",
+      "file": "nexHEN-PS5.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "Any with a kernel exploit"
+      }
+    }
+  ],
+  "needs": "An exploit that suits the console's firmware",
+  "features": [
+    "Plugins start before the game does",
+    "Cheats, patches and a package installer",
+    "Folders on the PS5's home screen",
+    "Restarts from its toolbox, without a reboot"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "**PS5**: send `nexHEN-PS5.elf` to an ELF loader on port 9021.",
+      "source": "https://github.com/ItsJokerZz/nexHEN/blob/c8c04e5f5341e568cd44eaf33918e67bade279f9/README.md?plain=1#L72"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "kstuff-ng"
+      ],
+      "quote": "Core HEN features such as fake PKG support rely on kstuff on both consoles.",
+      "source": "https://github.com/ItsJokerZz/nexHEN/blob/c8c04e5f5341e568cd44eaf33918e67bade279f9/README.md?plain=1#L67"
+    }
+  ],
+  "touches": {
+    "read": "c8c04e5f5341e568cd44eaf33918e67bade279f9",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/bootstrapper/source/main.cpp#L867"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,60 @@
+# Every day, the projects on GitHub that may deserve a sheet (tools/discover.py),
+# in one issue a person reads. It adds nothing to the index. At another hour
+# than `daily`: both spend the repository's hourly share of GitHub's API.
+name: discover
+
+on:
+  schedule:
+    - cron: "41 8 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Only the projects that moved in that many days (0: all)"
+        default: "8"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: discover
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Look for them
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DAYS: ${{ inputs.days || '8' }}
+        run: |
+          python3 tools/discover.py out --days "$DAYS"
+          cat out/found.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: found
+          path: out/
+          retention-days: 7
+
+  issue:
+    needs: search
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: found
+          path: out
+      - run: tools/found.sh out/found.md out/found.json
+        env:
+          GH_TOKEN: ${{ github.token }}

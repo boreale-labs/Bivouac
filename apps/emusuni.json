@@ -37,5 +37,15 @@
     "Online play and save states",
     "RetroAchievements"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "A PS4 with **[GoldHEN](https://github.com/GoldHEN/GoldHEN)** (any model).",
+      "source": "https://github.com/arturofuentes1988/EmuSuNi/blob/95b6f4b782a042563e5f8b7bcc8f4a3cf5e2ce94/README.md?plain=1#L371"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

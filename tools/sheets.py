@@ -7,6 +7,7 @@ from pathlib import Path
 
 import quality
 import relations
+import source
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -16,22 +17,24 @@ CONSOLES = ("switch", "switch2", "ps4", "ps5")
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
-PURPOSES = ("arcade-game", "bluetooth-audio", "bluetooth-controllers", "bootloader-settings", "cheats", "clocks", "cloud-gaming", "debugger", "dns-server", "dns-tester",
-            "docked-mode", "emulator-3ds", "emulator-arcade", "emulator-dreamcast", "emulator-ds", "emulator-game-boy", "emulator-gamecube",
-            "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pico-8", "emulator-playstation", "emulator-ps2", "emulator-ps3",
-            "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360",
-            "file-manager", "file-server", "frame-rate", "ftp-server", "game-mods", "game-plugins", "home-replacement", "home-themes",
-            "homebrew-menu", "homebrew-store", "language-model", "local-play", "media-server-client", "memory-editor", "module-manager",
-            "music-player", "overlay-loader", "overlay-menu", "package-installer", "payload-launcher", "payload-loader", "pc-streaming",
-            "platform-game", "remote-control", "remote-shell", "role-playing-game", "save-manager", "screen-capture", "screen-colours",
-            "screen-lights", "strategy-game", "system-log", "system-monitor", "title-manager", "usb-controllers", "usb-transfer", "video-player",
-            "video-sites", "web-browser", "windows-games", "youtube")
+PURPOSES = ("account-activation", "arcade-game", "bluetooth-audio", "bluetooth-controllers", "bootloader-settings", "cheats", "clocks",
+            "cloud-gaming", "debugger", "dns-server", "dns-tester", "docked-mode", "emulator-3ds", "emulator-arcade", "emulator-dreamcast",
+            "emulator-ds", "emulator-game-boy", "emulator-gamecube", "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pico-8",
+            "emulator-playstation", "emulator-ps2", "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-wii",
+            "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "file-manager", "file-server", "frame-rate", "ftp-server",
+            "game-dumper", "game-images", "game-mods", "game-mounter", "game-patches", "game-plugins", "game-updates", "home-replacement",
+            "home-themes", "homebrew-enabler", "homebrew-menu", "homebrew-store", "kernel-patches", "language-model", "linux", "live-tv",
+            "local-play", "media-server-client", "memory-editor", "module-manager", "music-player", "overlay-loader", "overlay-menu",
+            "package-installer", "payload-launcher", "payload-loader", "pc-streaming", "platform-game", "remote-control", "remote-shell",
+            "role-playing-game", "rom-library", "save-manager", "screen-capture", "screen-colours", "screen-lights", "strategy-game",
+            "system-libraries", "system-log", "system-monitor", "title-manager", "usb-controllers", "usb-transfer", "video-player", "video-sites",
+            "web-browser", "windows-games", "youtube")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors")
-FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", "touches", "risks", "relations", *MORE}
-SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
+FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "touches", "risks", "relations", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", "closed", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
@@ -149,6 +152,8 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append(f"`category` must be one of {', '.join(CATEGORIES)}")
     if sheet.get("ours", True) is not True:
         wrong.append("`ours` is true or absent")
+    if sheet.get("closed", True) is not True:
+        wrong.append("`closed` is true or absent")
     if not re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(sheet["reviewed"])):
         wrong.append("`reviewed` must be a day, YYYY-MM-DD")
     repository = sheet["repository"]
@@ -159,12 +164,14 @@ def problems(name: str, sheet: dict) -> list[str]:
     if not isinstance(files, list) or not files:
         return wrong + ["`files` must name at least one release file"]
     for entry in files:
-        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware"}:
-            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs` and `firmware`")
+        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware", "install"}:
+            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs`, `firmware` and `install`")
         elif entry["console"] not in CONSOLES or not isinstance(entry["file"], str) or not isinstance(entry.get("programs", ""), str):
             wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
             wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
+        elif "install" in entry and (entry["console"] not in source.CARDS or source.install(entry["install"], entry["console"]) or entry["install"]["how"] not in source.WAYS):
+            wrong.append("a file's `install` is {how, to} or {how, from, to, take} (docs/source.md), for a Switch only, and as its author's manual says")
         elif entry.get("kind") not in KINDS.get(entry["console"], (None,)):
             kinds = KINDS.get(entry["console"])
             wrong.append(f"a file for {entry['console']} has a `kind`: {', '.join(kinds)}" if kinds else "a Switch file has no `kind`")

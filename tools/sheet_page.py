@@ -36,6 +36,11 @@ OWN = {"ar": "العربية", "bg": "Български", "ca": "Català", "cs"
        "zh-Hans": "简体中文", "zh-Hant": "繁體中文"}
 
 
+def breakable(name: str) -> str:
+    """A name a narrow screen can cut between its words: ShadowMountPlus gives ShadowMount and Plus, not a lone "s"."""
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", "<wbr>", text(name))
+
+
 def section(name: str, title: str, body: str, lede: str = "", split: bool = True) -> str:
     return (f'<section class="section{" split" if split else ""}" id="{name}">\n    <div class="section-head"><h2>{title}</h2>{lede}</div>\n    '
             f'{body}\n  </section>')
@@ -116,11 +121,11 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     instead = relations_page.instead(app, index, language, catalog, home)
     return f'''<section class="hero hero-inner sheet">
     <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
-    <div class="who">{tile(app, root, "large")}<div><h1>{text(app["name"])}</h1>
+    <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, home)}{relations_page.co_authors(app, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
     {quality_page.risks(app, language, catalog, known)}
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{answer(app, index, language, catalog)}{own_level(app, catalog)}{instead}</div>
-    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>
+    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{"GitHub" if app.get("closed") else catalog["source"]}</a></div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
   </section>'''

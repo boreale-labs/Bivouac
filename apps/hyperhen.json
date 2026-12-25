@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "hyperhen",
+  "name": "HyperHEN",
+  "summary": "Toolbox and homebrew enabler for the PS5, with a voice assistant",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1417666767,
+    "name": "Michele-M-Media/HYPERHEN"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "HyperHEN-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An exploit that suits the console's firmware",
+  "know": "A beta. Turn the voice assistant off before a demanding game.",
+  "features": [
+    "Cheats, overlays and payloads from the settings",
+    "The voice assistant runs on the console",
+    "Mounts games by itself"
+  ],
+  "touches": {
+    "read": "a888a60143e87dd349632304facd1d9992bc5961",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/bootstrapper/source/bootstrap_assets.c#L101"
+      },
+      {
+        "what": "accounts",
+        "where": "source/canonical-components/hyperdeck/source/shellui/src/account_activator.cpp#L122"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/onion_elfldr_server/source/main.c#L61"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

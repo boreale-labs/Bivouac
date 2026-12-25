@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "ps4mount",
+  "name": "PS4Mount",
+  "summary": "Starts PS4 packages on the PS5 from a USB drive, without installing them",
+  "category": "system",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1413908028,
+    "name": "gasb07/ps4mount"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps4mount.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and kstuff",
+  "know": "Turn rest mode off before using it.",
+  "features": [
+    "Applies the updates found beside the game",
+    "Managed from a web page"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "An ELF loader listening on port **9021** to send the payload.",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L70"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Rest mode while it runs can corrupt the system software, and the console then has to erase everything",
+      "protect": "Turn rest mode off before you use it, and back up your saves to a USB drive",
+      "quote": "Entering rest mode with PS4Mount loaded can corrupt the PS5 system software.",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L14",
+      "date": "2026-12-25"
+    },
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "The panel has no password. Anyone on your local network can open it.",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L168",
+      "date": "2026-12-25"
+    }
+  ],
+  "touches": {
+    "read": "d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/main.c#L1901"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/web.c#L25"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

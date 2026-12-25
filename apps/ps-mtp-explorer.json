@@ -27,6 +27,16 @@
     "Moves files between a phone, a USB drive and the console",
     "Installs the user's own packages"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "A jailbroken **PS4 with GoldHEN active**.",
+      "source": "https://github.com/nueex/ps-mtp-explorer/blob/207c7055ae3aa06da27d5c1fc128bd93449e52a5/README.md?plain=1#L77"
+    }
+  ],
   "touches": {
     "read": "207c7055ae3aa06da27d5c1fc128bd93449e52a5",
     "changes": [
