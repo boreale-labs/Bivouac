@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "zidlas-iptv",
+  "name": "Zidlas IPTV",
+  "summary": "Plays your playlists and your IPTV subscription, with a two-week guide and several channels at once",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1475421432,
+    "name": "secretgol/ZidlasIPTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "ZidlasIPTV-LG-webOS-*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "ZidlasIPTV-Samsung-Tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

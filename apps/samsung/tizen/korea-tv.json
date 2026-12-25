@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "korea-tv",
+  "name": "Korea TV",
+  "summary": "Plays public Korean TV channels",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1335646971,
+    "name": "pryins-bit/tiz"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "KoreaTV.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "7.0",
+        "source": "Tizen 7 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

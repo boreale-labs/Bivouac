@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "plxnative-cable",
+  "name": "Cable TV for Plex",
+  "summary": "Watches your Plex library like cable TV, with channels and a guide",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1416108492,
+    "name": "jamesrhiggins/webos-plex-tv-apps"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.beb.plxnative.cable_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The same release has a second app, in the style of the Apple TV's.",
+  "reviewed": "2026-12-25"
+}

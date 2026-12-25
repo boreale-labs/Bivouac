@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "free-my-tv-plus",
+  "name": "Free My TV+",
+  "summary": "Home screen without ads, with satellite TV, public channels, news and weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1435677084,
+    "name": "SalamiausLeipzsch/free-my-tv-plus-Samsung-GQ55Q60RGTXZG"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "FreeMyTVPlus-tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its interface is in German.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "free-my-tv"
+      ],
+      "adds": "Satellite TV and public channels on the home screen",
+      "quote": "Satellite TV with a live picture and EPG right on the home screen",
+      "source": "https://github.com/SalamiausLeipzsch/free-my-tv-plus-Samsung-GQ55Q60RGTXZG/blob/b884c15e984fd6eb08436089b181c224368108b5/README.md?plain=1#L167"
+    }
+  ]
+}

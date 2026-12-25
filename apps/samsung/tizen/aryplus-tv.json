@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "aryplus-tv",
+  "name": "ARY Plus TV",
+  "summary": "Watches the dramas and live channels of ARY, from Pakistan",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1432927818,
+    "name": "punkidow/AryPlusTV-Tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "AryPlusTV.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It is not an official app of the channel.",
+  "reviewed": "2026-12-25"
+}
