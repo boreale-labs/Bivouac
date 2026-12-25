@@ -47,7 +47,7 @@ These words are for the Switch and the Switch 2. A PlayStation homebrew carries 
 
 ## Pictures
 
-A sheet shows the icon its program carries, and captures its author published in the repository. Only when that repository has a license. They are made smaller, credited with a link to the project, and served by Bivouac, so that opening a sheet calls no other site. A capture showing a commercial game is not taken. An author who asks has them removed, like the sheet, without giving a reason. Without a picture, the sheet has a tile drawn by Bivouac.
+A sheet shows the icon its program carries, and captures its author published in the repository. Only when that repository has a license. They are made smaller, credited with a link to the project, and served by Bivouac, so that opening a sheet calls no other site. A capture showing a commercial game is not taken. An icon that shows a console maker's logo is not either: the sheet has Bivouac's tile (`"logo": false`). An author who asks has them removed, like the sheet, without giving a reason. Without a picture, the sheet has a tile drawn by Bivouac.
 
 ## Links
 
