@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kaireader",
+  "name": "KaiReader",
+  "summary": "Reader for books and comics on the Switch 2",
+  "category": "media",
+  "repository": {
+    "id": 1469678001,
+    "name": "mizuiroame/kaireader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiReader.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/kaireader/KaiReader.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Reads EPUB, PDF, MOBI and comic files",
+    "Opens your book server, or a folder on the network",
+    "Offers free books, such as Project Gutenberg's"
+  ],
+  "reviewed": "2026-12-25"
+}

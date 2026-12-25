@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch2",
-      "file": "JKSV-NS2-*.nro"
+      "file": "JKSV-NS2-*.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/JKSV-NS2/JKSV-NS2.nro"
+      }
     }
   ],
   "features": [

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "iztwins2",
+  "name": "IZtwiNS2",
+  "summary": "Client for Twitch on the Switch 2",
+  "category": "media",
+  "repository": {
+    "id": 1470959480,
+    "name": "byizmysh/IZtwiNS2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "IZtwiNS2-*.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Live channels, videos and clips",
+    "Reads the chat, and writes in it"
+  ],
+  "reviewed": "2026-12-25"
+}

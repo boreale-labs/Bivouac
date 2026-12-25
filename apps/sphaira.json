@@ -12,12 +12,26 @@
     {
       "console": "switch",
       "file": "sphaira.zip",
-      "programs": "switch/*"
+      "programs": "switch/*",
+      "install": {
+        "how": "archive",
+        "take": [
+          "config/",
+          "switch/"
+        ]
+      }
     },
     {
       "console": "switch2",
       "file": "sphaira.zip",
-      "programs": "nx2/*"
+      "programs": "nx2/*",
+      "install": {
+        "how": "archive",
+        "from": "nx2/",
+        "take": [
+          "switch/"
+        ]
+      }
     }
   ],
   "features": [

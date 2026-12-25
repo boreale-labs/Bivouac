@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch2",
-      "file": "sw2transfer.nro"
+      "file": "sw2transfer.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/sw2transfer/sw2transfer.nro"
+      }
     }
   ],
   "features": [

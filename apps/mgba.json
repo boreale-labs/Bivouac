@@ -11,7 +11,15 @@
   "files": [
     {
       "console": "switch",
-      "file": "mGBA-*-switch.7z"
+      "file": "mGBA-*-switch.7z",
+      "install": {
+        "how": "archive",
+        "from": "mGBA-*-switch/",
+        "to": "switch/",
+        "take": [
+          "mgba.nro"
+        ]
+      }
     }
   ],
   "know": "The project provides no games.",

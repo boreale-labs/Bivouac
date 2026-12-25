@@ -11,7 +11,14 @@
   "files": [
     {
       "console": "switch",
-      "file": "Nintendo.Switch-*.zip"
+      "file": "Nintendo.Switch-*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "lovepotion.nro"
+        ]
+      }
     }
   ],
   "needs": "A game made with LÖVE",

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kairadio",
+  "name": "KaiRadio",
+  "summary": "Internet radio for the Switch 2",
+  "category": "media",
+  "repository": {
+    "id": 1460937379,
+    "name": "mizuiroame/kairadio"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiRadio.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/kairadio/KaiRadio.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Tens of thousands of public stations",
+    "Finds stations by country, on a globe",
+    "Podcasts too"
+  ],
+  "reviewed": "2026-12-25"
+}

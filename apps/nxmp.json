@@ -11,7 +11,14 @@
   "files": [
     {
       "console": "switch",
-      "file": "nxmp-*.zip"
+      "file": "nxmp-*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "nxmp/"
+        ]
+      }
     }
   ],
   "features": [

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "solarus-nx",
+  "name": "Solarus",
+  "summary": "Engine for the adventure games made with Solarus",
+  "category": "games",
+  "repository": {
+    "id": 308226070,
+    "name": "capsterx/solarus"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "solarus-v*.zip"
+    }
+  ],
+  "needs": "The files of a Solarus game",
+  "reviewed": "2026-12-25"
+}

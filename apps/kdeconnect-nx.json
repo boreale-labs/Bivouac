@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kdeconnect-nx",
+  "name": "KDE Connect NX",
+  "summary": "Connects the console to a phone or a computer with KDE Connect",
+  "category": "network",
+  "repository": {
+    "id": 1235510553,
+    "name": "timschneeb/kdeconnect-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kdeconnect-nx.zip"
+    }
+  ],
+  "needs": "An overlay menu, and KDE Connect on another device",
+  "features": [
+    "Shows the phone's notifications on the console",
+    "Types text from another device",
+    "Controls the music of the other device"
+  ],
+  "reviewed": "2026-12-25"
+}

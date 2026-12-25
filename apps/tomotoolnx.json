@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch",
-      "file": "TomoToolNX.nro"
+      "file": "TomoToolNX.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/TomoToolNX/TomoToolNX.nro"
+      }
     }
   ],
   "features": [

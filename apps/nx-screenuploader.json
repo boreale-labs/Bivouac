@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nx-screenuploader",
+  "name": "NX-ScreenUploader",
+  "summary": "Sends each new screenshot and video to your messaging app",
+  "category": "media",
+  "repository": {
+    "id": 1090203601,
+    "name": "sakarie9/NX-ScreenUploader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-ScreenUploader.zip"
+    }
+  ],
+  "needs": "An account with one of these services",
+  "features": [
+    "To Telegram, Discord or ntfy",
+    "Runs in the background"
+  ],
+  "reviewed": "2026-12-25"
+}

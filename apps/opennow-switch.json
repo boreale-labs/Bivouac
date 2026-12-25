@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "opennow-switch",
+  "name": "OpenNOW for Switch",
+  "summary": "Client for GeForce NOW cloud gaming",
+  "category": "streaming",
+  "repository": {
+    "id": 1309004188,
+    "name": "OpenCloudGaming/OpenNOW-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchNOW-*.nro"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "know": "At normal clocks it reaches 45 to 50 frames per second, says its author.",
+  "features": [
+    "Goes through your GeForce NOW catalogue on the console",
+    "Adds shortcuts to the home menu"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "onscripter-nx",
+  "name": "ONScripter NX",
+  "summary": "Engine for older visual novels made with NScripter",
+  "category": "games",
+  "repository": {
+    "id": 450654951,
+    "name": "clamintus/ONScripter-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "onscripter-nx.zip"
+    }
+  ],
+  "needs": "The files of your own games",
+  "features": [
+    "Works with buttons and touch",
+    "Keeps the picture in its first shape, 4:3"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -11,7 +11,15 @@
   "files": [
     {
       "console": "switch",
-      "file": "Taisei-*-switch-aarch64.zip"
+      "file": "Taisei-*-switch-aarch64.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/taisei/",
+        "take": [
+          "taisei.nro",
+          "data/"
+        ]
+      }
     }
   ],
   "know": "The Switch version is experimental, say its authors.",

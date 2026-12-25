@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nx-mcp",
+  "name": "NX-MCP",
+  "summary": "Lets an AI assistant control the console, for developers",
+  "category": "system",
+  "repository": {
+    "id": 1423618172,
+    "name": "CompSciOrBust/NX-MCP"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "launcher.nro"
+    }
+  ],
+  "needs": "A computer with an MCP client",
+  "features": [
+    "Sends programs, starts them and takes screenshots",
+    "Reads crash reports"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cloudtune-nx",
+  "name": "CloudTune NX",
+  "summary": "Client for NetEase Cloud Music, in Chinese",
+  "category": "media",
+  "repository": {
+    "id": 1426602107,
+    "name": "tiansongyu/cloudtune-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CloudTuneNX-*-sd.zip"
+    }
+  ],
+  "needs": "A NetEase Cloud Music account",
+  "features": [
+    "Goes on playing during a game",
+    "Receives music over AirPlay",
+    "Controlled in an overlay"
+  ],
+  "reviewed": "2026-12-25"
+}

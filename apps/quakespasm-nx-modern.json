@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "quakespasm-nx-modern",
+  "name": "QuakespasmNX (thorhax)",
+  "summary": "Quake on the Quakespasm engine",
+  "category": "games",
+  "repository": {
+    "id": 1353525696,
+    "name": "Thorhax/Quakespasm-NX-Modern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "quakespasmnx.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/quakespasm/quakespasmnx.nro"
+      }
+    }
+  ],
+  "needs": "The data files of Quake or of its shareware version",
+  "reviewed": "2026-12-25"
+}

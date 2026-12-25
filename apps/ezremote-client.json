@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ezremote-client",
+  "name": "ezRemote Client",
+  "summary": "File manager for the SD card and for servers, in two panes",
+  "category": "files",
+  "repository": {
+    "id": 701629810,
+    "name": "cy33hc/switch-ezremote-client"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ezremote-client.nro"
+    }
+  ],
+  "features": [
+    "Connects to FTP, SMB, WebDAV and web servers",
+    "Opens ZIP, 7z, RAR and TAR archives",
+    "Edits text files and shows pictures"
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "It can crash when it is opened from the album",
+      "protect": "Open it from a game or from its own shortcut",
+      "quote": "Occasional crash in applet mode. Avoid running in applet mode and install the NSP forwarder.",
+      "source": "https://github.com/cy33hc/switch-ezremote-client/blob/49455fdb51910b9ec99963d5e27dfba774695667/README.md?plain=1#L20",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

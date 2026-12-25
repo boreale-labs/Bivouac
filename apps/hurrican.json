@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "hurrican",
+  "name": "Hurrican",
+  "summary": "Side-scrolling shooter in the spirit of Turrican",
+  "category": "games",
+  "repository": {
+    "id": 175542867,
+    "name": "rsn8887/Hurrican"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Hurrican_*_switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "Hurrican/"
+        ]
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

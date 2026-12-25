@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nso-icon-tool",
+  "name": "nso-icon-tool",
+  "summary": "Makes a picture for your user profile",
+  "category": "system",
+  "repository": {
+    "id": 814823138,
+    "name": "dslatt/nso-icon-tool"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nso-icon-tool.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

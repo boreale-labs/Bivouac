@@ -11,7 +11,15 @@
   "files": [
     {
       "console": "switch",
-      "file": "Turnips-*.zip"
+      "file": "Turnips-*.zip",
+      "install": {
+        "how": "archive",
+        "from": "out/",
+        "to": "switch/",
+        "take": [
+          "Turnips.nro"
+        ]
+      }
     }
   ],
   "know": "It reads the game's save: its author advises a backup first.",

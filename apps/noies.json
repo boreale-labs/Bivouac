@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "noies",
+  "name": "NoiES",
+  "summary": "A small NES emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 171110387,
+    "name": "Hydr8gon/NoiES"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "noies-v*-switch.zip"
+    }
+  ],
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25"
+}

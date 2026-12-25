@@ -11,7 +11,14 @@
   "files": [
     {
       "console": "switch",
-      "file": "noods-switch.zip"
+      "file": "noods-switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "noods.nro"
+        ]
+      }
     }
   ],
   "know": "The project provides no games.",

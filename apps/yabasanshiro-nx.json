@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "yabasanshiro-nx",
+  "name": "YabaSanshiro NX",
+  "summary": "Saturn emulator, with its own library",
+  "category": "emulators",
+  "repository": {
+    "id": 1396856401,
+    "name": "Thorhax/yabasanshiro-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "yabasanshiro-nx-*.zip"
+    }
+  ],
+  "know": "A Saturn BIOS is recommended: a few games do not work well without one.",
+  "features": [
+    "Ten saved states for each game",
+    "Reads games from the SD card, USB drives and the network",
+    "Adds shortcuts to the home menu"
+  ],
+  "reviewed": "2026-12-25"
+}

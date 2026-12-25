@@ -110,6 +110,11 @@ def path(value) -> bool:
     return isinstance(value, str) and bool(re.fullmatch(r"[\w. /()-]+\.(png|jpe?g|webp|gif)", value, re.IGNORECASE)) and ".." not in value and value[0] != "/"
 
 
+def plain(install):
+    """An `install` whose `from` may have a `*`, for a folder named after the version."""
+    return {**install, "from": str(install["from"]).replace("*", "x")} if isinstance(install, dict) and "from" in install else install
+
+
 def problems(name: str, sheet: dict) -> list[str]:
     """What is wrong with one sheet, in words; `name` is its file's, without .json."""
     if not isinstance(sheet, dict):
@@ -155,7 +160,7 @@ def problems(name: str, sheet: dict) -> list[str]:
             wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
             wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
-        elif "install" in entry and (entry["console"] not in source.CARDS or source.install(entry["install"], entry["console"]) or entry["install"]["how"] not in source.WAYS):
+        elif "install" in entry and (entry["console"] not in source.CARDS or source.install(plain(entry["install"]), entry["console"]) or entry["install"]["how"] not in source.WAYS):
             wrong.append("a file's `install` is {how, to} or {how, from, to, take} (docs/source.md), for a Switch only, and as its author's manual says")
         elif entry.get("kind") not in KINDS.get(entry["console"], (None,)):
             kinds = KINDS.get(entry["console"])

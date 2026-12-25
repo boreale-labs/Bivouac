@@ -11,7 +11,17 @@
   "files": [
     {
       "console": "switch",
-      "file": "slaunch-*-sd.zip"
+      "file": "slaunch-*-sd.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "atmosphere/",
+          "lib/",
+          "qlaunch-ext/",
+          "slaunch/",
+          "switch/"
+        ]
+      }
     }
   ],
   "features": [

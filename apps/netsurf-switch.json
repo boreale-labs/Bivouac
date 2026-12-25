@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "netsurf-switch",
+  "name": "NetSurf for Nintendo Switch",
+  "summary": "A small web browser",
+  "category": "network",
+  "repository": {
+    "id": 1305797813,
+    "name": "etonedemid/netsurf-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "netsurf.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch",
-      "file": "NX-Activity-Log.nro"
+      "file": "NX-Activity-Log.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/NX-Activity-Log/NX-Activity-Log.nro"
+      }
     }
   ],
   "know": "With many games, it can run out of memory when opened from the album or the user page.",

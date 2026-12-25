@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch",
-      "file": "Moonlight-Switch.nro"
+      "file": "Moonlight-Switch.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/Moonlight-Switch/Moonlight-Switch.nro"
+      }
     }
   ],
   "know": "To be opened from a game, not from the album, to have all the memory.",

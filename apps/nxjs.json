@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nxjs",
+  "name": "nx.js",
+  "summary": "Runs homebrew written in JavaScript",
+  "category": "system",
+  "repository": {
+    "id": 637703073,
+    "name": "TooTallNate/nx.js"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxjs.nro"
+    }
+  ],
+  "know": "Made for developers.",
+  "reviewed": "2026-12-25"
+}

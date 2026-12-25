@@ -11,11 +11,19 @@
   "files": [
     {
       "console": "switch",
-      "file": "LunaNX.nro"
+      "file": "LunaNX.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/LunaNX/LunaNX.nro"
+      }
     },
     {
       "console": "switch2",
-      "file": "LunaNX-Switch2.nro"
+      "file": "LunaNX-Switch2.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/LunaNX/LunaNX.nro"
+      }
     }
   ],
   "know": "An independent project. The games available depend on the country and the subscription.",

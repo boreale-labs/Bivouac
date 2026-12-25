@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch2",
-      "file": "KaiPlayer.nro"
+      "file": "KaiPlayer.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/kaiplayer/KaiPlayer.nro"
+      }
     }
   ],
   "features": [

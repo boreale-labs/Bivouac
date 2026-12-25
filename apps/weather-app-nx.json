@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "weather-app-nx",
+  "name": "Weather app for Nintendo Switch",
+  "summary": "Shows the weather where you are",
+  "category": "network",
+  "repository": {
+    "id": 179888475,
+    "name": "ELY3M/Weather-app-for-Nintendo-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Weather-app-for-Nintendo-Switch.nro"
+    }
+  ],
+  "know": "You type your position in its settings.",
+  "reviewed": "2026-12-25"
+}

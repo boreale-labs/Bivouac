@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bitmap-printer",
+  "name": "bitmap-printer",
+  "summary": "Saves screenshots without compression",
+  "category": "system",
+  "repository": {
+    "id": 258509817,
+    "name": "HookedBehemoth/bitmap-printer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bitmap-printer.zip"
+    }
+  ],
+  "know": "Its author gives system versions 3.0.0 to 18.0.0.",
+  "reviewed": "2026-12-25"
+}

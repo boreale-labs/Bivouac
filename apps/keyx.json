@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "keyx",
+  "name": "KeyX",
+  "summary": "Turbo, button changes and macros for the controllers",
+  "category": "controllers",
+  "repository": {
+    "id": 1074332990,
+    "name": "TOM-BadEN/KeyX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "KeyX-EN.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "know": "Some functions depend on the controller: its author lists which.",
+  "features": [
+    "Repeats a button as long as you hold it",
+    "Gives a button the role of another",
+    "Plays a series of buttons again"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -11,7 +11,11 @@
   "files": [
     {
       "console": "switch2",
-      "file": "ounce-mtp.nro"
+      "file": "ounce-mtp.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/ounce-mtp/ounce-mtp.nro"
+      }
     }
   ],
   "know": "About four times faster with a USB 3 cable, says its author.",

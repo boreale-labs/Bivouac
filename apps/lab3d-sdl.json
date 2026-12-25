@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lab3d-sdl",
+  "name": "LAB3D/SDL",
+  "summary": "Ken's Labyrinth, a 3D maze shooter from 1993",
+  "category": "games",
+  "repository": {
+    "id": 134983383,
+    "name": "sacredbanana/lab3d-sdl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Kens-Labyrinth-Nintendo-Switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/Kens-Labyrinth/",
+        "take": [
+          "Kens-Labyrinth.nro",
+          "gamedata/"
+        ]
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
