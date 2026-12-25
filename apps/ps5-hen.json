@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-hen",
+  "name": "ps5-hen",
+  "summary": "Lets the PS5 run homebrew, on old firmware",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1185205780,
+    "name": "cragson/ps5-hen"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-hen.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Firmware from 1.00 to 4.51",
+  "reviewed": "2026-12-25"
+}

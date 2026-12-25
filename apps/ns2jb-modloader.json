@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ns2jb-modloader",
+  "name": "ns2jb-modloader",
+  "summary": "Loads mods in the games of a Switch 2",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1443737401,
+    "name": "SebaaMG/ns2jb-modloader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ns2jb-modloader.zip"
+    }
+  ],
+  "needs": "ns2jb and a computer",
+  "know": "Cheats and overlays do not work yet.",
+  "features": [
+    "For Switch and Switch 2 games",
+    "Same folders as Atmosphère"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ppsspp-nx2",
+  "name": "PPSSPP-nx2",
+  "summary": "PSP emulator for the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1464494927,
+    "name": "davidkalil10/ppsspp-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "PPSSPP-switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25"
+}

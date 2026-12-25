@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-memcard",
+  "name": "ps5-memcard",
+  "summary": "Copies every save to a USB drive as you play",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1452084939,
+    "name": "heydemoura/ps5-memcard"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-memcard.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A USB drive",
+  "know": "Its page has no password: use it on your own network only.",
+  "features": [
+    "PS5 and PS4 games, for every profile",
+    "Puts a save back in any profile"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "betterbedrock-nx",
+  "name": "BetterBedrock NX",
+  "summary": "Adds servers and better graphics to Minecraft",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1403559615,
+    "name": "TomasUribe/betterbedrock-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BetterBedrockNX-*.zip"
+    }
+  ],
+  "needs": "Atmosphère and Minecraft",
+  "know": "It is not made by Mojang or Microsoft.",
+  "features": [
+    "Joins the server of your choice",
+    "Turns on the Vibrant Visuals graphics",
+    "Repairs the Microsoft sign-in on some set-ups"
+  ],
+  "reviewed": "2026-12-25"
+}

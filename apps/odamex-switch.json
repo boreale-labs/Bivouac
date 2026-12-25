@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "odamex-switch",
+  "name": "Odamex",
+  "summary": "Doom for several players, over the network",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 74057792,
+    "name": "Ch0wW/odamex"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "odamex_*_switch.zip"
+    }
+  ],
+  "needs": "The data files of Doom, or of Freedoom",
+  "know": "A test version from 2019. Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

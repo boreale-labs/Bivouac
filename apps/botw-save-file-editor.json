@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "botw-save-file-editor",
+  "name": "BOTW Save File Editor",
+  "summary": "Changes the rupees and the weapons of a Breath of the Wild save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 136215801,
+    "name": "Jpe230/BOTW-Save-File-Editor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BOTW-Save-File-Editor.nro"
+    }
+  ],
+  "know": "It dates from 2018 and was never finished. Back up your saves first.",
+  "reviewed": "2026-12-25"
+}

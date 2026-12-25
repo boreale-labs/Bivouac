@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mandrake",
+  "name": "Mandrake",
+  "summary": "PlayStation emulator with a shelf of covers",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1437186504,
+    "name": "Oliv3rmoon/Mandrake"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98510.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "The project provides no games.",
+  "features": [
+    "Save states, rewind and fast forward",
+    "Covers and RetroAchievements"
+  ],
+  "reviewed": "2026-12-25"
+}

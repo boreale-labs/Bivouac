@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ghostcontrol-8bitdo",
+  "name": "ghostcontrol-8bitdo",
+  "summary": "Plays on the PS5 with Xbox, Switch and 8BitDo controllers",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1456550089,
+    "name": "kh-mitya/ghostcontrol-8bitdo"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "GC_v*_8bitdo.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Up to four controllers, on a cable or an 8BitDo adapter",
+    "Button profiles, switched from the controller"
+  ],
+  "reviewed": "2026-12-25"
+}

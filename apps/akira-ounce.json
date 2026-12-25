@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "akira-ounce",
+  "name": "Akira for Switch 2",
+  "summary": "Plays a PS4 or a PS5 from the Switch 2",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1457151160,
+    "name": "chiaki-ng/akira-ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "akira.nro"
+    }
+  ],
+  "needs": "A PS4 or a PS5",
+  "know": "The Switch version is another file: it makes a Switch 2 crash, and this one a Switch.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "same_project",
+      "to": [
+        "akira"
+      ],
+      "quote": "Akira is a homebrew PlayStation Remote Play client for the Nintendo Switch and Switch 2, built on chiaki-ng's core.",
+      "source": "https://github.com/chiaki-ng/akira-ounce/blob/4f8dcf7891db2186f913b17d1d24b552b3076cc9/README.md?plain=1#L8"
+    }
+  ]
+}

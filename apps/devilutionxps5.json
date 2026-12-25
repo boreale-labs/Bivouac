@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "devilutionxps5",
+  "name": "DevilutionXPS5",
+  "summary": "Diablo and Hellfire on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1431418198,
+    "name": "darkxex/DevilutionXPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "DevilutionX-PS5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The data files of Diablo or of its shareware version",
+  "reviewed": "2026-12-25"
+}

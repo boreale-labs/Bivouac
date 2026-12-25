@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "love-ps4",
+  "name": "LÖVE for PS4",
+  "summary": "Runs games made with LÖVE",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1389439285,
+    "name": "tomasmorello/love-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "love-ps4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Its author has tried it with one game only.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "LÖVE",
+        "url": "https://github.com/love2d/love"
+      },
+      "quote": "[LÖVE](https://love2d.org) 11.5 for PlayStation 4 homebrew (GoldHEN).",
+      "source": "https://github.com/tomasmorello/love-ps4/blob/49a36cc40e4cf9c3bdcd6b78f9b6535fab98a5f0/README.md?plain=1#L3"
+    }
+  ]
+}

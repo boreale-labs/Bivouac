@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-web-browser-fullscreen",
+  "name": "PS5 Web Browser Fullscreen",
+  "summary": "Opens the PS5's web browser in full screen",
+  "category": "system",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1434381658,
+    "name": "owendswang/ps5-web-browser-fullscreen"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "web-browser-fullscreen-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "To be started again after each restart. A second file puts the browser back as it was.",
+  "reviewed": "2026-12-25"
+}

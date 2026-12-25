@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "supermodel-nx",
+  "name": "SuperModel NX",
+  "summary": "Emulator of the Sega Model 3 arcade board",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1402968382,
+    "name": "toniisound/supermodel-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "supermodel.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/supermodel/supermodel.nro"
+      }
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Supermodel",
+        "url": "https://github.com/trzy/Supermodel"
+      },
+      "quote": "A standalone `.nro` port of Supermodel, built on",
+      "source": "https://github.com/toniisound/supermodel-nx/blob/546e622476529076490a94f2d2a8716f3875e4ec/README.md?plain=1#L44"
+    }
+  ]
+}

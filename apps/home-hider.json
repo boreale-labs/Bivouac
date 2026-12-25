@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "home-hider",
+  "name": "Home Hider",
+  "summary": "Hides, renames and sorts the tiles of the home screen",
+  "category": "launchers",
+  "purposes": [
+    "game-hiding",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1431667209,
+    "name": "Euphoric-Dev/HomeHider"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "HomeHider.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "The changes stay when the console restarts, even without the jailbreak. They can be undone.",
+  "features": [
+    "Groups games in folders",
+    "Changes the picture, the name or the background of a tile",
+    "Plays a video as wallpaper"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "radiops5",
+  "name": "RadioPS5",
+  "summary": "Internet radio that looks like a 2009 computer",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1483168860,
+    "name": "Richie133/RadioPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99480.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "A beta: its author has mostly tested it on a computer.",
+  "reviewed": "2026-12-25"
+}

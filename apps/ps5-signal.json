@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-signal",
+  "name": "ps5-signal",
+  "summary": "Lets homebrew make the console beep and change its light",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 1422501872,
+    "name": "Marice/ps5-signal"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-signal.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Meant for people who write homebrew: it does nothing on its own.",
+  "reviewed": "2026-12-25"
+}

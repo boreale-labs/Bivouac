@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kicknx",
+  "name": "kickNX",
+  "summary": "Client for Kick, with its chat",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1437972053,
+    "name": "j2k-lab/kickNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kickNX.nro"
+    }
+  ],
+  "know": "It is not made by Kick.",
+  "features": [
+    "Goes back to the start of a live stream",
+    "Joy-Con, Pro Controller and touch screen"
+  ],
+  "reviewed": "2026-12-25"
+}

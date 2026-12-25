@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "yace",
+  "name": "YetAnotherControllerEnabler",
+  "summary": "Plays on the PS5 with the controller of another console",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1403405861,
+    "name": "MegaCadeDev/YetAnotherControllerEnabler"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "YetAnotherControllerEnabler.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Switch Pro controllers and DualShock 3, on a cable",
+    "Two 8BitDo wireless adapters"
+  ],
+  "reviewed": "2026-12-25"
+}

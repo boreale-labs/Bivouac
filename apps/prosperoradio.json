@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prosperoradio",
+  "name": "ProsperoRadio",
+  "summary": "Internet radio, with more than 50,000 stations",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1489398467,
+    "name": "BlackBearRevived/ProsperoRadio"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99001.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Search by country, genre and language",
+    "Keeps your favourites"
+  ],
+  "reviewed": "2026-12-25"
+}

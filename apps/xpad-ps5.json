@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xpad-ps5",
+  "name": "xpad-ps5",
+  "summary": "Plays on the PS5 with an Xbox controller on a cable",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1426433441,
+    "name": "Alexandre78500/xpad-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "xpad-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "The Xbox button works as the PS button",
+    "The controller can be unplugged and plugged back in a game"
+  ],
+  "reviewed": "2026-12-25"
+}

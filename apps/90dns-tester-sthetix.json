@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "90dns-tester-sthetix",
+  "name": "90DNS Tester (sthetix)",
+  "summary": "Tests whether the console's DNS blocks Nintendo's servers",
+  "category": "network",
+  "purposes": [
+    "dns-tester"
+  ],
+  "repository": {
+    "id": 1129311581,
+    "name": "sthetix/90DNS-Tester"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Switch_90DNS_tester-*.zip"
+    }
+  ],
+  "know": "A good result does not protect from a ban, says its author.",
+  "features": [
+    "Results on one screen",
+    "Tests the newer method of firmware 23 too"
+  ],
+  "reviewed": "2026-12-25"
+}

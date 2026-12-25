@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "dolphin-nx2",
+  "name": "Dolphin for Switch 2",
+  "summary": "GameCube and Wii emulator for the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
+  "repository": {
+    "id": 1458269164,
+    "name": "MegaCadeDev/dolphin-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "dolphin.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/dolphin.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "features": [
+    "Save states and cheats",
+    "Games on the microSD card or a shared folder"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Dolphin",
+        "url": "https://github.com/dolphin-emu/dolphin"
+      },
+      "quote": "An unofficial port of [Dolphin](https://dolphin-emu.org/), the GameCube and Wii emulator, to",
+      "source": "https://github.com/MegaCadeDev/dolphin-nx2/blob/dbc233de18f02d34225d0f0ec08474c6b81bb236/README.md?plain=1#L3"
+    }
+  ]
+}

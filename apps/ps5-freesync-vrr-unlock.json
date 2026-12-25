@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-freesync-vrr-unlock",
+  "name": "ps5-freesync-vrr-unlock",
+  "summary": "Turns on the variable refresh rate for FreeSync monitors",
+  "category": "system",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1484424673,
+    "name": "hadobedo/ps5-freesync-vrr-unlock"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "vrr-on.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A FreeSync monitor",
+  "know": "It changes the memory only: a restart undoes it.",
+  "reviewed": "2026-12-25"
+}

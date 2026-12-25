@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-wallpaper-modder",
+  "name": "PS5 Wallpaper Modder",
+  "summary": "Changes the wallpapers of the PS5's menus",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1259877244,
+    "name": "hgr9519/ps5-wallpaper-modd"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-wallpaper-modd.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A USB drive",
+  "know": "Each picture must weigh less than 8 MB.",
+  "features": [
+    "Takes pictures from a USB drive",
+    "Backs up the original wallpapers and puts them back"
+  ],
+  "reviewed": "2026-12-25"
+}

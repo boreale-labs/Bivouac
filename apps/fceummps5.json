@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fceummps5",
+  "name": "FCEUmm for PS5",
+  "summary": "NES emulator, built on FCEUmm",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1412614226,
+    "name": "MisterTemaki/fceummPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "NESFCEUmmPS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25"
+}

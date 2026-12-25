@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "shattered-pixel-dungeon-ps4",
+  "name": "Shattered Pixel Dungeon for PS4",
+  "summary": "A dungeon that changes with each game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1406198525,
+    "name": "iHaiDeeZ/shattered-pixel-dungeon-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ShatteredPixelDungeon-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Two of the PS4's own system files, to be copied by hand",
+  "features": [
+    "Six heroes, five regions and their bosses",
+    "Saves as you play"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ytps5-sponsorblock",
+  "name": "ytps5 SponsorBlock",
+  "summary": "Blocks ads in the YouTube app and skips sponsored parts",
+  "category": "mods",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1444012311,
+    "name": "MasterShivnath007/ytps5-sponsorblock"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ytps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "The YouTube app, on firmware 8.20 or 11.40",
+  "know": "It changes the app in memory only. It is not made by YouTube.",
+  "reviewed": "2026-12-25"
+}

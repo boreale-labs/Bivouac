@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psstats",
+  "name": "PSStats",
+  "summary": "Follows your trophies and play times on a phone",
+  "category": "system",
+  "purposes": [
+    "play-times",
+    "achievements"
+  ],
+  "repository": {
+    "id": 1480269500,
+    "name": "chongchonghaoman/psstats"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "psstats-connect.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "It sends your play times and trophies to the project's website.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ghost-stream",
+  "name": "Ghost Stream",
+  "summary": "Shows the PS5's screen on a computer or in OBS",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1493420361,
+    "name": "theghostonline1/Ghost-Stream"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Ghost-Stream-PPSA*.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "Tested by its author on firmware 13.60.",
+  "features": [
+    "Up to 4K at 60 frames per second, with sound",
+    "Viewers for Windows, macOS and Linux"
+  ],
+  "reviewed": "2026-12-25"
+}

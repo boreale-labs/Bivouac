@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "savetinker",
+  "name": "SaveTinker",
+  "summary": "Save editor for many games",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1458065927,
+    "name": "mrissaoussama/SaveTinker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SaveTinker.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "SaveTinker-switch2.nro"
+    }
+  ],
+  "know": "Keep a copy of your saves.",
+  "features": [
+    "One editor for each game, installed from the app",
+    "Backs up and restores saves",
+    "Shows every change before writing it"
+  ],
+  "reviewed": "2026-12-25"
+}

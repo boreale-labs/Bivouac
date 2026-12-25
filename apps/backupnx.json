@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "backupnx",
+  "name": "BackupNX",
+  "summary": "Copies files to Dropbox",
+  "category": "saves",
+  "purposes": [
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 182931630,
+    "name": "SegFault42/BackupNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BackupNX-*.nro"
+    }
+  ],
+  "needs": "A Dropbox account and a key made on its website",
+  "know": "It dates from 2019.",
+  "reviewed": "2026-12-25"
+}

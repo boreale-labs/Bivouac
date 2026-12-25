@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5-dualsense-deadzone",
+  "name": "ps5-dualsense-deadzone",
+  "summary": "Corrects a DualSense whose sticks drift",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1417120209,
+    "name": "Iziman127/ps5-dualsense-deadzone"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-dualsense-deadzone.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Its page has no password: use it on your own network only.",
+  "features": [
+    "Ignores small moves in the direction of the drift only",
+    "Set from a phone, with a live view of the stick"
+  ],
+  "reviewed": "2026-12-25"
+}

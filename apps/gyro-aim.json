@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "gyro-aim",
+  "name": "gyro-aim",
+  "summary": "Aims by moving the controller, in games that do not offer it",
+  "category": "controllers",
+  "purposes": [
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 1306554177,
+    "name": "pushkar97/gyro-aim-plugin"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "gyro_aim.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Experimental. Take care with online games.",
+  "features": [
+    "Works while L2 is held",
+    "Settings for each game"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- A jailbroken PS4 running GoldHEN",
+      "source": "https://github.com/pushkar97/gyro-aim-plugin/blob/3e38d7d8313fc20bca543f9aa1b3bd90d62f0e18/README.md?plain=1#L16"
+    }
+  ]
+}

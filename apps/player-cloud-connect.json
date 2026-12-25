@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "player-cloud-connect",
+  "name": "PCC",
+  "summary": "Plays games from another PlayStation, a computer or Xbox Cloud Gaming",
+  "category": "streaming",
+  "purposes": [
+    "remote-play",
+    "pc-streaming",
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1496986594,
+    "name": "PlayerCloudConnect/PCC"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99777.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Another PS5, a computer with Steam or an Xbox subscription",
+  "know": "It is not made by Sony, Valve or Microsoft.",
+  "reviewed": "2026-12-25"
+}

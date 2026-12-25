@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "physalis",
+  "name": "Physalis",
+  "summary": "Live TV from your own lists, and your Plex library",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1437123580,
+    "name": "Oliv3rmoon/Physalis"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99003.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Your own TV list, or a Plex server",
+  "know": "It provides no channels.",
+  "features": [
+    "Programme guide, recording and several channels at once",
+    "Films and series from Plex"
+  ],
+  "reviewed": "2026-12-25"
+}

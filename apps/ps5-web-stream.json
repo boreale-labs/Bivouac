@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5-web-stream",
+  "name": "PS5 Web Stream",
+  "summary": "Shows the PS5's screen in a browser, without a capture card",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1437470276,
+    "name": "heydemoura/ps5-web-stream"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-web-stream.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Its page has no password: use it on your own network only.",
+  "features": [
+    "Up to 4K, with sound",
+    "Several people can watch at once"
+  ],
+  "reviewed": "2026-12-25"
+}

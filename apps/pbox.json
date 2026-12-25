@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pbox",
+  "name": "PBOX",
+  "summary": "Client for Xbox Cloud Gaming",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1466448027,
+    "name": "noan511ee-dot/PBOX-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PBOX-PS4-v*.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "ps5",
+      "file": "PBOX-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "An Xbox subscription with cloud gaming",
+  "know": "It is not made by Microsoft.",
+  "reviewed": "2026-12-25"
+}

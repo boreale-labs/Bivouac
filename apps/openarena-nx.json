@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openarena-nx",
+  "name": "OpenArenaNX",
+  "summary": "OpenArena, a free arena shooter",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 415309935,
+    "name": "cyberiainteraktiv/OpenArenaNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenArenaNX-*.zip"
+    }
+  ],
+  "needs": "The data files of OpenArena, which are free",
+  "know": "Putting the console to sleep makes the game crash.",
+  "features": [
+    "Aiming by moving the console",
+    "Keyboard and mouse"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "homebrew-mania",
+  "name": "Homebrew Mania",
+  "summary": "Rhythm game with four arrows, inspired by StepMania",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1492628634,
+    "name": "ryonsagain/Homebrew-Mania-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Homebrew-Mania-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "For one or two players",
+    "Accepts some USB dance pads"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "nx-remote-play",
+  "name": "NX Remote Play",
+  "summary": "Plays your Switch from a computer, a phone or another Switch",
+  "category": "streaming",
+  "purposes": [
+    "remote-play",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1450045007,
+    "name": "electrotamp/NX-Remote-Play"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Remote-Play-*-Switch.zip"
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "A beta. Back up the microSD card first, as its author asks.",
+  "features": [
+    "With sound and controllers, HOME menu included",
+    "From Windows, Android, Android TV or a browser"
+  ],
+  "reviewed": "2026-12-25"
+}

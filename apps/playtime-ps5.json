@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "playtime-ps5",
+  "name": "PlayTime",
+  "summary": "Shows how long you have played each game",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1431019902,
+    "name": "ghost1372/PlayTime"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PlayTime-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Its page has no password: use it on your own network only.",
+  "features": [
+    "For each user of the console",
+    "Play times can be corrected"
+  ],
+  "reviewed": "2026-12-25"
+}

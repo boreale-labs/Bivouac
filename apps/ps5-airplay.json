@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-airplay",
+  "name": "PS5 AirPlay",
+  "summary": "Shows the screen of an iPhone, an iPad or a Mac on the TV",
+  "category": "media",
+  "repository": {
+    "id": 1415318763,
+    "name": "rodri0x/ps5-airplay"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "airplay-installer.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "With sound, up to 1080p at 60 frames per second",
+    "From the home screen or over a game",
+    "Can ask for a passcode"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-nethack",
+  "name": "NetHack for PS5",
+  "summary": "NetHack, the classic dungeon game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1450597487,
+    "name": "plutobox/ps5-NetHack"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA92042.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

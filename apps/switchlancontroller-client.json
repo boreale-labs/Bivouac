@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchlancontroller-client",
+  "name": "SwitchLanController-Client",
+  "summary": "Sends the Switch's buttons to a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 976030941,
+    "name": "devnull-tech/SwitchLanController-Client"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchLanController-Client.nro"
+    }
+  ],
+  "needs": "SwitchLanController-Server on the computer",
+  "reviewed": "2026-12-25"
+}

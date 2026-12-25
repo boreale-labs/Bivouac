@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchstrobe",
+  "name": "SwitchStrobe",
+  "summary": "Makes the screen flash",
+  "category": "system",
+  "purposes": [
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 182457719,
+    "name": "WompaStompa/SwitchStrobe"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchStrobe.zip"
+    }
+  ],
+  "know": "Flashing lights can cause seizures in people with epilepsy.",
+  "reviewed": "2026-12-25"
+}
