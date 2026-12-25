@@ -11,6 +11,7 @@ English, and its page says so to the browser (lang="en").
 import json
 import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
@@ -95,9 +96,13 @@ def main() -> None:
     out = Path(sys.argv[1])
     site = build_site.site_of()
     errors = boreale.check_catalogs(build_site.SITE / "i18n")
-    found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
+    # The two long ones side by side: together they read every page twice.
+    with ProcessPoolExecutor(2) as side:
+        whole_ones = side.submit(together, out, site)
+        found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
+        found += whole_ones.result()
     heavy, warnings, line = weight(out)
-    errors += found + together(out, site) + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
+    errors += found + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))
         errors += [f"summaries/{path.name}: “{english}” is empty" for english, own in words.items() if not str(own).strip()]
