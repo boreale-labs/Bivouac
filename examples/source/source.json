@@ -1,0 +1,22 @@
+{
+ "id": "org.example.homebrew",
+ "name": "Example source",
+ "about": "Two made-up homebrew, to copy from",
+ "home": "https://homebrew.example.org/",
+ "schema": 1,
+ "updated": "2026-12-25",
+ "lists": [
+  {
+   "console": "switch",
+   "file": "apps-switch.json",
+   "count": 2,
+   "size": 627,
+   "sha256": "fd088f9031e0f0f23f0142be4ab336a2509c68275ddfe6816692b47cac0e5153"
+  }
+ ],
+ "sheets": "app/{id}.json",
+ "languages": [
+  "fr"
+ ],
+ "texts": "text/{language}/{file}"
+}
