@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-super-installer",
+  "name": "Switch-Super-Installer",
+  "summary": "Installs packages the user provides, from the SD card, a computer or USB",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1156700937,
+    "name": "Ch1nguya/Switch-Super-Installer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Switch-Super-Installer-v*.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
