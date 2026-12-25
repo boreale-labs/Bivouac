@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "kstuff-ng",
+  "name": "kstuff-ng",
+  "summary": "Lets the PS5 start homebrew packages and programs",
+  "category": "system",
+  "repository": {
+    "id": 1477246405,
+    "name": "EchoStretch/kstuff-ng"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "kstuff.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "1.00",
+        "max": "13.60",
+        "source": "The v1.05 release declares firmware support from 1.00 to 13.60."
+      }
+    }
+  ],
+  "needs": "An exploit and an ELF loader",
+  "know": "It does not contain the exploit. Wait for its message before starting a package.",
+  "features": [
+    "Works again after rest mode",
+    "Tells when it is ready"
+  ],
+  "goes_with": [
+    "elfldr"
+  ],
+  "touches": {
+    "read": "cd3d2f54afa023cd65a9279e352b482374a691b9",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/ldr/sqlite_triggers.c#L49"
+      },
+      {
+        "what": "memory",
+        "where": "src/core/core_main.c#L83"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

@@ -23,6 +23,9 @@
     "Moves files between a phone, a USB drive and the console",
     "Installs the user's own packages"
   ],
+  "goes_with": [
+    "goldhen"
+  ],
   "touches": {
     "read": "207c7055ae3aa06da27d5c1fc128bd93449e52a5",
     "changes": [

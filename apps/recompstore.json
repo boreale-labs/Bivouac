@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "recompstore",
+  "name": "RecompStore",
+  "summary": "Finds, installs and updates PS5 ports, emulators and apps",
+  "category": "stores",
+  "repository": {
+    "id": 1416453328,
+    "name": "elripalda/RecompStore"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA92000.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and an ELF loader",
+  "know": "It hosts no game files: each game needs the user's own copy.",
+  "features": [
+    "Downloads from each project's own page",
+    "Saves and settings stay after an update",
+    "Can be driven from a phone"
+  ],
+  "goes_with": [
+    "shadowmountplus",
+    "kstuff-ng",
+    "elfldr"
+  ],
+  "touches": {
+    "read": "7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc",
+    "listens": {
+      "how": "guarded",
+      "where": "app/payload/receiver/receiver.c#L263"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

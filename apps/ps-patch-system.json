@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "ps-patch-system",
+  "name": "PS Patch System",
+  "summary": "Applies patches to games as they start",
+  "category": "mods",
+  "repository": {
+    "id": 1271323601,
+    "name": "illusionyy/ps-patch-system"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "patch-bundle-orbis.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "patch-bundle-prospero.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "touches": {
+    "read": "6ae3e70f37703c4016acca413ecdfb4ab86ea47b",
+    "changes": [
+      {
+        "what": "system",
+        "where": "patch/hide_app_sql.c#L33"
+      },
+      {
+        "what": "memory",
+        "where": "patch-server/patch_signal.cpp#L84"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "patch-web/main.cpp#L1252"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

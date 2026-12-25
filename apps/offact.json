@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "offact",
+  "name": "OffAct",
+  "summary": "Activates a local account on the console, without the internet",
+  "category": "system",
+  "repository": {
+    "id": 827551579,
+    "name": "ps5-payload-dev/offact"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OffAct.zip",
+      "kind": "elf"
+    }
+  ],
+  "needs": "websrv",
+  "know": "It gives no access to online play.",
+  "goes_with": [
+    "websrv"
+  ],
+  "touches": {
+    "read": "8c870eb809cc46f96835e977cae3354b4cf70247",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "offact.c#L71"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

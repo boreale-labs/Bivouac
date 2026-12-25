@@ -6,6 +6,7 @@
 import json
 import sys
 
+import discover
 import sheets
 
 
@@ -35,6 +36,10 @@ def main() -> int:
         wrong += [f"{path.name}: {problem}" for problem in found]
     here = {name.removesuffix(".json") for name in linked}
     wrong += [f"{name}: `goes_with` names {one}, which has no sheet" for name, ids in linked.items() for one in ids if one not in here]
+    aside = json.loads((sheets.ROOT / "left-out.json").read_text(encoding="utf-8"))["left_out"]
+    wrong += [f"left-out.json: {entry} is not {{repository, why}}" for entry in aside
+              if set(entry) != {"repository", "why"} or not isinstance(entry["repository"], int) or entry["why"] not in discover.REASONS]
+    wrong += [f"left-out.json: {number} has a sheet, {repositories[number]}" for number in sorted({entry.get("repository") for entry in aside} & set(repositories))]
     print("\n".join(wrong) or f"{len(repositories)} sheets, nothing wrong")
     return 1 if wrong else 0
 
