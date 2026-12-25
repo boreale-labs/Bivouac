@@ -21,15 +21,5 @@
     }
   ],
   "know": "A failed installation can stop the console for good: follow its guide.",
-  "risks": [
-    {
-      "kind": "brick",
-      "what": "A file changed by hand and flashed can stop the console for good",
-      "protect": "Use the release as it is, on the exact firmware it names",
-      "quote": "Again, even if you just change the logo, there's a good chance you will perma-brick your Vita. You have been warned.",
-      "source": "https://github.com/TheOfficialFloW/enso/blob/f012c27cead1df88fde11f4849d88f0e9a0710a2/README.md?plain=1#L11",
-      "date": "2026-12-25"
-    }
-  ],
   "reviewed": "2026-12-25"
 }
