@@ -30,10 +30,13 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import quote
 
+import atlas
 import content
 import issues
+import journal
 import life
 import notes
+import own_source
 import pictures
 import playstation
 import programs
@@ -375,7 +378,10 @@ def main() -> int:
                 print(f"{sheet['id']:24} withdrawn by its author (#{asked[sheet['id']]})")
         wanted = [sheet for sheet in wanted if sheet["id"] not in asked]
     made = Path(tempfile.mkdtemp())
+    before = previous(options.last)             # Its own copy: collect() writes in the facts it keeps.
     found, wrong = collect(wanted, previous(options.last), made, options.last, options.captures)
+    if options.only:                            # A pull request: what would stop the site is said before the merge.
+        wrong += [{"id": entry["id"], "problem": problem, "shown": True} for entry in found for problem in own_source.wrong(entry)]
     for entry in found:
         for file in entry["files"]:
             print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")
@@ -384,14 +390,16 @@ def main() -> int:
     if len(wanted) - len(wrong) < KEEP * len(wanted):
         print("too many sheets failed: nothing written")
         return 1
-    today = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
+    now = datetime.datetime.now(datetime.UTC)
+    today = now.strftime("%Y-%m-%d")
     relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
+    atlas.add(found, before)
     options.out.mkdir(parents=True, exist_ok=True)
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
     write(options.out / "index.json", {"schema": SCHEMA, "date": today, "apps": found})
     write(options.out / "report.json", {"schema": SCHEMA, "date": today, "sheets": len(wanted), "problems": wrong})
-    write(options.out / "history.json", history(found, options.last, today))
+    write(options.out / "history.json", journal.add(history(found, options.last, today), before, found, now.strftime("%Y-%m-%dT%H:%M:%SZ")))
     known = previous(options.last, "report.json", "problems")
     new = [problem for problem in wrong if problem != known.get(problem["id"])]
     (options.out / "new.md").write_text("".join(
@@ -411,7 +419,7 @@ def history(found: list[dict], last: Path | None, today: str) -> dict:
     if not weeks or (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(weeks[-1]["date"])).days >= 7:
         weeks = [*weeks, {"date": today, "apps": {one["id"]: {"downloads": one.get("life", {}).get("downloads"), "stars": one["repository"]["stars"]}
                                                  for one in found}}]
-    return {"schema": SCHEMA, "weeks": weeks}
+    return {**(data if data.get("schema") == SCHEMA else {}), "schema": SCHEMA, "weeks": weeks}
 
 
 def write(path: Path, data: dict) -> None:

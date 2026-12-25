@@ -9,6 +9,7 @@ ignorance and never as a fault.
 import datetime
 
 MET, MISSING, EXEMPT, UNKNOWN = "met", "missing", "exempt", "unknown"
+SCALE = 1                   # raised when a rule changes: the levels that move that day are our doing (journal.py)
 LEVELS = ("valley", "trail", "ridge", "summit")
 # Each rule: the level that asks for it, and what it is about. In the order shown.
 RULES = {

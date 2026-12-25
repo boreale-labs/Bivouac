@@ -61,7 +61,7 @@ When we know of none, the sheet says that too.
 
 ### Similar
 
-Those that share a purpose and a console. The order is the [quality scale](quality.md) first: one that is maintained and does not crash, then the highest level, then the lightest documented risks. How close their purposes are comes after. Twelve at most, without what it needs nor what needs it.
+Those that share a purpose and a console. The order is the [quality scale](quality.md) first: one that is maintained and does not crash, then the highest level, then the lightest documented risks. How close their purposes are comes after. Twelve at most, without what it needs nor what needs it. From there, a button puts the homebrew [side by side](../site/README.md#comparing) with the first two.
 
 ### Conflicts
 

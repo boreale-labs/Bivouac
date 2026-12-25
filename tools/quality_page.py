@@ -16,19 +16,24 @@ SIGNS = {"met": '<path d="M4 10.5l4 4 8-9"/>', "missing": '<path d="M5 5l10 10M1
 
 # ---- On a sheet.
 
+def stop(language: str) -> str:
+    """What ends a sentence: a sheet's have none."""
+    return "。" if language[:2] in ("ja", "zh") else "."
+
+
 def risks(app: dict, language: str, catalog: dict, known: dict) -> str:
     """Before anything can be downloaded: what can happen, to whom, what to do, and who says so."""
     found = [risk for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS]
     if not found:
         return ""
-    lines, stop = [], "。" if language[:2] in ("ja", "zh") else "."
+    lines, end = [], stop(language)
     for risk in found:
         tell = lambda field: said(risk, known, language, field)   # noqa: B023, E731
         whom = limits({"firmware": risk.get("system")}, catalog) or catalog["risk_all"]
         quote = f'<blockquote lang="en">{text(risk["quote"])}</blockquote>' if risk.get("quote") else ""
         lines.append(f'''<li class="{risk["kind"]}">{art.WARNING}<div><h2>{catalog[f"risk_{risk['kind']}"]}</h2>
-      <p class="risk-what">{tell("what")}{stop} <span>{catalog["risk_versions"].replace("{versions}", whom)}</span></p>
-      <p><strong>{catalog["risk_protect"]}</strong> {tell("protect")}{stop}</p>
+      <p class="risk-what">{tell("what")}{end} <span>{catalog["risk_versions"].replace("{versions}", whom)}</span></p>
+      <p><strong>{catalog["risk_protect"]}</strong> {tell("protect")}{end}</p>
       <details><summary>{catalog["risk_source"]}</summary>{quote}<p><a href="{link(risk["source"])}">{catalog["qual_proof"]}</a>, {when(risk["date"], language)}</p></details></div></li>''')
     return f'<ul class="risks" aria-label="{attribute(catalog["qual_risks_title"])}">{"".join(lines)}</ul>'
 
