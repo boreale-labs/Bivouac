@@ -117,7 +117,7 @@ class Site(Building):
     def test_may_crash_is_said_as_read_not_tried(self):
         page = self.sheet(app("lamp", file(status="may-crash")))
         self.assertIn("May crash", page)
-        self.assertRegex(page, r"Read in the file itself on .*, not tried on a console\.")
+        self.assertRegex(page, r"Read in the file itself on .*, not tried on a device\.")
 
     def rated(self, name="lamp", level="ridge", risks=(), **touches) -> dict:
         rules = [{"id": "license", "level": "trail", "area": "openness", "status": "met", "value": "MIT", "source": "https://github.com/example/lamp"},

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "retroarch-tizen",
+  "name": "RetroArch for Tizen",
+  "summary": "Runs RetroArch's emulators on the TV, with your own games",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1395347144,
+    "name": "Sype0/retroarch-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "RetroArch.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.5",
+        "source": "**Tizen 6.5 or newer (2022 and later models)**"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It downloads each emulator when you start it, so the TV needs internet.",
+  "features": [
+    "Games from a USB drive or a folder of your network",
+    "USB and Bluetooth controllers"
+  ],
+  "reviewed": "2026-12-25"
+}

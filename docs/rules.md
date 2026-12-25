@@ -40,6 +40,15 @@ Custom firmware, homebrew enablers, the kernel patches that come with them, expl
 
 Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
 
+## On a television
+
+LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns on Developer Mode, which the maker offers. Some homebrew asks for more: a *rooted* television, whose system lets a program do anything. A sheet names which of the two it needs, in `needs`.
+
+- What roots a television unlocks it: the rule [above](#what-unlocks-a-console) applies.
+- A player that reads the user's own playlists or server is accepted. One that comes with a list of channels or films it has no right to, or with the address of a site that offers them, is refused.
+- A client for a public service (YouTube, Twitch) is accepted, as on a console. One made to watch paid content without paying is refused.
+- An app its author only offers in the maker's store, or as a file without its source code, is not listed.
+
 ## Boréale's own apps
 
 Same checks, same order in every list, and "by Boréale" on their sheet. Never put forward. An app without a published release is not listed.
@@ -56,7 +65,7 @@ Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
 
-These words are for the Switch and the Switch 2. A PlayStation homebrew carries no such mark, so its sheet has no answer of that kind. It says what the file is (a package, an ELF program, a payload, plugins or an app's folder), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
+These words are for the Switch and the Switch 2. Homebrew for a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
 
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 

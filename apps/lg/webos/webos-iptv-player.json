@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "webos-iptv-player",
+  "name": "webOS IPTV Player",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1194281343,
+    "name": "lennylxx/webos-iptv-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.lennylxx.iptv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "The app runs on **webOS 4.0 (2018) and newer**."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Programme guide and catch-up",
+    "Playlists added from a phone, with a QR code",
+    "Parental controls"
+  ],
+  "shots_elsewhere": "https://github.com/lennylxx/webos-iptv-player#screenshots",
+  "reviewed": "2026-12-25"
+}

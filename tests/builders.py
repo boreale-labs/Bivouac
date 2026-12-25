@@ -2,6 +2,7 @@
 import io
 import struct
 import sys
+import tarfile
 import zipfile
 from pathlib import Path
 
@@ -63,3 +64,19 @@ def package(icon: bytes | None = PNG) -> bytes:
         table += struct.pack(">I12xII8x", name, 0x40 + 32 * len(entries) + len(body), len(data))
         body += data
     return b"\x7fCNT" + bytes(12) + struct.pack(">I4xI", len(entries), 0x40) + bytes(0x24) + table + body
+
+
+def ipk(files: dict[str, bytes]) -> bytes:
+    """A webOS app: an `ar` archive with its files in a tar."""
+    def packed(inside: dict[str, bytes]) -> bytes:
+        out = io.BytesIO()
+        with tarfile.open(fileobj=out, mode="w:gz") as tar:
+            for name, data in inside.items():
+                entry = tarfile.TarInfo(name)
+                entry.size = len(data)
+                tar.addfile(entry, io.BytesIO(data))
+        return out.getvalue()
+    out = b"!<arch>\n"
+    for name, data in (("debian-binary", b"2.0\n"), ("control.tar.gz", packed({"control": b"Package: lamp\n"})), ("data.tar.gz", packed(files))):
+        out += f"{name:<16}{0:<12}{0:<6}{0:<6}{100644:<8}{len(data):<10}".encode() + b"`\n" + data + b"\n" * (len(data) % 2)
+    return out

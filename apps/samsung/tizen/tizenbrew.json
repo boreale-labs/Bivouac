@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "tizenbrew",
+  "name": "TizenBrew",
+  "summary": "Adds modules to the TV: changed websites and small apps",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 752398184,
+    "name": "reisxd/TizenBrew"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenBrewStandalone-Old.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "at least Tizen 3.0 (2017 or newer)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "From Tizen 7, the app must be signed with your own Samsung certificate.",
+  "features": [
+    "Installs a module without the computer",
+    "Takes modules from GitHub"
+  ],
+  "reviewed": "2026-12-25"
+}

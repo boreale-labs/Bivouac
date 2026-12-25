@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "piccap",
+  "name": "PicCap",
+  "summary": "Sends the picture's colours to a Hyperion server, for lights behind the TV",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 367739894,
+    "name": "TBSniller/piccap"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.piccap_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.4",
+        "source": "webOS 3.4 or above"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It cannot capture protected films from the TV's own apps. What comes in over HDMI works.",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "hyperion-webos-loader"
+      ],
+      "quote": "directly on your webOS TV, so you don't need any further hardware, expect of your LED driver",
+      "source": "https://github.com/TBSniller/piccap/blob/c2008cf7e8aaeb8d7a12170a1013bb423e776013/README.md?plain=1#L14"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/TBSniller/piccap#screenshots",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "webos-custom-screensaver",
+  "name": "Custom Screensaver",
+  "summary": "Replaces LG's screensaver",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 444869735,
+    "name": "webosbrew/custom-screensaver"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.custom-screensaver_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Tries the screensaver at once",
+    "Can come back each time the TV starts"
+  ],
+  "reviewed": "2026-12-25"
+}

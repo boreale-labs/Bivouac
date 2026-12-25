@@ -15,7 +15,8 @@ from once import EVERY, ROOT, Mark
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
-CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "ps4": "PS4", "ps5": "PS5"}
+CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "ps4": "PS4", "ps5": "PS5", "webos": "LG\u00a0webOS", "tizen": "Samsung\u00a0Tizen"}
+SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
@@ -82,7 +83,7 @@ def on(apps: list, console: str) -> list:
 
 
 def marked(app: dict) -> list:
-    """Its files that can be up to date or not: a PlayStation has nothing of the kind."""
+    """Its files that can be up to date or not: a PlayStation or a television has nothing of the kind."""
     return [file for file in app["files"] if file["console"] in MARKED]
 
 
@@ -149,7 +150,7 @@ def limits(file: dict, catalog: dict) -> str:
 
 
 def said_of(file: dict, catalog: dict, before: str = "") -> str:
-    """What a list says of one file: whether it is up to date, or on a PlayStation what it is."""
+    """What a list says of one file: whether it is up to date, or elsewhere what it is."""
     if file["console"] in MARKED:
         return state(file["status"], catalog, before)
     return f'<span class="kind">{before}{catalog[f"kind_{file["kind"]}"]}</span>'

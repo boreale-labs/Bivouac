@@ -31,7 +31,7 @@ Atom, sixty entries at most: each release, with its author's words, each risk ne
 | Address | Content |
 |---|---|
 | `<site>feed.xml` | everything |
-| `<site>apps/<console>/feed.xml` | a console: `switch`, `switch2`, `ps4` or `ps5` |
+| `<site>apps/<console>/feed.xml` | a console: `switch`, `switch2`, `ps4`, `ps5`, `webos` or `tizen` |
 | `<site>app/<id>/feed.xml` | one homebrew, in English only: what it tells is its author's own words |
 
 With a language's folder first (`<site>fr/feed.xml`), the first two in that language.
