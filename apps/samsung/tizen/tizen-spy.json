@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "tizen-spy",
+  "name": "Spy",
+  "summary": "Party game for 3 to 12 players: everyone knows the secret place except the spy",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511581884,
+    "name": "duntik/tizen_game_spy"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Spy.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Secret cards, accusations and votes on the phones",
+    "The TV shows the clock and the places"
+  ],
+  "shots": [
+    "spy/docs/screenshots/01-home-en.png",
+    "spy/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

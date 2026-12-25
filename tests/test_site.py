@@ -15,6 +15,7 @@ import source  # noqa: E402
 LIBRARY = (ROOT / "library" / "boreale-site" / "boreale_site").is_dir()
 if LIBRARY:
     import build_site
+    import check_site
     import once
     import whole
 
@@ -296,6 +297,25 @@ class Site(Building):
                         self.assertEqual(got, written)
         self.assertNotIn("\x91", (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8"))
 
+    def test_a_slim_page_reads_without_a_script(self):
+        out = self.build(app(features=["Shines"]), app("torch"))
+        for path, words in (("app/lamp/", ("Lights the", "Shines", "releases/download/v2/", "example/lamp")), ("author/example/", ("Lights the", "app/lamp/", "app/torch/"))):
+            for language in ("", "fr/"):
+                page = (out / language / path / "index.html").read_text(encoding="utf-8")
+                for one in ("<h1", 'rel="canonical"', 'property="og:description"', *words):
+                    self.assertIn(one, page)
+        # Its grade and what to know before the download are in the page itself.
+        page = (self.build(self.rated(risks=[self.RISK])) / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertLess(page.index('class="own-level"'), page.index('<div class="before">'))
+        self.assertLess(page.index('<div class="before">'), page.index("releases/download/v2/"))
+        # What those like it do comes in the page's language.
+        self.assertIn('<span lang="en">Lights the &lt;lamp&gt;</span>', whole.read(out / "app/lamp/sheet.json.gz")["said"]["torch"]["fr"])
+        self.assertEqual(whole.read(out / "app/lamp/sheet.json.gz")["said"]["torch"].keys(), {build_site.html_lang(code) for code in build_site.CODES if code != "en-US"})
+
+    def test_a_page_as_long_as_the_index_never_stops_the_site(self):
+        long, own = "fr/authors/index.html: 834 KB loaded at once (23 files", "how/index.html: 834 KB loaded at once (23 files"
+        self.assertEqual(check_site.longer([long, own]), ([own], [long]))
+
     def test_a_list_has_its_first_rows_and_the_way_to_the_others(self):
         many = [app(f"lamp-{at}") for at in range(build_site.FIRST + 2)]
         out = self.build(*many)
@@ -409,7 +429,7 @@ class Site(Building):
                 "page": "https://github.com/example/lamp/blob/HEAD/a.png", "by": "author", "version": "v1", "taken": "2026-05-02", "behind": True}
         elsewhere = "https://github.com/example/lamp#readme"
         lamp = app(pictures={"icon": None, "shots": [shot, {**shot, "by": "someone"}], "elsewhere": elsewhere})
-        page = (self.build(lamp, pictures=(shot["file"], shot["small"])) / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        page = whole.page(self.build(lamp, pictures=(shot["file"], shot["small"])), "app/lamp/")
         for said in (shot["page"], elsewhere, "v1", 'datetime="2026-05-02"', 'class="late"'):
             self.assertIn(said, page)
         self.assertNotIn("someone", page)

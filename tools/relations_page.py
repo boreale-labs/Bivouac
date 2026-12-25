@@ -92,7 +92,7 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
             continue
         how = f'<span>{catalog[f"rel_how_{one["how"]}"]}</span>{proof(one, catalog, names_of(one, apps))}'
         # What would be a reason not to take it is said here, not found out on its own sheet.
-        known = f'{states(other, catalog) if one["how"] == "successor" else ""}{level_mark(other, catalog)}{marks(other, catalog)}' if other else ""
+        known = f'{states(other, catalog) if one["how"] == "successor" else ""}{level_mark(other, catalog, drawn=False)}{marks(other, catalog)}' if other else ""
         too = f'<p class="left-too">{catalog["rel_too_archived" if other["upkeep"]["state"] == "archived" else "rel_too_quiet"]}</p>' if other and left(other) else ""
         lines.append(f'<li>{mate(one, apps, home, root)}<small>{how}{known}</small>{too}</li>')
     way = compare_page.way(app, [apps[one["id"]] for one in found if one.get("id") in apps])
@@ -121,7 +121,7 @@ def forks(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
     for one in links(app, "forks"):
         if not (other := apps.get(one["id"])):
             continue
-        facts = f'{states(other, catalog)}{level_mark(other, catalog)}{marks(other, catalog)}{proof(one, catalog, other["name"])}'
+        facts = f'{states(other, catalog)}{level_mark(other, catalog, drawn=False)}{marks(other, catalog)}{proof(one, catalog, other["name"])}'
         lines.append(f'<li>{mate(one, apps, home, root, text(login_of(other)))}<p>{said(one, known, language, "adds")}</p><small>{facts}</small></li>')
     if not lines:
         return ""
@@ -259,7 +259,19 @@ def co_authors(app: dict, index: dict, catalog: dict, home: str) -> str:
     return f' <span class="with">{catalog["rel_with"].replace("{names}", ", ".join(named))}</span>' if named else ""
 
 
+def author_lists(one: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    """An author's homebrews as a list shows them; written once for every language (once.py)."""
+    parts = []
+    for key in ("own", "others", "shared"):
+        if one[key]:
+            lede = f'<p>{catalog[f"aut_{key}_text"]}</p>' if key != "own" else ""
+            parts.append(f'<section class="section" id="{key}">\n    <div class="section-head"><h2>{catalog[f"aut_{key}"]}</h2>{lede}</div>\n    '
+                         f'{listing(one[key], language, catalog, known, home)}\n  </section>')
+    return "\n  ".join(parts)
+
+
 def author_page(one: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
+    """What an author's page holds in its own language: who it is, and what each homebrew does. sheet.js brings author_lists()."""
     was = former().get(slug(one["login"]), [])
     count = catalog["found"].replace("{n}", f"<b>{len(all_of(one))}</b>")
     consoles = ", ".join(name for key, name in CONSOLES.items() if on(all_of(one), key))
@@ -267,15 +279,14 @@ def author_page(one: dict, index: dict, language: str, catalog: dict, known: dic
     parts = []
     for key in ("own", "others", "shared"):
         if one[key]:
-            lede = f'<p>{catalog[f"aut_{key}_text"]}</p>' if key != "own" else ""
-            parts.append(f'<section class="section" id="{key}">\n    <div class="section-head"><h2>{catalog[f"aut_{key}"]}</h2>{lede}</div>\n    '
-                         f'{listing(one[key], language, catalog, known, home)}\n  </section>')
+            names = "".join(f'<li><a href="{home}app/{app["id"]}/">{text(app["name"])}</a> <span>{said(app, known, language)}</span></li>' for app in one[key])
+            parts.append(f'<section class="section others"><h2>{catalog[f"aut_{key}"]}</h2><ul>{names}</ul></section>')
     return {
         "hero": f'<section class="hero hero-inner author">\n    <p class="trail-line"><a href="{home}authors/">{catalog["aut_title"]}</a></p>\n    <h1>{text(one["login"])}</h1>\n'
                 f'    <p class="lede">{kind}{count} · {consoles}</p>\n'
                 + (f'    <p class="was">{catalog["aut_was"].replace("{names}", ", ".join(map(text, was)))}</p>\n' if was else "")
                 + f'    <div class="actions"><a class="button" href="https://github.com/{text(one["login"])}">{catalog["aut_github"]}</a></div>\n  </section>',
-        "lists": "\n  ".join(parts),
+        "others": "\n  ".join(parts),
     }
 
 

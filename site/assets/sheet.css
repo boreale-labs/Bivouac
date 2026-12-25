@@ -29,7 +29,11 @@
 /* It comes with the rest of the sheet (sheet.js), a moment after the page. */
 @media (prefers-reduced-motion: no-preference) { .land { animation: land 0.35s ease-out; } }
 @keyframes land { from { opacity: 0; } }
-/* The camp needs a script: no button without one, and its place kept until camp.js is there. */
+/* The camp needs a script: no button without one, and its place kept until camp.js is there. The same for what comes
+   with the rest of the sheet at the top: nothing under it moves when it is there. */
+.js body:not([data-whole]) .sheet-get .actions::after { content: ""; flex: 1 1 auto; width: 13rem; height: 48px; }
+.js body:not([data-whole]) .sheet-get::after { content: ""; display: block; height: 132px; }
+@media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 166px; } }
 .keep[hidden] { display: none; }
 .js .keep[hidden] { display: inline-flex; visibility: hidden; }
 /* Those like it, by name: what a page has of them before its rest, or without a script. */
