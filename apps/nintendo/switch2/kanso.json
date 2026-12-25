@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kanso",
+  "name": "Kanso",
+  "summary": "A plain, fast home screen that starts Switch and Switch 2 games",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1484249290,
+    "name": "v0lumehi/kanso"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kanso-switch2.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

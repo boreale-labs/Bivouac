@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "pysn",
+  "name": "PySN",
+  "summary": "Downloads PlayStation game updates and system software from Sony's servers",
+  "repository": {
+    "id": 497349213,
+    "name": "AphelionWasTaken/PySN"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PySN_Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PySN_MacOS_ARM.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PySN_Linux.zip"
+    }
+  ],
+  "serves": [
+    "ps4",
+    "ps5"
+  ],
+  "warns": [
+    "firmware"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mil-hub",
+  "name": "MIL Hub",
+  "summary": "Installs translations, mods, cheats and saves for games, in Portuguese",
+  "category": "mods",
+  "purposes": [
+    "game-translation",
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1194585678,
+    "name": "nekkk/mil-manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mil_hub.nro"
+    }
+  ],
+  "warns": [
+    "others",
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

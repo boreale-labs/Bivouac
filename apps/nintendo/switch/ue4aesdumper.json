@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ue4aesdumper",
+  "name": "ue4AesDumper",
+  "summary": "Finds the key that opens an Unreal Engine game's files, for modders",
+  "category": "mods",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1107881522,
+    "name": "masagrator/ue4AesDumper"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ue4AesDumper.nro"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

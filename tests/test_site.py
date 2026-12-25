@@ -136,6 +136,12 @@ class Site(Building):
         page = self.sheet(self.rated() | {"unlocks": True})
         self.assertLess(page.index('<li class="unlocks"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
 
+    def test_a_warning_comes_before_the_download(self):
+        page = self.sheet(self.rated() | {"warns": ["copies", "later"]})
+        self.assertLess(page.index('<li class="warns"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
+        self.assertIn("It runs game files", page)
+        self.assertEqual(page.count('<li class="warns"'), 1)       # A kind of a newer index is not shown.
+
     def test_a_risk_is_told_in_words_on_each_card(self):
         out = self.build(self.rated(risks=[self.RISK]), self.rated("moth", "valley"))
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")

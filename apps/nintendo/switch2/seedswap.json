@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "seedswap",
+  "name": "SeedSwap",
+  "summary": "Starts Switch and Switch 2 games, and can put them on the HOME menu",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1469463649,
+    "name": "Hinoaaaaaf212/SeedSwap"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "seedswap.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "needs": "kaiHEN",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "It can, in rare cases, stop the console from starting for good",
+      "protect": "Back up the console first",
+      "quote": "SeedSwap can brick your console.",
+      "source": "https://github.com/Hinoaaaaaf212/SeedSwap/blob/de918a39ca51ad90f008d9ffded7dc05691fe8b6/README.md?plain=1#L9",
+      "date": "2026-12-25"
+    },
+    {
+      "kind": "security",
+      "what": "Nintendo can ban a console that has games it did not sign",
+      "protect": "Keep the console offline",
+      "quote": "Nintendo can ban your console.",
+      "source": "https://github.com/Hinoaaaaaf212/SeedSwap/blob/de918a39ca51ad90f008d9ffded7dc05691fe8b6/README.md?plain=1#L13",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

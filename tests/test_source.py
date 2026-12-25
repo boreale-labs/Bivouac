@@ -124,6 +124,15 @@ class Own(unittest.TestCase):
         line = source.row(warned, warned["files"][0], b"")
         self.assertEqual((line["unlocks"], line["installs"]), (True, False))
 
+    def test_what_warns_is_not_installed(self):
+        said = json.loads((EXAMPLE / "app/paper-lamp.json").read_text(encoding="utf-8"))
+        said |= {"repository": {"name": "org/lamp"}, "files": [file() | {"version": "1", "url": "https://example.org/lamp.nro", "size": 1, "sha256": "0" * 64}], "warns": ["copies"]}
+        warned = own_source.sheet(said)
+        self.assertIsNone(warned["files"][0]["install"])
+        line = source.row(warned, warned["files"][0], b"")
+        self.assertEqual((line["warns"], line["installs"]), (["copies"], False))
+        self.assertEqual(own_source.wrong(said), [])
+
     def test_what_is_not_known_is_not_guessed(self):
         self.assertIsNone(own_source.install(file("lamp.zip", "lamp.nro")))
         self.assertIsNone(own_source.install(file("lamp.zip", "a/switch/a.nro", "b/switch/b.nro")))

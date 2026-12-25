@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "funkin-rewritten",
+  "name": "Friday Night Funkin' Rewritten",
+  "summary": "The rhythm game Friday Night Funkin', rewritten to run lighter",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 355400761,
+    "name": "htv04/funkin-rewritten"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "funkin-rewritten-switch.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -8,8 +8,8 @@
     "save-editor"
   ],
   "repository": {
-    "id": 791907427,
-    "name": "LinkGamerWii/Luna-App"
+    "id": 422590783,
+    "name": "Ixaruz/Luna-App"
   },
   "files": [
     {
@@ -17,17 +17,8 @@
       "file": "luna.zip"
     }
   ],
-  "reviewed": "2026-12-25",
-  "touches": {
-    "read": "d3d84ab315e71b8c4b1692e1c9715d32b1050554",
-    "changes": [
-      {
-        "what": "clocks",
-        "where": "util.cpp#L600"
-      }
-    ],
-    "listens": {
-      "how": "no"
-    }
-  }
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
 }

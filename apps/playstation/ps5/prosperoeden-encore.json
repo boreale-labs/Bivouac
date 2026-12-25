@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "prosperoeden-encore",
+  "name": "ProsperoEden Encore",
+  "summary": "An experimental Switch and Switch 2 emulator for the PS5",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch"
+  ],
+  "repository": {
+    "id": 1439227108,
+    "name": "niakw/ProsperoEden-Encore"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Eden-Encore-*-FTP-PPSA99008.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

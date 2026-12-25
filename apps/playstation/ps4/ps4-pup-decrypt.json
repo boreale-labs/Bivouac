@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps4-pup-decrypt",
+  "name": "ps4-pup-decrypt",
+  "summary": "Opens a PS4 update file, to study what is inside",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 783403553,
+    "name": "andy-man/ps4-pup-decrypt"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4-pup-decrypt.bin",
+      "kind": "bin"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -62,7 +62,7 @@ def row(sheet: dict, file: dict, raw: bytes) -> dict:
         "id": sheet["id"], "rev": digest(raw)[:16], "name": sheet["name"], "summary": sheet["summary"],
         "category": sheet.get("category"), "author": (sheet.get("owner") or {}).get("login"),
         "icon": ((sheet.get("pictures") or {}).get("icon") or {}).get("file"),
-        "level": (sheet.get("quality") or {}).get("level"), "risk": gravest(sheet), "unlocks": sheet.get("unlocks"),
+        "level": (sheet.get("quality") or {}).get("level"), "risk": gravest(sheet), "unlocks": sheet.get("unlocks"), "warns": sheet.get("warns"),
         "upkeep": (sheet.get("upkeep") or {}).get("state"), "replaced_by": after,
         "version": file["version"], "date": file.get("date"), "status": file.get("status"), "firmware": file.get("firmware"),
         "size": file.get("size"), "sha256": file.get("sha256"), "installs": bool(file.get("install")),

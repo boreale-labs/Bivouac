@@ -33,6 +33,15 @@ class Problems(unittest.TestCase):
             self.assertEqual(sheets.problems("lamp", {**GOOD, "purposes": [purpose], "unlocks": True}), [], purpose)
         self.assertTrue(sheets.problems("lamp", {**GOOD, "unlocks": False}))
 
+    def test_a_warning_is_one_the_site_has_words_for(self):
+        self.assertEqual(sheets.problems("lamp", {**GOOD, "warns": ["copies", "keys"]}), [])
+        for warns in ([], ["copies", "copies"], ["danger"], "copies", [1], [["copies"]]):
+            self.assertTrue(sheets.problems("lamp", {**GOOD, "warns": warns}), warns)
+        for path in sorted((sheets.ROOT / "site/i18n").glob("*.json")):
+            words = json.loads(path.read_text(encoding="utf-8"))
+            for kind in sheets.WARNS:
+                self.assertTrue(words[f"warns_{kind}_title"] and words[f"warns_{kind}_text"], (path.name, kind))
+
     def test_a_playstation_file_says_its_kind(self):
         file = {"console": "ps4", "file": "lamp.pkg", "kind": "pkg"}
         for good in (file, {**file, "console": "ps5", "kind": "app"}, {**file, "firmware": {"min": "5.05", "max": "11.00"}},

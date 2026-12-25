@@ -18,18 +18,32 @@ An index. It describes homebrew and links to the file its author published. It h
 ## Refused
 
 - Programs whose source code is not public, however well known.
-- Firmware, keys, sigpatches, tickets, game files, other people's saves, and tools made for fetching them.
-- Links to shops of copied games, and programs that come with the address of one.
-- Tools whose main use is to extract keys.
-- Programs whose main use is to run copies of games.
-- Emulators of the consoles listed here: Switch, Switch 2, PS4 and PS5.
-- Ports that come with a commercial game's files, or with its code recompiled. A port on a rebuilt engine that asks for the user's own files is accepted.
-- Catalogues and download clients that list copied games, or name sites that offer them.
+- A published file that holds a commercial game or its code, keys, firmware, sigpatches or tickets. A port on a rebuilt engine that asks for the user's own files is accepted.
+- Shops of copied games: catalogues and download clients that list them, or come with the address of a site that offers them.
 - Malware, and programs that send data without saying so.
 
-A tool that installs or reads files **the user provides** is accepted if it does not say where to find copied games. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence, and so are the tools that copy the user's games from the console, mount, compress, convert or patch them.
+Everything else is accepted when its source code is public, with [a warning](#what-a-sheet-warns-of) when it needs one. A tool that installs or reads files **the user provides** does not say where to find copied games, and its sheet does not either. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence, and so are the tools that copy the user's games from the console, mount, compress, convert or patch them.
 
-A tool accepted for its main use can stay when it can also do something refused: Awoo Installer offers to fetch sigpatches, Apollo saves other people share. Its sheet does not present that function, and Bivouac never links to the files. A tool made for it is still refused.
+A tool accepted for its main use can stay when it can also do something refused: Awoo Installer offers to fetch sigpatches, Apollo saves other people share. Its sheet does not present that function, and Bivouac never links to the files.
+
+## What a sheet warns of
+
+Some homebrew can fetch, read or hold what belongs to others. It gets in, and its sheet says so before the download, in every language. `warns` ([the format](format.md)) names what applies:
+
+| Kind | The homebrew |
+|---|---|
+| `copies` | runs game files: the copies its user made |
+| `emulates` | emulates a console still on sale |
+| `fetches` | downloads files that are not its author's |
+| `firmware` | downloads or opens a console's system software |
+| `keys` | reads protected keys, the console's or a game's |
+| `borrowed` | holds pictures, sounds or names without a free license |
+| `others` | copies or offers other players' saves and creations |
+| `discs` | copies protected discs |
+| `sources` | plays the sources its user adds |
+| `channels` | comes with a list of public links to channels |
+
+No app installs such a file from here: in [the open source](source.md) it has no `install`, and an app opens the project's page. The sheet never explains how to get copies, and links to no page that offers them. A risk its author documents, such as a ban, is shown besides, with its proof.
 
 ## What unlocks a console
 
@@ -46,7 +60,7 @@ Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what i
 LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns on Developer Mode, which the maker offers. Some homebrew asks for more: a *rooted* television, whose system lets a program do anything. A sheet names which of the two it needs, in `needs`.
 
 - What roots a television unlocks it: the rule [above](#what-unlocks-a-console) applies.
-- A player that reads the user's own playlists or server is accepted. One that comes with a list of channels or films it has no right to, or with the address of a site that offers them, is refused.
+- A player that reads the user's own playlists or server is accepted. One that comes with a list of public links says so ([`channels`](#what-a-sheet-warns-of)). One made to offer films or channels it has no right to, or that comes with the address of a site that does, is refused.
 - A client for a public service (YouTube, Twitch) is accepted, as on a console. One made to watch paid content without paying is refused.
 - An app its author only offers in the maker's store, or as a file without its source code, is not listed.
 
