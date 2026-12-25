@@ -1,15 +1,25 @@
+  <section class="section mine" id="mine" data-words="{{mine}}" hidden>
+    <a href="{{home}}camp/"><strong>{{nav_camp}}</strong> <span class="mine-tents"></span> <span class="mine-said"></span></a>
+  </section>
+
   <section class="section" id="known">
     {{facts}}
+  </section>
+
+  <section class="section" id="needs">
+    <div class="section-head"><h2>{{needs_title}}</h2><p>{{needs_text}}</p></div>
+    {{needs}}
+  </section>
+
+  <section class="section split" id="start">
+    <div class="section-head"><h2>{{start_title}}</h2><p>{{start_text}}</p></div>
+    {{start}}
   </section>
 
   <section class="section" id="new">
     <div class="section-head"><h2>{{new_title}}</h2><p>{{new_text}}</p></div>
     {{new}}
-  </section>
-
-  <section class="section" id="camp">
-    <div class="section-head"><h2>{{camp_title}}</h2><p>{{camp_words}}</p></div>
-    {{camp}}
+    <div class="actions"><a class="button" href="{{home}}news/">{{news_all}}</a></div>
   </section>
 
   <section class="section split" id="answer">

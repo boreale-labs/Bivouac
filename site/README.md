@@ -21,14 +21,17 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 |---|---|
 | `template.html` | every page's frame |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, the page for authors |
+| `news.html`, `camp.html`, `data.html` | what came out lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
+| `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what came out since, the page itself; the news' filters. The look is loaded on those two pages only |
+| `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/releases.py`](../tools/releases.py) makes the news and the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -42,9 +45,14 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
-- Without script, a catalogue is the whole list and each page reads whole.
+- A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
+- A list shows its first forty rows and the news about fifteen, the rest behind a button: the index is made to hold several hundred homebrews.
+- The camp's page is light: every homebrew, as a row and as a tile, comes after it from `camp/rows.json`, in the page's language. It is the site's own, not a format to read: other programs have `api/1/`.
+- Without script, a catalogue is the whole list and each page reads whole; only the camp needs one.
 
 ## When bivouac.boreale.dev is set
+
+The sooner the better: a browser keeps a camp for one address, so those pitched at the old one are not at the new one. Only a camp's own link carries it over.
 
 1. Settings › Pages: the custom domain, then *Enforce HTTPS*. Run the `site` workflow: the new address is read from there.
 2. boreale-site names Bivouac (`sites.json`, `assets/marks/`, `i18n/`). With that commit in the submodule, remove here `ENTRY` and `groups()` of `tools/build_site.py`, `assets/marks/bivouac.svg` and the `sites_bivouac` texts.
