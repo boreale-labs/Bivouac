@@ -4,6 +4,9 @@
   "name": "ChargeCap",
   "summary": "Stops the charge at the level you choose, to spare the battery",
   "category": "system",
+  "purposes": [
+    "battery"
+  ],
   "repository": {
     "id": 1360449750,
     "name": "aoihera/ChargeCap"
@@ -20,5 +23,16 @@
     "Can also watch over the charge in sleep mode",
     "Set in an overlay or in a file"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu",
+        "ultrahand-overlay"
+      ],
+      "quote": "Requires [Tesla Menu](https://github.com/WerWolv/Tesla-Menu) or [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay) for the overlay.",
+      "source": "https://github.com/aoihera/ChargeCap/blob/ce1fba4f7436ee12a2aedf8b686a9d84930c1041/README.md?plain=1#L12"
+    }
+  ]
 }

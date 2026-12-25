@@ -4,6 +4,10 @@
   "name": "IPTV Player (gomprime)",
   "summary": "Player for your own IPTV subscription, in Portuguese",
   "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-player"
+  ],
   "repository": {
     "id": 1305842199,
     "name": "gomprime/switchiptv"

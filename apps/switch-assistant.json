@@ -4,6 +4,9 @@
   "name": "Switch Assistant",
   "summary": "Connects the console to Home Assistant",
   "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
   "repository": {
     "id": 1213497715,
     "name": "ErSeraph/switch-assistant"

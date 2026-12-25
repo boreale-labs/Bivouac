@@ -4,6 +4,9 @@
   "name": "NetSurf for Nintendo Switch",
   "summary": "A small web browser",
   "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
   "repository": {
     "id": 1305797813,
     "name": "etonedemid/netsurf-switch"
@@ -14,5 +17,15 @@
       "file": "netsurf.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "NetSurf"
+      },
+      "quote": "A true port of the NetSurf browser engine to Nintendo Switch homebrew",
+      "source": "https://github.com/etonedemid/netsurf-switch/blob/93d00ff098eba19c9a655da9a8ceeda3c9a1eae5/README.md?plain=1#L3"
+    }
+  ]
 }
