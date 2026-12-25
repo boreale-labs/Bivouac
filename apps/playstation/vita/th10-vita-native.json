@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th10-vita-native",
+  "name": "th10-vita-native",
+  "summary": "Runs the PC version of Touhou 10: Mountain of Faith, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1494432644,
+    "name": "kan8223-dotcom/th10-vita-native"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "th10-vita-native.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Touhou 10: Mountain of Faith",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "buckshot-roulette-portable-vita",
+  "name": "Buckshot Roulette Portable",
+  "summary": "Runs the PC version of Buckshot Roulette, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1426583897,
+    "name": "voidchecksam/BuckshotRoulettePortable-BSHT"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BuckshotRoulettePortable-BSHT-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Buckshot Roulette, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

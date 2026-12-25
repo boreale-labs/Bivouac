@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "silentvitahill",
+  "name": "SilentVitaHill",
+  "summary": "Runs the PS1 version of Silent Hill, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1383016315,
+    "name": "khajit2412/SilentVitaHill"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SilentHillVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Silent Hill, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

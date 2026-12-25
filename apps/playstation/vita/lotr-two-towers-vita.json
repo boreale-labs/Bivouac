@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lotr-two-towers-vita",
+  "name": "lotr-two-towers-vita",
+  "summary": "Runs the Xbox version of The Lord of the Rings: The Two Towers, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1460036012,
+    "name": "federicopellegrino994/lotr-two-towers-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TwoTowers.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Lord of the Rings: The Two Towers, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

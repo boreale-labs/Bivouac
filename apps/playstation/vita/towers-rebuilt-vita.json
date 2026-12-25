@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "towers-rebuilt-vita",
+  "name": "Towers Rebuilt",
+  "summary": "Runs the Xbox version of The Lord of the Rings: The Two Towers, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1485837702,
+    "name": "maxxieheart/towers-rebuilt-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LOTR.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Lord of the Rings: The Two Towers, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

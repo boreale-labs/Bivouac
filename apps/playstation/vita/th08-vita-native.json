@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th08-vita-native",
+  "name": "th08-vita-native",
+  "summary": "Runs the PC version of Touhou 8: Imperishable Night, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1424584049,
+    "name": "kan8223-dotcom/th08-vita-native"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "th08-vita-native.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Touhou 8: Imperishable Night",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

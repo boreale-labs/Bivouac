@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "burnout-dominator-vita",
+  "name": "Burnout Dominator",
+  "summary": "Runs the PSP version of Burnout Dominator, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1487595461,
+    "name": "LAB0ULANGE/BurnoutDominator-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BurnoutDominator-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Burnout Dominator, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

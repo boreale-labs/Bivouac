@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dissidia-012-duodecim-final-fantasy-vita",
+  "name": "Dissidia 012: Duodecim Final Fantasy",
+  "summary": "Runs the PSP version of Dissidia 012: Duodecim Final Fantasy, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1488852944,
+    "name": "masterrite/Dissidia-012-PS-Vita-Native-Recomp"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "D012Native.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Dissidia 012: Duodecim Final Fantasy, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mystic-warriors-vita",
+  "name": "Mystic Warriors",
+  "summary": "Runs the arcade version of Mystic Warriors, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1444858218,
+    "name": "Tobic-99/mystwarr-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mystwarr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Mystic Warriors, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

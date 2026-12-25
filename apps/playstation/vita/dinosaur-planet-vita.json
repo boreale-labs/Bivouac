@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dinosaur-planet-vita",
+  "name": "Dinosaur Planet",
+  "summary": "Runs the N64 version of Dinosaur Planet, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1467040855,
+    "name": "vitaslop/DinosaurPlanetRecomp-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DinosaurPlanetVita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Dinosaur Planet, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

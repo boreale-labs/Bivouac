@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sh3-vita",
+  "name": "sh3-vita",
+  "summary": "Runs the PC version of Silent Hill 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1455097716,
+    "name": "AngeloGalav/sh3-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sh3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Silent Hill 3, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "repentogxm-vita",
+  "name": "repentogxm",
+  "summary": "Runs the PC version of The Binding of Isaac: Repentance, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1357127280,
+    "name": "0xl0cal/repentogxm"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "repentogxm-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Binding of Isaac: Repentance, kubridge, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

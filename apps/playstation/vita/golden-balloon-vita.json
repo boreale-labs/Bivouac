@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "golden-balloon-vita",
+  "name": "Golden Balloon for Vita",
+  "summary": "Runs the N64 version of Diddy Kong Racing, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1356565890,
+    "name": "zm2283145/goldenballoon-vita-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GoldenBalloon-Vita-*-44079be4-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Diddy Kong Racing, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

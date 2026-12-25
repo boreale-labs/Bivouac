@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th07-vita",
+  "name": "th07_vita",
+  "summary": "Runs the PC version of Touhou 7: Perfect Cherry Blossom, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1356057047,
+    "name": "Crystal1612/th07_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TH07.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Touhou 7: Perfect Cherry Blossom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

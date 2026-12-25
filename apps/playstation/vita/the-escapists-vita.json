@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "the-escapists-vita",
+  "name": "The Escapists",
+  "summary": "Runs the PC version of The Escapists, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1468746390,
+    "name": "Atom3x/TheEscapistsVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TheEscapists.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Escapists",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}
