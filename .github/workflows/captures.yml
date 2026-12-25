@@ -49,9 +49,11 @@ jobs:
           options=(--data data)
           if [ "$GITHUB_EVENT_NAME" != pull_request ]; then
             options+=(--last last)
-          elif git diff --quiet HEAD^1 HEAD -- tools/capture.py tools/captures/common.bash .github/workflows/captures.yml; then
-            mapfile -t ids < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- 'tools/captures/*.sh' | sed 's|^.*/||; s/\.sh$//')
-            [ ${#ids[@]} -eq 0 ] || options+=(--only "${ids[@]}")
+          else
+            changed=(git diff --name-only --diff-filter=d HEAD^1 HEAD --)
+            git diff --quiet HEAD^1 HEAD -- tools/capture.py tools/captures/common.bash .github/workflows/captures.yml || changed=(ls)
+            mapfile -t ids < <("${changed[@]}" tools/captures/*.sh | sed 's|^.*/||; s/\.sh$//')
+            [ ${#ids[@]} -eq 0 ] || options+=(--only "${ids[@]}")      # By name: one that fails is an error.
           fi
           printf '%s\n' "${options[@]}" > options
       - name: What they need

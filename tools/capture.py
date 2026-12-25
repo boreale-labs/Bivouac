@@ -72,11 +72,11 @@ def blank(path: Path) -> bool:
 
 def run(recipe: Path, repository: str, version: str, out: Path) -> None:
     """Runs a recipe in the source of that version; raises when it leaves no capture worth showing."""
-    with tempfile.TemporaryDirectory() as folder:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:       # A browser may still be writing in it.
         source, home = Path(folder, "source"), Path(folder, "home")
         home.mkdir()
         # Nothing of this machine's environment goes to the program but what it takes to run.
-        environment = {"PATH": os.environ["PATH"], "LANG": "C.UTF-8", "TZ": "UTC", "HOME": str(home), "OUT": str(out), "VERSION": version,
+        environment = {"PATH": os.environ["PATH"], "LANG": "C.UTF-8", "TZ": "UTC", "HOME": str(home), "OUT": str(out.resolve()), "VERSION": version,
                        "LIBGL_ALWAYS_SOFTWARE": "1", "SDL_AUDIODRIVER": "dummy", "SDL_AUDIO_DRIVER": "dummy", "GIT_TERMINAL_PROMPT": "0",
                        **{name: os.environ[name] for name in ("HTTPS_PROXY", "SSL_CERT_FILE") if name in os.environ}}
         subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--recurse-submodules", "--shallow-submodules", "--branch", version,

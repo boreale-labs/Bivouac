@@ -68,6 +68,11 @@ class Captures(unittest.TestCase):
         image.save(self.root / "b.png")
         self.assertFalse(capture.blank(self.root / "b.png"))
 
+    def test_where_it_leaves_its_pictures_does_not_depend_on_where_it_runs(self):
+        with mock.patch.object(capture.subprocess, "run") as ran, self.assertRaises(ValueError):
+            capture.run(self.root / "lamp.sh", "someone/lamp", "v1", Path("out/lamp"))
+        self.assertTrue(Path(ran.call_args.kwargs["env"]["OUT"]).is_absolute())
+
     def test_a_blank_screen_or_none_is_no_capture(self):
         with mock.patch.object(capture.subprocess, "run"), self.assertRaises(ValueError):
             capture.run(self.root / "lamp.sh", "someone/lamp", "v1", self.root / "none")
