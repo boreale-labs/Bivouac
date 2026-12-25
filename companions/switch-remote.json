@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "switch-remote",
+  "name": "Switch Remote",
+  "summary": "Lets an AI assistant press a Switch's buttons and see its screen, to test homebrew",
+  "repository": {
+    "id": 1437510111,
+    "name": "mamesj/switch-remote"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "switch-remote-*.mcpb"
+    },
+    {
+      "runs_on": "macos",
+      "file": "switch-remote-*.mcpb"
+    },
+    {
+      "runs_on": "linux",
+      "file": "switch-remote-*.mcpb"
+    }
+  ],
+  "serves": [
+    "switch"
+  ],
+  "needs": "sys-botbase and an FTP server on the console",
+  "goes_with": [
+    "sys-botbase"
+  ]
+}
