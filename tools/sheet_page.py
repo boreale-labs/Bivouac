@@ -5,6 +5,7 @@ the index (docs/format.md), and a block with nothing to say is not there.
 The page's policy allows no style of its own (style-src 'self'): what depends on
 the data is drawn in SVG, and a colour is one of sheet.css's classes.
 """
+import json
 import re
 import zlib
 from datetime import date
@@ -14,7 +15,7 @@ import boreale_site as boreale
 import quality_page
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, level_mark, link, listing, lit, marked, newest, number, on, said, said_of, site_root, size,
+from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, level_mark, link, listing, lit, marked, newest, number, on, rivals, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
@@ -58,6 +59,13 @@ def downloads(app: dict, catalog: dict) -> str:
         return f'<a class="button primary" href="{link(app["files"][0]["url"])}">{catalog["download"]}</a>'
     return "".join(f'<a class="button primary" href="{link(file["url"])}">{catalog["download_for"].replace("{console}", CONSOLES[file["console"]])}</a>'
                    for file in app["files"])
+
+
+def keep(app: dict, catalog: dict) -> str:
+    """The way into the visitor's own camp (camp.js); for each console, the version shown today."""
+    keys = " ".join(f'{app["id"]}@{file["console"]}' for file in app["files"])
+    return (f'<button class="button keep" type="button" data-keys="{keys}" data-versions="{text(json.dumps([file["version"] for file in app["files"]]))}" data-in="{attribute(catalog["camp_in"])}" hidden>'
+            f'{art.alone()}<span>{catalog["camp_add"]}</span></button>')
 
 
 def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
@@ -125,7 +133,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
       <p>{author(app, catalog)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p></div></div>
     {quality_page.risks(app, language, catalog, known)}
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{went}{answer(app, index, language, catalog)}{own_level(app, catalog)}</div>
-    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{"GitHub" if app.get("closed") else catalog["source"]}</a></div>
+    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{"GitHub" if app.get("closed") else catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
   </section>'''
@@ -237,8 +245,8 @@ def versions_of(app: dict, language: str, catalog: dict) -> str:
         f'{many(one)}{when(one["date"], language)}</li>' for one in lines) + "</ol>"
 
 
-def lives(app: dict, index: dict, language: str, catalog: dict) -> str:
-    life, versions = app.get("life"), versions_of(app, language, catalog)
+def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = "") -> str:
+    life, versions = app.get("life"), versions_of(app, language, catalog) + follow
     if not life:
         return section("life", catalog["versions_title"], versions)
     points, end = life["releases"], date.fromisoformat(index["date"])
@@ -298,13 +306,11 @@ def notes_of(file: dict, catalog: dict) -> str:
 def around(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
     apps = {one["id"]: one for one in index["apps"]}
     mates = [apps[name] for name in app.get("goes_with", []) if name in apps]
-    numbers = lambda one: {module["id"] for inside in insides(one) for module in inside["modules"]}   # noqa: E731
-    mine = numbers(app)
-    rivals = [one for one in by_date(index["apps"]) if one["id"] != app["id"] and mine & numbers(one)]
-    if not mates and not rivals:
+    apart = {one["id"]: one for file in marked(app) for one in rivals(app, by_date(on(index["apps"], file["console"])), file["console"])}.values()
+    if not mates and not apart:
         return ""
-    names = ", ".join(f'<a href="{home}app/{one["id"]}/">{text(one["name"])}</a>' for one in rivals)
-    clash = f'<p class="clash">{catalog["s_clash"].replace("{names}", names)}</p>' if rivals else ""
+    names = ", ".join(f'<a href="{home}app/{one["id"]}/">{text(one["name"])}</a>' for one in apart)
+    clash = f'<p class="clash">{catalog["s_clash"].replace("{names}", names)}</p>' if apart else ""
     return section("around", catalog["s_with"], (listing(mates, language, catalog, known, home) if mates else "") + clash, split=False)
 
 
@@ -383,8 +389,16 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     return found
 
 
-def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
-    """The parts of a sheet, for site/sheet.html."""
+def badge(app: dict, home: str, language: str, catalog: dict, url: str) -> str:
+    """For its author's README: the picture, and the line of Markdown to paste."""
+    line = f'[![{app["name"]} on Bivouac]({url}badge/{app["id"]}-card.svg)]({url}app/{app["id"]}/)'
+    return (f'<div class="badge"><img src="{site_root(home, language)}badge/{app["id"]}-card.svg" width="400" height="112" alt="{attribute(catalog["badge_alt"].replace("{name}", text(app["name"])))}" loading="lazy">'
+            f'<div><h3>{catalog["badge_title"]}</h3><p>{catalog["badge_text"]}</p><div class="actions"><button class="button copy" type="button" data-copy="{text(line)}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["badge_copy"]}</button>'
+            f'<a class="button" href="{home}data/#badges">{catalog["badge_more"]}</a></div></div></div>')
+
+
+def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str, url: str = "", follow: str = "") -> dict:
+    """The parts of a sheet, for site/sheet.html. `url` is the site's address, `follow` its feed's."""
     # Of the same category, and for the same console.
     console = app["files"][0]["console"]
     also = [one for one in by_date(on(index["apps"], console), console) if one["category"] == app["category"] and one["id"] != app["id"] and one["id"] not in app.get("goes_with", [])]
@@ -399,7 +413,8 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
         "quality": quality_page.scale(app, language, catalog, home),
         "changes": quality_page.changes(app, language, catalog),
         "touches": touches(app, language, catalog),
-        "life": lives(app, index, language, catalog),
+        "life": lives(app, index, language, catalog, follow and f'<div class="follow"><h3>{catalog["follow_title"]}</h3><p>{catalog["follow_text"]}</p>{follow}</div>'),
+        "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(newest(app), catalog),
         "around": around(app, index, language, catalog, known, home),
         "file_facts": landscape.rows(facts_of(app, language, catalog)),

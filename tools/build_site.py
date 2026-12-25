@@ -21,8 +21,12 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import boreale_site as boreale  # noqa: E402
+import camp_page  # noqa: E402
+import open_data  # noqa: E402
 import own_source  # noqa: E402
 import quality_page  # noqa: E402
+import releases  # noqa: E402
+import share  # noqa: E402
 import site_art as art  # noqa: E402
 import sheet_page  # noqa: E402
 from boreale_site import CODES, LANGUAGES, attribute, fill, folder, html_lang, landscape  # noqa: E402
@@ -33,6 +37,8 @@ SCHEMA = 1
 ADDRESS = "https://bivouac.boreale.dev/"
 ENTRY = {"key": "bivouac", "name": "Bivouac", "url": ADDRESS, "utm": "bivouac", "repo": None, "status": "preview"}
 NEW = 3                     # homebrews of each console on the home page
+# A need for each category, the plainest first (need_<category>).
+NEEDS = ("saves", "emulators", "streaming", "media", "themes", "controllers", "files", "games", "overlays", "launchers", "mods", "network", "stores", "system")
 # A catalogue's summaries come from another language's when it has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
 
@@ -86,6 +92,17 @@ def categories(apps: list, catalog: dict) -> list:
     return sorted(found.items(), key=lambda one: catalog.get(f"cat_{one[0]}", one[0]).lower())
 
 
+def needs(apps: list, catalog: dict, home: str) -> str:
+    """What a newcomer may want to do. Each leads to its category on the console chosen (site.js), the first one here."""
+    first, lines = next(iter(CONSOLES)), []
+    for category in NEEDS:
+        counts = {console: sum(app["category"] == category for app in on(apps, console)) for console in CONSOLES}
+        if any(counts.values()):
+            lines.append(f'<li data-category="{category}" data-counts="{attribute(json.dumps(counts))}"{"" if counts[first] else " hidden"}><a href="{home}apps/?category={category}">'
+                         f'{art.tile(category)}<span>{catalog[f"need_{category}"]}</span><small>{counts[first]}</small></a></li>')
+    return f'<ul class="needs">{"".join(lines)}</ul>'
+
+
 def rows_of_tents(apps: list, console: str, catalog: dict, home: str) -> str:
     """A console's camp: a place on the shore for each category, a tent for each homebrew."""
     places = []
@@ -130,8 +147,6 @@ def search_field(catalog: dict) -> str:
 
 def home_page(index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     apps = index["apps"]
-    camps = [(console, on(apps, console)) for console in MARKED if on(apps, console)]
-    tents = [lit(app, console) for console, inside in camps for app in inside]
     outside = {"ds": '<a href="https://db.universal-team.net">Universal-DB</a>', "wii": '<a href="https://oscwii.org">Open Shop Channel</a>'}
     return {
         "hero": f'<section class="hero">\n    <h1>{catalog["hero_title"]}</h1>\n    <p class="lede">{catalog["hero_lede"]}</p>\n'
@@ -141,8 +156,8 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
                 + landscape.scene(art.camp(), catalog["scene_label"]),
         "facts": landscape.facts((catalog[f"fact_{key}"], catalog[f"fact_{key}_text"]) for key in ("host", "account", "same")),
         "new": by_console(apps, language, catalog, known, home),
-        "camp_words": catalog["camp_text"].replace("{n}", f"<b>{sum(tents)}</b>").replace("{total}", str(len(tents))),
-        "camp": art.symbols() + "".join(rows_of_tents(inside, console, catalog, home) for console, inside in camps),
+        "needs": needs(apps, catalog, home), "mine": attribute(catalog["mine_new"]),
+        "start": landscape.rows((catalog[f"start_{key}"], catalog[f"start_{key}_text"]) for key in ("open", "cost", "go")),
         "answers": answers(catalog),
         "other": fill(catalog["q_other_text"].replace("{ds}", "{{ds}}").replace("{wii}", "{{wii}}"), outside),
     }
@@ -180,8 +195,13 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
     }
 
 
-def how_page(catalog: dict) -> dict:
+def how_page(index: dict, catalog: dict, home: str) -> dict:
+    apps = index["apps"]
+    camps = [(console, on(apps, console)) for console in MARKED if on(apps, console)]
+    tents = [lit(app, console) for console, inside in camps for app in inside]
     return {
+        "camp_words": catalog["camp_text"].replace("{n}", f"<b>{sum(tents)}</b>").replace("{total}", str(len(tents))),
+        "camp": art.symbols() + "".join(rows_of_tents(inside, console, catalog, home) for console, inside in camps),
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_how"]}</h1>\n    <p class="lede">{catalog["how_lede"]}</p>\n  </section>',
         "steps": landscape.steps((catalog[f"step_{key}"], catalog[f"step_{key}_text"]) for key in ("take", "open", "compare", "again")),
         "answers": answers(catalog),
@@ -210,6 +230,23 @@ def yours_page(index: dict, catalog: dict, home: str) -> dict:
     }
 
 
+def data_page(index: dict, catalog: dict, site: boreale.Site, home: str, root: str) -> dict:
+    """For those who write programs: every address, and an example of each badge."""
+    url, api = site.url, site.url + open_data.API
+    first = next((app for app in index["apps"] if (app.get("pictures") or {}).get("icon")), index["apps"][0])
+    copy = lambda address: releases.address(address, catalog)   # noqa: E731
+    lines = [("open_source", f"{api}source.json"), ("open_whole", f"{open_data.RAW}index.json"), ("open_light", f"{api}apps.json"), ("open_one", f"{api}app/{first['id']}.json"),
+             ("open_versions", f"{api}versions.json"), ("open_schema", f"{api}schema/apps.json"), ("open_feeds", site.address("en-US", "feed.xml"))]
+    badges = [("badge_small", ""), ("badge_large", "-card")]
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["data_title"]}</h1>\n    <p class="lede">{catalog["open_lede"]}</p>\n  </section>',
+        "addresses": landscape.rows((catalog[key], f'<p>{catalog[f"{key}_text"]}</p>{copy(address)}') for key, address in lines),
+        "badges": landscape.rows((catalog[key], f'<p><img src="{root}badge/{first["id"]}{css}.svg" alt="{attribute(catalog["badge_alt"].replace("{name}", text(first["name"])))}" loading="lazy"></p>{copy(f"{url}badge/{first["id"]}{css}.svg")}')
+                                 for key, css in badges),
+        "camp_link": copy(site.address("en-US", "camp/") + "#switch=" + ",".join(app["id"] for app in on(index["apps"], "switch")[:3])),
+    }
+
+
 def lost_page(catalog: dict, home: str) -> dict:
     return {"hero": f'<section class="hero hero-inner">\n    <h1>{catalog["lost_title"]}</h1>\n    <p class="lede">{catalog["lost_text"]}</p>\n'
                     f'    <div class="actions"><a class="button primary" href="{home}">{catalog["lost_back"]}</a></div>\n  </section>'}
@@ -229,17 +266,18 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     everything = {
         **catalog, **values, "lang": html_lang(language), "root": root, "home": home, "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
-        "og_locale": boreale.OG_LOCALES[language], "share_image": site.share_image(language, catalog["title_home"]),
+        "og_locale": boreale.OG_LOCALES[language], "share_image": values.get("share_image") or site.share_image(language, catalog["title_home"]),
         "indexing": site.indexing(language, path, hidden), "theme": landscape.theme(root if page == "home" else None),
-        "skip": site.skip(catalog), "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root),
-        "styles": f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "",
+        "skip": site.skip(catalog), "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root, exclude_hash="true"),
+        "styles": (f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "") + (f'<link rel="stylesheet" href="{root}assets/camp.css">' if page in ("camp", "news") else ""),
+        "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]),
         "header": landscape.header(site, language, catalog, root, "" if lost else path, latest=versions, github=GITHUB,
-                                   links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}#new"), ("nav_how", f"{home}how/")],
-                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "how": "nav_how"}.get(page)),
+                                   links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}news/"), ("nav_camp", f"{home}camp/", {"class": "nav-camp"}), ("nav_how", f"{home}how/")],
+                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "news": "nav_new", "camp": "nav_camp", "how": "nav_how"}.get(page)),
         "footer": landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}#new"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["nav_add"], f"{home}yours/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
-                                         (catalog["footer_data"], f"{GITHUB}/blob/main/docs/format.md"), (catalog["footer_issue"], f"{GITHUB}/issues")])]),
+                                         (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])]),
     }
     body = SITE / f"{page}.html"
     everything["body"] = fill(body.read_text(encoding="utf-8"), everything) if body.exists() else ""
@@ -271,38 +309,69 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     pictures(out, index, data)
     own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
     shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
+    open_data.publish(out, index, site)
+    shared = share.draw(out, index)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "how/", "quality/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "news/", "camp/", "how/", "quality/", "data/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
     for language, _, _, _ in LANGUAGES:
         catalog, words = catalogs[language], known[language]
 
-        def write(page: str, path: str, make, title: str, description: str, name: str = "index.html") -> None:
+        def write(page: str, path: str, make, title: str, description: str, name: str = "index.html", extra: str = "", image: str = "") -> None:
             # A sheet's links to the others climb out of its folder.
             home = (urlparse(site.url).path if page == "lost" else "../" * (path.count("/") + (1 if folder(language) else 0))) + folder(language)
             target = out / folder(language) / path / name
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(frame(site, versions, page, path, language, catalog, make(home), title, description), encoding="utf-8")
+            values = {"extra": extra, "share_image": image, **make(home)}
+            target.write_text(frame(site, versions, page, path, language, catalog, values, title, description), encoding="utf-8")
 
-        write("home", "", lambda home: home_page(index, language, catalog, words, home), catalog["title_home"], catalog["description_home"])
-        write("apps", "apps/", lambda home: apps_page(index, language, catalog, words, home), catalog["title_apps"], catalog["description_apps"])
+        def follow(path: str, page: str, title: str, apps: list, console: str = "") -> str:
+            """Writes a page's feed, and says where it is to the readers that look for it."""
+            (out / folder(language) / path).parent.mkdir(parents=True, exist_ok=True)
+            (out / folder(language) / path).write_text(releases.feed(site, apps, language, catalog, words, path, page, title, console), encoding="utf-8")
+            return releases.discover("../" * (page.count("/") + (1 if folder(language) else 0)) + folder(language), path, title)
+
+        def head(path: str) -> str:
+            up = "../" * (path.count("/") + (1 if folder(language) else 0)) + folder(language)
+            return f'<link rel="search" type="application/opensearchdescription+xml" title="Bivouac" href="{up}opensearch.xml">'
+
+        news = follow("feed.xml", "news/", f'{catalog["nav_new"]} · Bivouac', index["apps"])
+        (out / folder(language) / "opensearch.xml").write_text(open_data.opensearch(site, language, catalog), encoding="utf-8")
+        write("home", "", lambda home: home_page(index, language, catalog, words, home), catalog["title_home"], catalog["description_home"],
+              extra=head("") + releases.discover(folder(language) and "../" + folder(language), "feed.xml", f'{catalog["nav_new"]} · Bivouac') + open_data.website(language, catalog, site))
+        write("apps", "apps/", lambda home: apps_page(index, language, catalog, words, home), catalog["title_apps"], catalog["description_apps"], extra=head("apps/"))
         for console in consoles:
             words_of = lambda key: catalog[key].replace("{console}", CONSOLES[console])   # noqa: B023, E731
-            write("list", f"apps/{console}/", lambda home: list_page(index, console, language, catalog, words, home), f'{words_of("apps_for")} · Bivouac', words_of("description_list"))
-        write("how", "how/", lambda home: how_page(catalog), catalog["title_how"], catalog["how_lede"])
+            path, title = f"apps/{console}/", f'{words_of("apps_for")} · Bivouac'
+            found = follow(f"{path}feed.xml", path, title, on(index["apps"], console), console)
+            write("list", path, lambda home: list_page(index, console, language, catalog, words, home), title, words_of("description_list"), extra=head(path) + found)
+        write("news", "news/", lambda home: releases.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"].replace("{n}", str(releases.DAYS)), extra=news)
+        write("camp", "camp/", lambda home: camp_page.page(index, language, catalog, words, home), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"])
+        (out / folder(language) / "camp" / "rows.json").write_text(camp_page.rows(index, language, catalog, words, "../" * (2 if folder(language) else 1) + folder(language)), encoding="utf-8")
+        write("how", "how/", lambda home: how_page(index, catalog, home), catalog["title_how"], catalog["how_lede"])
         write("quality", "quality/", lambda home: quality_page.page(index, catalog, home), catalog["qual_page_title"], catalog["qual_lede"])
+        write("data", "data/", lambda home: data_page(index, catalog, site, home, home.removesuffix(folder(language))), f'{catalog["data_title"]} · Bivouac', catalog["open_lede"],
+              extra=open_data.dataset(index, language, catalog, site))
         write("yours", "yours/", lambda home: yours_page(index, catalog, home), catalog["title_own"], catalog["own_lede"])
         write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")
         for app in index["apps"]:
-            summary = words.get(app["summary"], app["summary"])
-            write("sheet", f"app/{app['id']}/", lambda home: sheet_page.page(app, index, language, catalog, words, home),
-                  f"{app['name']} · Bivouac", f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.")
+            path, summary = f"app/{app['id']}/", words.get(app["summary"], app["summary"])
+            title = f"{app['name']} · Bivouac"
+            found = follow(f"{path}feed.xml", path, title, [app])
+            feed = releases.address(site.address(language, f"{path}feed.xml"), catalog)
+            write("sheet", path, lambda home: sheet_page.page(app, index, language, catalog, words, home, site.url, feed),
+                  title, f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.",
+                  extra=found + open_data.program(app, summary, language, catalog, site), image=share.meta(site, app) if app["id"] in shared else "")
     (out / "sitemap.xml").write_text(site.sitemap(paths), encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")
     (out / "llms.txt").write_text(site.llms(
         catalogs["en-US"]["title_home"], catalogs["en-US"]["description_home"], {code: catalogs[code]["description_home"] for code in CODES},
-        [("index.json", "https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json", "the whole index, made again every day"),
+        [("index.json", f"{open_data.RAW}index.json", "the whole index, made again every day"),
          ("source.json", f"{site.url}api/1/source.json", "the same facts for an app: a list for each console, a file for each homebrew"),
          ("The open format", f"{GITHUB}/blob/main/docs/source.md", "how to read source.json, and how to publish a source of one's own"),
+         ("apps.json", f"{site.url}{open_data.API}apps.json", "a light list: names, versions, files, levels, risks"),
+         ("versions.json", f"{site.url}{open_data.API}versions.json", "the latest version of each homebrew, by console"),
+         ("feed.xml", f"{site.url}feed.xml", "the latest releases, an Atom feed"),
+         ("For other programs", f"{GITHUB}/blob/main/docs/interoperability.md", "every address, the badges, the feeds and the link of a camp"),
          ("Its format", f"{GITHUB}/blob/main/docs/format.md", "the fields of index.json"),
          ("The quality scale", f"{GITHUB}/blob/main/docs/quality.md", "the levels, their rules and the risks"),
          ("The rules", f"{GITHUB}/blob/main/docs/rules.md", "what is listed, what is not, and what a sheet claims")]), encoding="utf-8")

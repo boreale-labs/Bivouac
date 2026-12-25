@@ -57,6 +57,11 @@ def small(lit: bool, size: int = 1) -> str:
     return f'<svg class="tent {name} size-{size}" viewBox="0 0 40 30" aria-hidden="true"><use href="#tent-{name}"/></svg>'
 
 
+def alone() -> str:
+    """A small tent by itself, where the page repeats none."""
+    return f'<svg class="tent" viewBox="0 0 40 30" aria-hidden="true">{SMALL}{SMALL_LIGHT}</svg>'
+
+
 # ---- A level: a mountain in three slopes, filled up to the one reached. A risk: a triangle, whatever its colour.
 
 def peak(level: int) -> str:
@@ -76,31 +81,55 @@ WARNING = ('<svg class="warning" viewBox="0 0 24 22" aria-hidden="true"><path cl
 LAND = 306                  # where the tent stands, of 360
 
 
-def ridge(rolls: random.Random, step: int, low: int, high: int) -> str:
-    """A line of mountains over the whole drawing, its summits between `low` and `high`."""
+def ridge(rolls: random.Random, step: int, low: int, high: int) -> list:
+    """The summits and the valleys of a line of mountains over the whole drawing, between `low` and `high`."""
     points, x, up = [], -step, True
     while x < 1440 + 2 * step:
         height = rolls.randint(*((low + high) // 2, high) if up else (low, (low + high) // 2))
-        points.append(f"{x} {LAND - height}")
+        points.append((x, LAND - height))
         x, up = x + rolls.randint(step * 7 // 10, step * 13 // 10), not up
-    return f'M-200 360V{LAND - low}L{"L".join(points)}L1640 360Z'
+    return [(-200, 360), (-200, LAND - low), *points, (1640, 360)]
+
+
+def path(points: list) -> str:
+    return "M" + "L".join(f"{x} {y}" for x, y in points) + "Z"
+
+
+def mountains(name: str) -> tuple:
+    """What is drawn of one homebrew, always the same for the same name: its stars, its far mountains, its near ones, and the rest of the dice."""
+    rolls = random.Random(name)
+    stars = [(rolls.randint(0, 1440), rolls.randint(8, 190), rolls.choice((.8, 1, 1.4))) for _ in range(46)]
+    return stars, ridge(rolls, 112, 70, 178), ridge(rolls, 88, 18, 74), rolls
+
+
+def ridges(name: str) -> tuple:
+    """Its two lines of mountains, to draw elsewhere than on its sheet."""
+    _, far, near, _ = mountains(name)
+    return path(far), path(near)
 
 
 def land(name: str, bright: bool) -> str:
     """The mountains of one homebrew, always the same for the same name, and its tent: lit when it is up to date."""
-    rolls = random.Random(name)
-    stars = "".join(f'<circle cx="{rolls.randint(0, 1440)}" cy="{rolls.randint(8, 190)}" r="{rolls.choice((.8, 1, 1.4))}"/>' for _ in range(46))
-    far, near = ridge(rolls, 112, 70, 178), ridge(rolls, 88, 18, 74)
+    stars, far, near, rolls = mountains(name)
+    stars = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in stars)
     pines = "".join(landscape.pine(x, height).replace("s-build-2", "l-tree").replace("s-build", "l-tree") for x, height in
                     ((774 - rolls.randint(0, 14), rolls.randint(46, 62)), (798, rolls.randint(28, 38)), (972 + rolls.randint(0, 16), rolls.randint(38, 56))))
     pines = f'<g transform="translate(0 {LAND - GROUND})">{pines}</g>'
     light = (f'<circle class="b-halo" cx="884" cy="{LAND - 26}" r="96" fill="url(#l-glow)"/>', f'<path class="s-window" d="M871 {LAND}Q881 {LAND - 26} 884 {LAND - 50}Q887 {LAND - 26} 897 {LAND}Z"/>') if bright else ("", "")
     return ('<svg class="land" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
             '<defs><radialGradient id="l-glow"><stop class="s-glow-in"/><stop class="s-glow-out" offset="1"/></radialGradient></defs>'
-            f'<g class="l-stars">{stars}</g><path class="l-far" d="{far}"/><path class="l-near" d="{near}"/>{pines}{light[0]}'
+            f'<g class="l-stars">{stars}</g><path class="l-far" d="{path(far)}"/><path class="l-near" d="{path(near)}"/>{pines}{light[0]}'
             f'<path class="l-tent" d="M832 {LAND + 4}Q868 {LAND - 28} 884 {LAND - 66}Q900 {LAND - 28} 936 {LAND + 4}Z"/>'
             f'<path class="l-tree" d="M882.800 {LAND - 74}h2.400v11h-2.400z"/>{light[1]}'
             f'<path class="l-ground" d="M-200 360V{LAND + 16}Q60 {LAND + 26} 330 {LAND + 14}T884 {LAND}T1640 {LAND + 22}V360Z"/></svg>')
+
+
+def clearing() -> str:
+    """The night behind a visitor's own camp: camp.js pitches their tents in front."""
+    stars, far, near, _ = mountains("bivouac")
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in stars)
+    return (f'<svg class="clearing" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g class="k-stars">{dots}</g>'
+            f'<path class="k-far" d="{path(far)}"/><path class="k-near" d="{path(near)}"/></svg>')
 
 
 # ---- What a homebrew can reach, drawn on a console.
