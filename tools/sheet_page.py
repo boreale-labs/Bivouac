@@ -13,8 +13,8 @@ from itertools import groupby
 import boreale_site as boreale
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, STATES, author, by_date, form, link, listing, newest, number, said, site_root, size, state, text, tile, tint,
-                        when)
+from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, link, listing, lit, marked, newest, number, on, said, said_of, site_root, size,
+                        state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
 NOTES = 8                   # blocks of an author's notes shown at once
@@ -42,9 +42,8 @@ def section(name: str, title: str, body: str, lede: str = "", split: bool = True
 # ---- The top: who it is, its answer, its file, three numbers.
 
 def sky(app: dict) -> str:
-    """The opening of the page's sky: this homebrew's own camp, lit when it is up to date."""
-    bright = all(file["status"] == "up-to-date" for file in app["files"])
-    return f'<div class="sky sky-own {tint(app)}">\n  {art.land(app["id"], bright)}'
+    """The opening of the page's sky: this homebrew's own camp, lit unless a file may crash or cannot tell."""
+    return f'<div class="sky sky-own {tint(app)}">\n  {art.land(app["id"], lit(app))}'
 
 
 def downloads(app: dict, catalog: dict) -> str:
@@ -56,14 +55,22 @@ def downloads(app: dict, catalog: dict) -> str:
 
 
 def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
-    """The one answer, or each console's; what it means when it is not good news."""
-    files, kinds = app["files"], {file["status"] for file in app["files"]}
+    """The one answer, or each console's; what it means when it is not good news. On a PlayStation, what the
+    file is and the system versions its author gives: there is no other answer there."""
+    files, stations = marked(app), [file for file in app["files"] if file["console"] not in MARKED]
+    kinds = {file["status"] for file in files}
     read_on = catalog["answer_read"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
-    lines = [(state(files[0]["status"], catalog), files[0]["status"])] if len(kinds) == 1 else [
+    lines = [(state(files[0]["status"], catalog, f'{CONSOLES[files[0]["console"]]}: ' if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
         (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
     words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" else "")
                     for line, status in lines)
-    return f'<div class="answer">{words}<p class="read">{read_on}</p></div>'
+    # The same words once, when both consoles have them.
+    same = len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog)) for file in stations}) == 1
+    for file in stations[:1] if same else stations:
+        name = f'{CONSOLES[file["console"]]}: ' if len(app["files"]) > 1 and not same else ""
+        words += f'<p class="answer-state">{said_of(file, catalog, name)}</p>{firmware_line(file, catalog)}'
+    read = any(file.get("opened", True) for file in app["files"])
+    return f'<div class="answer">{words}{f'<p class="read">{read_on}</p>' if read else ""}</div>'
 
 
 def figures(app: dict, language: str, catalog: dict) -> str:
@@ -94,7 +101,7 @@ def shots(app: dict, root: str, catalog: dict) -> str:
 
 
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    file, root = newest(app), site_root(home, language)
+    file, root, console = newest(app), site_root(home, language), app["files"][0]["console"]
     category = catalog.get(f'cat_{app["category"]}', app["category"])
     different = {one["url"]: one for one in app["files"]}
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
@@ -102,7 +109,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     after = app.get("replaced_by")
     went = (f'<p class="needs">{catalog["s_after"].replace("{name}", f"""<a href="{link(after["url"])}">{text(after["name"])}</a>""")}</p>' if after else "")
     return f'''<section class="hero hero-inner sheet">
-    <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/?category={app["category"]}">{category}</a></p>
+    <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{text(app["name"])}</h1>
       <p>{author(app, catalog)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p></div></div>
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{went}{answer(app, index, language, catalog)}</div>
@@ -171,7 +178,9 @@ def touches(app: dict, language: str, catalog: dict) -> str:
         card = f'<div class="card-files"><h3>{catalog["s_card"]}</h3><p>{total}</p><ul>{"".join(shown)}</ul>{more}</div>'
     names = [catalog[f"s_reach_{group}"] for group in REACH if group in found] + ([catalog["s_card"]] if first else [])
     drawing = art.console(found | ({"card"} if first else set()), attribute(f'{catalog["s_drawing"]} {", ".join(names)}.'))
-    return section("touch", catalog["s_touch"], f'<div class="touch">{drawing}<div class="touch-words">{"".join(parts)}</div>{card}</div>',
+    # Only what is read in a Switch file: said when there is another one.
+    title = catalog["s_touch"] + (" (Switch)" if len(marked(app)) < len(app["files"]) else "")
+    return section("touch", title, f'<div class="touch">{drawing}<div class="touch-words">{"".join(parts)}</div>{card}</div>',
                    f'<p>{catalog["s_touch_text"]}</p>', split=False)
 
 
@@ -295,14 +304,29 @@ def hash_row(file: dict, catalog: dict, name: str = "") -> str:
             f'<button class="copy" type="button" data-copy="{digest}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["copy"]}</button></div>')
 
 
+def firmware_line(file: dict, catalog: dict, name: str = "") -> str:
+    """The system versions its author gives, and the sentence they come from. On a PlayStation, that none is given
+    is said too: it is the first thing to know there."""
+    limits = file.get("firmware") or {}
+    line = ""
+    if "min" in limits or "max" in limits:
+        key = "s_from" if "max" not in limits else "s_until" if "min" not in limits else "s_between"
+        line = f'<p>{name}{catalog[key].replace("{min}", text(limits.get("min", ""))).replace("{max}", text(limits.get("max", "")))}</p>'
+    if limits.get("source"):
+        return line + f'<blockquote class="fw-said" lang="en">“{text(limits["source"])}”</blockquote>'
+    return line or (f'<p>{name}{catalog["fw_none"]}</p>' if file["console"] not in MARKED else "")
+
+
 def firmware(files: list, catalog: dict) -> str:
-    """The system versions its author gives, for each console that has any."""
+    return "".join(firmware_line(file, catalog, f'{CONSOLES[file["console"]]}: ' if len(files) > 1 else "") for file in files)
+
+
+def kinds_of(files: list, catalog: dict) -> str:
+    """What each PlayStation file is, and how we know."""
     lines = []
     for file in files:
-        if limits := file.get("firmware"):
-            key = "s_from" if "max" not in limits else "s_until" if "min" not in limits else "s_between"
-            line = catalog[key].replace("{min}", text(limits.get("min", ""))).replace("{max}", text(limits.get("max", "")))
-            lines.append(f'<p>{f"{CONSOLES[file["console"]]}: " if len(files) > 1 else ""}{line}</p>')
+        how = "kind_large" if not file.get("opened", True) else "kind_told" if file["kind"] == "bin" else "kind_read"
+        lines.append(f'<p>{f"{CONSOLES[file["console"]]}: " if len(files) > 1 else ""}<b>{catalog[f"kind_{file["kind"]}"]}</b>. {catalog[how]}</p>')
     return "".join(lines)
 
 
@@ -322,15 +346,20 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     files, repository = app["files"], app["repository"]
     different = {file["url"]: file for file in files}
     name = lambda file: CONSOLES[file["console"]] if len(different) > 1 else ""   # noqa: E731
-    built = {file["status"]: catalog[f'built_{STATES.get(file["status"], "unknown")}'] for file in files}
-    found = [(catalog["built"], "".join(f"<p>{line}</p>" for line in built.values()) + programs(files, catalog)),
-             (catalog["console"], f'<p>{catalog["console_both" if len(files) > 1 else f"""console_{files[0]["console"]}"""]}</p>' + firmware(files, catalog))]
+    marks, stations = marked(app), [file for file in files if file["console"] not in MARKED]
+    built = {file["status"]: catalog[f'built_{STATES.get(file["status"], "unknown")}'] for file in marks}
+    found = []
+    if marks:
+        found += [(catalog["built"], "".join(f"<p>{line}</p>" for line in built.values()) + programs(marks, catalog)),
+                  (catalog["console"], f'<p>{catalog["console_both" if len(marks) > 1 else f"""console_{marks[0]["console"]}"""]}</p>' + firmware(marks, catalog))]
+    if stations:
+        found += [(catalog["kind_title"], kinds_of(stations, catalog)), (catalog["fw_title"], firmware(stations, catalog))]
     spoken = sorted({code for one in insides(app) for code in one["languages"]}, key=lambda code: OWN.get(code, code).lower())
     if spoken:
         found.append((catalog["s_languages"], ", ".join(f'<span lang="{code}">{OWN.get(code, code)}</span>' for code in spoken)))
-    same = all(file["digest_published"] for file in files)
+    same, closed = all(file["digest_published"] for file in files), any(not file.get("opened", True) for file in files)
     found.append((catalog["hash"].replace("SHA-256", '<span class="whole">SHA-256</span>'), "".join(hash_row(file, catalog, name(file)) for file in different.values())
-                  + f'<p>{catalog["hash_same" if same else "hash_own"]}</p>'))
+                  + f'<p>{catalog["hash_given" if closed else "hash_same" if same else "hash_own"]}</p>'))
     if all(file.get("attested") for file in files):
         found.append((catalog["attested"], catalog["attested_text"]))
     licence = repository["license"]
@@ -344,10 +373,12 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     """The parts of a sheet, for site/sheet.html."""
-    also = [one for one in by_date(index["apps"]) if one["category"] == app["category"] and one["id"] != app["id"] and one["id"] not in app.get("goes_with", [])]
+    # Of the same category, and for the same console.
+    console = app["files"][0]["console"]
+    also = [one for one in by_date(on(index["apps"], console), console) if one["category"] == app["category"] and one["id"] != app["id"] and one["id"] not in app.get("goes_with", [])]
     # Not always the same ones on every sheet of a category: they start from this homebrew's own place.
     turn = zlib.crc32(app["id"].encode()) % len(also) if also else 0
-    also = by_date((also[turn:] + also[:turn])[:ALSO])
+    also = by_date((also[turn:] + also[:turn])[:ALSO], console)
     return {
         "sky": sky(app),
         "hero": hero(app, index, language, catalog, known, home),
@@ -358,6 +389,6 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
         "notes": notes_of(newest(app), catalog),
         "around": around(app, index, language, catalog, known, home),
         "file_facts": landscape.rows(facts_of(app, language, catalog)),
-        "also": section("also", catalog["also_title"], listing(also, language, catalog, known, home), split=False) if also else "",
+        "also": section("also", catalog["also_title"], listing(also, language, catalog, known, home, console=console), split=False) if also else "",
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }

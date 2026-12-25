@@ -51,6 +51,7 @@
 .answer { display: grid; gap: 4px; max-width: 56ch; }
 .answer-state { font-size: 1.1875rem; }
 .answer p + .answer-state { margin-top: 10px; }
+.fw-said { margin: 2px 0 0; padding-left: 14px; border-left: 2px solid var(--line); color: var(--muted); font-size: 1rem; }
 .answer .read { color: var(--muted); font-size: 0.9375rem; }
 .sheet-get { padding-top: 28px; }
 .sheet-get .actions { margin-top: 0; }

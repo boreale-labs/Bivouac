@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset=".github/readme/banner-light.webp">
-  <img src=".github/readme/banner-dark.webp" alt="Bivouac: an index of console homebrew" width="760">
+  <img src=".github/readme/banner-dark.webp" alt="Bivouac: An index of homebrew for the Switch, the Switch 2, the PS4 and the PS5" width="760">
 </picture>
 
 </div>

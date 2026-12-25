@@ -1,0 +1,18 @@
+  <section class="section" id="catalogue">
+    <form class="filters" role="search" aria-label="{{filters_label}}" data-found="{{found_words}}" data-console="{{console}}">
+      <div class="filters-top">
+        <div class="filters-words">{{search_field}}</div>
+        {{only}}
+      </div>
+      <fieldset class="chips"><legend class="sr">{{filter_category}}</legend>{{chips}}</fieldset>
+      <div class="filters-end">
+        <p class="found" role="status">{{found_all}}</p>
+        <label class="sort"><span>{{sort_label}}</span><select name="sort"><option value="">{{sort_date}}</option><option value="name">{{sort_name}}</option><option value="downloads">{{s_sort}}</option></select></label>
+      </div>
+    </form>
+    {{list}}
+    <div class="none" hidden>
+      <svg class="tent dark" viewBox="0 0 40 30" aria-hidden="true"><path class="b-tent" d="M1 30Q14 19 20 4Q26 19 39 30Z"/><path class="b-pole" d="M19.2 0h1.6v6h-1.6z"/></svg>
+      <h2>{{none_title}}</h2><p>{{none_text}}</p><button class="button" type="button">{{none_reset}}</button>
+    </div>
+  </section>
