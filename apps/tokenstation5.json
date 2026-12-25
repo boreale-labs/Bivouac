@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tokenstation5",
+  "name": "TokenStation5",
+  "summary": "Runs language models on the console, and chats with them",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1418773378,
+    "name": "ThatRetiredDude/TokenStation5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99555.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "Set a key in its settings, so that not everyone on the network can use it.",
+  "features": [
+    "You can speak to it with the controller",
+    "Other devices on the network can use it too"
+  ],
+  "reviewed": "2026-12-25"
+}

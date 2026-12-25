@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "control4free",
+  "name": "Control4Free",
+  "summary": "Uses a phone or a computer as a PS4 controller",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1405757769,
+    "name": "MoHadiShibli/Control4Free"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Control4Free-*[0-9].pkg",
+      "kind": "pkg",
+      "firmware": {
+        "source": "Tested on firmware 10.01, 11.02, 13.02, 13.04 and 13.52; the"
+      }
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Works in the menus, at sign-in and in games",
+    "Up to four more controllers",
+    "Nothing to install on the phone or the computer"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "Anyone on your network can take a free controller.",
+      "source": "https://github.com/MoHadiShibli/Control4Free/blob/f18f4a80c05bee31a354a5792b47f4aafe71bfdd/README.md?plain=1#L158",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

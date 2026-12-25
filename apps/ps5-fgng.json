@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5-fgng",
+  "name": "FGNG",
+  "summary": "Adds generated frames to PS5 games, to make them smoother",
+  "category": "system",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1476748221,
+    "name": "Swordpdf/ps5-fgng"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-fg-ng-*.[0-9].elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "From 30 to 60 frames per second, or up to 120 on a 120 Hz screen",
+    "Set from the game's menu or from a phone"
+  ],
+  "reviewed": "2026-12-25"
+}

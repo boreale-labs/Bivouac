@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "remotepad",
+  "name": "RemotePad",
+  "summary": "Uses a phone or a computer as a PS4 controller",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 948876222,
+    "name": "xfangfang/remotePad"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "remote_pad.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Unfinished, says its author: not all games work.",
+  "features": [
+    "For several players on one console, without buying controllers",
+    "Over the network or USB"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "prefbar",
+  "name": "PrefBar",
+  "summary": "Shows temperatures, load and frame rate over a game",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1421359335,
+    "name": "X1NONs/PrefBar"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PrefBar-complete_V*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Works without etaHEN or kstuff",
+    "Set from a phone's or a computer's browser"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "The Web Control Center has no authentication and listens on all IPv4 interfaces.",
+      "source": "https://github.com/X1NONs/PrefBar/blob/aa0a660f4718a605b07536499b0fa950107de6e8/README.md?plain=1#L71",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

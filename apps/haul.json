@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "haul",
+  "name": "Haul",
+  "summary": "Sorts games between the console, USB drives and a computer",
+  "category": "files",
+  "purposes": [
+    "usb-transfer",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1481901132,
+    "name": "Dang3rZone/Haul"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "haul.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "Tested on PS5 firmware 13.00"
+      }
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Shows what takes up space on each drive",
+    "Moves games and makes backups of them",
+    "Removes languages you do not need"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "Haul has no login. While it runs, anyone on your network can open it",
+      "source": "https://github.com/Dang3rZone/Haul/blob/8c3dce82751ed1a795f3712b491a42a329f6a91e/README.md?plain=1#L69",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

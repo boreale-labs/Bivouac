@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "bluev",
+  "name": "BlueV",
+  "summary": "Plays the PS5's sound on a Bluetooth speaker or headphones",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1432067260,
+    "name": "0xZ3n0x/BlueV"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "bluev.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "With a USB adapter, or the console's own chip",
+    "Remembers the devices it has met"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "The control page has no password. By default anyone on your network can open it, so use",
+      "source": "https://github.com/0xZ3n0x/BlueV/blob/a61763bd24e0ca269610b46cd010bff07de6ea29/README.md?plain=1#L82",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

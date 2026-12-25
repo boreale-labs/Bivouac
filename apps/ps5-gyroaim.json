@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "ps5-gyroaim",
+  "name": "GyroAim",
+  "summary": "Aims by moving the controller, in any game",
+  "category": "controllers",
+  "purposes": [
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 1414855440,
+    "name": "jmelovich/ps5-gyroaim"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99510.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Verified on a PS5 CFI-2015, firmware 13.20, with kstuff-lite 1.11 and"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "know": "It writes into the running game's memory: save your progress first, and do not use it online.",
+  "features": [
+    "Active only while you hold the trigger you chose",
+    "Set from a phone while the game runs"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "**There is no authentication.** Anyone on your network can open the portal and",
+      "source": "https://github.com/jmelovich/ps5-gyroaim/blob/3c62ed7041cdc6e113a1c6fcd523b3a1c146ea58/README.md?plain=1#L184",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

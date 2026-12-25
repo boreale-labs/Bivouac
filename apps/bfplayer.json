@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bfplayer",
+  "name": "BFplayer",
+  "summary": "Media library and player for films, series and music",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1310511215,
+    "name": "ItsBlurf/BFplayer"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "bfplayer-standalone.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Sorts seasons, music and playlists",
+    "Adds its own tile to the console's Media section"
+  ],
+  "reviewed": "2026-12-25"
+}

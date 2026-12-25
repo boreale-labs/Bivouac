@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "playbridge",
+  "name": "PlayBridge",
+  "summary": "Shows the PS5's games on a Windows computer",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1438704936,
+    "name": "ramalhoboss/PlayBridge"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PlayBridge.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and a Windows computer",
+  "features": [
+    "Up to 4K, without a capture card",
+    "Without an account for remote play"
+  ],
+  "reviewed": "2026-12-25"
+}

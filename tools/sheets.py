@@ -17,21 +17,23 @@ CONSOLES = ("switch", "switch2", "ps4", "ps5")
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
-PURPOSES = ("account-activation", "achievements", "arcade-game", "bluetooth-audio", "bluetooth-controllers", "bootloader-settings", "chat",
-            "cheats", "clocks", "cloud-gaming", "console-details", "debugger", "dns-server", "dns-tester", "docked-mode", "drawing",
-            "emulator-3ds", "emulator-amiga", "emulator-arcade", "emulator-dreamcast", "emulator-ds", "emulator-game-boy",
-            "emulator-gamecube", "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pico-8", "emulator-playstation",
-            "emulator-ps2", "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-wii", "emulator-wii-u",
-            "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "file-manager", "file-server", "frame-rate", "ftp-server",
-            "game-dumper", "game-engine", "game-images", "game-language", "game-mods", "game-mounter", "game-patches", "game-plugins",
-            "game-updates", "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu",
-            "homebrew-store", "kernel-patches", "language-model", "linux", "live-tv", "local-play", "media-server-client", "memory-editor",
-            "mii-editor", "module-manager", "music-player", "overlay-loader", "overlay-menu", "package-installer", "payload-launcher",
-            "payload-loader", "pc-streaming", "platform-game", "play-times", "pokemon-tools", "profile-pictures", "puzzle-game",
-            "remote-control", "remote-play", "remote-shell", "rhythm-game", "role-playing-game", "rom-library", "save-editor",
-            "save-manager", "screen-capture", "screen-colours", "screen-lights", "screenshot-sharing", "shooter-game", "strategy-game",
-            "system-libraries", "system-log", "system-monitor", "text-editor", "title-manager", "usb-controllers", "usb-transfer",
-            "video-player", "video-sites", "volume", "web-browser", "windows-games", "youtube")
+PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "bluetooth-audio", "bluetooth-controllers",
+            "book-reader", "bootloader-settings", "button-remapping", "chat", "cheats", "clocks", "cloud-gaming", "console-details",
+            "controller-lights", "debugger", "discord-status", "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds",
+            "emulator-amiga", "emulator-arcade", "emulator-dreamcast", "emulator-ds", "emulator-game-boy", "emulator-gamecube",
+            "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pico-8", "emulator-playstation", "emulator-ps2", "emulator-ps3",
+            "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360",
+            "exploit-launcher", "file-manager", "file-server", "frame-rate", "ftp-server", "game-dumper", "game-engine", "game-images",
+            "game-language", "game-mods", "game-mounter", "game-patches", "game-picker", "game-plugins", "game-updates", "home-automation",
+            "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu", "homebrew-store",
+            "image-generator", "input-display", "kernel-patches", "language-model", "linux", "live-broadcast", "live-tv", "local-play",
+            "media-requests", "media-server-client", "memory-editor", "mii-editor", "module-manager", "motion-aiming", "music-player",
+            "overlay-loader", "overlay-menu", "package-installer", "parental-control", "payload-launcher", "payload-loader", "pc-streaming",
+            "platform-game", "play-times", "pokemon-tools", "profile-pictures", "puzzle-game", "racing-game", "remote-control", "remote-play",
+            "remote-shell", "rhythm-game", "role-playing-game", "rom-library", "sandbox-game", "save-editor", "save-manager",
+            "screen-capture", "screen-colours", "screen-lights", "screenshot-sharing", "shooter-game", "strategy-game", "system-libraries",
+            "system-log", "system-monitor", "text-editor", "title-manager", "usb-controllers", "usb-transfer", "video-player", "video-sites",
+            "volume", "weather", "web-browser", "windows-games", "youtube")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.

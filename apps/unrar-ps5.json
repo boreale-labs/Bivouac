@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "unrar-ps5",
+  "name": "unrar-ps5",
+  "summary": "Extracts RAR and 7z archives on the console",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1259595771,
+    "name": "bizkut/unrar-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "unrar_ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-25"
+}
