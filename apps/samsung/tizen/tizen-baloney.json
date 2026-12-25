@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-baloney",
+  "name": "Baloney",
+  "summary": "Bluffing quiz: type a fake answer to a true fact, then vote for the real one",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511686865,
+    "name": "duntik/tizen_game_baloney"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Baloney.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Points for the truth and for every player fooled",
+    "A Daily Paper mode with the remote alone",
+    "Each question has a source to check it"
+  ],
+  "shots": [
+    "brekhnya/docs/screenshots/01-home-en.png",
+    "brekhnya/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-geo",
+  "name": "Geo",
+  "summary": "Geography quiz: name the country from its flag, outline, place on the map or capital",
+  "category": "games",
+  "purposes": [
+    "local-play",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1511373018,
+    "name": "duntik/tizen_game_geo"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Geo.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer or phone to install it from; phones are optional",
+  "features": [
+    "A daily game and free play by topic, region and level",
+    "The whole family can answer on phones"
+  ],
+  "shots": [
+    "geo/docs/screenshots/01-home-en.png",
+    "geo/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

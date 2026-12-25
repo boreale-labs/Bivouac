@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "tizen-codewords",
+  "name": "Codewords",
+  "summary": "Word-association game for two teams on a 5×5 board, with the key on the captains' phones",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511588788,
+    "name": "duntik/tizen_game_codewords"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Codewords.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Captains type one-word clues on their phones",
+    "Teams pick words on phones or with the remote"
+  ],
+  "shots": [
+    "codenames/docs/screenshots/01-home-en.png",
+    "codenames/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}
