@@ -1,5 +1,5 @@
 """What other programs read on the site (docs/interoperability.md): a light list of
-every console and the versions alone, a badge to put in a README, the browsers'
+every console, the versions alone and what changed lately, a badge to put in a README, the browsers'
 search, and the facts a search engine reads in a page. An app that installs reads
 the open format instead (own_source.py, docs/source.md).
 
@@ -7,6 +7,7 @@ Addresses hold: api/<schema>/ stays as long as something reads that schema.
 """
 import json
 import re
+from datetime import date, timedelta
 
 import quality
 import site_art as art
@@ -15,6 +16,7 @@ from colours import GROUND, LIGHT, SOFT, TEXT, night, written
 from site_parts import CONSOLES, STATES, lit, marked, rank, text
 
 SCHEMA = 1
+CHANGES = 90                # days of the journal in changes.json
 API = f"api/{SCHEMA}/"
 RAW = "https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/"
 NAMES = {"up": "up to date", "risk": "may crash", "unknown": "not verifiable"}
@@ -47,6 +49,13 @@ def light(app: dict, url: str) -> dict:
 
 def versions(index: dict) -> dict:
     return {f'{app["id"]}@{file["console"]}': file["version"] for app in index["apps"] for file in app["files"]}
+
+
+def changes(index: dict) -> dict:
+    """What the journal says of the last CHANGES days, the latest first. `at`: when the index was made, to the second, which a
+    reader keeps to know the next time what is new to them."""
+    since = str(date.fromisoformat(index["date"]) - timedelta(days=CHANGES))
+    return {"at": index["journal"]["at"], "changes": [one for one in index["journal"]["changes"] if one["at"] >= since]}
 
 
 def problems(value, schema: dict, root: dict = None, where: str = "") -> list:
@@ -180,15 +189,16 @@ def dataset(index: dict, language: str, catalog: dict, site) -> str:
 def check(out) -> list:
     """What each list of the built site's api/ has against its schema; source.py checks the other files."""
     folder = out / API
-    return [f"{API}{name}.json: {one}" for name in ("apps", "versions")
+    return [f"{API}{name}.json: {one}" for name in ("apps", "versions", "changes")
             for one in problems(json.loads((folder / f"{name}.json").read_text(encoding="utf-8")), json.loads((folder / "schema" / f"{name}.json").read_text(encoding="utf-8")))]
 
 
 def publish(out, index: dict, site) -> None:
-    """The two lists and the badges, in the built site. The files of the open format beside them are own_source.py's."""
+    """The three lists and the badges, in the built site. The files of the open format beside them are own_source.py's."""
     url, head = site.url, {"schema": SCHEMA, "date": index["date"]}
     write(out / API / "apps.json", {**head, "apps": [light(app, url) for app in index["apps"]]})
     write(out / API / "versions.json", {**head, "versions": versions(index)})
+    write(out / API / "changes.json", {**head, **changes(index)})
     (out / "badge").mkdir(exist_ok=True)
     for app in index["apps"]:
         said, colour = answer(app)
