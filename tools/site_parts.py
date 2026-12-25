@@ -263,7 +263,7 @@ def by_letter(names: list, catalog: dict, looking: str, count: str) -> str:
         letters.setdefault(letter(name), []).append(line)
     tiles = "".join(f'<details><summary>{key} <small>{len(lines)}</small></summary><ul class="names">{"".join(lines)}</ul></details>' for key, lines in sorted(letters.items()))
     label = html.escape(looking, quote=True)
-    return (f'<div class="by-letter"><form class="filters-words names-find" role="search" hidden><input type="search" name="q" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
+    return (f'<div class="by-letter"><form class="filters-words names-find" role="search" hidden><input type="search" name="q" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
             f'spellcheck="false" enterkeyhint="search"></form><p class="names-said" role="status" data-found="{html.escape(count, quote=True)}" data-none="{html.escape(catalog["names_none"], quote=True)}"></p>'
             f'<ul class="names names-found" hidden></ul><div class="letters">{tiles}</div></div>')
 

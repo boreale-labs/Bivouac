@@ -53,6 +53,6 @@ def page(index: dict, language: str, catalog: dict) -> dict:
         # The language of api/1/text/, which has none for English.
         "texts": "" if language == "en-US" else language,
         "clearing": art.clearing(), "drawn": "".join(f'<span data-drawn="{name}">{drawing}</span>' for name, drawing in drawn.items()),
-        "picker": f'<div class="pick-top"><fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{choice}</fieldset>'
-                  f'<div class="filters-words"><input type="search" id="compare-find" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" spellcheck="false"></div></div>',
+        "picker": f'<div class="pick-top" data-audience="filter"><fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{choice}</fieldset>'
+                  f'<div class="filters-words"><input type="search" id="compare-find" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" spellcheck="false"></div></div>',
     }

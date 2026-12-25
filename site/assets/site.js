@@ -31,6 +31,7 @@
       button.hidden = false;
       button.addEventListener("click", async () => {
         try { await navigator.clipboard.writeText(button.dataset.copy); } catch { return; }
+        window.borealeCount?.("copy", button.closest("[id]")?.id);
         button.textContent = button.dataset.done;
         button.classList.add("done");
         setTimeout(() => { button.textContent = label; button.classList.remove("done"); }, 1800);
@@ -235,6 +236,7 @@
     event.preventDefault();
     const next = Math.min(most, list.children.length);
     most = Infinity;
+    window.borealeCount?.("more", "list");
     if (await update()) list.children[next]?.querySelector("a").focus();
   });
 
@@ -253,6 +255,7 @@
     // The words are looked for as the search over every console does, and answered in its order.
     const answer = now.q ? finds.engine.search(finds.ready, now.q, filters.dataset.console) : null;
     const place = answer && new Map(answer.apps.map(({ id }, at) => [id, at]));
+    if (answer) filters.elements.q.dataset.audienceFound = answer.apps.length;
     const matching = apps.filter((app) => fits(app, now) && (!place || place.has(app.id)));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
     const order = { name: (a, b) => a.name.localeCompare(b.name, lang), date: (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.index - b.index),
@@ -316,6 +319,7 @@
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
     choose(filters, "category", new URL(link.href).searchParams.get("category"));
+    window.borealeCount?.("filter", `category=${filters.elements.category.value}`);
     update(true).then(() => filters.querySelector(".chip input:checked").focus());
   });
   // The words to search are on their way before the first letter.

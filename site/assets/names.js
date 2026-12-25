@@ -19,6 +19,7 @@
     said.textContent = !asked.length ? "" : found.length ? said.dataset.found.replace("{n}", found.length) : said.dataset.none;
     list.hidden = !asked.length || !found.length;
     letters.hidden = asked.length > 0;
+    form.elements.q.dataset.audienceFound = found.length;
   };
   form.hidden = false;
   form.addEventListener("input", show);
