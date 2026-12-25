@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "nx-gamehide",
+  "name": "NX-GameHide",
+  "summary": "Hides games from the HOME menu, and shows them again",
+  "category": "overlays",
+  "purposes": [
+    "game-hiding"
+  ],
+  "repository": {
+    "id": 1412583045,
+    "name": "chuthree/nx-gamehide"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-GameHide-v*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Games and saves are kept",
+    "Shows all the games again at once"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "[Tesla Menu](https://github.com/WerWolv/Tesla-Menu) and [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader).",
+      "source": "https://github.com/chuthree/nx-gamehide/blob/33855bd3b50d37a8bc07b6be5575547aa24743b7/README.md?plain=1#L18"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader-werwolv",
+        "nx-ovlloader"
+      ],
+      "quote": "[Tesla Menu](https://github.com/WerWolv/Tesla-Menu) and [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader).",
+      "source": "https://github.com/chuthree/nx-gamehide/blob/33855bd3b50d37a8bc07b6be5575547aa24743b7/README.md?plain=1#L18"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/chuthree/nx-gamehide#readme"
+}

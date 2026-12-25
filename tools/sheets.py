@@ -19,23 +19,25 @@ CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consol
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
-PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "bluetooth-audio", "bluetooth-controllers",
-            "book-reader", "bootloader-settings", "button-remapping", "chat", "cheats", "clocks", "cloud-gaming", "console-details",
-            "controller-lights", "debugger", "discord-status", "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds",
-            "emulator-amiga", "emulator-arcade", "emulator-dreamcast", "emulator-ds", "emulator-game-boy", "emulator-gamecube",
+PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
+            "bluetooth-controllers", "book-reader", "boot-logos", "bootloader-settings", "button-remapping", "chat", "cheats", "clocks",
+            "cloud-gaming", "cloud-storage", "console-details", "console-language", "controller-lights", "debugger", "demo", "desktop-pets",
+            "discord-status", "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds", "emulator-amiga", "emulator-arcade",
+            "emulator-chip-8", "emulator-dreamcast", "emulator-ds", "emulator-game-boy", "emulator-gamecube", "emulator-java-phone",
             "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pico-8", "emulator-playstation", "emulator-ps2", "emulator-ps3",
             "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360",
-            "exploit-launcher", "file-manager", "file-server", "frame-rate", "ftp-server", "game-dumper", "game-engine", "game-images",
-            "game-language", "game-mods", "game-mounter", "game-patches", "game-picker", "game-plugins", "game-updates", "home-automation",
-            "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu", "homebrew-store",
-            "image-generator", "input-display", "kernel-patches", "language-model", "linux", "live-broadcast", "live-tv", "local-play",
-            "media-requests", "media-server-client", "memory-editor", "mii-editor", "module-manager", "motion-aiming", "music-player",
-            "overlay-loader", "overlay-menu", "package-installer", "parental-control", "payload-launcher", "payload-loader", "pc-streaming",
+            "exploit-launcher", "file-manager", "file-server", "frame-rate", "ftp-server", "game-dumper", "game-engine", "game-hiding",
+            "game-images", "game-language", "game-mods", "game-mounter", "game-news", "game-patches", "game-picker", "game-plugins",
+            "game-updates", "home-automation", "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader",
+            "homebrew-menu", "homebrew-store", "image-generator", "input-display", "internet-radio", "joy-con-camera", "kernel-patches",
+            "language-model", "linux", "live-broadcast", "live-tv", "local-play", "media-requests", "media-server-client", "memory-editor",
+            "message-blocker", "mii-editor", "module-manager", "motion-aiming", "motion-cues", "music-player", "overlay-loader",
+            "overlay-menu", "package-installer", "parental-control", "payload-launcher", "payload-loader", "pc-streaming", "picture-viewer",
             "platform-game", "play-times", "pokemon-tools", "profile-pictures", "puzzle-game", "racing-game", "remote-control", "remote-play",
             "remote-shell", "rhythm-game", "role-playing-game", "rom-library", "sandbox-game", "save-editor", "save-manager",
             "screen-capture", "screen-colours", "screen-lights", "screenshot-sharing", "shooter-game", "strategy-game", "system-libraries",
-            "system-log", "system-monitor", "text-editor", "title-manager", "usb-controllers", "usb-transfer", "video-player", "video-sites",
-            "volume", "weather", "web-browser", "windows-games", "youtube")
+            "system-log", "system-monitor", "text-editor", "timer", "title-manager", "usb-controllers", "usb-transfer", "video-player",
+            "video-sites", "volume", "weather", "web-browser", "windows-games", "youtube")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
@@ -151,6 +153,11 @@ def path(value) -> bool:
     return isinstance(value, str) and bool(re.fullmatch(r"[\w. /()-]+\.(png|jpe?g|webp|gif)", value, re.IGNORECASE)) and ".." not in value and value[0] != "/"
 
 
+def plain(install):
+    """An `install` whose `from` may have a `*`, for a folder named after the version."""
+    return {**install, "from": str(install["from"]).replace("*", "x")} if isinstance(install, dict) and "from" in install else install
+
+
 def shot(value: str | dict) -> dict:
     """A capture as a sheet names it: {path} in the repository or {url} its README shows, and maybe the `version` it shows."""
     return value if isinstance(value, dict) else {"path": value}
@@ -209,7 +216,7 @@ def problems(name: str, sheet: dict) -> list[str]:
             wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
             wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
-        elif "install" in entry and (entry["console"] not in source.CARDS or source.install(entry["install"], entry["console"]) or entry["install"]["how"] not in source.WAYS):
+        elif "install" in entry and (entry["console"] not in source.CARDS or source.install(plain(entry["install"]), entry["console"]) or entry["install"]["how"] not in source.WAYS):
             wrong.append("a file's `install` is {how, to} or {how, from, to, take} (docs/source.md), for a Switch only, and as its author's manual says")
         elif entry.get("kind") not in KINDS.get(entry["console"], (None,)):
             kinds = KINDS.get(entry["console"])

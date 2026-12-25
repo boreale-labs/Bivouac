@@ -14,7 +14,14 @@
   "files": [
     {
       "console": "switch",
-      "file": "uae4all2_*_switch.zip"
+      "file": "uae4all2_*_switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "uae4all2/"
+        ]
+      }
     }
   ],
   "needs": "The Kickstart files of an Amiga",

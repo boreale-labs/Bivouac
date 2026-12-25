@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "battery-desync-fix",
+  "name": "Battery Desync Fix NX",
+  "summary": "Corrects a battery percentage that has become wrong",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 338999570,
+    "name": "CTCaer/battery_desync_fix_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "battery_desync_fix.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

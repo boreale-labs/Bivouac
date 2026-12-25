@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ra-offline",
+  "name": "ra-offline",
+  "summary": "Keeps RetroArch's achievements while you play without internet",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1425122204,
+    "name": "cheasan/switch-retro-offline"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ra-offline-v*.zip"
+    }
+  ],
+  "needs": "RetroArch and a RetroAchievements account",
+  "reviewed": "2026-12-25"
+}

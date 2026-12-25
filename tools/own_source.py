@@ -1,5 +1,6 @@
 """Bivouac's index as a source in the open format (docs/source.md), under
 api/1/ of the site: the same facts, cut so that a console loads little."""
+import fnmatch
 from pathlib import Path
 
 import source
@@ -15,11 +16,20 @@ ABOUT = {
 MOVING = ("stars", "pushed")
 
 
+def folder(said: dict, programs: list[dict]) -> dict | None:
+    """What a sheet says, with the real name of a `from` that changes with the version (`Lamp-*/`)."""
+    if "*" not in said.get("from", ""):
+        return said
+    tops = {program["path"].split("/")[0] + "/" for program in programs if "/" in program["path"]}
+    found = [top for top in tops if fnmatch.fnmatchcase(top, said["from"])]
+    return {**said, "from": found[0]} if len(found) == 1 else None
+
+
 def install(file: dict) -> dict | None:
     """Where a file goes on the SD card: its sheet's word, else what its
     kind or its folders say; None when they do not."""
     if file.get("install"):
-        return file["install"]
+        return folder(file["install"], file.get("programs") or [])
     if file["console"] not in source.CARDS:
         return None
     name = file["name"].lower()

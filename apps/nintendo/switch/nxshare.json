@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxshare",
+  "name": "NXShare",
+  "summary": "Sends the album's screenshots and videos to a browser",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1206853778,
+    "name": "musebrot1/NXShare"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXShare.nro"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/musebrot1/NXShare#readme"
+}

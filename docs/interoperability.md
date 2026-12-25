@@ -20,12 +20,13 @@ Launchers, bots, websites, feed readers: everything below is a file on a plain w
 | `<site>api/1/app/<id>.json` | all that is known of one homebrew ([source.md](source.md)) |
 | `<site>api/1/apps.json` | one light list for every console: names, versions, files, levels, risks and addresses ([schema](../site/api/schema/apps.json)) |
 | `<site>api/1/versions.json` | `{schema, date, versions}`: by `<id>@<console>`, the newest version. A few kilobytes, to know that something came out ([schema](../site/api/schema/versions.json)) |
+| `<site>api/1/changes.json` | `{schema, date, at, changes}`: what changed in ninety days, the latest first. Homebrew that came in, new and cleared risks, projects that stopped, levels ([schema](../site/api/schema/changes.json), [each kind](format.md)). Keep `at`: at the next visit, what has a later one is new to you |
 | `<site>api/1/schema/<name>.json` | the JSON Schemas |
 | `https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json` | the whole index ([format.md](format.md)) |
 
 ## The feeds
 
-Atom, sixty entries at most: each release, with its author's words, and each risk newly documented. An entry's id never changes, even if the site moves.
+Atom, sixty entries at most: each release, with its author's words, each risk newly documented, and each project that stops or starts again. The homebrews that came in on a day, and the levels that moved, are one entry. An entry's id never changes, even if the site moves.
 
 | Address | Content |
 |---|---|
@@ -59,10 +60,10 @@ A console, then the ids, separated by commas; one more console after `&`. What B
 In the browser, the camp is in `localStorage`, under `bivouac-camp`:
 
 ```json
-{ "schema": 1, "apps": { "jksv@switch": "12/02/2025" } }
+{ "schema": 1, "apps": { "jksv@switch": "12/02/2025" }, "looked": { "jksv@switch": "2026-12-25T05:02:41Z" } }
 ```
 
-Each key is `<id>@<console>`, each value the version last looked at. The site leaves a newer `schema` untouched. A browser keeps it for one address: a camp does not follow the site to another domain by itself, its link does.
+Each key is `<id>@<console>`, each value the version last looked at. `looked` holds, for the same keys, the `at` of `changes.json` at that moment: a risk documented since is new to the visitor. Without it, what is new starts from the next visit. The site leaves a newer `schema` untouched. A browser keeps it for one address: a camp does not follow the site to another domain by itself, its link does.
 
 ## Searching
 

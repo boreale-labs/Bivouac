@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nxengine-evo",
+  "name": "NXEngine-evo",
+  "summary": "Cave Story on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 18452313,
+    "name": "nxengine/nxengine-evo"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXEngine-Evo-*-Switch.nro"
+    }
+  ],
+  "features": [
+    "Widescreen, up to Full HD",
+    "Moving portraits of the characters"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/nxengine/nxengine-evo#readme"
+}

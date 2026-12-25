@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "mono-nx",
+  "name": "mono-nx",
+  "summary": "Runs programs written in C# and .NET",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 985284590,
+    "name": "exelix11/mono-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mono-interpreter.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "config/",
+          "mono/",
+          "switch/"
+        ]
+      }
+    }
+  ],
+  "know": "Made for developers.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Mono",
+        "url": "https://github.com/dotnet/runtime"
+      },
+      "quote": "This is an unofficial port of the mono runtime to the switch homebrew toolchain.",
+      "source": "https://github.com/exelix11/mono-nx/blob/285b277de16711344126cd90c2a21cfbd0d5d714/README.md?plain=1#L3"
+    }
+  ]
+}

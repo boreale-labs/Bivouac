@@ -30,8 +30,10 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import quote
 
+import atlas
 import content
 import issues
+import journal
 import life
 import notes
 import pictures
@@ -214,6 +216,11 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
     if entry["console"] in playstation.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
+    if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
+        if not published:
+            raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
+        return {**facts, "sha256": published, "digest_published": True, "attested": attested(repository["nameWithOwner"], published),
+                "wanted": entry.get("programs"), "status": NOT_VERIFIABLE, "programs": [], "inside": None, "opened": False, "reader": READER}
     data = download(asset["downloadUrl"])
     digest = hashlib.sha256(data).hexdigest()
     if published and published != digest:
@@ -370,6 +377,7 @@ def main() -> int:
                 print(f"{sheet['id']:24} withdrawn by its author (#{asked[sheet['id']]})")
         wanted = [sheet for sheet in wanted if sheet["id"] not in asked]
     made = Path(tempfile.mkdtemp())
+    before = previous(options.last)             # Its own copy: collect() writes in the facts it keeps.
     found, wrong = collect(wanted, previous(options.last), made, options.last, options.captures)
     for entry in found:
         for file in entry["files"]:
@@ -379,14 +387,16 @@ def main() -> int:
     if len(wanted) - len(wrong) < KEEP * len(wanted):
         print("too many sheets failed: nothing written")
         return 1
-    today = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
+    now = datetime.datetime.now(datetime.UTC)
+    today = now.strftime("%Y-%m-%d")
     relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
+    atlas.add(found, before)
     options.out.mkdir(parents=True, exist_ok=True)
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
     write(options.out / "index.json", {"schema": SCHEMA, "date": today, "apps": found})
     write(options.out / "report.json", {"schema": SCHEMA, "date": today, "sheets": len(wanted), "problems": wrong})
-    write(options.out / "history.json", history(found, options.last, today))
+    write(options.out / "history.json", journal.add(history(found, options.last, today), before, found, now.strftime("%Y-%m-%dT%H:%M:%SZ")))
     known = previous(options.last, "report.json", "problems")
     new = [problem for problem in wrong if problem != known.get(problem["id"])]
     (options.out / "new.md").write_text("".join(
@@ -406,7 +416,7 @@ def history(found: list[dict], last: Path | None, today: str) -> dict:
     if not weeks or (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(weeks[-1]["date"])).days >= 7:
         weeks = [*weeks, {"date": today, "apps": {one["id"]: {"downloads": one.get("life", {}).get("downloads"), "stars": one["repository"]["stars"]}
                                                  for one in found}}]
-    return {"schema": SCHEMA, "weeks": weeks}
+    return {**(data if data.get("schema") == SCHEMA else {}), "schema": SCHEMA, "weeks": weeks}
 
 
 def write(path: Path, data: dict) -> None:

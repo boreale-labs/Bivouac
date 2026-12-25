@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "switch-2048",
+  "name": "2048",
+  "summary": "The puzzle game 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 885562560,
+    "name": "TooTallNate/switch-2048"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "2048.nro"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "2048",
+        "url": "https://github.com/gabrielecirulli/2048"
+      },
+      "quote": "This is a port of the [original 2048 game](https://github.com/gabrielecirulli/2048) (by Gabriele Cirulli)",
+      "source": "https://github.com/TooTallNate/switch-2048/blob/766a0c3d6af8b6619a8dde73bb6be7f8f4ef1015/README.md?plain=1#L3"
+    }
+  ]
+}

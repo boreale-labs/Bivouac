@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "openlara",
+  "name": "OpenLara",
+  "summary": "The classic Tomb Raider games on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 65638810,
+    "name": "XProger/OpenLara"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenLara_switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/OpenLara/",
+        "take": [
+          "OpenLara.nro",
+          "OpenLara.nacp"
+        ]
+      }
+    }
+  ],
+  "needs": "The data files of a classic Tomb Raider game",
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/XProger/OpenLara#readme"
+}

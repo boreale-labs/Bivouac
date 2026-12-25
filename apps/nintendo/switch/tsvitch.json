@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tsvitch",
+  "name": "TsVitch",
+  "summary": "Player for television channels, from an IPTV list",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 892137622,
+    "name": "giovannimirulla/TsVitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TsVitch.nro"
+    }
+  ],
+  "features": [
+    "Comes with a list of free, public channels",
+    "Reads your own lists, in M3U format"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/giovannimirulla/TsVitch#readme"
+}

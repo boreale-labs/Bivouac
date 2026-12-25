@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "totk-save-editor",
+  "name": "ToTK Save Editor",
+  "summary": "Editor for a Tears of the Kingdom save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1341363309,
+    "name": "electrotamp/ToTK-Save-Editor-App"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "totk_save_editor.nro"
+    }
+  ],
+  "needs": "A save copied by a save manager",
+  "features": [
+    "Health, stamina, items and horses",
+    "Adds blueprints for the Autobuild ability"
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "Back up your save before editing it.",
+      "source": "https://github.com/electrotamp/ToTK-Save-Editor-App/blob/eebc09d30a0132328a479d3731ae99d054df077b/README.md?plain=1#L12",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "modcd",
+  "name": "ModCD",
+  "summary": "Finds and installs game mods on the console",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 857441677,
+    "name": "kawaii-flesh/ModCD"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ModCD.nro"
+    }
+  ],
+  "features": [
+    "Only offers mods made for your version of the game",
+    "Compares pictures from before and after a mod"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/kawaii-flesh/ModCD#readme"
+}

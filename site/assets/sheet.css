@@ -317,6 +317,7 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .mate .tile.logo { padding: 0; }
 .mate small { color: var(--muted); font-weight: 400; font-size: 0.9375rem; }
 .mates { display: flex; flex-wrap: wrap; gap: 4px 32px; margin: 0; padding: 0; list-style: none; }
+.games a { font-weight: 500; }
 .mates li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; min-height: 48px; }
 .needs-list { display: grid; }
 .named { font-weight: 600; color: var(--text); }

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pkteraraid",
+  "name": "pkTeraRaid",
+  "summary": "Shows the raids of your Pokémon game on a map",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1157500489,
+    "name": "Insektaure/pkTeraRaid"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pkTeraRaid.zip"
+    }
+  ],
+  "features": [
+    "For Scarlet, Violet, Sword and Shield",
+    "Reads the save, or the running game"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/Insektaure/pkTeraRaid#readme"
+}

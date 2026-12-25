@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "romm2switch",
+  "name": "RomM2Switch",
+  "summary": "Client for RomM, your own server of old games",
+  "category": "network",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1210251312,
+    "name": "PeriBluGaming/romm2switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "romm2switch.nro"
+    }
+  ],
+  "needs": "A RomM server",
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/images/start-screen.jpg",
+    "docs/images/settings-screen.jpg"
+  ]
+}

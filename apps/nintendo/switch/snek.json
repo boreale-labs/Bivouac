@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snek",
+  "name": "snek",
+  "summary": "The snake game, over another game",
+  "category": "overlays",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 246732052,
+    "name": "d3st1nyh4x/snek"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "snek.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

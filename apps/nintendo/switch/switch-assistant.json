@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "switch-assistant",
+  "name": "Switch Assistant",
+  "summary": "Connects the console to Home Assistant",
+  "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1213497715,
+    "name": "ErSeraph/switch-assistant"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-ha.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/switch-ha/switch-ha.nro"
+      }
+    }
+  ],
+  "needs": "Home Assistant with an MQTT server",
+  "features": [
+    "Shows the battery, the temperature and the game in Home Assistant",
+    "Shows Home Assistant's notifications over the game",
+    "Restarts the console, or turns it off, from Home Assistant"
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "With some custom packs, the console can crash while it starts",
+      "protect": "Raise its start delay, as its author explains",
+      "quote": "Some custom Atmosphere packs may crash if boot2 sysmodules start system services too early",
+      "source": "https://github.com/ErSeraph/switch-assistant/blob/fd825cab3c31765c9c08b7bf662f17c4e276b5d0/README.md?plain=1#L270",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/ErSeraph/switch-assistant#readme"
+}

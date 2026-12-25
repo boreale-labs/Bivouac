@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "enablechatcheatsnx",
+  "name": "enablechatcheatsnx",
+  "summary": "Turns on the cheat commands in a Stardew Valley save",
+  "category": "saves",
+  "purposes": [
+    "cheats",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 885989956,
+    "name": "AnotherPillow/enablechatcheatsnx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "enablechatcheatsnx.nro"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/AnotherPillow/enablechatcheatsnx#readme"
+}

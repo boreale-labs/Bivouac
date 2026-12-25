@@ -273,7 +273,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .keep .tent { filter: none; } .keep:not(.in) .b-tent { fill: none; stroke: currentcolor; stroke-width: 2.4; stroke-linejoin: round; } .keep:not(.in) .b-light { fill: none; } .keep:not(.in) .b-pole { fill: currentcolor; }
 .keep.in { border-color: transparent; background: #14233f; color: #eef3fb; }
 .keep.in .b-tent { fill: #5474ac; } .keep.in .b-pole { fill: #8ea6d0; }
-.app-more { grid-column: 2 / -1; min-width: 0; }
+.app-more { grid-column: 2 / -1; min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 47.5em) {
   .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
   .app.with-pitch :is(.app-state, .app-version) { grid-column: 2 / -1; }
@@ -282,6 +282,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .apps.short .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
 .apps.short .with-pitch .pitch { grid-area: 1 / 3; margin: -6px 0 0; }
 .nav-camp, .nav-button { position: relative; }
+.camp-dot.risk { background: var(--risk); }
 .camp-dot { position: absolute; top: 8px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
 
 .section.mine { padding-block: 24px 0; }

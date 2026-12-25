@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "j2me-nxx",
+  "name": "J2ME-NXX",
+  "summary": "Emulator of old mobile phones, for their Java games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1407385306,
+    "name": "ToThangGTVT/j2me-nxx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "j2me-nxx.nro"
+    }
+  ],
+  "needs": "The files of your own games",
+  "reviewed": "2026-12-25"
+}

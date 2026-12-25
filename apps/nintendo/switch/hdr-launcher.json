@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hdr-launcher",
+  "name": "HDR Launcher",
+  "summary": "Installs and updates HDR, a mod for Super Smash Bros. Ultimate",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 525082543,
+    "name": "techyCoder81/hdr-launcher-react"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hdr-launcher.nro"
+    }
+  ],
+  "needs": "Skyline and the game",
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/techyCoder81/hdr-launcher-react#readme"
+}

@@ -14,7 +14,13 @@
   "files": [
     {
       "console": "switch",
-      "file": "nx-hbmenu_v*.zip"
+      "file": "nx-hbmenu_v*.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "hbmenu.nro"
+        ]
+      }
     }
   ],
   "features": [

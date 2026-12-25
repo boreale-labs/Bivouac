@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ir-switch",
+  "name": "IR-Switch",
+  "summary": "Shows what the right Joy-Con's infrared camera sees",
+  "category": "media",
+  "purposes": [
+    "joy-con-camera"
+  ],
+  "repository": {
+    "id": 1102156565,
+    "name": "tech-will/IR-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "IR-Switch.zip"
+    }
+  ],
+  "features": [
+    "Changes the picture's resolution and colours",
+    "Turns the infrared light on and off"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/tech-will/IR-Switch#readme"
+}

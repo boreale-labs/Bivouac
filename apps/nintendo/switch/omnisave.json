@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "omnisave",
+  "name": "OmniSave",
+  "summary": "Copies the save each time you close a game",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1263359046,
+    "name": "kanjieater/OmniSaveSwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OmniSave-v*.zip"
+    }
+  ],
+  "know": "Its author advises a backup of your saves first.",
+  "features": [
+    "Works alone, on the SD card",
+    "Shares saves between devices, with its server",
+    "Shows its state in an overlay"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/kanjieater/OmniSaveSwitch#readme"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ps5-devilutionx",
+  "name": "DevilutionX for PS5",
+  "summary": "Diablo and Hellfire on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1415138750,
+    "name": "griches/PS5_DevilutionX"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "DevilutionX-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The file DIABDAT.MPQ of Diablo",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "DevilutionX",
+        "url": "https://github.com/diasurgical/DevilutionX"
+      },
+      "quote": "the source port of Diablo and Hellfire, as an installed title",
+      "source": "https://github.com/griches/PS5_DevilutionX/blob/4dc807484de4bd1c1020da3d7d67a886c9dd6c3a/README.md?plain=1#L8"
+    }
+  ]
+}

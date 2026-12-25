@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switch-ascii-starwars",
+  "name": "ASCII Star Wars",
+  "summary": "The well-known film drawn in letters, from the internet",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 885555870,
+    "name": "TooTallNate/switch-ascii-starwars"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ascii-starwars.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

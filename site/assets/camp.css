@@ -27,6 +27,7 @@
 /* What is said of each, and its two buttons, above the link that covers the row. */
 .camp-line { grid-column: 2 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .app .camp-why { flex: 1 1 100%; margin: 0; color: var(--text); font-weight: 500; }
+.app .camp-why.danger { color: var(--risk); font-weight: 600; } .app .camp-why.brick { color: var(--brick); }
 .camp-tools { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
 .button.small { min-height: 44px; padding: 0 18px; font-size: 1rem; }
 
@@ -43,22 +44,53 @@
 @media (max-width: 30em) { .pick-all { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .pick-one { padding-inline: 4px; font-size: 0.875rem; } }
 
 /* ---- The news: a trail, a mark for each day. */
-.news-filters { display: none; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+.news-filters { display: none; flex-wrap: wrap; gap: 12px; }
+[data-page="news"] #choose { padding-bottom: 0; }
+#choose + .section { padding-top: clamp(36px, 4vw, 56px); }
 .news-filters.ready { display: flex; }
 .news-filters .pick { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .news-filters .only[hidden] { display: none; }
-.days { display: grid; margin: 0; padding: 0; list-style: none; }
+.days { display: grid; margin: 28px 0 0; padding: 0; list-style: none; }
 .day { position: relative; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 40px; padding-bottom: 32px; }
 .day[hidden] { display: none; }
 .day::before { content: ""; position: absolute; left: 5px; top: 34px; bottom: -14px; border-left: 2px dashed var(--line); }
 .day:last-child::before { display: none; }
-.day > h2 { position: relative; margin: 0; padding: 14px 0 0 30px; font: 600 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
-.day > h2::before { content: ""; position: absolute; left: 0; top: 21px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 18%, transparent); }
+.day > h3 { position: relative; margin: 0; padding: 14px 0 0 30px; font: 600 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
+.day > h3::before { content: ""; position: absolute; left: 0; top: 21px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 18%, transparent); }
 /* The day is said once, beside its releases. */
-.day time { display: inline-block; } .day > h2 time::first-letter { text-transform: uppercase; }
+.day time { display: inline-block; } .day > h3 time::first-letter { text-transform: uppercase; }
 .day .app-version time { display: none; }
-.day .app:first-child { border-top: 0; }
 .day .app:last-child { border-bottom: 0; }
+.apps .app h4 { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
+/* The others of a list, behind a button; a choice of console or of the camp opens them all (camp.js). */
+.tucked > summary { display: inline-flex; align-items: center; min-height: 48px; color: var(--link); font-weight: 500; cursor: pointer; }
+.chosen .tucked > summary { display: none; }
+:is(#risks, .arrivals, .turned, .arrived li, .turns li)[hidden] { display: none; }
+/* A risk: what can happen, then how to be safe. */
+#risks .app p { color: var(--text); }
+.app .safe { display: flex; flex-wrap: wrap; gap: 0 8px; color: var(--muted); }
+.app .safe strong { font-weight: 600; }
+#risks .app .safe p { margin: 0; color: inherit; }
+/* What came in that day, by name. */
+.day-what > * + * { border-top: 1px solid var(--line); }
+.day-what > .apps > .app:first-child { border-top: 0; }
+.arrivals { padding: 14px 0 18px; }
+.arrivals h4 { font: 600 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
+.arrived { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 2px 20px; margin: 10px 0 0; padding: 0; list-style: none; }
+.tucked > .arrived { margin-top: 0; }
+.arrived a { display: flex; align-items: center; gap: 12px; min-height: 52px; color: var(--text); font-weight: 500; line-height: 1.25; text-decoration: none; }
+.arrived span { min-width: 0; overflow-wrap: anywhere; }
+:is(.arrived, .turns) .tile { width: 36px; height: 36px; padding: 3px; border-radius: 10px; } :is(.arrived, .turns) .tile.logo { padding: 0; }
+@media (hover: hover) { .arrived a:hover span, .turns a:hover { text-decoration: underline; text-underline-offset: 0.2em; } }
+/* What moved without a release. */
+.turned { padding: 6px 0 14px; }
+.turns { margin: 0; padding: 0; list-style: none; }
+.turns li { display: flex; align-items: center; gap: 12px; min-height: 52px; }
+.turns p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; min-width: 0; color: var(--muted); }
+.turns a { color: var(--text); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.turn-what { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
+.turn-what .level { color: var(--text); }
+@media (max-width: 30em) { .arrived { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; } }
 .news-notes { position: relative; }
 .news-notes summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; cursor: pointer; }
 .news-notes .notes { margin: 4px 0 10px; padding-left: 18px; border-left: 2px solid var(--line); color: var(--text); overflow-wrap: anywhere; }
@@ -68,5 +100,5 @@
 .news-before { font-size: 0.9375rem; }
 .app .news-before a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
 .app .news-before a::after { content: none; }
-@media (max-width: 56.25em) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h2 { padding-left: 0; } .day > h2::before { left: -28px; } }
-@media (max-width: 37.5em) { .day { padding-left: 22px; } .day > h2::before { left: -22px; } }
+@media (max-width: 56.25em) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h3 { padding-left: 0; } .day > h3::before { left: -28px; } }
+@media (max-width: 37.5em) { .day { padding-left: 22px; } .day > h3::before { left: -22px; } }

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lite-link",
+  "name": "Lite Link",
+  "summary": "Turns the console into a computer's controller, over Wi-Fi",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1434029128,
+    "name": "yukinsnow/Lite-Link"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Lite-Link-v*-Switch.zip"
+    }
+  ],
+  "needs": "A Windows computer with the project's program",
+  "reviewed": "2026-12-25",
+  "shots": [
+    "assets/ui-en.png"
+  ]
+}

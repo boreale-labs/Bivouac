@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "alpaka",
+  "name": "Alpaka",
+  "summary": "Runs a small language model on the console, without internet",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1317090245,
+    "name": "MineNiteYT/Switch-Alpaka"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-llm-console.nro"
+    }
+  ],
+  "needs": "A model in GGUF format",
+  "reviewed": "2026-12-25"
+}

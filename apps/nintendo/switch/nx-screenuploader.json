@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "nx-screenuploader",
+  "name": "NX-ScreenUploader",
+  "summary": "Sends each new screenshot and video to your messaging app",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1090203601,
+    "name": "sakarie9/NX-ScreenUploader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-ScreenUploader.zip"
+    }
+  ],
+  "needs": "An account with one of these services",
+  "features": [
+    "To Telegram, Discord or ntfy",
+    "Runs in the background"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "sys-screenuploader",
+        "url": "https://github.com/bakatrouble/sys-screenuploader"
+      },
+      "quote": "This project was forked from [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader)",
+      "source": "https://github.com/sakarie9/NX-ScreenUploader/blob/b6079411373aadcf67bca048577427b5c880de91/README.md?plain=1#L7"
+    }
+  ]
+}

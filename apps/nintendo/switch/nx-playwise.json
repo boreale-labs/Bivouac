@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "nx-playwise",
+  "name": "PlayWise",
+  "summary": "Limits the time children play, on the console itself",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1323045559,
+    "name": "selfuppen/NX-PlayWise"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "playwise-[0-9]*.zip"
+    }
+  ],
+  "needs": "Nintendo's parental controls, turned on",
+  "features": [
+    "Plans by day of the week, holidays, bedtime and school hours",
+    "Extra time with a code that you give",
+    "Works without the internet nor someone else's server"
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/images/usage-en/child/child-light.png",
+    "docs/images/usage-en/parent/today-planning-dark.png",
+    "docs/images/usage-en/overlay/overlay-console-details.png"
+  ]
+}

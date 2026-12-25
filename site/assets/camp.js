@@ -1,27 +1,33 @@
 // The visitor's own camp (site/README.md, docs/interoperability.md): the homebrews
-// they keep, by console, each with the version they last looked at. It stays in this
+// they keep, by console, each with the version and the changes they last looked at. It stays in this
 // browser; a shared one is in the address after the #, which no server is sent.
 (() => {
   "use strict";
-  const { page, root, home, keep, dot } = document.body.dataset;
+  const { page, root, home, keep, dot, dotRisk } = document.body.dataset;
   const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
   const KEY = "bivouac-camp";
   const SCHEMA = 1;
 
-  // {schema, apps: {"jksv@switch": "the version last seen"}}. One written by a newer
+  // {schema, apps: {"jksv@switch": "the version last seen"}, looked: {"jksv@switch": "the last run of the journal then"}}. One written by a newer
   // site is left alone: nothing is shown of it, and nothing is written over it.
   const read = () => {
     let kept = null;
     try { kept = JSON.parse(localStorage.getItem(KEY)); } catch { /* None, or refused. */ }
-    if (!kept || typeof kept !== "object") return { schema: SCHEMA, apps: {} };
-    if (kept.schema !== SCHEMA) return { closed: true, apps: {} };
-    return { ...kept, apps: kept.apps && typeof kept.apps === "object" ? kept.apps : {} };
+    if (!kept || typeof kept !== "object") return { schema: SCHEMA, apps: {}, looked: {} };
+    if (kept.schema !== SCHEMA) return { closed: true, apps: {}, looked: {} };
+    const own = (one) => (one && typeof one === "object" ? one : {});
+    return { ...kept, apps: own(kept.apps), looked: own(kept.looked) };
   };
   const write = (camp) => {
     if (camp.closed) return false;
     try { localStorage.setItem(KEY, JSON.stringify(camp)); return true; } catch { return false; }
   };
-  const change = (make) => { const camp = read(); make(camp.apps); return write(camp); };
+  const change = (make) => {
+    const camp = read();
+    make(camp.apps, camp.looked);
+    for (const key of Object.keys(camp.looked)) if (!Object.hasOwn(camp.apps, key)) delete camp.looked[key];
+    return write(camp);
+  };
   const has = (key) => Object.hasOwn(read().apps, key);
   const usable = (() => {
     if (read().closed) return false;
@@ -113,16 +119,44 @@
     versions ??= fetch(`${root}api/1/versions.json`).then((answer) => (answer.ok ? answer.json() : {})).then((found) => (found.schema === 1 ? found.versions : {})).catch(() => ({}));
     return versions;
   };
+  // And what else changed (tools/journal.py): {at, of}, the last run and each homebrew's changes, the latest first. A level
+  // that moves, or one that came in, is for the page of the news.
+  const TOLD = ["risk", "left", "cleared", "back"];
+  let journal = null;
+  const changes = async () => {
+    journal ??= fetch(`${root}api/1/changes.json`).then((answer) => (answer.ok ? answer.json() : {})).catch(() => ({})).then((found) => {
+      if (found.schema !== 1) return { at: "", of: new Map() };
+      const of = new Map();
+      for (const one of found.changes) if (TOLD.includes(one.kind)) of.set(one.id, [...(of.get(one.id) ?? []), one]);
+      return { at: found.at, of };
+    });
+    return journal;
+  };
+  // What a visitor has not looked at yet. A homebrew just pitched starts from today: what it is already is on its sheet.
+  const unseen = ({ of }, looked, key) => (looked[key] ? of.get(key.split("@")[0]) ?? [] : []).filter(({ at }) => at > looked[key]);
+  const started = ({ at }) => {
+    const camp = read();
+    const late = at ? Object.keys(camp.apps).filter((key) => !camp.looked[key]) : [];
+    if (late.length) change((_, looked) => { for (const key of late) looked[key] = at; });
+  };
   async function signal() {
-    const { apps } = read();
+    const empty = !Object.keys(read().apps).length;
+    const [now, told] = empty ? [{}, { at: "", of: new Map() }] : await Promise.all([latest(), changes()]);
+    // Its sheet is read: what changed is seen, its risks are at the top.
+    const here = told.at ? all(".keep").flatMap((button) => button.dataset.keys.split(" ")).filter(has) : [];
+    if (here.some((key) => read().looked[key] !== told.at)) change((_, looked) => { for (const key of here) looked[key] = told.at; });
+    started(told);
+    const { apps, looked } = read();
     const keys = Object.keys(apps);
-    const now = keys.length ? await latest() : {};
-    const fresh = keys.filter((key) => now[key] && now[key] !== apps[key]).length;
+    const news = keys.filter((key) => now[key]).map((key) => ({ key, changed: unseen(told, looked, key) }));
+    const risks = news.filter(({ changed }) => changed.some(({ kind }) => kind === "risk")).length;
+    const fresh = new Set(news.filter(({ key, changed }) => now[key] !== apps[key] || changed.length).map(({ key }) => key));
+    const words = risks ? count(dotRisk, risks) : count(dot, fresh.size);
     for (const link of all(".nav-camp, .nav-button")) link.querySelector(".camp-dot")?.remove();
-    if (fresh) {
+    if (fresh.size) {
       for (const link of all(".nav-camp, .nav-button")) {
-        const mark = element("i", "camp-dot");
-        if (link.matches(".nav-camp")) mark.append(element("span", "sr", count(dot, fresh)));
+        const mark = element("i", risks ? "camp-dot risk" : "camp-dot");
+        if (link.matches(".nav-camp")) mark.append(element("span", "sr", words));
         link.append(mark);
       }
     }
@@ -130,8 +164,8 @@
     if (!mine) return;
     const known = keys.filter((key) => now[key]);
     mine.hidden = !known.length;
-    mine.querySelector(".mine-tents").replaceChildren(...known.slice(0, 7).map((key) => tent(now[key] === apps[key] ? "lit" : "lit fresh")));
-    mine.querySelector(".mine-said").textContent = fresh ? count(dot, fresh) : count(mine.dataset.words, known.length);
+    mine.querySelector(".mine-tents").replaceChildren(...known.slice(0, 7).map((key) => tent(fresh.has(key) ? "lit fresh" : "lit")));
+    mine.querySelector(".mine-said").textContent = fresh.size ? words : count(mine.dataset.words, known.length);
   }
   if (usable) signal();
   // For the page that reads a card (card.js): {key: version} to pitch at once, and the versions, asked for beforehand.
@@ -143,24 +177,33 @@
     news.querySelector(".only").hidden = !usable;
     const more = document.querySelector(".more-of");
     let most = 15;
+    const main = document.querySelector("main");
+    const left = (inside) => all("[data-consoles]:not([hidden])", inside).length;
+    let filtered = false;
     const show = () => {
       let shown = 0;
       const chosen = news.elements.console.value;
       const { apps } = read();
       const mine = news.elements.mine.checked;
+      for (const row of all("[data-consoles]", main)) {
+        const consoles = row.dataset.consoles.split(" ");
+        const { id } = row.dataset;
+        row.hidden = (chosen && !consoles.includes(chosen)) || (mine && !consoles.some((name) => Object.hasOwn(apps, `${id}@${name}`)));
+      }
+      // A choice leaves few of them: what was behind a button is shown with the rest.
+      const choice = Boolean(chosen || mine);
+      if (choice !== filtered) for (const more of all(".tucked", main)) more.open = choice;
+      filtered = choice;
+      main.classList.toggle("chosen", choice);
+      for (const part of all("#risks, .arrivals, .turned", main)) part.hidden = !left(part);
+      for (const title of all(".arrivals h4", main)) title.textContent = count(title.dataset.words, left(title.parentElement));
       for (const day of all(".day")) {
         // A day is never cut in two.
         const late = shown >= most;
-        for (const row of all(".app", day)) {
-          const consoles = row.dataset.consoles.split(" ");
-          const { id } = row.dataset;
-          row.hidden = (chosen && !consoles.includes(chosen)) || (mine && !consoles.some((name) => Object.hasOwn(apps, `${id}@${name}`)));
-        }
-        const inside = all(".app:not([hidden])", day).length;
-        shown += inside;
-        day.hidden = late || !inside;
+        shown += all(".app:not([hidden])", day).length;
+        day.hidden = late || !left(day);
       }
-      more.hidden = shown <= all(".day:not([hidden]) .app:not([hidden])").length;
+      more.hidden = !all(".day[hidden]").some(left);
       document.querySelector(".news-none").hidden = Boolean(document.querySelector(".day:not([hidden])"));
     };
     news.classList.add("ready");
@@ -169,7 +212,7 @@
       const last = all(".day:not([hidden])").at(-1);
       most = Infinity;
       show();
-      last.nextElementSibling?.querySelector(".app:not([hidden]) a")?.focus();
+      last.nextElementSibling?.querySelector("[data-consoles]:not([hidden]) a")?.focus();
     });
     news.addEventListener("submit", (event) => event.preventDefault());
     toggles.push(() => { if (news.elements.mine.checked) show(); });
@@ -203,12 +246,21 @@
     return url.href;
   };
 
+  // What changed since the visitor's last look, in words: a new risk before anything else.
+  let told = { at: "", of: new Map() };
+  const changed = (key) => unseen(told, read().looked, key);
+  const since = (key) => {
+    const said = { risk: ({ risk }) => words[`risk_${risk}`], left: () => words.rel_left, back: () => words.news_back, cleared: ({ risk }) => words.news_cleared.replace("{risk}", () => words[`risk_${risk}`] ?? risk) };
+    return [...changed(key)].sort((a, b) => TOLD.indexOf(a.kind) - TOLD.indexOf(b.kind)).map((one) => [one.kind === "risk" ? one.risk : "", said[one.kind](one)]).filter(([, what]) => what)
+      .map(([risk, what]) => ({ risk, said: words.camp_since.replace("{what}", () => what) }));
+  };
+
   const line = (key, why, visiting) => {
     const app = rows.get(key);
     const row = app.make("h3");
     const { apps } = read();
     const said = element("div", "camp-line");
-    for (const one of why) said.append(element("p", "camp-why", one));
+    for (const one of why) said.append(element("p", one.risk ? `camp-why danger ${one.risk}` : "camp-why", one.said ?? one));
     if (!visiting) {
       const tools = element("div", "camp-tools");
       const { name, version } = app;
@@ -219,7 +271,7 @@
         button.addEventListener("click", () => { change(run); draw(); signal(); });
         tools.append(button);
       };
-      if (apps[key] !== version) press(words.camp_seen, (kept) => { kept[key] = version; });
+      if (apps[key] !== version || changed(key).length) press(words.camp_seen, (kept, looked) => { kept[key] = version; if (told.at) looked[key] = told.at; });
       press(words.camp_out, (kept) => { delete kept[key]; });
       said.append(tools);
     }
@@ -244,10 +296,11 @@
     };
     // The gravest first (site_parts.py, order): a brick before a crash, a crash before a pair that does not go together.
     const grave = (key) => Math.floor((rows.get(key).risk ?? 0) / 10);
-    const attention = keys.filter((key) => reasons(key).length || rows.get(key).danger || rows.get(key).state === "risk").sort((a, b) => grave(b) - grave(a));
-    const fresh = visiting ? [] : keys.filter((key) => apps[key] !== rows.get(key).version && !attention.includes(key));
+    const alarming = (key) => Number(!visiting && changed(key).some(({ kind }) => kind === "risk"));
+    const attention = keys.filter((key) => reasons(key).length || rows.get(key).danger || rows.get(key).state === "risk").sort((a, b) => alarming(b) - alarming(a) || grave(b) - grave(a));
+    const fresh = visiting ? [] : keys.filter((key) => (apps[key] !== rows.get(key).version || changed(key).length) && !attention.includes(key));
     const rest = keys.filter((key) => !attention.includes(key) && !fresh.includes(key));
-    const why = (key) => [...(visiting || apps[key] === rows.get(key).version ? [] : [words.camp_new_for.replace("{version}", () => rows.get(key).version)]), ...reasons(key)];
+    const why = (key) => [...(visiting ? [] : since(key)), ...(visiting || apps[key] === rows.get(key).version ? [] : [words.camp_new_for.replace("{version}", () => rows.get(key).version)]), ...reasons(key)];
     for (const [name, list] of Object.entries({ attention, fresh, rest })) {
       box[name].hidden = !list.length;
       box[name].querySelector(".apps").replaceChildren(...list.map((key) => line(key, why(key), visiting)));
@@ -296,7 +349,8 @@
     const again = () => needed().then(draw).catch(closed);
     addEventListener("hashchange", again);
     addEventListener("storage", (event) => { if (event.key === KEY) again(); });
-    await needed();
+    [told] = await Promise.all([changes(), needed()]);
+    started(told);
     draw();
     await choose();
   }
@@ -378,7 +432,7 @@
   };
   const escape = (text) => text.replace(/[&<>"]/g, (one) => `&#${one.charCodeAt(0)};`);
   const doing = {
-    "seen-all": () => { change((apps) => { for (const key of Object.keys(apps)) if (rows.has(key)) apps[key] = rows.get(key).version; }); draw(); signal(); },
+    "seen-all": () => { change((apps, looked) => { for (const key of Object.keys(apps)) if (rows.has(key)) { apps[key] = rows.get(key).version; if (told.at) looked[key] = told.at; } }); draw(); signal(); },
     take: () => {
       const keys = shared();
       change((apps) => { for (const key of keys) apps[key] ??= rows.get(key).version; });

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "iztwins2",
+  "name": "IZtwiNS2",
+  "summary": "Client for Twitch on the Switch 2",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1470959480,
+    "name": "byizmysh/IZtwiNS2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "IZtwiNS2-*.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Live channels, videos and clips",
+    "Reads the chat, and writes in it"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "twiNX",
+        "url": "https://github.com/DomazinUS/twiNX"
+      },
+      "quote": "IZtwiNS2 began as a Switch 2 port of [twiNX]",
+      "source": "https://github.com/byizmysh/IZtwiNS2/blob/8f70c73ca3ed53f81b9c213fa6df4411353d02d4/README.md?plain=1#L56"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/byizmysh/IZtwiNS2#readme"
+}

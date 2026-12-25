@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "sys-dock",
+  "name": "sys-dock",
+  "summary": "Lets the dock send more frames per second to the screen",
+  "category": "system",
+  "purposes": [
+    "frame-rate",
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1158040677,
+    "name": "masagrator/sys-dock"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-dock.zip"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "It changes how the dock is driven, which can damage the hardware",
+      "protect": "Do without it unless you need more than 60 Hz",
+      "quote": "It may have unexpected results that can damage hardware.",
+      "source": "https://github.com/masagrator/sys-dock/blob/4b9a91015920ff5643cad11028d24a6524b2446b/README.md?plain=1#L6",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

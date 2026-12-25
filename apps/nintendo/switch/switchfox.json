@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "switchfox",
+  "name": "SwitchFox",
+  "summary": "The Firefox web browser, run through Linux as a library",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1473399322,
+    "name": "ipungsx/SwitchFox"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchFox.nro"
+    }
+  ],
+  "needs": "The file switchfox.ext4 from the same release",
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/screenshots/launcher.jpg"
+  ]
+}

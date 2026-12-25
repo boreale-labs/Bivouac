@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th11-switch",
+  "name": "Touhou 11 for Switch",
+  "summary": "Subterranean Animism, a shooter by ZUN, on rebuilt code",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1397554116,
+    "name": "saekaze/th11-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "touhou11.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/touhou/touhou11/touhou11.nro"
+      }
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

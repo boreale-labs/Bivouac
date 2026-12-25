@@ -43,6 +43,7 @@ jobs:
       wide: '["", "apps/"]'
       axe_english: true
       browsers: '["chromium", "webkit"]'
+      wait: networkidle   # The pages fetch their lists: WebKit blames the next page for those it leaves unfinished.
       timeout_minutes: 40
       layout_timeout_minutes: 25
       pages_artifact: ${{ inputs.pages_artifact }}

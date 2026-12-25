@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "th07-switch",
+  "name": "Touhou 7 for Switch",
+  "summary": "Perfect Cherry Blossom, a shooter by ZUN, on rebuilt code",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1335469642,
+    "name": "saekaze/th07-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "th07-switch-Release.zip",
+      "install": {
+        "how": "archive",
+        "from": "th07-switch-Release/",
+        "to": "switch/touhou/touhou7/",
+        "take": [
+          "touhou7.nro"
+        ]
+      }
+    }
+  ],
+  "needs": "The files of the game, and the font msgothic.ttc from Windows",
+  "reviewed": "2026-12-25"
+}

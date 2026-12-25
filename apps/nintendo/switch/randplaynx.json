@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "randplaynx",
+  "name": "RandPlayNX",
+  "summary": "Starts a game of your library at random",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 259693379,
+    "name": "JrRadiant/RandPlayNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "RandPlayNX.nro"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    {
+      "path": "screenshots/randnxplay_0.0.7.jpg",
+      "version": "0.0.7"
+    }
+  ]
+}

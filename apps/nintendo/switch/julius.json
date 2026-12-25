@@ -14,7 +14,14 @@
   "files": [
     {
       "console": "switch",
-      "file": "julius-*-switch.zip"
+      "file": "julius-*-switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "julius/"
+        ]
+      }
     }
   ],
   "needs": "The data files of Caesar III",

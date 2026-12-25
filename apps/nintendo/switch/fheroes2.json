@@ -14,7 +14,16 @@
   "files": [
     {
       "console": "switch",
-      "file": "fheroes2_switch.zip"
+      "file": "fheroes2_switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/fheroes2/",
+        "take": [
+          "fheroes2.nro",
+          "files/",
+          "maps/"
+        ]
+      }
     }
   ],
   "needs": "The data files of the game or of its demo",

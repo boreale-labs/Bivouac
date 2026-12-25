@@ -14,7 +14,11 @@
   "files": [
     {
       "console": "switch",
-      "file": "pkDex.nro"
+      "file": "pkDex.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/pkDex/pkDex.nro"
+      }
     }
   ],
   "features": [

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "sys-autopilot",
+  "name": "sys-autopilot",
+  "summary": "Controls the console over the network, for developers",
+  "category": "network",
+  "purposes": [
+    "debugger",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1266712146,
+    "name": "TooTallNate/sys-autopilot"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-autopilot-*.zip"
+    }
+  ],
+  "features": [
+    "Takes screenshots and presses buttons",
+    "Reads and writes files on the SD card"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Without a password, anyone on the network can control the console",
+      "protect": "Set a password in its settings before you use it",
+      "quote": "Optional authentication. Auth is enforced when EITHER a bearer token",
+      "source": "https://github.com/TooTallNate/sys-autopilot/blob/052602995adcde32fa7dbf8c13ada1d3f4296c7b/README.md?plain=1#L65",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

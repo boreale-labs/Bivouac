@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ytps5",
+  "name": "ytps5",
+  "summary": "YouTube client",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1420030574,
+    "name": "animatian112/ytps5-sponsorblock"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98260.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "An ELF loader, and etaHEN or ShadowMountPlus",
+  "features": [
+    "Skips sponsored segments",
+    "Can update itself"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "etahen",
+        "shadowmountplus"
+      ],
+      "quote": "- A jailbroken PS5 with an ELF loader listening on port 9021 and a homebrew environment (etaHEN or ShadowMount+)",
+      "source": "https://github.com/animatian112/ytps5-sponsorblock/blob/f4fea732e2fd137d866bfe8bc711b79cca365416/README.md?plain=1#L19"
+    }
+  ]
+}

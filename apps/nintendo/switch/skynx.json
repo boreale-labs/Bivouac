@@ -14,7 +14,13 @@
   "files": [
     {
       "console": "switch",
-      "file": "SkyNX.zip"
+      "file": "SkyNX.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "switch/"
+        ]
+      }
     }
   ],
   "needs": "A Windows computer with the project's program",

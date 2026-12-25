@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nx-remote-launcher",
+  "name": "NX Remote Launcher",
+  "summary": "Shows your games on a phone, and starts them from there",
+  "category": "launchers",
+  "purposes": [
+    "remote-control",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 957205679,
+    "name": "kirankunigiri/nx-remote-launcher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-remote-launcher.nro"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/kirankunigiri/nx-remote-launcher#readme"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "mhgu-overlay",
+  "name": "MHGU Overlay",
+  "summary": "Shows the monsters' health and size in Monster Hunter Generations Ultimate",
+  "category": "overlays",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 1312849563,
+    "name": "jinghaihan/mhgu-overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mhgu-overlay.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "know": "Avoid it online, says its author.",
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "Overlay features modify live game memory. Back up your save before enabling",
+      "source": "https://github.com/jinghaihan/mhgu-overlay/blob/d31b94379ae89e6e65b33170f484fd4ad10b13ab/README.md?plain=1#L13",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/jinghaihan/mhgu-overlay#readme"
+}

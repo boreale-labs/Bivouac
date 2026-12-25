@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th08-switch",
+  "name": "Touhou 8 for Switch",
+  "summary": "Imperishable Night, a shooter by ZUN, on rebuilt code",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1353006109,
+    "name": "saekaze/th08-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "touhou8.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/touhou/touhou8/touhou8.nro"
+      }
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

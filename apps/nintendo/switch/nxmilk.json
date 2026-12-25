@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "nxmilk",
+  "name": "NXMilk",
+  "summary": "Music player with moving pictures",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 740432435,
+    "name": "proconsule/NXMilk"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXMilk-*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/NXMilk/",
+        "take": [
+          "NXMilk.nro"
+        ]
+      }
+    }
+  ],
+  "features": [
+    "Reads the SD card, USB drives and the network",
+    "Reads audio CDs, with a USB drive"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/proconsule/NXMilk#readme"
+}

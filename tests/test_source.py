@@ -116,6 +116,11 @@ class Own(unittest.TestCase):
         said = {"how": "archive", "to": "switch/lamp/"}
         self.assertEqual(own_source.install(file("lamp.zip", "lamp.nro", install=said)), said)
 
+    def test_a_folder_named_after_the_version(self):
+        said = {"how": "archive", "from": "Lamp-*/", "to": "switch/"}
+        self.assertEqual(own_source.install(file("lamp.zip", "Lamp-1.2/lamp.nro", install=said)), {**said, "from": "Lamp-1.2/"})
+        self.assertIsNone(own_source.install(file("lamp.zip", "Paper-1.2/lamp.nro", install=said)))
+
     def test_a_star_more_moves_no_rev(self):
         def rev(stars):
             app = {"id": "lamp", "name": "Lamp", "summary": "Lights", "repository": {"id": 1, "name": "example/lamp", "stars": stars},

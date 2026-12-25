@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-drive",
+  "name": "Switch Drive",
+  "summary": "Browses Google Drive and downloads its files",
+  "category": "files",
+  "purposes": [
+    "cloud-storage",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1366897274,
+    "name": "korefs/switch-drive"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-drive*.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pngshot",
+  "name": "PNGShot",
+  "summary": "Saves screenshots as PNG files, without loss",
+  "category": "system",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 850691811,
+    "name": "J-D-K/PNGShot"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PNGShot.zip"
+    }
+  ],
+  "features": [
+    "Runs in the background",
+    "Can keep the usual JPEG picture too"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -40,7 +40,7 @@ These are optional too. A person writes them from the project's own repository, 
 | Field | Content |
 |---|---|
 | `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”) |
-| `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles |
+| `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles. `from` may have a `*`, for a folder named after the version (`Lamp-*/`) |
 | `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
@@ -90,7 +90,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.notes_blocks[]` | the same notes, to show with their bold and code: `kind` (`text`, `title`, `point`, or `step` with its `number`) and `spans[]`, each a `text` and maybe a `style` (`strong` or `code`). The texts are plain: escape them. Empty when `notes` is `null` |
 | `.versions[]` | the last five releases that have the file, newest first: `version`, `date`, `prerelease`, `page` |
 | `.sha256` | computed on the file downloaded; GitHub's own when `.opened` is `false` |
-| `.opened` | on a PlayStation: `false` for a file over 400 MB, which is not downloaded |
+| `.opened` | `false` for a file over 400 MB, which is not downloaded: nothing is said of what it holds. On a Switch, only there when `false` |
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
@@ -110,6 +110,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `quality` | the [quality scale](quality.md): its `level` (`valley`, `trail`, `ridge` or `summit`) and `rules[]`, in the order to show: `id`, the `level` that asks for it, `area` (`security`, `compatibility`, `upkeep` or `openness`), `status` (`met`, `missing`, `exempt` or `unknown`), and maybe a `value`, a `source` and a `date` |
 | `touches` | the sheet's, each change with the address of its proof (`source`), and `reach`: `storage`, `data`, `running` or `files`, the furthest it goes. Absent when nobody has looked |
 | `risks[]` | the sheet's, the gravest first, and the one read in a file that may crash (`read` is `true`). Show them before any download, whatever the level; empty when none is documented |
+| `games[]` | the games it was made for, absent without any: `name`, `kind` (`engine`, `remake`, `mods` or `tool`), `game` (a Wikidata item, or a store and its id) and `url`, its page in [Atlas](https://atlas.boreale.dev/). Atlas's own list, written by hand with the author's words, read by each run; when it does not answer, the last one stays |
 | `pictures` | absent without any: `icon` (`file`, its `source` in the repository or `null` for the program's own, `hue` in degrees of OKLCH or `null` for a grey one), `shots[]` and maybe `elsewhere`, the page where the author shows others. The files are in `pictures/`, on the same branch, and their paths start from its root |
 | `pictures.shots[]` | four at most, those of the current version first |
 | `.file`, `.small` | the capture, WebP: 1120 pixels wide at most, and 640 for a phone or a console (40 KB at most). The same file when the original is no wider |
@@ -119,7 +120,21 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.version`, `.taken` | the version it shows and the day it was made or last changed; `null`: not known |
 | `.behind` | whether a stable version came since. By the version when it is known; failing that by the date, more than 30 days before the last stable release. `null`: not known |
 
-`history.json` is `{schema, weeks}`: one point a week, `{date, apps}`, each homebrew's `downloads` and `stars` that day. GitHub only gives today's.
+`history.json` is what no source gives, kept from one run to the next:
+
+| Field | Meaning |
+|---|---|
+| `weeks[]` | one point a week, `{date, apps}`: each homebrew's `downloads` and `stars` that day. GitHub only gives today's |
+| `at` | when the last run was, to the second (UTC) |
+| `changes[]` | the journal: what changed in the index, the latest first, for a year (absent before 25 December 2026). `at` is the run that saw it, `id` the homebrew, and `kind`: |
+| `.arrived` | it came into the index |
+| `.risk` | a risk was documented (`risk` its kind, `date` the day in its sheet), or read in its file (`read` is `true`) |
+| `.cleared` | a risk is no longer there (`risk`) |
+| `.left`, `.back` | nobody looks after it any more (`state`: `archived` or `unmaintained`); someone does again |
+| `.level` | its level moved, `from` one `to` another, for the `rules` it began or ceased to follow |
+| `scale` | the version of the [quality scale](quality.md) that gave the levels |
+
+The journal tells what happened to a homebrew, not to us: a level that moves because an answer was unknown, or because the scale changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.
 
 `report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index).
 
@@ -142,7 +157,7 @@ Bivouac's own captures, before they are made small: `{schema, apps}`, each homeb
 | `why` | The project |
 |---|---|
 | `rules` | does something [the rules](rules.md) refuse |
-| `no-file` | publishes no file for a console |
+| `no-file` | publishes no file for a console, or only one too large to be read and without a SHA-256 |
 | `not-homebrew` | runs elsewhere, or is a library, a theme or a list |
 | `duplicate` | copies another one that has a sheet, without a change of its own |
 | `unfinished` | is a test or a sketch |

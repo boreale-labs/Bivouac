@@ -14,7 +14,14 @@
   "files": [
     {
       "console": "switch",
-      "file": "wiliwili-NintendoSwitch.zip"
+      "file": "wiliwili-NintendoSwitch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "wiliwili/"
+        ]
+      }
     },
     {
       "console": "ps4",

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "pokeswitch",
+  "name": "Pokéswitch",
+  "summary": "Editor for the saves of the Switch's Pokémon games",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1095497099,
+    "name": "absrdm/Pokeswitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Pokeswitch.nro"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "**I highly recommend backing up saves prior to use.** I am not liable for any data loss/corruption",
+      "source": "https://github.com/absrdm/Pokeswitch/blob/f8a3ef99cc1994c613525465e56c3eb87aec0f8a/README.md?plain=1#L2",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/absrdm/Pokeswitch#readme"
+}

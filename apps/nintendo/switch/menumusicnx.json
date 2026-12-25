@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "menumusicnx",
+  "name": "MenuMusicNX",
+  "summary": "Plays your music on the HOME menu",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1333520563,
+    "name": "Fimochi/MenuMusicNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MenuMusicNX-*.zip"
+    }
+  ],
+  "features": [
+    "Pauses when a game starts",
+    "Resumes at the same place"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "sys-tune",
+        "url": "https://github.com/HookedBehemoth/sys-tune"
+      },
+      "quote": "MenuMusicNX is a **fork of [sys-tune](https://github.com/HookedBehemoth/sys-tune)** by HookedBehemoth.",
+      "source": "https://github.com/Fimochi/MenuMusicNX/blob/944da736406159544fd3550a0a0b0b8339828799/README.md?plain=1#L18"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/Fimochi/MenuMusicNX/tree/HEAD/sample"
+}

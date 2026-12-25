@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sw2snes",
+  "name": "SW2SNES",
+  "summary": "SNES emulator for the Switch 2, based on Snes9x",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1458292192,
+    "name": "Rodpad/SW2SNES"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2snes.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/sw2snes/sw2snes.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/Rodpad/SW2SNES#readme"
+}
