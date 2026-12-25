@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "2on1-installer",
+  "name": "2on1 Installer",
+  "summary": "Builds and installs the 2on1 UI look for the HOME menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1485138999,
+    "name": "natsumecy/2on1-installer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "2on1-installer.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

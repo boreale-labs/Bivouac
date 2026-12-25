@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "thwww-switch",
+  "name": "Wonderful Waking World",
+  "summary": "Plays Touhou: Wonderful Waking World with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1362519924,
+    "name": "saekaze/thWWW-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "thwww.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

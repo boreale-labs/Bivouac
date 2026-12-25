@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "kacpers-vicetuner",
+  "name": "Kacpers ViceTuner",
+  "summary": "Adds generated frames to Grand Theft Auto VI, up to a limit you set",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1509301564,
+    "name": "KacperFR/Kacpers-ViceTuner"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "KacpersViceTuner_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "vicetuner"
+      ],
+      "adds": "An exact limit for the frame rate, generated frames included",
+      "quote": "Adaptive FG Output FPS Cap",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/blob/039f7194cf2467c313c4348caeef0ccf91b2b57a/README.md?plain=1#L55"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

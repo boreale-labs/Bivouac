@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "betterlan",
+  "name": "BetterLAN",
+  "summary": "Plays local network games with people anywhere, over the internet",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1460545076,
+    "name": "ItsJokerZz/BetterLAN-Client"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "betterlan-ps5.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps4",
+      "file": "betterlan-ps4.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "biggestdump",
+  "name": "biggestDump",
+  "summary": "Copies to the SD card the system update waiting on the console",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 157142585,
+    "name": "J-D-K/biggestDump"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "biggestDump.nro"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

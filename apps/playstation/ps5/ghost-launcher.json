@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ghost-launcher",
+  "name": "Ghost Launcher",
+  "summary": "Installs and updates homebrew from the PS5",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1493321522,
+    "name": "theghostonline1/Ghost-Launcher"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Ghost-Launcher-PPSA99490.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nx2-monitor",
+  "name": "NX2 Monitor",
+  "summary": "Shows the Switch 2's speed and temperature over a game",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1498324679,
+    "name": "Pyro1992/nx2-monitor"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-monitor.ovl"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2026-12-25"
+}

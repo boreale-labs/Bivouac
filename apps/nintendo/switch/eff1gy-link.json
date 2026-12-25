@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "eff1gy-link",
+  "name": "Eff1gy Link",
+  "summary": "Links the console to Eff1gy, a Pokémon save editor for computer and phone",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1495572402,
+    "name": "graypfroot/eff1gy"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Eff1gy-Link.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

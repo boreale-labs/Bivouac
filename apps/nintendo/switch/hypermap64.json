@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hypermap64",
+  "name": "HyperMap64",
+  "summary": "Sets the Hyperkin N64 controller for Switch versions of N64 games",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1482875975,
+    "name": "miguelfdz/hypermap64"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hypermap64.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

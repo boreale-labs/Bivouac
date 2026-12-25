@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pes21-nx",
+  "name": "PES 2021 NX",
+  "summary": "Runs the Android version of PES 2021, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1327567604,
+    "name": "Ibnuard/pes21_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pes21_nx-v*.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

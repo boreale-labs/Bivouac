@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "eden-ps4",
+  "name": "PS4 Switch Emulator",
+  "summary": "Plays Switch games on the PS4",
+  "category": "emulators",
+  "purposes": [
+    "emulator-switch"
+  ],
+  "repository": {
+    "id": 1510970175,
+    "name": "Hypnos-ui/ps4-switch-emu"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

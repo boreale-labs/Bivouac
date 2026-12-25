@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nookstop",
+  "name": "NookStop",
+  "summary": "Edits an Animal Crossing: New Horizons island, map and save",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1506934411,
+    "name": "Blutoniumm/NookStop-Public-Beta"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NookStop.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

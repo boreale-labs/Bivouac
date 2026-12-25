@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "audiorouter-nx",
+  "name": "AudioRouter-NX",
+  "summary": "Chooses where the sound goes and sets its volume, over a game",
+  "category": "overlays",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1509120985,
+    "name": "feliphexp/AudioRouter-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AudioRouter-NX.ovl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openbor-orbis",
+  "name": "OpenBOR for PS4",
+  "summary": "Runs the fighting games made by fans with the OpenBOR engine",
+  "category": "games",
+  "purposes": [
+    "game-engine",
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1506682947,
+    "name": "PapaGeekLab/OpenBOR-Orbis"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OpenBOR-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "evo-recorder",
+  "name": "EVO Recorder AIO",
+  "summary": "Records the screen from the console's own Create menu",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1510386314,
+    "name": "sainsaji/EVO-Recorder-AIO"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "EVO-Recorder-AIO-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

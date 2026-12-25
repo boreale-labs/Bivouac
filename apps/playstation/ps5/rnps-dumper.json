@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rnps-dumper",
+  "name": "rnps-dumper",
+  "summary": "Copies the code of the system's own screens, for those who study them",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1495218567,
+    "name": "ps-payload-dev/rnps-dumper"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "rnps-dumper-ps5.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps4",
+      "file": "rnps-dumper-ps4.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psfree-luckfox",
+  "name": "PSFree-Luckfox",
+  "summary": "Unlocks a PS4 on 9.00 from a Luckfox board, with a web page to manage it",
+  "repository": {
+    "id": 985791285,
+    "name": "prodeveloper0/PSFree-Luckfox"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "PSFree-Luckfox-*-RV1003.zip"
+    }
+  ],
+  "serves": [
+    "ps4"
+  ]
+}

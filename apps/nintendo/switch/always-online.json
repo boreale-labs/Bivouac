@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "always-online",
+  "name": "Always Online",
+  "summary": "Keeps the console online by undoing aeroplane mode, for remote parental control",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1510111697,
+    "name": "sobraghe/always-online"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Always-Online.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

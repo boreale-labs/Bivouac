@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sd2-nx",
+  "name": "Soda Dungeon 2",
+  "summary": "Runs the Android version of Soda Dungeon 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1445829537,
+    "name": "LaLemniscata/sd2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sd2_nx-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

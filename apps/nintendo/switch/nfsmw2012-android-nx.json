@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nfsmw2012-android-nx",
+  "name": "NFS Most Wanted 2012 (Android)",
+  "summary": "Runs the Android version of Need for Speed: Most Wanted (2012), from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1412648997,
+    "name": "SantiBros/NFSMostWanted2012-Android-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NFSMostWanted2012-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

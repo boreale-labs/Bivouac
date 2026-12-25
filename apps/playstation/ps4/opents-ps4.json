@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "opents-ps4",
+  "name": "OpenTS for PS4",
+  "summary": "Plays Command & Conquer: Tiberian Sun with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1488714275,
+    "name": "g0ump45/OpenTS-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OpenTS-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

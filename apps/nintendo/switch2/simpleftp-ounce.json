@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "simpleftp-ounce",
+  "name": "SimpleFTP",
+  "summary": "Reaches the Switch 2's files from a computer on the home network",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1502434125,
+    "name": "Nm12-GH/SimpleFTP-Ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SimpleFTP.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

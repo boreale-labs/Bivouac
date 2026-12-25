@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "avatar-studio-ps4",
+  "name": "Avatar Studio",
+  "summary": "Changes your profile picture, with your own images or ones found online",
+  "category": "system",
+  "purposes": [
+    "profile-pictures"
+  ],
+  "repository": {
+    "id": 1507913818,
+    "name": "Hobbergib/avatar-studio"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "avatar-studio-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

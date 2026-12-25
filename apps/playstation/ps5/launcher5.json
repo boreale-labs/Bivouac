@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "launcher5",
+  "name": "Launcher5",
+  "summary": "Gathers the games of many consoles in one menu, and starts them",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1455975653,
+    "name": "cedsaill3/Launcher5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "launcher5.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "copies",
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

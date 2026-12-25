@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "heros-adventure-nx",
+  "name": "Hero's Adventure",
+  "summary": "Runs the Android version of Hero's Adventure, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1505633269,
+    "name": "BanhMi93P/heros-adventure-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "heros_adventure_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

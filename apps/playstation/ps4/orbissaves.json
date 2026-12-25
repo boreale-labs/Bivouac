@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "orbissaves",
+  "name": "OrbisSaves",
+  "summary": "Backs up a game's saves by itself each time you play",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1502194176,
+    "name": "h5d7r/OrbisSaves"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "orbissaves.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

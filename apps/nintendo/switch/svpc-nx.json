@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "svpc-nx",
+  "name": "SVPC-NX",
+  "summary": "Runs the PC version of Stardew Valley, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1495377437,
+    "name": "zxkzxx/SVPC-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SVPC-NX-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

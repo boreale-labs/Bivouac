@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "twinlead",
+  "name": "twinlead",
+  "summary": "Watches live and recorded TV from your Channels, Plex or Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1485353160,
+    "name": "rickz0rz/twinlead"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "twinlead.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

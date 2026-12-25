@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fpkgi-v2",
+  "name": "FPKGi V2",
+  "summary": "Browses package lists of your choice, then downloads and installs from the PS4",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1501738811,
+    "name": "DontCryAndPlay/FPKGi-V2"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "FPKGi-V2_*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps4-logitech-wheel",
+  "name": "PS4 Logitech Wheel",
+  "summary": "Makes the Logitech Driving Force GT wheel work with PS4 games",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1508401056,
+    "name": "pekishev/PS4-Logitech-Wheel"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PS4-Logitech-Wheel-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "onenx",
+  "name": "OneNX",
+  "summary": "Updates homebrew from an overlay menu",
+  "category": "overlays",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1504775341,
+    "name": "000MiSi/OneNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OneNX-v*-SD.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

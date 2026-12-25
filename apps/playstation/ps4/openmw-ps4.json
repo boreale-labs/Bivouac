@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openmw-ps4",
+  "name": "OpenMW for PS4",
+  "summary": "Plays The Elder Scrolls III: Morrowind with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1510730335,
+    "name": "MatheoV9/OpenMW-port-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-MXVN00003_00-MXV9OPENMW000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

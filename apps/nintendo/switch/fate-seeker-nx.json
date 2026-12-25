@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fate-seeker-nx",
+  "name": "Fate Seeker",
+  "summary": "Runs the PC version of Fate Seeker, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1508056603,
+    "name": "BanhMi93P/fate-seeker-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fate_seeker_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

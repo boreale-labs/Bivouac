@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hp2-nx2",
+  "name": "Flipendo HP2 for Switch 2",
+  "summary": "Plays Harry Potter and the Chamber of Secrets (PC) with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1510509914,
+    "name": "cyberpunkych/hp2-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Flipendo-HP2-Switch2.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "robot-ps5",
+  "name": "The Game of Robot",
+  "summary": "Runs the PC version of The Game of Robot, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1496828408,
+    "name": "ElRatto/robot_ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "GameOfRobot-ps5-v*.zip",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

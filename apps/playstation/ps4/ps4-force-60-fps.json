@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps4-force-60-fps",
+  "name": "PS4 Force 60 FPS",
+  "summary": "Asks PS4 games to run at 60 frames per second",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1509292750,
+    "name": "kauansalvatore198-creator/ps4-force-60-fps"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "force_60_fps.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

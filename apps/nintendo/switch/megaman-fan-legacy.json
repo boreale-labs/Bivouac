@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "megaman-fan-legacy",
+  "name": "MegaMan Fan Legacy Collection",
+  "summary": "Starts twelve Mega Man games made by fans, from your own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1510131864,
+    "name": "Vroccolli/MegaMan-Fan-Legacy-Collection"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FanLegacy-*-All-NROs.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

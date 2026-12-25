@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "colony-nx",
+  "name": "Colony-NX",
+  "summary": "Builds a RimWorld for your Switch from your own Steam copy",
+  "repository": {
+    "id": 1502924288,
+    "name": "Lazzarov/Colony-NX"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Colony-NX-CLI-win-x64.zip"
+    }
+  ],
+  "serves": [
+    "switch"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

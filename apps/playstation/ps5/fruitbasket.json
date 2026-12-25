@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fruitbasket",
+  "name": "FruitBasket",
+  "summary": "An app store for the phone of Grand Theft Auto VI",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1489767930,
+    "name": "hadobedo/FruitBasket"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "FruitBasket.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

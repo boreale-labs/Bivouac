@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "leylak",
+  "name": "Leylak",
+  "summary": "A homebrew menu with a lock screen, a home screen and a file manager",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1499938231,
+    "name": "miyqwx-dev/leylak"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Leylak-Installer.nro"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sphaira"
+      ],
+      "adds": "A lock screen, a home screen and settings of its own",
+      "quote": "The new parts of Leylak (lock screen, home screen and settings)",
+      "source": "https://github.com/miyqwx-dev/leylak/blob/4b162396bcb2ea598d9b1a77bbf260ad73aae658/README.md?plain=1#L36"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

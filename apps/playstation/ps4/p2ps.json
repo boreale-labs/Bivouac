@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "p2ps",
+  "name": "P2PS",
+  "summary": "Downloads files to the PS4 with the P2F protocol",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1449839879,
+    "name": "murilopereirame/p2ps"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "p2f-ps4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

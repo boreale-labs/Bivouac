@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kaihen-tools",
+  "name": "kaiHEN Tools",
+  "summary": "Turns kaiHEN plugins on and off from an overlay menu",
+  "category": "overlays",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1502085852,
+    "name": "Pyro1992/kaihen-tools"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-tools.ovl"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2026-12-25"
+}

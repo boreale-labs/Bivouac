@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "disc2play-orbis",
+  "name": "Disc2Play",
+  "summary": "Plays your original PlayStation discs with a USB CD drive",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1507244172,
+    "name": "PapaGeekLab/Disc2Play-Orbis"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Disc2Play-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "emulates",
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

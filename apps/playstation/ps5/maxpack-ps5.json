@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "maxpack-ps5",
+  "name": "MaxPack",
+  "summary": "Starts the games you copied, compressed ones included, without unpacking them",
+  "category": "files",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1470257549,
+    "name": "DeLFuS77/maxpack-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "maxpack.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

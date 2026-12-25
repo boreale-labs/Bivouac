@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "reinnx",
+  "name": "ReinNX (NieR)",
+  "summary": "Runs the Android version of NieR Re[in]carnation, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1500251860,
+    "name": "Vichrov/ReinNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "rein-nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

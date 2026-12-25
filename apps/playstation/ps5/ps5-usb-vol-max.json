@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-usb-vol-max",
+  "name": "USB Volume Max",
+  "summary": "Makes USB headsets that sound too quiet louder",
+  "category": "media",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1504988194,
+    "name": "Fiqiri-Arifi/ps5-usb-vol-max"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "usb_vol_max.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

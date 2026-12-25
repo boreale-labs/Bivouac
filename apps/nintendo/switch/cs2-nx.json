@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cs2-nx",
+  "name": "CS2-NX",
+  "summary": "Plays visual novels made with the CatSystem2 engine, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1508985342,
+    "name": "postskt/cs2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cs2.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5launcher",
+  "name": "ps5launcher",
+  "summary": "Starts and stops games and payloads on the PS5 from a browser",
+  "category": "network",
+  "purposes": [
+    "payload-launcher",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1508030838,
+    "name": "renan-marcel/ps5launcher"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5launcher.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

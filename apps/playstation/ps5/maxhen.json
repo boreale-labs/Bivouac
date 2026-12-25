@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "maxhen",
+  "name": "MaxHEN",
+  "summary": "Runs homebrew on the PS4 and the PS5, with cheats, patches and a toolbox",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "homebrew-enabler",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1490742397,
+    "name": "EzioRamesha/MaxHEN"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "MaxHEN.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps4",
+      "file": "MaxHEN-PS4.bin",
+      "kind": "bin"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

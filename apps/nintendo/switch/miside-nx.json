@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "miside-nx",
+  "name": "MiSide",
+  "summary": "Runs the PC version of MiSide, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1494424553,
+    "name": "BanhMi93P/miside-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "miside_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

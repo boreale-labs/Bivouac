@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sonic-allstars-nx",
+  "name": "Sonic & SEGA All-Stars Racing",
+  "summary": "Runs the Android version of Sonic & SEGA All-Stars Racing, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1397894887,
+    "name": "aks796/sonic_allstars_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sonic_allstars_nx.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

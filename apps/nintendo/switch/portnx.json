@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "portnx",
+  "name": "PortNX",
+  "summary": "Installs software listed by a server of your own",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1286068193,
+    "name": "CostelaCNX/PortNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PortNX-v*.zip"
+    }
+  ],
+  "warns": [
+    "fetches",
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

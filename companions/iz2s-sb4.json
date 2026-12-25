@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "iz2s-sb4",
+  "name": "IZ2S-SB4",
+  "summary": "Installs the IZ2S menu on a Switch 2 through the game SmileBASIC 4",
+  "repository": {
+    "id": 1470983081,
+    "name": "byizmysh/IZ2S-SB4"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "IZ2S-SB4-*-windows-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "IZ2S-SB4-*-linux.tar.gz"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ]
+}

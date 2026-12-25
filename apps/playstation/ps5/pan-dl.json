@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pan-dl",
+  "name": "Pan-DL",
+  "summary": "Downloads your files from Quark and Baidu cloud storage to the PS5",
+  "category": "files",
+  "purposes": [
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1456509350,
+    "name": "zhengyuechushi/pan-dl"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Pan-DL_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

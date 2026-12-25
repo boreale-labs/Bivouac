@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mvlo-nx",
+  "name": "Mario vs Luigi Online",
+  "summary": "A fan game: Mario against Luigi, online with players on any device",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1433603717,
+    "name": "Jonathan8520/mvlo-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mvlo-nx-*.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

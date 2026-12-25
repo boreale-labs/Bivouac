@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "switch-oc-suite",
+  "name": "Switch OC Suite",
+  "summary": "Pushes the processor, graphics and memory beyond their normal speed",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 630016165,
+    "name": "hanai3Bi/Switch-OC-Suite"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SdOut.zip"
+    }
+  ],
+  "needs": "Atmosphère",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Overclocking can damage the console, or the files on its memory",
+      "protect": "Back up the console first",
+      "quote": "This project is very dangerous and can possibly damage your console.",
+      "source": "https://github.com/hanai3Bi/Switch-OC-Suite/blob/822556e6e4e627e5b9a444a934a82cc7f4a48db2/README.md?plain=1#L11",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

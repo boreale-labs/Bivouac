@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pynx-terminal",
+  "name": "PyNX Terminal",
+  "summary": "Runs Python programs on the console, with a terminal to type in",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 145009440,
+    "name": "0x78f1935/PyNX_Terminal"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PyNX_Terminal.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

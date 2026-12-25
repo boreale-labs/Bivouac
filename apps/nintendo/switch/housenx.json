@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "housenx",
+  "name": "HouseNX",
+  "summary": "Keeps your GameHouse games made for the Switch in one library",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 1503306364,
+    "name": "Ibnuard/housenx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HouseNX.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

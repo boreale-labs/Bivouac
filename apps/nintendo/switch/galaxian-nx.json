@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "galaxian-nx",
+  "name": "Galaxy on Fire",
+  "summary": "Runs the Android version of Galaxy on Fire 3D, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1374056581,
+    "name": "artslay/galaxian_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "galaxian_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

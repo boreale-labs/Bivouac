@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "odinstation-ps5",
+  "name": "OdinStation",
+  "summary": "Plays Sega Hikaru and Gaelco 3D arcade games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1493083186,
+    "name": "JJBurtenshaw/OdinStation-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OdinStation-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

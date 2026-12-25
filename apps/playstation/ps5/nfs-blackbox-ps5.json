@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfs-blackbox-ps5",
+  "name": "NFS Black Box",
+  "summary": "Runs the PC version of Need for Speed: Most Wanted (2005), from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1424747446,
+    "name": "lavavex/nfs-blackbox-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99403.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

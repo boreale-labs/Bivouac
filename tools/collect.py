@@ -75,8 +75,21 @@ class Problem(Exception):
         self.gone = gone
 
 
+def holes(repository: dict) -> bool:
+    """Whether GitHub answered null for one of its releases or files, as it does in an answer it could not finish."""
+    releases = repository["releases"]["nodes"]
+    return None in releases or any(None in release["releaseAssets"]["nodes"] for release in releases)
+
+
+def without_holes(repository: dict) -> dict:
+    releases = [{**release, "releaseAssets": {**release["releaseAssets"], "nodes": [asset for asset in release["releaseAssets"]["nodes"] if asset]}}
+                for release in repository["releases"]["nodes"] if release]
+    return {**repository, "releases": {**repository["releases"], "nodes": releases}}
+
+
 def repositories(names: list[str], what: str = QUERY, releases: int = RELEASES, size: int = BATCH) -> dict[str, dict | None]:
-    """GitHub's facts on each repository; None for one that is gone."""
+    """GitHub's facts on each repository; None for one that is gone. One answered with a hole is asked for again, alone, so that
+    its newest file is not missed; what is still null then is what GitHub cannot show."""
     found = {}
     for start in range(0, len(names), size):
         batch = names[start:start + size]
@@ -85,6 +98,11 @@ def repositories(names: list[str], what: str = QUERY, releases: int = RELEASES, 
         missing = {str(error.get("path", [""])[0]) for error in answer.get("errors", []) if error.get("type") == "NOT_FOUND"}
         for i, name in enumerate(batch):
             repository = (answer.get("data") or {}).get(f"r{i}")
+            if repository and holes(repository):
+                if len(batch) > 1:
+                    found |= repositories([name], what, releases, size)
+                    continue
+                repository = without_holes(repository)
             if repository or f"r{i}" in missing:
                 found[name] = repository
     return found

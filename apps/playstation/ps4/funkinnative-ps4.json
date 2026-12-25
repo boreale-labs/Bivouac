@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "funkinnative-ps4",
+  "name": "FunkinNative",
+  "summary": "Plays Friday Night Funkin' with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1496727848,
+    "name": "KSOFCCS/FunkinNative"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "FunkinNative-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

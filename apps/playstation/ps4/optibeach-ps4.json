@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "optibeach-ps4",
+  "name": "OptiBeach",
+  "summary": "Adds a menu of cheats to Grand Theft Auto V, version 1.57",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1509359330,
+    "name": "OptiTronOffical/optibeachv2"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OptiBeach.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

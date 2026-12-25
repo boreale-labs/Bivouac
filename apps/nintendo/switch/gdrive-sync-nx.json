@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gdrive-sync-nx",
+  "name": "GDrive Sync",
+  "summary": "Backs up game saves to Google Drive by itself",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1439852786,
+    "name": "Lacas0010/switch-gdrive-cloud-save"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gdrive-sync.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

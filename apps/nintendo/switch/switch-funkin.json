@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "switch-funkin",
+  "name": "Switch Funkin'",
+  "summary": "Psych Engine, a version of Friday Night Funkin' made for mods",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1145232971,
+    "name": "Slushi-Github/Switch-Funkin"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchFunkin.nro.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

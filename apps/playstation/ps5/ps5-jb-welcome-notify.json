@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-jb-welcome-notify",
+  "name": "JB Welcome Notify",
+  "summary": "Shows a welcome message once the console is unlocked",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1511190587,
+    "name": "Edigax/PS5-JB-Welcome-Notify"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-jb-welcome-notify-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

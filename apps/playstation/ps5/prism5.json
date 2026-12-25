@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prism5",
+  "name": "Prism5",
+  "summary": "Swaps the upscaling of games and adds generated frames, in 4K HDR",
+  "category": "mods",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1498128160,
+    "name": "HSgod/Prism5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "prism5-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gta6-phone-menu",
+  "name": "GTA VI Phone Menu",
+  "summary": "Puts cheats and settings in the phone of Grand Theft Auto VI",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1492177466,
+    "name": "gabeparra/gta6-phone-menu"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gta6-phone-menu.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "inneros-usbipd",
+  "name": "InnerOS usbipd",
+  "summary": "Lends the PS5's USB devices to the Linux that runs inside InnerOS",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1507191415,
+    "name": "netham45/inneros-usbipd"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "usbipd.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

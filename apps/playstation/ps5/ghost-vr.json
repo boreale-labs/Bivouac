@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ghost-vr",
+  "name": "Ghost VR",
+  "summary": "Plays PS4, PC and Quest games in the PlayStation VR2 headset",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1493381669,
+    "name": "theghostonline1/Ghost-VR"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Ghost-VR-PPSA99480.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "copies",
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

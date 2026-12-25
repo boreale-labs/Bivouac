@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "laytonbmr-nx",
+  "name": "Layton Brothers: Mystery Room",
+  "summary": "Runs the Android version of Layton Brothers: Mystery Room, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1294328938,
+    "name": "NaGaa95/laytonbmr_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "laytonbmr_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

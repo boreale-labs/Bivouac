@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switch-mcp-server",
+  "name": "Switch MCP-Server",
+  "summary": "Lets a program on the home network see the screen and press the buttons",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1033299980,
+    "name": "FitzQ/mcp-server"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "atmosphere.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

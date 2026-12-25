@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "plmgr-autoupdate",
+  "name": "Payload Manager Autoupdate",
+  "summary": "Updates everything installed in Payload Manager in one go",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1499320918,
+    "name": "knutwurst/ps5-plmgr-autoupdate"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-plmgr-autoupdate_*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

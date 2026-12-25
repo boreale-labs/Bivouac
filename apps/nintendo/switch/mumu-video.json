@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "mumu-video",
+  "name": "MuMu Video",
+  "summary": "Plays the videos on the SD card",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1504104947,
+    "name": "sd5212146/MuMu_Video"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MuMuVideo-Switch.v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

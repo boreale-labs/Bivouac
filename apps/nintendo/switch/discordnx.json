@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "discordnx",
+  "name": "DiscordNX",
+  "summary": "Uses Discord on the console: messages, servers and voice",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1508159828,
+    "name": "modforgeyt/DiscordNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "discordnx.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

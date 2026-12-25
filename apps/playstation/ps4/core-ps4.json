@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "core-ps4",
+  "name": "Core PS4",
+  "summary": "Connects Fortnite on the PS4 to a private server run by your computer",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1505202428,
+    "name": "MrWallio/Core-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Core-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

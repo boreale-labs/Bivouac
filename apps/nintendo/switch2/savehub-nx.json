@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "savehub-nx",
+  "name": "SaveHub",
+  "summary": "Shares game saves with other players and restores theirs",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1499903965,
+    "name": "RealRobertBrownieJr/SaveHub"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "savehub-switch2-v*.nro"
+    },
+    {
+      "console": "switch",
+      "file": "savehub-switch1-v*.nro"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

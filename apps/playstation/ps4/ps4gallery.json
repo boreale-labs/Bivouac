@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps4gallery",
+  "name": "PS4 Gallery",
+  "summary": "Shows the PS4's screenshots and clips in a browser, sorted by game",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1487711503,
+    "name": "pedrocrs/ps4gallery"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-BREW04504_00-PS4GALLERY000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

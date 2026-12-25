@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-guard",
+  "name": "PS5 Guard",
+  "summary": "Spots files that changed on the console and flags the suspicious ones",
+  "category": "system",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1510439389,
+    "name": "m7md301/PS5-Guard"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-guard.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
