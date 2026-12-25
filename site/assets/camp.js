@@ -127,6 +127,8 @@
     mine.querySelector(".mine-said").textContent = fresh ? count(dot, fresh) : count(mine.dataset.words, known.length);
   }
   if (usable) signal();
+  // For the page that reads a card (card.js): {key: version} to pitch at once, and the versions, asked for beforehand.
+  window.camp = { usable, ready: latest, take: (found) => { const kept = change((apps) => Object.assign(apps, found)); refresh(); signal(); return kept; }, has };
 
   // ---- The news: a console, or the camp's alone, and the latest first.
   const news = document.querySelector(".news-filters");
