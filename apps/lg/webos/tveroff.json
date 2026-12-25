@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tveroff",
+  "name": "TVerOff",
+  "summary": "Removes the ads of the TV's TVer app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1443741612,
+    "name": "prijkes/TVerOff"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.prijkes.tveroff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

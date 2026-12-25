@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lg-hue-sync-custom",
+  "name": "LG Hue Sync Custom",
+  "summary": "Makes Philips Hue, Nanoleaf or Govee lights follow the picture",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1451164610,
+    "name": "kartemoon/lg-hue-sync-custom"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.lg-hue-sync_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-25"
+}

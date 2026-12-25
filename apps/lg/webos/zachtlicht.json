@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zachtlicht",
+  "name": "Zachtlicht",
+  "summary": "Shows dimmed museum paintings instead of LG's screensaver",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1439817241,
+    "name": "hiddevanbrussel/zachtlicht"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.local.zachtlicht_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

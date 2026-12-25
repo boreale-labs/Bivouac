@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "twitchng",
+  "name": "Twitch Next-Gen",
+  "summary": "Native Twitch client without ads, for live streams, past broadcasts and clips",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1447534598,
+    "name": "emoorpheus/TwitchNG"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.twitchng.tv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "skyline-webos",
+  "name": "Skyline",
+  "summary": "Home screen with 4K wallpapers and a city skyline at night",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1490098730,
+    "name": "Nyuszo/skyline"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.nyuszo.betterhome_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

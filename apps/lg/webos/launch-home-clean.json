@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "launch-home-clean",
+  "name": "Launch Home Clean",
+  "summary": "Home screen with a mountain clock and the apps you choose",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1438974667,
+    "name": "comlight11/webos-launch-home-clean"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.lounge.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "A test version. It replaces another Launch Home already installed.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "webos-launch-home"
+      ],
+      "adds": "Large clock in front of mountains",
+      "quote": "with a large mountain-depth clock",
+      "source": "https://github.com/comlight11/webos-launch-home-clean/blob/732cf462d1979c878d28ff3c406299caa7eb8d27/README.md?plain=1#L3"
+    }
+  ]
+}

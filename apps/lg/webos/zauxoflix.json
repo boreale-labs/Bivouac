@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "zauxoflix",
+  "name": "Zauxoflix",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1459841520,
+    "name": "ahmadteeb/Zauxoflix"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Zauxoflix-v?.?.?-webos.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Zauxoflix-v*-tizen.tpk",
+      "kind": "tpk",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

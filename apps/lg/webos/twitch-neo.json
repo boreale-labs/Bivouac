@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "twitch-neo",
+  "name": "Twitch Neo",
+  "summary": "Native Twitch client without ads, for live streams, past broadcasts and clips",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1467862832,
+    "name": "Bernathhh/twitch-neo"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.twitch.neo_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

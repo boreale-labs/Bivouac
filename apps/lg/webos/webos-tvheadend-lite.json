@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-tvheadend-lite",
+  "name": "Tvheadend Lite",
+  "summary": "Watches the TV channels of your Tvheadend server, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1457774275,
+    "name": "lazarh/webos-tvheadend-lite"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.lazarh.tvheadend_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

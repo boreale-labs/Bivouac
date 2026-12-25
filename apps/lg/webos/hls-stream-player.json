@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "hls-stream-player",
+  "name": "HLS Stream Player",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1476719539,
+    "name": "yavuzKomecoglu/hls-stream-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "HLSStreamPlayer-*-webOS.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "HLSStreamPlayer-*-Tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

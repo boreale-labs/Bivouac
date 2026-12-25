@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "b1o-tv",
+  "name": "B1O TV",
+  "summary": "Home screen of glass, with the weather and what you were watching on Jellyfin",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1429119485,
+    "name": "b-1-o/B1O-TV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "B1O-TV-v*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
+  "reviewed": "2026-12-25"
+}

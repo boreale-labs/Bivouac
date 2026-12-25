@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "finesse",
+  "name": "Finesse",
+  "summary": "Plays the films, series and music of your own Finesse server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1391865177,
+    "name": "CoffeeCC/finesse"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.finesse.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the Finesse server, from the same project, on a computer or a NAS.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

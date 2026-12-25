@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tvlauncher-webos",
+  "name": "TV Launcher for webOS",
+  "summary": "Installs and updates TV Launcher, a home screen in the style of Android TV",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1480042687,
+    "name": "mcphailmonator-star/tvlauncher-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mcphailmonator.tvlauncher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

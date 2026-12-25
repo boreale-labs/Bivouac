@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "octane-kick",
+  "name": "Octane for Kick",
+  "summary": "Native Kick client, with picture in picture",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1497908886,
+    "name": "andreswhr/octane-kick"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.andreswhr.octane.kick_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

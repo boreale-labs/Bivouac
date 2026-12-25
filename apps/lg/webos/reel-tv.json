@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "reel-tv",
+  "name": "Reel TV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1481663541,
+    "name": "easter478/reel-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.reeltv.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

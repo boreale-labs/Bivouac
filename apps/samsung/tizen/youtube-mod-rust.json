@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "youtube-mod-rust",
+  "name": "YouTube Mod",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1504993604,
+    "name": "arifstia/youtube-mod-rust"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "youtube-mod-rust.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

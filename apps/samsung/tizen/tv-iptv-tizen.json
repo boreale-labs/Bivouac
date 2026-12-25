@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tv-iptv-tizen",
+  "name": "TV IPTV",
+  "summary": "Plays the TV channels of your own playlists, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1484832977,
+    "name": "arifstia/tv-iptv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TV-IPTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

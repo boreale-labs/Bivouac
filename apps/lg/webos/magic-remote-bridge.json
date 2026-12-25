@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "magic-remote-bridge",
+  "name": "Magic Remote Bridge",
+  "summary": "Drives an Android TV box with LG's Magic Remote, pointer included",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1482284245,
+    "name": "Shexovtsoff/magic-remote-bridge"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.magicremote.bridge_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs its app on the Android box.",
+  "reviewed": "2026-12-25"
+}

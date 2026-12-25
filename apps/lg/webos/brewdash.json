@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "brewdash",
+  "name": "BrewDash",
+  "summary": "Dashboard of your media servers and downloads",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1477096339,
+    "name": "sodasoba1/BrewDash"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.brewdash.soda_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 or later"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

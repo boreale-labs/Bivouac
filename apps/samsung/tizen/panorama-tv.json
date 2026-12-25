@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "panorama-tv",
+  "name": "Panorama TV",
+  "summary": "Shows game subtitles translated into Arabic over the console's picture",
+  "category": "media",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1478967813,
+    "name": "Romman-Apps/panorama-tv-samsung"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "panorama-tv-samsung.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "Tizen 3.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs the Panorama Video app on an iPhone.",
+  "reviewed": "2026-12-25"
+}

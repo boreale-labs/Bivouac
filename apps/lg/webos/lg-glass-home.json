@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lg-glass-home",
+  "name": "LG Glass Home",
+  "summary": "Changes the look of LG's own home screen: wallpaper, dock, clock and weather",
+  "category": "launchers",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1434675617,
+    "name": "pecrow/LG-webOS-Glass-Home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.b9homecustom_*.0_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Made for the LG B9 with webOS 4.",
+  "reviewed": "2026-12-25"
+}

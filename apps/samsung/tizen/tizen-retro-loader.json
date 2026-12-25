@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "tizen-retro-loader",
+  "name": "Tizen Retro Loader",
+  "summary": "Plays games of old consoles from a USB drive, with a RetroArch base",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive",
+    "emulator-playstation",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1478667785,
+    "name": "GuiaInfra/tizen-retro-loader"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenRetroLoader-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.5",
+        "source": "Tizen 6.5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A test version.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "retroarch-tizen"
+      ],
+      "adds": "Library with covers, and controller fixes",
+      "quote": "automatic box art, BIOS support and gamepad fixes.",
+      "source": "https://github.com/GuiaInfra/tizen-retro-loader/blob/acc69cb4413d2249362dda8d17a7fe553029bf10/README.md?plain=1#L4"
+    }
+  ]
+}

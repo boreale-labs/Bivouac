@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "yktv",
+  "name": "YKTV",
+  "summary": "Home screen with your favourite apps, four themes and the HDMI consoles",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1498721856,
+    "name": "YouKnowChatta/YKTV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "YKTV-V*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For Tizen 9. The file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

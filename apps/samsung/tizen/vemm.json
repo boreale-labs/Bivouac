@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vemm",
+  "name": "Vemm",
+  "summary": "Fast native client for your Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1419843156,
+    "name": "dragoshont/vemm"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Vemm-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "4.0",
+        "source": "Tizen 4.0 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

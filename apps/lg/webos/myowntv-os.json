@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "myowntv-os",
+  "name": "MyOwnTV OS",
+  "summary": "Quiet home screen with six favourite apps and photos of nature",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1429770506,
+    "name": "AKeybladeMaster/MyOwnTV-OS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.akeyblademaster.myowntv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version, made for webOS 5.",
+  "reviewed": "2026-12-25"
+}

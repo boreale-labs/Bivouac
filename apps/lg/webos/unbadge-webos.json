@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "unbadge-webos",
+  "name": "Unbadge",
+  "summary": "Hides the 4K badge and the corner logo of the JioHotstar app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1432602826,
+    "name": "pixelhush/unbadge-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "unbadge.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

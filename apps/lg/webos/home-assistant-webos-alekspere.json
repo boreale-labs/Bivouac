@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "home-assistant-webos-alekspere",
+  "name": "Home Assistant for webOS",
+  "summary": "Shows your Home Assistant dashboard in full screen",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1505431500,
+    "name": "alekspere/home-assistant-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.alekspere.hawebos_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.4",
+        "source": "webOS 4.4 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the webOS port of Chromium.",
+  "reviewed": "2026-12-25"
+}

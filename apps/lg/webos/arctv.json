@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "arctv",
+  "name": "ArcTV",
+  "summary": "Plays on the TV the films of a phone that runs Arc Player",
+  "category": "streaming",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1444202519,
+    "name": "aesw0x/arctv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "ArcTV-*-webos.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6.0 or later"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "ArcTV-*-tizen.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the Arc Player app on an Android phone.",
+  "reviewed": "2026-12-25"
+}

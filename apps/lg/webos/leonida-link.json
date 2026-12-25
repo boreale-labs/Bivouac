@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "leonida-link",
+  "name": "Leonida Link",
+  "summary": "Links the map of GTA VI on the TV with the interactive map of GTABase",
+  "category": "media",
+  "purposes": [
+    "game-map"
+  ],
+  "repository": {
+    "id": 1501541668,
+    "name": "Yuke-hd/Leonida-Link"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.yuke-hd.leonidalink_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs its program on a computer, and PicCap on the TV.",
+  "reviewed": "2026-12-25"
+}

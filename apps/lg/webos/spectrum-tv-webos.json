@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "spectrum-tv-webos",
+  "name": "Spectrum TV for webOS 4",
+  "summary": "Opens Spectrum TV on the LG TVs from 2019 it no longer supports",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1476259004,
+    "name": "WR3CKINGBALL/spectrum-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.local.spectrumtv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs your own Spectrum subscription.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "clock-wx-webos",
+  "name": "Clock & WX",
+  "summary": "Clock and weather screensaver, in twelve animated styles",
+  "category": "themes",
+  "purposes": [
+    "screensaver",
+    "weather"
+  ],
+  "repository": {
+    "id": 1499863230,
+    "name": "jasonarends/webos-clock-wx"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.jasonarends.clockwx_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "For webOS 25 and 26 only.",
+  "reviewed": "2026-12-25"
+}

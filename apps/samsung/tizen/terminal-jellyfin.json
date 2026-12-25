@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "terminal-jellyfin",
+  "name": "Terminal",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1461074058,
+    "name": "lucaslobasso/terminal"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Terminal.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs its own server at home.",
+  "reviewed": "2026-12-25"
+}

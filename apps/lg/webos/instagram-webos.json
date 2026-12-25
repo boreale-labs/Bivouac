@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "instagram-webos",
+  "name": "Instagram for LG",
+  "summary": "Opens Instagram's site in full screen",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1458610728,
+    "name": "azasticmaxxer/webos-instagram"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.custom.instagram_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

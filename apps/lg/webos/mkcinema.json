@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mkcinema",
+  "name": "MKCinema",
+  "summary": "Plays your Plex, Jellyfin or Emby server, your playlists and the add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1433815400,
+    "name": "itbelikethatbruh/MKCinema"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mkcinema.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "userptv",
+  "name": "userpTv",
+  "summary": "Home screen with your favourite apps and Brazil's free official channels",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1468036884,
+    "name": "ipasetto/userpTv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "IPTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Made for one model from 2018. Its interface is in Portuguese.",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

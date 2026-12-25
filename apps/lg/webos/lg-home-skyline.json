@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lg-home-skyline",
+  "name": "Écran d'accueil webOS",
+  "summary": "Home screen with a large clock over a city's roofs, under the real sky",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "weather"
+  ],
+  "repository": {
+    "id": 1479850853,
+    "name": "malyza01/lg-webos-home-screen"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "fr.lecadre.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in French.",
+  "reviewed": "2026-12-25"
+}

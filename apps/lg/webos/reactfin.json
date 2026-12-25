@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "reactfin",
+  "name": "React Fin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1491714405,
+    "name": "sostk/reactfin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sostk.reactfin_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

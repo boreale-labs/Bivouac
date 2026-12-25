@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jellyfin-webos-fast",
+  "name": "Jellyfin webOS Fast",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1503059686,
+    "name": "shehatesdenis/jellyfin-webos-fast"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.jellyfin.webos.fast_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

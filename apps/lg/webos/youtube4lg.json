@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "youtube4lg",
+  "name": "YouTube for old webOS",
+  "summary": "Light YouTube player for old LG TVs",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1479901829,
+    "name": "mr1b31r0/youtube4LG_WebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube-custom.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version. It has no sign-in and no subscriptions.",
+  "reviewed": "2026-12-25"
+}

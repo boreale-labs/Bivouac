@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "cleanfin",
+  "name": "Cleanfin",
+  "summary": "Plays the films and series of your Jellyfin server, with an interface made for the remote",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1486124939,
+    "name": "TheRealFloatDev/Cleanfin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "dev.cleanfin.app_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Cleanfin_*_unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

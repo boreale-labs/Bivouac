@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "wmp-visualizer",
+  "name": "WMP Visualizer",
+  "summary": "Draws the visuals of the old Windows Media Player to your music",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1452813651,
+    "name": "championsnet/wmp-visualizer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "WMPVisualizer-LG-webOS.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "WMPVisualizer-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The Samsung file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

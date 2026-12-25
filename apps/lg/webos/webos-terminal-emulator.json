@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-terminal-emulator",
+  "name": "webOS Terminal Emulator",
+  "summary": "Opens a terminal on the TV itself",
+  "category": "system",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1416398356,
+    "name": "lazybrar/webos-terminal-emulator"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.tvwl.terminal_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

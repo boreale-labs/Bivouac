@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stremio-origin-tizen",
+  "name": "Stremio Origin for Samsung",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1460649535,
+    "name": "stremio-origin/tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "stremio-origin-tizen-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any add-on.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

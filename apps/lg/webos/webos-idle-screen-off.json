@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-idle-screen-off",
+  "name": "Idle Screen Off",
+  "summary": "Turns the TV off after a while instead of starting the screensaver",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 1506395122,
+    "name": "alexforster/webos-idle-screen-off"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.alexforster.idlescreenoff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

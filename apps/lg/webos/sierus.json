@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sierus",
+  "name": "SIERUS",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1472312307,
+    "name": "dedmen7/webos-iptv-rs"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.dedmen7.orbisiptv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5.0+"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "sierus-*-tizen-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.5",
+        "source": "Tizen 6.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel. On Samsung TVs it is a preview, and the file is not signed.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

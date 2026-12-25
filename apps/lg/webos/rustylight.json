@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rustylight",
+  "name": "Rustylight",
+  "summary": "Streams games from a PC to the TV",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1487940542,
+    "name": "affectman/rustylight"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Rustylight-lg-webos-arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The computer needs Sunshine or Rustyshine.",
+  "reviewed": "2026-12-25"
+}

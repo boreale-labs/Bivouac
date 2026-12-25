@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "overglass",
+  "name": "Overglass",
+  "summary": "Draws overlays on the TV and controls it from a browser or Home Assistant",
+  "category": "system",
+  "purposes": [
+    "remote-control",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1443540062,
+    "name": "Osyna/Overglass"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "dev.webosfoundry.overlay_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It also needs its program on a computer.",
+  "reviewed": "2026-12-25"
+}

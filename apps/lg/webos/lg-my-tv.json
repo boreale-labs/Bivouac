@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lg-my-tv",
+  "name": "My TV",
+  "summary": "Home screen with your favourites, IPTV, videos and radio",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1481012605,
+    "name": "andrk774/lg-my-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.local.lghome_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Russian. It is a prototype.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

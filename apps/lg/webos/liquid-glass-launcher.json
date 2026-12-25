@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "liquid-glass-launcher",
+  "name": "Liquid Glass Launcher",
+  "summary": "Home screen that looks like glass, with the weather and a photo a day",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1427806987,
+    "name": "frxnnk/webos-liquid-glass-launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.frxn.mipantalla_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-25"
+}

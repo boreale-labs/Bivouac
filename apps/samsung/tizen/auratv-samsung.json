@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "auratv-samsung",
+  "name": "AuraTV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1450504559,
+    "name": "andresosky18/AuraTV-Samsung"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "AuraTV_Samsung.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

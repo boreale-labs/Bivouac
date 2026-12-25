@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "islamic-tv-os",
+  "name": "Islamic TV",
+  "summary": "Shows the prayer times, the Quran and a daily reminder",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1494011019,
+    "name": "Islamicdevcoder/islamic-tv-os"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.islamic.tv.sanctuary_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

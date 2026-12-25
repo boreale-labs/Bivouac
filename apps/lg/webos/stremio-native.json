@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stremio-native",
+  "name": "Stremio Native",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1422375640,
+    "name": "Morpheus235/stremio-native"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.morpheus235.stremionative.beta_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version, tried only on a rooted TV.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

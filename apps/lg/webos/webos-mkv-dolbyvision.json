@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-mkv-dolbyvision",
+  "name": "MKV Dolby Vision",
+  "summary": "Plays MKV files in Dolby Vision, in every app of the TV",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1433512090,
+    "name": "kewe87/webos-mkv-dolbyvision"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.kewe87.mkvdv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

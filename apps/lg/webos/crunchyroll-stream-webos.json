@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "crunchyroll-stream-webos",
+  "name": "Crunchyroll Stream",
+  "summary": "Watches Crunchyroll, with your own account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 635042353,
+    "name": "ediaz23/crunchyroll-webos-stream"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.crunchyroll.stream.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For a TV on webOS 3 or 4, the release has another file, whose name ends in 3x-4x.",
+  "reviewed": "2026-12-25"
+}

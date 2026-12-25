@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "aerial-home",
+  "name": "Aerial Home",
+  "summary": "Home screen over aerial videos, with your apps in a dock of glass",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1424761760,
+    "name": "samyn92/aerial-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.samyn92.aerialhome_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6+"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

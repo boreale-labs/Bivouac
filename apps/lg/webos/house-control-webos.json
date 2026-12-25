@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "house-control-webos",
+  "name": "House Control",
+  "summary": "Shows your home in 3D and controls Home Assistant",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1471235327,
+    "name": "repparw/house-control-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "dev.housecontrol.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

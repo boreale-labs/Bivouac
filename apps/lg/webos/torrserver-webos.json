@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "torrserver-webos",
+  "name": "TorrServer",
+  "summary": "Runs a TorrServer on the TV, managed from any browser of your network",
+  "category": "network",
+  "purposes": [
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1284410528,
+    "name": "6ebeng/torrserver-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.torrserver.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

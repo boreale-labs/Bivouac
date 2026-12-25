@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "lg-picture-bridge",
+  "name": "LG Picture Bridge",
+  "summary": "Tells Home Assistant the TV's input, picture mode and HDR format",
+  "category": "system",
+  "purposes": [
+    "home-automation",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1319386283,
+    "name": "andrew-kennedy/lg-webos-picture-bridge"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.andrewkennedy.lgpicturebridge_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "11.0",
+        "source": "webOS 11 or later"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Made for the LG G6 of 2026.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jellyrust",
+  "name": "JellyRust",
+  "summary": "Native client for your Jellyfin server, drawn by the TV's graphics chip",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1470907901,
+    "name": "mac-lucky/jellyrust"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.macluckylab.jellyrust_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

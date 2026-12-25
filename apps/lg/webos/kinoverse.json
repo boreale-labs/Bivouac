@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "kinoverse",
+  "name": "kinoverse",
+  "summary": "Shows on the TV what the kinoverse app on your phone plays",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1451381948,
+    "name": "kinotvapp/kinoverse-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.kinotvapp.kino_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "kinoverse_*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the kinoverse app on a phone. It loads its interface from the project's site at each start.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

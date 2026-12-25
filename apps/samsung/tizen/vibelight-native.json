@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vibelight-native",
+  "name": "Vibelight for Tizen",
+  "summary": "Streams games from a PC to the TV, in a native app",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1485699923,
+    "name": "OpenstreamCo/Vibelight-for-Tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Vibelight.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

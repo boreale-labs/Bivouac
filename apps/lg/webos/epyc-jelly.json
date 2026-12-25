@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "epyc-jelly",
+  "name": "EPYC Jelly",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1491045127,
+    "name": "dodoepycapps/epyc-jelly-lg"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.epyc.jelly_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6 and later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For webOS 6 and later.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "firewatch-home",
+  "name": "Firewatch Home",
+  "summary": "Home screen with animated landscapes in the style of Firewatch",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1431160129,
+    "name": "josephkimberley/firewatch-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "uk.local.minimalhome.native_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "A test version, not yet validated on a new TV.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "quallenkino",
+  "name": "Quallenkino",
+  "summary": "Plays the films and series of your Jellyfin server, with suggestions",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1424253796,
+    "name": "DrdotHouse2106/Quallenkino-webOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "quallenkino-webos-v*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "quallenkino-tizen-v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in German.",
+  "reviewed": "2026-12-25"
+}

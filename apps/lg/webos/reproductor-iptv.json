@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "reproductor-iptv",
+  "name": "Reproductor IPTV",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1403360200,
+    "name": "ByD4rking/reproductor-IPTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Reproductor-IPTV-*-LG-webOS.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Experimental.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "youtube-tv-plus",
+  "name": "YouTube TV+",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1448938097,
+    "name": "xiiixviiixi/YTV-Plus"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "YouTube-TV-Plus-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "Tizen 3.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It is a fork of TizenTube. The file is not signed.",
+  "reviewed": "2026-12-25"
+}

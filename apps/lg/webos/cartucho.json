@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cartucho",
+  "name": "Cartucho",
+  "summary": "Video player that Home Assistant drives: it plays the address it is given",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1481532714,
+    "name": "jpfaraco/cartucho"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.jpfaraco.cartucho_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "frigate-viewer",
+  "name": "Frigate Viewer",
+  "summary": "Watches the cameras of your Frigate server, with its events and its search",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1485575964,
+    "name": "itsjustdeepred/frigate-viewer"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "FrigateViewer.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

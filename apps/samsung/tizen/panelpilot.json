@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "panelpilot",
+  "name": "PanelPilot",
+  "summary": "Watches over an OLED panel's health and opens the game settings, from a phone",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1484499353,
+    "name": "ThePsychDr/panelpilot"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "dev.thepsychdr.panelpilot-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For Tizen 6.5 and later.",
+  "reviewed": "2026-12-25"
+}

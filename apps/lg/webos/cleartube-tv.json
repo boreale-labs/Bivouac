@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "cleartube-tv",
+  "name": "ClearTube TV",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1467225920,
+    "name": "DavidRamirez206/youtube-premium"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "YouTubePremium_*_webos.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "YouTubePremium_*_tizen_unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The Samsung file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-localvoice",
+  "name": "LocalVoice",
+  "summary": "Turns speech into text on the TV itself, for the remote's microphone button",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1448227557,
+    "name": "haywirephoenix/webos-localvoice"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.haywire.localvoice_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its author is looking for testers.",
+  "reviewed": "2026-12-25"
+}

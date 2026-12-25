@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "dusk-tv",
+  "name": "Dusk TV",
+  "summary": "Home screen with landscapes that change by themselves",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1436547619,
+    "name": "mkrosz/dusk-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "DuskTV-LG.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author has not tested it on an LG TV. The Samsung file has to be made on a computer.",
+  "reviewed": "2026-12-25"
+}

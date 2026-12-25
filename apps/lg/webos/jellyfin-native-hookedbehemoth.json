@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jellyfin-native-hookedbehemoth",
+  "name": "Jellyfin native by HookedBehemoth",
+  "summary": "Native client for your Jellyfin server, drawn by the TV's graphics chip",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1378696815,
+    "name": "HookedBehemoth/jellyfin-webos-native"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "dev.hookedbehemoth.jellyfin_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

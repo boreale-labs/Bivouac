@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "webos-truehd",
+  "name": "TrueHD Passthrough",
+  "summary": "Sends Dolby TrueHD and Atmos from Jellyfin to the sound system, unchanged",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1502468991,
+    "name": "SKrissel/webos-truehd-passthrough"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "de.skrworks.truehd_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Made for one TV, an LG G4 with webOS 11.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jellyfin-lite-tizen",
+  "name": "Jellyfin Lite for Tizen 2.3",
+  "summary": "Light Jellyfin client for the first Samsung TVs with Tizen",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1436489737,
+    "name": "Grumm3l/jellyfin-lite"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "JellyfinLite-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

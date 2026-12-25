@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizen-hyperhdr",
+  "name": "Overscan HyperHDR",
+  "summary": "Sends the TV's picture to HyperHDR, for lights behind the screen",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1506282497,
+    "name": "thibaudgirard/tizen-hyperhdr"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Overscan-HyperHDR-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested on a single TV.",
+  "reviewed": "2026-12-25"
+}

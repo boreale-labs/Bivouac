@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stashzen",
+  "name": "StashZen",
+  "summary": "Plays the videos of your own Stash server, a library for adults",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1422977089,
+    "name": "Stashified/StashZen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "StashZen-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.5",
+        "source": "Tizen 6.5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tizen-os-ambilight",
+  "name": "Ambilight for Tizen",
+  "summary": "Makes the lights behind the TV follow the picture",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1194919932,
+    "name": "exzos28/tizen-os-ambilight"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "ambilight-tv-v*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5 and later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "You build the lights yourself: its author's page is a guide, with the parts.",
+  "reviewed": "2026-12-25"
+}

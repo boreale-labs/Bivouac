@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "orbita-iptv",
+  "name": "Órbita",
+  "summary": "Plays the TV channels of your own playlists, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1443318253,
+    "name": "M4ndr4k3s/orbita-iptv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Orbita-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any channel. Its interface is in Portuguese.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

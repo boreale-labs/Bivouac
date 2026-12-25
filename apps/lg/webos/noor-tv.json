@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "noor-tv",
+  "name": "Noor",
+  "summary": "Shows the prayer times, the Hijri date and the weather over photos",
+  "category": "media",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1455660928,
+    "name": "DevMohammadSalameh/noor-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Noor.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Noor.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}
