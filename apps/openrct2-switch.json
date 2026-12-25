@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openrct2-switch",
+  "name": "OpenRCT2",
+  "summary": "RollerCoaster Tycoon 2 on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 177886236,
+    "name": "rsn8887/OpenRCT2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "openrct2_*_switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "openrct2/",
+        "to": "switch/openrct2/"
+      }
+    }
+  ],
+  "needs": "The files of RollerCoaster Tycoon 2",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "delve",
+  "name": "delve",
+  "summary": "Browser for Gopher, a text network older than the web",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 238907190,
+    "name": "noirscape/delve"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "delve.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

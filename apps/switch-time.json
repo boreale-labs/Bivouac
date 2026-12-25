@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switch-time",
+  "name": "SwitchTime",
+  "summary": "Changes the console's network clock",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 222339039,
+    "name": "3096/switch-time"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-time.nro"
+    }
+  ],
+  "know": "Change it offline only, and set it back before you go online again.",
+  "features": [
+    "By a day or an hour",
+    "Sets the time back from a time server"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "eevee",
+  "name": "Eevee",
+  "summary": "Keeps, copies and edits Pokémon without a network",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 324504770,
+    "name": "melsbacksfriend/Eevee"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Eevee.nro"
+    }
+  ],
+  "needs": "A Pokémon save of your own",
+  "know": "Open one save at a time: its author warns against more.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "residualvm-switch",
+  "name": "ResidualVM",
+  "summary": "Grim Fandango, Myst III and other 3D adventures on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 2243737,
+    "name": "usineur/residualvm"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "residualvm_switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "residualvm/",
+        "to": "switch/residualvm/"
+      }
+    }
+  ],
+  "needs": "The files of the games",
+  "reviewed": "2026-12-25"
+}

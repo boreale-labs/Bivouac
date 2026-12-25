@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "guitarnx",
+  "name": "GuitarNX",
+  "summary": "Guitar rhythm game",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 266030188,
+    "name": "Tijeras94/GuitarNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "GuitarNX.*.zip"
+    }
+  ],
+  "features": [
+    "Four levels of difficulty",
+    "Takes songs made for Frets on Fire"
+  ],
+  "reviewed": "2026-12-25"
+}

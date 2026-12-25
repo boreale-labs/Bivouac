@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mame-nx",
+  "name": "mame-nx",
+  "summary": "Arcade emulator, an old version of MAME",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 140345004,
+    "name": "lantus/mame-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mame-nx_r*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/mame/"
+      }
+    }
+  ],
+  "know": "It is MAME 0.72: it needs games made for that version.",
+  "reviewed": "2026-12-25"
+}

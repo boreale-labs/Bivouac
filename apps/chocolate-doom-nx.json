@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "chocolate-doom-nx",
+  "name": "Chocolate Doom NX",
+  "summary": "Doom as it was in 1993, on the Chocolate Doom engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 136651065,
+    "name": "lantus/chocolate-doom-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "chocolate-doom-nx-v*.zip",
+      "install": {
+        "how": "archive",
+        "from": "Doom/",
+        "to": "switch/doom/"
+      }
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

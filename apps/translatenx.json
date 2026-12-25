@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "translatenx",
+  "name": "TranslateNX",
+  "summary": "Translates the text of a game while you play",
+  "category": "overlays",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1284948790,
+    "name": "sertay1/TranslateNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TranslateNX_*.zip"
+    }
+  ],
+  "needs": "Atmosphère and the Ultrahand overlay menu",
+  "know": "It sends the text to online services, some of which need a key of your own.",
+  "features": [
+    "More than 100 languages",
+    "Translates again by itself when the text changes"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "[Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay):** `2.5.4+`",
+      "source": "https://github.com/sertay1/TranslateNX/blob/ee9256489b448378becc8177885116a23b009188/README.md?plain=1#L51"
+    }
+  ]
+}

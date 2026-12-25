@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openttd-rsn8887",
+  "name": "OpenTTD",
+  "summary": "Build a transport company, by road, rail, sea and air",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 173648121,
+    "name": "rsn8887/OpenTTD"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "openttd_*_switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "openttd/",
+        "to": "switch/openttd/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

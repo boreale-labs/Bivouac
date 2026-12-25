@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switch-hero",
+  "name": "Switch Hero",
+  "summary": "Guitar rhythm game for up to four players",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1374741460,
+    "name": "R-drg/switch-hero"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-hero.*.zip"
+    }
+  ],
+  "features": [
+    "Downloads songs made by fans",
+    "Joy-Con, Pro Controller or Wii guitar",
+    "A career mode"
+  ],
+  "reviewed": "2026-12-25"
+}

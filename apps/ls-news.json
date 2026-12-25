@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ls-news",
+  "name": "Ls-News",
+  "summary": "Reads the news of the French site Logic-Sunrise",
+  "category": "network",
+  "purposes": [
+    "game-news"
+  ],
+  "repository": {
+    "id": 625177630,
+    "name": "PoloNX/Ls-News"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Ls-News.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

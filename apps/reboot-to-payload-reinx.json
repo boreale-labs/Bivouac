@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "reboot-to-payload-reinx",
+  "name": "Reboot to Payload (ReiNX)",
+  "summary": "Restarts the console into a payload kept in the ReiNX folder",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 176737458,
+    "name": "Adran-Marit/Reboot-to-Payload"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Reboot-to-Payload.nro"
+    }
+  ],
+  "needs": "A console that accepts payloads",
+  "reviewed": "2026-12-25"
+}

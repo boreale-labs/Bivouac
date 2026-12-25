@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "switchxboxcontroller",
+  "name": "SwitchXBOXController",
+  "summary": "Makes the console an Xbox 360 controller for a Windows computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 155929461,
+    "name": "WerWolv/SwitchXBOXController"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchXBOXController.zip",
+      "install": {
+        "how": "archive",
+        "from": "Client/",
+        "to": "switch/"
+      }
+    }
+  ],
+  "needs": "Its program and the Scp drivers on the computer",
+  "reviewed": "2026-12-25"
+}

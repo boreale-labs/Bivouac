@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bean-stick-checker",
+  "name": "Bean Stick Checker",
+  "summary": "Shows the position of a controller's sticks",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 424573122,
+    "name": "TransKat/bean-stick-checker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bean-stick-checker.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "browsenx",
+  "name": "BrowseNX",
+  "summary": "Opens the console's own web browser",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 166675117,
+    "name": "crc-32/BrowseNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BrowseNX.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

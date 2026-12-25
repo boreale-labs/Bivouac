@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "sys-clk-overlay",
+  "name": "sys-clk Overlay",
+  "summary": "Changes the settings of sys-clk during a game",
+  "category": "overlays",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 239081713,
+    "name": "SunResearchInstitute/sys-clk-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-clk-Overlay.ovl",
+      "install": {
+        "how": "file",
+        "to": "switch/.overlays/sys-clk-Overlay.ovl"
+      }
+    }
+  ],
+  "needs": "sys-clk and an overlay menu",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "sys-clk"
+      ],
+      "quote": "Edit your sys-clk configuration using a Tesla Overlay!",
+      "source": "https://github.com/SunResearchInstitute/sys-clk-Overlay/blob/a1b3c2033ab38dcdb328b60cdd3d039eb2ac1500/README.md?plain=1#L3"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu",
+        "ultrahand-overlay"
+      ],
+      "quote": "Edit your sys-clk configuration using a Tesla Overlay!",
+      "source": "https://github.com/SunResearchInstitute/sys-clk-Overlay/blob/a1b3c2033ab38dcdb328b60cdd3d039eb2ac1500/README.md?plain=1#L3"
+    }
+  ]
+}

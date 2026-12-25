@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "desmume-nx",
+  "name": "DeSmuME NX",
+  "summary": "Nintendo DS emulator, built on DeSmuME",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 139569969,
+    "name": "Laproxi/DeSmuME-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "DeSmuME-NX.nro"
+    }
+  ],
+  "know": "Its author says it is slow.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "DeSmuME"
+      },
+      "quote": "Port of DeSmuME DS Emulator for the Switch.",
+      "source": "https://github.com/Laproxi/DeSmuME-NX/blob/bf1507a66b2fd82e4d8264f06c4cb50751232bf4/README.md?plain=1#L4"
+    }
+  ]
+}

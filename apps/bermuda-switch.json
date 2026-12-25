@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bermuda-switch",
+  "name": "Bermuda",
+  "summary": "Bermuda Syndrome on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 71935952,
+    "name": "usineur/bermuda"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bs.nro"
+    }
+  ],
+  "needs": "The files of the game or of its demo",
+  "reviewed": "2026-12-25"
+}

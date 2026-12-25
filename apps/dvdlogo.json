@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dvdlogo",
+  "name": "DVDLogo",
+  "summary": "The DVD logo that bounces around the screen",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 176895333,
+    "name": "simontime/DVDLogo"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "DVDLogo.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

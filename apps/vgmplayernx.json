@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "vgmplayernx",
+  "name": "VGMPlayerNX",
+  "summary": "Plays old game music in VGM format",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 205636635,
+    "name": "simontime/VGMPlayerNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "VGMPlayerNX.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "VGMPlayerNX.nro"
+        ]
+      }
+    }
+  ],
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

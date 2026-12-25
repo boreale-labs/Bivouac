@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "screentester-nx",
+  "name": "ScreenTester NX",
+  "summary": "Fills the screen with one colour to find dead pixels",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 134055347,
+    "name": "Marice/ScreenTester-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ScreenTester-NX-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

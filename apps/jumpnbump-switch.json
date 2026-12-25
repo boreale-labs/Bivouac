@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "jumpnbump-switch",
+  "name": "Jump'n'Bump",
+  "summary": "Rabbits that jump on each other, for up to four players",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 170735807,
+    "name": "rsn8887/jumpnbump"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "jumpnbump_*_switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "jumpnbump/",
+        "to": "switch/jumpnbump/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

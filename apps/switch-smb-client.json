@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "switch-smb-client",
+  "name": "Switch SMB Client",
+  "summary": "Copies files between the SD card and a shared folder",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 582850477,
+    "name": "cy33hc/switch-smb-client"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-smb-client.nro"
+    }
+  ],
+  "needs": "A shared folder on your network",
+  "know": "Its author has replaced it with ezRemote Client.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "successor",
+      "to": [
+        "ezremote-client"
+      ],
+      "quote": "please refer to the superceded version. https://github.com/cy33hc/switch-ezremote-client",
+      "source": "https://github.com/cy33hc/switch-smb-client/blob/aec57fe1e0a27c36cd177033e6a2bb2d62d551ff/README.md?plain=1#L1"
+    }
+  ]
+}

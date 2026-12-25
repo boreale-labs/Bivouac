@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "smm2-course-injector",
+  "name": "SMM2 Course Injector",
+  "summary": "Puts courses kept on the SD card into your Super Mario Maker 2 save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 194528327,
+    "name": "Chrs2324/SMM2CourseInjector"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CourseInjector.nro"
+    }
+  ],
+  "needs": "Super Mario Maker 2, with one course already saved",
+  "know": "Back up the save first.",
+  "reviewed": "2026-12-25"
+}

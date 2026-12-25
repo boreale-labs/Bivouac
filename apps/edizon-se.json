@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "edizon-se",
+  "name": "EdiZon SE",
+  "summary": "Searches and changes a game's memory",
+  "category": "mods",
+  "purposes": [
+    "memory-editor",
+    "cheats"
+  ],
+  "repository": {
+    "id": 280874413,
+    "name": "tomvita/EdiZon-SE"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "EdiZon.nro*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/EdiZon/"
+      }
+    }
+  ],
+  "needs": "Atmosphère",
+  "features": [
+    "Looks for a value, a range or an unknown value",
+    "Bookmarks that follow the game when it moves its data",
+    "Pointer search"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "edizon"
+      ],
+      "quote": "This fork is based on the foundation of EdiZon 3.1 nightly.",
+      "source": "https://github.com/tomvita/EdiZon-SE/blob/3e06cff1fb7c4de34126fd8f9eda2283e525e558/README.md?plain=1#L3"
+    }
+  ]
+}

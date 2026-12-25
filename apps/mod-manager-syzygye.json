@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mod-manager-syzygye",
+  "name": "Mod Manager",
+  "summary": "Turns game mods on or off",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 140692804,
+    "name": "Syzygye/Mod-Manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Mod_Manager_*.nro"
+    }
+  ],
+  "needs": "Atmosphère",
+  "reviewed": "2026-12-25"
+}

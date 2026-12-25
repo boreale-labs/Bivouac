@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "skymm-nx",
+  "name": "SkyMM-NX",
+  "summary": "Turns Skyrim's mods on or off",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 215423687,
+    "name": "caseif/SkyMM-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SkyMM-NX.nro"
+    }
+  ],
+  "needs": "Skyrim, with its mods already on the SD card",
+  "reviewed": "2026-12-25"
+}

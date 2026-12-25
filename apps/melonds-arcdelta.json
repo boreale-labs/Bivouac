@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "melonds-arcdelta",
+  "name": "melonDS (ArcDelta)",
+  "summary": "Nintendo DS emulator, built on melonDS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1099438696,
+    "name": "ArcDelta/melonDS"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "melonDS.nro"
+    }
+  ],
+  "needs": "BIOS and firmware files copied from a Nintendo DS",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xash3d-switch",
+  "name": "Xash3D",
+  "summary": "Half-Life on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 156601191,
+    "name": "switchports/xash3d-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "xash3d-valve.nro"
+    }
+  ],
+  "needs": "The files of Half-Life",
+  "know": "The release has one file for each game: Blue Shift, Opposing Force, Counter-Strike and others.",
+  "reviewed": "2026-12-25"
+}

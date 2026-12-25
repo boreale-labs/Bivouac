@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switch-sdl-pong",
+  "name": "Pong SDL",
+  "summary": "A simple Pong",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 134803165,
+    "name": "I-EAT-CHEEZE-YO/switch_sdl_pong"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch_sdl_pong.*.zip",
+      "install": {
+        "how": "archive",
+        "from": "switch_sdl_pong V*/switch/",
+        "to": "switch/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "apollo-explorer",
+  "name": "Apollo",
+  "summary": "File manager in the style of the console",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 194900378,
+    "name": "evo-brut3/Apollo"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Apollo_*.nro"
+    }
+  ],
+  "know": "A first version that has not moved since 2019.",
+  "features": [
+    "Copies, renames and deletes several files at once",
+    "Asks before it replaces a file"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openmw-nx",
+  "name": "OpenMW",
+  "summary": "Morrowind on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 188728182,
+    "name": "fgsfdsfgs/openmw"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "openmw_nx_v*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/openmw/"
+      }
+    }
+  ],
+  "needs": "The files of Morrowind",
+  "reviewed": "2026-12-25"
+}

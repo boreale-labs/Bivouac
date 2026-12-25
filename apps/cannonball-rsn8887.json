@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "cannonball-rsn8887",
+  "name": "CannonBall (rsn8887)",
+  "summary": "OutRun on the rebuilt engine Cannonball",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 123649343,
+    "name": "rsn8887/cannonball"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Cannonball_*_Switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "Cannonball_Switch/",
+        "to": "switch/Cannonball_Switch/"
+      }
+    }
+  ],
+  "needs": "The files of the arcade game, version B",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "CannonBall",
+        "url": "https://github.com/djyt/cannonball"
+      },
+      "quote": "This is my Vita and Switch port of Cannonball, an enhanced Outrun engine by djyt.",
+      "source": "https://github.com/rsn8887/cannonball/blob/af9d8e204996db52d45d239f5ff412a21bcf5dda/README.MD?plain=1#L3"
+    }
+  ]
+}

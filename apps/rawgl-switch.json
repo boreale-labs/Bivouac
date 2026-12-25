@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rawgl-switch",
+  "name": "raw(gl)",
+  "summary": "Another World on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 135066334,
+    "name": "usineur/rawgl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "rawgl.nro"
+    }
+  ],
+  "needs": "The data files of Another World",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tiktok-nx",
+  "name": "TikTok NX",
+  "summary": "TikTok client",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1430390676,
+    "name": "ad3333m/tiktok-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TikTok.nro"
+    }
+  ],
+  "know": "It is not made by TikTok.",
+  "features": [
+    "The For You feed, comments and photo posts",
+    "Works with buttons and touch"
+  ],
+  "reviewed": "2026-12-25"
+}

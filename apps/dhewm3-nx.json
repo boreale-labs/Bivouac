@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dhewm3-nx",
+  "name": "dhewm3 NX",
+  "summary": "Doom 3 on the dhewm 3 engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 149634409,
+    "name": "fgsfdsfgs/dhewm3"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "dhewm3nx_v*.zip"
+    }
+  ],
+  "needs": "The data files of Doom 3",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "quakespasmnx",
+  "name": "QuakespasmNX",
+  "summary": "Quake on the Quakespasm engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 149044981,
+    "name": "fgsfdsfgs/QuakespasmNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "quakespasmnx_v*.zip"
+    }
+  ],
+  "needs": "The data files of Quake or of its shareware version",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Quakespasm"
+      },
+      "quote": "Switch port of [Quakespasm](http://quakespasm.sourceforge.net/).",
+      "source": "https://github.com/fgsfdsfgs/QuakespasmNX/blob/85af2dc50e680c85a2ea36ebb8d6e0e802d9b426/README.md?plain=1#L2"
+    }
+  ]
+}

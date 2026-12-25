@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "universal-manager",
+  "name": "Universal-Manager",
+  "summary": "File manager with music, pictures and scripts",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 180018239,
+    "name": "Universal-Team/Universal-Manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Universal-Manager.nro"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

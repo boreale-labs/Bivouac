@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "dxx-switch",
+  "name": "DXX Switch",
+  "summary": "Descent on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 142962780,
+    "name": "aagallag/DXX-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "d1x-switch_v*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/d1x-switch/"
+      }
+    }
+  ],
+  "needs": "The files descent.hog and descent.pig of the game",
+  "know": "Descent II has a file of its own in the same release, whose name starts with d2x.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "DXX-Retro",
+        "url": "https://github.com/CDarrow/DXX-Retro"
+      },
+      "quote": "This is a fork of [DXX-Retro](https://github.com/CDarrow/DXX-Retro)",
+      "source": "https://github.com/aagallag/DXX-Switch/blob/8aadf1bc240ed3c4106b4087e7ddf38ef2525477/README.md?plain=1#L5"
+    }
+  ]
+}

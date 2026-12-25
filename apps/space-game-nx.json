@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "space-game-nx",
+  "name": "Space Game NX",
+  "summary": "A small space shooter",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 115779505,
+    "name": "vgmoose/space-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "spacenx.nro"
+    }
+  ],
+  "know": "It has no music.",
+  "reviewed": "2026-12-25"
+}

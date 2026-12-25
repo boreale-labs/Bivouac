@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gamelad-nx",
+  "name": "GameLad",
+  "summary": "Game Boy emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 362557765,
+    "name": "darkxex/GameLad-for-Nintendo-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "GameLad.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

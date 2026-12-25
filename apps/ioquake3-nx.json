@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ioquake3-nx",
+  "name": "ioquake3 NX",
+  "summary": "Quake III Arena on the ioquake3 engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 149123419,
+    "name": "fgsfdsfgs/ioq3"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ioquake3nx_v*.zip"
+    }
+  ],
+  "needs": "The data files of Quake III Arena",
+  "reviewed": "2026-12-25"
+}

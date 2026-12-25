@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdlpal",
+  "name": "SDLPAL",
+  "summary": "The Chinese role-playing game PAL on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 112386024,
+    "name": "usineur/sdlpal"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sdlpal.nro"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

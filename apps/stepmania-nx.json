@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stepmania-nx",
+  "name": "StepMania NX",
+  "summary": "Rhythm game for the dance mat or the buttons",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 204737379,
+    "name": "retronx-team/stepmania-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "stepmania-*.zip",
+      "install": {
+        "how": "archive",
+        "from": "stepmania/",
+        "to": "switch/stepmania/"
+      }
+    }
+  ],
+  "needs": "Songs made for StepMania",
+  "reviewed": "2026-12-25"
+}

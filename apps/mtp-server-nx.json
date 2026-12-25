@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mtp-server-nx",
+  "name": "MTP Server NX",
+  "summary": "Opens the SD card on a computer, over USB",
+  "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 205842612,
+    "name": "retronx-team/mtp-server-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mtp-server-nx.nro"
+    }
+  ],
+  "know": "It takes long to start when the SD card holds many files.",
+  "reviewed": "2026-12-25"
+}

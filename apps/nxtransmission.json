@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "nxtransmission",
+  "name": "nxTransmission",
+  "summary": "BitTorrent client, managed from a browser on your network",
+  "category": "network",
+  "purposes": [
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 228868098,
+    "name": "t-flo/nxTransmission"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxTransmission-*.zip",
+      "install": {
+        "how": "archive",
+        "from": "nxTransmission/",
+        "to": "switch/nxTransmission/"
+      }
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "On an exFAT card, it can damage the files",
+      "protect": "Use it on a card in FAT32 only",
+      "quote": "Using exFAT could lead to DATA CORRUPTION",
+      "source": "https://github.com/t-flo/nxTransmission/blob/6d2f84702ef37f8f021a92d02b8837c7396dbfba/README.md?plain=1#L13",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

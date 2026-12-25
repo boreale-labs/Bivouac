@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hota-switch",
+  "name": "Heart of The Alien",
+  "summary": "Heart of The Alien on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 70735411,
+    "name": "usineur/hota"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HOTA.nro"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}
