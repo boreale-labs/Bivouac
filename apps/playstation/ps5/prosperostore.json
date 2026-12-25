@@ -40,7 +40,8 @@
     {
       "kind": "needs",
       "to": [
-        "elfldr"
+        "elfldr",
+        "etahen"
       ],
       "quote": "a local ELF loader on TCP port 9021.",
       "source": "https://github.com/darkxex/ProsperoStore/blob/730198eb5542d90b46dcb36512b78dd84993a792/README.md?plain=1#L42"

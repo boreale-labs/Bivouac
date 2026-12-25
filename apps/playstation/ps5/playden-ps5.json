@@ -31,9 +31,10 @@
   "relations": [
     {
       "kind": "needs",
-      "to": {
-        "name": "kstuff"
-      },
+      "to": [
+        "kstuff-lite",
+        "kstuff-ng"
+      ],
       "quote": "[kstuff](https://github.com/EchoStretch/kstuff-lite) — required.",
       "source": "https://github.com/leolobato/playden-ps5/blob/885008491202515f8c22ab4e5b3f8e2f7a8fa2ae/README.md?plain=1#L136"
     },

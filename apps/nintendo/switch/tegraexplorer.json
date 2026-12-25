@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "tegraexplorer",
+  "name": "TegraExplorer",
+  "summary": "File explorer that runs before the console's system starts",
+  "category": "files",
+  "unlocks": true,
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 202411128,
+    "name": "suchmememanyskill/TegraExplorer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TegraExplorer.bin"
+    }
+  ],
+  "needs": "A payload launcher",
+  "know": "Can format the SD card, which erases everything on it",
+  "features": [
+    "Opens the SD card and the system partition",
+    "Copies, moves, renames and deletes files",
+    "Runs scripts written for it (TegraScript)"
+  ],
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "eea372812721342df37f666a43de12c6489fb762",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/libs/fatfs/diskio.c#L92"
+      }
+    ]
+  }
+}

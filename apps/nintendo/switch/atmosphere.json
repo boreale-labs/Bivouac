@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "atmosphere",
+  "name": "Atmosphère",
+  "summary": "Custom firmware that runs homebrew and extends the console's system",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 117948953,
+    "name": "Atmosphere-NX/Atmosphere"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "atmosphere-*.zip"
+    }
+  ],
+  "know": "fusee.bin, the file that starts it, is separate in the same release",
+  "docs": "https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/main.md",
+  "features": [
+    "Loads cheat codes from the SD card",
+    "Blocks the console's requests to telemetry servers by default",
+    "Can run from a copy of the console's storage (emuMMC)",
+    "Accepts a start-up picture of your own"
+  ],
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5a18bc2f00f87a53d229c65d8060e29eeff40b17",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "stratosphere/dmnt/source/cheat/dmnt_cheat_service.cpp#L75"
+      },
+      {
+        "what": "services",
+        "where": "stratosphere/ams_mitm/source/dns_mitm/dnsmitm_module.cpp#L143"
+      }
+    ]
+  }
+}

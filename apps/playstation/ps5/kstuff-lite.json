@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "kstuff-lite",
+  "name": "kstuff-lite",
+  "summary": "Lighter kstuff, which lets the PS5 start homebrew packages and programs",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1146410319,
+    "name": "EchoStretch/kstuff-lite"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "kstuff.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An exploit and an ELF loader",
+  "touches": {
+    "read": "aaf921e608c9a3aaff753d92d4b3b16d2724b32d",
+    "changes": [
+      {
+        "what": "system",
+        "where": "ps5-kstuff-ldr/src/sqlite_triggers.c#L90"
+      },
+      {
+        "what": "memory",
+        "where": "prosper0gdb/dbg.c#L52"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

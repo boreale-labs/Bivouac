@@ -26,9 +26,10 @@
   "relations": [
     {
       "kind": "needs",
-      "to": {
-        "name": "kstuff"
-      },
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
       "quote": "You need a PS5 with **kstuff** running, and **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**.",
       "source": "https://github.com/ZiZc3/XPSemu/blob/eb2704be22792747adee08779bb6fb3a65f69a0c/README.md?plain=1#L112"
     },

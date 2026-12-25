@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "ps5-webkit-autoloader",
+  "name": "PS5 WebKit Autoloader",
+  "summary": "Runs the exploit and the chosen payloads from the home screen, offline",
+  "category": "launchers",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1324396902,
+    "name": "itsPLK/ps5-webkit-autoloader"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "webkit-autoloader-installer_v*.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "3.00",
+        "max": "13.60",
+        "source": "Supports firmwares 3.00–13.60."
+      }
+    }
+  ],
+  "needs": "A computer for the first setup, unless the console already runs homebrew",
+  "know": "Restart the console once after installing it.",
+  "features": [
+    "Works without the internet nor someone else's server",
+    "Starts PS5 Payload Manager, or a list of payloads"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "ps5-payload-manager"
+      ],
+      "quote": "If no `autoload.txt` config is found, the autoloader will automatically launch **[Payload Manager](https://github.com/itsPLK/ps5-payload-manager)**",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/blob/8736becf670a0471a24cad09dee19c393d63e8a4/README.md?plain=1#L52"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    {
+      "path": ".github/screenshots/webkit_autoloader.jpeg",
+      "version": "v0.4.0"
+    },
+    {
+      "path": ".github/screenshots/webkit_autoloader_installer.jpeg",
+      "version": "v0.4.0"
+    }
+  ],
+  "touches": {
+    "read": "8736becf670a0471a24cad09dee19c393d63e8a4",
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L118"
+    }
+  }
+}

@@ -28,7 +28,8 @@
     {
       "kind": "needs",
       "to": [
-        "elfldr"
+        "elfldr",
+        "etahen"
       ],
       "quote": "**Load it** with any ELF loader: send `ps5-dump-forge-<version>-ps5.elf` to elfldr's port 9021",
       "source": "https://github.com/quer3q/ps5-dump-forge/blob/f75106cb8a36672e942904c05e586947765f27be/README.md?plain=1#L106"

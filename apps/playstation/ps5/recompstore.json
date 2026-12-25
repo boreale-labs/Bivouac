@@ -28,16 +28,18 @@
   "relations": [
     {
       "kind": "needs",
-      "to": {
-        "name": "kstuff"
-      },
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
       "quote": "A jailbroken PS5 with **kstuff**",
       "source": "https://github.com/elripalda/RecompStore/blob/7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc/README.md?plain=1#L77"
     },
     {
       "kind": "needs",
       "to": [
-        "elfldr"
+        "elfldr",
+        "etahen"
       ],
       "quote": "A payload loader on port 9021, such as **etaHEN** or **elfldr**",
       "source": "https://github.com/elripalda/RecompStore/blob/7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc/README.md?plain=1#L78"

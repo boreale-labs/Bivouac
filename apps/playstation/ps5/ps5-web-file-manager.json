@@ -29,7 +29,8 @@
     {
       "kind": "needs",
       "to": [
-        "elfldr"
+        "elfldr",
+        "etahen"
       ],
       "quote": "Start an ELF loader on the PS5. The common listener port is `9021`.",
       "source": "https://github.com/owendswang/ps5-web-file-manager/blob/89156638e10302e6083e5b80b666cca74be611ff/README.md?plain=1#L105"

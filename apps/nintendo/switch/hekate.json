@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "hekate",
+  "name": "hekate",
+  "summary": "Bootloader with a touch menu, storage backups and SD card tools",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 131710328,
+    "name": "CTCaer/hekate"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hekate_ctcaer_*.zip"
+    }
+  ],
+  "features": [
+    "Backs up and restores the console's storage and the emuMMC",
+    "Creates, moves and repairs an emuMMC",
+    "Prepares the SD card for the console's system, Android and Linux",
+    "Opens the SD card and the console's storage on a computer over USB"
+  ],
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9bd664520bfb9a82c49924168b3120cf83678780",
+    "changes": [
+      {
+        "what": "system",
+        "where": "nyx/nyx_gui/frontend/fe_emmc_tools.c#L1310"
+      }
+    ]
+  }
+}

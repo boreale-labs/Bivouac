@@ -27,6 +27,12 @@ class Problems(unittest.TestCase):
         for field in sheets.REQUIRED:
             self.assertTrue(sheets.problems("lamp", {k: v for k, v in GOOD.items() if k != field}), field)
 
+    def test_what_unlocks_a_console_says_it(self):
+        for purpose in sheets.UNLOCKING:
+            self.assertEqual(len(sheets.problems("lamp", {**GOOD, "purposes": [purpose]})), 1, purpose)
+            self.assertEqual(sheets.problems("lamp", {**GOOD, "purposes": [purpose], "unlocks": True}), [], purpose)
+        self.assertTrue(sheets.problems("lamp", {**GOOD, "unlocks": False}))
+
     def test_a_playstation_file_says_its_kind(self):
         file = {"console": "ps4", "file": "lamp.pkg", "kind": "pkg"}
         for good in (file, {**file, "console": "ps5", "kind": "app"}, {**file, "firmware": {"min": "5.05", "max": "11.00"}},

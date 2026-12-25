@@ -26,7 +26,7 @@ import sheets
 from github import API, ask
 
 SCHEMA = 1
-REASONS = ("rules", "no-file", "not-homebrew", "duplicate", "unfinished")      # why one was left out (docs/format.md)
+REASONS = ("rules", "no-source", "no-file", "not-homebrew", "duplicate", "unfinished")      # why one was left out (docs/format.md)
 PAGE, PAGES = 100, 10               # GitHub gives the first thousand answers to a search
 PAUSE = 2.1                         # seconds between two searches: GitHub takes thirty a minute
 BATCH = 25                          # repositories in one request

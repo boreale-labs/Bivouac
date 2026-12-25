@@ -25,7 +25,7 @@ A sheet shows what a homebrew needs, what works with it, what cannot be installe
 | `port_of` | the port | made from someone else's project, for another console or system |
 | `same_project` | either | the same account makes it for another console, in another repository |
 
-- `to` is a list of ids, or `{name, url}` for a project with no sheet. `url` is on GitHub, or left out: what opens a PlayStation is named, never linked ([the rules](rules.md)).
+- `to` is a list of ids, or `{name, url}` for a project with no sheet. `url` is on GitHub, or left out: a project without public source code is named, never linked ([the rules](rules.md)).
 - `quote` has 200 characters at most. `source` is an address on GitHub that does not move: a file at a commit, an issue, a release. The daily run looks for the sentence again, and reports one that is no longer there.
 - One direction is enough: the other is worked out.
 - A port by someone else is a homebrew of its own, with its own author. It is never presented as a version of the original.
