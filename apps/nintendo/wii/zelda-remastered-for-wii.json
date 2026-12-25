@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zelda-remastered-for-wii",
+  "name": "Zelda Remastered for Wii",
+  "summary": "Plays The Legend of Zelda with redrawn pictures, an early version",
+  "category": "games",
+  "repository": {
+    "id": 1433138524,
+    "name": "txmbrs/zelda1-hd-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda, the Zelda Remastered pack and a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}
