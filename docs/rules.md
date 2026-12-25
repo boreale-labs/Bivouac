@@ -13,6 +13,7 @@ An index. It describes homebrew and links to the file its author published. It h
 - The file is published by its author, in a GitHub release.
 - It installs without any of the files refused below.
 - A person has read the request. Nothing is accepted automatically.
+- A fork adds something to its original, and [its author's words or a commit show it](relations.md#what-a-fork-must-add).
 
 ## Refused
 

@@ -60,5 +60,16 @@
     "listens": {
       "how": "no"
     }
-  }
+  },
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "switchfin"
+      ],
+      "adds": "Connects to Plex, Emby and Stremio too",
+      "quote": "**Plex, Jellyfin, Emby or Stremio** — and run it on any **device** you left in a drawer:",
+      "source": "https://github.com/thcolin/gamepad-media-center-aggregator/blob/12ef49db210b008fd53d5ad19ed2ddb263429c5f/README.md?plain=1#L12"
+    }
+  ]
 }

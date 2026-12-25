@@ -21,13 +21,13 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
-      "to": {
-        "name": "Moonlight-Switch",
-        "url": "https://github.com/XITRIX/Moonlight-Switch"
-      },
-      "quote": "forked from [`XITRIX/Moonlight-Switch`](https://github.com/XITRIX/Moonlight-Switch)",
-      "source": "https://github.com/John-L-CN/levelup-switch/blob/ba2a6adf425c6d179ac4913702c28dd38f68f7d8/README.md?plain=1#L5"
+      "kind": "fork_of",
+      "to": [
+        "moonlight-switch"
+      ],
+      "adds": "Plays from LevelUp's cloud in place of a computer",
+      "quote": "Native LevelUp Cloud Gaming client for Nintendo Switch 1 (`.nro`), forked from [`XITRIX/Moonlight-Switch`](https://github.com/XITRIX/Moonlight-Switch)",
+      "source": "https://github.com/John-L-CN/levelup-switch/blob/12a97beeac8690705528f63d5fb2d0aa2a5d7c61/README.md?plain=1#L5"
     }
   ],
   "touches": {

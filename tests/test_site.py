@@ -177,6 +177,19 @@ class Site(Building):
         self.assertNotIn('class="instead"', whole.page(out, "app/torch/"))
         self.assertNotIn("left-too", block)
 
+    def test_a_fork_and_its_original_lead_to_each_other(self):
+        proof = {"adds": "Keeps <its> settings", "quote": "It keeps them", "source": "https://github.com/example/torch/issues/1"}
+        out = self.build(app("lamp", links={"forks": [{"id": "torch", **proof}, {"id": "gone", **proof}]}), app("torch", links={"fork_of": [{"id": "lamp", **proof}]}))
+        page = whole.page(out, "app/lamp/")
+        block = page.split('id="forks"')[1].split("</section>")[0]
+        self.assertIn('/app/torch/"', block)
+        self.assertIn("Keeps &lt;its&gt; settings", block)
+        self.assertEqual(block.count("<li>"), 1)
+        self.assertIn('href="#forks"', page.split('<nav class="summary"')[1].split("</nav>")[0])
+        page = whole.page(out, "app/torch/")
+        self.assertRegex(page, r'class="fork-of"><strong>Fork of <a href="[^"]*app/lamp/">Lamp</a></strong> <span>Keeps &lt;its&gt; settings</span>')
+        self.assertNotIn('id="forks"', page)
+
     def test_what_takes_its_place_may_have_ended_too(self):
         links = {"replacements": [{"id": "torch", "how": "successor", "source": "https://github.com/example/lamp"}]}
         out = self.build(app("lamp", upkeep={"state": "archived", "crashes": False}, links=links), app("torch", upkeep={"state": "archived", "crashes": False}))

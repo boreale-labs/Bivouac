@@ -28,6 +28,15 @@
   ],
   "relations": [
     {
+      "kind": "fork_of",
+      "to": [
+        "nx-ovlloader-werwolv"
+      ],
+      "adds": "Its memory can be changed without a restart",
+      "quote": "the heap size is checked before every overlay load, so a new size set in Ultrahand's System Settings applies right away.",
+      "source": "https://github.com/ppkantorski/nx-ovlloader/blob/26dbbbc51826776b656ca37b76fac1ee56d68007/README.md?plain=1#L21"
+    },
+    {
       "kind": "stands_in_for",
       "to": [
         "nx-ovlloader-werwolv"

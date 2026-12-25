@@ -24,13 +24,13 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
+      "kind": "fork_of",
       "to": {
-        "name": "NX-Fetch",
-        "url": "https://github.com/Xc987/NX-Fetch"
+        "name": "NX-Fetch"
       },
-      "quote": "Configurable fork of [NX-Fetch](https://github.com/Xc987/NX-Fetch) for Nintendo Switch homebrew",
-      "source": "https://github.com/qupe/NX-Fetch-Rem/blob/fdd4b9544087ff74abb75f867e97c5f958ce7fc3/README.md?plain=1#L5"
+      "adds": "What it shows is set in a file",
+      "quote": "makes it much easier to customize through an external config file instead of editing the source every time.",
+      "source": "https://github.com/qupe/NX-Fetch-Rem/blob/fdd4b9544087ff74abb75f867e97c5f958ce7fc3/README.md?plain=1#L7"
     }
   ],
   "shots_elsewhere": "https://github.com/qupe/NX-Fetch-Rem#readme",

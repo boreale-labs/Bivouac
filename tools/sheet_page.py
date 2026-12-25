@@ -150,7 +150,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
     {quality_page.risks(app, language, catalog, known)}
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}</div>
     <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
@@ -466,6 +466,7 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
         "hero": hero(app, index, language, catalog, known, home),
         "shots": shots(app, site_root(home, language), language, catalog),
         "does": does(app, known, language, catalog),
+        "forks": relations_page.forks(app, index, language, catalog, known, home),
         "rest": f'{site_root(home, language)}app/{app["id"]}/sheet.json',
         "others": f'<section class="section others"><h2>{title}</h2><ul>{names}</ul></section>' if names else "",
     }
@@ -489,16 +490,16 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
             section("also", catalog["also_title"], listing(found, language, catalog, {}, home, console=console), split=False) if found else ""),
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }
-    return {**parts, "summary": summary(app, parts, catalog)}
+    return {**parts, "summary": summary(app, {**parts, "forks": relations_page.links(app, "forks")}, catalog)}
 
 
 # The parts of a sheet its summary leads to, in the page's order: (the part, its section, its short name).
-PARTS = (("does", "does", "toc_does"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
+PARTS = (("does", "does", "toc_does"), ("forks", "forks", "s_forks"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
          ("quality", "quality", "qual_word"), ("notes", "notes", "toc_notes"), ("life", "life", "toc_life"), ("file_facts", "file", "toc_file"), ("also", "also", "toc_also"))
 
 
 def summary(app: dict, parts: dict, catalog: dict) -> str:
-    """The way to each part there is. What it does is in the page's own half; what it changes and what it touches are one place.
+    """The way to each part there is. What it does and its forks are in the page's own half; what it changes and what it touches are one place.
     The risks are not in it: they are above it, before the download, and nothing folds them."""
     there = {**parts, "does": any(app.get(key) for key in ("features", "know", "controls", "docs"))}
     names = {}

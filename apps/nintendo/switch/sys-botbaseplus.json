@@ -50,13 +50,13 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
-      "to": {
-        "name": "sys-botbase",
-        "url": "https://github.com/olliz0r/sys-botbase"
-      },
-      "quote": "This is a modified C++ port of [olliz0r sys-botbase](https://github.com/olliz0r/sys-botbase)",
-      "source": "https://github.com/Pokegen/sys-botbaseplus/blob/6d55be19c5eb820c81b711e9a32f37d7a731050b/README.md?plain=1#L3"
+      "kind": "fork_of",
+      "to": [
+        "sys-botbase"
+      ],
+      "adds": "Also answers over HTTP, for browsers and apps",
+      "quote": "This sysmodule adds optional HTTP support, which has a few advantages over raw tcp:",
+      "source": "https://github.com/Pokegen/sys-botbaseplus/blob/6d55be19c5eb820c81b711e9a32f37d7a731050b/README.md?plain=1#L5"
     }
   ]
 }

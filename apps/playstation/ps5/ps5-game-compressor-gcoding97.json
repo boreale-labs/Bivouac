@@ -26,6 +26,15 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
+      "kind": "fork_of",
+      "to": [
+        "ps5-game-compressor"
+      ],
+      "adds": "Handles rest mode, and lists the operations it interrupted",
+      "quote": "payload stops during rest or restarts afterward, unfinished jobs are recorded",
+      "source": "https://github.com/gcoding97/PS5-Game-Compressor/blob/7769e8526e286a354f25c77ca64ebb27981c0228/README.md?plain=1#L22"
+    },
+    {
       "kind": "needs",
       "to": [
         "shadowmountplus"

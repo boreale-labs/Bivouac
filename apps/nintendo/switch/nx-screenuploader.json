@@ -25,13 +25,14 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
+      "kind": "fork_of",
       "to": {
         "name": "sys-screenuploader",
         "url": "https://github.com/bakatrouble/sys-screenuploader"
       },
-      "quote": "This project was forked from [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader)",
-      "source": "https://github.com/sakarie9/NX-ScreenUploader/blob/b6079411373aadcf67bca048577427b5c880de91/README.md?plain=1#L7"
+      "adds": "Also sends to Discord, ntfy.sh and Immich",
+      "quote": "Multiple upload destinations: Telegram/Discord/ntfy.sh/Immich",
+      "source": "https://github.com/sakarie9/NX-ScreenUploader/blob/b6079411373aadcf67bca048577427b5c880de91/README.md?plain=1#L12"
     }
   ],
   "touches": {
