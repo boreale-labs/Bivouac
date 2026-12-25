@@ -15,7 +15,7 @@ An index of homebrew for the Nintendo Switch, the Switch 2, the PS4, the PS5 and
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
 [![license: AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue.svg)](LICENSE)
 
-[Website](https://bivouac.boreale.dev/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality scale](docs/quality.md) · [Relations](docs/relations.md) · [Formats](docs/format.md) · [Open format of a source](docs/source.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://bivouac.boreale.dev/yours/)
+[Website](https://bivouac.boreale.dev/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality scale](docs/quality.md) · [Popularity](docs/popularity.md) · [Relations](docs/relations.md) · [Formats](docs/format.md) · [Open format of a source](docs/source.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://bivouac.boreale.dev/yours/)
 
 > [!NOTE]
 > **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added.

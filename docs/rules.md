@@ -96,6 +96,8 @@ These words are for the Switch and the Switch 2. Homebrew for a PlayStation or a
 
 Each homebrew has a level, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation.
 
+[Popularity](popularity.md) stands apart: it orders the lists, from GitHub's public counts, and says nothing of quality or safety.
+
 What a homebrew needs, what replaces it and who made it are said with the author's own sentence, or worked out from facts: [the relations](relations.md).
 
 ## Pictures

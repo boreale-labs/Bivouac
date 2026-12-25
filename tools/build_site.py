@@ -45,7 +45,7 @@ import site_parts  # noqa: E402
 import sheet_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, STATES, by_date, by_use, day, form, listing, lit, on, state, text  # noqa: E402
+from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, STATES, by_date, by_popularity, day, form, listing, lit, on, state, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
@@ -181,7 +181,7 @@ def apps_page(index: dict, language: str, catalog: dict, known: dict, home: str)
     lede = catalog["apps_lede"].replace("{date}", day(index["date"], language))
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_apps"]}</h1>\n    <p class="lede">{lede}</p>\n  </section>',
-        "consoles": by_console(index["apps"], language, catalog, known, home, level=2, order=lambda apps, _: by_use(apps)),
+        "consoles": by_console(index["apps"], language, catalog, known, home, level=2, order=lambda apps, _: by_popularity(apps)),
         "beside": "".join(f'<li><a href="{home}{part}/"><strong>{catalog[f"{key}_title"]}</strong><span>{catalog[f"{key}_lede"]}</span></a></li>' for part, key in (("companions", "mates"), ("lab", "lab"))),
     }
 
@@ -200,8 +200,9 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
         "quality_filters": quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{len(apps)}</b>"),
         "found_words": attribute(catalog["found"]),
-        "list": listing(by_use(apps)[:FIRST], language, catalog, known, home, level=2, console=console),
+        "list": listing(by_popularity(apps)[:FIRST], language, catalog, known, home, level=2, console=console),
         "starts": starting.shelf(index["apps"], console, language, catalog, known, home, site_parts.site_root(home, language)),
+        "rising": starting.rise(index["apps"], console, language, catalog, known, home, site_parts.site_root(home, language)),
         "total": str(len(apps)),
         "more": f'<p class="more-of"{"" if len(apps) > FIRST else " hidden"}><a class="button" href="{home}apps/{console}/all/">{catalog["s_rest"]}</a></p>',
     }

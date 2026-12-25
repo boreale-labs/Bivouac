@@ -86,7 +86,7 @@ Every path is relative to the card's root, without `..`, a drive or a backslash.
 | `pictures` | `icon` and `shots[]`, with their `file` and, for a capture, a `small` one, `width` and `height`. A capture may also say who made it (`by`: `author`, or the id of whoever did), the `page` to credit, the `version` it shows, the day it was `taken` and whether a stable version came since (`behind`), each `null` when not known; `elsewhere` is a page where the author shows others. A reader ignores a `by` it does not know |
 | `category`, `needs`, `know`, `features`, `controls`, `quality`, `upkeep`… | as in Bivouac's index: [the formats](format.md) |
 
-Bivouac's files are its [`index.json`](format.md), cut in pieces, less what moves every day: `stats.json` beside them has the stars and the downloads.
+Bivouac's files are its [`index.json`](format.md), cut in pieces, less what moves every day: `stats.json` beside them has the stars, the downloads and [the popularity](popularity.md) (`points`, `recent`, `rising`).
 
 ### The translations
 

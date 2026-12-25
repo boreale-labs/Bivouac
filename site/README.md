@@ -79,7 +79,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
 
-- A list starts with the most downloaded; the latest release, the name, the level and the risk are the other orders.
+- A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the level and the risk are the other orders.
 - What a PlayStation or television file is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
 
 ## Finding by need
@@ -97,6 +97,8 @@ Among equals, the most downloaded. It counts as ten times less when nobody looks
 `purposes/` holds only general words, like `seek_<category>`: a brand, a format or a protocol is a fact about one homebrew, found in its own text. A use added to `PURPOSES` is a line in each file; the machines of the emulators are in English alone, and `fr-CA`, `es-419` and `pt-BR` take those of `fr`, `es` and `pt`.
 
 `tests/searches.json` holds what people look for most, in the fifteen languages, and who must be in the first three. The tests ask them over every sheet, with downloads read once: only a sheet or the ranking changes the answer. A witness that fails says that the order got worse, or that the sheet named there should give way to a better one.
+
+**Rising.** Under Where to begin, up to six homebrews that gain the most stars for their size (`risen()` in the same file), without what unlocks a console, can brick it or is left. [How it is worked out](../docs/popularity.md).
 
 **Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded a thousand times or more, and have no documented brick risk. Those with another documented risk come last, with that risk written there. The same rule for all, Boréale's apps included.
 

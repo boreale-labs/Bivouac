@@ -207,7 +207,7 @@
   let apps = null;
   let finds = null;
   const load = async (words) => {
-    apps ??= (await window.once.rows(filters.dataset.console)).map((app, index) => ({ downloads: 0, level: 0, risk: 0, ...app, index }));
+    apps ??= (await window.once.rows(filters.dataset.console)).map((app, index) => ({ downloads: 0, level: 0, risk: 0, rising: 0, ...app, index }));
     if (words) finds ??= await window.once.search();
   };
   const rowOf = (app) => {
@@ -226,7 +226,7 @@
   const fits = (app, now) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true);
 
   const more = document.querySelector(".more-of");
-  const starts = filters.querySelector(".starts");
+  const starts = all(".starts", filters);
   const first = filters.elements.sort.options[0], used = first.textContent;
   // Half as many on a phone, where each takes four times the height.
   const FIRST = matchMedia("(max-width: 37.5em)").matches ? 20 : 40;
@@ -259,7 +259,7 @@
     const matching = apps.filter((app) => fits(app, now) && (!place || place.has(app.id)));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
     const order = { name: (a, b) => a.name.localeCompare(b.name, lang), date: (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.index - b.index),
-      level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index }[now.sort]
+      level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index, rising: (a, b) => b.rising - a.rising || a.index - b.index }[now.sort]
       ?? (place ? (a, b) => place.get(a.id) - place.get(b.id) : (a, b) => a.index - b.index);
     // The first ones, then all: several hundred rows are heavy for a phone.
     list.replaceChildren(...[...shown].sort(order).slice(0, most).map(rowOf));
@@ -276,7 +276,7 @@
     if (answer?.close && shown.size) found.replaceChildren(finds.told.words.find_close);
     first.textContent = place ? first.dataset.asked : used;
     // Where to begin, until something is asked.
-    if (starts) starts.hidden = Object.values(now).some(Boolean);
+    for (const one of starts) one.hidden = Object.values(now).some(Boolean);
     // How many of these choices are made, on the button that hides them.
     const chosen = [now.level, now.risk, now.sort, now.state].filter(Boolean).length;
     refine.querySelector("b").textContent = chosen || "";
@@ -305,7 +305,7 @@
   kept.set(filters.dataset.console);
   reset(new URLSearchParams(location.search));
   // Never seen and then gone, for who comes with something asked.
-  if (starts) starts.hidden = Object.values(read()).some(Boolean);
+  for (const one of starts) one.hidden = Object.values(read()).some(Boolean);
   filters.classList.add("ready");
   more.hidden = total <= FIRST;
   for (const row of all(":scope > .app", list).slice(FIRST)) row.remove();
@@ -314,7 +314,7 @@
   filters.addEventListener("submit", (event) => { event.preventDefault(); document.activeElement.blur(); });
   filters.addEventListener("input", (event) => { if (event.target.name === "q") update(); });
   // A need's title filters the list where it is.
-  starts?.addEventListener("click", (event) => {
+  filters.querySelector(".starts:not(.rising)")?.addEventListener("click", (event) => {
     const link = event.target.closest("h3 a");
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();

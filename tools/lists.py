@@ -9,7 +9,7 @@ import quality
 import relations_page
 from once import EVERY, HOME, ROOT, Words
 from quality_page import stop
-from site_parts import STATES, by_use, facts_row, newest, on, order, rank, said, tile
+from site_parts import STATES, by_popularity, facts_row, newest, on, order, rank, rising, said, tile
 
 SCHEMA = 1
 
@@ -35,14 +35,14 @@ def english(app: dict) -> str:
 
 
 def rows(index: dict, console: str, catalog: Words) -> list:
-    """Every homebrew of a console, the most downloaded first: its facts, then its row in two parts, its icon and the rest."""
+    """Every homebrew of a console, the most popular first: its facts, then its row in two parts, its icon and the rest."""
     apps, names = on(index["apps"], console), {app["id"]: app for app in index["apps"]}
     apart, lines = rivals(apps, console), []
-    for app in by_use(apps):
+    for app in by_popularity(apps):
         file = newest(app, console)
         facts = {
             "id": app["id"], "name": app["name"], "version": file["version"], "category": app["category"], "words": english(app),
-            "date": file["date"], "downloads": (app.get("life") or {}).get("downloads"), "state": STATES.get(file["status"]), "level": rank(app), "risk": order(app),
+            "date": file["date"], "downloads": (app.get("life") or {}).get("downloads"), "state": STATES.get(file["status"]), "level": rank(app), "risk": order(app), "rising": rising(app),
             "reach": (app.get("touches") or {}).get("reach"), "rivals": apart[app["id"]], **relations_page.after(app, names), "danger": bool(app.get("risks")),
         }
         lines.append({**{key: value for key, value in facts.items() if value}, "tile": tile(app, ROOT), "row": facts_row(app, EVERY, catalog, {}, HOME, level=2, console=console)})
