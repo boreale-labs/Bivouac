@@ -10,7 +10,8 @@ from boreale_site import attribute
 from site_parts import CONSOLES, on
 
 # What camp.js says, besides what the page already holds.
-WORDS = ("camp_lit_of", "camp_new_for", "camp_seen", "camp_out", "camp_clash", "camp_after", "rel_camp", "rel_too_quiet", "camp_shared_title", "camp_shared_text", "copied", "none_title")
+WORDS = ("camp_lit_of", "camp_new_for", "camp_seen", "camp_out", "camp_clash", "camp_after", "rel_camp", "rel_too_quiet", "camp_shared_title", "camp_shared_text", "copied", "none_title",
+         "camp_since", "rel_left", "news_back", "news_cleared", "risk_brick", "risk_crash", "risk_security")
 
 
 def picker(index: dict, catalog: dict) -> str:
