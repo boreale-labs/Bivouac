@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "switch-cheats-updater",
+  "name": "Switch Cheats Updater",
+  "summary": "Downloads the cheat codes of your installed games",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 253850862,
+    "name": "HamletDuFromage/switch-cheats-updater"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-cheats-updater.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/"
+      }
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "Its author has stopped working on it and recommends AIO-switch-updater.",
+  "reviewed": "2026-12-25"
+}

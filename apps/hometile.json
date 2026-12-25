@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hometile",
+  "name": "HomeTile",
+  "summary": "Adds your homebrew to the home menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1378850462,
+    "name": "Amir-Ehsani/HomeTile-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HomeTile.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/HomeTile/HomeTile.nro"
+      }
+    }
+  ],
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "reviewed": "2026-12-25"
+}

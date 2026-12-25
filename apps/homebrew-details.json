@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "homebrew-details",
+  "name": "Homebrew Details",
+  "summary": "Lists, starts and sorts your homebrew",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 278500543,
+    "name": "Chrscool8/Homebrew-Details"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "homebrew_details.nro"
+    }
+  ],
+  "features": [
+    "Shows the details of each one, with your notes",
+    "Renames, copies, moves and deletes them"
+  ],
+  "reviewed": "2026-12-25"
+}

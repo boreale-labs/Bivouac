@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "switch-playtime-tracker",
+  "name": "Switch Playtime Tracker",
+  "summary": "Records your play time and sends it to a gowithme.club profile",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1451202113,
+    "name": "gowithme-club/switch-playtime-tracker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gowithme.club_v*.nro",
+      "firmware": {
+        "source": "firmware 19.0.0–23.5.0 with Atmosphere 1.10.1–1.12.2"
+      }
+    }
+  ],
+  "needs": "Atmosphère and a gowithme.club account",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "postal-nx",
+  "name": "Postal NX",
+  "summary": "The shooter Postal, from the source code its studio released",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 133860660,
+    "name": "lantus/postal-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "postal-nx_V*.zip"
+    }
+  ],
+  "needs": "The data files of the game",
+  "reviewed": "2026-12-25"
+}

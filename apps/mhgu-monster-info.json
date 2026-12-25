@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mhgu-monster-info",
+  "name": "MHGU Monster Info Overlay",
+  "summary": "Shows the monsters' health in Monster Hunter Generations Ultimate",
+  "category": "overlays",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 322824222,
+    "name": "minazuki19/MHGU-Monster-Info-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MHGU-Monster-Info-Overlay.ovl",
+      "install": {
+        "how": "file",
+        "to": "switch/.overlays/MHGU-Monster-Info-Overlay.ovl"
+      }
+    }
+  ],
+  "needs": "An overlay menu, and version 1.4.0 of the game",
+  "reviewed": "2026-12-25"
+}

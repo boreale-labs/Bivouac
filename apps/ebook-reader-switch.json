@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ebook-reader-switch",
+  "name": "eBookReaderSwitch",
+  "summary": "Reads PDF, EPUB, CBZ and XPS books",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 205064962,
+    "name": "SeanOMik/eBookReaderSwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "eBookReaderSwitch-*.nro"
+    }
+  ],
+  "features": [
+    "Reads upright or sideways",
+    "Goes back to the last page read"
+  ],
+  "reviewed": "2026-12-25"
+}

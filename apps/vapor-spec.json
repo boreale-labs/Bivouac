@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vapor-spec",
+  "name": "Vapor Spec",
+  "summary": "Runs games made for the virtual console Vapor Spec",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 160560483,
+    "name": "minkcv/vm-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "VaporSpecSwitch.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

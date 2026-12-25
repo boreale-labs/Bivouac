@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tencent-switcher-gui",
+  "name": "Tencent Switcher GUI",
+  "summary": "Turns the functions of the Chinese Tencent console on or off",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 331390293,
+    "name": "CaiMiao/Tencent-switcher-GUI"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tencent-switcher-gui.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

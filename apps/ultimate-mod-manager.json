@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ultimate-mod-manager",
+  "name": "Ultimate Mod Manager",
+  "summary": "Installs mods for Super Smash Bros. Ultimate",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 202228565,
+    "name": "ultimate-research/UltimateModManager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Ultimate_Mod_Manager.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/Ultimate_Mod_Manager.nro"
+      }
+    }
+  ],
+  "needs": "Super Smash Bros. Ultimate",
+  "features": [
+    "Keeps the original files, to put them back",
+    "Receives mods over FTP"
+  ],
+  "reviewed": "2026-12-25"
+}

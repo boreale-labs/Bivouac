@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nxhid",
+  "name": "NXHID",
+  "summary": "Makes the console a USB keyboard controlled over Wi-Fi",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1430327868,
+    "name": "hyln9/nxhid"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxhid-*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/nxhid/",
+        "take": [
+          "nxhid.nro"
+        ]
+      }
+    }
+  ],
+  "needs": "A computer with Python",
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "reviewed": "2026-12-25"
+}

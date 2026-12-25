@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "opentyrian-nx",
+  "name": "OpenTyrian NX",
+  "summary": "The space shooter Tyrian on its open engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 173835531,
+    "name": "theflippedbit/opentyrian-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "opentyrian-nx-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

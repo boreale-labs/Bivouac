@@ -25,5 +25,16 @@
     "Shows them as a row of covers",
     "Runs them through Wine, with prospero-win"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "prospero-win",
+        "url": "https://github.com/mpereiraesaa/prospero-win"
+      },
+      "quote": "It is built on [prospero-win](https://github.com/mpereiraesaa/prospero-win) by mpereiraesaa",
+      "source": "https://github.com/bornaradusin/PC5/blob/f0fa01aa01b5810d7718406cc49de4194a30cbe1/README.md?plain=1#L135"
+    }
+  ]
 }

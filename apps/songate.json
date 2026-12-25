@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "songate",
+  "name": "Songate",
+  "summary": "Music player that keeps playing during games",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1433648390,
+    "name": "AndryTheBeast/Songate"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SongateNX-*.zip",
+      "firmware": {
+        "source": "Tests were only made on HOS 22.5.0 and 23.0.0"
+      }
+    }
+  ],
+  "needs": "Atmosphère",
+  "features": [
+    "Plays your own files or your own server",
+    "Lyrics in time with the music",
+    "Blends one song into the next"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Gatefold",
+        "url": "https://github.com/DEVIROYrus/gatefold-foobar2000"
+      },
+      "quote": "based on <a href=\"https://github.com/DEVIROYrus/gatefold-foobar2000\"><b>Gatefold</b></a>",
+      "source": "https://github.com/AndryTheBeast/Songate/blob/6c9210b80d0420da66850688ac0afd4934d393be/README.md?plain=1#L10"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "You need a Switch running **Atmosphère**, and **Ultrahand** for the overlay.",
+      "source": "https://github.com/AndryTheBeast/Songate/blob/6c9210b80d0420da66850688ac0afd4934d393be/README.md?plain=1#L54"
+    }
+  ]
+}

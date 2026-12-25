@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ferry-switch",
+  "name": "Ferry",
+  "summary": "FTP server that shows each transfer, and file manager",
+  "category": "files",
+  "purposes": [
+    "ftp-server",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1332435611,
+    "name": "DanilKhmyrov/Ferry-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Ferry.nro"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Without a PIN, anyone on your network can reach the files",
+      "protect": "Press ZL to set a PIN",
+      "quote": "Login is anonymous by default. Press **ZL** to set a PIN",
+      "source": "https://github.com/DanilKhmyrov/Ferry-Switch/blob/a305fb47a6fbfb11a036a47a971d9dfb035e6bbd/README.md?plain=1#L106",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

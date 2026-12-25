@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "portal-nx-sideloader",
+  "name": "Portal Collection File Sideloader",
+  "summary": "Lets Portal and Portal 2 read mod files from the SD card",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 525429248,
+    "name": "masagrator/PortalNXSideLoader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Portal-NXSideLoader.zip"
+    }
+  ],
+  "needs": "Portal Collection",
+  "know": "Portal 2 has a file of its own in the same release, Portal2-NXSideLoader.zip.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bookreader-nx",
+  "name": "BookReader",
+  "summary": "Reads books and comics from the SD card",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1377079183,
+    "name": "DigitalVlad/BookReader-for-Nintendo-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BookReader_v2.nro"
+    }
+  ],
+  "features": [
+    "Reads upright or sideways",
+    "Works with buttons and touch"
+  ],
+  "reviewed": "2026-12-25"
+}

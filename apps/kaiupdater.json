@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "kaiupdater",
+  "name": "KaiUpdater",
+  "summary": "Updates the homebrew of a Switch 2 from GitHub",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1474932931,
+    "name": "thedavidweng/kaiupdater"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiupdater.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/kaiupdater/kaiupdater.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Finds the homebrew already installed",
+    "Checks each download"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "spacevue",
+  "name": "SpaceVue",
+  "summary": "Shows the free space of the console and of the SD card",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1228237967,
+    "name": "esteban-cz/SpaceVue"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SpaceVue.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/SpaceVue.nro"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

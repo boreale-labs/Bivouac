@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "kirikiroid2-nx",
+  "name": "Kirikiroid2-NX",
+  "summary": "Plays your own visual novels made with KiriKiri",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1398288694,
+    "name": "Erige005/Kirikiroid2-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Kirikiroid2-NX.nro"
+    }
+  ],
+  "needs": "A game made with KiriKiri",
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Kirikiroid2",
+        "url": "https://github.com/zeas2/Kirikiroid2"
+      },
+      "quote": "**The first port of [Kirikiroid2](https://github.com/zeas2/Kirikiroid2) to the Nintendo Switch**",
+      "source": "https://github.com/Erige005/Kirikiroid2-NX/blob/e96b6034c292c6ccdb099823ab6a0a6b505f77f3/README.md?plain=1#L5"
+    }
+  ]
+}

@@ -28,5 +28,15 @@
     "Makes the notes from any MP3 file, on the console",
     "Four levels of difficulty"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Needs a jailbroken PS5 running ShadowMountPlus (or another way to mount native app folders).",
+      "source": "https://github.com/shwan-ps5/pulse/blob/32cfa98072069b1492ada457d2537c9adc8254a5/README.md?plain=1#L51"
+    }
+  ]
 }

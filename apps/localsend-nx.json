@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "localsend-nx",
+  "name": "LocalSend NX",
+  "summary": "Sends files to your phone or computer, and receives theirs",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1478862684,
+    "name": "azselim/localsend-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "localsend-nx.nro"
+    }
+  ],
+  "needs": "LocalSend on another device",
+  "features": [
+    "Works with the LocalSend apps",
+    "Without an account or the internet",
+    "Installs the homebrew it receives"
+  ],
+  "reviewed": "2026-12-25"
+}

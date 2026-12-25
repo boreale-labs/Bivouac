@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "telegramnx",
+  "name": "TelegramNX",
+  "summary": "Telegram client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1319753013,
+    "name": "CostelaCNX/TelegramNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "telegramnx.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/telegramnx/telegramnx.nro"
+      }
+    }
+  ],
+  "needs": "A Telegram account",
+  "features": [
+    "Text, photos, videos and documents",
+    "Works with buttons and touch"
+  ],
+  "reviewed": "2026-12-25"
+}

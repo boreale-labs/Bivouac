@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx2pc",
+  "name": "NX2PC",
+  "summary": "Linux with a full desktop, as an app on the Switch 2",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1493916857,
+    "name": "EreCore/NX2PC"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NX2PC-*.zip"
+    }
+  ],
+  "needs": "kaiHEN and 10 GB free on the SD card",
+  "features": [
+    "Web browser, terminal and package manager",
+    "Leaves the console's system as it is"
+  ],
+  "reviewed": "2026-12-25"
+}

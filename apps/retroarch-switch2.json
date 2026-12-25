@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "retroarch-switch2",
+  "name": "RetroArch for Switch 2",
+  "summary": "Emulators for many consoles in one app, on the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1453497229,
+    "name": "NerdsMcGee/retroarch-s2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "retroarch-switch2-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25"
+}

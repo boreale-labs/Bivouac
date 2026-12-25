@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ruswitch",
+  "name": "RuSwitch",
+  "summary": "Installs Russian translations of games",
+  "category": "mods",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 1397283322,
+    "name": "Kvinkxerli/RuSwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "RuSwitch_App.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/RuSwitch_App.nro"
+      }
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "Needs an internet connection.",
+  "reviewed": "2026-12-25"
+}

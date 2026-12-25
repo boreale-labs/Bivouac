@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switch-pong",
+  "name": "Pong",
+  "summary": "Pong for two players",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 129655003,
+    "name": "TheKgg/switch-pong"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Pong.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

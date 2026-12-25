@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gametime-tracker",
+  "name": "GameTime Tracker",
+  "summary": "Shows the time you spent in each game, day by day",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1303304382,
+    "name": "Rexead/GameTime-Tracker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "GameTime.Tracker.v*.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

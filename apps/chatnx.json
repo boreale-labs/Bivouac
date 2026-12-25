@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "chatnx",
+  "name": "ChatNX",
+  "summary": "Talks with several language models online",
+  "category": "network",
+  "purposes": [
+    "language-model",
+    "image-generator"
+  ],
+  "repository": {
+    "id": 1288602957,
+    "name": "Jonathan8520/ChatNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ChatNX.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/ChatNX.nro"
+      }
+    }
+  ],
+  "needs": "A Puter account",
+  "features": [
+    "Makes pictures from a text",
+    "Answers questions about a screenshot",
+    "Takes dictation with a USB microphone"
+  ],
+  "reviewed": "2026-12-25"
+}

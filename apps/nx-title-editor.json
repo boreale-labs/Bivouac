@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nx-title-editor",
+  "name": "NX Title Editor",
+  "summary": "Changes the icons and names of your games from a web browser",
+  "category": "themes",
+  "purposes": [
+    "title-manager",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1473908535,
+    "name": "ImmortalEye3115/NX-Title-Editor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-title-editor.nro"
+    }
+  ],
+  "needs": "Atmosphère and sys-ticon or sys-tweak",
+  "know": "The changes appear once the console restarts.",
+  "reviewed": "2026-12-25"
+}

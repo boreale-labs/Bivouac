@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "calculator-nx",
+  "name": "CalculatorNX",
+  "summary": "Calculator, as an app or an overlay",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 330093793,
+    "name": "EmmmaTech/Calculator_NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Calculator_NX.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

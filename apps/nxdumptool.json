@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdumptool",
+  "name": "nxdumptool",
+  "summary": "Copies your own game cards and installed games to files",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 138127034,
+    "name": "DarkMatterCore/nxdumptool"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxdt_rw_poc.nro"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

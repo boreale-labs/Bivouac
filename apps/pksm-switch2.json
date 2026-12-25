@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "pksm-switch2",
+  "name": "PKSM for Switch 2",
+  "summary": "Manages and edits Pokémon saves on the Switch 2",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1457275268,
+    "name": "wowilookgood/PKSM"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "PKSM-hen.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/PKSM-hen.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "An early version: its author has not checked everything.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "PKSM",
+        "url": "https://github.com/FlagBrew/PKSM"
+      },
+      "quote": "This fork is an unofficial Switch 2 homebrew build of [PKSM](https://github.com/FlagBrew/PKSM)",
+      "source": "https://github.com/wowilookgood/PKSM/blob/8023816671eaa2f114b37f20fc5e1c0916a2e4fa/README.md?plain=1#L3"
+    }
+  ]
+}

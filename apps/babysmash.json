@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "babysmash",
+  "name": "BabySmash",
+  "summary": "Shapes, letters and sounds for babies who press every button",
+  "category": "games",
+  "purposes": [
+    "for-children"
+  ],
+  "repository": {
+    "id": 1417099404,
+    "name": "quatric/babysmash"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "babysmash-switch.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/babysmash-switch.nro"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "BabySmash",
+        "url": "https://github.com/shanselman/babysmash"
+      },
+      "quote": "A homebrew port of Scott Hanselman's [BabySmash](https://github.com/shanselman/babysmash)",
+      "source": "https://github.com/quatric/babysmash/blob/ecf665f7bf03b58191aa23c692a0cbf37a605f5c/README.md?plain=1#L5"
+    }
+  ]
+}

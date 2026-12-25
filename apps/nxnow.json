@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "nxnow",
+  "name": "NxNow",
+  "summary": "GeForce NOW cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1452537457,
+    "name": "kazar-root/NxNow"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NxNow.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/NXNow/NxNow.nro"
+      }
+    },
+    {
+      "console": "switch2",
+      "file": "NxNow-Switch2.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/NXNow/NxNow.nro"
+      }
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "features": [
+    "Library, catalogue, favourites and search",
+    "On-screen keyboard for games"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "hozon",
+  "name": "Hozon",
+  "summary": "Keeps Switch 2 saves in step with your computer",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1476709522,
+    "name": "theOcarinaGuy/hozon-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "hozon.nro"
+    }
+  ],
+  "needs": "kaiHEN and a computer with the project's program",
+  "know": "It overwrites saves: keep your own copy of each one first.",
+  "features": [
+    "Asks when both copies have changed",
+    "Also syncs RetroArch saves"
+  ],
+  "reviewed": "2026-12-25"
+}

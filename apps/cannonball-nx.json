@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cannonball-nx",
+  "name": "Cannonball NX",
+  "summary": "OutRun on the rebuilt engine Cannonball",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 133825428,
+    "name": "lantus/cannonball-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cannonball-nx_v*.zip"
+    }
+  ],
+  "needs": "The files of the arcade game",
+  "reviewed": "2026-12-25"
+}

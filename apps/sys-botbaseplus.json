@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "sys-botbaseplus",
+  "name": "sys-botbaseplus",
+  "summary": "Lets a program on the network press the console's buttons",
+  "category": "controllers",
+  "purposes": [
+    "remote-control",
+    "debugger"
+  ],
+  "repository": {
+    "id": 263691393,
+    "name": "Pokegen/sys-botbaseplus"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-botbaseplus.nsp",
+      "install": {
+        "how": "file",
+        "to": "atmosphere/contents/430000000000000C/exefs.nsp"
+      }
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "Made for developers.",
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Without a password, anyone on your network can control the console",
+      "protect": "Set a password in its password.txt file",
+      "quote": "Optional, create a password.txt",
+      "source": "https://github.com/Pokegen/sys-botbaseplus/blob/6d55be19c5eb820c81b711e9a32f37d7a731050b/README.md?plain=1#L24",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "sys-botbase",
+        "url": "https://github.com/olliz0r/sys-botbase"
+      },
+      "quote": "This is a modified C++ port of [olliz0r sys-botbase](https://github.com/olliz0r/sys-botbase)",
+      "source": "https://github.com/Pokegen/sys-botbaseplus/blob/6d55be19c5eb820c81b711e9a32f37d7a731050b/README.md?plain=1#L3"
+    }
+  ]
+}

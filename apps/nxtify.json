@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nxtify",
+  "name": "NXtify",
+  "summary": "Spotify client that keeps playing during games",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1450120810,
+    "name": "noesio582/NXtify"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXtify-v*-SD-Package.zip"
+    }
+  ],
+  "needs": "A Spotify account",
+  "features": [
+    "Controlled from an overlay while you play",
+    "Lyrics in time with the music"
+  ],
+  "reviewed": "2026-12-25"
+}

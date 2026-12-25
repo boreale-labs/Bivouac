@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "radionx",
+  "name": "RadioNX",
+  "summary": "Internet radio, with stations placed on a 3D globe",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1461984009,
+    "name": "Muveeer/RadioNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "RadioNX.nro"
+    }
+  ],
+  "know": "Needs an internet connection.",
+  "features": [
+    "Search by station or city",
+    "Picks a station at random"
+  ],
+  "reviewed": "2026-12-25"
+}

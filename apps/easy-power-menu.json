@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "easy-power-menu",
+  "name": "Easy Power Menu",
+  "summary": "Turns the console off or restarts it without holding the power button",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 954390535,
+    "name": "deneraraujo/easypm"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "easypm.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/easypm.nro"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

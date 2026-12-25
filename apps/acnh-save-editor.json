@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "acnh-save-editor",
+  "name": "ACNH Save Editor",
+  "summary": "Edits your Animal Crossing: New Horizons save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1334906133,
+    "name": "cbreezy210/ACNH-Save-Editor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "acnh_editor.nro"
+    }
+  ],
+  "needs": "Animal Crossing: New Horizons",
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "features": [
+    "Backs up the save before each change",
+    "Goes back to the last backup with one button"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "An edited save can get the console banned from online services",
+      "protect": "Use it offline, and keep a backup of the save",
+      "quote": "The author is not responsible for corrupted islands or banned consoles. Use offline and at your own risk.",
+      "source": "https://github.com/cbreezy210/ACNH-Save-Editor/blob/731c2284195bf4a56699709fb053a2124cd8fba2/README.md?plain=1#L14",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

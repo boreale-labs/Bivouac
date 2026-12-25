@@ -27,5 +27,16 @@
     "Shares its online world with the browser version",
     "Ship editor"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "CSSteroids-2",
+        "url": "https://github.com/futurepr0n/CSSteroids-2"
+      },
+      "quote": "A native PS5 homebrew port of [CSSteroids-2](https://github.com/futurepr0n/CSSteroids-2)",
+      "source": "https://github.com/futurepr0n/PSteroid5/blob/d317cebb70077d590cd73707cc33075c806cc03e/README.md?plain=1#L3"
+    }
+  ]
 }
