@@ -112,9 +112,10 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
     for at, shot in enumerate(found, 1):
         label = catalog["s_shot"].replace("{name}", text(app["name"])).replace("{n}", str(at))
         file, small = root + text(shot["file"]), root + text(shot["small"])
+        sizes = f'srcset="{small} 640w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" ' if small != file else ""
         # The first is on the phone's first screen; the others come as one swipes.
         late = "" if at == 1 else ' loading="lazy"'
-        lines.append(f'<li><a class="shot" href="{file}"><img src="{small}" srcset="{small} {min(640, shot["width"])}w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" '
+        lines.append(f'<li><a class="shot" href="{file}"><img src="{small}" {sizes}'
                      f'width="{shot["width"]}" height="{shot["height"]}" alt="{attribute(label)}"{late} decoding="async"></a>{caption(shot, language, catalog)}</li>')
     row = f'    <ul class="shots-{len(found)}">{"".join(lines)}</ul>\n' if found else ""
     more = f'    <p class="elsewhere"><a class="textlink" href="{link(elsewhere)}">{catalog["s_elsewhere"]}</a></p>\n' if elsewhere else ""

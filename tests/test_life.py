@@ -81,6 +81,11 @@ class Pictures(unittest.TestCase):
         self.assertIn(made["icon"]["hue"], (20, 30))
         self.assertEqual(len(list(self.out.rglob("*.webp"))), 3)
 
+    def test_a_small_capture_is_written_once(self):
+        pictures.Image.new("RGB", (600, 300), "#c03030").save(self.out.parent / "small.png")
+        shot = self.make({"shots": ["a.png"]}, answer=(self.out.parent / "small.png").read_bytes())["shots"][0]
+        self.assertEqual((shot["small"], shot["width"], len(list(self.out.rglob("*.webp")))), (shot["file"], 600, 1))
+
     def test_nothing_without_a_license_nor_from_what_is_no_picture(self):
         self.assertIsNone(self.make({}, self.red, license=None))
         self.assertIsNone(self.make({"logo": False}, self.red))

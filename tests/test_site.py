@@ -10,6 +10,8 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import source  # noqa: E402
+
 LIBRARY = (ROOT / "library" / "boreale-site" / "boreale_site").is_dir()
 if LIBRARY:
     import build_site
@@ -51,6 +53,14 @@ class Site(unittest.TestCase):
         self.assertEqual(len(list(out.rglob("app/*/index.html"))), 2 * len(build_site.CODES))
         self.assertTrue((out / "fr" / "apps" / "index.html").exists())
         self.assertTrue((out / "favicon.ico").exists())
+
+    def test_the_site_is_a_source_apps_read(self):
+        out = self.build(app(), app("torch"))
+        done = source.Check(str(out / "api" / "1")).run()
+        self.assertEqual(done.wrong, [])
+        entry = json.loads((out / "api" / "1" / "source.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(entry["languages"]), len(build_site.CODES) - 1)
+        self.assertEqual(entry["home"], "https://bivouac.example.org/")
 
     def test_a_sheet_of_the_first_index_has_no_notes(self):
         page = self.sheet(app())

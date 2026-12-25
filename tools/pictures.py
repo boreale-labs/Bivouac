@@ -133,19 +133,19 @@ def icon(data: bytes, path: Path) -> int | None:
 
 
 def shot(data: bytes, path: Path) -> dict:
-    """Writes a capture in two sizes: `path`, and the same with -small."""
+    """Writes a capture in two sizes: `path`, and the same with -small; in one when it is no wider than the small one."""
     image = opened(data)
     image = Image.alpha_composite(Image.new("RGBA", image.size, "#0b1424"), image).convert("RGB")
     path.parent.mkdir(parents=True, exist_ok=True)
-    size = None
-    for width, heaviest, name in ((SHOT, WEIGHT, path), (SMALL, LIGHT, path.with_stem(path.stem + "-small"))):
+    size, small_path = None, path.with_stem(path.stem + "-small") if image.width > SMALL else path
+    for width, heaviest, name in ((SHOT, WEIGHT, path), (SMALL, LIGHT, small_path))[small_path == path:]:
         small = image.resize((width, round(image.height * width / image.width)), Image.LANCZOS) if image.width > width else image
         for quality in (78, 66, 54, 42, 30):
             small.save(name, "WEBP", quality=quality, method=6)
             if name.stat().st_size <= heaviest:
                 break
         size = size or small.size
-    return {"width": size[0], "height": size[1]}
+    return {"small": small_path.name, "width": size[0], "height": size[1]}
 
 
 def behind(entry: dict, app: dict) -> bool | None:
@@ -191,7 +191,8 @@ def make(sheet: dict, app: dict, carried: bytes | None, commit: str | None, out:
     def written(data: bytes | None, file: str) -> dict | None:
         """A capture in its two sizes; None when it is no picture."""
         try:
-            return {"file": f"{folder}/{file}.webp", "small": f"{folder}/{file}-small.webp", **shot(data, out / folder / f"{file}.webp")} if data else None
+            made = shot(data, out / folder / f"{file}.webp") if data else None
+            return {"file": f"{folder}/{file}.webp", **made, "small": f"{folder}/{made['small']}"} if made else None
         except (OSError, ValueError, Image.DecompressionBombError):
             return None
 
