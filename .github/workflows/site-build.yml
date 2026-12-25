@@ -38,8 +38,6 @@ jobs:
       # there are of them: a few, one for each answer, rather than all in fifteen languages.
       skip: '["app", "author"]'
       extra: '["app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/", "compare/#switch=jksv,checkpoint,edizon", "de/compare/#switch=horizon-oc,sys-clk"]'
-      # Built for the site's own path (/Bivouac/), it loads unstyled from the check's root.
-      skip_page: '["*404.html"]'
       wide: '["", "apps/"]'
       axe_english: true
       browsers: '["chromium", "webkit"]'

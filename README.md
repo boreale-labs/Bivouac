@@ -15,12 +15,12 @@ An index of homebrew for the Nintendo Switch, the Switch 2, the PS4 and the PS5:
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
 [![license: AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue.svg)](LICENSE)
 
-[Website](https://boreale-labs.github.io/Bivouac/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality scale](docs/quality.md) · [Relations](docs/relations.md) · [Formats](docs/format.md) · [Open format of a source](docs/source.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://boreale-labs.github.io/Bivouac/yours/)
+[Website](https://bivouac.boreale.dev/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality scale](docs/quality.md) · [Relations](docs/relations.md) · [Formats](docs/format.md) · [Open format of a source](docs/source.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://bivouac.boreale.dev/yours/)
 
 > [!NOTE]
-> **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added. The site moves to `bivouac.boreale.dev` once its domain is set.
+> **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added.
 
-The site can also [read your console's SD card](https://boreale-labs.github.io/Bivouac/card/): it says which homebrews are on it, which are behind and what can replace those left alone. The browser reads the card by itself, and nothing of it is sent.
+The site can also [read your console's SD card](https://bivouac.boreale.dev/card/): it says which homebrews are on it, which are behind and what can replace those left alone. The browser reads the card by itself, and nothing of it is sent.
 
 ## Use the data
 
@@ -31,7 +31,7 @@ curl -s https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json \
   | jq -r '.apps[] | .name as $name | .files[] | select(.status == "may-crash") | "\($name)\t\(.version)\t\(.date)"'
 ```
 
-An app or a server reads [`api/1/source.json`](https://boreale-labs.github.io/Bivouac/api/1/source.json) instead: a short list for each console, one file for each homebrew, 15 languages. The format is open, and anyone can publish a source in it: [`docs/source.md`](docs/source.md).
+An app or a server reads [`api/1/source.json`](https://bivouac.boreale.dev/api/1/source.json) instead: a short list for each console, one file for each homebrew, 15 languages. The format is open, and anyone can publish a source in it: [`docs/source.md`](docs/source.md).
 
 | File, on the `data` branch | Content |
 |---|---|

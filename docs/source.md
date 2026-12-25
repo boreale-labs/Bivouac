@@ -2,7 +2,7 @@
 
 How an app reads homebrew from Bivouac, and how anyone publishes a source the same apps can read. Version 1. A source is a folder of JSON files on any static host that serves `https`: no program runs there.
 
-- Bivouac's own: `https://boreale-labs.github.io/Bivouac/api/1/source.json`. It will redirect once `bivouac.boreale.dev` is set: follow redirects, to `https` only.
+- Bivouac's own: `https://bivouac.boreale.dev/api/1/source.json`. The first address, `https://boreale-labs.github.io/Bivouac/`, redirects there: follow redirects, to `https` only.
 - An example to copy: [`examples/source/`](../examples/source).
 - JSON Schemas: [`source.json`](../site/api/source.json), [`list.json`](../site/api/list.json), [`homebrew.json`](../site/api/homebrew.json), served under `api/1/schema/`.
 - The validator: `python3 tools/source.py check <address of a source.json>`.

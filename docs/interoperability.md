@@ -2,7 +2,7 @@
 
 Launchers, bots, websites, feed readers: everything below is a file on a plain web server, open to any origin. No key, no account, no limit but good sense. It is made again each day, and after a change to the site.
 
-`<site>` is `https://boreale-labs.github.io/Bivouac/`, and `https://bivouac.boreale.dev/` once that address is set; GitHub Pages then sends the old one to the new one.
+`<site>` is `https://bivouac.boreale.dev/`. GitHub Pages sends the first address, `https://boreale-labs.github.io/Bivouac/`, to it, path included; what follows a `#` goes along.
 
 ## What holds
 
