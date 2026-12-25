@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-tvos-launcher",
+  "name": "webOS Launcher",
+  "summary": "Home screen in the style of the Apple TV's, with NASA pictures and profiles",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1424932526,
+    "name": "Forlarin/webos-tvos-launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "works.partridge.webos-launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

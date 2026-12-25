@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sofacast",
+  "name": "Sofacast",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1449726070,
+    "name": "kiketorres98/sofacast"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.sofacast.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

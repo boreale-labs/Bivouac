@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spelunkr-tizen",
+  "name": "Spelunkr TV for Tizen",
+  "summary": "Watches spelunkr.tv, a television made of Internet Archive tapes",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1444323755,
+    "name": "pedr/spelunkrtv-tizen-app"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Spelunkr.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

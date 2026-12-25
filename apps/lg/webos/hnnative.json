@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hnnative",
+  "name": "HN Native",
+  "summary": "Reads Hacker News on the TV, with its comments and articles",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1493140082,
+    "name": "danzig666/hnnative"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.danzig666.hnnative_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

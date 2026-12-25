@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "anyonetv",
+  "name": "AnyoneTV",
+  "summary": "Watches the channels of One TV, a Hungarian provider",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1500645571,
+    "name": "venity/AnyoneTv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "AnyoneTV_*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs your own One TV subscription.",
+  "reviewed": "2026-12-25"
+}

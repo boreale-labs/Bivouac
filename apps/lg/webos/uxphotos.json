@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "uxphotos",
+  "name": "UXPhotos",
+  "summary": "Shows the photos of your Synology NAS, in a native app",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1499117133,
+    "name": "depius/uxphotos-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.depius.uxphotos_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

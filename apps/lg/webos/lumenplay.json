@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lumenplay",
+  "name": "LumenPlay",
+  "summary": "Plays the library of your Jellyfin, Emby or Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1473915629,
+    "name": "ribinroy/lumenPlay"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "lumenplay-*-lg-webos.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

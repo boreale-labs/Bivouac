@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "spelunkr-lg",
+  "name": "Spelunkr LG",
+  "summary": "Watches spelunkr.tv, a television made of Internet Archive tapes",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1450699466,
+    "name": "thegaryleonard/spelunkr-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "spelunkr-lg_*.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

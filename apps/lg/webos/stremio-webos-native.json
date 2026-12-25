@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "stremio-webos-native",
+  "name": "Stremio Native for webOS",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1506595569,
+    "name": "rafelis1997/stremio-webos-native"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.rafelis1997.stremionative_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

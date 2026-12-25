@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fruit-ninja-webos",
+  "name": "Fruit Ninja",
+  "summary": "Slices fruit in the air: a rebuild of the phone game, for your own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1199683874,
+    "name": "mariotaku/FruitNinja"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.halfbrick.fruitninja_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without the game's data: you add the files of your own copy.",
+  "reviewed": "2026-12-25"
+}

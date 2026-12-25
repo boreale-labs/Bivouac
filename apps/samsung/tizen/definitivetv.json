@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "definitivetv",
+  "name": "DefinitiveTV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1484956371,
+    "name": "Lucjedi/DefinitiveTV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "DefinitiveTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

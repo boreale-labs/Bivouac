@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lg-vision-launcher",
+  "name": "Vision",
+  "summary": "Fast native home screen, with Home Assistant and Plex",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1433234298,
+    "name": "fatgue/lg-vision-launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.vision.launcher_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

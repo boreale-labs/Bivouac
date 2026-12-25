@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "okuyuki",
+  "name": "Okuyuki",
+  "summary": "Shows the photos and videos of a Galaxy phone over your Wi-Fi, in full quality",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1414961129,
+    "name": "lingmulongtai/Okuyuki-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.okuyuki.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version. It needs its app on the phone.",
+  "reviewed": "2026-12-25"
+}

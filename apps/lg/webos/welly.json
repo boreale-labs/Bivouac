@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "welly",
+  "name": "Welly",
+  "summary": "Calm home screen with a dock and an assistant that runs the TV",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1441491077,
+    "name": "MahitP/wellyTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Welly-webos.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3 or newer"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "Welly-tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "free-my-tv"
+      ],
+      "adds": "Assistant that runs the TV",
+      "quote": "A calm, ad-free home for your TV, with an assistant that runs it.",
+      "source": "https://github.com/MahitP/wellyTV/blob/70492098aef5b98a52727229c1a06e461e1161c0/README.md?plain=1#L7"
+    }
+  ]
+}

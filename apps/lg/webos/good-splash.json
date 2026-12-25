@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "good-splash",
+  "name": "Good Splash",
+  "summary": "Replaces the LG logo shown when the TV turns off with your own picture",
+  "category": "themes",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 1427736770,
+    "name": "helv-io/good-splash-replacer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.helv.goodsplash_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tizenbrew-kodi",
+  "name": "Kodi for TizenBrew",
+  "summary": "Runs Kodi on a Samsung TV",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1433071270,
+    "name": "Jertlok/tizenbrew-kodi"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Kodi.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Unofficial, and tested on a single TV with Tizen 9.",
+  "reviewed": "2026-12-25"
+}

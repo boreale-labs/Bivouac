@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "mytvlg",
+  "name": "MyTVLG",
+  "summary": "Home screen without ads, with new releases, followed series and a kids' corner",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "for-children"
+  ],
+  "repository": {
+    "id": 1430384822,
+    "name": "jholhewres/mytvlg"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.jholhewres.mytvlg_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "freemytv-webos"
+      ],
+      "adds": "Follows your series, and has a kids' corner and IPTV",
+      "quote": "series tracking, weather, news, a Kids zone and optional IPTV",
+      "source": "https://github.com/jholhewres/mytvlg/blob/c2d8f0efc36f7e31b8324bb25092381d437d23cf/README.md?plain=1#L4"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "arcguard",
+  "name": "ARC Guard",
+  "summary": "Keeps the TV's sound on the soundbar when the TV changes its output",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1458093762,
+    "name": "vibribbonee/arcguard"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "ARCGuard_*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

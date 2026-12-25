@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webocu-settings",
+  "name": "webocu Settings",
+  "summary": "Opens a settings panel at the edge of the screen while the video keeps playing",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1456776608,
+    "name": "webocu/webocu-settings"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "webocu.settings_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

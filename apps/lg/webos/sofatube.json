@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sofatube",
+  "name": "Sofa Tube",
+  "summary": "YouTube without ads for the family, with rules for children and the phone as a remote",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1466923042,
+    "name": "sofatube/sofatube.github.io"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "SofaTube-?.*-LG.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "SofaTube-*-Samsung.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "youtube-webos"
+      ],
+      "adds": "The phone as remote, and rules for children",
+      "quote": "YouTube without ads, your phone as the remote, screen sharing, rules for the kids and help from away.",
+      "source": "https://github.com/sofatube/sofatube.github.io/blob/06717a5051777d80cb78623d3efcec376164fd8c/README.md?plain=1#L7"
+    }
+  ]
+}

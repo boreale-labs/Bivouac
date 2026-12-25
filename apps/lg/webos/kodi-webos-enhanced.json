@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kodi-webos-enhanced",
+  "name": "Kodi WebOS Enhanced",
+  "summary": "Kodi that finds USB drives by itself and adds their videos to its library",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1486136230,
+    "name": "tojala1998/Kodi-WebOS-Enhanced"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.xbmc.kodi.enhanced_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

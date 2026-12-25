@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "kanale",
+  "name": "Kanale",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1475923529,
+    "name": "albinabduli/kanale-app"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Kanale-share.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "Tizen 3.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

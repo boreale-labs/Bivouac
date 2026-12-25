@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "so-regelvideos",
+  "name": "SO Regelvideos",
+  "summary": "Watches the board game rule videos of the shop Spiele-Offensive",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1461542336,
+    "name": "UbivisMedia/SO-Regelvideo-SamsungTizenTVApp"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "SOVideoPlayer.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its interface is in German. It needs your own customer account.",
+  "reviewed": "2026-12-25"
+}

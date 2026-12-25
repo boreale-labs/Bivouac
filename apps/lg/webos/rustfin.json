@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rustfin",
+  "name": "Rustfin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1509426808,
+    "name": "harleybong/rustfin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.rustfin.webos_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

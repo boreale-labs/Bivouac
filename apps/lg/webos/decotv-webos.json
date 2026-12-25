@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "decotv-webos",
+  "name": "DecoTV",
+  "summary": "Watches the videos of your own DecoTV server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1312902963,
+    "name": "CheerChen/decotv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cheerchen.decotv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Chinese. The server comes without any source.",
+  "reviewed": "2026-12-25"
+}

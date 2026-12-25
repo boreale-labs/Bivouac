@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sisu-tv",
+  "name": "Sisu TV",
+  "summary": "Home screen for an LG C2 bought in Asia and used in Finland, with a diagnosis of the TV",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1439444591,
+    "name": "SyntaxSaboteur/sisu-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.syntaxsaboteur.sisutv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for one model, on webOS 22.",
+  "reviewed": "2026-12-25"
+}

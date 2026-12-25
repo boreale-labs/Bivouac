@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-orchestra",
+  "name": "Orchestra",
+  "summary": "Plays the TV's sound on its own speakers and on the soundbar at once",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "volume"
+  ],
+  "repository": {
+    "id": 1431259908,
+    "name": "andreisava92-boop/webos-orchestra"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.andrei.orchestra_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

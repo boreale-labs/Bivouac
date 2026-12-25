@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "solar-dash-tv",
+  "name": "Solar Dash",
+  "summary": "Shows and drives a FoxESS solar battery, with Amber Electric prices",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1426608010,
+    "name": "lockyt/solar-dash-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.solardash.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

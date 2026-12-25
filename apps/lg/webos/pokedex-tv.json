@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pokedex-tv",
+  "name": "Pokédex TV",
+  "summary": "Home screen where each app has its own creature from Pokémon",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1439581944,
+    "name": "Meirwolf1289/pokedex-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Pokedex-webos.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Pokedex-tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

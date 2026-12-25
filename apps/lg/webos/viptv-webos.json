@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "viptv-webos",
+  "name": "VIPTV",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1496226213,
+    "name": "ushouldknoww/VIPTV-WebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "VIPTV-WebOS-*.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

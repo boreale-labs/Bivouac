@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "awesome-webos",
+  "name": "awesome-webos",
+  "summary": "Browses on the TV a list of apps and tools for webOS",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1430191134,
+    "name": "tolgakurtuluss/awesome-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.awesomewebos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

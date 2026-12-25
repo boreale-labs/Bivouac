@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "loginkeeper",
+  "name": "LoginKeeper",
+  "summary": "Backs up the sign-ins of the TV's apps, and restores them when the TV forgets them",
+  "category": "system",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1443486371,
+    "name": "Shantil-K/LoginKeeper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homebrew.loginkeeper_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

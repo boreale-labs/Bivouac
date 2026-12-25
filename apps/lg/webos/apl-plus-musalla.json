@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "apl-plus-musalla",
+  "name": "APL+ Musalla",
+  "summary": "Home screen around prayer: its times, the Quran with commentary and radio",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1465893745,
+    "name": "abdok30303-coder/apl-plus-musalla"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "salah-launcher-lg-v*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "salah-launcher-v*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.5",
+        "source": "Tizen 6.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

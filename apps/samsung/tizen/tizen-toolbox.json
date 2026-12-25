@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizen-toolbox",
+  "name": "Tizen Toolbox",
+  "summary": "Installs apps on the TV from the browser of a phone or a computer",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1433812940,
+    "name": "alfrededison/tizen-toolbox"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "installer-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
+  "reviewed": "2026-12-25"
+}

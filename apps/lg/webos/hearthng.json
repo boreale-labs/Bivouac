@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hearthng",
+  "name": "HearthNG",
+  "summary": "Home screen without ads: your apps, your inputs, a clock and the weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1447641262,
+    "name": "emoorpheus/HearthNG"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.hearthng.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It is a fork of Hearth. Its best functions need a rooted TV.",
+  "reviewed": "2026-12-25"
+}

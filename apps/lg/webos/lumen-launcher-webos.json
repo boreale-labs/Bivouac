@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lumen-launcher-webos",
+  "name": "Lumen Launcher",
+  "summary": "Home screen with photo wallpapers, the weather and Home Assistant",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1433312934,
+    "name": "ipatek420/Lumen-Launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.lumen_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 and later"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its author no longer develops it, and asks to use Halcyon instead.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "webos-atl",
+  "name": "ATL WebOS",
+  "summary": "Runs Android apps on the TV: each one becomes an app of its own",
+  "category": "system",
+  "purposes": [
+    "system-libraries",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1426056922,
+    "name": "sarahahzub/WebOS-ATL"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.sarahahzub.webosatl_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

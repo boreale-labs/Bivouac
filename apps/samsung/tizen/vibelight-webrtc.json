@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vibelight-webrtc",
+  "name": "VibeLight WebRTC",
+  "summary": "Streams games from a Windows PC to the TV, over WebRTC",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1472273644,
+    "name": "samirmartins/vibelight-tizen-webrtc"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "VibeLight-WebRTC-SamirMartins-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Very experimental, says its author, who advises VibeLight-Tizen instead.",
+  "reviewed": "2026-12-25"
+}

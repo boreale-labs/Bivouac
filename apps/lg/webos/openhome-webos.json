@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "openhome-webos",
+  "name": "OpenHome",
+  "summary": "Home screen that gathers over a hundred of the TV's own settings, hidden ones included",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1428368281,
+    "name": "devic021/openhome-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.devic021.openhome_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 and up"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

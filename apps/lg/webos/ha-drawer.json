@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ha-drawer",
+  "name": "HA Drawer",
+  "summary": "Opens Home Assistant at the edge of the screen, over what you are watching",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1494327623,
+    "name": "vypxl/webos-ha-drawer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.vypxl.webos.hadrawer_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author tested it only on webOS 26.",
+  "reviewed": "2026-12-25"
+}

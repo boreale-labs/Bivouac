@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tv-tools-webos",
+  "name": "TV Tools",
+  "summary": "Small adjustments for rooted TVs: a home screen, no cursor, a better screensaver",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1388194373,
+    "name": "theo78825/tv-tools-public"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.theo78825.tvtools_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jellyfin-native-webos",
+  "name": "Jellyfin Native",
+  "summary": "Native client for your Jellyfin server, drawn by the TV's graphics chip",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1418877575,
+    "name": "SchulzCode/WebOS-Jellyfin-Native"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tld.my.jfnative_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version, made and tested on a single TV.",
+  "reviewed": "2026-12-25"
+}

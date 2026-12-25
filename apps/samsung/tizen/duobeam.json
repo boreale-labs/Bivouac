@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "duobeam",
+  "name": "DuoBeam",
+  "summary": "Shows both screens of an Android handheld on the TV, with the game's sound",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1414771477,
+    "name": "Dysprohol/duobeam"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "DuoBeam-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs its app on the Android device.",
+  "reviewed": "2026-12-25"
+}

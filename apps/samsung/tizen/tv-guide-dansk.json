@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "tv-guide-dansk",
+  "name": "TV Guide",
+  "summary": "Danish programme guide, with public live channels",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1498262085,
+    "name": "0304mattidk-source/TV-Guide-TizenBrew"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TV-Guide-Tizen.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "7.0",
+        "source": "Tizen 7+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author has not tried it on a real TV.",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

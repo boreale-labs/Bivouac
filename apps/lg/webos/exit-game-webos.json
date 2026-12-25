@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "exit-game-webos",
+  "name": "Exit-Game",
+  "summary": "Escape games on the TV, played by several people with their phones",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1508985289,
+    "name": "page437/webos-exit-game"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.page437.exitgame_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It is in German.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rxfilms",
+  "name": "RxFilms",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1463125349,
+    "name": "RexSAS/RxFilms-Samsung-TV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "RxFilms-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

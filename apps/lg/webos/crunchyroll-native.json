@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "crunchyroll-native",
+  "name": "Crunchyroll Native",
+  "summary": "Fast native Crunchyroll client, for your own account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1454559840,
+    "name": "powky/crunchyroll-native-rust"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.crunchyroll.webos.native_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

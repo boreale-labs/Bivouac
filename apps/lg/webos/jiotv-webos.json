@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jiotv-webos",
+  "name": "JTV for LG webOS",
+  "summary": "Watches the channels of JioTV, an Indian service",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1433078517,
+    "name": "andromyth/jiotv-lg-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.codex.jtvwebos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs your own Jio account.",
+  "reviewed": "2026-12-25"
+}

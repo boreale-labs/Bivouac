@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "crunchyroll-webos",
+  "name": "Crunchyroll webOS",
+  "summary": "Watches Crunchyroll, with your own account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 241706203,
+    "name": "mateussouzaweb/crunchyroll-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.crunchyroll.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author no longer maintains it: the service now has an official app.",
+  "reviewed": "2026-12-25"
+}

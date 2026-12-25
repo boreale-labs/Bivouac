@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tv7-tizen",
+  "name": "TV7 for Tizen",
+  "summary": "Watches the channels of Init7, a Swiss internet provider",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1457539613,
+    "name": "evolvedlight/tv7-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Init7TV.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It works on an Init7 connection.",
+  "reviewed": "2026-12-25"
+}

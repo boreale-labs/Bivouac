@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "argus",
+  "name": "Argus",
+  "summary": "Plays your files, your Plex or Jellyfin server, your playlists and the add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1428625780,
+    "name": "archiboltmusk/Argus"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Argus-Samsung-Tizen.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen OS 5.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

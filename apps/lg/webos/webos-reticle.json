@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-reticle",
+  "name": "Reticle",
+  "summary": "Draws a crosshair over a console's or a PC's picture, without added delay",
+  "category": "media",
+  "purposes": [
+    "input-display"
+  ],
+  "repository": {
+    "id": 1454351262,
+    "name": "XerxeS2K1/webos-reticle"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.hermes.reticle_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Tested on a single TV.",
+  "reviewed": "2026-12-25"
+}

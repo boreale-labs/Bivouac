@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "couch-sandboxes",
+  "name": "couch",
+  "summary": "Turns the TV into a small server of isolated Linux systems, driven from a computer",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1505588909,
+    "name": "mdmohsin7/couch"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.local.couch.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

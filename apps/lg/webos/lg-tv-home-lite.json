@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lg-tv-home-lite",
+  "name": "LG TV Home",
+  "summary": "Home screen with Jellyfin, YouTube and Steam in tabs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1427407726,
+    "name": "Hajadlo/lg-tv-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tvhome.lite_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

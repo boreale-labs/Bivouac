@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "couchclip",
+  "name": "CouchClip",
+  "summary": "Saves the last minute of what you watch at the press of a button, to share it from a phone",
+  "category": "system",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1501549546,
+    "name": "jubilant-slips/couchclip"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.jubilantslips.couchclip_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

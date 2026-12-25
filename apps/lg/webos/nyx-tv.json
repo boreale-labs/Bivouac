@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "nyx-tv",
+  "name": "Nyx",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1443341112,
+    "name": "victorreinor/nyx-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "nyx.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5+"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "nyx.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

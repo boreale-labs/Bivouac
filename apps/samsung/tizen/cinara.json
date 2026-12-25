@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cinara",
+  "name": "Cinara",
+  "summary": "Plays the library of your Jellyfin, Emby or Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1495609379,
+    "name": "rusty4444/cinara"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "cinara-*-api6.5.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A test version. The release has other files, for other Tizen versions: this one is for Tizen 6.5 and later.",
+  "reviewed": "2026-12-25"
+}

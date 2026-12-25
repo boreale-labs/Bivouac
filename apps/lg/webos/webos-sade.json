@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-sade",
+  "name": "Sade",
+  "summary": "Plain and fast home screen, with widgets of your choice",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1446015432,
+    "name": "bilalkan/webos-sade"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.bilal.sade_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in Turkish.",
+  "reviewed": "2026-12-25"
+}

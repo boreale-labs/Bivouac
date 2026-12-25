@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lumafin-tizen",
+  "name": "LumaFin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1373696401,
+    "name": "bagodees/LumaFin-Tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "LumaFin-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author no longer maintains it.",
+  "reviewed": "2026-12-25"
+}

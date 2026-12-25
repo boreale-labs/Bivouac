@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "quran-flipboard",
+  "name": "Quran FlipBoard TV",
+  "summary": "Shows verses of the Quran on an old split-flap board",
+  "category": "media",
+  "purposes": [
+    "book-reader",
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1406295669,
+    "name": "Ublaze/Quran-FlipBoard-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ublaze.quranflipboardtv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For a Full HD TV, the release has another file, with 1280x720 in its name.",
+  "reviewed": "2026-12-25"
+}

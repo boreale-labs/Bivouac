@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "zanzibarr",
+  "name": "Zanzibarr",
+  "summary": "Plays videos from Usenet without downloading them first",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1305237151,
+    "name": "envermeister/Zanzibarr"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "zanzibarr-webos26-arm.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "zanzibarr-tizen-6.0-arm.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "You need your own Usenet provider. The release has a file for each Tizen generation.",
+  "reviewed": "2026-12-25"
+}

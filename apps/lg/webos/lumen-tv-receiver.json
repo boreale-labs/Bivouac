@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "lumen-tv-receiver",
+  "name": "Lumen TV",
+  "summary": "Shows on the TV what the Lumen player reads on a computer: Blu-ray, DVD and files",
+  "category": "streaming",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1400091944,
+    "name": "cloke-tech/Lumen-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.lumen.tv_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "LumenTV-*-tizen-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "2.4",
+        "source": "Tizen 2.4 and later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the Lumen player on a computer. The Samsung file is not signed.",
+  "reviewed": "2026-12-25"
+}

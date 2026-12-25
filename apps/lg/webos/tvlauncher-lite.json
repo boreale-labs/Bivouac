@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tvlauncher-lite",
+  "name": "tvlauncher Lite",
+  "summary": "Home screen in Russian with Jellyfin, YouTube and Lampa",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1505597455,
+    "name": "vlad-sumkin/tvlauncher-lite"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.vladsumkin.tvlauncher_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

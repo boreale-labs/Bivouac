@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aurora-jellyfin",
+  "name": "Aurora for Jellyfin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1484898172,
+    "name": "machine1104/aurora-jellyfin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.aurora.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

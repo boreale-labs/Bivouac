@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spelunkr-webos",
+  "name": "Spelunkr for webOS",
+  "summary": "Watches spelunkr.tv, a television made of Internet Archive tapes",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1441858404,
+    "name": "Nikolay1243/spelunkr-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.spelunkr.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

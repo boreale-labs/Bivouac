@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "knas-samsung",
+  "name": "KNAS 42 for Samsung",
+  "summary": "Watches the KNAS 42 cable box of your own NAS in full screen",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1419560555,
+    "name": "thebust3r/knas-samsung"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "KNAS42.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs KNAS 42 on a NAS.",
+  "reviewed": "2026-12-25"
+}

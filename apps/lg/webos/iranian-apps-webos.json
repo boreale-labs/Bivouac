@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "iranian-apps-webos",
+  "name": "Iranian apps for LG",
+  "summary": "Watches Aparat, an Iranian video site",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1506984660,
+    "name": "nima30019/lg-webos-iranian-tv-apps"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.aparat.tv.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has other apps too: Filimo, Gapfilm and Telewebion.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jarvis-vpn",
+  "name": "Jarvis VPN",
+  "summary": "Runs a VPN for the whole TV, with your own servers",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1477074320,
+    "name": "indi3773-jpg/jarvis-vpn"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Jarvis-VPN_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-25"
+}

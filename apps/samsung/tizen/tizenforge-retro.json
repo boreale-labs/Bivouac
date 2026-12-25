@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "tizenforge-retro",
+  "name": "TizenForge Retro",
+  "summary": "Turns one game you own into a TV app, with its emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-game-boy",
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1506638066,
+    "name": "TizenForge/retro"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.rom.240p.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Experimental. The file here is only a sample: you make your own on a Linux computer.",
+  "reviewed": "2026-12-25"
+}

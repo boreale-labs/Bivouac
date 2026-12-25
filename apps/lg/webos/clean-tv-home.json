@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "clean-tv-home",
+  "name": "Clean TV Home",
+  "summary": "Home screen in five layouts, with the TV's own channels",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1458529707,
+    "name": "Realwaan/clean-tv-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.cleantv.home_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "tv-home.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The LG file is older than the Samsung one.",
+  "reviewed": "2026-12-25"
+}

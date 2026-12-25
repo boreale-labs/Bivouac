@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "usb-share-tizen",
+  "name": "USB Share",
+  "summary": "Shares the files of the TV's USB drive with a phone's browser",
+  "category": "files",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1403185490,
+    "name": "tymongumienik/samsung-tv-usb-share"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "USBShare-Tizen5-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

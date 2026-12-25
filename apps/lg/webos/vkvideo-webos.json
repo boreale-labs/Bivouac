@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vkvideo-webos",
+  "name": "VK Video AdFree",
+  "summary": "Watches VK Video without ads",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1460479475,
+    "name": "st0rer/vkvideo-webos-adfree"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.vkvideo.adfree_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-25"
+}

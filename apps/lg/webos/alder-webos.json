@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "alder-webos",
+  "name": "Alder",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1506834562,
+    "name": "mountaincastle47/Alder-webOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mountaincastle47.alder_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

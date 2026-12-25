@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "disnoff",
+  "name": "DisnOff",
+  "summary": "Removes the ads of the TV's Disney+ app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1450227427,
+    "name": "Shantil-K/DisnOff"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.shantil-k.disnoff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

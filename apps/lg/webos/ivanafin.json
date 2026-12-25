@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ivanafin",
+  "name": "IvanaFin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1464522700,
+    "name": "CHAD2BAD/IvanaFin-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "IvanaFin.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "IvanaFin.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

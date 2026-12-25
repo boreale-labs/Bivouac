@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "nuvio-tv",
+  "name": "Nuvio TV",
+  "summary": "Plays films and series from the sources you add, with your place kept on every screen",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1179741352,
+    "name": "NuvioMedia/NuvioTVSmart"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "NuvioTV-webOS-?.*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "NuvioTV-Tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For an LG TV in Full HD, the release has another file, with FullHD in its name.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

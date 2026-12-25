@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "telegram-tv-tizen",
+  "name": "Telegram TV",
+  "summary": "Reads Telegram on the TV: channels, videos, music and saved messages",
+  "category": "media",
+  "purposes": [
+    "chat",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1451748616,
+    "name": "arrietaoadrian/telegram-tv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Telegram-TV-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

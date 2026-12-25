@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stremio-lg-b8",
+  "name": "Stremio for LG B8",
+  "summary": "Stremio for LG TVs with webOS 4, which the official app leaves out",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1441462263,
+    "name": "andy-spike/stremio-for-lg-oled55b8sdc"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.local.stremio_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Tested on a single TV.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

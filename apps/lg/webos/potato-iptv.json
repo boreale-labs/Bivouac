@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "potato-iptv",
+  "name": "Potato IPTV",
+  "summary": "Plays TV channels on an LG TV with webOS 3",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1474936149,
+    "name": "Ignat-hi/potato-iptv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.orbit.iptv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3.0+"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It is a starting point to build your own: the channels are written in a file of the app.",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "panelcomfort-webos",
+  "name": "Panel Comfort",
+  "summary": "Dims the screen in the evening, with the sun or a light sensor",
+  "category": "system",
+  "purposes": [
+    "screen-colours",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1472010698,
+    "name": "vibribbonee/panelcomfort-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.webosbrew.panelcomfort_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

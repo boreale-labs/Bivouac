@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "youtube-cobalt-lawful",
+  "name": "YouTube Cobalt by LawfulGremlin",
+  "summary": "YouTube without ads, on YouTube's own TV engine",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1302092786,
+    "name": "LawfulGremlin/youtube-webos-cobalt"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cobalt.youtube.adfree_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author makes it for their own TV, on webOS 6.5.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "youtube-webos-cobalt-adfree"
+      ],
+      "adds": "Fixes made for webOS 6.5",
+      "quote": "This fork adds hardware-specific fixes and features on top of it, for personal use on webOS 6.5.3.",
+      "source": "https://github.com/LawfulGremlin/youtube-webos-cobalt/blob/6d213f3a02a1e1735d119a6901ae2fc66363e2fa/README.md?plain=1#L1"
+    }
+  ]
+}

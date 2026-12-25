@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "iptvlive-webos",
+  "name": "IPTVLive",
+  "summary": "Plays the channels of your IPTV subscription, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1436005653,
+    "name": "arress03/iptv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.theo.iptv.live_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Films and series are two more apps in the same release.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

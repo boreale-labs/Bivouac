@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "webos-iptvplayer-persian",
+  "name": "webOS IPTV Player by hojjatnikan",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1433581290,
+    "name": "hojjatnikan/WebOS_IPTVPlayer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.webosiptv.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Persian.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "stremio-tizeninator",
+  "name": "Stremio TizenInator",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 682057063,
+    "name": "ItsAkilesh/StremioTizenInator"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "StremioTizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

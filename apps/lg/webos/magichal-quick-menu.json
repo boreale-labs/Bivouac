@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "magichal-quick-menu",
+  "name": "Magichal TV Quick Menu",
+  "summary": "Opens Home Assistant controls over what you are watching",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1479424943,
+    "name": "krisztian123/magichal-tv-quick-menu"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.magichal.haoverlay_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It also needs its add-on in Home Assistant.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stremio-tizen-builds",
+  "name": "Stremio Tizen builds",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1176749784,
+    "name": "camwhite18/stremio-tizen-builds"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Stremio-main.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Built automatically from Stremio's code. The release has other files: its author's page says which one to take.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

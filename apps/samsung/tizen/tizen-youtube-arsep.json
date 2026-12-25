@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizen-youtube-arsep",
+  "name": "YouTube for Tizen by ar_sep",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1494638464,
+    "name": "arifstia/tizen-youtube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "tizen-youtube-*-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For Tizen 5.0, the release has another file.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lantern-jellyfin",
+  "name": "Lantern for Jellyfin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1446930618,
+    "name": "Bouliw/lantern"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.lantern.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

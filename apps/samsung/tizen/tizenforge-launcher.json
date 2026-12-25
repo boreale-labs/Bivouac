@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizenforge-launcher",
+  "name": "TizenForge Launcher",
+  "summary": "Home screen without ads, with your apps and HDMI inputs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1506638003,
+    "name": "TizenForge/launcher"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.launcher.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The Home button opens it only on a rooted TV.",
+  "reviewed": "2026-12-25"
+}

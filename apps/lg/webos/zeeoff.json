@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "zeeoff",
+  "name": "ZeeOff",
+  "summary": "Removes the ads of the TV's ZEE5 app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1487824947,
+    "name": "Shantil-K/ZeeOff"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.shantil-k.zeeoff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

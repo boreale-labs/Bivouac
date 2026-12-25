@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tv-streamer-moonlight",
+  "name": "TV Streamer",
+  "summary": "Shows Home Assistant dashboards that a small server draws and sends to the TV",
+  "category": "media",
+  "purposes": [
+    "home-automation",
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1433457403,
+    "name": "SebastianEitzert/TV-Streamer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.limelight.webos_*-tvstreamer_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs its own server and its Home Assistant integration.",
+  "reviewed": "2026-12-25"
+}

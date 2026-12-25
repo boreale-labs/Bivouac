@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "herohero-webos",
+  "name": "Herohero TV for LG",
+  "summary": "Watches the creators you subscribe to on Herohero",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1503102164,
+    "name": "rebrma/herohero-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.community.heroherotv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6.0 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}
