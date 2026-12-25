@@ -1,7 +1,7 @@
 /* The camp and the news (site/README.md), loaded there only. */
 
 /* ---- The visitor's own camp: their tents at night, in both themes, over the page's own mountains. */
-.campsite { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: space-between; min-height: clamp(300px, 34vw, 420px); padding: clamp(18px, 2.4vw, 30px); overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 72%); color: #eef3fb; color-scheme: dark; }
+.campsite { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: space-between; min-height: clamp(280px, 25vw, 330px); padding: clamp(18px, 2.4vw, 30px); overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 72%); color: #eef3fb; color-scheme: dark; }
 .campsite::after { content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: 74px; background: #0e1d38; }
 .clearing { position: absolute; z-index: -1; left: 0; bottom: 20px; width: 100%; height: 88%; }
 .k-stars { fill: #fff; opacity: 0.6; } .k-far { fill: #17305a; } .k-near { fill: #102345; }
@@ -10,14 +10,17 @@
 .pitched li { flex: 0 1 auto; min-width: 0; }
 .pitched a { display: grid; justify-items: center; align-content: end; gap: 7px; width: 92px; padding: 6px 2px; border-radius: 14px; color: inherit; font-size: 0.875rem; line-height: 1.25; text-align: center; text-decoration: none; }
 .pitched span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.pitched .tent { width: 60px; height: 45px; } .pitched .size-0 { width: 52px; height: 39px; } .pitched .size-2 { width: 70px; height: 53px; }
+.pitched .tent { width: 70px; height: 53px; } .pitched .size-0 { width: 58px; height: 44px; } .pitched .size-2 { width: 82px; height: 62px; }
 .pitched .b-tent { fill: #4e6ca2; } .pitched .dark .b-tent { fill: #2f466f; } .pitched .b-pole { fill: #8ea6d0; } .pitched .dark .b-light { fill: none; }
 .pitched .fresh .b-pole { fill: #3fe0bd; stroke: #3fe0bd; stroke-width: 1.6; }
 .pitched .tent { transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
 @media (hover: hover) { .pitched a:hover .tent { translate: 0 -4px; } .pitched a:hover span { text-decoration: underline; } }
 .pitched a:focus-visible { outline-color: #6fd0ff; }
 @media (max-width: 600px) { .pitched { gap: 4px 0; } .pitched li { width: 25%; } .pitched a { width: auto; } .pitched .tent { width: 48px; height: 36px; } .pitched .size-0 { width: 42px; height: 32px; } .pitched .size-2 { width: 54px; height: 41px; } }
-[data-page="camp"] main > .section:first-of-type { padding-top: 8px; }
+[data-page="camp"] #ground { padding-top: 8px; }
+/* A shared camp is one list: what deserves a look, then the others without a title. */
+[data-page="camp"] #rest:has(> .section-head[hidden]) { padding-top: 0; }
+#rest:has(> .section-head[hidden]) .app:first-child { border-top: 0; }
 [data-page="camp"] :is(.section, .section-head)[hidden], .shared-only[hidden] { display: none; }
 [data-page="camp"] .rows p + p { margin-top: 14px; }
 
@@ -32,7 +35,7 @@
 .pick-all[hidden], .pick-all li[hidden] { display: none; }
 .pick-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
 .pick-one { position: relative; display: grid; justify-items: center; align-content: start; gap: 10px; width: 100%; height: 100%; min-height: 118px; padding: 14px 8px 12px; border: 2px solid transparent; border-radius: 20px; background: var(--surface); color: var(--text); font: 500 0.9375rem/1.25 var(--body); min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
-.pick-one > span:last-child { max-width: 100%; hyphens: auto; }
+.pick-one > span:last-child { max-width: 100%; }
 .pick-one[aria-pressed="true"] { border-color: var(--accent); }
 .pick-one[aria-pressed="true"]::after { content: ""; position: absolute; top: 9px; right: 11px; width: 7px; height: 13px; border: solid var(--accent); border-width: 0 3px 3px 0; rotate: 42deg; }
 .pick-one:active { scale: 0.97; }
@@ -42,7 +45,7 @@
 /* ---- The news: a trail, a mark for each day. */
 .news-filters { display: none; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
 .news-filters.ready { display: flex; }
-.news-filters .pick { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.news-filters .pick { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .news-filters .only[hidden] { display: none; }
 .days { display: grid; margin: 0; padding: 0; list-style: none; }
 .day { position: relative; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 40px; padding-bottom: 32px; }
