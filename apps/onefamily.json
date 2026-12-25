@@ -23,5 +23,17 @@
     "Up to four DualSense controllers over Bluetooth",
     "Can start with the console"
   ],
+  "touches": {
+    "read": "a70823a13237b9056677ed13901a15c5a1009f6d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "daemon/src/bt_driver.c#L1998"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -20,5 +20,18 @@
     "Basic commands on files and folders",
     "Starts payloads stored on the console"
   ],
+  "touches": {
+    "read": "6f320637d56d344a0e7797753099e33238bbf146",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "bundles/pkg_install/pkg_install.c#L78"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "shsrv.c#L109"
+    }
+  },
   "reviewed": "2026-12-25"
 }

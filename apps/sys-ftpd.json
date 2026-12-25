@@ -28,5 +28,13 @@
   "goes_with": [
     "ftpd"
   ],
+  "touches": {
+    "read": "ce7c85f705c365aea9e901cb6dd3a3f17a25b42b",
+    "changes": [],
+    "listens": {
+      "how": "guarded",
+      "where": "sd_card/config/sys-ftpd/config.ini#L17"
+    }
+  },
   "reviewed": "2026-12-25"
 }

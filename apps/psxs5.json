@@ -24,5 +24,12 @@
     "Up to 16 times the original resolution",
     "Save states, cheats and RetroAchievements"
   ],
+  "touches": {
+    "read": "5c17ea31aec5791c12451e915386fa98d670adb4",
+    "listens": {
+      "how": "open",
+      "where": "src/remote.c#L874"
+    }
+  },
   "reviewed": "2026-12-25"
 }

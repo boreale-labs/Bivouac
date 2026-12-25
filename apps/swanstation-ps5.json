@@ -25,5 +25,12 @@
     "Copies your own discs from a USB CD drive",
     "Save states, cheats and RetroAchievements"
   ],
+  "touches": {
+    "read": "a39259e56899f67dc7c74fe0ee421a857b4b6c29",
+    "listens": {
+      "how": "open",
+      "where": "src/remote.c#L760"
+    }
+  },
   "reviewed": "2026-12-25"
 }

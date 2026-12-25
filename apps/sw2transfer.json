@@ -30,5 +30,23 @@
       "does": "Quit"
     }
   ],
+  "touches": {
+    "read": "a7f151c36c465c022682711f93cc267f4771f7cc",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "README.md#L161"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its password is off by default: anyone on your network can read, change or delete the SD card's files while it is open",
+      "protect": "Set a password in its settings before you use it",
+      "quote": "Until you set a password, anyone on your network can read, change or delete files on the SD card while the app is open.",
+      "source": "https://github.com/Rodpad/SW2Transfer/blob/a7f151c36c465c022682711f93cc267f4771f7cc/README.md?plain=1#L161",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

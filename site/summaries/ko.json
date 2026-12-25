@@ -535,5 +535,20 @@
   "Downloads its own updates": "자체 업데이트 다운로드",
   "Emulator of the first Xbox": "초대 Xbox 에뮬레이터",
   "Runs the game's code directly on the console's processor": "게임 코드를 본체의 프로세서에서 직접 실행",
-  "Resolution up to 10 times the original": "원본의 최대 10배 해상도"
+  "Resolution up to 10 times the original": "원본의 최대 10배 해상도",
+  "Its web page asks for no password: anyone on your network can use it while it runs": "웹 페이지에 비밀번호가 없어, 실행되는 동안 네트워크의 누구나 쓸 수 있습니다",
+  "Use it only on a network you trust, and never open its port to the internet": "믿을 수 있는 네트워크에서만 쓰고, 포트를 인터넷에 절대 열지 마세요",
+  "Updating it while it runs, or starting it twice, can crash the console": "실행 중에 업데이트하거나 두 번 실행하면 콘솔이 충돌할 수 있습니다",
+  "Close it with QUIT EVO before you install a new version": "새 버전을 설치하기 전에 QUIT EVO로 종료하세요",
+  "Overclocking the memory can corrupt the console's storage or the SD card": "메모리 오버클럭은 콘솔의 저장 공간이나 SD 카드를 손상시킬 수 있습니다",
+  "Back up the console's storage, its PRODINFO, the emuMMC and the SD card first": "먼저 콘솔의 저장 공간, PRODINFO, emuMMC, SD 카드를 백업하세요",
+  "With an Atmosphère older than 1.12.3, the console can crash or freeze as it starts": "1.12.3보다 오래된 Atmosphère에서는 콘솔이 켜질 때 충돌하거나 멈출 수 있습니다",
+  "Update Atmosphère to 1.12.3 or later before you install it": "설치하기 전에 Atmosphère를 1.12.3 이상으로 업데이트하세요",
+  "After a system update, or with a bad theme, the console can crash as it starts": "시스템 업데이트 후나 잘못된 테마를 쓰면 콘솔이 켜질 때 충돌할 수 있습니다",
+  "Remove the theme before you update. If it is too late, delete atmosphere/contents/0100000000001000 from the SD card": "업데이트 전에 테마를 제거하세요. 이미 늦었다면 SD 카드에서 atmosphere/contents/0100000000001000을 삭제하세요",
+  "Anyone on your network can read and change the console's memory while it runs": "실행되는 동안 네트워크의 누구나 콘솔의 메모리를 읽고 바꿀 수 있습니다",
+  "Its password is off by default: anyone on your network can read, change or delete the SD card's files while it is open": "기본으로 비밀번호가 꺼져 있어, 열려 있는 동안 네트워크의 누구나 SD 카드의 파일을 읽고 바꾸고 지울 수 있습니다",
+  "Set a password in its settings before you use it": "사용하기 전에 설정에서 비밀번호를 정하세요",
+  "Built before system 21.0.0 changed a rule homebrew relied on, it can crash since then; many like it still work": "홈브루가 의지하던 규칙을 시스템 21.0.0이 바꾸기 전에 빌드되어 그 뒤로 충돌할 수 있습니다. 비슷한 것 가운데 많은 수는 여전히 작동합니다",
+  "If it crashes, remove it and look for a newer version": "충돌한다면 삭제하고 더 새로운 버전을 찾아보세요"
 }

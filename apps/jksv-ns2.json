@@ -32,5 +32,18 @@
   "goes_with": [
     "jksv"
   ],
+  "touches": {
+    "read": "1609f08a11c33c5ebd89b64ac7a8523ba6355835",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/appstates/ExtrasMenuState.cpp#L135"
+      },
+      {
+        "what": "saves",
+        "where": "source/fs/save_data_functions.cpp#L46"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

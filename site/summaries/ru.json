@@ -535,5 +535,20 @@
   "Downloads its own updates": "Сам скачивает свои обновления",
   "Emulator of the first Xbox": "Эмулятор первой Xbox",
   "Runs the game's code directly on the console's processor": "Выполняет код игры прямо на процессоре консоли",
-  "Resolution up to 10 times the original": "Разрешение до 10 раз выше исходного"
+  "Resolution up to 10 times the original": "Разрешение до 10 раз выше исходного",
+  "Its web page asks for no password: anyone on your network can use it while it runs": "Его веб-страница не просит пароля: пока он работает, ею может пользоваться любой в вашей сети",
+  "Use it only on a network you trust, and never open its port to the internet": "Используйте его только в сети, которой доверяете, и никогда не открывайте его порт в интернет",
+  "Updating it while it runs, or starting it twice, can crash the console": "Обновление во время работы или двойной запуск может вызвать сбой консоли",
+  "Close it with QUIT EVO before you install a new version": "Закройте его через QUIT EVO, прежде чем ставить новую версию",
+  "Overclocking the memory can corrupt the console's storage or the SD card": "Разгон памяти может повредить хранилище консоли или карту SD",
+  "Back up the console's storage, its PRODINFO, the emuMMC and the SD card first": "Сначала сделайте копию хранилища консоли, PRODINFO, emuMMC и карты SD",
+  "With an Atmosphère older than 1.12.3, the console can crash or freeze as it starts": "С Atmosphère старше 1.12.3 консоль может дать сбой или зависнуть при запуске",
+  "Update Atmosphère to 1.12.3 or later before you install it": "Обновите Atmosphère до 1.12.3 или новее, прежде чем его ставить",
+  "After a system update, or with a bad theme, the console can crash as it starts": "После обновления системы или с неудачной темой консоль может дать сбой при запуске",
+  "Remove the theme before you update. If it is too late, delete atmosphere/contents/0100000000001000 from the SD card": "Уберите тему до обновления. Если уже поздно, удалите atmosphere/contents/0100000000001000 с карты SD",
+  "Anyone on your network can read and change the console's memory while it runs": "Пока он работает, любой в вашей сети может читать и менять память консоли",
+  "Its password is off by default: anyone on your network can read, change or delete the SD card's files while it is open": "Пароль по умолчанию выключен: пока он открыт, любой в вашей сети может читать, менять и удалять файлы на карте SD",
+  "Set a password in its settings before you use it": "Задайте пароль в его настройках, прежде чем им пользоваться",
+  "Built before system 21.0.0 changed a rule homebrew relied on, it can crash since then; many like it still work": "Он собран до того, как система 21.0.0 изменила правило, на которое опирался homebrew, и с тех пор может вылетать; многие похожие всё ещё работают",
+  "If it crashes, remove it and look for a newer version": "Если он вылетает, удалите его и поищите версию новее"
 }

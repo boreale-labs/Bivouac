@@ -22,5 +22,13 @@
   ],
   "needs": "An ELF loader",
   "know": "It listens on port 3232.",
+  "touches": {
+    "read": "c1b64bd3d3b069a09b1a173a82858cba97a5656f",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "main.c#L228"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -7,7 +7,7 @@
       <fieldset class="chips"><legend class="sr">{{filter_category}}</legend>{{chips}}</fieldset>
       <div class="filters-end">
         <p class="found" role="status">{{found_all}}</p>
-        <label class="sort"><span>{{sort_label}}</span><select name="sort"><option value="">{{sort_date}}</option><option value="name">{{sort_name}}</option><option value="downloads">{{s_sort}}</option></select></label>
+        <div class="picks">{{quality_filters}}<label class="sort"><span>{{sort_label}}</span><select name="sort"><option value="">{{sort_date}}</option><option value="name">{{sort_name}}</option><option value="downloads">{{s_sort}}</option>{{quality_sorts}}</select></label></div>
       </div>
     </form>
     {{list}}

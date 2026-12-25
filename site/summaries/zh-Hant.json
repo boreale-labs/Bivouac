@@ -535,5 +535,20 @@
   "Downloads its own updates": "下載自身的更新",
   "Emulator of the first Xbox": "初代 Xbox 模擬器",
   "Runs the game's code directly on the console's processor": "直接在主機處理器上執行遊戲程式碼",
-  "Resolution up to 10 times the original": "解析度最高為原始的 10 倍"
+  "Resolution up to 10 times the original": "解析度最高為原始的 10 倍",
+  "Its web page asks for no password: anyone on your network can use it while it runs": "它的網頁不需要密碼：執行期間，你網路中的任何人都能使用",
+  "Use it only on a network you trust, and never open its port to the internet": "只在你信任的網路中使用，絕不要把連接埠開放到網際網路",
+  "Updating it while it runs, or starting it twice, can crash the console": "在執行時更新，或重複啟動，可能讓主機當機",
+  "Close it with QUIT EVO before you install a new version": "安裝新版本之前，先用 QUIT EVO 關閉它",
+  "Overclocking the memory can corrupt the console's storage or the SD card": "記憶體超頻可能損壞主機儲存空間或 SD 卡",
+  "Back up the console's storage, its PRODINFO, the emuMMC and the SD card first": "請先備份主機儲存空間、PRODINFO、emuMMC 和 SD 卡",
+  "With an Atmosphère older than 1.12.3, the console can crash or freeze as it starts": "如果 Atmosphère 早於 1.12.3，主機可能在啟動時當機或卡住",
+  "Update Atmosphère to 1.12.3 or later before you install it": "安裝之前，請將 Atmosphère 更新到 1.12.3 或更新的版本",
+  "After a system update, or with a bad theme, the console can crash as it starts": "系統更新之後，或使用有問題的主題時，主機可能在啟動時當機",
+  "Remove the theme before you update. If it is too late, delete atmosphere/contents/0100000000001000 from the SD card": "請在更新之前移除主題。如果已經太遲，請從 SD 卡刪除 atmosphere/contents/0100000000001000",
+  "Anyone on your network can read and change the console's memory while it runs": "執行期間，你網路中的任何人都能讀取和修改主機的記憶體",
+  "Its password is off by default: anyone on your network can read, change or delete the SD card's files while it is open": "密碼預設關閉：開啟期間，你網路中的任何人都能讀取、修改或刪除 SD 卡上的檔案",
+  "Set a password in its settings before you use it": "使用之前，請在設定中設定密碼",
+  "Built before system 21.0.0 changed a rule homebrew relied on, it can crash since then; many like it still work": "它建置於系統 21.0.0 改變自製軟體所依賴的規則之前，此後可能當機；許多同類軟體仍能使用",
+  "If it crashes, remove it and look for a newer version": "如果當機，請移除它並尋找更新的版本"
 }

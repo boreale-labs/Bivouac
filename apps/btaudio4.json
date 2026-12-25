@@ -23,5 +23,28 @@
     "Uses the console's own Bluetooth, without a dongle",
     "Finds its place in the system without a list of firmwares"
   ],
+  "touches": {
+    "read": "2c8d7f78e35bfacc474ed37a6fc03958ed810932",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "README.md#L8"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "README.md#L45"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "no authentication—use on a trusted network only",
+      "source": "https://github.com/alexutzusoft/btaudio4/blob/2c8d7f78e35bfacc474ed37a6fc03958ed810932/README.md?plain=1#L45",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

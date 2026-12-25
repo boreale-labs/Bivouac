@@ -20,5 +20,18 @@
     "Uses the console's own Bluetooth or a USB adapter",
     "Controlled from a web page"
   ],
+  "touches": {
+    "read": "77fbf559897f36722dbd51bb23c307a198e6c0ca",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/tile_sys.c#L234"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/http.c#L1283"
+    }
+  },
   "reviewed": "2026-12-25"
 }

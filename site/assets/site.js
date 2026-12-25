@@ -90,7 +90,7 @@
   };
   if (page === "apps" && location.search) {
     const asked = new URLSearchParams(location.search);
-    if (["console", "category", "q", "state", "sort"].some((name) => asked.has(name))) {
+    if (["console", "category", "q", "state", "level", "risk", "sort"].some((name) => asked.has(name))) {
       if (!document.getElementById(asked.get("console"))) asked.delete("console");
       location.replace(listOf("", asked));
       return;
@@ -160,22 +160,26 @@
   const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   const apps = all(".app", list).map((item, index) => ({
     item, index, words: plain(item.dataset.words), name: item.querySelector("h2").textContent, downloads: Number(item.dataset.downloads), category: item.dataset.category,
-    state: item.dataset.state,
+    state: item.dataset.state, level: Number(item.dataset.level), risk: Number(item.dataset.risk), reach: item.dataset.reach,
   }));
   const chips = all(".chip", filters).map((chip) => ({ chip, value: chip.querySelector("input").value, count: chip.querySelector("small") }));
 
   const read = () => ({
     q: filters.elements.q.value.trim(), state: filters.elements.state?.checked ? "up" : "",
+    level: filters.elements.level?.value ?? "", risk: filters.elements.risk?.value ?? "",
     category: filters.elements.category.value, sort: filters.elements.sort.value,
   });
-  const fits = (app, now, words) => (!now.state || app.state === "up") && words.every((word) => app.words.includes(word));
+  // A documented risk weighs 10 or more (site_parts.py, order).
+  const risky = { none: (app) => app.risk < 10, known: (app) => app.risk >= 10, files: (app) => app.risk < 10 && app.reach === "files" };
+  const fits = (app, now, words) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true) && words.every((word) => app.words.includes(word));
 
   function show() {
     const now = read();
     const words = plain(now.q).split(/\s+/).filter(Boolean);
     const matching = apps.filter((app) => fits(app, now, words));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
-    const order = { name: (a, b) => a.name.localeCompare(b.name, lang), downloads: (a, b) => b.downloads - a.downloads || a.index - b.index }[now.sort]
+    const order = { name: (a, b) => a.name.localeCompare(b.name, lang), downloads: (a, b) => b.downloads - a.downloads || a.index - b.index,
+      level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index }[now.sort]
       ?? ((a, b) => a.index - b.index);
     list.append(...[...apps].sort(order).map((app) => { app.item.hidden = !shown.has(app); return app.item; }));
     for (const { chip, value, count } of chips) {
@@ -198,7 +202,10 @@
     filters.elements.q.value = query.get("q") || "";
     if (filters.elements.state) filters.elements.state.checked = query.get("state") === "up";
     if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
-    filters.elements.sort.value = ["name", "downloads"].includes(query.get("sort")) ? query.get("sort") : "";
+    for (const name of ["level", "risk", "sort"]) {
+      const field = filters.elements[name];
+      if (field) field.value = [...field.options].some((one) => one.value === query.get(name)) ? query.get(name) : "";
+    }
   }
 
   kept.set(filters.dataset.console);

@@ -20,5 +20,18 @@
     "Reads and writes a running game's memory",
     "Sends pictures of the screen"
   ],
+  "touches": {
+    "read": "ae13548c587b75abf54f32032ad8d52f51eda05e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sys-botbase/source/commands.c#L258"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sys-botbase/source/util.c#L65"
+    }
+  },
   "reviewed": "2026-12-25"
 }

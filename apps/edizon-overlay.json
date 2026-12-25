@@ -25,5 +25,17 @@
     "nx-ovlloader",
     "edizon"
   ],
+  "touches": {
+    "read": "4b7a11ea0390f1b37b3a54c3de64633dfd92c4bf",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/cheat.cpp#L105"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

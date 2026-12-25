@@ -22,5 +22,18 @@
     "Shows the console's files",
     "Reads shared folders on the network"
   ],
+  "touches": {
+    "read": "7748df9d2a43822a5ebfda149f43d4f2696d640b",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/ps5/sys.c#L489"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/websrv.c#L403"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -14,12 +14,15 @@ from github import API, ask
 
 BATCH = 5                    # repositories in one request
 PAGES = 5                    # of 100 releases, for one repository
+ASKED = 30                   # the last reports looked at
+PATIENCE = 30                # days an author has before a report counts
 LANGUAGES = 4                # those named; one under a twentieth of the code is not
 
 RELEASES = """releases(first:100%s,orderBy:{field:CREATED_AT,direction:DESC}){totalCount pageInfo{hasNextPage endCursor}
 nodes{tagName publishedAt isPrerelease isDraft releaseAssets(first:40){nodes{name downloadCount}}}}"""
 QUERY = """r%d:repository(owner:%s,name:%s){nameWithOwner createdAt forkCount hasDiscussionsEnabled hasIssuesEnabled hasWikiEnabled
-parent{nameWithOwner url} issues(states:OPEN){totalCount} languages(first:10,orderBy:{field:SIZE,direction:DESC}){totalSize edges{size node{name}}}
+parent{nameWithOwner url} issues(states:OPEN){totalCount}
+asked:issues(last:%d){nodes{createdAt state authorAssociation comments(first:20){nodes{authorAssociation}}}} languages(first:10,orderBy:{field:SIZE,direction:DESC}){totalSize edges{size node{name}}}
 defaultBranchRef{name target{oid ... on Commit{history(since:%s){totalCount}}}} """ + RELEASES % "" + "}"
 
 
@@ -28,7 +31,7 @@ def read(names: list[str], today: datetime.date) -> dict[str, dict]:
     found, since = {}, json.dumps(f"{today - datetime.timedelta(days=365)}T00:00:00Z")
     for start in range(0, len(names), BATCH):
         batch = names[start:start + BATCH]
-        query = "{" + " ".join(QUERY % (i, *map(json.dumps, name.split("/")), since) for i, name in enumerate(batch)) + "}"
+        query = "{" + " ".join(QUERY % (i, *map(json.dumps, name.split("/")), ASKED, since) for i, name in enumerate(batch)) + "}"
         try:
             answer = (ask(f"{API}/graphql", {"query": query}).get("data") or {})
         except (OSError, ValueError):
@@ -73,7 +76,21 @@ def headers() -> dict:
     return {"User-Agent": "bivouac", "Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {token}"} if token else {})}
 
 
-def life(repository: dict, patterns: list[str]) -> dict:
+INSIDE = ("OWNER", "MEMBER", "COLLABORATOR")
+
+
+def answered(repository: dict, today: datetime.date) -> dict | None:
+    """Of the last reports others opened, once they are old enough: how many there are, and how many were closed or
+    had a word from someone of the project. None when it takes none."""
+    if not repository["hasIssuesEnabled"]:
+        return None
+    late = f"{today - datetime.timedelta(days=PATIENCE)}"
+    asked = [one for one in filter(None, repository["asked"]["nodes"]) if one["createdAt"][:10] <= late and one["authorAssociation"] not in INSIDE]
+    given = [one for one in asked if one["state"] == "CLOSED" or any(said["authorAssociation"] in INSIDE for said in filter(None, one["comments"]["nodes"]))]
+    return {"asked": len(asked), "given": len(given)}
+
+
+def life(repository: dict, patterns: list[str], today: datetime.date) -> dict:
     """What the index says of it. Downloads are those of the files the sheet names (`patterns`), whatever
     the console of the others; None for a release that has none of them."""
     points = []
@@ -91,7 +108,7 @@ def life(repository: dict, patterns: list[str]) -> dict:
         "created": repository["createdAt"][:10], "forks": repository["forkCount"], "people": repository.get("people"),
         "commits_year": ((branch.get("target") or {}).get("history") or {}).get("totalCount"),
         "issues": repository["issues"]["totalCount"] if repository["hasIssuesEnabled"] else None,
-        "discussions": repository["hasDiscussionsEnabled"],
+        "discussions": repository["hasDiscussionsEnabled"], "answered": answered(repository, today),
         "languages": [{"name": edge["node"]["name"], "share": round(edge["size"] / size, 3)}
                       for edge in repository["languages"]["edges"][:LANGUAGES] if edge["size"] / size >= .05],
         "origin": {"name": repository["parent"]["nameWithOwner"], "url": repository["parent"]["url"]} if repository["parent"] else None,

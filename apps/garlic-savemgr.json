@@ -21,5 +21,18 @@
     "Adds and replaces files by dropping them on the page",
     "Backs up saves online"
   ],
+  "touches": {
+    "read": "bba8227e1472cf48ab44bc8fe458661c93c78caa",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/CMP/lifecycle.c#L248"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L10055"
+    }
+  },
   "reviewed": "2026-12-25"
 }

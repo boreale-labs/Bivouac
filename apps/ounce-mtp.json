@@ -30,5 +30,17 @@
       "does": "Quit"
     }
   ],
+  "touches": {
+    "read": "f92a99752e969bdd546c6ad36ebc06f12ce696fa",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "console/source/saves.c#L392"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

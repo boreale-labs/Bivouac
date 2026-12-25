@@ -23,5 +23,31 @@
   "goes_with": [
     "ultrahand-overlay"
   ],
+  "touches": {
+    "read": "2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Source/hoc-clk/sysmodule/src/board/board_volt.cpp#L408"
+      },
+      {
+        "what": "clocks",
+        "where": "Source/hoc-clk/sysmodule/src/board/board_freq.cpp#L77"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Overclocking the memory can corrupt the console's storage or the SD card",
+      "protect": "Back up the console's storage, its PRODINFO, the emuMMC and the SD card first",
+      "quote": "overclocking RAM can cause NAND OR SD CORRUPTION",
+      "source": "https://github.com/Horizon-OC/Horizon-OC/blob/2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42/README.md?plain=1#L23",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

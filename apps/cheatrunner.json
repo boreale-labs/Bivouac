@@ -21,5 +21,22 @@
     "Shows the installed games and starts them",
     "Works from a computer, a tablet or a phone"
   ],
+  "touches": {
+    "read": "2c1076e67afd569900db1b2fc16b2f95ea45c637",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/cr_tile_pkg.c#L89"
+      },
+      {
+        "what": "memory",
+        "where": "src/cr_mdbg.c#L114"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/cr_http.c#L345"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -22,5 +22,22 @@
     "Temperatures and fan settings",
     "Installs the user's own packages"
   ],
+  "touches": {
+    "read": "231363b2439eab1b3561f276bacecce2b147d6b9",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/helpers/prospero_pkgd.c#L407"
+      },
+      {
+        "what": "accounts",
+        "where": "source/backend/src/accounts.cpp#L212"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/backend/src/pkg_ws_upload.cpp#L40"
+    }
+  },
   "reviewed": "2026-12-25"
 }

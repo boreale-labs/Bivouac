@@ -25,5 +25,17 @@
     "ultrahand-overlay",
     "status-monitor"
   ],
+  "touches": {
+    "read": "1fd95096eb08e21e390b50d8cc05223d0ebb6795",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "sysmodule/src/board.cpp#L168"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -36,5 +36,13 @@
   "goes_with": [
     "sys-ftpd"
   ],
+  "touches": {
+    "read": "8cd5e109fedcdc087744338ce73aea5266650a0b",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/ftpSession.cpp#L507"
+    }
+  },
   "reviewed": "2026-12-25"
 }

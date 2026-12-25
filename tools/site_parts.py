@@ -7,6 +7,7 @@ from datetime import date
 from urllib.parse import quote, urlparse
 
 import boreale_site as boreale
+import quality
 import site_art as art
 from boreale_site import folder
 
@@ -87,6 +88,8 @@ def said(app: dict, known: dict, language: str, field: str = "summary") -> str:
 
 def state(status: str, catalog: dict, before: str = "") -> str:
     kind = STATES.get(status, "unknown")
+    if kind == "risk":          # A documented one: the mark every risk has.
+        return f'<span class="danger crash">{art.WARNING}{before}{catalog["state_risk"]}</span>'
     return f'<span class="state {kind}"><i aria-hidden="true"></i>{before}{catalog[f"state_{kind}"]}</span>'
 
 
@@ -112,6 +115,35 @@ def states(app: dict, catalog: dict, console: str = "") -> str:
     if len({(file["status"], file.get("kind")) for file in files}) == 1:
         return said_of(files[0], catalog)
     return "".join(said_of(file, catalog, f"{CONSOLES[file['console']]}: ") for file in files)
+
+
+# ---- The quality scale, on a card (the rest is in quality_page.py).
+
+def rank(app: dict) -> int | None:
+    found = (app.get("quality") or {}).get("level")
+    return quality.LEVELS.index(found) if found in quality.LEVELS else None
+
+
+def level_mark(app: dict, catalog: dict) -> str:
+    """A level: a mountain filled up to it, and its name."""
+    at = rank(app)
+    if at is None:
+        return ""
+    return f'<span class="level">{art.peak(at)}<span class="sr">{catalog["qual_word"]}: </span>{catalog[f"qual_{quality.LEVELS[at]}"]}</span>'
+
+
+def marks(app: dict, catalog: dict, without_read: bool = False) -> str:
+    """On a card: one mark for each kind of risk. The one read in a file is already the file's answer there."""
+    kinds = [risk["kind"] for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS and not (without_read and risk.get("read"))]
+    return "".join(f'<span class="danger {kind}">{art.WARNING}{catalog[f"risk_{kind}"]}</span>' for kind in dict.fromkeys(kinds))
+
+
+def order(app: dict) -> int:
+    """For the sort by risk, the least first: a documented one outweighs whatever the homebrew changes."""
+    kinds = [risk["kind"] for risk in app.get("risks") or []]
+    graves = {"brick": 30, "crash": 20, "security": 10}
+    far = (app.get("touches") or {}).get("reach")
+    return max((graves.get(kind, 0) for kind in kinds), default=0) + {"files": 0, "running": 1, "data": 3, "storage": 4}.get(far, 2)
 
 
 def site_root(home: str, language: str) -> str:
@@ -142,12 +174,13 @@ def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: 
     under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     data = {"id": app["id"], "category": app["category"], "date": file["date"],
             "words": " ".join([app["name"], app["repository"]["name"], app["summary"], known.get(app["summary"], "")]).lower(),
-            "downloads": (app.get("life") or {}).get("downloads", 0), "state": STATES.get(file["status"], "")}
+            "downloads": (app.get("life") or {}).get("downloads", 0), "state": STATES.get(file["status"], ""), "level": rank(app) or 0, "risk": order(app),
+            "reach": (app.get("touches") or {}).get("reach", "")}
     attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
     return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}'
             f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
             f'<p>{said(app, known, language)}</p></div>'
-            f'<div class="app-state">{states(app, catalog, console)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
+            f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
             f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small></li>')
 
 

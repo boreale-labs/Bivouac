@@ -22,5 +22,18 @@
   ],
   "needs": "An ELF loader",
   "know": "It listens on port 2159.",
+  "touches": {
+    "read": "7d364092822b6905f26e55a2593c3435bc33dbf6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/ps5/pt.c#L173"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/gdb_serve.c#L127"
+    }
+  },
   "reviewed": "2026-12-25"
 }

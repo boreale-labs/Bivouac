@@ -45,8 +45,10 @@ These are optional too. A person writes them from the project's own repository, 
 | `replaced_by` | `{name, url}`: the project its author names as its successor |
 | `shots` | up to four captures, by their path in the repository ([the rules](rules.md#pictures)) |
 | `logo` | a picture's path in the repository, when the program carries no icon of its own; `false`: draw Bivouac's tile |
+| `touches` | what a person read in its source code, at the commit `read`: `changes[]`, each a `what` and `where` (`path#L12`), empty when nothing was found and absent when nobody has looked; `listens`, `how` it is reachable from the network (`no`, `guarded` by a password or a pairing, or `open`) and `where`. `what` is one of `system`, `titles`, `shortcut`, `accounts`, `saves`, `settings`, `home`, `modules`, `services`, `memory` and `clocks` ([the scale](quality.md#what-it-changes-on-the-console)) |
+| `risks[]` | a documented risk ([the scale](quality.md#risks)): its `kind` (`brick`, `crash` or `security`), `what` can happen and how to `protect` oneself (130 characters each at most, no full stop), the `quote` it rests on, word for word, its `source` and `date`, and the `system` versions concerned (`{min, max}`) when it is not all |
 
-`summary`, `needs`, `know`, `features` and what each control does are translated in `site/summaries/`.
+`summary`, `needs`, `know`, `features`, what each control does and a risk's `what` and `protect` are translated in `site/summaries/`.
 
 Versions, dates, licenses and what follows are not written by hand: the daily run reads them.
 
@@ -63,11 +65,13 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `.firmware` | the sheet's, or `null` |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
 | `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or blocks of code; `null` when there is nothing to show |
+| `.described` | the author wrote something of that release, even when `notes` has nothing to show |
 | `.notes_blocks[]` | the same notes, to show with their bold and code: `kind` (`text`, `title`, `point`, or `step` with its `number`) and `spans[]`, each a `text` and maybe a `style` (`strong` or `code`). The texts are plain: escape them. Empty when `notes` is `null` |
 | `.versions[]` | the last five releases that have the file, newest first: `version`, `date`, `prerelease`, `page` |
 | `.sha256` | computed on the file downloaded; GitHub's own when `.opened` is `false` |
 | `.opened` | on a PlayStation: `false` for a file over 400 MB, which is not downloaded |
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
+| `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
 | `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on a PlayStation, where no such mark exists |
 | `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known) |
@@ -81,7 +85,10 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `..modules[]` | the system modules: `id` (their number), `path`, `kernel` (the oldest accepted, or `null`), `boot` (starts with the console) |
 | `..places[]` | where the archive's files go on the SD card: `path`, `files`, `size` |
 | `..files`, `..unpacked` | how many files, and their size once unpacked |
-| `life` | the repository's life, absent when GitHub never gave it: `created`, `forks`, `people` (accounts with a commit; `null`: not said), `commits_year`, `issues` (open, `null` when closed to all), `discussions`, `languages[]` (`name`, `share`), `origin` (the repository it was forked from), `downloads`, and `releases[]`, oldest first: `version`, `date`, `prerelease`, `downloads` (of the files the sheet names; `null` when it has none) |
+| `life` | the repository's life, absent when GitHub never gave it: `created`, `forks`, `people` (accounts with a commit; `null`: not said), `commits_year`, `issues` (open, `null` when closed to all), `discussions`, `answered` (of the last issues others opened, over a month old: how many were `asked`, and `given` an answer or closed; `null`: not said), `languages[]` (`name`, `share`), `origin` (the repository it was forked from), `downloads`, and `releases[]`, oldest first: `version`, `date`, `prerelease`, `downloads` (of the files the sheet names; `null` when it has none) |
+| `quality` | the [quality scale](quality.md): its `level` (`valley`, `trail`, `ridge` or `summit`) and `rules[]`, in the order to show: `id`, the `level` that asks for it, `area` (`security`, `compatibility`, `upkeep` or `openness`), `status` (`met`, `missing`, `exempt` or `unknown`), and maybe a `value`, a `source` and a `date` |
+| `touches` | the sheet's, each change with the address of its proof (`source`), and `reach`: `storage`, `data`, `running` or `files`, the furthest it goes. Absent when nobody has looked |
+| `risks[]` | the sheet's, the gravest first, and the one read in a file that may crash (`read` is `true`). Show them before any download, whatever the level; empty when none is documented |
 | `pictures` | absent without any: `icon` (`file`, its `source` in the repository or `null` for the program's own, `hue` in degrees of OKLCH or `null` for a grey one) and `shots[]` (`file`, `small`, `source`, `width`, `height`). The files are in `pictures/`, on the same branch |
 
 `history.json` is `{schema, weeks}`: one point a week, `{date, apps}`, each homebrew's `downloads` and `stars` that day. GitHub only gives today's.

@@ -26,5 +26,14 @@
     "Widescreen and 60 fps patches",
     "Up to four players"
   ],
+  "touches": {
+    "read": "6c3a620f1b09f579990c219f815067faf5b7cd41",
+    "changes": [
+      {
+        "what": "system",
+        "where": "ps5/dischelper/disctile.c#L469"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

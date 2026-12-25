@@ -1,0 +1,84 @@
+# The quality scale
+
+What each level asks of a homebrew, how each answer is found, and how the documented risks are shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://boreale-labs.github.io/Bivouac/quality/).
+
+## Four answers
+
+| Answer | When |
+|---|---|
+| `met` | the fact was read at its source |
+| `missing` | the fact was looked for, and is not there |
+| `exempt` | the rule makes no sense for this homebrew; it holds nothing back |
+| `unknown` | it could not be read, or nobody has read it yet. The level stops there, and the sheet says that the author is not at fault |
+
+There are no points, no average and no opinion. Every answer has an address where anyone can check it, when there is one to give.
+
+## Four levels
+
+A level asks for all of its rules, and for all of those below it.
+
+| Level | Rules |
+|---|---|
+| Valley | none: a rule of the Trail is missing or not known |
+| Trail | `current`, `stable`, `reports`, `license` |
+| Ridge | `fingerprint`, `firmware`, `tended`, `notes` |
+| Summit | `built`, `guarded`, `answers` |
+
+A homebrew with a file for each of two consoles must follow a rule with both.
+
+## The rules
+
+| Rule | Met when | Otherwise |
+|---|---|---|
+| `fingerprint` | GitHub publishes the SHA-256 of the file, the one Bivouac computed | unknown: GitHub publishes it only for files sent since mid-2025 |
+| `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it | missing |
+| `guarded` | what it opens to the network asks for a password or a pairing (`touches.listens`) | missing when open; exempt when it opens nothing; unknown when nobody has read its code |
+| `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable; exempt on a PlayStation |
+| `firmware` | its author gives the system versions it is for (PS4 and PS5) | unknown; exempt on a Switch, where `current` answers |
+| `stable` | the release shown is not a pre-release | missing |
+| `reports` | the repository has open issues or discussions, and is not archived | missing |
+| `tended` | the code changed in the last 548 days, or at most 5 issues are open: a finished project is not an abandoned one | missing, and always when archived |
+| `answers` | of the last 30 issues, those others opened more than a month ago: at least half have an answer or are closed | missing; exempt when there are none |
+| `license` | GitHub finds a license | missing |
+| `notes` | the author described the release | missing |
+
+Performance is not rated. Bivouac runs no program, so any figure would be made up.
+
+## Risks
+
+A documented risk stands apart from the level: it is shown before the download, on every card and in every list, however high the level is.
+
+| Kind | What can happen |
+|---|---|
+| `brick` | the console may not start again, or its storage may be damaged |
+| `crash` | the console or the homebrew may freeze or stop |
+| `security` | someone else could reach the user's files or console |
+
+A risk enters a sheet (`risks`, [the format](format.md)) only with a proof: its author's own warning, an official advisory or a confirmed bug. It says what can happen, to which versions and how to be safe, without blaming anyone. No proof, no risk: a suspicion is not written down. A security hole its author does not know of yet is reported to them in private first.
+
+It is removed once fixed. The daily run looks for the sentence it rests on in the project's README, and reports the sheet when the sentence is gone, so that a person reads it again.
+
+One risk is read in the file itself: a Switch homebrew that [may crash](rules.md#what-a-sheet-claims) shows it until a release is built again.
+
+## What it changes on the console
+
+`touches` says what a person found in the source code: what it changes beyond its own files, and whether it listens to the network, each with the file, the line and the commit. The furthest of the changes is its `reach`:
+
+| Reach | Changes |
+|---|---|
+| `storage` | the system's files, installed titles, a tile on the home screen |
+| `data` | accounts, saves, settings |
+| `running` | the home menu from the SD card, background programs, system services, memory, clocks |
+| `files` | nothing found beyond its own files |
+
+Before a homebrew that changes the system's files or installs titles, the sheet advises to back up the console's storage (NAND) on a Switch, and the saves on a PlayStation; before one that changes saves or accounts, the saves.
+
+This is a reading, not an audit. It does not count in the level, and a sheet that nobody has read says so. It is not a risk either: an installer has to install.
+
+## What the scale does not say
+
+A high level does not prove that a homebrew is safe, and a low one does not mean that it is dangerous. Many of the lowest are small finished tools without a license.
+
+## Contest an answer
+
+An author corrects the fact in the project, or in the sheet with a pull request or an issue ([the rules](rules.md#correct-withdraw)). The level follows with the next daily run.

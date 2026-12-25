@@ -23,5 +23,14 @@
   "goes_with": [
     "moonlight-switch"
   ],
+  "touches": {
+    "read": "f8e3854137f0c5c812f1e5fb57953b28bcc8086c",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "src/rust/nro/clocks.c#L82"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

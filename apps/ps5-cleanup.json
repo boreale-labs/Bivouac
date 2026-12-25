@@ -26,5 +26,14 @@
     "Shows what each item is before it is removed",
     "Backs up and restores saves, trophies and pictures"
   ],
+  "touches": {
+    "read": "9654f19df4c940323faadbcf2d33d97f4910de2e",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "1.9/app/plattform_ps5.c#L232"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

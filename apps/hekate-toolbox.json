@@ -21,5 +21,17 @@
     "Turns system modules on and off",
     "Changes the button that opens the homebrew menu"
   ],
+  "touches": {
+    "read": "c3a9be6158e18267564c6785948d24d84fa3f683",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/gui/gui_sysmodule.cpp#L102"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

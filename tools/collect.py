@@ -18,6 +18,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -26,6 +27,7 @@ import urllib.error
 import urllib.request
 from fnmatch import fnmatchcase
 from pathlib import Path
+from urllib.parse import quote
 
 import content
 import issues
@@ -34,6 +36,7 @@ import notes
 import pictures
 import playstation
 import programs
+import quality
 import sheets
 import table
 from github import API, ask
@@ -122,6 +125,34 @@ def attested(repository: str, digest: str) -> bool | None:
         return None
 
 
+def by_workflow(repository: str, tag: str, name: str) -> bool | None:
+    """Whether GitHub's own machines sent the file, not a person; None when GitHub did not say."""
+    try:
+        assets = ask(f"{API}/repos/{repository}/releases/tags/{quote(tag, safe='')}", tries=1)["assets"]
+        return next((asset["uploader"]["login"] == "github-actions[bot]" for asset in assets if asset["name"] == name), None)
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def unsaid(sheet: dict) -> list[str]:
+    """The risks whose sentence is no longer where it was read: a person looks again at whether they still stand."""
+    gone = []
+    for risk in sheet.get("risks", []):
+        found = re.fullmatch(r"https://github\.com/([^/]+/[^/]+)/blob/[0-9a-f]{40}/([^?#]+)(\?plain=1)?(#.*)?", risk["source"])
+        if not found:
+            continue
+        try:
+            page = download(f"https://raw.githubusercontent.com/{found[1]}/HEAD/{found[2]}").decode("utf-8", "replace")
+        except Problem as problem:
+            if "404" not in str(problem):           # Not read today: nothing to conclude.
+                continue
+            page = ""
+        flat = lambda words: " ".join(re.sub(r"[*_`>]", "", words).split()).lower()   # noqa: E731
+        if flat(risk["quote"]) not in flat(page):
+            gone.append(risk["kind"])
+    return gone
+
+
 def status(found: list[dict]) -> str:
     """One program without the mark is enough to crash; all must have it to be up to date."""
     marks = {program["mark"] for program in found}
@@ -160,11 +191,13 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     facts = {"console": entry["console"], "kind": entry.get("kind"), "firmware": entry.get("firmware"), "version": release["tagName"], "date": release["publishedAt"][:10],
              "prerelease": release["isPrerelease"], "page": release["url"], "name": asset["name"],
              "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"],
-             "notes": notes.plain(written), "notes_blocks": written,
+             "described": bool((release.get("description") or "").strip()), "notes": notes.plain(written), "notes_blocks": written,
              "versions": versions(repository["releases"]["nodes"], entry["file"])}
     same = ("url", "size", "updated")
     if before and before.get("reader") == READER and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
-        return {**before, **facts}
+        known = before.get("by_workflow")
+        return {**before, **facts, "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
+    facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
     if entry["console"] in playstation.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
     data = download(asset["downloadUrl"])
@@ -215,13 +248,17 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
     """The repository's life and the pictures. What could not be read today stays as the last run had it, or is left out."""
     name, old = sheet["repository"]["name"], before or {}
     if name in lives:
-        one["life"] = life.life(lives[name], [entry["file"] for entry in sheet["files"]])
+        one["life"] = life.life(lives[name], [entry["file"] for entry in sheet["files"]], datetime.datetime.now(datetime.UTC).date())
     elif "life" in old:
         one["life"] = old["life"]
     if out:
         commit = ((lives.get(name, {}).get("defaultBranchRef") or {}).get("target") or {}).get("oid")
         if made := pictures.make(sheet, one, icon, commit, out, last, old.get("pictures")):
             one["pictures"] = made
+    # Once all the rest is known. What a person wrote is the sheet's of today, even when the last run's facts are kept.
+    one.pop("touches", None)
+    one |= {"touches": sheet["touches"]} if "touches" in sheet else {}
+    quality.add(one, sheet, datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d"))
 
 
 def previous(folder: Path | None, name: str = "index.json", field: str = "apps") -> dict[str, dict]:
@@ -250,6 +287,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
             one = app(sheet, facts[name], before, icons)
             enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder)
             found.append(one)
+            wrong += [{"id": sheet["id"], "problem": f"the {kind} risk is no longer written where it was read: does it still stand?", "shown": True} for kind in unsaid(sheet)]
         except Problem as problem:
             kept = before if before and not problem.gone else None
             wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept)})
