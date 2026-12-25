@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "minivitatv",
+  "name": "MiniVitaTV",
+  "summary": "Connects up to four DualShock 3 or 4 controllers to a PS Vita",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "local-play"
+  ],
+  "repository": {
+    "id": 142137581,
+    "name": "TheOfficialFloW/MiniVitaTV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "minivitatv.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "The console then passes for a PS TV.",
+  "reviewed": "2026-12-25"
+}

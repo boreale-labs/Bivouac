@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-shellbat",
+  "name": "shellbat",
+  "summary": "Shows the battery's percentage in the status bar",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 91670650,
+    "name": "nowrep/vita-shellbat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "shellbat.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

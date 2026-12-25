@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quicklaunch-vita",
+  "name": "QuickLaunch Installer",
+  "summary": "Puts shortcuts to your apps in the quick menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 108815065,
+    "name": "1upus/QuickLaunch_installer_for_PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "QuickLaunch_installer_for_PSVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

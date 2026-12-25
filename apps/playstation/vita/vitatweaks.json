@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vitatweaks",
+  "name": "VitaTweaks",
+  "summary": "Small changes to the system: lock screen, start-up warning and more",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 142414434,
+    "name": "TheOfficialFloW/VitaTweaks"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "custom_warning.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "Without the lock screen, the passcode protects nothing.",
+  "features": [
+    "Turns the lock screen off",
+    "Changes the warning shown when the console starts"
+  ],
+  "reviewed": "2026-12-25"
+}

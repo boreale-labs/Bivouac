@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "emu4vitaplus",
+  "name": "Emu4VitaPlus",
+  "summary": "Emulates many consoles and computers, with one app for each core",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade",
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-pc-98"
+  ],
+  "repository": {
+    "id": 774127916,
+    "name": "noword/Emu4VitaPlus"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Emu4VitaPlus_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-moonlight",
+  "name": "Moonlight for Vita",
+  "summary": "Plays a computer's games over the network, with Sunshine",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 65733661,
+    "name": "xyzz/vita-moonlight"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "moonlight.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

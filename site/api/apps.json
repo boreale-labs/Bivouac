@@ -62,14 +62,14 @@
       "properties": {
        "console": {
         "type": "string",
-        "description": "switch, switch2, n3ds, nds, ps4, ps5, webos, tizen. An open list: skip a value you do not know."
+        "description": "switch, switch2, n3ds, nds, ps4, ps5, vita, webos, tizen. An open list: skip a value you do not know."
        },
        "kind": {
         "type": [
          "string",
          "null"
         ],
-        "description": "On a 3DS: cia, 3dsx, 3gx or firm. On a DS: nds. On a PlayStation: pkg, elf, bin, prx or app. On a television: ipk, wgt or tpk. Null on a Switch"
+        "description": "On a 3DS: cia, 3dsx, 3gx or firm. On a DS: nds. On a PlayStation: pkg, elf, bin, prx or app; on a PS Vita, vpk, app, skprx or suprx. On a television: ipk, wgt or tpk. Null on a Switch"
        },
        "version": {
         "type": "string"

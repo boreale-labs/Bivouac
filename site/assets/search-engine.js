@@ -17,8 +17,8 @@ const LETTERS = { ß: "ss", œ: "oe", æ: "ae", ø: "o", ł: "l", đ: "d", ı: "
 /** A text without its accents, its capitals or its widths. */
 export const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[ßœæøłđı]/g, (letter) => LETTERS[letter]);
 const parts = (text) => plain(text).match(/[\p{L}\p{N}]+/gu) ?? [];
-/** The other words a device is asked for with: the name on its box, or its maker's, more known than its system's. */
-const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
+/** The other words a device is asked for with: the name on its box, or its maker's, more known than its system's; the PS TV is a PS Vita without a screen. */
+const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], vita: ["playstation", "psvita", "pstv"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
 
 /** A name's words, whole and as its capitals part them: MissionControl, PS5Upload, sys-clk. */
 const named = (name) => {
@@ -98,7 +98,7 @@ export function prepare(facts, told) {
 
 /** What is asked, in words. "PS 5", "Switch 2" and "3 DS" are one. */
 export function terms(query) {
-  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds");
+  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds").replace(/\b(?:playstation|ps)\s*vita\b/g, "vita").replace(/\b(?:playstation|ps)\s*tv\b/g, "pstv");
   const found = (said.match(/[\p{L}\p{N}]+/gu) ?? []).flatMap((word) => word.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+|[^\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+/gu));
   const useful = found.filter((word) => !EMPTY.has(word));
   return [...new Set(useful.length ? useful : found)];

@@ -15,6 +15,11 @@
     {
       "console": "switch",
       "file": "augustus-*-switch.nro"
+    },
+    {
+      "console": "vita",
+      "file": "augustus-*-vita.vpk",
+      "kind": "vpk"
     }
   ],
   "needs": "The data files of Caesar III",

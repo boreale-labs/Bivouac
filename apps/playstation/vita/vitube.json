@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitube",
+  "name": "ViTube",
+  "summary": "Fast YouTube client, with videos decoded by the console",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1359117500,
+    "name": "shorelight82/vitube-vpk"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ViTube.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it early and experimental.",
+  "reviewed": "2026-12-25"
+}

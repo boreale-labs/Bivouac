@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "reminiscence-vita",
+  "name": "REminiscence for Vita",
+  "summary": "Flashback on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 67220539,
+    "name": "enriquesomolinos/REminiscence-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "REminiscence-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Flashback",
+  "reviewed": "2026-12-25"
+}

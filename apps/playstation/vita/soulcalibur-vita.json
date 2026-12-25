@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "soulcalibur-vita",
+  "name": "Soulcalibur",
+  "summary": "Runs the Android version of Soulcalibur, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 740593230,
+    "name": "Rinnegatamante/soulcalibur_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "soulcalibur.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

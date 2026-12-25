@@ -26,8 +26,8 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `summary` | what it does, in English, 120 characters at most, no full stop, no praise |
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
-| `files[].console` | `switch`, `switch2`, `n3ds` (Nintendo 3DS), `nds` (Nintendo DS), `ps4`, `ps5`, `webos` (LG) or `tizen` (Samsung), one entry each |
-| `files[].kind` | on a 3DS, what the file is, alone or in a zip or a 7z: `cia` (a title to install), `3dsx` (for the Homebrew Launcher), `3gx` (a plugin of Luma3DS) or `firm` (what starts before the system). On a DS, `nds`. On a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
+| `files[].console` | `switch`, `switch2`, `n3ds` (Nintendo 3DS), `nds` (Nintendo DS), `ps4`, `ps5`, `vita` (the PS Vita and the PS TV), `webos` (LG) or `tizen` (Samsung), one entry each |
+| `files[].kind` | on a 3DS, what the file is, alone or in a zip or a 7z: `cia` (a title to install), `3dsx` (for the Homebrew Launcher), `3gx` (a plugin of Luma3DS) or `firm` (what starts before the system). On a DS, `nds`. On a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a PS Vita, `vpk` (an app, alone or in a zip), `app` (a zip with an app's folder), `skprx` (a plugin of the system's kernel) or `suprx` (a plugin of an app), alone or in a zip; one with both kinds is `skprx`. On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
@@ -65,7 +65,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | Family | Folders |
 |---|---|
 | `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/`, `apps/nintendo/n3ds/`, `apps/nintendo/nds/` |
-| `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/` |
+| `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/`, `apps/playstation/vita/` |
 | `lg` | `apps/lg/webos/` |
 | `samsung` | `apps/samsung/tizen/` |
 

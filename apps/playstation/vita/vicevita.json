@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vicevita",
+  "name": "VICE Vita",
+  "summary": "Commodore 64 emulator, with a touch keyboard",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 247891424,
+    "name": "ammeir/vicevita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vicevita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

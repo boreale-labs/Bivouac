@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bartender-vita",
+  "name": "Bartender",
+  "summary": "Trophies for homebrew, apart from the console's own",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 426753119,
+    "name": "island-games/Bartender"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Bartender.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

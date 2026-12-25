@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "psvshell",
+  "name": "PSVshell",
+  "summary": "Overlay that sets the console's clocks and shows how hard it works",
+  "category": "overlays",
+  "purposes": [
+    "clocks",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 214449569,
+    "name": "Electry/PSVshell"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVshell.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.65",
+        "source": "3.60 and 3.65 FWs are supported"
+      }
+    }
+  ],
+  "features": [
+    "Sets the CPU, GPU and both buses apart",
+    "Keeps a profile for each game",
+    "Shows load, frame rate and battery"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -18,10 +18,10 @@ DOWNLOADS = 100             # as many as a star
 CALM = 20                   # added to the older stars, so that a handful of new ones on none does not outrun all the rest
 
 # A release file for a system Bivouac does not list, by its name. One that does not say is taken for the console's.
-ELSEWHERE = re.compile(r"\.(exe|msi|msix|dmg|appimage|deb|rpm|flatpak|snap|apk|ipa|vpk|wad|dol|wuhb|rpx|xbe)$"
-                       r"|(?<![a-z])(win(dows)?(32|64)?|mac(os)?(x|64)?|osx|darwin|linux|ubuntu|debian|fedora|android|ios|vita|psvita|psp|wiiu?|gamecube|xbox|raspberry|rpi)(?![a-z])", re.IGNORECASE)
+ELSEWHERE = re.compile(r"\.(exe|msi|msix|dmg|appimage|deb|rpm|flatpak|snap|apk|ipa|wad|dol|wuhb|rpx|xbe)$"
+                       r"|(?<![a-z])(win(dows)?(32|64)?|mac(os)?(x|64)?|osx|darwin|linux|ubuntu|debian|fedora|android|ios|psp|wiiu?|gamecube|xbox|raspberry|rpi)(?![a-z])", re.IGNORECASE)
 # What only the consoles and the televisions run, whatever its name says: a PS4 payload can be called linux.elf.
-HERE = re.compile(r"\.(nro|nsp|ovl|cia|3dsx|3gx|firm|nds|elf|bin|ipk|wgt|tpk)$", re.IGNORECASE)
+HERE = re.compile(r"\.(nro|nsp|ovl|cia|3dsx|3gx|firm|nds|elf|bin|vpk|skprx|suprx|ipk|wgt|tpk)$", re.IGNORECASE)
 # Neither for one nor for the other: what comes with a file.
 BESIDE = re.compile(r"\.(sha\d+(sum)?|md5|asc|sig|minisig|blockmap|ya?ml|json|txt)$", re.IGNORECASE)
 

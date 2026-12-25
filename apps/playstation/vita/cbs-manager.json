@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cbs-manager",
+  "name": "CBS Manager",
+  "summary": "Shows a picture or an animation when the console starts",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 174819909,
+    "name": "SKGleba/CBS-Manager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "cbs_manager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has replaced it with a newer tool.",
+  "reviewed": "2026-12-25"
+}

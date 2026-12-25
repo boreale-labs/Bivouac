@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chocolate-doom-vita",
+  "name": "Chocolate Doom for Vita",
+  "summary": "Doom, as it was on DOS",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 127349233,
+    "name": "fgsfdsfgs/chocolate-doom"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ChocolateDoom_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

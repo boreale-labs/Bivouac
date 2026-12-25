@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "basiliskii-vita",
+  "name": "Basilisk II for Vita",
+  "summary": "Emulates a Macintosh of the Mac II series",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 110305582,
+    "name": "rsn8887/basiliskii-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BasiliskII_Vita_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

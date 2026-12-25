@@ -20,6 +20,11 @@
         "from": "jumpnbump/",
         "to": "switch/jumpnbump/"
       }
+    },
+    {
+      "console": "vita",
+      "file": "jumpnbump_*.vpk",
+      "kind": "vpk"
     }
   ],
   "threads": [

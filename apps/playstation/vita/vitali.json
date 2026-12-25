@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vitali",
+  "name": "Vitali",
+  "summary": "Updates the console's license database from the fake licenses on the card",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 109185969,
+    "name": "VitaSmith/vitali"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitali.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

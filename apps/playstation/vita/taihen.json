@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "taihen",
+  "name": "taiHEN",
+  "summary": "The base that loads plugins into the system and games",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 72451228,
+    "name": "yifanlu/taiHEN"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "taihen.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

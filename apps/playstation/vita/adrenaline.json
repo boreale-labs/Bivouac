@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "adrenaline",
+  "name": "Adrenaline",
+  "summary": "Turns the console's PSP mode into a whole PSP, with its homebrew and PS1 games",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 88371341,
+    "name": "TheOfficialFloW/Adrenaline"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Adrenaline.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Runs PSP homebrew, and the PSP and PS1 games you own",
+    "Has a recovery menu and PSP plugins",
+    "Changes the picture's filter and size"
+  ],
+  "warns": [
+    "firmware",
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

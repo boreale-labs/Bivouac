@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "autoplugin-2",
+  "name": "AutoPlugin 2",
+  "summary": "Installs and sets up plugins, from a list, in the console's language",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 244262267,
+    "name": "ONElua/AutoPlugin2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AutoPlugin2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Installs, removes and orders plugins",
+    "Sets up an SD2Vita adapter",
+    "Installs PSP plugins for Adrenaline"
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

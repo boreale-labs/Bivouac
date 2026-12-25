@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ddlc-love",
+  "name": "DDLC-LOVE",
+  "summary": "Plays Doki Doki Literature Club with an engine written for consoles",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 129933984,
+    "name": "LukeZGD/DDLC-LOVE"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DDLC-LOVE.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "An unofficial port: its authors ask you to support the original game.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fakecamera",
+  "name": "FakeCamera",
+  "summary": "Lets games that ask for a camera run on a PS TV",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 99739960,
+    "name": "OperationNT414C/FakeCamera"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fakecamera.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

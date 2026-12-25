@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitacompanion",
+  "name": "vitacompanion",
+  "summary": "Sends apps to the console and starts them from a computer, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 143415255,
+    "name": "devnoname120/vitacompanion"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitacompanion_kernel.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
