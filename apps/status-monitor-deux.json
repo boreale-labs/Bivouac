@@ -4,6 +4,9 @@
   "name": "Status Monitor Deux",
   "summary": "Shows clocks, temperatures, load and frame rate over a game",
   "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
   "repository": {
     "id": 1242922631,
     "name": "masagrator/Status-Monitor-Deux"
@@ -18,6 +21,24 @@
   "features": [
     "Each display is a script that you can change",
     "Moves on the screen by touch"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "You need to have installed Tesla environment to use it.",
+      "source": "https://github.com/masagrator/Status-Monitor-Deux/blob/23a97111808d74993ece25b8bab79402fa2d7880/README.md?plain=1#L4"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "saltynx"
+      ],
+      "quote": "PFPS, FPS, resolutions, game read speed (shows only if [my fork of SaltyNX](https://github.com/masagrator/SaltyNX/releases) is installed)",
+      "source": "https://github.com/masagrator/Status-Monitor-Deux/blob/23a97111808d74993ece25b8bab79402fa2d7880/README.md?plain=1#L25"
+    }
   ],
   "reviewed": "2026-12-25"
 }

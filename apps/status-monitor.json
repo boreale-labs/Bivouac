@@ -26,10 +26,9 @@
   "relations": [
     {
       "kind": "successor",
-      "to": {
-        "name": "Status Monitor Deux",
-        "url": "https://github.com/masagrator/Status-Monitor-Deux"
-      },
+      "to": [
+        "status-monitor-deux"
+      ],
       "quote": "Project discontinued, superseeded by https://github.com/masagrator/Status-Monitor-Deux",
       "source": "https://github.com/masagrator/Status-Monitor-Overlay/blob/0434c0bac70f4fd2a82db85179f283fb9c504d77/README.md?plain=1#L2"
     },

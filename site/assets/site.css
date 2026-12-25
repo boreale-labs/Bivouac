@@ -240,7 +240,7 @@ h1, h2, h3 { hyphens: auto; }
 .author-names { columns: 3 260px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
 .author-names li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; min-height: 48px; border-bottom: 1px solid var(--line); break-inside: avoid; }
 .author-names a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; overflow-wrap: anywhere; }
-.author-names span { color: var(--muted); font-size: 0.9375rem; }
+.author-names .made { color: var(--muted); font-size: 0.9375rem; font-weight: 400; }
 
 /* ---- The camp (camp.js): a tent beside each homebrew, pitched when the visitor keeps it. */
 .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) minmax(150px, auto) 150px 44px; }

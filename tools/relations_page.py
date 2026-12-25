@@ -13,7 +13,7 @@ import boreale_site as boreale
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, GITHUB, level_mark, link, listing, on, site_root, text, tile
+from site_parts import CONSOLES, GITHUB, author_address, level_mark, link, listing, on, site_root, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -190,9 +190,14 @@ def all_of(one: dict) -> list:
     return [*one["own"], *one["others"], *one["shared"]]
 
 
+def with_pages(everyone: dict) -> dict:
+    """Those with a page of their own: two homebrews at least. A page for one would only repeat its sheet."""
+    return {name: one for name, one in everyone.items() if len(all_of(one)) > 1}
+
+
 def co_authors(app: dict, catalog: dict, home: str) -> str:
     """Those the project names beside its owner."""
-    named = [f'<a href="{home}author/{slug(one["login"])}/">{text(one["login"])}</a>' for one in app.get("authors", []) if slug(one["login"]) != slug(login_of(app))]
+    named = [f'<a href="{author_address(app, one["login"], home)}">{text(one["login"])}</a>' for one in app.get("authors", []) if slug(one["login"]) != slug(login_of(app))]
     return f' <span class="with">{catalog["rel_with"].replace("{names}", ", ".join(named))}</span>' if named else ""
 
 
@@ -219,11 +224,12 @@ def author_page(one: dict, index: dict, language: str, catalog: dict, known: dic
 def authors_page(index: dict, language: str, catalog: dict, home: str) -> dict:
     """Those with several homebrews first, with their icons; then everyone else, by name."""
     everyone, root = authors(index), site_root(home, language)
-    many = sorted((one for one in everyone.values() if len(all_of(one)) > 1), key=lambda one: (-len(all_of(one)), one["login"].lower()))
+    paged = with_pages(everyone)
+    many = sorted(paged.values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))
     cards = "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in all_of(one)[:CARD])}</span>'
                     f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(all_of(one))))}</span></a></li>' for one in many)
-    single = "".join(f'<li><a href="{home}author/{slug(one["login"])}/">{text(one["login"])}</a> <span>{text(all_of(one)[0]["name"])}</span></li>'
-                     for one in everyone.values() if len(all_of(one)) == 1)
+    single = "".join(f'<li><a href="https://github.com/{text(one["login"])}">{text(one["login"])}</a> <a class="made" href="{home}app/{all_of(one)[0]["id"]}/">{text(all_of(one)[0]["name"])}</a></li>'
+                     for name, one in everyone.items() if name not in paged)
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["aut_title"]}</h1>\n    <p class="lede">{catalog["aut_lede"]}</p>\n  </section>',
         "many": f'<section class="section" id="many">\n    <h2 class="sr">{catalog["aut_many"]}</h2>\n    <ul class="author-cards">{cards}</ul>\n  </section>' if cards else "",

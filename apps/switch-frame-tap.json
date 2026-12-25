@@ -4,6 +4,9 @@
   "name": "Switch Frame Tap",
   "summary": "Streams the console's picture and sound to a computer",
   "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
   "repository": {
     "id": 1364777430,
     "name": "TomasUribe/switch-frame-tap"
@@ -42,5 +45,23 @@
       "where": "switch-stream/switch/source/transport.c#L59"
     }
   },
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "reversenx-rt"
+      ],
+      "quote": "**1080p over USB** needs [ReverseNX-RT](https://github.com/masagrator/ReverseNX-RT)",
+      "source": "https://github.com/TomasUribe/switch-frame-tap/blob/11501c847e58c86b729b37c6e7f7c3be77898d5a/README.md?plain=1#L84"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "Screenshots work without it; Ultrahand only shows the \"Screenshot saved\" toast.",
+      "source": "https://github.com/TomasUribe/switch-frame-tap/blob/11501c847e58c86b729b37c6e7f7c3be77898d5a/README.md?plain=1#L253"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

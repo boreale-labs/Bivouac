@@ -161,11 +161,14 @@ class Site(Building):
 
     def test_an_author_has_a_page(self):
         port = app("port", links={"port_of": [{"name": "Game"}]})
-        out = self.build(app(authors=[{"login": "Friend"}]), port)
+        out = self.build(app(authors=[{"login": "Friend"}, {"login": "Guest"}]), port, app("torch", authors=[{"login": "Friend"}]))
         page = (out / "author/example/index.html").read_text(encoding="utf-8")
         self.assertLess(page.index('id="own"'), page.index('id="others"'))
         self.assertIn('id="shared"', (out / "author/friend/index.html").read_text(encoding="utf-8"))
-        self.assertIn('author/friend/"', (out / "app/lamp/index.html").read_text(encoding="utf-8"))
+        sheet = (out / "app/lamp/index.html").read_text(encoding="utf-8")
+        self.assertIn('author/friend/"', sheet)
+        self.assertIn('href="https://github.com/Guest"', sheet)
+        self.assertFalse((out / "author/guest").exists())
         self.assertIn('author/example/"', (out / "authors/index.html").read_text(encoding="utf-8"))
 
     def test_the_scale_has_its_page(self):

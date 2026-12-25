@@ -313,7 +313,9 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     open_data.publish(out, index, site)
     shared = share.draw(out, index)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    authors = relations_page.authors(index)
+    authors = relations_page.with_pages(relations_page.authors(index))
+    for app in index["apps"]:
+        app["paged"] = {login.lower() for login in (relations_page.login_of(app), *(one["login"] for one in app.get("authors", []))) if login.lower() in authors}
     paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "news/", "camp/", "how/", "quality/", "data/", "yours/", "authors/", *(f"author/{name}/" for name in authors), *(f"app/{app['id']}/" for app in index["apps"])]
     was = {old.lower(): name for name, olds in relations_page.former().items() if name in authors for old in olds if old.lower() not in authors}
     for language, _, _, _ in LANGUAGES:

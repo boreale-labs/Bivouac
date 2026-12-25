@@ -74,10 +74,15 @@ def lit(app: dict, console: str = "") -> bool:
     return all(file["status"] == "up-to-date" for file in marked(app) if console in ("", file["console"]))
 
 
+def author_address(app: dict, login: str, home: str) -> str:
+    """Their page here, or their account when this is their only homebrew (`paged`, build_site.py)."""
+    return f"{home}author/{login.lower()}/" if login.lower() in app.get("paged", ()) else f"https://github.com/{text(login)}"
+
+
 def author(app: dict, catalog: dict, home: str) -> str:
     """Whose it is, and the way to their other homebrews."""
     login = app["repository"]["name"].split("/")[0]
-    address = f'{home}author/{text(login.lower())}/'
+    address = author_address(app, login, home)
     return f'<a href="{address}">{catalog["by_us"]}</a>' if app.get("ours") else catalog["by"].replace("{author}", f'<a href="{address}">{text(login)}</a>')
 
 
