@@ -201,6 +201,7 @@ class Collect(unittest.TestCase):
             with tempfile.TemporaryDirectory() as folder, mock.patch("sys.argv", ["collect.py", folder + "/out"]), \
                     mock.patch.object(collect.sheets, "load", return_value=[SHEET]), mock.patch("builtins.print"), \
                     mock.patch.object(collect.issues, "withdrawals", return_value=asked), \
+                    mock.patch.object(collect.aside, "load", return_value=[]), \
                     mock.patch.object(collect, "repositories", return_value={}) as repositories:
                 collect.main()
                 self.assertEqual(repositories.call_args.args[0], read)

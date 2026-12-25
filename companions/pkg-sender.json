@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "pkg-sender",
+  "name": "PKG Sender",
+  "summary": "Installs PS4 and PS5 packages over the home network, from a queue on the computer",
+  "repository": {
+    "id": 1376411577,
+    "name": "Loopayeh/pkg-sender"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5",
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PkgSender-Setup-*.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PkgSender-*-linux-x64.AppImage"
+    },
+    {
+      "runs_on": "android",
+      "file": "PkgSender-*-android.apk"
+    }
+  ],
+  "needs": "A jailbroken PS4 or PS5 on the same network"
+}

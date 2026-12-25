@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nx-usb",
+  "name": "NX-USB",
+  "summary": "Copies files between a Switch and a computer over USB",
+  "repository": {
+    "id": 154900173,
+    "name": "ischeinkman/Nx-Usb"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "switch"
+  ],
+  "works": [
+    "Sending or fetching one file at a time"
+  ],
+  "missing": [
+    "A ready-made program for the computer: it has to be compiled"
+  ],
+  "quote": "at this point is only possible by downloading Rust and building it yourself",
+  "source": "https://github.com/ischeinkman/Nx-Usb#readme"
+}

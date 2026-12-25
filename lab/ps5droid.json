@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5droid",
+  "name": "PS5Droid",
+  "summary": "Research into running Android apps on a PS5, without Linux or an emulator",
+  "repository": {
+    "id": 1424305902,
+    "name": "aarvsn/PS5Droid"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "ps5"
+  ],
+  "works": [
+    "Its parts pass their tests on a computer"
+  ],
+  "missing": [
+    "It has never run on a console",
+    "No sound"
+  ],
+  "quote": "general Android app execution remains open",
+  "source": "https://github.com/aarvsn/PS5Droid#readme"
+}

@@ -24,6 +24,7 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import urlencode
 
+import aside
 import sheets
 from github import API, ask
 
@@ -209,7 +210,7 @@ def main() -> int:
     parser.add_argument("--names", nargs="+", metavar="OWNER/NAME")
     options = parser.parse_args()
     today = datetime.datetime.now(datetime.UTC).date()
-    known = {sheet["repository"]["id"] for sheet in sheets.load()} | sheets.withdrawn() | left_out()
+    known = {sheet["repository"]["id"] for sheet in (*sheets.load(), *aside.load("companions"), *aside.load("lab"))} | sheets.withdrawn() | left_out()
     since = today - datetime.timedelta(days=options.days) if options.days else None
     if options.names:
         found = named(options.names, known)
