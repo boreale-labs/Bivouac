@@ -4,6 +4,9 @@
   "name": "CaptureSight",
   "summary": "Shows the hidden data of Pokémon during the game",
   "category": "overlays",
+  "purposes": [
+    "pokemon-tools"
+  ],
   "repository": {
     "id": 224570285,
     "name": "zaksabeast/CaptureSight"
@@ -19,6 +22,16 @@
   "features": [
     "Species, moves and values of wild and party Pokémon",
     "Tells when the next shiny one comes in a raid"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "Open CaptureSight with Tesla",
+      "source": "https://github.com/zaksabeast/CaptureSight/blob/3ea02dbdc48f6d2ca61c28991f4bf2aa73bb4578/README.md?plain=1#L50"
+    }
   ],
   "reviewed": "2026-12-25"
 }

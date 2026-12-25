@@ -4,6 +4,9 @@
   "name": "SwitchIdent",
   "summary": "Shows the details of the console's hardware",
   "category": "system",
+  "purposes": [
+    "console-details"
+  ],
   "repository": {
     "id": 133718475,
     "name": "joel16/SwitchIdent"
@@ -20,5 +23,6 @@
     "Temperatures, clocks and storage",
     "System version, region and network"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/joel16/SwitchIdent#readme"
 }

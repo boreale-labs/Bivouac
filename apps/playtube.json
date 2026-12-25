@@ -4,6 +4,9 @@
   "name": "Playtube",
   "summary": "YouTube client",
   "category": "media",
+  "purposes": [
+    "youtube"
+  ],
   "repository": {
     "id": 1457910413,
     "name": "LowganDev/PlaytubePS4"
@@ -21,8 +24,15 @@
     "Skips sponsored segments",
     "Answers the TV's remote"
   ],
-  "goes_with": [
-    "goldhen"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "A PS4 with GoldHEN",
+      "source": "https://github.com/LowganDev/PlaytubePS4/blob/0db347c1ecec029c863fa10ad1672ff084237889/README.md?plain=1#L75"
+    }
   ],
   "touches": {
     "read": "0db347c1ecec029c863fa10ad1672ff084237889",
@@ -31,5 +41,8 @@
       "how": "no"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    "images/screens/settings.jpg"
+  ]
 }

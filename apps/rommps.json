@@ -4,6 +4,9 @@
   "name": "RommPS",
   "summary": "Client for the user's own RomM server: games, saves and save states",
   "category": "saves",
+  "purposes": [
+    "rom-library"
+  ],
   "repository": {
     "id": 1400886283,
     "name": "s0liton/RommPS"
@@ -27,6 +30,32 @@
     "Restores older versions",
     "Works with several emulators"
   ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "etahen"
+      ],
+      "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
+      "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "onionhen"
+      ],
+      "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
+      "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
+      "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
+    }
+  ],
   "risks": [
     {
       "kind": "crash",
@@ -37,5 +66,6 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/s0liton/RommPS#readme"
 }

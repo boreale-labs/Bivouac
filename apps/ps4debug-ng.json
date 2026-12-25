@@ -4,6 +4,10 @@
   "name": "ps4debug-NG",
   "summary": "Debugger for homebrew developers, driven from a computer",
   "category": "system",
+  "purposes": [
+    "debugger",
+    "memory-editor"
+  ],
   "repository": {
     "id": 1377822422,
     "name": "Pharaoh2k/ps4debug-NG"
@@ -23,6 +27,16 @@
   "features": [
     "Reads and changes running processes and the kernel",
     "Works with the clients made for ps4debug"
+  ],
+  "relations": [
+    {
+      "kind": "same_project",
+      "to": [
+        "ps5debug-ng"
+      ],
+      "quote": "Official PlayStation 5 version [ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG)",
+      "source": "https://github.com/Pharaoh2k/ps4debug-NG/blob/d682186bad14e137a8d00fffb08f4f0ad3f6b1e8/README.md?plain=1#L17"
+    }
   ],
   "touches": {
     "read": "d682186bad14e137a8d00fffb08f4f0ad3f6b1e8",

@@ -4,6 +4,9 @@
   "name": "MasterVolume",
   "summary": "Changes the volume of the whole console during a game",
   "category": "overlays",
+  "purposes": [
+    "volume"
+  ],
   "repository": {
     "id": 640670540,
     "name": "averne/MasterVolume"
@@ -15,5 +18,16 @@
     }
   ],
   "needs": "An overlay menu, Tesla or Ultrahand",
-  "reviewed": "2026-12-25"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "A Tesla overlay to adjust the master volume of the Nintendo Switch.",
+      "source": "https://github.com/averne/MasterVolume/blob/1e960a658dc8c65b0f2f59f2ca6ba27a9414ec1b/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/averne/MasterVolume#readme"
 }

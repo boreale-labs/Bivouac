@@ -4,6 +4,9 @@
   "name": "DevilutionX",
   "summary": "Diablo and Hellfire on a rebuilt engine",
   "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
   "repository": {
     "id": 143324737,
     "name": "diasurgical/DevilutionX"
@@ -21,6 +24,7 @@
     "Plays the shareware part of the game with the file spawn.mpq"
   ],
   "docs": "https://github.com/diasurgical/devilutionX/wiki",
+  "shots_elsewhere": "https://github.com/diasurgical/DevilutionX#readme",
   "touches": {
     "read": "9c2c9388771be059df9e2ffd4c8fae636cd26199",
     "changes": [],

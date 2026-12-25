@@ -37,8 +37,7 @@ jobs:
           "$RUNNER_TEMP/ruff/bin/ruff" check --output-format github .
 
   # The sheets a pull request adds or changes, read at their source: the
-  # repository, the release files and what they say. Every sheet when the
-  # tools that read them change.
+  # repository, the release files and what they say.
   sheets:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-26.04
@@ -54,11 +53,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|life|notes|pictures|playstation|programs|quality|sheets|table)\.py$'; then
-            mapfile -t ids < <(find apps -name '*.json' -printf '%f\n' | sed 's/\.json$//' | sort)
-          else
-            mapfile -t ids < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- apps | sed 's|^apps/||; s/\.json$//')
-          fi
+          # The sheets that change. When a tool does, eighty others besides, always the same:
+          # GitHub would not let every one be read again for each push.
+          mapfile -t ids < <({
+            git diff --name-only --diff-filter=d HEAD^1 HEAD -- apps
+            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|life|notes|pictures|playstation|programs|quality|relations|sheets|table)\.py$'; then
+              find apps -name '*.json' -printf '%f\n' | while read -r name; do echo "$(sha256sum <<< "$name") $name"; done | sort | head -n 80 | sed 's/.* //'
+            fi
+          } | sed 's|.*/||; s/\.json$//' | sort -u)
           [ ${#ids[@]} -gt 0 ] || { echo "no sheet changed"; exit 0; }
           status=0
           python3 tools/collect.py out --only "${ids[@]}" || status=$?
@@ -88,7 +90,7 @@ jobs:
           fetch-depth: 2
       - id: diff
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|colours|open_data|own_source|quality|quality_page|releases|sheet_page|share|site_art|site_parts|source)\.py$|\.github/workflows/site)'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|colours|lists|once|open_data|own_source|quality|quality_page|relations|relations_page|releases|sheet_page|share|site_art|site_parts|source|whole)\.py$|\.github/workflows/site)'; then
             echo "site=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -118,7 +120,7 @@ jobs:
           echo "$SHA256  $RUNNER_TEMP/actionlint.tgz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/actionlint.tgz" -C "$RUNNER_TEMP" actionlint
           "$RUNNER_TEMP/actionlint" -color
-      - run: shellcheck tools/*.sh
+      - run: shellcheck tools/*.sh tools/captures/*
 
   ci-ok:
     if: always()

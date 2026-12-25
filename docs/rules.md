@@ -62,9 +62,15 @@ These words are for the Switch and the Switch 2. A PlayStation homebrew carries 
 
 Each homebrew has a level, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation.
 
+What a homebrew needs, what replaces it and who made it are said with the author's own sentence, or worked out from facts: [the relations](relations.md).
+
 ## Pictures
 
-A sheet shows the icon its program carries, and captures its author published in the repository. Only when that repository has a license. They are made smaller, credited with a link to the project, and served by Bivouac, so that opening a sheet calls no other site. A capture showing a commercial game is not taken. An icon that shows a console maker's logo is not either: the sheet has Bivouac's tile (`"logo": false`). An author who asks has them removed, like the sheet, without giving a reason. Without a picture, the sheet has a tile drawn by Bivouac.
+A sheet shows the icon its program carries, and captures its author published in the repository, or shows in its README. Only when that repository has a license: failing that, the sheet links to the page where the author shows them. They are made smaller, credited with a link to the project, and served by Bivouac, so that opening a sheet calls no other site. A capture showing a commercial game, a console maker's logo or someone's personal data is not taken: again, the sheet links to the author's page. A drawing of what a screen should look like is not presented as a capture. An icon that shows a console maker's logo is not either: the sheet has Bivouac's tile (`"logo": false`). An author who asks has them removed, like the sheet, without giving a reason. Without a picture, the sheet has a tile drawn by Bivouac.
+
+Each capture says who made it, when, and of which version when it shows it. When a newer stable version came since, it says that too.
+
+Some homebrew can also be built for a PC by its own project. Bivouac then makes its own captures ([how](../CONTRIBUTING.md#captures-made-by-bivouac)), with nothing of a console: no system file, no key, no game. They are marked as Bivouac's, and made again at each new version.
 
 ## Links
 

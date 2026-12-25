@@ -49,7 +49,7 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
 
 ### A list, `apps-<console>.json`
 
-`{schema, console, apps}`. Each line has `id`, `rev`, `name`, `summary`, `version` and `installs`, and, when known, `category`, `author`, `icon`, `level` ([the scale](quality.md)), `risk` (the gravest one's kind), `upkeep`, `replaced_by` (an id of the same source), `date`, `status`, `firmware` (`{min, max}`), `size` and `sha256` (of the file to download).
+`{schema, console, apps}`. Each line has `id`, `rev`, `name`, `summary`, `version` and `installs`, and, when known, `category`, `author`, `icon`, `level` ([the scale](quality.md)), `risk` (the gravest one's kind), `upkeep`, `replaced_by` (an id of the same source, never a mere alternative), `date`, `status`, `firmware` (`{min, max}`), `size` and `sha256` (of the file to download).
 
 - `rev`, the first 16 digits of the SHA-256 of the homebrew's own file, says whether that file is to be read again.
 - `sha256` says whether an installed homebrew has an update: compare it with the one kept at the install, never the versions, which authors write as they like.
@@ -81,7 +81,7 @@ Every path is relative to the card's root, without `..`, a drive or a backslash.
 | `owner` | who publishes it: `login` |
 | `closed` | `true` when its source code is not public |
 | `repository` | `host` (`github.com` when absent), `id` (the host's own number), `name`, `url`. The pair (`host`, `id`) recognises a project across two sources |
-| `pictures` | `icon` and `shots[]`, with their `file` and, for a capture, a `small` one, `width` and `height` |
+| `pictures` | `icon` and `shots[]`, with their `file` and, for a capture, a `small` one, `width` and `height`. A capture may also say who made it (`by`: `author`, or the id of whoever did), the `page` to credit, the `version` it shows, the day it was `taken` and whether a stable version came since (`behind`), each `null` when not known; `elsewhere` is a page where the author shows others. A reader ignores a `by` it does not know |
 | `category`, `needs`, `know`, `features`, `controls`, `quality`, `upkeep`… | as in Bivouac's index: [the formats](format.md) |
 
 Bivouac's files are its [`index.json`](format.md), cut in pieces, less what moves every day: `stats.json` beside them has the stars and the downloads.

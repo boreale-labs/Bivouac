@@ -48,9 +48,11 @@ class Index(Building):
         self.assertEqual(read("fr")["apps"][0][2], 1)              # Still in English: the page says so.
 
     def test_each_page_has_the_way_to_it_and_not_the_index(self):
+        import whole
         out = self.build(app())
-        for path, home in (("index.html", ""), ("fr/app/lamp/index.html", "../../../fr/")):
-            page = (out / path).read_text(encoding="utf-8")
+        for page, home in (((out / "index.html").read_text(encoding="utf-8"), ""), (whole.page(out, "app/lamp/", "fr"), "../../../fr/")):
+            self.assertIn("assets/search.js", page)
+            self.assertIn("assets/search.css", page)
             self.assertEqual(page.count('class="top-find"'), 1)
             self.assertIn(f'<a class="top-find" href="{home}apps/"', page)
             self.assertNotIn("search-engine.js", page)

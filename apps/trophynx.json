@@ -4,6 +4,9 @@
   "name": "TrophyNX",
   "summary": "Adds achievements to your games",
   "category": "system",
+  "purposes": [
+    "achievements"
+  ],
   "repository": {
     "id": 1464471482,
     "name": "Imp3r1us/TrophyNX"
@@ -32,5 +35,20 @@
       "where": "source/share_server.cpp#L33"
     }
   },
-  "reviewed": "2026-12-25"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "ovl-sysmodules"
+      ],
+      "quote": "`toolbox.json` lets ovl-sysmodules toggle it",
+      "source": "https://github.com/Imp3r1us/TrophyNX/blob/c19792dc4ba39ef6b675a08341cac347ba6b2232/README.md?plain=1#L137"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/ui-overview.png",
+    "docs/ui-library.png",
+    "docs/ui-scout.png"
+  ]
 }

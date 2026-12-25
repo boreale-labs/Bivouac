@@ -4,6 +4,9 @@
   "name": "PS4 Cheats Manager",
   "summary": "Manages the cheat files GoldHEN uses",
   "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
   "repository": {
     "id": 455265957,
     "name": "bucanero/PS4CheatsManager"
@@ -20,8 +23,16 @@
     "Reads JSON, SHN, XML and MC4 cheat files",
     "Runs on the console, without a computer"
   ],
-  "goes_with": [
-    "goldhen"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "An open-source PlayStation 4 cheat code manager for [GoldHEN](https://github.com/GoldHEN/GoldHEN).",
+      "source": "https://github.com/bucanero/PS4CheatsManager/blob/248e8f23538b4e57e7ec73ac4bd2eca96f2180b5/README.md?plain=1#L6"
+    }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/bucanero/PS4CheatsManager#readme"
 }

@@ -4,6 +4,9 @@
   "name": "PS4 Ambilight",
   "summary": "Lights a WLED strip with the colors at the edge of the screen",
   "category": "system",
+  "purposes": [
+    "screen-lights"
+  ],
   "repository": {
     "id": 1384856769,
     "name": "mitchshimy/PS4-Ambilight"
@@ -24,10 +27,23 @@
     "Recognises SDR, HDR and black bars",
     "Set up and tested from an app on the console"
   ],
-  "goes_with": [
-    "goldhen",
-    "nexhen",
-    "ps4-hen"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen",
+        "nexhen",
+        "ps4-hen"
+      ],
+      "quote": "One companion package and game plugin for GoldHEN, nexHEN and ps4HEN.",
+      "source": "https://github.com/mitchshimy/PS4-Ambilight/blob/5bf76dddb0f77380c7c84d5793856ca689c99494/README.md?plain=1#L27"
+    }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    "companion-app/assets/screenshots/home.jpg",
+    "companion-app/assets/screenshots/setup.jpg",
+    "companion-app/assets/screenshots/customization.jpg",
+    "companion-app/assets/screenshots/help.jpg"
+  ]
 }

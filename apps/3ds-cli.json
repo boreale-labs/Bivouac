@@ -4,6 +4,9 @@
   "name": "3DS-CLI",
   "summary": "Runs Linux in a terminal",
   "category": "system",
+  "purposes": [
+    "linux"
+  ],
   "repository": {
     "id": 1234364718,
     "name": "cmdada/3DS-CLI"
@@ -20,5 +23,6 @@
     "Reaches the network, with ssh and wget",
     "Comes with bash, vim and nano"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/cmdada/3DS-CLI#readme"
 }

@@ -1,0 +1,260 @@
+"""What the site shows of how homebrews relate (tools/relations.py): what to use instead
+of one that no longer keeps up, what it needs, its other consoles, those like it, and
+the page of each author.
+
+An index made before the relations has none of its fields: nothing is shown then.
+"""
+import json
+import re
+from pathlib import Path
+
+import relations
+import site_art as art
+from boreale_site import attribute, landscape
+from site_parts import CONSOLES, GITHUB, day, kept, level_mark, link, listing, on, site_root, text, tile
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA = 1
+SHOWN = 5                   # similar ones under a sheet; the rest opens
+CARD = 5                    # icons on an author's card
+
+
+def links(app: dict, kind: str) -> list:
+    return (app.get("links") or {}).get(kind, [])
+
+
+@kept
+def by_id(index: dict) -> dict:
+    return {app["id"]: app for app in index["apps"]}
+
+
+# ---- One homebrew named in a line.
+
+def mate(one: dict, apps: dict, home: str, root: str, more: str = "") -> str:
+    """A homebrew with its icon, to its sheet; one without a sheet to its project, or only named."""
+    if one.get("id") in apps:
+        app = apps[one["id"]]
+        return f'<a class="mate" href="{home}app/{app["id"]}/">{tile(app, root)}<span>{text(app["name"])}{f" <small>{more}</small>" if more else ""}</span></a>'
+    if "id" in one:                       # Its sheet left since.
+        return ""
+    return f'<a href="{link(one["url"])}">{text(one["name"])}</a>' if one.get("url") else f'<span class="named">{text(one["name"])}</span>'
+
+
+def proof(one: dict, catalog: dict, name: str) -> str:
+    """Where its author says so."""
+    return (f'<a class="proof" href="{link(one["source"])}" title="{attribute(one["quote"])}">{catalog["qual_proof"]}<span class="sr">: {text(name)}</span></a>'
+            if one.get("quote") and one.get("source") else "")
+
+
+def names_of(one: dict, apps: dict) -> str:
+    return apps[one["id"]]["name"] if one.get("id") in apps else one.get("name", "")
+
+
+def where(app: dict) -> str:
+    return ", ".join(CONSOLES[file["console"]] for file in app["files"])
+
+
+# ---- At the top of a sheet.
+
+def versions(app: dict, index: dict, catalog: dict, home: str) -> str:
+    """The same project's sheets for other consoles, beside its name."""
+    apps = by_id(index)
+    others = [apps[one["id"]] for one in links(app, "versions") if one["id"] in apps]
+    if not others:
+        return ""
+    order = list(CONSOLES)
+    all_ = sorted([app, *others], key=lambda one: order.index(one["files"][0]["console"]))
+    inside = "".join(f'<a href="{home}app/{one["id"]}/"{" aria-current=\"page\"" if one is app else ""}>{where(one)}</a>' for one in all_)
+    return f'<nav class="pick versions-pick" aria-label="{attribute(catalog["rel_versions"])}">{inside}</nav>'
+
+
+def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> str:
+    """Under its state, when nobody looks after it any more or it may crash: why, and what takes its place."""
+    state, found, apps = app.get("upkeep") or {}, links(app, "replacements"), by_id(index)
+    left = state.get("state") in ("archived", "unmaintained")
+    if not left and not found:
+        return ""
+    why = ""
+    if left:
+        named = any(one["how"] == "successor" for one in found)
+        key = "rel_archived" if state["state"] == "archived" else "rel_ended" if named else "rel_quiet"
+        why = f'<p>{catalog[key].replace("{date}", day(app["repository"]["pushed"], language))}</p>'
+    lines, root = [], site_root(home, language)
+    for one in found:
+        if f"rel_how_{one['how']}" not in catalog:
+            continue
+        other = apps.get(one.get("id"))
+        if "id" in one and not other:
+            continue
+        how = f'<span>{catalog[f"rel_how_{one["how"]}"]}</span>{proof(one, catalog, names_of(one, apps))}'
+        lines.append(f'<li>{mate(one, apps, home, root)}<small>{how}{level_mark(other, catalog) if other else ""}</small></li>')
+    title = catalog["rel_left"] if left else catalog["rel_instead"]
+    body = (f'<h3>{catalog["rel_instead"]}</h3>' if left else "") + f'<ul>{"".join(lines)}</ul>' if lines else f'<p>{catalog["rel_nothing"]}</p>'
+    return f'<section class="instead" aria-labelledby="instead"><h2 id="instead">{title}</h2>{why}{body}</section>'
+
+
+def after(app: dict, names: dict) -> dict:
+    """What the camp says of one that is no longer kept up: its author's successor, or else what can take its place."""
+    found = [(one["how"], names.get(one.get("id"), one.get("name", ""))) for one in links(app, "replacements")]
+    named = [name for how, name in found if how == "successor" and name]
+    return {"after": named[0] if named else "", "instead": "" if named else ", ".join(name for _, name in found if name)}
+
+
+# ---- What it needs, and what goes with it.
+
+def needs(app: dict, index: dict, language: str, catalog: dict, home: str) -> str:
+    apps, root, rows = by_id(index), site_root(home, language), []
+
+    def line(key: str, kind: str, more=lambda one: "") -> None:
+        items = [f'<li>{said}{proof(one, catalog, names_of(one, apps))}</li>' for one in links(app, kind) if (said := mate(one, apps, home, root, more(one)))]
+        if items:
+            shown, rest = items[:8], items[8:]
+            folded = f'<details><summary>{catalog["s_more"].replace("{n}", str(len(rest)))}</summary><ul class="mates">{"".join(rest)}</ul></details>' if rest else ""
+            rows.append((catalog[key], f'<ul class="mates">{"".join(shown)}</ul>{folded}'))
+
+    wanted = []
+    for need in links(app, "needs"):
+        any_of = [said for one in need["any"] if (said := mate(one, apps, home, root))]
+        if any_of:
+            between = f' <span class="or">{catalog["rel_or"]}</span> '
+            wanted.append(f'<li>{between.join(any_of)}{proof(need, catalog, names_of(need["any"][0], apps))}</li>')
+    if wanted:
+        rows.append((catalog["rel_needs"], f'<ul class="mates needs-list">{"".join(wanted)}</ul>'))
+    line("rel_needed_by", "needed_by")
+    line("rel_works_with", "works_with")
+    same = [one for one in links(app, "conflicts") if one.get("same_module") and one["id"] in apps]
+    others = [one for one in links(app, "conflicts") if not one.get("same_module")]
+    if same or others:
+        clash = "".join(f'<li>{mate(one, apps, home, root)}{proof(one, catalog, names_of(one, apps))}</li>' for one in [*same, *others])
+        why = f'<p class="section-text">{catalog["rel_same_module"]}</p>' if same else ""
+        rows.append((f'<span class="danger crash">{art.WARNING}{catalog["rel_conflicts"]}</span>', f'<ul class="mates">{clash}</ul>{why}'))
+    line("rel_port_of", "port_of")
+    line("rel_ports", "ports", lambda one: where(apps[one["id"]]))
+    if not rows:
+        return ""
+    return f'<section class="section split" id="around">\n    <div class="section-head"><h2>{catalog["rel_title"]}</h2></div>\n    {landscape.rows(rows)}\n  </section>'
+
+
+# ---- Those like it.
+
+def alike(app: dict, index: dict) -> list:
+    """The best rated first, then the closest: the index gives the order."""
+    apps = by_id(index)
+    return [apps[one["id"]] for one in links(app, "similar") if one["id"] in apps]
+
+
+def similar(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    found = alike(app, index)
+    if not found:
+        return ""
+    consoles = {file["console"] for file in app["files"]}
+    console = next(iter(consoles)) if len(consoles) == 1 else ""
+    show = lambda some: listing(some, language, catalog, known, home, console=console)   # noqa: E731
+    rest = f'<details class="more-apps"><summary>{catalog["s_more"].replace("{n}", str(len(found) - SHOWN))}</summary>{show(found[SHOWN:])}</details>' if len(found) > SHOWN else ""
+    return (f'<section class="section" id="also">\n    <div class="section-head"><h2>{catalog["rel_similar"]}</h2><p>{catalog["rel_similar_text"]}</p></div>\n    '
+            f'{show(found[:SHOWN])}{rest}\n  </section>')
+
+
+# ---- The authors.
+
+def slug(login: str) -> str:
+    return login.lower()
+
+
+def former(path: Path = ROOT / "authors.json") -> dict:
+    """The names an account had before, by its name of today (authors.json)."""
+    data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return {slug(one["login"]): one["was"] for one in data["authors"]} if data.get("schema") == SCHEMA else {}
+
+
+def login_of(app: dict) -> str:
+    return app["repository"]["name"].split("/")[0]
+
+
+@kept
+def authors(index: dict) -> dict:
+    """{address: {login, kind, own, others, shared}}: their projects, those made from someone else's, those they had a hand in."""
+    found = {}
+    entry = lambda login: found.setdefault(slug(login), {"login": login, "kind": None, "own": [], "others": [], "shared": []})   # noqa: E731
+    for app in index["apps"]:
+        one = entry(login_of(app))
+        one["kind"] = (app.get("owner") or {}).get("kind")
+        made_from = links(app, "port_of") or (app.get("life") or {}).get("origin")
+        one["others" if made_from else "own"].append(app)
+        for other in app.get("authors", []):
+            if slug(other["login"]) != slug(login_of(app)):
+                entry(other["login"])["shared"].append(app)
+    for one in found.values():
+        for kind in ("own", "others", "shared"):
+            one[kind].sort(key=lambda app: (*relations.merit({"upkeep": {"state": "", "crashes": False}, **app}), app["name"].lower()))
+    return {name: one for name, one in sorted(found.items(), key=lambda pair: pair[1]["login"].lower()) if re.fullmatch(r"[a-z0-9-]+", name)}
+
+
+def all_of(one: dict) -> list:
+    return [*one["own"], *one["others"], *one["shared"]]
+
+
+@kept
+def paged(index: dict) -> dict:
+    """The authors with a page: those of several homebrews. One homebrew is what its sheet already says."""
+    return {name: one for name, one in authors(index).items() if len(all_of(one)) > 1}
+
+
+def moves(index: dict) -> dict:
+    """{an account's former name: the author who has a page under today's}."""
+    everyone = authors(index)
+    return {slug(old): one for name, one in paged(index).items() for old in former().get(name, []) if slug(old) not in everyone}
+
+
+def to(login: str, index: dict, home: str) -> str:
+    """Where an author's name leads: their page, or their account."""
+    return f"{home}author/{slug(login)}/" if slug(login) in paged(index) else f"https://github.com/{text(login)}"
+
+
+def co_authors(app: dict, index: dict, catalog: dict, home: str) -> str:
+    """Those the project names beside its owner."""
+    named = [f'<a href="{to(one["login"], index, home)}">{text(one["login"])}</a>' for one in app.get("authors", []) if slug(one["login"]) != slug(login_of(app))]
+    return f' <span class="with">{catalog["rel_with"].replace("{names}", ", ".join(named))}</span>' if named else ""
+
+
+def author_page(one: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
+    was = former().get(slug(one["login"]), [])
+    count = catalog["found"].replace("{n}", f"<b>{len(all_of(one))}</b>")
+    consoles = ", ".join(name for key, name in CONSOLES.items() if on(all_of(one), key))
+    kind = f'{catalog["aut_group"]} · ' if one["kind"] == "organisation" else ""
+    parts = []
+    for key in ("own", "others", "shared"):
+        if one[key]:
+            lede = f'<p>{catalog[f"aut_{key}_text"]}</p>' if key != "own" else ""
+            parts.append(f'<section class="section" id="{key}">\n    <div class="section-head"><h2>{catalog[f"aut_{key}"]}</h2>{lede}</div>\n    '
+                         f'{listing(one[key], language, catalog, known, home)}\n  </section>')
+    return {
+        "hero": f'<section class="hero hero-inner author">\n    <p class="trail-line"><a href="{home}authors/">{catalog["aut_title"]}</a></p>\n    <h1>{text(one["login"])}</h1>\n'
+                f'    <p class="lede">{kind}{count} · {consoles}</p>\n'
+                + (f'    <p class="was">{catalog["aut_was"].replace("{names}", ", ".join(map(text, was)))}</p>\n' if was else "")
+                + f'    <div class="actions"><a class="button" href="https://github.com/{text(one["login"])}">{catalog["aut_github"]}</a></div>\n  </section>',
+        "lists": "\n  ".join(parts),
+    }
+
+
+def authors_page(index: dict, language: str, catalog: dict, home: str) -> dict:
+    """Those with several homebrews first, with their icons; then everyone else, by name."""
+    everyone, root = authors(index), site_root(home, language)
+    many = sorted(paged(index).values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))
+    cards = "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in all_of(one)[:CARD])}</span>'
+                    f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(all_of(one))))}</span></a></li>' for one in many)
+    single = "".join(f'<li>{text(one["login"])} <a class="made" href="{home}app/{all_of(one)[0]["id"]}/">{text(all_of(one)[0]["name"])}</a></li>'
+                     for name, one in everyone.items() if name not in paged(index))
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["aut_title"]}</h1>\n    <p class="lede">{catalog["aut_lede"]}</p>\n  </section>',
+        "many": f'<section class="section" id="many">\n    <h2 class="sr">{catalog["aut_many"]}</h2>\n    <ul class="author-cards">{cards}</ul>\n  </section>' if cards else "",
+        "single": f'<section class="section" id="single">\n    <div class="section-head"><h2>{catalog["aut_single"]}</h2></div>\n    <ul class="author-names">{single}</ul>\n  </section>' if single else "",
+        "yours": f"{GITHUB}/blob/main/docs/relations.md",
+    }
+
+
+def moved(login: str) -> str:
+    """The page at an account's former name: it sends to today's."""
+    to = f"../{slug(login)}/"
+    return (f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><title>{text(login)} · Bivouac</title><meta name="robots" content="noindex">'
+            f'<meta name="referrer" content="no-referrer"><meta http-equiv="refresh" content="0; url={to}"></head><body><p><a href="{to}">{text(login)}</a></p></body></html>\n')

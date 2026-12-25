@@ -4,6 +4,9 @@
   "name": "PKG Manager",
   "summary": "Installs the user's own packages from a USB drive or the network",
   "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
   "repository": {
     "id": 1374451836,
     "name": "itsPLK/ps5-pkg-manager"
@@ -21,8 +24,16 @@
     "Shows each package's title, icon and version",
     "Cleans up leftover files"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ps5-payload-manager",
+        "elfldr"
+      ],
+      "quote": "Alternatively, download the ELF from [Releases](https://github.com/itsPLK/ps5-pkg-manager/releases) and load it with elfldr.",
+      "source": "https://github.com/itsPLK/ps5-pkg-manager/blob/914311f945d14a555e1c09635346bb069c3368e8/README.md?plain=1#L33"
+    }
   ],
   "touches": {
     "read": "914311f945d14a555e1c09635346bb069c3368e8",
@@ -37,5 +48,11 @@
       "where": "src/ws_upload.c#L1123"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    "assets/screenshots/all-sources.webp",
+    "assets/screenshots/package-details.webp",
+    "assets/screenshots/select-storage.webp",
+    "assets/screenshots/install-screen.webp"
+  ]
 }

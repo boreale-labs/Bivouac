@@ -4,6 +4,9 @@
   "name": "WinePS4",
   "summary": "Runs Windows programs and games on the PS4, with Wine",
   "category": "system",
+  "purposes": [
+    "windows-games"
+  ],
   "repository": {
     "id": 1455874960,
     "name": "iHaiDeeZ/WinePS4"
@@ -21,6 +24,16 @@
     "Direct3D 8 to 11",
     "Steam, signed in with your own account",
     "Desktop with windows and files"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "**You need:** a jailbroken PS4 with **GoldHEN**",
+      "source": "https://github.com/iHaiDeeZ/WinePS4/blob/ed96e993c2d48d86f46e9670568468d508f70e53/README.md?plain=1#L106"
+    }
   ],
   "reviewed": "2026-12-25"
 }

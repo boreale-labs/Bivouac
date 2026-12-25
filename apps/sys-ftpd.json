@@ -4,6 +4,9 @@
   "name": "sys-ftpd",
   "summary": "FTP server that runs in the background",
   "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
   "repository": {
     "id": 226903296,
     "name": "cathery/sys-ftpd"
@@ -25,8 +28,15 @@
       "does": "Pause the server or start it again"
     }
   ],
-  "goes_with": [
-    "ftpd"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "ftpd"
+      ],
+      "quote": "If you want to transfer large files, I would suggest you install mtheall's [ftpd](https://github.com/mtheall/ftpd) separately",
+      "source": "https://github.com/cathery/sys-ftpd/blob/ce7c85f705c365aea9e901cb6dd3a3f17a25b42b/README.md?plain=1#L10"
+    }
   ],
   "touches": {
     "read": "ce7c85f705c365aea9e901cb6dd3a3f17a25b42b",

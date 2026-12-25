@@ -4,6 +4,9 @@
   "name": "PS Patch System",
   "summary": "Applies patches to games as they start",
   "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
   "repository": {
     "id": 1271323601,
     "name": "illusionyy/ps-patch-system"
@@ -21,6 +24,16 @@
     }
   ],
   "needs": "An ELF loader",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "Start elfldr [(PS4)](https://github.com/ps4-payload-dev/elfldr) [(PS5)](https://github.com/ps5-payload-dev/elfldr), will listen for payload at port 9021",
+      "source": "https://github.com/illusionyy/ps-patch-system/blob/6ae3e70f37703c4016acca413ecdfb4ab86ea47b/.github/README.md?plain=1#L41"
+    }
+  ],
   "touches": {
     "read": "6ae3e70f37703c4016acca413ecdfb4ab86ea47b",
     "changes": [
@@ -38,5 +51,6 @@
       "where": "patch-web/main.cpp#L1252"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/illusionyy/ps-patch-system#readme"
 }

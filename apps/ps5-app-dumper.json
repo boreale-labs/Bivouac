@@ -4,6 +4,9 @@
   "name": "PS5 App Dumper",
   "summary": "Copies the user's own games and apps to a USB drive",
   "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
   "repository": {
     "id": 1085394367,
     "name": "EchoStretch/ps5-app-dumper"
@@ -26,8 +29,15 @@
     "Controlled from a web page",
     "Copies several titles in a row"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "all delivery methods require `elfldr.elf` running on the PS5 to accept and execute incoming payloads.",
+      "source": "https://github.com/EchoStretch/ps5-app-dumper/blob/a86754c41dabc5526383b9d0dd67f03f99e6c654/README.md?plain=1#L78"
+    }
   ],
   "touches": {
     "read": "a86754c41dabc5526383b9d0dd67f03f99e6c654",
@@ -42,5 +52,6 @@
       "where": "README.md#L198"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/EchoStretch/ps5-app-dumper#readme"
 }

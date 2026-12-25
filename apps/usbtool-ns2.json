@@ -4,6 +4,9 @@
   "name": "USB Tool",
   "summary": "Copies files between the microSD card and a USB drive",
   "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
   "repository": {
     "id": 1474920316,
     "name": "ignotusbucius/usbtool-ns2"
@@ -35,6 +38,7 @@
       "does": "Finish writing and quit"
     }
   ],
+  "shots_elsewhere": "https://github.com/ignotusbucius/usbtool-ns2#readme",
   "touches": {
     "read": "259379ec03f262c0031169040f869d508718f458",
     "changes": [],

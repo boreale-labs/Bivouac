@@ -4,6 +4,9 @@
   "name": "ProsperoWeb",
   "summary": "Web browser built on WebKit",
   "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
   "repository": {
     "id": 1440639890,
     "name": "kvaps/ProsperoWeb"
@@ -24,11 +27,27 @@
     "Tabs, bookmarks and history",
     "Plays videos"
   ],
-  "goes_with": [
-    "etahen",
-    "shadowmountplus",
-    "kstuff-lite",
-    "elfldr"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "websrv"
+      ],
+      "quote": "You need a jailbroken PS5 running [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv)",
+      "source": "https://github.com/kvaps/ProsperoWeb/blob/837753120e8f9e38c617b86db2274569c0a344e4/README.md?plain=1#L60"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "etaHEN, many jailbreak hosts, or a standalone elfldr all provide one",
+      "source": "https://github.com/kvaps/ProsperoWeb/blob/837753120e8f9e38c617b86db2274569c0a344e4/README.md?plain=1#L35"
+    }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/screenshots/host-drm-notice.png"
+  ]
 }

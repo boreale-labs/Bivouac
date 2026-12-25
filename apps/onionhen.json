@@ -4,6 +4,9 @@
   "name": "OnionHEN",
   "summary": "Toolbox and homebrew enabler for the PS5, in 28 languages",
   "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
   "repository": {
     "id": 1306169582,
     "name": "aydencharles/onionHEN"
@@ -24,9 +27,25 @@
     "Controller shortcuts",
     "120 Hz and variable refresh rate"
   ],
-  "goes_with": [
-    "elfldr",
-    "kstuff-ng"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "Run your PS5 jailbreak and start an external [`elfldr`](https://github.com/ps5-payload-dev/elfldr) on port **9021**.",
+      "source": "https://github.com/aydencharles/onionHEN/blob/a55e2eb1f2fecf79c4381e4b55c1c6e5bbe244ad/README.md?plain=1#L60"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "Load your own **`kstuff`** build (OnionHEN waits up to 30 seconds for `kstuff` and stops with a notice if it is missing).",
+      "source": "https://github.com/aydencharles/onionHEN/blob/a55e2eb1f2fecf79c4381e4b55c1c6e5bbe244ad/README.md?plain=1#L61"
+    }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/aydencharles/onionHEN#readme"
 }

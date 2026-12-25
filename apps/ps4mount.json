@@ -4,6 +4,9 @@
   "name": "PS4Mount",
   "summary": "Starts PS4 packages on the PS5 from a USB drive, without installing them",
   "category": "system",
+  "purposes": [
+    "game-mounter"
+  ],
   "repository": {
     "id": 1413908028,
     "name": "gasb07/ps4mount"
@@ -21,8 +24,33 @@
     "Applies the updates found beside the game",
     "Managed from a web page"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "An ELF loader listening on port **9021** to send the payload.",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L70"
+    }
   ],
   "risks": [
     {
@@ -55,5 +83,6 @@
       "where": "src/web.c#L25"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/gasb07/ps4mount#readme"
 }

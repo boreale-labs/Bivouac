@@ -4,6 +4,9 @@
   "name": "NX-Shell",
   "summary": "File manager with image and text viewers",
   "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
   "repository": {
     "id": 134896417,
     "name": "joel16/NX-Shell"
@@ -18,6 +21,11 @@
     "Copies, moves, renames and deletes files and folders",
     "Shows pictures: JPG, PNG, GIF, WEBP, PSD and more",
     "Also opens USB drives and the console's partitions"
+  ],
+  "shots": [
+    {
+      "url": "https://i.imgur.com/f43g1ya.jpg"
+    }
   ],
   "touches": {
     "read": "700aa486076c6353fd8245d930925a977612cf11",

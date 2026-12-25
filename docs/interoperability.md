@@ -31,9 +31,9 @@ Atom, sixty entries at most: each release, with its author's words, and each ris
 |---|---|
 | `<site>feed.xml` | everything |
 | `<site>apps/<console>/feed.xml` | a console: `switch`, `switch2`, `ps4` or `ps5` |
-| `<site>app/<id>/feed.xml` | one homebrew |
+| `<site>app/<id>/feed.xml` | one homebrew, in English only: what it tells is its author's own words |
 
-With a language's folder first (`<site>fr/feed.xml`), the same in that language.
+With a language's folder first (`<site>fr/feed.xml`), the first two in that language.
 
 ## The badges
 

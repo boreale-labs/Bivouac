@@ -4,13 +4,13 @@
   "name": "Snes9x for PS5",
   "summary": "Super Nintendo emulator, a port of Snes9x",
   "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
   "repository": {
     "id": 1403658157,
     "name": "MisterTemaki/snes9xPS5"
   },
-  "goes_with": [
-    "elfldr"
-  ],
   "logo": false,
   "files": [
     {
@@ -24,6 +24,35 @@
   "features": [
     "Shows the games on a shelf, with their covers",
     "Save states, cheats and RetroAchievements"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Snes9x",
+        "url": "https://github.com/snes9xgit/snes9x"
+      },
+      "quote": "Everything outside `ps5/` is the original Snes9x source, unchanged",
+      "source": "https://github.com/MisterTemaki/snes9xPS5/blob/51350a8d34c3b4884516991c0944168c5290b782/README.md?plain=1#L17"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "A jailbroken PS5 with **kstuff** (or kstuff-lite) and an **ELF loader** on port 9021: elfldr, etaHEN, or the",
+      "source": "https://github.com/MisterTemaki/snes9xPS5/blob/51350a8d34c3b4884516991c0944168c5290b782/README.md?plain=1#L219"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "A jailbroken PS5 with **kstuff** (or kstuff-lite) and an **ELF loader** on port 9021: elfldr, etaHEN, or the",
+      "source": "https://github.com/MisterTemaki/snes9xPS5/blob/51350a8d34c3b4884516991c0944168c5290b782/README.md?plain=1#L219"
+    }
   ],
   "reviewed": "2026-12-25"
 }

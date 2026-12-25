@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-fsr-framegen",
+  "name": "ps5-fsr-framegen",
+  "summary": "Doubles the frame rate of 30 frames per second games, with FSR 3",
+  "category": "system",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1478753340,
+    "name": "Darkatek7/ps5-fsr-framegen"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-fsr-framegen-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-25"
+}

@@ -4,6 +4,9 @@
   "name": "Payload Guest",
   "summary": "Menu that starts payloads from the console or a USB drive",
   "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
   "repository": {
     "id": 439152827,
     "name": "Al-Azif/ps4-payload-guest"

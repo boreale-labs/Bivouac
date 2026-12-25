@@ -4,6 +4,9 @@
   "name": "Ultrahand Overlay",
   "summary": "Overlay menu with packages of commands written by its users",
   "category": "overlays",
+  "purposes": [
+    "overlay-menu"
+  ],
   "repository": {
     "id": 645524681,
     "name": "ppkantorski/Ultrahand-Overlay"
@@ -24,12 +27,27 @@
     "Themes, sounds, wallpapers and a blurred view of the game"
   ],
   "docs": "https://github.com/ppkantorski/Ultrahand-Overlay/wiki",
-  "goes_with": [
-    "nx-ovlloader"
-  ],
   "logo": ".pics/ultrahand.png",
   "shots": [
     ".pics/slideshow.gif"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader"
+      ],
+      "quote": "Download and install the latest [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader).",
+      "source": "https://github.com/ppkantorski/Ultrahand-Overlay/blob/256ec2c90f2e7188f46026a7195e114605f27ee5/README.md?plain=1#L116"
+    },
+    {
+      "kind": "stands_in_for",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "replaces Tesla Menu directly. Existing Tesla overlays (`.ovl`) work as they are.",
+      "source": "https://github.com/ppkantorski/Ultrahand-Overlay/blob/256ec2c90f2e7188f46026a7195e114605f27ee5/README.md?plain=1#L16"
+    }
   ],
   "touches": {
     "read": "256ec2c90f2e7188f46026a7195e114605f27ee5",

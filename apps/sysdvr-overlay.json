@@ -4,6 +4,9 @@
   "name": "SysDVR Overlay",
   "summary": "Changes SysDVR's mode during a game",
   "category": "overlays",
+  "purposes": [
+    "screen-capture"
+  ],
   "repository": {
     "id": 340753654,
     "name": "Hartie95/sysdvr-overlay"
@@ -17,6 +20,24 @@
   "needs": "SysDVR, and an overlay menu, Tesla or Ultrahand",
   "shots": [
     "media/preview_off.jpg"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "sysdvr"
+      ],
+      "quote": "Setup [SysDVR](https://github.com/exelix11/SysDVR)",
+      "source": "https://github.com/Hartie95/sysdvr-overlay/blob/8aded84c262cc59b91118c194f53c911100d154d/README.md?plain=1#L6"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "This is a simple Tesla overlay to check and change the current mode of SysDVR.",
+      "source": "https://github.com/Hartie95/sysdvr-overlay/blob/8aded84c262cc59b91118c194f53c911100d154d/README.md?plain=1#L2"
+    }
   ],
   "reviewed": "2026-12-25"
 }

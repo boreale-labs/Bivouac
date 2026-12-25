@@ -4,6 +4,9 @@
   "name": "HearBridge PS5",
   "summary": "Plays the console's sound on Bluetooth headphones",
   "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
   "repository": {
     "id": 1408644516,
     "name": "X-F1REBALL-X/HearBridge-PS5"
@@ -20,8 +23,16 @@
     "Uses the console's own Bluetooth or a USB adapter",
     "Controlled from a web page"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "Send it to your ELF loader on port 9021.",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/blob/77fbf559897f36722dbd51bb23c307a198e6c0ca/README.md?plain=1#L43"
+    }
   ],
   "touches": {
     "read": "77fbf559897f36722dbd51bb23c307a198e6c0ca",
@@ -36,5 +47,11 @@
       "where": "src/http.c#L1283"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots": [
+    {
+      "path": "docs/img/ui-1.4.3-connection.png",
+      "version": "v1.4.3"
+    }
+  ]
 }

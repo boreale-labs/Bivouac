@@ -4,6 +4,9 @@
   "name": "NXThemes Installer",
   "summary": "Installs custom themes for the HOME menu",
   "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
   "repository": {
     "id": 150124830,
     "name": "exelix11/SwitchThemeInjector"
@@ -19,9 +22,6 @@
     "Installs .nxtheme files from the themes folder of the SD card",
     "Changes the background, colours and layout of the HOME menu",
     "Removes a theme from the same screen"
-  ],
-  "goes_with": [
-    "themezer-nx"
   ],
   "touches": {
     "read": "66ccc56c6370908cbc1b09059122004cbb6ee605",
@@ -42,5 +42,6 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/exelix11/SwitchThemeInjector#readme"
 }

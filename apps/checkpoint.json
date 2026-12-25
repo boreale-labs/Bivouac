@@ -4,6 +4,9 @@
   "name": "Checkpoint",
   "summary": "Backs up and restores game saves",
   "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
   "repository": {
     "id": 102637400,
     "name": "BernardoGiordano/Checkpoint"
@@ -22,6 +25,7 @@
     "Runs scripts, for example to sync backups with Google Drive",
     "Chooses other save folders for each game"
   ],
+  "shots_elsewhere": "https://github.com/BernardoGiordano/Checkpoint#readme",
   "touches": {
     "read": "740f221a853db784401458fe74276977afcfa8b0",
     "changes": [
