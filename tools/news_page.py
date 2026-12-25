@@ -4,6 +4,7 @@ latest week is open, those before it wait behind a button each. The authors' wor
 language: they are written once (notes()), and news.js asks for them when one is opened. It also filters
 the page by console and by the visitor's camp.
 """
+import json
 from datetime import date, timedelta
 
 import boreale_site as boreale
@@ -23,6 +24,7 @@ SHOWN = 120                 # homebrews of the page at most: the feeds and the l
 WEEK = 7                    # days open at first, then behind each button
 RISKS = 3                   # shown before the button that opens the others
 ARRIVALS = 6
+ARRIVED = 24                # of a console's homebrews that came in on one day: hundreds can, and its list has the others
 TURNS = 3
 OUT = 3                     # releases of a day
 FIRST = (journal.LEFT, journal.CLEARED, journal.BACK, journal.LEVEL)       # in a day
@@ -128,10 +130,16 @@ def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
 
 
 def arrivals(apps: list, catalog: dict, home: str, root: str) -> str:
-    """Those that came in that day, the most downloaded first; an icon each."""
-    items = [f'<li {data(app)}><a href="{home}app/{app["id"]}/">{tile(app, root)}<span>{text(app["name"])}</span></a></li>' for app in apps]
-    words = catalog["news_arrived"]
-    return f'<div class="arrivals"><h4 data-words="{attribute(words)}">{words.replace("{n}", str(len(apps)))}</h4>{folded(items, ARRIVALS, "arrived", catalog)}</div>'
+    """Those that came in that day, the most downloaded first; an icon each. The title counts them all, for each console too;
+    past ARRIVED for a console, its list is where the others are."""
+    each = {key: those for key in CONSOLES if (those := on(apps, key))}
+    shown = {app["id"] for those in each.values() for app in those[:ARRIVED]}
+    items = [f'<li {data(app)}><a href="{home}app/{app["id"]}/">{tile(app, root)}<span>{text(app["name"])}</span></a></li>' for app in apps if app["id"] in shown]
+    words, counts = catalog["news_arrived"], {"": len(apps), **{key: len(those) for key, those in each.items()}}
+    lists = "".join(f'<li data-consoles="{key}"><a href="{home}apps/{key}/">{catalog["console_see"].replace("{console}", CONSOLES[key])}</a></li>'
+                    for key, those in each.items() if len(those) > ARRIVED)
+    return (f'<div class="arrivals"><h4 data-words="{attribute(words)}" data-counts="{attribute(json.dumps(counts))}">{words.replace("{n}", str(len(apps)))}</h4>'
+            f'{folded(items, ARRIVALS, "arrived", catalog)}{f'<ul class="arrived-lists">{lists}</ul>' if lists else ""}</div>')
 
 
 def turn(one: dict, app: dict, index: dict, catalog: dict, home: str, root: str) -> str:
