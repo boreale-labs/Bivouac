@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-party-quiz",
+  "name": "Quiz",
+  "summary": "Party quiz: the question is on the TV and every player answers on a phone",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511558644,
+    "name": "duntik/tizen_game_quiz"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Quiz.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Ten kinds of rounds, up to 30 players",
+    "A one-remote mode for up to four players",
+    "A daily ten questions"
+  ],
+  "shots": [
+    "quiz/docs/screenshots/01-home-en.png",
+    "quiz/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-doodle-party",
+  "name": "Doodle Party",
+  "summary": "Drawing party game: one player draws on a phone, the strokes appear on the TV, the others guess",
+  "category": "games",
+  "purposes": [
+    "drawing",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511558258,
+    "name": "duntik/tizen_game_doodle"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "DoodleParty.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Guess the Drawing, for 2 to 12 players",
+    "Telephone mode, shown as an album at the end"
+  ],
+  "shots": [
+    "risovalka/docs/screenshots/01-home-en.png",
+    "risovalka/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

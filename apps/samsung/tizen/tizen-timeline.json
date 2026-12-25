@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-timeline",
+  "name": "Timeline",
+  "summary": "Party game: put events from history, science, film and music in order on one timeline",
+  "category": "games",
+  "purposes": [
+    "local-play",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1511581118,
+    "name": "duntik/tizen_game_timeline"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Timeline.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer or phone to install it from; phones are optional",
+  "features": [
+    "Three lives and a daily game with the remote",
+    "The family orders the same events on phones"
+  ],
+  "shots": [
+    "timeline/docs/screenshots/01-home-en.png",
+    "timeline/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

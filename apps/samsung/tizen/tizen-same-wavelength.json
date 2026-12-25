@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-same-wavelength",
+  "name": "Same Wavelength",
+  "summary": "Team guessing game on a spectrum: one clue, and the team turns the needle on the TV",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511589264,
+    "name": "duntik/tizen_game_wavelength"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "SameWavelength.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer or phone to install it from; phones are optional",
+  "features": [
+    "Plays with the remote alone or with phones",
+    "A co-op mode",
+    "Card sets written for English and Russian"
+  ],
+  "shots": [
+    "wavelength/docs/screenshots/01-home-en.png",
+    "wavelength/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

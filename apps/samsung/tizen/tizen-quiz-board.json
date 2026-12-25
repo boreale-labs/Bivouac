@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-quiz-board",
+  "name": "Quiz Board",
+  "summary": "Buzzer quiz on a board of themes and prices, with phones as buzzers and a host",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511580580,
+    "name": "duntik/tizen_game_quizboard"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "QuizBoard.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Six themes with five prices each",
+    "Cat in the bag, auction and a final with stakes",
+    "Playable without phones, 2 to 8 teams"
+  ],
+  "shots": [
+    "svoya/docs/screenshots/01-home-en.png",
+    "svoya/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

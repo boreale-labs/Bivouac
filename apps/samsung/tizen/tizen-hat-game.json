@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-hat-game",
+  "name": "Hat Game",
+  "summary": "Team word party game: Hat Game, Charades and Alias, with phones or the remote alone",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511557876,
+    "name": "duntik/tizen_game_hat"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "HatGame.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Three rounds with the same words",
+    "The secret word goes to the explainer's phone",
+    "Playable with the remote alone"
+  ],
+  "shots": [
+    "hat/docs/screenshots/01-home-en.png",
+    "hat/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}
