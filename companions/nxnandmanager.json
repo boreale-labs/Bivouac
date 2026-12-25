@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nxnandmanager",
+  "name": "NxNandManager",
+  "summary": "Backs up, restores, mounts and resizes the Switch's internal memory",
+  "repository": {
+    "id": 169323643,
+    "name": "eliboa/NxNandManager"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NxNandManager_v*_x64.zip"
+    }
+  ],
+  "know": "A wrong restore can keep the console from starting: make a full backup first. Its author no longer maintains it.",
+  "goes_with": [
+    "hekate"
+  ]
+}

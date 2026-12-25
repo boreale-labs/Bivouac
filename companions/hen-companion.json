@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hen-companion",
+  "name": "HEN Companion",
+  "summary": "Manages a PS4 from the phone: library, installs, saved games and screenshots",
+  "repository": {
+    "id": 1502133446,
+    "name": "iPedriNNz/Hen-Companion"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "hen-companion-v*.apk"
+    }
+  ],
+  "needs": "A PS4 running GoldHEN, on the same network"
+}

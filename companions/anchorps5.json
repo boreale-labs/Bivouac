@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "anchorps5",
+  "name": "AnchorPS5",
+  "summary": "A catalogue of PS5 homebrew that downloads the files, checks them and announces updates",
+  "repository": {
+    "id": 1400231348,
+    "name": "Kuroge/AnchorPS5"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "AnchorPS5_*.zip"
+    }
+  ],
+  "know": "Its author calls it an alpha version: much may change from one version to the next."
+}

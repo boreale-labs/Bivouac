@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ryu-ldn-nx",
+  "name": "ryu_ldn_nx",
+  "summary": "Plays local wireless games online, through Ryujinx's servers",
+  "repository": {
+    "id": 1133211788,
+    "name": "AstralEmu/RyuLdnNX"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "switch"
+  ],
+  "missing": [
+    "A version its author judges ready"
+  ],
+  "quote": "This project is still under development and is not ready for release yet.",
+  "source": "https://github.com/AstralEmu/RyuLdnNX#readme",
+  "know": "Its author asks testers to use a private server, never Ryujinx's official ones."
+}

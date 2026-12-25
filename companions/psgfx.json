@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psgfx",
+  "name": "PSGFX",
+  "summary": "Changes the icons, backgrounds and order of a PS5's home screen",
+  "repository": {
+    "id": 1398822198,
+    "name": "elripalda/psgfx"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSGFX-windows.zip"
+    }
+  ],
+  "needs": "PS5 Upload, open on the same PC and connected to the console",
+  "goes_with": [
+    "ps5upload"
+  ]
+}

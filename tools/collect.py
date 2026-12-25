@@ -30,6 +30,7 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import quote
 
+import aside
 import atlas
 import content
 import issues
@@ -317,6 +318,15 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
     return {entry["id"]: entry for entry in data[field]} if data.get("schema") == SCHEMA else {}
 
 
+def whole(folder: Path | None) -> dict:
+    """The last run's index; empty when there is none of this schema."""
+    try:
+        data = json.loads((folder / "index.json").read_text(encoding="utf-8")) if folder else {}
+    except (OSError, ValueError):
+        return {}
+    return data if data.get("schema") == SCHEMA else {}
+
+
 def due(wanted: list[dict], last: dict[str, dict], today: datetime.date) -> list[str]:
     """The repositories whose life is asked for in this run: those never read, then those read the longest ago.
     A life read less than FRESH days ago waits: each change to a sheet starts a run, and one life takes two or three of
@@ -397,7 +407,9 @@ def main() -> int:
     options.out.mkdir(parents=True, exist_ok=True)
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
-    write(options.out / "index.json", {"schema": SCHEMA, "date": today, "apps": found})
+    beside, unsure = aside.collect(repositories, whole(options.last), refused) if not options.only else ({}, [])
+    wrong += unsure
+    write(options.out / "index.json", {"schema": SCHEMA, "date": today, "apps": found, **beside})
     write(options.out / "report.json", {"schema": SCHEMA, "date": today, "sheets": len(wanted), "problems": wrong})
     write(options.out / "history.json", journal.add(history(found, options.last, today), before, found, now.strftime("%Y-%m-%dT%H:%M:%SZ")))
     known = previous(options.last, "report.json", "problems")

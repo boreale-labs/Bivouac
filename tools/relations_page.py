@@ -8,6 +8,7 @@ import json
 import re
 from pathlib import Path
 
+import aside_page
 import compare_page
 import relations
 import site_art as art
@@ -138,6 +139,8 @@ def needs(app: dict, index: dict, language: str, catalog: dict, home: str) -> st
         rows.append((f'<span class="danger crash">{art.WARNING}{catalog["rel_conflicts"]}</span>', f'<ul class="mates">{clash}</ul>{why}'))
     line("rel_port_of", "port_of")
     line("rel_ports", "ports", lambda one: where(apps[one["id"]]))
+    if near := aside_page.beside(app, index, catalog, home):
+        rows.append((catalog["mates_sheet"], f'<ul class="mates">{near}</ul>'))
     if not rows:
         return ""
     return f'<section class="section split" id="around">\n    <div class="section-head"><h2>{catalog["rel_title"]}</h2></div>\n    {landscape.rows(rows)}\n  </section>'
