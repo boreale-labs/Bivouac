@@ -30,6 +30,8 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
+| `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
+| `assets/choose.js` | on a console's list, the choice of those to compare |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself; the news' filters. The look is loaded on those two pages only |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
@@ -37,7 +39,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/news_page.py`](../tools/news_page.py) makes the news, from the releases and the journal ([`tools/journal.py`](../tools/journal.py)), [`tools/releases.py`](../tools/releases.py) the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/news_page.py`](../tools/news_page.py) makes the news, from the releases and the journal ([`tools/journal.py`](../tools/journal.py)), [`tools/releases.py`](../tools/releases.py) the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/compare_page.py`](../tools/compare_page.py) the page that compares and the ways to it, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -78,6 +80,18 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - A browser gives a folder (Chrome, Edge), a folder's files (Firefox, Safari, iOS from 18.4) or files chosen one by one. The page offers what the browser can do. A card can also be dropped.
 
 `known.json` is made by [`tools/card_page.py`](../tools/card_page.py) from the index's `programs[]` ([the format](../docs/format.md)). It is the site's own, not a format to read.
+
+## Comparing
+
+`compare/` puts two or three homebrews of one console side by side. A sheet leads there from those like it and from what can take its place, a list from its "Compare side by side" button.
+
+- **It names no winner.** It says what sets them apart, always in the same order: the documented risks, what each changes on the console, its level, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
+- **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A level stopped by an answer nobody has is said to be so. No documented risk does not mean no risk, and the page says it.
+- A line that is the same for all is folded away, behind a button that says how many. A documented risk, what is changed, the level, the upkeep, the system and the size never are.
+- Two sizes within a tenth of each other are the same. One grave risk weighs more than two lighter ones.
+- Two that cannot stay together, and one its author names as the successor of the other, are said before anything else.
+- The page holds the words only. The facts are those of `api/1/app/<id>.json`, the file other programs read, so comparing adds nothing to the site's weight for each homebrew.
+- What is compared is in the address, after the `#` ([its shape](../docs/interoperability.md#a-comparison)): the counter never gets it.
 
 ## Weight
 

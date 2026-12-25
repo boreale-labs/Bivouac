@@ -8,6 +8,7 @@ import json
 import re
 from pathlib import Path
 
+import compare_page
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
@@ -91,8 +92,10 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
         known = f'{marks(other, catalog, without_read=True)}{states(other, catalog) if one["how"] == "successor" else ""}{level_mark(other, catalog)}' if other else ""
         too = f'<p class="left-too">{catalog["rel_too_archived" if other["upkeep"]["state"] == "archived" else "rel_too_quiet"]}</p>' if other and left(other) else ""
         lines.append(f'<li>{mate(one, apps, home, root)}<small>{how}{known}</small>{too}</li>')
+    way = compare_page.way(app, [apps[one["id"]] for one in found if one.get("id") in apps])
+    compare = f'<p><a class="textlink" href="{home}{way}">{catalog["cmp_do"]}</a></p>' if way else ""
     title = catalog["rel_left"] if ended else catalog["rel_instead"]
-    body = (f'<h3>{catalog["rel_instead"]}</h3>' if ended else "") + f'<ul>{"".join(lines)}</ul>' if lines else f'<p>{catalog["rel_nothing"]}</p>'
+    body = (f'<h3>{catalog["rel_instead"]}</h3>' if ended else "") + f'<ul>{"".join(lines)}</ul>{compare}' if lines else f'<p>{catalog["rel_nothing"]}</p>'
     return f'<section class="instead" aria-labelledby="instead"><h2 id="instead">{title}</h2>{why}{body}</section>'
 
 
@@ -155,7 +158,8 @@ def similar(app: dict, index: dict, language: str, catalog: dict, known: dict, h
     console = next(iter(consoles)) if len(consoles) == 1 else ""
     show = lambda some: listing(some, language, catalog, known, home, console=console)   # noqa: E731
     rest = f'<details class="more-apps"><summary>{catalog["s_more"].replace("{n}", str(len(found) - SHOWN))}</summary>{show(found[SHOWN:])}</details>' if len(found) > SHOWN else ""
-    return (f'<section class="section" id="also">\n    <div class="section-head"><h2>{catalog["rel_similar"]}</h2><p>{catalog["rel_similar_text"]}</p></div>\n    '
+    return (f'<section class="section" id="also">\n    <div class="section-head"><h2>{catalog["rel_similar"]}</h2><p>{catalog["rel_similar_text"]}</p>'
+            f'<p><a class="button" href="{home}{compare_page.way(app, found)}">{catalog["cmp_do"]}</a></p></div>\n    '
             f'{show(found[:SHOWN])}{rest}\n  </section>')
 
 

@@ -65,6 +65,14 @@ In the browser, the camp is in `localStorage`, under `bivouac-camp`:
 
 Each key is `<id>@<console>`, each value the version last looked at. `looked` holds, for the same keys, the `at` of `changes.json` at that moment: a risk documented since is new to the visitor. Without it, what is new starts from the next visit. The site leaves a newer `schema` untouched. A browser keeps it for one address: a camp does not follow the site to another domain by itself, its link does.
 
+## A comparison
+
+```
+<site>compare/#switch=jksv,checkpoint,edizon
+```
+
+One console, then two or three ids separated by commas: Bivouac puts them side by side, the risks first. An id it does not have for that console is said to be missing, and the others are compared. With one id, the visitor is offered those like it. `<site>` can be a language's (`<site>fr/`). What follows the `#` is not sent; the page then reads those homebrews' files under `api/1/app/`, as any program would.
+
 ## Searching
 
 `<site>#find=<words>` opens the search over every console on those words, and `&on=<console>` on one of them; what follows the `#` is sent to no server. `<site>` can be a language's (`<site>fr/`). `<site>apps/<console>/?q=<words>` opens a console's list on those words; `category`, `state=up`, `level` and `sort` work the same way. `<site>opensearch.xml` lets a browser search Bivouac from its address bar. The pages carry [schema.org](https://schema.org) facts (`SoftwareApplication`, `Dataset`), without ratings, since nobody gives any.
