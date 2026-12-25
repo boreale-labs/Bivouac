@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kaihen",
+  "name": "kaiHEN",
+  "summary": "Opens the Switch 2 to homebrew, plugins and game mods",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1456836355,
+    "name": "ouncebrew/kaihen"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiHEN-*.zip"
+    }
+  ],
+  "know": "Still in progress. A malicious homebrew could make the console unusable, and fake copies circulate: take it here only.",
+  "reviewed": "2026-12-25"
+}

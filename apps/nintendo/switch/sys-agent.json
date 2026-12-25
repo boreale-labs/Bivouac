@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "sys-agent",
+  "name": "sys-agent",
+  "summary": "Lets a computer send button presses and read memory over the network",
+  "category": "system",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1334710458,
+    "name": "leolovenet/sys-agent"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-agent-v*.zip"
+    }
+  ],
+  "know": "It takes the place of sys-botbase: keep a copy of its folder before you install it.",
+  "features": [
+    "Presses buttons and touches the screen from a computer",
+    "Reads and writes a running game's memory",
+    "Sends pictures of the screen"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-botbase"
+      ],
+      "adds": "Searches the memory on the console, alongside Atmosphère's cheats",
+      "quote": "process-memory backend that can coexist with Atmosphère cheats.",
+      "source": "https://github.com/leolovenet/sys-agent/blob/80ad14004a24dcfb7e47abd5c92fc462742b32e4/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

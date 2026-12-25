@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "pfbneo",
+  "name": "pfbneo",
+  "summary": "Plays arcade games with FinalBurn Neo, with covers and lists of games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 150459712,
+    "name": "Cpasjuste/pemu"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pfbneo.nro"
+    },
+    {
+      "console": "ps4",
+      "file": "IV0001-PFBN00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The games, which it does not provide",
+  "know": "The same project also publishes emulators for the Mega Drive, the Game Boy Advance, the NES and the SNES.",
+  "reviewed": "2026-12-25"
+}

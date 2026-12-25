@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "ps5-game-compressor-keieksof",
+  "name": "PS5 Game Compressor (keieksof)",
+  "summary": "Compresses the games ShadowMountPlus uses, to save space",
+  "category": "files",
+  "purposes": [
+    "game-images"
+  ],
+  "repository": {
+    "id": 1409314816,
+    "name": "keieksof/PS5-Game-Compressor"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "game-compressor.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Checks the result and can undo it",
+    "Moves games between the console and a USB drive",
+    "Goes on when the page is closed"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ps5-game-compressor"
+      ],
+      "adds": "Works with firmware 13.60 and ShadowMountPlus 1.7",
+      "quote": "Firmware 13.60 + ShadowMountPlus 1.7 support",
+      "source": "https://github.com/keieksof/PS5-Game-Compressor/blob/ce2f160fc7aa4ae85c5a1de32a0038dd15a61846/README.md?plain=1#L11"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "mounted through ShadowMountPlus: pick a title, choose an action, and let the PS5",
+      "source": "https://github.com/keieksof/PS5-Game-Compressor/blob/ce2f160fc7aa4ae85c5a1de32a0038dd15a61846/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

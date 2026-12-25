@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switchagent",
+  "name": "SwitchAgent",
+  "summary": "Sorts the user's own packages and mods, then sends them to the Switch over USB",
+  "repository": {
+    "id": 1372652127,
+    "name": "Steklorez/SwitchAgent"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SwitchAgent-Setup-x64.exe"
+    }
+  ],
+  "needs": "DBI on the console, which is not listed here"
+}

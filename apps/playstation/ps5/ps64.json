@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps64",
+  "name": "PS64",
+  "summary": "Emulates the Commodore 64 and VIC-20, or shows a real C64 Ultimate on the PS5",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1424454433,
+    "name": "dantaipan/PS64"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA06464.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Plays C64 music files (SID)",
+    "Drives a C64 Ultimate from the controller, with an on-screen keyboard"
+  ],
+  "reviewed": "2026-12-25"
+}

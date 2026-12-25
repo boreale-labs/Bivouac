@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "artemis-switch",
+  "name": "Artemis Switch",
+  "summary": "Plays a computer's games over the network, with Sunshine",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1327917543,
+    "name": "antoinebou12/Artemis-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Artemis-Switch.nro"
+    }
+  ],
+  "know": "Under development: some functions are still to be confirmed on a console.",
+  "features": [
+    "Settings can be saved as profiles and shared",
+    "Shows the speed and delays of the stream over the game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "moonlight-switch"
+      ],
+      "adds": "Enlarges and sharpens the picture, and keeps settings for each computer",
+      "quote": "Moonlight-Switch fork with FSR/RCAS, stream profiles, and Switch presentation.",
+      "source": "https://github.com/antoinebou12/Artemis-Switch/blob/75e15aeabc1496a5ffd24e4e434370a412e8a015/README.md?plain=1#L105"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/antoinebou12/Artemis-Switch#readme",
+  "reviewed": "2026-12-25"
+}

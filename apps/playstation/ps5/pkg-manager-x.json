@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "pkg-manager-x",
+  "name": "PKG Manager X",
+  "summary": "Installs the user's own packages from a USB drive or the network",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1387147073,
+    "name": "bsk193/pkg-manager-x"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pkg-manager-x_v*_ps5.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps4",
+      "file": "pkg-manager-x_v*_ps4.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The PS4 version is experimental, says its author.",
+  "features": [
+    "Shows which packages the console cannot install, and why",
+    "Reads USB drives and shared folders"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ps5-pkg-manager"
+      ],
+      "adds": "Also installs from a web server, and has a version for the PS4",
+      "quote": "**HTTP / HTTPS sources**: install straight from a web server",
+      "source": "https://github.com/bsk193/pkg-manager-x/blob/04c54c33a55b34da82aa4645ef2bcce28efa9cee/README.md?plain=1#L11"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

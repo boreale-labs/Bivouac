@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ps5-payload-manager-ng",
+  "name": "Payload Manager NG",
+  "summary": "Stores payloads and starts them, from a web page",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1483425549,
+    "name": "corgan2222/ps5-payload-manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pldmgr-ng_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Shows whether a payload supports the console's system version",
+    "Takes payloads from any GitHub repository you give it",
+    "Starts payloads by group"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ps5-payload-manager"
+      ],
+      "adds": "Also installs apps, and offers a list of about 240 payloads",
+      "quote": "about 240 payloads with categories, ports and GitHub stars",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/blob/cbe43dd452a1d7501c92a86f0660db37062fd189/README.md?plain=1#L17"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/corgan2222/ps5-payload-manager#readme",
+  "reviewed": "2026-12-25"
+}

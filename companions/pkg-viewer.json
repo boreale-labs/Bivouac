@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "pkg-viewer",
+  "name": "PKG Viewer",
+  "summary": "Shows the cover, version and required firmware of a game file, without extracting it",
+  "repository": {
+    "id": 1368794432,
+    "name": "Loopayeh/pkg-viewer"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4",
+    "ps5",
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PKGViewer-Setup-*.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PKGViewer-macOS-arm64-v*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PKGViewer-linux-*.tar.gz"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "slay-the-switch",
+  "name": "Slay the Switch",
+  "summary": "A deckbuilding card game with short runs, on a map that changes each time",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1227526479,
+    "name": "omueller5/SlayTheSwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "slaytheswitch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

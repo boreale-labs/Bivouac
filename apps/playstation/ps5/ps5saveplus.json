@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "ps5saveplus",
+  "name": "PS5Save+",
+  "summary": "Copies your saves to a USB drive by itself every day",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1466847384,
+    "name": "jolissipo/PS5SavePlus"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5saveplus_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "A beta: keep another copy of the saves that matter.",
+  "features": [
+    "PS5, PS4 and emulator saves",
+    "Asks for a code shown on the console before any change",
+    "Takes over the backups made with PS5Save"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ps5save"
+      ],
+      "adds": "Is set up from a web page, and handles several USB drives",
+      "quote": "by adding a local web dashboard, multi-USB management and built-in payload updates",
+      "source": "https://github.com/jolissipo/PS5SavePlus/blob/c4a11d3add0705cf8b3b541fbc3d86d647719a10/README.md?plain=1#L15"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/jolissipo/PS5SavePlus#readme",
+  "reviewed": "2026-12-25"
+}

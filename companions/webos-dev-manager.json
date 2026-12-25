@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "webos-dev-manager",
+  "name": "webOS Dev Manager",
+  "summary": "Installs and removes apps on an LG TV, and opens its files",
+  "repository": {
+    "id": 369537779,
+    "name": "webosbrew/dev-manager-desktop"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "webos"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "webOS.Dev.Manager_*_x64_en-US.msi"
+    },
+    {
+      "runs_on": "macos",
+      "file": "webOS.Dev.Manager_*_universal.dmg"
+    },
+    {
+      "runs_on": "linux",
+      "file": "webos-dev-manager_*_amd64.AppImage"
+    },
+    {
+      "runs_on": "android",
+      "file": "webOS.Dev.Manager_*_universal.apk"
+    }
+  ],
+  "needs": "A TV in developer mode, or rooted"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-lan-play-all-in-one",
+  "name": "switch-lan-play all-in-one",
+  "summary": "Plays local multiplayer over the internet, with no computer in between",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1240129630,
+    "name": "shaklinedj/switch-lan-play---5.5"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-lan-play-all-in-one-v*.zip"
+    }
+  ],
+  "needs": "The address of a relay server, and Atmosphère 1.11.0 or later",
+  "reviewed": "2026-12-25"
+}

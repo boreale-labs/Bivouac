@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "orbisextract",
+  "name": "OrbisExtract",
+  "summary": "Takes the files out of the user's own PS4 packages, updates included",
+  "repository": {
+    "id": 1430907317,
+    "name": "flugeru/OrbisExtract"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OrbisExtract-*-windows-x64-setup.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "OrbisExtract-*-x86_64.appimage"
+    },
+    {
+      "runs_on": "android",
+      "file": "OrbisExtract-*-signed.apk"
+    }
+  ]
+}

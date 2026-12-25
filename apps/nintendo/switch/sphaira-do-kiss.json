@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sphaira-do-kiss",
+  "name": "Sphaira (do-kiss)",
+  "summary": "Homebrew menu with a file browser, themes and an installer",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1294554412,
+    "name": "do-kiss/sphaira-Update"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sphaira.nro"
+    }
+  ],
+  "features": [
+    "Starts homebrew, and marks favourites",
+    "Browses files, on the SD card and on USB drives",
+    "Installs the packages the user provides"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sphaira"
+      ],
+      "adds": "Sorts files by type and by date, in the same order in both panes",
+      "quote": "new sorting options for file type and modification date, and synchronized sorting across both panes",
+      "source": "https://github.com/do-kiss/sphaira-Update/releases/tag/v1.4.0"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/do-kiss/sphaira-Update#readme",
+  "reviewed": "2026-12-25"
+}

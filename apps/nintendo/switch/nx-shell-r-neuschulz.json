@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "nx-shell-r-neuschulz",
+  "name": "NX-Shell (r-neuschulz)",
+  "summary": "File manager with image and text viewers",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1135006754,
+    "name": "r-neuschulz/NX-Shell"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Shell-v*.nro"
+    }
+  ],
+  "features": [
+    "Copies, moves, renames and deletes files and folders",
+    "Shows pictures: JPG, PNG, GIF, WEBP, PSD and more",
+    "Extracts ZIP, RAR, 7z and TAR archives"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx-shell"
+      ],
+      "adds": "Installs NSP and NRO files on the HOME menu",
+      "quote": "Installs NSP and NRO files to the homescreen.",
+      "source": "https://github.com/r-neuschulz/NX-Shell/blob/1eaa6b98ede762e66fe454ce5d1337807ec785a1/README.md?plain=1#L20"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/r-neuschulz/NX-Shell#readme",
+  "touches": {
+    "read": "1eaa6b98ede762e66fe454ce5d1337807ec785a1",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.cpp#L193"
+      },
+      {
+        "what": "titles",
+        "where": "source/tabs/filebrowser.cpp#L605"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

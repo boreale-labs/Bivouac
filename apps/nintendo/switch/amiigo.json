@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "amiigo",
+  "name": "Amiigo",
+  "summary": "Creates virtual amiibo figures on the console and chooses the one emuiibo shows to games",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 214553821,
+    "name": "CompSciOrBust/Amiigo"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Amiigo.nro"
+    }
+  ],
+  "needs": "emuiibo",
+  "reviewed": "2026-12-25"
+}

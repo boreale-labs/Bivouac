@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cs2sx",
+  "name": "CS2SX",
+  "summary": "Turns a C# program into a Switch homebrew",
+  "repository": {
+    "id": 1189972817,
+    "name": "cybercom684/CS2SX"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "CS2SX_NET*_x64.zip"
+    }
+  ],
+  "needs": "The .NET 8 SDK and devkitPro"
+}

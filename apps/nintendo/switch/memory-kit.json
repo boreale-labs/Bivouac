@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "memory-kit",
+  "name": "Memory Kit",
+  "summary": "Changes how much memory Atmosphère and the overlays get",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1110280848,
+    "name": "ppkantorski/Memory-Kit"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Memory.Kit.zip"
+    }
+  ],
+  "needs": "Ultrahand Overlay 2.2.1 or later",
+  "reviewed": "2026-12-25"
+}

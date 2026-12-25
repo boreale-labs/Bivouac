@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-free-radio-fm",
+  "name": "Free Radio FM",
+  "summary": "Adds a station with your own music to the radio of GTA VI",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "internet-radio",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1492401987,
+    "name": "corgan2222/PS5-Free-Radio-FM"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gta6-free-radio-fm.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "GTA VI 01.002.001, an ELF loader and ps5-mvfg",
+  "know": "Its author tested it on firmware 12.20.",
+  "reviewed": "2026-12-25"
+}

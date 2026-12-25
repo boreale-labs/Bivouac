@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "acnh-power-pockets",
+  "name": "ACNH Power Pockets",
+  "summary": "Edits your Animal Crossing: New Horizons save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1454033079,
+    "name": "chatelp/ACNH-Power-Pockets"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ACNH-Power-Pockets-v*.zip"
+    }
+  ],
+  "needs": "Animal Crossing: New Horizons",
+  "know": "An edit can damage the island for good: copy a backup of the save before each use.",
+  "features": [
+    "Edits every resident's pockets, Bells and Nook Miles",
+    "Puts your own designs on the island's flag",
+    "Backs up the save before each change"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "acnh-save-editor"
+      ],
+      "adds": "Fills the pockets quickly, and shows every change before it is written",
+      "quote": "**Fill your pockets fast, and see every change before a single byte is written.**",
+      "source": "https://github.com/chatelp/ACNH-Power-Pockets/blob/e610325a04bb231ae408245d572bb8736a7e5b08/README.md?plain=1#L5"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/chatelp/ACNH-Power-Pockets#readme",
+  "reviewed": "2026-12-25"
+}

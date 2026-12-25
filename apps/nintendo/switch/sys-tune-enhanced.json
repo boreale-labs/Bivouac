@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "sys-tune-enhanced",
+  "name": "sys-tune-enhanced",
+  "summary": "Plays music in the background",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1018764995,
+    "name": "IsolatedNix/sys-tune-enhanced"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-tune-enhanced-*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Plays MP3, FLAC and WAV files from the SD card",
+    "Is controlled from an overlay, without leaving the game",
+    "Keeps the playlist after a restart, and can play as the console starts"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-tune"
+      ],
+      "adds": "Plays a different playlist for each game",
+      "quote": "allows every title id to load their own unique playlist.",
+      "source": "https://github.com/IsolatedNix/sys-tune-enhanced/blob/8ce62e9a20ceb84f65c9f2828b69885a3e541132/README.md?plain=1#L11"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/IsolatedNix/sys-tune-enhanced#readme",
+  "touches": {
+    "read": "8ce62e9a20ceb84f65c9f2828b69885a3e541132",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

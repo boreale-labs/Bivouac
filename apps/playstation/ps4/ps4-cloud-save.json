@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "ps4-cloud-save",
+  "name": "PS4 Cloud Save",
+  "summary": "Moves PS4 saves from one console to another through Google Drive",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1404659375,
+    "name": "znichka-apps/ps4-save-sync"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PS4-Cloud-Save-by-Znichka-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "It can crash during a restore, says its author: keep another copy of the save.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "apollo-ps4"
+      ],
+      "adds": "Sends saves to Google Drive, and restores them on another PS4",
+      "quote": "PS4 Cloud Save by Znichka moves PS4 saves between consoles through Google",
+      "source": "https://github.com/znichka-apps/ps4-save-sync/blob/e29d6a8ebd53d6998db9718f479860e554364cb2/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

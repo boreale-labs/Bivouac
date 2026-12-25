@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-usb-formatierer",
+  "name": "USB-Formatierer",
+  "summary": "Formats, checks and copies USB drives on the PS5",
+  "category": "files",
+  "purposes": [
+    "storage-space",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1416253307,
+    "name": "strongt1me/ps5-usb-formatierer"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "usb_format.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Formatting erases the drive you choose.",
+  "features": [
+    "Finds drives that claim more space than they have",
+    "Saves a whole drive to a file and restores it"
+  ],
+  "reviewed": "2026-12-25"
+}

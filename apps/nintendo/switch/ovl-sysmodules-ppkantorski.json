@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "ovl-sysmodules-ppkantorski",
+  "name": "ovl-sysmodules (ppkantorski)",
+  "summary": "Turns system modules on and off from an overlay",
+  "category": "overlays",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 865799765,
+    "name": "ppkantorski/ovl-sysmodules"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ovlSysmodules.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Lists the installed system modules",
+    "Starts or stops one without a restart",
+    "Chooses which ones start with the console"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ovl-sysmodules"
+      ],
+      "adds": "Asks a module to stop cleanly before forcing it",
+      "quote": "Graceful shutdown: sysmodules can ask to be stopped cleanly over IPC instead of being force-closed",
+      "source": "https://github.com/ppkantorski/ovl-sysmodules/blob/6f1544128e834dc15df176b81cfd28732c3478a8/README.md?plain=1#L22"
+    }
+  ],
+  "touches": {
+    "read": "6f1544128e834dc15df176b81cfd28732c3478a8",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/gui_main.cpp#L300"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

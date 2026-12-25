@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "garagenx",
+  "name": "GarageNX",
+  "summary": "Looks after files, installed games and storage, over USB or the network too",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "title-manager",
+    "ftp-server",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1302310121,
+    "name": "robzilla10001/GarageNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "GarageNX-*.7z"
+    }
+  ],
+  "know": "Its author only publishes test versions so far.",
+  "reviewed": "2026-12-25"
+}

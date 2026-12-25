@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "swizard",
+  "name": "SWizard",
+  "summary": "Sends the user's own packages from a Mac to the Switch, over USB or Wi-Fi",
+  "repository": {
+    "id": 1200676429,
+    "name": "Flagrare/swizard"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "SWizard-v*-macos-arm64.zip"
+    }
+  ],
+  "needs": "DBI on the console, which is not listed here"
+}

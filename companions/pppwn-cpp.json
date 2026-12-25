@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "pppwn-cpp",
+  "name": "PPPwn C++",
+  "summary": "Runs the PPPwn exploit on a PS4 from a computer or a small board",
+  "repository": {
+    "id": 796768691,
+    "name": "xfangfang/PPPwn_cpp"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "x86_64-windows-gnu.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "aarch64-macos-none.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "x86_64-linux-musl.zip"
+    },
+    {
+      "runs_on": "board",
+      "file": "aarch64-linux-musl.zip"
+    }
+  ],
+  "needs": "A network cable between the two"
+}

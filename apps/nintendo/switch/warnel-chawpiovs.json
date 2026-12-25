@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "warnel-chawpiovs",
+  "name": "Warnel Chawpiovs",
+  "summary": "A cooperative card game against a villain, for one to four heroes",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1072032369,
+    "name": "frwololo/warnel-chawpiovs"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "WarnelChawpiovs_*_Switch.zip"
+    }
+  ],
+  "know": "On its first start, it downloads the cards and their pictures: it needs the internet.",
+  "reviewed": "2026-12-25"
+}

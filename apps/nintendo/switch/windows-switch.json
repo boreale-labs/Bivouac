@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "windows-switch",
+  "name": "Windows Switch",
+  "summary": "Starts Windows 10 or 11 from the SD card",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "windows"
+  ],
+  "repository": {
+    "id": 1453843658,
+    "name": "DanilKhmyrov/windows-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "windows-switch-arm64-loader-v*.zip"
+    }
+  ],
+  "needs": "hekate, your own copy of Windows and the drivers of the same release",
+  "know": "A research project for developers, tested on one console only, an OLED model.",
+  "reviewed": "2026-12-25"
+}
