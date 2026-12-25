@@ -4,6 +4,10 @@
   "name": "Jelly5",
   "summary": "Client for a Jellyfin or Emby server",
   "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
   "repository": {
     "id": 1403635094,
     "name": "02dnot/Jelly5"

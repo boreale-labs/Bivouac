@@ -4,6 +4,9 @@
   "name": "QuakespasmNX (thorhax)",
   "summary": "Quake on the Quakespasm engine",
   "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
   "repository": {
     "id": 1353525696,
     "name": "Thorhax/Quakespasm-NX-Modern"
@@ -19,5 +22,15 @@
     }
   ],
   "needs": "The data files of Quake or of its shareware version",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Quakespasm"
+      },
+      "quote": "Switch port of [Quakespasm](http://quakespasm.sourceforge.net/).",
+      "source": "https://github.com/Thorhax/Quakespasm-NX-Modern/blob/0d0b39022c8b7689760018d5e24035081f62023f/README.md?plain=1#L2"
+    }
+  ]
 }

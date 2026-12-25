@@ -4,6 +4,9 @@
   "name": "nx.js",
   "summary": "Runs homebrew written in JavaScript",
   "category": "system",
+  "purposes": [
+    "homebrew-loader"
+  ],
   "repository": {
     "id": 637703073,
     "name": "TooTallNate/nx.js"

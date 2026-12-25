@@ -4,6 +4,10 @@
   "name": "Playfin",
   "summary": "Client for a Jellyfin server",
   "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
   "repository": {
     "id": 1422897649,
     "name": "LowganDev/PlayfinPS4"

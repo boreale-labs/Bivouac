@@ -4,6 +4,9 @@
   "name": "IZ2S Cheese",
   "summary": "Finds, installs and updates homebrew on the Switch 2",
   "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
   "repository": {
     "id": 1461504332,
     "name": "byizmysh/iz2s-cheese"

@@ -4,6 +4,9 @@
   "name": "FPSLocker",
   "summary": "Sets a game's frame rate and the screen's refresh rate",
   "category": "overlays",
+  "purposes": [
+    "frame-rate"
+  ],
   "repository": {
     "id": 610834223,
     "name": "masagrator/FPSLocker"
@@ -21,10 +24,23 @@
     "Downloads the settings that some games need to go above 30 frames per second",
     "Speaks English, French, German, Russian, Portuguese and Chinese"
   ],
-  "goes_with": [
-    "saltynx",
-    "ultrahand-overlay",
-    "sys-clk"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "saltynx"
+      ],
+      "quote": "[My fork of SaltyNX, version 2.1.0+](https://github.com/masagrator/SaltyNX/releases)",
+      "source": "https://github.com/masagrator/FPSLocker/blob/f96ab63971c795674d1f3515bc5be5e68da61f1c/README.md?plain=1#L14"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "Tesla environment: [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay/releases)",
+      "source": "https://github.com/masagrator/FPSLocker/blob/f96ab63971c795674d1f3515bc5be5e68da61f1c/README.md?plain=1#L15"
+    }
   ],
   "reviewed": "2026-12-25"
 }

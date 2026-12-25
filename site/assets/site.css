@@ -221,6 +221,27 @@ h1, h2, h3 { hyphens: auto; }
 @media (forced-colors: active) { .state i, .only span::before { forced-color-adjust: none; } .tile { border: 1px solid; } }
 @media print { .filters, .finder { display: none; } }
 
+/* ---- The authors: those with several homebrews on cards, the others by name. */
+.trail-line a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); }
+.author .lede b { font-weight: 600; }
+.author .was { margin-top: 6px; color: var(--muted); }
+.author-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 20px; padding: 0; list-style: none; }
+.author-cards a { display: grid; gap: 2px; height: 100%; padding: 22px; border-radius: var(--round-card); background: var(--surface); color: var(--text); text-decoration: none; }
+.author-cards strong { margin-top: 14px; overflow-wrap: anywhere; font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
+.author-cards a > span:last-child { color: var(--muted); }
+.icons { display: flex; gap: 6px; }
+.icons .tile { width: 40px; height: 40px; }
+@media (hover: hover) { .author-cards a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
+@media (max-width: 600px) {
+  .author-cards { gap: 10px; } .author-cards a { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 14px 16px; border-radius: 22px; }
+  .author-cards strong { margin: 0; } .author-cards .icons { grid-area: 1 / 2 / 3; gap: 4px; } .author-cards .tile { width: 32px; height: 32px; border-radius: 9px; }
+  .author-cards .tile:nth-child(n + 4) { display: none; }
+}
+.author-names { columns: 3 260px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
+.author-names li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; min-height: 48px; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.author-names a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; overflow-wrap: anywhere; }
+.author-names .made { color: var(--muted); font-size: 0.9375rem; font-weight: 400; }
+
 /* ---- The camp (camp.js): a tent beside each homebrew, pitched when the visitor keeps it. */
 .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) minmax(150px, auto) 150px 44px; }
 .app.with-pitch .pitch { grid-area: 1 / 5; }

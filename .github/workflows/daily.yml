@@ -9,7 +9,7 @@ on:
   # A sheet added, corrected or withdrawn shows at once
   push:
     branches: [main]
-    paths: [ "apps/**", "withdrawn.json", "tools/collect.py", "tools/content.py", "tools/github.py", "tools/issues.py", "tools/life.py", "tools/notes.py", "tools/pictures.py", "tools/playstation.py", "tools/programs.py", "tools/quality.py", "tools/sheets.py", "tools/table.py" ]
+    paths: [ "apps/**", "withdrawn.json", "tools/collect.py", "tools/content.py", "tools/github.py", "tools/issues.py", "tools/life.py", "tools/notes.py", "tools/pictures.py", "tools/playstation.py", "tools/programs.py", "tools/quality.py", "tools/relations.py", "tools/sheets.py", "tools/table.py" ]
 
 permissions:
   contents: read

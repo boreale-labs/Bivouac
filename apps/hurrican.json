@@ -4,6 +4,9 @@
   "name": "Hurrican",
   "summary": "Side-scrolling shooter in the spirit of Turrican",
   "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
   "repository": {
     "id": 175542867,
     "name": "rsn8887/Hurrican"
@@ -21,5 +24,15 @@
       }
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Hurrican"
+      },
+      "quote": "This is my Switch port of Hurrican, a freeware jump and shoot game created by Poke53280",
+      "source": "https://github.com/rsn8887/Hurrican/blob/a75441a2bba854c5f69534b30c714a1705cc9fb9/readme.md?plain=1#L3"
+    }
+  ]
 }

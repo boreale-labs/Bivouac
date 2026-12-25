@@ -4,6 +4,10 @@
   "name": "chiral-ftp",
   "summary": "File manager and FTP client and server",
   "category": "files",
+  "purposes": [
+    "file-manager",
+    "ftp-server"
+  ],
   "repository": {
     "id": 1422848207,
     "name": "Herbrax/Chiral-FTP"

@@ -57,7 +57,7 @@ def gravest(sheet: dict) -> str | None:
 def row(sheet: dict, file: dict, raw: bytes) -> dict:
     """What a list says of a homebrew: enough for a screen of them, and to know that one changed."""
     links = sheet.get("links") or {}
-    after = next((one["id"] for one in links.get("replacements") or [] if one.get("id")), None)
+    after = next((one["id"] for one in links.get("replacements") or [] if one.get("id") and one.get("how") != "alternative"), None)
     line = {
         "id": sheet["id"], "rev": digest(raw)[:16], "name": sheet["name"], "summary": sheet["summary"],
         "category": sheet.get("category"), "author": (sheet.get("owner") or {}).get("login"),

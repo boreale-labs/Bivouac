@@ -4,6 +4,9 @@
   "name": "nexHEN",
   "summary": "Homebrew enabler for the PS4 and the PS5, with the same toolbox on both",
   "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
   "repository": {
     "id": 1404221918,
     "name": "ItsJokerZz/nexHEN"
@@ -34,6 +37,25 @@
     "Cheats, patches and a package installer",
     "Folders on the PS5's home screen",
     "Restarts from its toolbox, without a reboot"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "**PS5**: send `nexHEN-PS5.elf` to an ELF loader on port 9021.",
+      "source": "https://github.com/ItsJokerZz/nexHEN/blob/c8c04e5f5341e568cd44eaf33918e67bade279f9/README.md?plain=1#L72"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "kstuff-ng"
+      ],
+      "quote": "Core HEN features such as fake PKG support rely on kstuff on both consoles.",
+      "source": "https://github.com/ItsJokerZz/nexHEN/blob/c8c04e5f5341e568cd44eaf33918e67bade279f9/README.md?plain=1#L67"
+    }
   ],
   "touches": {
     "read": "c8c04e5f5341e568cd44eaf33918e67bade279f9",

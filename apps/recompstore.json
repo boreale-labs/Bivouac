@@ -4,6 +4,9 @@
   "name": "RecompStore",
   "summary": "Finds, installs and updates PS5 ports, emulators and apps",
   "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
   "repository": {
     "id": 1416453328,
     "name": "elripalda/RecompStore"
@@ -22,10 +25,33 @@
     "Saves and settings stay after an update",
     "Can be driven from a phone"
   ],
-  "goes_with": [
-    "shadowmountplus",
-    "kstuff-ng",
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "A jailbroken PS5 with **kstuff**",
+      "source": "https://github.com/elripalda/RecompStore/blob/7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc/README.md?plain=1#L77"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "A payload loader on port 9021, such as **etaHEN** or **elfldr**",
+      "source": "https://github.com/elripalda/RecompStore/blob/7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc/README.md?plain=1#L78"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "**ShadowMountPlus 1.7 Beta 5** or newer, which puts homebrew on the home screen",
+      "source": "https://github.com/elripalda/RecompStore/blob/7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc/README.md?plain=1#L79"
+    }
   ],
   "touches": {
     "read": "7d2d9bac4c09c05f2299aefa2010b9d6e9e566fc",

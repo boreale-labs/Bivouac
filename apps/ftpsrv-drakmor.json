@@ -4,6 +4,9 @@
   "name": "ftpsrv (drakmor)",
   "summary": "FTP server for the console's files",
   "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
   "repository": {
     "id": 1130696640,
     "name": "drakmor/ftpsrv"

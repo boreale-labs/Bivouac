@@ -4,6 +4,9 @@
   "name": "KDE Connect NX",
   "summary": "Connects the console to a phone or a computer with KDE Connect",
   "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
   "repository": {
     "id": 1235510553,
     "name": "timschneeb/kdeconnect-nx"
@@ -20,5 +23,15 @@
     "Types text from another device",
     "Controls the music of the other device"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "* Install the [Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay), if you haven't already",
+      "source": "https://github.com/timschneeb/kdeconnect-nx/blob/3bd27da55dd901353ced60d0369f15c3e6d3feb6/README.md?plain=1#L49"
+    }
+  ]
 }

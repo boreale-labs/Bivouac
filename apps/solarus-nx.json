@@ -4,6 +4,9 @@
   "name": "Solarus",
   "summary": "Engine for the adventure games made with Solarus",
   "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
   "repository": {
     "id": 308226070,
     "name": "capsterx/solarus"
@@ -15,5 +18,15 @@
     }
   ],
   "needs": "The files of a Solarus game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Solarus"
+      },
+      "quote": "This is my port of solarus engine to the nintendo switch",
+      "source": "https://github.com/capsterx/solarus/blob/e85f52182a479b934507b49144008c48fb4713bf/readme.md?plain=1#L1"
+    }
+  ]
 }

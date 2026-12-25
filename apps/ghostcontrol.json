@@ -4,6 +4,10 @@
   "name": "Ghostcontrol",
   "summary": "Connects controllers of other brands, over USB or Bluetooth",
   "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers"
+  ],
   "repository": {
     "id": 1262423667,
     "name": "StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher"
