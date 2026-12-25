@@ -37,6 +37,11 @@ class Scale(unittest.TestCase):
                           ("answers", app() | {"life": None}), ("reports", app() | {"life": None})):
             self.assertEqual(self.rule(name, one), "unknown", name)
 
+    def test_a_console_whose_system_no_longer_changes(self):
+        for console in quality.SETTLED:
+            one = app([{"console": console, "status": None}])
+            self.assertEqual((self.rule("current", one), self.rule("firmware", one)), ("exempt", "exempt"))
+
     def test_a_finished_project_is_not_abandoned(self):
         old = {"pushed": "2023-01-01"}
         self.assertEqual(self.rule("tended", app(repository=old)), "met")

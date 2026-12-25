@@ -133,9 +133,9 @@ def by_console(apps: list, language: str, catalog: dict, known: dict, home: str,
     return f'<div class="consoles-all">{"".join(parts)}</div>'
 
 
-def console_field(catalog: dict) -> str:
-    """The choice of a console, before the words looked for; site.js keeps the last one."""
-    inside = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if at else " checked"}><span>{name}</span></label>' for at, (key, name) in enumerate(CONSOLES.items()))
+def console_field(apps: list, catalog: dict) -> str:
+    """The choice of a console that has homebrews, before the words looked for; site.js keeps the last one."""
+    inside = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if at else " checked"}><span>{name}</span></label>' for at, (key, name) in enumerate((key, name) for key, name in CONSOLES.items() if on(apps, key)))
     return f'<fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{inside}</fieldset>'
 
 
@@ -155,10 +155,10 @@ def search_field(catalog: dict) -> str:
 
 def home_page(index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     apps = index["apps"]
-    outside = {"ds": '<a href="https://db.universal-team.net">Universal-DB</a>', "wii": '<a href="https://oscwii.org">Open Shop Channel</a>'}
+    outside = {"wii": '<a href="https://oscwii.org">Open Shop Channel</a>'}
     return {
         "hero": f'<section class="hero">\n    <h1>{catalog["hero_title"]}</h1>\n    <p class="lede">{catalog["hero_lede"]}</p>\n'
-                f'    <form class="finder" role="search" data-audience="filter" action="{home}apps/">{console_field(catalog)}'
+                f'    <form class="finder" role="search" data-audience="filter" action="{home}apps/">{console_field(apps, catalog)}'
                 f'<div class="finder-words">{search_field(catalog)}<button class="button primary" type="submit">{catalog["find_button"]}</button></div></form>\n'
                 f'    <p class="hero-note"><a class="early" href="{home}how/">{catalog["sites_preview"]}</a> <span>{catalog["hero_note"].replace("{n}", str(len(apps)))}</span></p>\n  </section>\n  '
                 + landscape.scene(art.camp(), catalog["scene_label"]),
@@ -167,7 +167,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
         "needs": needs(apps, catalog, home), "mine": attribute(catalog["mine_new"]),
         "start": landscape.rows((catalog[f"start_{key}"], catalog[f"start_{key}_text"]) for key in ("open", "cost", "go")),
         "answers": answers(catalog),
-        "other": fill(catalog["q_other_text"].replace("{ds}", "{{ds}}").replace("{wii}", "{{wii}}"), outside),
+        "other": fill(catalog["q_other_text"].replace("{wii}", "{{wii}}"), outside),
     }
 
 

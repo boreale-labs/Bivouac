@@ -32,7 +32,7 @@ class Sheets(unittest.TestCase):
             self.assertEqual(aside.problems(part, sheet["id"], sheet), [], part)
 
     def test_what_is_refused(self):
-        changes = {"companions": ({"schema": 2}, {"id": "Lantern"}, {"summary": "Lights."}, {"serves": []}, {"serves": ["3ds"]}, {"files": []}, {"files": [{"runs_on": "ps5"}]},
+        changes = {"companions": ({"schema": 2}, {"id": "Lantern"}, {"summary": "Lights."}, {"serves": []}, {"serves": ["n64"]}, {"files": []}, {"files": [{"runs_on": "ps5"}]},
                                   {"files": [{"runs_on": "web", "url": "x"}]}, {"docs": "https://example.org/"}, {"missing": ["x"]}, {"goes_with": "lamp"}, {"needs": "a@example.org"}),
                    "lab": ({"missing": []}, {"missing": ["It ends."]}, {"quote": "x" * 201}, {"source": "https://example.org/"}, {"files": []}, {"consoles": ["pc"]}, {"reviewed": "today"})}
         for part, those in changes.items():

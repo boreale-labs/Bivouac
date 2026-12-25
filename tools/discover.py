@@ -40,6 +40,8 @@ TOPICS = {
     "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
                "ultrahand", "ultrahand-overlay", "libtesla", "switchbrew", "horizon-os", "sysmodule", "devkita64", "nro"),
     "switch2": ("nintendo-switch-2", "switch2-homebrew", "switch-2-homebrew"),
+    "n3ds": ("3ds-homebrew", "3ds", "nintendo-3ds", "nintendo-3ds-homebrew", "citro2d", "citro3d", "libctru", "3ds-hacking", "luma3ds", "3dsx", "3gx", "ctrpluginframework", "devkitarm"),
+    "nds": ("nds", "nds-homebrew", "nintendo-ds", "nintendo-ds-homebrew", "ds-homebrew", "libnds", "blocksds", "dsi-homebrew", "dsiware", "nintendo-dsi"),
     "ps4": ("ps4-homebrew", "ps4-payload", "ps4-jailbreak", "orbisdev", "openorbis", "goldhen"),
     "ps5": ("ps5-homebrew", "ps5-payload", "ps5-jailbreak", "ps5-payload-sdk", "etahen"),
     "webos": ("webos-homebrew", "webosbrew", "webos-tv", "lg-webos", "webos-app", "lg-tv"),
@@ -48,6 +50,8 @@ TOPICS = {
 WORDS = {
     "switch": ("nintendo switch homebrew", "switch homebrew", "libnx", "switch sysmodule", "tesla overlay switch", "ultrahand overlay", "nintendo switch port", "atmosphere sysmodule"),
     "switch2": ("switch 2 homebrew", "ns2 homebrew"),
+    "n3ds": ("3ds homebrew", "nintendo 3ds", "3ds port", "for the 3ds", "libctru", "citro2d", "luma3ds plugin"),
+    "nds": ("nintendo ds homebrew", "nds homebrew", "nintendo ds port", "dsi homebrew", "nintendo dsi", "libnds", "blocksds"),
     "ps4": ("ps4 homebrew", "ps4 payload", "ps4 port", "openorbis", "goldhen plugin"),
     "ps5": ("ps5 homebrew", "ps5 payload", "ps5 port", "ps5 elf"),
     "webos": ("webos tv", "webosbrew", "lg webos", "webos homebrew"),
@@ -56,6 +60,8 @@ WORDS = {
 # A release file of one of the consoles. An archive says nothing by its name: it counts, and a person looks.
 FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(zip|7z)$", re.IGNORECASE),
          "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
+         "n3ds": re.compile(r"\.(cia|3dsx|3gx|firm)$|(?<![a-z])(n?3ds|ctr|luma).*\.(zip|7z)$", re.IGNORECASE),
+         "nds": re.compile(r"\.(nds|dsi|srl)$|(?<![a-z0-9])(nds|dsi?|twl)(?![a-z]).*\.(zip|7z)$", re.IGNORECASE),
          "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE),
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),

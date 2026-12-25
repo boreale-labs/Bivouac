@@ -169,8 +169,8 @@ def inside(name: str, data: bytes) -> dict[str, bytes]:
     return found
 
 
-def seven(data: bytes) -> dict[str, bytes]:
-    """The programs of a .7z, through the `7z` command. Each is written to its
+def seven(data: bytes, wanted=is_program) -> dict[str, bytes]:
+    """The programs of a .7z (or the files whose name `wanted` accepts), through the `7z` command. Each is written to its
     standard output, never to a path the archive chose."""
     with tempfile.TemporaryDirectory() as folder:
         path = Path(folder) / "file.7z"
@@ -181,7 +181,7 @@ def seven(data: bytes) -> dict[str, bytes]:
             for part in listing.stdout.decode("utf-8", "replace").split("\n\n"):
                 facts = dict(line.split(" = ", 1) for line in part.splitlines() if " = " in line)
                 name = facts.get("Path", "")
-                if not is_program(name) or int(facts.get("Size") or 0) > MAX_PROGRAM or len(found) >= MAX_PROGRAMS:
+                if not wanted(name) or int(facts.get("Size") or 0) > MAX_PROGRAM or len(found) >= MAX_PROGRAMS:
                     continue
                 found[name.replace("\\", "/")] = subprocess.run(
                     ["7z", "e", "-so", "-spd", "--", str(path), name], capture_output=True, timeout=120, check=True).stdout

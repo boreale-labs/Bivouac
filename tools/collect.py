@@ -33,6 +33,7 @@ from urllib.parse import quote
 import aside
 import atlas
 import content
+import handheld
 import issues
 import journal
 import life
@@ -210,7 +211,7 @@ def status(found: list[dict]) -> str:
 
 
 def station(entry: dict, repository: dict, asset: dict, published: str | None, icons: list[bytes]) -> dict:
-    """What is read in a file for a PlayStation or a television. The mark that tells a Switch homebrew that may crash has no
+    """What is read in a file for a device other than a Switch. The mark that tells a Switch homebrew that may crash has no
     equal there: no status. A file too large to be downloaded has the SHA-256 GitHub gives, and is not opened."""
     digest, opened = published, asset["size"] <= LARGEST
     if opened:
@@ -218,7 +219,7 @@ def station(entry: dict, repository: dict, asset: dict, published: str | None, i
         digest = hashlib.sha256(data).hexdigest()
         if published and published != digest:
             raise Problem(f"`{asset['name']}` is not the file GitHub published (its SHA-256 differs)")
-        kind, icon = (television if entry["console"] in television.CONSOLES else playstation).read(data)
+        kind, icon = handheld.read(data, entry["kind"]) if entry["console"] in handheld.CONSOLES else (television if entry["console"] in television.CONSOLES else playstation).read(data)
         if kind and kind != entry["kind"] and entry["kind"] != "bin":
             raise Problem(f"`{asset['name']}` is not the kind of file the sheet says ({kind})")
         if not kind and entry["kind"] != "bin":
@@ -247,7 +248,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
         return {**before, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
                 "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
-    if entry["console"] in playstation.CONSOLES + television.CONSOLES:
+    if entry["console"] in handheld.CONSOLES + playstation.CONSOLES + television.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
     if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
         if not published:
