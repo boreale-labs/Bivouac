@@ -192,7 +192,7 @@ def named(names: list[str], known: set[int], listed: dict[int, set[str]] | None 
 def told(about: dict, consoles: set[str], like: str = "") -> dict:
     """What is said of one project, with its files for these consoles."""
     return {"repository": {"id": about["databaseId"], "name": about["nameWithOwner"]}, "about": about["description"], "consoles": sorted(consoles),
-            "stars": about["stargazerCount"], "pushed": about["pushedAt"][:10], "archived": about["isArchived"], "fork": about["isFork"],
+            "stars": about["stargazerCount"], "pushed": (about["pushedAt"] or "")[:10], "archived": about["isArchived"], "fork": about["isFork"],
             "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles, like)}
 
 
