@@ -34,5 +34,17 @@
     }
   ],
   "shots_elsewhere": "https://github.com/WolfThatMoos/blacklist-tool#readme",
+  "touches": {
+    "read": "d8085b6995dbc3bbfa4ad66f6d27ec1dbdd27973",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/bcatsave.c#L233"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

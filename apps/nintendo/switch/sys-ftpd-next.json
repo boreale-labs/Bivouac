@@ -32,5 +32,13 @@
       "source": "https://github.com/nyanpasu64/sys-ftpd/releases/tag/1.0.6"
     }
   ],
+  "touches": {
+    "read": "c80e40d357aaa14e017946d482e5e1d6171adbae",
+    "changes": [],
+    "listens": {
+      "how": "guarded",
+      "where": "sd_card/config/sys-ftpd/config.ini.template#L17"
+    }
+  },
   "reviewed": "2026-12-25"
 }

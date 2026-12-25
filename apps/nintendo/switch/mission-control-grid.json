@@ -33,5 +33,17 @@
       "source": "https://github.com/jonnylitten/MissionControl-GRID-edition/blob/c53b33699dd8f559ce2bba0edc5b843427363f1b/README.md?plain=1#L3"
     }
   ],
+  "touches": {
+    "read": "c53b33699dd8f559ce2bba0edc5b843427363f1b",
+    "changes": [
+      {
+        "what": "services",
+        "where": "mc_mitm/source/btm_mitm/btmmitm_module.cpp#L67"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

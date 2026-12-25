@@ -40,5 +40,22 @@
       "source": "https://github.com/bsk193/pkg-manager-x/blob/04c54c33a55b34da82aa4645ef2bcce28efa9cee/README.md?plain=1#L11"
     }
   ],
+  "touches": {
+    "read": "04c54c33a55b34da82aa4645ef2bcce28efa9cee",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/install_helper.c#L159"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/app_installer.c#L126"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/http_server.c#L1702"
+    }
+  },
   "reviewed": "2026-12-25"
 }

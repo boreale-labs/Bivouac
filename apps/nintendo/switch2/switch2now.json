@@ -34,5 +34,14 @@
     }
   ],
   "shots_elsewhere": "https://github.com/davidkalil10/Switch2NOW#readme",
+  "touches": {
+    "read": "2c90cfe688b0f2894f4b3ee4d672369112061798",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/native_home_artwork.cpp#L114"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }
