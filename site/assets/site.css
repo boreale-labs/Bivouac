@@ -232,6 +232,11 @@ h1, h2, h3 { hyphens: auto; }
 .icons { display: flex; gap: 6px; }
 .icons .tile { width: 40px; height: 40px; }
 @media (hover: hover) { .author-cards a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
+@media (max-width: 600px) {
+  .author-cards { gap: 10px; } .author-cards a { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 14px 16px; border-radius: 22px; }
+  .author-cards strong { margin: 0; } .author-cards .icons { grid-area: 1 / 2 / 3; gap: 4px; } .author-cards .tile { width: 32px; height: 32px; border-radius: 9px; }
+  .author-cards .tile:nth-child(n + 4) { display: none; }
+}
 .author-names { columns: 3 260px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
 .author-names li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; min-height: 48px; border-bottom: 1px solid var(--line); break-inside: avoid; }
 .author-names a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; overflow-wrap: anywhere; }
