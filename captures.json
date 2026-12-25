@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "apps": {
+  "fake-08": {
+   "version": "v0.0.2.20",
+   "taken": "2026-12-25",
+   "recipe": "9d765a1983cf1e9f9fca0462d815957218d1d7ae8957c6b2f0077aef261beef7",
+   "files": [
+    "fake-08/1.png"
+   ]
+  },
+  "nx-hbmenu": {
+   "version": "v3.6.1",
+   "taken": "2026-12-25",
+   "recipe": "0eb1c2720ccf1b4561a921d1d6a6cacd7f8606d2023c7ef70813e4c9c2a35bb3",
+   "files": [
+    "nx-hbmenu/1.png"
+   ]
+  },
+  "porpoise": {
+   "version": "v5.1",
+   "taken": "2026-12-25",
+   "recipe": "9bfe3d720103fa993a703d238b4c644effb4405b3bb06a0a0826a38222573cdd",
+   "files": [
+    "porpoise/1.png",
+    "porpoise/2.png"
+   ]
+  },
+  "sys-clk": {
+   "version": "2.0.2",
+   "taken": "2026-12-25",
+   "recipe": "c2c9035c78ec411ceb1e6703880bb38e9f7cd89139f3d925b26de4af0b09f8c1",
+   "files": [
+    "sys-clk/1.png",
+    "sys-clk/2.png",
+    "sys-clk/3.png"
+   ]
+  },
+  "websrv": {
+   "version": "v0.34",
+   "taken": "2026-12-25",
+   "recipe": "5913adff6caf1b9dfbfb4ba8cf077c696e4e9b800dbf78912fe37c0343766ce1",
+   "files": [
+    "websrv/1.png"
+   ]
+  }
+ }
+}
