@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "tizentube",
+  "name": "TizenTube",
+  "summary": "YouTube without ads, on its own or as a TizenBrew module",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 666132902,
+    "name": "reisxd/TizenTube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenTubeCobalt.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "For Tizen 6 (2021) and later (newer TVs)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For a TV from before 2021, the release has another file, TizenTubeOld.wgt.",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Changes the playback speed",
+    "Picture in picture"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "tizenbrew"
+      ],
+      "quote": "is a TizenBrew module that enhances your favourite streaming websites viewing experience by removing ads",
+      "source": "https://github.com/reisxd/TizenTube/blob/f99945a84ff767bf14ad8c1146e8e3fd49a3d628/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

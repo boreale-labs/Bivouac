@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "cccbib",
+  "name": "CCCBib",
+  "summary": "Watches the talks of media.ccc.de, the Chaos Computer Club's video library",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 746893397,
+    "name": "volkovmqx/cccbib"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.cccbib_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Resumes the talks you began",
+    "Audio languages and subtitles, when a talk has them"
+  ],
+  "shots": [
+    ".github/screenshots/screenshot1.png"
+  ],
+  "reviewed": "2026-12-25"
+}

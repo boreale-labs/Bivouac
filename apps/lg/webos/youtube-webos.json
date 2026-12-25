@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "youtube-webos",
+  "name": "YouTube Ad-Free",
+  "summary": "YouTube without ads, and with more settings",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 427904639,
+    "name": "webosbrew/youtube-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Uninstall the official YouTube app first.",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Can always ask for the best quality",
+    "Can play the sound alone"
+  ],
+  "shots_elsewhere": "https://github.com/webosbrew/youtube-webos#readme",
+  "reviewed": "2026-12-25"
+}

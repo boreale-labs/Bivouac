@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "webos-homebrew-channel",
+  "name": "Homebrew Channel",
+  "summary": "Finds, installs and updates homebrew on the TV, from one or several repositories",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 349449792,
+    "name": "webosbrew/webos-homebrew-channel"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.hbchannel_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "On a rooted TV, SSH opens with a known password until you add your own key, and Telnet asks for none.",
+  "features": [
+    "Other repositories can be added",
+    "On a rooted TV, gives root access to the apps that need it",
+    "On a rooted TV, remote access over SSH or Telnet"
+  ],
+  "reviewed": "2026-12-25"
+}

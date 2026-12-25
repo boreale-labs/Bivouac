@@ -14,12 +14,12 @@ SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 # The folders of apps/: a family, then a console.
-FAMILIES = {"nintendo": ("switch", "switch2"), "playstation": ("ps4", "ps5")}
+FAMILIES = {"nintendo": ("switch", "switch2"), "playstation": ("ps4", "ps5"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
-# What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
-KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
+# What a file is, on the consoles where its name does not say it (tools/playstation.py and tools/television.py check it).
+KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"), "webos": ("ipk",), "tizen": ("wgt", "tpk")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
-PURPOSES = ("account-activation", "achievements", "android-games", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
+PURPOSES = ("account-activation", "achievements", "ambient-lighting", "android-games", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
             "bluetooth-controllers", "book-reader", "boot-logos", "bootloader", "bootloader-settings", "button-remapping", "calculator", "chat",
             "cheats", "clocks", "cloud-gaming", "cloud-storage", "console-details", "console-language", "console-lights",
             "controller-lights", "controller-tester", "cryptocurrency", "custom-firmware", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
@@ -40,9 +40,9 @@ PURPOSES = ("account-activation", "achievements", "android-games", "arcade-game"
             "payload-loader", "pc-streaming", "picture-viewer", "platform-game", "play-times", "pokemon-tools", "power-menu",
             "profile-pictures", "programming", "puzzle-game", "racing-game", "remote-control", "remote-play", "remote-shell",
             "rhythm-game", "role-playing-game", "rom-library", "sandbox-game", "save-editor", "save-manager", "screen-capture",
-            "screen-colours", "screen-lights", "screen-test", "screenshot-sharing", "shooter-game", "storage-space",
+            "screen-colours", "screen-lights", "screen-test", "screensaver", "screenshot-sharing", "shooter-game", "storage-space",
             "strategy-game", "system-libraries", "system-log", "system-monitor", "system-settings", "text-editor", "timer",
-            "title-manager", "torrent-client", "update-blocker", "usb-controllers", "usb-keyboard", "usb-transfer", "video-player",
+            "title-manager", "torrent-client", "tv-privacy", "update-blocker", "usb-controllers", "usb-keyboard", "usb-transfer", "video-player",
             "video-sites", "visual-novels", "volume", "vpn", "weather", "web-browser", "windows", "windows-games", "youtube")
 # What unlocks a console or starts it another way. Such a sheet says `unlocks`: it warns, and no app installs its file.
 UNLOCKING = ("bootloader", "custom-firmware", "exploit-launcher", "homebrew-enabler")

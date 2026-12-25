@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "moonlight-tv",
+  "name": "Moonlight TV",
+  "summary": "Streams games from a PC to the TV",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 325637626,
+    "name": "mariotaku/moonlight-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.limelight.webos_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Up to four controllers",
+    "Screens made for a remote"
+  ],
+  "shots_elsewhere": "https://github.com/mariotaku/moonlight-tv#screenshots",
+  "reviewed": "2026-12-25"
+}

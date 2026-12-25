@@ -328,7 +328,7 @@ def hash_row(file: dict, catalog: dict, name: str = "") -> str:
 
 
 def firmware_line(file: dict, catalog: dict, name: str = "") -> str:
-    """The system versions its author gives, and the sentence they come from. On a PlayStation, that none is given
+    """The system versions its author gives, and the sentence they come from. Where no file carries a mark, that none is given
     is said too: it is the first thing to know there."""
     limits = file.get("firmware") or {}
     line = ""
@@ -345,7 +345,7 @@ def firmware(files: list, catalog: dict) -> str:
 
 
 def kinds_of(files: list, catalog: dict) -> str:
-    """What each PlayStation file is, and how we know."""
+    """What each PlayStation or television file is, and how we know."""
     lines = []
     for file in files:
         how = "kind_large" if not file.get("opened", True) else "kind_told" if file["kind"] == "bin" else "kind_read"

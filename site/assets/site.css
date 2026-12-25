@@ -31,7 +31,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 @keyframes b-waking { 0%, 24% { opacity: 0; } 34%, 86% { opacity: 1; } 96%, 100% { opacity: 0; } }
 
 /* The search under the title: the console, then the words. */
-.finder { display: grid; justify-items: center; gap: 14px; width: min(100%, 560px); }
+.finder { display: grid; justify-items: center; gap: 14px; width: min(100%, 660px); }
 .finder-words { display: flex; align-items: center; gap: 8px; width: 100%; padding: 7px; border: 1px solid var(--edge); border-radius: 999px; background: var(--menu); box-shadow: var(--card-shadow); }
 .finder-words .button { flex: none; min-height: 46px; padding-inline: 24px; }
 .finder-words input, .filters-words input { flex: 1; width: 100%; min-width: 0; min-height: 46px; padding: 0 12px 0 20px; border: 0; border-radius: 999px; outline: none; background: none; color: var(--text); font: 500 1.0625rem var(--body); -webkit-appearance: none; appearance: none; }
@@ -39,6 +39,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 :is(.finder-words, .filters-words):focus-within { border-color: transparent; outline: 2px solid var(--link); outline-offset: 2px; }
 .finder-words:has(.button:focus-visible) { outline: none; border-color: var(--edge); }
 .hero .finder { margin-top: 20px; }
+.finder-words { max-width: 560px; }
 .scene { --scene-rise: 0.42; }
 .hero-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 12px; color: var(--text); font-size: 0.9375rem; }
 .early { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-weight: 600; }

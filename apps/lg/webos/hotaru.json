@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "hotaru",
+  "name": "Hotaru",
+  "summary": "Plays a PS5 or a PS4 on the TV, with PlayStation Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1456559634,
+    "name": "renjfk/hotaru-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.renjfk.hotaru_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "playing a stream needs webOS 4 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version, made and tested on a single TV.",
+  "features": [
+    "Played with a DualShock 4",
+    "Driven with the TV's remote or the controller"
+  ],
+  "shots": [
+    "screenshots/settings.webp"
+  ],
+  "reviewed": "2026-12-25"
+}
