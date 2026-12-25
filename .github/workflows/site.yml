@@ -6,7 +6,7 @@ name: site
 on:
   push:
     branches: [main]
-    paths: [ "site/**", "tools/build_site.py", "tools/camp_page.py", "tools/check_site.py", "tools/colours.py", "tools/open_data.py", "tools/own_source.py", "tools/quality.py", "tools/quality_page.py", "tools/releases.py", "tools/share.py", "tools/sheet_page.py", "tools/site_art.py", "tools/site_parts.py", "tools/source.py", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
+    paths: [ "site/**", "tools/build_site.py", "tools/camp_page.py", "tools/check_site.py", "tools/colours.py", "tools/open_data.py", "tools/own_source.py", "tools/quality.py", "tools/quality_page.py", "tools/relations.py", "tools/relations_page.py", "tools/releases.py", "tools/share.py", "tools/sheet_page.py", "tools/site_art.py", "tools/site_parts.py", "tools/source.py", "authors.json", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
   workflow_run:
     workflows: [daily]
     types: [completed]
