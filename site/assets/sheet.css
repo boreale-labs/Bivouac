@@ -26,6 +26,19 @@
   .l-stars { display: none; }
 }
 .land { position: absolute; z-index: -1; left: 0; top: 0; width: 100%; height: var(--land-h); }
+/* It comes with the rest of the sheet (sheet.js), a moment after the page. */
+@media (prefers-reduced-motion: no-preference) { .land { animation: land 0.35s ease-out; } }
+@keyframes land { from { opacity: 0; } }
+/* The camp needs a script: no button without one, and its place kept until camp.js is there. */
+.keep[hidden] { display: none; }
+.js .keep[hidden] { display: inline-flex; visibility: hidden; }
+/* Those like it, by name: what a page has of them before its rest, or without a script. */
+.js .others { display: none; }
+.js #rest { min-height: 100vh; }
+.others ul { padding: 0; list-style: none; }
+.others li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.others li a { display: inline-block; padding: 6px 12px 6px 0; font-weight: 600; }
+.others li span { color: var(--muted); }
 .l-stars { fill: #fff; opacity: 0.55; }
 .l-far { fill: var(--own-far); } .l-near { fill: var(--own-near); } .l-tent { fill: var(--own-tent); } .l-tree { fill: var(--own-tree); }
 .l-ground { fill: var(--bg); }
@@ -138,9 +151,9 @@
 .shots .shots-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .shots .shots-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .shots .shots-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.shots a { display: block; overflow: hidden; border-radius: 16px; background: var(--surface); cursor: zoom-in; }
+.shots .shot { display: block; overflow: hidden; border-radius: 16px; background: var(--surface); cursor: zoom-in; }
 .shots img { display: block; width: 100%; height: auto; transition: scale 0.35s cubic-bezier(0.3, 0, 0.1, 1); }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) { .shots a:hover img { scale: 1.025; } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .shots .shot:hover img { scale: 1.025; } }
 @media (max-width: 760px) {
   .section.shots { padding-top: 28px; }
   .shots ul[class] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%; gap: 12px; margin-inline: calc(var(--gutter-l) * -1) calc(var(--gutter-r) * -1); padding: 3px var(--gutter-r) 3px var(--gutter-l); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter-l); scrollbar-width: none; }
@@ -148,11 +161,22 @@
   .shots ul.shots-1 { grid-auto-columns: 100%; }
   .shots li { scroll-snap-align: start; }
 }
-.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 16px; border: 0; background: none; }
-.viewer[open] { display: grid; place-items: center; }
-.viewer::backdrop { background: rgb(4 9 20 / 0.9); }
-.viewer img { max-width: min(100%, 1120px); max-height: calc(100dvh - 32px); width: auto; height: auto; border-radius: 14px; }
-.viewer button { position: absolute; top: max(16px, env(safe-area-inset-top)); right: 16px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: #eef3fb; color: #0b1424; font: 500 1.5rem/1 var(--body); cursor: pointer; }
+.shots li p { margin: 10px 2px 0; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
+.shots li p a { color: inherit; text-underline-offset: 0.2em; }
+.late { display: block; color: var(--ink); font-weight: 600; }
+.shots .elsewhere { margin: 0; }
+.shots ul + .elsewhere { margin-top: 20px; }
+.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: max(76px, env(safe-area-inset-top)) 16px 16px; border: 0; background: none; color: #eef3fb; }
+.viewer[open] { display: grid; grid-template-rows: auto auto; place-content: center; justify-items: center; gap: 14px; }
+.viewer::backdrop { background: rgb(4 9 20 / 0.94); }
+.viewer img { max-width: min(100%, 1120px); max-height: calc(100dvh - 190px); width: auto; height: auto; border-radius: 14px; background-size: 100% 100%; }
+.viewer p { margin: 0; font-size: 1rem; text-align: center; }
+.viewer p a, .viewer .late { color: inherit; }
+.viewer button { position: absolute; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: #eef3fb; color: #0b1424; font: 500 1.5rem/1 var(--body); cursor: pointer; }
+.viewer .close { top: max(16px, env(safe-area-inset-top)); right: 16px; }
+.viewer .before, .viewer .next { top: max(16px, env(safe-area-inset-top)); }
+.viewer .before { left: 16px; }
+.viewer .next { left: 76px; }
 
 /* ---- What it does. */
 .sheet ~ *, [data-page="sheet"] { --rhythm: clamp(56px, 7vw, 100px); }

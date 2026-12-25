@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ps5-cooling-system-center",
+  "name": "PS5 Cooling & System Center",
+  "summary": "Sets the fan's speed and watches the temperatures",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1407925018,
+    "name": "strongt1me/ps5-cooling-system-center-pro"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5_Cooling_System_Center_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Used on the TV or from a browser",
+    "Can turn the console off when it is too hot",
+    "Speaks seven languages"
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/images/en/kuehlung.jpg",
+    "docs/images/en/vollbild-kuehlung.jpg",
+    "docs/images/en/spielzeit.jpg",
+    "docs/images/en/payloads.jpg"
+  ]
+}

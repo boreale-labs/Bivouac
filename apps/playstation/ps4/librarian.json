@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "librarian",
+  "name": "Librarian",
+  "summary": "A reader for Wikipedia, ebooks, comics and audiobooks",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1458223908,
+    "name": "jw-notes/Librarian"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-LIBR00001_00-LIBRARIANPS40000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Reads your Kiwix, Calibre-Web and Audiobookshelf servers",
+    "Opens free online libraries, such as Project Gutenberg and LibriVox",
+    "Reads files from a USB drive, without a network"
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/screenshots/knowledge.png",
+    "docs/screenshots/books.png",
+    "docs/screenshots/reader.png",
+    "docs/screenshots/player.png"
+  ]
+}

@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 from fnmatch import fnmatchcase
 
-from github import API, ask
+from github import API, ask, note, room
 
 BATCH = 5                    # repositories in one request
 PAGES = 5                    # of 100 releases, for one repository
@@ -30,6 +30,8 @@ def read(names: list[str], today: datetime.date) -> dict[str, dict]:
     """GitHub's answer for each repository; one it did not give is left out: the last run's facts stay."""
     found, since = {}, json.dumps(f"{today - datetime.timedelta(days=365)}T00:00:00Z")
     for start in range(0, len(names), BATCH):
+        if not (room() and room("graphql")):            # The others are read by the next run.
+            break
         batch = names[start:start + BATCH]
         query = "{" + " ".join(QUERY % (i, *map(json.dumps, name.split("/")), ASKED, since) for i, name in enumerate(batch)) + "}"
         try:
@@ -65,6 +67,7 @@ def people(name: str) -> int | None:
     request = urllib.request.Request(f"{API}/repos/{name}/contributors?per_page=1", headers=headers())
     try:
         with urllib.request.urlopen(request, timeout=60) as answer:
+            note(answer.headers)
             last = re.search(r'[?&]page=(\d+)[^>]*>;\s*rel="last"', answer.headers.get("Link") or "")
             return int(last[1]) if last else len(json.load(answer))
     except (OSError, ValueError):       # Too many for GitHub to say, or no answer.

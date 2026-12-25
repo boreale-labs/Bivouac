@@ -34,9 +34,9 @@ jobs:
         "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
       build: '"$RUNNER_TEMP/pillow/bin/python" tools/build_site.py build "$RUNNER_TEMP/data"'
       check: python3 tools/check_site.py build
-      # The sheets are one page, drawn some sixty times: a few of them, one for
-      # each answer, rather than all in fifteen languages.
-      skip: '["app"]'
+      # The sheets are one page, and the authors another, drawn as many times as
+      # there are of them: a few, one for each answer, rather than all in fifteen languages.
+      skip: '["app", "author"]'
       extra: '["app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/"]'
       # Built for the site's own path (/Bivouac/), it loads unstyled from the check's root.
       skip_page: '["*404.html"]'

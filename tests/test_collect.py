@@ -3,12 +3,15 @@ import hashlib
 import json
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest import mock
 
 from tests.builders import LIBNX, SWITCH2, archive, nro, nsp
 
 import collect
+import github
+import life
 import table
 
 SHEET = {"schema": 1, "id": "lamp", "name": "Lamp", "summary": "Lights a | lamp", "category": "system",
@@ -131,12 +134,29 @@ class Collect(unittest.TestCase):
 
     def test_the_lives_read_the_longest_ago_come_first(self):
         today = collect.datetime.date(2026, 12, 25)
-        wanted = [{"id": name, "repository": {"name": f"someone/{name}"}} for name in ("today", "old", "new", "older", "undated")]
-        last = {"today": {"life": {"read": "2026-12-25"}}, "old": {"life": {"read": "2026-12-24"}}, "older": {"life": {"read": "2026-12-20"}},
+        wanted = [{"id": name, "repository": {"name": f"someone/{name}"}} for name in ("today", "recent", "old", "new", "older", "undated")]
+        last = {"today": {"life": {"read": "2026-12-25"}}, "recent": {"life": {"read": "2026-12-23"}}, "old": {"life": {"read": "2026-12-22"}}, "older": {"life": {"read": "2026-12-20"}},
                 "undated": {"life": {}}}
         self.assertEqual(collect.due(wanted, last, today), ["someone/new", "someone/undated", "someone/older", "someone/old"])
         with mock.patch.object(collect, "LIVES", 3):
             self.assertEqual(len(collect.due(wanted, last, today)), 3)
+
+    def test_what_can_wait_leaves_requests_for_the_site(self):
+        with mock.patch.dict(github.left, {}, clear=True), mock.patch.object(collect, "ask", return_value={"attestations": [1], "assets": []}) as ask:
+            self.assertTrue(collect.attested("someone/lamp", "0"))          # Nothing said yet: it is asked.
+            github.note({"X-RateLimit-Resource": "core", "X-RateLimit-Remaining": str(github.RESERVE - 1)})
+            self.assertIsNone(collect.attested("someone/lamp", "0"))
+            self.assertIsNone(collect.by_workflow("someone/lamp", "v1", "lamp.nro"))
+            self.assertEqual(ask.call_count, 1)
+            with mock.patch.object(life, "ask", side_effect=AssertionError):
+                self.assertEqual(life.read(["someone/lamp"], collect.datetime.date(2026, 12, 25)), {})
+
+    def test_an_allowance_that_is_spent_is_not_asked_again(self):
+        spent = urllib.error.HTTPError("", 403, "", {"X-RateLimit-Resource": "core", "X-RateLimit-Remaining": "0"}, None)
+        with mock.patch.dict(github.left, {}, clear=True), mock.patch("urllib.request.urlopen", side_effect=spent) as asked, mock.patch("time.sleep"):
+            with self.assertRaises(urllib.error.HTTPError):
+                github.ask("https://example.org")
+            self.assertEqual((asked.call_count, github.room()), (1, False))
 
     def test_the_last_run_of_another_schema_counts_as_absent(self):
         with tempfile.TemporaryDirectory() as folder:

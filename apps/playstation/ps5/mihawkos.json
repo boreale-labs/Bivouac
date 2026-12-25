@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "mihawkos",
+  "name": "MihawkOS",
+  "summary": "Windows-style desktop that runs Windows games, with Wine",
+  "category": "system",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1424508985,
+    "name": "mihawk-99/PS5_MihawkOS"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5_MihawkOS-v*.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on a standard PS5 (firmware 13.60). PS5 Pro (10.01) verification remains pending."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff, elfldr and websrv",
+  "know": "An alpha: every release is still a test.",
+  "features": [
+    "Programs for 32-bit and 64-bit Windows",
+    "Steam, signed in with your own account"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "Load **Kstuff Lite 1.11 Beta+**, **elfldr**, **websrv**, and **ShadowMountPlus beta11+**.",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L203"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "websrv"
+      ],
+      "quote": "Load **Kstuff Lite 1.11 Beta+**, **elfldr**, **websrv**, and **ShadowMountPlus beta11+**.",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L203"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "nanodns"
+      ],
+      "quote": "(NanoDNS, klogsrv, ftpsrv, and pldmgr are optional)",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L199"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "klogsrv"
+      ],
+      "quote": "(NanoDNS, klogsrv, ftpsrv, and pldmgr are optional)",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L199"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "ftpsrv"
+      ],
+      "quote": "(NanoDNS, klogsrv, ftpsrv, and pldmgr are optional)",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L199"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-lite"
+      ],
+      "quote": "Load **Kstuff Lite 1.11 Beta+**, **elfldr**, **websrv**, and **ShadowMountPlus beta11+**.",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L203"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Load **Kstuff Lite 1.11 Beta+**, **elfldr**, **websrv**, and **ShadowMountPlus beta11+**.",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L203"
+    }
+  ],
+  "touches": {
+    "read": "d95a9e7a224e0ea1bd75070cecbcf6b751a56491",
+    "listens": {
+      "how": "open",
+      "where": "README.md#L232"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "has no login. Use it only on a trusted LAN",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L232",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "ps5/screenshots/menu.jpg",
+    "ps5/screenshots/computeparticles.jpg",
+    "ps5/screenshots/imgui.jpg",
+    "ps5/screenshots/deferred.jpg"
+  ]
+}

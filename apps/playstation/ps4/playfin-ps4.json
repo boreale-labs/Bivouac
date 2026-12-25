@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "playfin-ps4",
+  "name": "Playfin",
+  "summary": "Client for a Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1422897649,
+    "name": "LowganDev/PlayfinPS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0001-PLFN00000_00-PLFN000000100000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN and a Jellyfin server",
+  "features": [
+    "Plays films, series, music and live TV",
+    "Keeps films and episodes on the console, to watch without the server",
+    "Skips intros and credits"
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/LowganDev/PlayfinPS4#readme"
+}
