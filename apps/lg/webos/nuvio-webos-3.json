@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "nuvio-webos-3",
+  "name": "Nuvio for webOS 3",
+  "summary": "Plays films and series from the sources you add, on 4K LG TVs of 2016 and 2017",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1370596956,
+    "name": "tommysuzanne/nuvio-webos-3"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Nuvio-*-webOS3-45-1080p.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Tried by its author on one TV, an LG UJ630.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nuvio-tv"
+      ],
+      "adds": "Runs on webOS 3, with smoother collections",
+      "quote": "adapted the browsing, image and synchronization behavior to that use case",
+      "source": "https://github.com/tommysuzanne/nuvio-webos-3/blob/0021fddfc8132fa7fa9db991a511e1c5217d4073/README.md?plain=1#L17"
+    }
+  ]
+}

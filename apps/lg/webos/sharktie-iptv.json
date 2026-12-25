@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sharktie-iptv",
+  "name": "IPTV by HosamShehata",
+  "summary": "Plays the channels, films and series of your IPTV subscription or playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1285679212,
+    "name": "HosamShehata/iptv-webos-app"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sharktie.iptv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "kinora",
+  "name": "Kinora",
+  "summary": "Plays the films, series and music of your own Kinora server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1457504993,
+    "name": "dvaduva/kinora-mediaplayer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.kinora.tv_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "kinora-tv-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the Kinora server, from the same project, on a computer.",
+  "reviewed": "2026-12-25"
+}

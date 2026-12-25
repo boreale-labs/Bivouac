@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tvapp-kaashdev",
+  "name": "TVapp",
+  "summary": "Plays public TV channels sorted by country, and your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 861013341,
+    "name": "KaashDev/TVapp"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TVapp.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "2.3",
+        "source": "Tizen 2.3+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It sends its author a random number, the app version and the Tizen version at each start.",
+  "reviewed": "2026-12-25"
+}

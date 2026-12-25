@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ruffytv",
+  "name": "RuffyTV",
+  "summary": "Plays films and series from the sources and extensions you add",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1414973776,
+    "name": "agentrafi0007-cmd/RuffyTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ruffytv.webos_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nuvio-tv"
+      ],
+      "adds": "A system of extensions that anyone can write",
+      "quote": "adds a provider runtime with a Vega/CloudStream-style extension system",
+      "source": "https://github.com/agentrafi0007-cmd/RuffyTV/blob/3507d822111955e9cda05fe35989d173d2941e8f/README.md?plain=1#L22"
+    }
+  ]
+}

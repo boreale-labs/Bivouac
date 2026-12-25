@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "nuvio-legacy",
+  "name": "Nuvio for older TVs",
+  "summary": "Plays films and series from the sources you add, in a native app made for older TVs",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1356646190,
+    "name": "iqui27/nuvio-native-legacy"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "space.nuvio.native.legacy_*_arm.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Nuvio-*-NuvioTpk.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a file for each age of Samsung TV. Its README says which one to take.",
+  "reviewed": "2026-12-25"
+}

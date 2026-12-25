@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prowlarr-webos",
+  "name": "Prowlarr for webOS",
+  "summary": "Runs Prowlarr, which manages search sites for download tools, on the TV",
+  "category": "network",
+  "purposes": [
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1283421472,
+    "name": "6ebeng/prowlarr-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.prowlarr.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Starting with the TV needs a rooted TV.",
+  "reviewed": "2026-12-25"
+}

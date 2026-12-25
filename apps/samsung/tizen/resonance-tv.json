@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "resonance-tv",
+  "name": "Resonance",
+  "summary": "Plays the music of your own Resonance server",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1418993713,
+    "name": "Sky0405-coder/Resonance"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Resonance-v*-samsung-tizen-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs the Resonance server, from the same project. Its interface is in German.",
+  "reviewed": "2026-12-25"
+}

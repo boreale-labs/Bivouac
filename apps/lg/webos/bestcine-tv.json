@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "bestcine-tv",
+  "name": "BestCine TV",
+  "summary": "Plays films and series from the sources you add, with its interface in Portuguese",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1479913812,
+    "name": "BestCine/BestCine-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.bestcine.tv_*_arm.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "BestCineTV-*-NuvioTpk.tpk",
+      "kind": "tpk",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a file for each age of Samsung TV.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nuvio-legacy"
+      ],
+      "adds": "Updates itself from the TV",
+      "quote": "Atualização automática",
+      "source": "https://github.com/BestCine/BestCine-TV/blob/119c7c122fdd1acfe7037aa2e1c81bc2db2fcc5d/README.md?plain=1#L90"
+    }
+  ]
+}

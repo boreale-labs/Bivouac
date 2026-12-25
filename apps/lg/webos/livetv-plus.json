@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "livetv-plus",
+  "name": "Live TV+",
+  "summary": "Home screen that opens on public channels from Bangladesh, India and elsewhere",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1449549947,
+    "name": "devgalib/livetv-plus-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.devgalib.livetv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.5",
+        "source": "webOS 4.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ioquake3-webos",
+  "name": "ioquake3 for webOS",
+  "summary": "Quake III Arena, alone or online, with the free demo included",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1454654108,
+    "name": "pulpoff/webos-ioquake3"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.pulp.quake3_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes with the official demo. The full game needs your own files, on a USB drive.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lg-tvbox",
+  "name": "LG TVBox",
+  "summary": "Plays films and channels from the TVBox source lists you add",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1409047882,
+    "name": "otter2002/LG-TVbox"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "LG-TVbox-v*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its script sources need webOS TV 22 or newer. Its interface is in Chinese.",
+  "reviewed": "2026-12-25"
+}
