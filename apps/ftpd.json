@@ -14,5 +14,27 @@
       "file": "ftpd.nro"
     }
   ],
+  "features": [
+    "Accepts several clients at the same time",
+    "Shows the transfers under way on the screen",
+    "Can turn the screen off while it works"
+  ],
+  "controls": [
+    {
+      "press": "+",
+      "does": "Quit"
+    },
+    {
+      "press": "−",
+      "does": "Turn the screen on or off"
+    },
+    {
+      "press": "Y",
+      "does": "Open the menu"
+    }
+  ],
+  "goes_with": [
+    "sys-ftpd"
+  ],
   "reviewed": "2026-12-25"
 }

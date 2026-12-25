@@ -48,7 +48,7 @@ A sheet shows the icon its program carries, and captures its author published in
 
 ## Links
 
-A sheet links to its project on GitHub, and to the site, the manual, the chat or the support page the project itself names. A person opens each of them first. A page that offers any of the files refused above gets no link.
+A sheet links to its project on GitHub, and to the manual the project itself names. A person opens it first: a page that offers any of the files refused above gets no link.
 
 ## Correct, withdraw
 

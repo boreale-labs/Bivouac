@@ -14,5 +14,16 @@
       "file": "EdiZon.nro"
     }
   ],
+  "know": "The cheat manager only works with Atmosphère.",
+  "features": [
+    "Extracts and puts back the saves of one game or of all of them",
+    "Edits saves on the console, with Lua and Python scripts",
+    "Searches and freezes values in a running game's memory",
+    "Loads and updates cheats for Atmosphère"
+  ],
+  "docs": "https://github.com/WerWolv/EdiZon/wiki",
+  "goes_with": [
+    "edizon-overlay"
+  ],
   "reviewed": "2026-12-25"
 }

@@ -15,5 +15,16 @@
     }
   ],
   "needs": "SaltyNX",
+  "know": "Does not work with games whose code never asks which mode it is in.",
+  "features": [
+    "Goes from one mode to the other without restarting the game",
+    "Changes the picture's resolution in the games that allow it",
+    "Keeps the choice for each game"
+  ],
+  "goes_with": [
+    "saltynx",
+    "tesla-menu",
+    "ultrahand-overlay"
+  ],
   "reviewed": "2026-12-25"
 }

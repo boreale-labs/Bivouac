@@ -14,5 +14,21 @@
       "file": "ounce-mtp.nro"
     }
   ],
+  "know": "About four times faster with a USB 3 cable, says its author.",
+  "features": [
+    "Shows the SD card in Windows File Explorer, like a phone",
+    "Also opens the games' saves, to copy them or put them back",
+    "Hides the console's system folder"
+  ],
+  "controls": [
+    {
+      "press": "X",
+      "does": "Go from the SD card to the saves"
+    },
+    {
+      "press": "+",
+      "does": "Quit"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

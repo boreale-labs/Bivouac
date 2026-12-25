@@ -35,29 +35,30 @@ These are optional too. A person writes them from the project's own repository, 
 
 | Field | Content |
 |---|---|
-| `about` | what it is for, in one English paragraph of 320 characters at most |
+| `files[].firmware` | `{min, max}`, one or both: the console's system versions its author says it works with |
+| `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
-| `links` | `site`, `docs`, `chat` and `support`, each an `https` address the repository gives, opened and read by a person |
-| `minimum` | `system` and `atmosphere`, the oldest versions its author says it works with |
+| `docs` | the address of its manual, an `https` one the repository gives |
 | `goes_with` | the ids of the sheets it needs or works with |
 | `replaced_by` | `{name, url}`: the project its author names as its successor |
 | `shots` | up to four captures, by their path in the repository ([the rules](rules.md#pictures)) |
 | `logo` | a picture's path in the repository, when the program carries no icon of its own; `false`: draw Bivouac's tile |
 
-`summary`, `needs`, `about`, `features` and what each control does are translated in `site/summaries/`.
+`summary`, `needs`, `know`, `features` and what each control does are translated in `site/summaries/`.
 
 Versions, dates, licenses and what follows are not written by hand: the daily run reads them.
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `about`, `features`, `controls`, `links`, `minimum`, `goes_with`, `replaced_by` and `reviewed`, and:
+`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `know`, `features`, `controls`, `docs`, `goes_with`, `replaced_by` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
 | `repository` | `id`, `name`, `url`, `archived`, `pushed` (last push), `stars`, `license` (SPDX, `other` when GitHub finds a license it cannot name, `null` when it finds none) |
 | `files[]` | one per console: |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
+| `.firmware` | the sheet's, or `null` |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
 | `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or blocks of code; `null` when there is nothing to show |
 | `.notes_blocks[]` | the same notes, to show with their bold and code: `kind` (`text`, `title`, `point`, or `step` with its `number`) and `spans[]`, each a `text` and maybe a `style` (`strong` or `code`). The texts are plain: escape them. Empty when `notes` is `null` |
@@ -69,7 +70,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known) |
 | `.wanted` | the sheet's `programs` |
 | `.reader` | the version of the reading: a file read by another one is opened again |
-| `.inside` | what the file holds: |
+| `.inside` | what the file holds, read for the Switch and the Switch 2: |
 | `..said` | the `name`, `author` and `version` the program gives itself, or `null` |
 | `..languages` | the languages of the texts it carries; empty when none was recognised, which does not mean English only |
 | `..access` | what its code can reach on the console: `network`, `nearby`, `accounts`, `titles`, `programs`, `clocks`, `power`, `controllers`, `usb`, `capture`, `activity`, `brightness`, `nfc`. Found by the names of the system's services, in a module's list or in the instructions. It says that the code is there, not when it runs; one that builds a name in another way is missed |

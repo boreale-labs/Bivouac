@@ -14,5 +14,13 @@
       "file": "ovlSysmodules.ovl"
     }
   ],
+  "features": [
+    "Lists the installed system modules",
+    "Starts or stops one without a restart"
+  ],
+  "goes_with": [
+    "tesla-menu",
+    "ultrahand-overlay"
+  ],
   "reviewed": "2026-12-25"
 }

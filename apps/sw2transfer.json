@@ -14,5 +14,21 @@
       "file": "sw2transfer.nro"
     }
   ],
+  "features": [
+    "Uses eight connections at once: 99 MB/s measured by its author",
+    "Can run in the background, even during a game",
+    "Computes a file's SHA-256 on the console",
+    "Updates itself"
+  ],
+  "controls": [
+    {
+      "press": "B",
+      "does": "Go back"
+    },
+    {
+      "press": "+",
+      "does": "Quit"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

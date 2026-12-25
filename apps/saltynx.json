@@ -11,8 +11,21 @@
   "files": [
     {
       "console": "switch",
-      "file": "SaltyNX.zip"
+      "file": "SaltyNX.zip",
+      "firmware": {
+        "min": "10.0.0"
+      }
     }
+  ],
+  "know": "Its author warns that using it in an online game can get the console banned.",
+  "features": [
+    "Measures a game's frame rate, and lets another tool change it",
+    "Lets a tool switch a game between handheld and docked mode",
+    "Applies patches written for one game or for all of them"
+  ],
+  "goes_with": [
+    "fpslocker",
+    "reversenx-rt"
   ],
   "reviewed": "2026-12-25"
 }

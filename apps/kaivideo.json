@@ -14,6 +14,16 @@
       "file": "KaiVideo.nro"
     }
   ],
+  "features": [
+    "Turns video files into a library of films and series",
+    "Reads a shared folder, or a Jellyfin, Emby or Plex server",
+    "Decodes H.264, VP9 and AV1 with the console's hardware, up to 4K",
+    "Resumes where you stopped, and goes on to the next episode",
+    "Subtitles with a choice of size, colour and font"
+  ],
+  "goes_with": [
+    "kaiplayer"
+  ],
   "shots": [
     "docs/screenshots/home.png",
     "docs/screenshots/series.png",

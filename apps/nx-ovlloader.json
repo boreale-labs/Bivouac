@@ -11,8 +11,20 @@
   "files": [
     {
       "console": "switch",
-      "file": "nx-ovlloader.zip"
+      "file": "nx-ovlloader.zip",
+      "firmware": {
+        "min": "16.0.0"
+      }
     }
+  ],
+  "know": "The same system module as the original: only one of the two can be installed.",
+  "features": [
+    "Starts with the console and opens Ultrahand or Tesla Menu",
+    "Changes the memory given to overlays without a restart",
+    "Starts again by itself if it stops"
+  ],
+  "goes_with": [
+    "ultrahand-overlay"
   ],
   "reviewed": "2026-12-25"
 }

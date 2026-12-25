@@ -134,7 +134,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     release, asset = pick(repository["releases"]["nodes"], entry["file"])
     written = notes.blocks(release.get("description"))
     published = (asset["digest"] or "").removeprefix("sha256:") or None
-    facts = {"console": entry["console"], "version": release["tagName"], "date": release["publishedAt"][:10],
+    facts = {"console": entry["console"], "firmware": entry.get("firmware"), "version": release["tagName"], "date": release["publishedAt"][:10],
              "prerelease": release["isPrerelease"], "page": release["url"], "name": asset["name"],
              "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"],
              "notes": notes.plain(written), "notes_blocks": written,

@@ -11,8 +11,21 @@
   "files": [
     {
       "console": "switch",
-      "file": "ovlmenu.ovl"
+      "file": "ovlmenu.ovl",
+      "firmware": {
+        "min": "16.0.0"
+      }
     }
+  ],
+  "features": [
+    "Opens the overlays made for Tesla too",
+    "Runs packages of commands, installed from the overlay",
+    "Changes volume, brightness and airplane mode in a game",
+    "Themes, sounds, wallpapers and a blurred view of the game"
+  ],
+  "docs": "https://github.com/ppkantorski/Ultrahand-Overlay/wiki",
+  "goes_with": [
+    "nx-ovlloader"
   ],
   "logo": ".pics/ultrahand.png",
   "shots": [

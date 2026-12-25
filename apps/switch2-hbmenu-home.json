@@ -14,6 +14,26 @@
       "file": "hbmenu.nro"
     }
   ],
+  "features": [
+    "Groups homebrew without moving any file",
+    "Plays a video at the start, and background music",
+    "Receives a program sent by a computer over the network",
+    "Themes, sounds and wallpapers"
+  ],
+  "controls": [
+    {
+      "press": "X",
+      "does": "Add to favourites"
+    },
+    {
+      "press": "L",
+      "does": "Open the groups"
+    },
+    {
+      "press": "−",
+      "does": "Open the themes"
+    }
+  ],
   "shots": [
     "screenshots/home_dark.jpg",
     "screenshots/home_light.jpg",

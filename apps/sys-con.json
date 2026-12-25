@@ -11,8 +11,20 @@
   "files": [
     {
       "console": "switch",
-      "file": "sys-con-*.zip"
+      "file": "sys-con-*.zip",
+      "firmware": {
+        "min": "5.0.0"
+      }
     }
+  ],
+  "know": "USB only. No rumble and no motion.",
+  "features": [
+    "Supports Xbox 360, Xbox One, DualShock 3 and DualShock 4 controllers",
+    "Works docked, and in handheld mode with an adapter",
+    "Changes the buttons and the dead zones in a file"
+  ],
+  "goes_with": [
+    "mission-control"
   ],
   "reviewed": "2026-12-25"
 }

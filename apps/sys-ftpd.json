@@ -14,5 +14,19 @@
       "file": "sys-ftpd-*.zip"
     }
   ],
+  "know": "Slower than ftpd for large files, says its author.",
+  "features": [
+    "Starts with the console and takes little memory",
+    "Asks for a name and a password, to be set in its file"
+  ],
+  "controls": [
+    {
+      "press": "+ and − and X",
+      "does": "Pause the server or start it again"
+    }
+  ],
+  "goes_with": [
+    "ftpd"
+  ],
   "reviewed": "2026-12-25"
 }

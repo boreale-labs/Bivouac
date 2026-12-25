@@ -14,5 +14,14 @@
       "file": "JKSV.nro"
     }
   ],
+  "features": [
+    "Keeps several backups for each game",
+    "Sends the backups to Google Drive or a WebDAV server",
+    "Remembers the list of games, to open faster"
+  ],
+  "goes_with": [
+    "jksv-ns2",
+    "checkpoint"
+  ],
   "reviewed": "2026-12-25"
 }

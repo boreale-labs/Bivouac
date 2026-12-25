@@ -14,6 +14,16 @@
       "file": "KaiPlayer.nro"
     }
   ],
+  "features": [
+    "Sorts music by artist, album and song from the files' tags",
+    "Plays MP3, FLAC, AAC, ALAC, Opus, Ogg Vorbis, WAV and DSD",
+    "Also plays from a shared folder, a Navidrome server or the Internet Archive",
+    "Audiobooks with chapters, speed and a sleep timer",
+    "Scrolling lyrics, and a player drawn as a record, a CD or a cassette"
+  ],
+  "goes_with": [
+    "kaivideo"
+  ],
   "shots": [
     "docs/screenshots/home.png",
     "docs/screenshots/now_playing_cassette.png",

@@ -20,6 +20,17 @@
       "programs": "nx2/*"
     }
   ],
+  "features": [
+    "Starts homebrew, and marks favourites",
+    "Browses files, on the SD card and on USB drives",
+    "Opens the console's files from a computer, over FTP or MTP",
+    "Installs the packages the user provides",
+    "Opens a file with the homebrew made for it"
+  ],
+  "docs": "https://github.com/ITotalJustice/sphaira/wiki/Install",
+  "goes_with": [
+    "nx-hbmenu"
+  ],
   "shots": [
     "assets/screenshots/homebrew.jpg",
     "assets/screenshots/file_browser.jpg",

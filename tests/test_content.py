@@ -83,16 +83,19 @@ class Files(unittest.TestCase):
 
 
 class Sheet(unittest.TestCase):
-    GOOD = {"id": "lamp", "about": "It lights.", "features": ["Lights", "Dims"], "controls": [{"press": "A", "does": "Lights"}],
-            "links": {"docs": "https://example.org/docs"}, "minimum": {"system": "9.0.0"}, "goes_with": ["torch"],
+    GOOD = {"id": "lamp", "know": "It lights.", "features": ["Lights", "Dims"], "controls": [{"press": "A", "does": "Lights"}],
+            "docs": "https://example.org/docs", "goes_with": ["torch"],
             "replaced_by": {"name": "Lamp 2", "url": "https://github.com/someone/lamp2"}, "logo": False, "shots": ["docs/a b.png"]}
 
     def test_the_optional_fields(self):
         self.assertEqual(sheets.more(self.GOOD), [])
-        for field, value in {"about": "x" * 400, "features": ["One"], "controls": [{"press": "A"}], "links": {"docs": "http://example.org"},
-                             "minimum": {"system": "9"}, "goes_with": ["lamp"], "replaced_by": {"name": "x", "url": "https://example.org"},
+        for field, value in {"know": "x" * 400, "features": ["One"], "controls": [{"press": "A"}], "docs": "http://example.org", "goes_with": ["lamp"], "replaced_by": {"name": "x", "url": "https://example.org"},
                              "logo": "../a.png", "shots": ["a.svg"]}.items():
             self.assertEqual(len(sheets.more({**self.GOOD, field: value})), 1, field)
+
+    def test_the_system_versions(self):
+        for value, right in (({"min": "9.0.0"}, True), ({"min": "9.0", "max": "12.70"}, True), ({}, False), ({"min": "9"}, False), ({"from": "9.0.0"}, False)):
+            self.assertEqual(sheets.firmware(value), right)
 
     def test_what_is_translated(self):
         self.assertEqual(sheets.told({**self.GOOD, "summary": "A lamp"}), ["A lamp", "It lights.", "Lights", "Dims", "Lights"])

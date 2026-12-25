@@ -10,13 +10,13 @@ import life
 import pictures
 
 RELEASE = {"tagName": "v1", "publishedAt": "2025-02-03T00:00:00Z", "isPrerelease": False, "isDraft": False,
-           "releaseAssets": {"nodes": [{"name": "lamp-1.nro", "downloadCount": 40}, {"name": "lamp.exe", "downloadCount": 9}]}}
+           "releaseAssets": {"nodes": [{"name": "lamp-1.nro", "downloadCount": 40}, {"name": "lamp.exe", "downloadCount": 9}, None]}}
 REPOSITORY = {"nameWithOwner": "someone/lamp", "createdAt": "2024-01-02T00:00:00Z", "forkCount": 4, "hasDiscussionsEnabled": True,
               "hasIssuesEnabled": False, "parent": None, "issues": {"totalCount": 0}, "people": 3,
               "languages": {"totalSize": 100, "edges": [{"size": 97, "node": {"name": "C++"}}, {"size": 3, "node": {"name": "C"}}]},
               "defaultBranchRef": {"name": "main", "target": {"oid": "abc", "history": {"totalCount": 12}}},
               "releases": {"pageInfo": {"hasNextPage": False}, "nodes": [{**RELEASE, "tagName": "v2", "publishedAt": "2026-02-03T00:00:00Z",
-                           "releaseAssets": {"nodes": []}}, RELEASE, {**RELEASE, "isDraft": True}]}}
+                           "releaseAssets": {"nodes": []}}, RELEASE, {**RELEASE, "isDraft": True}, None]}}
 
 
 class Life(unittest.TestCase):

@@ -14,5 +14,14 @@
       "file": "dist.zip"
     }
   ],
+  "know": "Its author warns that overclocking the memory can corrupt the console's storage or the SD card: make a full backup first.",
+  "features": [
+    "Sets the clocks of the processor, graphics and memory",
+    "Adjusts their voltage too",
+    "Is set from an overlay"
+  ],
+  "goes_with": [
+    "ultrahand-overlay"
+  ],
   "reviewed": "2026-12-25"
 }

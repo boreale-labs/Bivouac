@@ -12,13 +12,11 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
 CONSOLES = ("switch", "switch2")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
-# What a sheet may say besides, read in its project's repository. TOLD is translated (site/summaries/).
-TOLD = ("summary", "needs", "about", "features", "controls")
-MORE = ("about", "features", "controls", "links", "minimum", "goes_with", "replaced_by")
+# What a sheet may say besides, read in its project's repository; `told` lists what is translated.
+MORE = ("know", "features", "controls", "docs", "goes_with", "replaced_by")
 FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
-ABOUT, FEATURE, DOES = 320, 100, 70                    # characters
-LINKS = ("site", "docs", "chat", "support")
+KNOW, FEATURE, DOES = 200, 100, 70                    # characters
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
@@ -30,7 +28,7 @@ def load(folder: Path = ROOT / "apps") -> list[dict]:
 
 def told(sheet: dict) -> list[str]:
     """Every English text of a sheet that the site translates."""
-    lines = [sheet["summary"], *(sheet[field] for field in ("needs", "about") if sheet.get(field)), *sheet.get("features", [])]
+    lines = [sheet["summary"], *(sheet[field] for field in ("needs", "know") if sheet.get(field)), *sheet.get("features", [])]
     return lines + [control["does"] for control in sheet.get("controls", [])]
 
 
@@ -44,11 +42,16 @@ def line(value, longest: int) -> bool:
     return isinstance(value, str) and 0 < len(value) <= longest and value == value.strip() and "\n" not in value and not ADDRESS.search(value)
 
 
+def firmware(value) -> bool:
+    return (isinstance(value, dict) and bool(value) and set(value) <= {"min", "max"}
+            and all(isinstance(one, str) and re.fullmatch(r"\d+\.\d+(\.\d+)?", one) for one in value.values()))
+
+
 def more(sheet: dict) -> list[str]:
     """What is wrong with the optional fields."""
     wrong = []
-    if "about" in sheet and not line(sheet["about"], ABOUT):
-        wrong.append(f"`about` is one paragraph of {ABOUT} characters at most")
+    if "know" in sheet and not line(sheet["know"], KNOW):
+        wrong.append(f"`know` is one or two sentences, {KNOW} characters at most")
     features = sheet.get("features", ["-", "-"])
     if not isinstance(features, list) or not 2 <= len(features) <= 5 or not all(line(one, FEATURE) and one[-1] != "." for one in features):
         wrong.append(f"`features` is two to five lines of {FEATURE} characters at most, without a full stop")
@@ -56,12 +59,8 @@ def more(sheet: dict) -> list[str]:
     if (not isinstance(controls, list) or not 1 <= len(controls) <= 8
             or not all(isinstance(one, dict) and set(one) == {"press", "does"} and line(one["press"], 30) and line(one["does"], DOES) for one in controls)):
         wrong.append("`controls` is a list of {press, does}, eight at most")
-    links = sheet.get("links", {})
-    if not isinstance(links, dict) or not set(links) <= set(LINKS) or not all(line(url, 200) and re.fullmatch(r"https://[\w.-]+(/\S*)?", url) for url in links.values()):
-        wrong.append(f"`links` has {', '.join(LINKS)}, each an https address")
-    minimum = sheet.get("minimum", {})
-    if not isinstance(minimum, dict) or not set(minimum) <= {"system", "atmosphere"} or not all(re.fullmatch(r"\d+\.\d+\.\d+", str(value)) for value in minimum.values()):
-        wrong.append("`minimum` has `system` and `atmosphere`, versions such as 9.0.0")
+    if "docs" in sheet and not (line(sheet["docs"], 200) and re.fullmatch(r"https://[\w.-]+(/\S*)?", sheet["docs"])):
+        wrong.append("`docs` is an https address")
     with_ = sheet.get("goes_with", [])
     if not isinstance(with_, list) or not all(isinstance(one, str) and one != sheet["id"] for one in with_):
         wrong.append("`goes_with` is a list of other sheets' ids")
@@ -115,10 +114,12 @@ def problems(name: str, sheet: dict) -> list[str]:
     if not isinstance(files, list) or not files:
         return wrong + ["`files` must name at least one release file"]
     for entry in files:
-        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "programs"}:
-            wrong.append("each of `files` is {console, file} and maybe `programs`")
+        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "programs", "firmware"}:
+            wrong.append("each of `files` is {console, file} and maybe `programs` and `firmware`")
         elif entry["console"] not in CONSOLES or not isinstance(entry["file"], str) or not isinstance(entry.get("programs", ""), str):
             wrong.append(f"a file's `console` is {' or '.join(CONSOLES)}, its `file` and `programs` are patterns")
+        elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
+            wrong.append("a file's `firmware` is {min, max}, one or both, versions such as 9.0.0")
     consoles = [entry.get("console") for entry in files if isinstance(entry, dict)]
     if len(set(map(str, consoles))) != len(consoles):
         wrong.append("`files` has two entries for one console")

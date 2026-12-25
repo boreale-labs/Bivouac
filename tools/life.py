@@ -77,10 +77,10 @@ def life(repository: dict, patterns: list[str]) -> dict:
     """What the index says of it. Downloads are those of the files the sheet names (`patterns`), whatever
     the console of the others; None for a release that has none of them."""
     points = []
-    for release in repository["releases"]["nodes"]:
+    for release in filter(None, repository["releases"]["nodes"]):          # GitHub answers null for one it cannot show.
         if release["isDraft"] or not release["publishedAt"]:
             continue
-        counts = [asset["downloadCount"] for asset in release["releaseAssets"]["nodes"]
+        counts = [asset["downloadCount"] for asset in filter(None, release["releaseAssets"]["nodes"])
                   if any(fnmatchcase(asset["name"], pattern) for pattern in patterns)]
         points.append({"version": release["tagName"], "date": release["publishedAt"][:10], "prerelease": release["isPrerelease"],
                        "downloads": sum(counts) if counts else None})

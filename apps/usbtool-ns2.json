@@ -14,5 +14,26 @@
       "file": "usbtool-ns2-*.zip"
     }
   ],
+  "know": "Neither NTFS nor formatting. Tested by its author on one console.",
+  "features": [
+    "Reads each copy again and compares it before deleting the original",
+    "Accepts a drive plugged in while it runs",
+    "Protects the system folders",
+    "Reads FAT and exFAT drives"
+  ],
+  "controls": [
+    {
+      "press": "Hold A",
+      "does": "Copy, move or delete"
+    },
+    {
+      "press": "Y",
+      "does": "Create or rename a folder"
+    },
+    {
+      "press": "+",
+      "does": "Finish writing and quit"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

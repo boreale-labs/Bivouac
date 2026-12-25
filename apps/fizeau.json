@@ -11,8 +11,22 @@
   "files": [
     {
       "console": "switch",
-      "file": "Fizeau-*.zip"
+      "file": "Fizeau-*.zip",
+      "firmware": {
+        "min": "9.0.0"
+      }
     }
+  ],
+  "know": "Only the latest version of Atmosphère is supported.",
+  "features": [
+    "Sets temperature, saturation, hue, contrast and gamma",
+    "Moves from the day's settings to the night's in a smooth transition",
+    "Dims the screen after a delay",
+    "Has an overlay, to change everything in a game"
+  ],
+  "goes_with": [
+    "tesla-menu",
+    "ultrahand-overlay"
   ],
   "reviewed": "2026-12-25"
 }

@@ -11,8 +11,17 @@
   "files": [
     {
       "console": "switch",
-      "file": "SysDVR.zip"
+      "file": "SysDVR.zip",
+      "firmware": {
+        "min": "6.0.0"
+      }
     }
+  ],
+  "know": "Only games that allow video capture, and not over USB in the dock.",
+  "features": [
+    "Streams over USB or Wi-Fi to Windows, macOS, Linux and Android",
+    "Gives 720p at 30 frames per second",
+    "Uses the console's own recording, without slowing the game"
   ],
   "shots": [
     ".github/images/Screenshot.jpg"
