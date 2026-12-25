@@ -1,4 +1,5 @@
 """What other programs read: the light files and their schemas, the feeds, the badges, the camp."""
+import gzip
 import json
 import re
 import sys
@@ -12,6 +13,7 @@ from tests.test_site import LIBRARY, app, file
 
 ROOT = Path(__file__).resolve().parent.parent
 if LIBRARY:
+    import check_site
     import open_data
     import releases
     import share
@@ -54,7 +56,11 @@ class OpenData(test_site.Building):
         self.assertEqual(ids, ["tag:boreale.dev,2026:bivouac/lamp/risk/security/2026-12-20", "tag:boreale.dev,2026:bivouac/lamp/release/v2", "tag:boreale.dev,2026:bivouac/torch/release/v2"])
         self.assertIn("Its page has &lt;no&gt; password", feed.find(f"{ATOM}entry/{ATOM}content").text)
         self.assertEqual(len(xml.parse(out / "apps" / "ps5" / "feed.xml").getroot().findall(f"{ATOM}entry")), 1)
-        self.assertEqual(xml.parse(out / "fr" / "app" / "lamp" / "feed.xml").getroot().get("{http://www.w3.org/XML/1998/namespace}lang"), "fr")
+        self.assertEqual(xml.parse(out / "fr" / "feed.xml").getroot().get("{http://www.w3.org/XML/1998/namespace}lang"), "fr")
+        # A homebrew's own is written once: its notes are its author's words, in one language.
+        self.assertEqual(len(xml.parse(out / "app" / "lamp" / "feed.xml").getroot().findall(f"{ATOM}entry")), 2)
+        self.assertFalse((out / "fr" / "app" / "lamp" / "feed.xml").exists())
+        self.assertIn('href="../../../app/lamp/feed.xml"', (out / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8"))
 
     def test_a_release_for_two_consoles_is_told_once(self):
         self.assertEqual([one["consoles"] for one in releases.releases(app("lamp", file(), file("switch2")))], [["switch", "switch2"]])
@@ -81,12 +87,34 @@ class OpenData(test_site.Building):
     def test_the_camp_holds_every_homebrew_of_every_console(self):
         module = [{"id": "4200000000000001", "path": "a.nsp", "kernel": None, "boot": True}]
         inside = {**test_site.Site.INSIDE, "modules": module}
-        found = json.loads((self.build(app("lamp", file(inside=inside), file("switch2")), app("torch", file(inside=inside))) / "camp" / "rows.json").read_text(encoding="utf-8"))
-        self.assertEqual(found["schema"], 1)
-        rows = found["rows"]
-        self.assertEqual(sorted(re.findall(r'data-key="([^"]+)"', rows)), ["lamp@switch", "lamp@switch2", "torch@switch"])
-        self.assertIn('data-rivals="torch@switch"', rows)
-        self.assertEqual(found["picker"].count('class="pick-one"'), 3)
+        out = self.build(app("lamp", file(inside=inside), file("switch2")), app("torch", file(inside=inside)))
+        found = {console: json.loads((out / "apps" / console / "rows.json").read_text(encoding="utf-8")) for console in ("switch", "switch2")}
+        self.assertEqual([one["schema"] for one in found.values()], [1, 1])
+        self.assertEqual({console: sorted(one["id"] for one in rows["apps"]) for console, rows in found.items()}, {"switch": ["lamp", "torch"], "switch2": ["lamp"]})
+        self.assertEqual(next(one for one in found["switch"]["apps"] if one["id"] == "lamp")["rivals"], ["torch"])
+
+    def test_the_site_says_what_it_weighs(self):
+        out = self.build(app(), app("torch"))
+        errors, warnings, line = check_site.weight(out)
+        self.assertEqual((errors, warnings), ([], []))
+        self.assertIn("for 2 homebrews", line)
+        with mock.patch.object(check_site, "LIMIT", 10_000):
+            self.assertEqual(len(check_site.weight(out)[0]), 1)
+
+    def test_a_homebrew_too_heavy_is_a_warning(self):
+        # An error here would keep the site from being published, with nothing wrong in it.
+        out = self.build(*(app(f"lamp-{at}") for at in range(50)))
+        with mock.patch.object(check_site, "EACH", 1), mock.patch.object(check_site, "AIM", 0):
+            errors, warnings, _ = check_site.weight(out)
+        self.assertEqual((errors, len(warnings)), ([], 1))
+
+    def test_the_sitemaps_hold_every_page_in_every_language(self):
+        out = self.build(app(), app("torch"))
+        index = xml.parse(out / "sitemap.xml").getroot()
+        names = [one.text.rsplit("/", 1)[1] for one in index.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+        written = "".join(gzip.decompress((out / name).read_bytes()).decode() for name in names)
+        for address in ("app/lamp/", "fr/app/torch/", "ja/apps/switch/"):
+            self.assertIn(f"<loc>https://bivouac.example.org/{address}</loc>", written)
 
     def test_what_follows_the_hash_is_not_counted(self):
         self.assertIn('data-exclude-hash="true"', (self.build(app()) / "camp" / "index.html").read_text(encoding="utf-8"))

@@ -83,15 +83,21 @@ class Files(unittest.TestCase):
 
 
 class Sheet(unittest.TestCase):
-    GOOD = {"id": "lamp", "know": "It lights.", "features": ["Lights", "Dims"], "controls": [{"press": "A", "does": "Lights"}],
+    GOOD = {"id": "lamp", "repository": {"id": 1, "name": "someone/lamp"}, "know": "It lights.", "features": ["Lights", "Dims"], "controls": [{"press": "A", "does": "Lights"}],
             "docs": "https://example.org/docs", "purposes": ["overlay-menu"],
             "logo": False, "shots": ["docs/a b.png"]}
 
     def test_the_optional_fields(self):
         self.assertEqual(sheets.more(self.GOOD), [])
         for field, value in {"know": "x" * 400, "features": ["One"], "controls": [{"press": "A"}], "docs": "http://example.org", "purposes": ["to-shine"],
-                             "logo": "../a.png", "shots": ["a.svg"]}.items():
+                             "logo": "../a.png", "shots": ["a.svg"], "shots_elsewhere": "https://github.com/someone/lamp2#readme"}.items():
             self.assertEqual(len(sheets.more({**self.GOOD, field: value})), 1, field)
+
+    def test_the_captures_it_names(self):
+        self.assertEqual(sheets.more({**self.GOOD, "shots_elsewhere": "https://github.com/someone/lamp#readme"}), [])
+        for value, right in (("a.png", True), ({"path": "a.png", "version": "v2"}, True), ({"url": "https://github.com/user-attachments/assets/12-ab"}, True),
+                             ({"url": "https://example.org/a.png"}, False), ({"path": "a.png", "url": "https://i.imgur.com/a.png"}, False), ({"version": "v2"}, False), (3, False)):
+            self.assertEqual(sheets.picture(value), right, value)
 
     def test_the_system_versions(self):
         for value, right in (({"min": "9.0.0"}, True), ({"min": "9.0", "max": "12.70"}, True), ({}, False), ({"min": "9"}, False), ({"from": "9.0.0"}, False)):

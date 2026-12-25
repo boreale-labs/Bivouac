@@ -138,7 +138,7 @@ def opensearch(site, language: str, catalog: dict) -> str:
     return ('<?xml version="1.0" encoding="utf-8"?>\n<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">'
             f'<ShortName>Bivouac</ShortName><Description>{text(catalog["sites_bivouac"])}</Description><InputEncoding>UTF-8</InputEncoding><Language>{html_lang(language)}</Language>'
             f'<Image width="16" height="16" type="image/x-icon">{site.url}favicon.ico</Image>'
-            f'<Url type="text/html" template="{site.address(language, "apps/")}?q={{searchTerms}}"/></OpenSearchDescription>\n')
+            f'<Url type="text/html" template="{site.address(language)}#find={{searchTerms}}"/></OpenSearchDescription>\n')
 
 
 def data(document: dict) -> str:
@@ -150,9 +150,9 @@ def program(app: dict, summary: str, language: str, catalog: dict, site) -> str:
     """A sheet's: the program and where the page stands. No rating and no price: nobody gave any."""
     where, file = site.address(language, f"app/{app['id']}/"), max(app["files"], key=lambda one: one["date"])
     icon, repository = (app.get("pictures") or {}).get("icon"), app["repository"]
-    about = {"@type": "SoftwareApplication", "@id": f"{where}#program", "name": app["name"], "description": summary, "url": where, "inLanguage": html_lang(language),
+    about = {"@type": "SoftwareApplication", "name": app["name"], "description": summary, "url": where,
              "operatingSystem": ", ".join(CONSOLES[one["console"]].replace("\u00a0", " ") for one in app["files"]), "applicationCategory": catalog.get(f"cat_{app['category']}", app["category"]),
-             "softwareVersion": file["version"], "dateModified": file["date"], "downloadUrl": file["url"], "releaseNotes": file["page"], "sameAs": repository["url"],
+             "softwareVersion": file["version"], "dateModified": file["date"], "sameAs": repository["url"],
              "author": {**({"@type": "Organization"} if app.get("ours") else {}), "name": repository["name"].split("/")[0], "url": f"https://github.com/{repository['name'].split('/')[0]}"}}
     if icon:
         about["image"] = f"{site.url}{icon['file']}"
@@ -167,7 +167,7 @@ def program(app: dict, summary: str, language: str, catalog: dict, site) -> str:
 def website(language: str, catalog: dict, site) -> str:
     """The home page's: the site, and how to search it."""
     return data({"@context": "https://schema.org", "@type": "WebSite", "name": "Bivouac", "url": site.address(language), "inLanguage": html_lang(language), "description": catalog["description_home"],
-                 "potentialAction": {"@type": "SearchAction", "target": f'{site.address(language, "apps/")}?q={{search_term_string}}', "query-input": "required name=search_term_string"}})
+                 "potentialAction": {"@type": "SearchAction", "target": f'{site.address(language)}#find={{search_term_string}}', "query-input": "required name=search_term_string"}})
 
 
 def dataset(index: dict, language: str, catalog: dict, site) -> str:

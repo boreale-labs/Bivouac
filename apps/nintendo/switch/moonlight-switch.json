@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "moonlight-switch",
+  "name": "Moonlight-Switch",
+  "summary": "Plays a computer's games over the network, with Sunshine",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 375381453,
+    "name": "XITRIX/Moonlight-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Moonlight-Switch.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/Moonlight-Switch/Moonlight-Switch.nro"
+      }
+    }
+  ],
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "features": [
+    "Up to five controllers, single Joy-Con included",
+    "USB mouse and keyboard, or the touch screen",
+    "Motion for the first controller, to be set in Sunshine"
+  ],
+  "controls": [
+    {
+      "press": "+ and −",
+      "does": "Open the menu during a game"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "sys-clk"
+      ],
+      "quote": "To learn more about that you can take a look at [Sys-Clk homebrew](https://github.com/retronx-team/sys-clk)",
+      "source": "https://github.com/XITRIX/Moonlight-Switch/blob/5a53717d001ef2d42b1fc67911e59cb5956e6e7e/README.md?plain=1#L29"
+    },
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Moonlight",
+        "url": "https://github.com/moonlight-stream/moonlight-qt"
+      },
+      "quote": "Moonlight-Switch is a port of [Moonlight Game Streaming Project](https://github.com/moonlight-stream \"Moonlight Game Streaming Project\") for Nintendo Switch and Nintendo Switch 2.",
+      "source": "https://github.com/XITRIX/Moonlight-Switch/blob/5a53717d001ef2d42b1fc67911e59cb5956e6e7e/README.md?plain=1#L3"
+    }
+  ],
+  "shots": [
+    {
+      "url": "https://user-images.githubusercontent.com/9553519/135712664-bf2481b2-2791-490d-99a9-2f968682db76.jpg"
+    }
+  ],
+  "touches": {
+    "read": "5a53717d001ef2d42b1fc67911e59cb5956e6e7e",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/forwarder_maker.cpp#L1562"
+      },
+      {
+        "what": "clocks",
+        "where": "app/src/streaming/switch/Switch2Clocks.cpp#L140"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

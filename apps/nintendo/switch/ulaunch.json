@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "ulaunch",
+  "name": "uLaunch",
+  "summary": "Replaces the HOME menu with a themeable one",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 213067642,
+    "name": "XorTroll/uLaunch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "uLaunch.zip"
+    }
+  ],
+  "know": "Some functions of the original menu are missing: its author lists them.",
+  "features": [
+    "A grid of games and homebrew, with folders",
+    "Themes with pictures, music and sounds",
+    "Opens the web browser and the Mii editor"
+  ],
+  "docs": "https://github.com/XorTroll/uLaunch/wiki",
+  "shots_elsewhere": "https://github.com/XorTroll/uLaunch#readme",
+  "touches": {
+    "read": "6e0e1de633eec601fb527aadb602abe3bc817541",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "projects/uMenu/source/ul/menu/ui/ui_SettingsMenuLayout.cpp#L269"
+      },
+      {
+        "what": "home",
+        "where": "README.md#L5"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

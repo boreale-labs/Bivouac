@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "prosperotv",
+  "name": "ProsperoTV",
+  "summary": "Plays the TV channels of the user's own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1351488589,
+    "name": "ThatGuyKalvin/ProsperoTV"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99003.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A console that already runs homebrew",
+  "know": "It comes with no channel.",
+  "features": [
+    "Search, favorites and recent channels",
+    "Filters by country, language and quality",
+    "Can update itself"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) then puts",
+      "source": "https://github.com/ThatGuyKalvin/ProsperoTV/blob/5ed259eff5fada3ec9fea07885f9d0e692df2bf1/README.md?plain=1#L468"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/images/prosperotv.png"
+  ]
+}
