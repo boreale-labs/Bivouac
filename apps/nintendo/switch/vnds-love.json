@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vnds-love",
+  "name": "VNDS-LOVE",
+  "summary": "Plays visual novels made for VNDS, a reader first written for the Nintendo DS",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 258900519,
+    "name": "ajusa/VNDS-LOVE"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Nintendo_Switch.zip"
+    }
+  ],
+  "needs": "Novels in the VNDS format, which it does not provide",
+  "reviewed": "2026-12-25"
+}

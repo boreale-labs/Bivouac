@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "nro-asset-editor",
+  "name": "NRO Asset Editor",
+  "summary": "Changes the icon, name and author of a Switch homebrew",
+  "repository": {
+    "id": 125581585,
+    "name": "vgmoose/nro-asset-editor"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nro_asset_editor.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "nro_asset_editor.mac.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "nro_asset_editor.linux.zip"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "payload-launcher-plutonium",
+  "name": "Payload Launcher",
+  "summary": "Restarts the console into one of the payloads kept on the SD card",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 188604297,
+    "name": "skylar2k/Payload-Launcher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "payload_launcher.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

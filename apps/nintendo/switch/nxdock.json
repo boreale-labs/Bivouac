@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nxdock",
+  "name": "NXDock",
+  "summary": "Installs the user's own game copies from a computer, a USB drive or the SD card",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1455116427,
+    "name": "DeLFuS77/NXDock"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXDock.nro"
+    }
+  ],
+  "know": "Its author only publishes test versions so far.",
+  "features": [
+    "Checks every part before it installs: a failed install leaves nothing behind",
+    "Copies a game's save to the computer before an update"
+  ],
+  "reviewed": "2026-12-25"
+}

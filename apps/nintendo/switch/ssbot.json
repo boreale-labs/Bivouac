@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ssbot",
+  "name": "SSBot",
+  "summary": "Sends the console's screenshots to Telegram, without a computer",
+  "category": "network",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1289953290,
+    "name": "fungalspores/SSBot"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ssbot.nro"
+    }
+  ],
+  "needs": "A Telegram bot of your own",
+  "know": "It reads the album of the emuMMC only.",
+  "reviewed": "2026-12-25"
+}

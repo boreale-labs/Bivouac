@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sysdvr-lite",
+  "name": "sysdvr-lite",
+  "summary": "Makes a small board an HDMI dock for a Switch or Switch Lite, over USB",
+  "repository": {
+    "id": 1439580389,
+    "name": "VLPLAY-Games/sysdvr-lite"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "sysdvr-lite-linux-arm64-debian13.tar.gz"
+    }
+  ],
+  "needs": "An Orange Pi Zero 2W, and SysDVR or Frame Tap on the console"
+}

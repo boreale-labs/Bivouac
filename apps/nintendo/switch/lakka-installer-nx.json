@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lakka-installer-nx",
+  "name": "Lakka Installer NX",
+  "summary": "Downloads Lakka, a Linux system made for retro games, and puts it on the SD card",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1185583579,
+    "name": "etonedemid/lakka-installer-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "lakka-install-nx.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

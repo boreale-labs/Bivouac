@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "apps2samsung",
+  "name": "Apps2Samsung",
+  "summary": "Installs apps on a Samsung TV, from a list or from your own files",
+  "repository": {
+    "id": 982647000,
+    "name": "Apps2Samsung/Apps2Samsung"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "tizen"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Apps2Samsung-v*-win-x64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Apps2Samsung-v*-macos-arm64.dmg"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Apps2Samsung-v*-linux-x64.AppImage"
+    },
+    {
+      "runs_on": "android",
+      "file": "Apps2Samsung-v*-android.apk"
+    }
+  ],
+  "needs": "The TV's developer mode, turned on"
+}

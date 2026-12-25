@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "astro-lan-play",
+  "name": "Astro Lan-Play",
+  "summary": "Keeps a list of switch-lan-play servers and connects to them",
+  "repository": {
+    "id": 1002253130,
+    "name": "zJ3an/astro-lan-play"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Astro-Lan-Play_v*.7z"
+    }
+  ]
+}

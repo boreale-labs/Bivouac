@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "winbrew-11",
+  "name": "WinBrew 11",
+  "summary": "A desktop for PS5 homebrew, with a library that runs some of your Windows games from Steam",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1449052570,
+    "name": "KPKev/WinBrew-11"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "WinBrew-11-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, elfldr and kstuff",
+  "know": "In active development: a game that worked may stop working from one version to the next.",
+  "reviewed": "2026-12-25"
+}

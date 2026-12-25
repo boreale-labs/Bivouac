@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "aurorachat",
+  "name": "aurorachat",
+  "summary": "A chat room shared with other consoles",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1221854733,
+    "name": "Unitendo/aurorachat-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "aurorachat-switch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

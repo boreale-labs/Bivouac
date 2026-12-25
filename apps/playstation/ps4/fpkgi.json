@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fpkgi",
+  "name": "FPKGi",
+  "summary": "Installs packages from lists the user writes, kept on the console or on a server",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 908144972,
+    "name": "ItsJokerZz/FPKGi"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "FPKGi_v*-release.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

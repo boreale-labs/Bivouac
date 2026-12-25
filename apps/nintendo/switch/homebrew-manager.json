@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "homebrew-manager",
+  "name": "HomeBrew-Manager",
+  "summary": "Lists the homebrew on the SD card and deletes what you no longer want",
+  "category": "files",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 217857730,
+    "name": "KranKRival/HomeBrew-Manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HomeBrew-Manager.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps4-linux-payloads",
+  "name": "PS4 Linux Payloads",
+  "summary": "Starts Linux on the PS4, from a USB drive or the internal one",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 557697037,
+    "name": "ps4boot/ps4-linux-payloads-archive"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4-payloads-elf.zip",
+      "kind": "elf",
+      "firmware": {
+        "min": "5.05",
+        "max": "12.52",
+        "source": "Linux Payloads for FW 5.05 - 12.52"
+      }
+    }
+  ],
+  "needs": "A Linux kernel and its start-up files, on the drive",
+  "know": "Each firmware and model has its own file: the Pro's are not for the others.",
+  "reviewed": "2026-12-25"
+}

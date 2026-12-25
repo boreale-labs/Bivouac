@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "haxenxcompiler",
+  "name": "HaxeNXCompiler",
+  "summary": "Turns a Haxe program into a Switch homebrew",
+  "repository": {
+    "id": 1058134918,
+    "name": "Slushi-Github/HaxeNXCompiler"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Win64_HaxeNXCompiler.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Mac64_HaxeNXCompiler.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Linux64_HaxeNXCompiler.zip"
+    }
+  ],
+  "needs": "Haxe and the devkitA64 tools"
+}

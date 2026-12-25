@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nx-laserplayer",
+  "name": "nx-laserplayer",
+  "summary": "Plays DVD, Blu-ray and video CD discs from a USB optical drive",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1047801650,
+    "name": "proconsule/nx-laserplayer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-laserplayer-*.zip"
+    }
+  ],
+  "needs": "A USB optical drive, and a dock with a good power supply",
+  "know": "It does not play 4K Blu-ray discs.",
+  "reviewed": "2026-12-25"
+}

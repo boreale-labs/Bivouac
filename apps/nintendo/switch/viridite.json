@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "viridite",
+  "name": "Viridite",
+  "summary": "Runs a few simple Android games on the Switch's own system",
+  "category": "emulators",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1284324281,
+    "name": "Viridite/Viridite"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Viridite-sdcard.zip"
+    }
+  ],
+  "needs": "The APK files of your own games",
+  "know": "At a very early stage: Hill Climb Racing is the game its author tests with.",
+  "reviewed": "2026-12-25"
+}
