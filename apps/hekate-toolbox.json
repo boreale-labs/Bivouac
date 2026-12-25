@@ -4,6 +4,9 @@
   "name": "Hekate Toolbox",
   "summary": "Edits Hekate's settings and restarts to a payload",
   "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
   "repository": {
     "id": 149828567,
     "name": "WerWolv/Hekate-Toolbox"

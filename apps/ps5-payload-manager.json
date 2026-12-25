@@ -4,6 +4,9 @@
   "name": "PS5 Payload Manager",
   "summary": "Stores payloads and starts them, from a web page",
   "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
   "repository": {
     "id": 1215068800,
     "name": "itsPLK/ps5-payload-manager"

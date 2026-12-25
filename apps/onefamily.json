@@ -4,6 +4,10 @@
   "name": "OneFamily",
   "summary": "Connects other controllers, the DualSense included",
   "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "usb-controllers"
+  ],
   "repository": {
     "id": 1435760299,
     "name": "ChiricoG/OneFamily"

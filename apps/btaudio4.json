@@ -4,6 +4,9 @@
   "name": "BTAudio4",
   "summary": "Sends the console's sound to Bluetooth headphones and speakers",
   "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
   "repository": {
     "id": 1457934523,
     "name": "alexutzusoft/btaudio4"

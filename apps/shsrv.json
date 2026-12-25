@@ -4,6 +4,9 @@
   "name": "shsrv",
   "summary": "Command line reached over the network",
   "category": "system",
+  "purposes": [
+    "remote-shell"
+  ],
   "repository": {
     "id": 784444595,
     "name": "ps5-payload-dev/shsrv"
@@ -19,6 +22,16 @@
   "features": [
     "Basic commands on files and folders",
     "Starts payloads stored on the console"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "To deploy ps5-payload-shsrv, first make sure [ps5-payload-elfldr][elfldr] is",
+      "source": "https://github.com/ps5-payload-dev/shsrv/blob/6f320637d56d344a0e7797753099e33238bbf146/README.md?plain=1#L9"
+    }
   ],
   "touches": {
     "read": "6f320637d56d344a0e7797753099e33238bbf146",

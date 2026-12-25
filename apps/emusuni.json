@@ -4,6 +4,21 @@
   "name": "EmuSuNi",
   "summary": "Twenty-five classic consoles and arcade boards in one app",
   "category": "emulators",
+  "purposes": [
+    "emulator-snes",
+    "emulator-nes",
+    "emulator-n64",
+    "emulator-game-boy",
+    "emulator-playstation",
+    "emulator-ds",
+    "emulator-3ds",
+    "emulator-psp",
+    "emulator-dreamcast",
+    "emulator-mega-drive",
+    "emulator-saturn",
+    "emulator-arcade",
+    "emulator-gamecube"
+  ],
   "repository": {
     "id": 1420958706,
     "name": "arturofuentes1988/EmuSuNi"

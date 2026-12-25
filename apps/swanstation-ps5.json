@@ -4,6 +4,9 @@
   "name": "SwanStationPS5",
   "summary": "PlayStation emulator, based on SwanStation",
   "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
   "repository": {
     "id": 1409353352,
     "name": "darkxex/SwanStationPS5"
@@ -24,6 +27,17 @@
     "Up to 16 times the original resolution",
     "Copies your own discs from a USB CD drive",
     "Save states, cheats and RetroAchievements"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "SwanStation",
+        "url": "https://github.com/libretro/swanstation"
+      },
+      "quote": "The emulator is [SwanStation](https://github.com/libretro/swanstation) (DuckStation's libretro core)",
+      "source": "https://github.com/darkxex/SwanStationPS5/blob/a39259e56899f67dc7c74fe0ee421a857b4b6c29/README.md?plain=1#L24"
+    }
   ],
   "touches": {
     "read": "a39259e56899f67dc7c74fe0ee421a857b4b6c29",

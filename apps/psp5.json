@@ -4,6 +4,9 @@
   "name": "PSP5",
   "summary": "PSP emulator, based on PPSSPP",
   "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
   "repository": {
     "id": 1409634159,
     "name": "tsuramatsu1/psp5"
@@ -19,6 +22,17 @@
   "features": [
     "Its own home screen, made for the TV",
     "Save states and cheats"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "PPSSPP",
+        "url": "https://github.com/hrydgard/ppsspp"
+      },
+      "quote": "based on [PPSSPP](https://github.com/hrydgard/ppsspp).",
+      "source": "https://github.com/tsuramatsu1/psp5/blob/d7e15a035563ba32f2f0691e4111b56c86724f44/README.md?plain=1#L3"
+    }
   ],
   "reviewed": "2026-12-25"
 }

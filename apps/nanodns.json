@@ -4,6 +4,9 @@
   "name": "nanoDNS",
   "summary": "DNS server on the console that answers for the domains you choose",
   "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
   "repository": {
     "id": 1179134210,
     "name": "drakmor/nanoDNS"

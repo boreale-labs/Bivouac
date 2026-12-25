@@ -4,6 +4,9 @@
   "name": "Tesla Menu",
   "summary": "The menu that opens overlays on top of a running game",
   "category": "overlays",
+  "purposes": [
+    "overlay-menu"
+  ],
   "repository": {
     "id": 234966412,
     "name": "WerWolv/Tesla-Menu"
@@ -19,10 +22,17 @@
     "Lists the overlays in the switch/.overlays folder",
     "Opens and closes with a combination of buttons"
   ],
-  "goes_with": [
-    "nx-ovlloader-werwolv"
-  ],
   "logo": false,
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader-werwolv"
+      ],
+      "quote": "The initial overlay menu to be loaded by nx-ovlloader.",
+      "source": "https://github.com/WerWolv/Tesla-Menu/blob/6b86e3d32e189278f13b50f06c9801e0d51a8480/README.md?plain=1#L3"
+    }
+  ],
   "touches": {
     "read": "6b86e3d32e189278f13b50f06c9801e0d51a8480",
     "changes": [],

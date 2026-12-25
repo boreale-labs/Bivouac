@@ -20,14 +20,14 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | Path | Content |
 |---|---|
 | `template.html` | every page's frame |
-| `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, the page for authors |
+| `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -38,6 +38,7 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - Notes are shown without their links, in the index's blocks ([`notes.py`](../tools/notes.py)): their text is escaped, and the only tags are the build's own.
 - A sheet's colour is its icon's hue, one of `sheet.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
+- A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.

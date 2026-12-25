@@ -4,6 +4,9 @@
   "name": "RPCS3 for PS4",
   "summary": "PlayStation 3 emulator, a port of RPCS3",
   "category": "emulators",
+  "purposes": [
+    "emulator-ps3"
+  ],
   "repository": {
     "id": 1423433842,
     "name": "RoberixStudios/rpcs3-port-for-ps4"
@@ -21,6 +24,17 @@
     "Reads disc folders, ISO images and packages",
     "Settings for all games or for one",
     "Reads PS3 discs in the console's drive"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "RPCS3",
+        "url": "https://github.com/RPCS3/rpcs3"
+      },
+      "quote": "**RPCS3 PORT FOR PS4** is a port of [RPCS3](https://rpcs3.net), the PlayStation 3 emulator, to",
+      "source": "https://github.com/RoberixStudios/rpcs3-port-for-ps4/blob/e28cabf1499afbbf197da4507ac58879ae5d1f37/README.md?plain=1#L3"
+    }
   ],
   "reviewed": "2026-12-25"
 }

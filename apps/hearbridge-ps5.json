@@ -4,6 +4,9 @@
   "name": "HearBridge PS5",
   "summary": "Plays the console's sound on Bluetooth headphones",
   "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
   "repository": {
     "id": 1408644516,
     "name": "X-F1REBALL-X/HearBridge-PS5"

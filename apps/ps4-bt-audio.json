@@ -4,6 +4,9 @@
   "name": "PS4 Bluetooth Audio",
   "summary": "Sends the console's sound to Bluetooth headphones",
   "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
   "repository": {
     "id": 1428822915,
     "name": "XB-01/ps4-bt-audio"

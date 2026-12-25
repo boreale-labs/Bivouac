@@ -74,8 +74,11 @@ def lit(app: dict, console: str = "") -> bool:
     return all(file["status"] == "up-to-date" for file in marked(app) if console in ("", file["console"]))
 
 
-def author(app: dict, catalog: dict) -> str:
-    return catalog["by_us"] if app.get("ours") else catalog["by"].replace("{author}", text(app["repository"]["name"].split("/")[0]))
+def author(app: dict, catalog: dict, home: str) -> str:
+    """Whose it is, and the way to their other homebrews."""
+    login = app["repository"]["name"].split("/")[0]
+    address = f'{home}author/{text(login.lower())}/'
+    return f'<a href="{address}">{catalog["by_us"]}</a>' if app.get("ours") else catalog["by"].replace("{author}", f'<a href="{address}">{text(login)}</a>')
 
 
 def said(app: dict, known: dict, language: str, field: str = "summary") -> str:

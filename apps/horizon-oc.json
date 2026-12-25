@@ -4,6 +4,9 @@
   "name": "Horizon OC",
   "summary": "Overclocking tool, with settings for each game",
   "category": "system",
+  "purposes": [
+    "clocks"
+  ],
   "repository": {
     "id": 1042926778,
     "name": "Horizon-OC/Horizon-OC"
@@ -20,8 +23,15 @@
     "Adjusts their voltage too",
     "Is set from an overlay"
   ],
-  "goes_with": [
-    "ultrahand-overlay"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "[Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay)",
+      "source": "https://github.com/Horizon-OC/Horizon-OC/blob/2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42/README.md?plain=1#L53"
+    }
   ],
   "touches": {
     "read": "2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42",

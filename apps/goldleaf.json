@@ -4,6 +4,10 @@
   "name": "Goldleaf",
   "summary": "File browser, title manager and installer of the user's own packages",
   "category": "files",
+  "purposes": [
+    "file-manager",
+    "package-installer"
+  ],
   "repository": {
     "id": 139088736,
     "name": "XorTroll/Goldleaf"
@@ -34,9 +38,6 @@
       "press": "+",
       "does": "Quit"
     }
-  ],
-  "goes_with": [
-    "awoo-installer"
   ],
   "shots": [
     "screenshots/light1.jpg",

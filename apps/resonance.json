@@ -4,6 +4,9 @@
   "name": "Resonance",
   "summary": "Dreamcast, Naomi and Atomiswave emulator, a port of Flycast",
   "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast"
+  ],
   "repository": {
     "id": 1415137063,
     "name": "iHaiDeeZ/Resonance"
@@ -19,6 +22,16 @@
   "features": [
     "Save states, cheats and disc change from a menu in the game",
     "Finds and installs its own updates"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "flycast"
+      ],
+      "quote": "Resonance brings the [Flycast](https://github.com/flyinghead/flycast) emulator to jailbroken PS4",
+      "source": "https://github.com/iHaiDeeZ/Resonance/blob/6b87389033d4f239e97d36c605bf7eea384d1e23/README.md?plain=1#L27"
+    }
   ],
   "reviewed": "2026-12-25"
 }

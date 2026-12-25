@@ -4,6 +4,9 @@
   "name": "PS5 Cleanup",
   "summary": "Removes apps and leftover data without a reset",
   "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
   "repository": {
     "id": 1431049879,
     "name": "xXBneutzerNameXx/PS5-Cleanup"
@@ -25,6 +28,16 @@
   "features": [
     "Shows what each item is before it is removed",
     "Backs up and restores saves, trophies and pictures"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "nanodns"
+      ],
+      "quote": "Name resolution is missing on the PS5, usually because nanoDNS is not running.",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/blob/9654f19df4c940323faadbcf2d33d97f4910de2e/README.md?plain=1#L167"
+    }
   ],
   "touches": {
     "read": "9654f19df4c940323faadbcf2d33d97f4910de2e",

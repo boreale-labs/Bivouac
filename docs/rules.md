@@ -51,6 +51,8 @@ These words are for the Switch and the Switch 2. A PlayStation homebrew carries 
 
 Each homebrew has a level, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation.
 
+What a homebrew needs, what replaces it and who made it are said with the author's own sentence, or worked out from facts: [the relations](relations.md).
+
 ## Pictures
 
 A sheet shows the icon its program carries, and captures its author published in the repository. Only when that repository has a license. They are made smaller, credited with a link to the project, and served by Bivouac, so that opening a sheet calls no other site. A capture showing a commercial game is not taken. An icon that shows a console maker's logo is not either: the sheet has Bivouac's tile (`"logo": false`). An author who asks has them removed, like the sheet, without giving a reason. Without a picture, the sheet has a tile drawn by Bivouac.

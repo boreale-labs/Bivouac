@@ -4,6 +4,9 @@
   "name": "klogsrv",
   "summary": "Sends the system's log over the network, for developers",
   "category": "system",
+  "purposes": [
+    "system-log"
+  ],
   "repository": {
     "id": 784444314,
     "name": "ps5-payload-dev/klogsrv"

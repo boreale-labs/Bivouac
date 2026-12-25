@@ -4,6 +4,9 @@
   "name": "gdbsrv",
   "summary": "GDB server, for homebrew developers",
   "category": "system",
+  "purposes": [
+    "debugger"
+  ],
   "repository": {
     "id": 812087527,
     "name": "ps5-payload-dev/gdbsrv"

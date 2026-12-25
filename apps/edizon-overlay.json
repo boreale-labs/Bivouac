@@ -4,6 +4,10 @@
   "name": "EdiZon Overlay",
   "summary": "Turns cheats on and off and edits memory from an overlay",
   "category": "overlays",
+  "purposes": [
+    "cheats",
+    "memory-editor"
+  ],
   "repository": {
     "id": 432856132,
     "name": "proferabg/EdiZon-Overlay"
@@ -20,10 +24,17 @@
     "Sorts cheats into submenus",
     "Can turn a cheat on as soon as the overlay opens"
   ],
-  "goes_with": [
-    "ultrahand-overlay",
-    "nx-ovlloader",
-    "edizon"
+  "authors": [
+    {
+      "login": "ppkantorski",
+      "quote": "Continued Support by proferabg & ppkantorski",
+      "source": "https://github.com/proferabg/EdiZon-Overlay/blob/4b7a11ea0390f1b37b3a54c3de64633dfd92c4bf/README.md?plain=1#L5"
+    },
+    {
+      "login": "WerWolv",
+      "quote": "Originally by [@WerWolv](https://www.github.com/WerWolv)",
+      "source": "https://github.com/proferabg/EdiZon-Overlay/blob/4b7a11ea0390f1b37b3a54c3de64633dfd92c4bf/README.md?plain=1#L3"
+    }
   ],
   "touches": {
     "read": "4b7a11ea0390f1b37b3a54c3de64633dfd92c4bf",

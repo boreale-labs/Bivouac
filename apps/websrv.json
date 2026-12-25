@@ -4,6 +4,9 @@
   "name": "websrv",
   "summary": "Web server that starts homebrew from a browser",
   "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
   "repository": {
     "id": 802626442,
     "name": "ps5-payload-dev/websrv"
@@ -21,6 +24,16 @@
     "Starts homebrew from the console, a computer or a phone",
     "Shows the console's files",
     "Reads shared folders on the network"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "To deploy ps5-payload-websrv, first make sure [ps5-payload-elfldr][elfldr] is",
+      "source": "https://github.com/ps5-payload-dev/websrv/blob/7748df9d2a43822a5ebfda149f43d4f2696d640b/README.md?plain=1#L8"
+    }
   ],
   "touches": {
     "read": "7748df9d2a43822a5ebfda149f43d4f2696d640b",

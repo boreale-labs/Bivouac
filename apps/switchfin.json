@@ -4,6 +4,10 @@
   "name": "Switchfin",
   "summary": "Client for a Jellyfin media server",
   "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
   "repository": {
     "id": 652522172,
     "name": "dragonflylee/switchfin"

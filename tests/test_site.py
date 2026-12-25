@@ -126,6 +126,35 @@ class Site(unittest.TestCase):
         self.assertNotIn('id="changes"', page)
         self.assertNotIn('name="level"', (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
+    def test_what_takes_its_place_comes_before_the_rest(self):
+        old = app("lamp", upkeep={"state": "archived", "crashes": False}, links={"replacements": [
+            {"id": "torch", "how": "successor", "quote": "Use <Torch>", "source": "https://github.com/example/lamp/issues/1"}, {"id": "gone", "how": "fork"}, {"name": "Sun", "how": "later"}]})
+        out = self.build(old, app("torch"))
+        page = (out / "app/lamp/index.html").read_text(encoding="utf-8")
+        block = page[page.index('class="instead"'):].split("</section>")[0]
+        self.assertIn('/app/torch/"', block)
+        self.assertIn("Use &lt;Torch&gt;", block)
+        self.assertEqual(block.count("<li>"), 1)
+        self.assertNotIn('class="instead"', (out / "app/torch/index.html").read_text(encoding="utf-8"))
+
+    def test_the_consoles_of_one_project_are_a_switch(self):
+        out = self.build(app("four", file("ps4", None, kind="pkg"), links={"versions": [{"id": "five"}]}), app("five", file("ps5", None, kind="elf")))
+        page = (out / "app/four/index.html").read_text(encoding="utf-8")
+        self.assertRegex(page, r'versions-pick[^>]*><a href="[^"]*app/four/" aria-current="page">PS4</a><a href="[^"]*app/five/">PS5</a>')
+
+    def test_what_it_needs_is_named_once_enough(self):
+        page = self.sheet(app(links={"needs": [{"any": [{"name": "Loader"}, {"name": "Other", "url": "https://github.com/example/other"}], "quote": "Needs it", "source": "https://github.com/example/lamp/issues/2"}]}))
+        self.assertRegex(page, r'<span class="named">Loader</span> <span class="or">or</span> <a href="https://github.com/example/other"')
+
+    def test_an_author_has_a_page(self):
+        port = app("port", links={"port_of": [{"name": "Game"}]})
+        out = self.build(app(authors=[{"login": "Friend"}]), port)
+        page = (out / "author/example/index.html").read_text(encoding="utf-8")
+        self.assertLess(page.index('id="own"'), page.index('id="others"'))
+        self.assertIn('id="shared"', (out / "author/friend/index.html").read_text(encoding="utf-8"))
+        self.assertIn('author/friend/"', (out / "app/lamp/index.html").read_text(encoding="utf-8"))
+        self.assertIn('author/example/"', (out / "authors/index.html").read_text(encoding="utf-8"))
+
     def test_the_scale_has_its_page(self):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
         for words in ("Valley", "Trail", "Ridge", "Summit", "Brick risk", "docs/quality.md"):
@@ -206,9 +235,10 @@ class Site(unittest.TestCase):
         self.assertIn("<dt>Code changes in a year</dt><dd>0</dd>", page)
 
     def test_two_modules_of_one_number_are_told_apart(self):
-        out = self.build(app("lamp", file(inside=self.INSIDE)), app("torch", file(inside=self.INSIDE)))
+        out = self.build(app("lamp", links={"conflicts": [{"id": "torch", "same_module": True, "computed": True}]}), app("torch"))
         page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('Do not install it with <a href="../../app/torch/">Torch</a>', page)
+        self.assertRegex(page, r'Not together with</span></dt><dd><ul class="mates"><li><a class="mate" href="../../app/torch/">')
+        self.assertIn("the console only keeps one", page)
 
     def test_pictures_are_the_sites_own(self):
         icon, shot = "pictures/lamp/icon.webp", {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630}
