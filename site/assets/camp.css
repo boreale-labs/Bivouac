@@ -64,8 +64,39 @@
 .apps .app h4 { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
 /* The others of a list, behind a button; a choice of console or of the camp opens them all (camp.js). */
 .tucked > summary { display: inline-flex; align-items: center; min-height: 48px; color: var(--link); font-weight: 500; cursor: pointer; }
-.chosen .tucked > summary { display: none; }
-:is(#risks, .arrivals, .turned, .arrived li, .turns li)[hidden] { display: none; }
+:is(#risks, .arrivals, .turned, .arrived li, .turns li, .tucked, .first-ones, .day-what > .apps, .week)[hidden] { display: none; }
+/* A week: the latest is open, the others are one line each on the same trail. */
+.weeks { margin-top: 28px; }
+.week > .days { margin-top: 0; } .week .day:last-child::before { display: block; bottom: 0; } .week:last-child .day:last-child::before { display: none; }
+.week > summary { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 16px 28px 16px 30px; border-top: 1px solid var(--line); cursor: pointer; list-style: none; }
+.week > summary::-webkit-details-marker { display: none; }
+.week > summary::before { content: ""; position: absolute; left: 0; top: 24px; width: 12px; height: 12px; border: 2px solid var(--accent); border-radius: 50%; }
+.week[open] > summary::before { background: var(--accent); }
+.week > summary::after { content: ""; position: absolute; right: 6px; top: 24px; width: 8px; height: 8px; border: solid var(--muted); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate 0.2s; }
+.week[open] > summary::after { top: 28px; rotate: 225deg; }
+.week > summary span { font: 600 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
+.week > summary small { color: var(--muted); font-size: 1rem; }
+@media (hover: hover) { .week > summary:hover span { text-decoration: underline; text-underline-offset: 0.2em; } }
+@media (max-width: 56.25em) { .week > summary { padding-left: 28px; } }
+@media (max-width: 37.5em) { .week > summary { padding-left: 22px; } }
+/* A release of the news: what it is on two lines, and its version, which opens on its author's words. */
+.app.brief.brief { grid-template-columns: 44px minmax(0, 1fr) minmax(0, 15rem) 44px; align-items: center; gap: 0 18px; padding: 12px 0; }
+.brief .tile { width: 44px; height: 44px; grid-area: 1 / 1; }
+.brief.app .app-state { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 14px; grid-area: 1 / 3; margin: 0; text-align: right; }
+.brief.app .pitch { grid-area: 1 / 4; margin: 0; }
+.brief .news-notes { grid-column: 2 / -1; min-width: 0; }
+.brief .news-notes summary { max-width: 100%; }
+.news-notes summary .consoles { margin-left: 10px; font-weight: 400; }
+.news-notes b { margin-inline: 0.3em; font-weight: 600; overflow-wrap: anywhere; }
+.news-notes a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
+.news-notes a::after { content: none; }
+.app .news-notes a { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); text-decoration: underline; }
+@media (max-width: 47.5em) {
+  .app.brief.brief { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 0 14px; padding: 12px 0 6px; align-items: start; }
+  .brief.app .pitch { grid-area: 1 / 3; margin: -4px -8px 0 0; }
+  .brief.app .app-state { grid-area: auto / 2 / auto / -1; justify-content: flex-start; margin-top: 2px; text-align: left; }
+  .brief .app-what p { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; text-wrap: wrap; font-size: 1rem; }
+}
 /* A risk: what can happen, then how to be safe. */
 #risks .app p { color: var(--text); }
 .app .safe { display: flex; flex-wrap: wrap; gap: 0 8px; color: var(--muted); }
@@ -73,7 +104,7 @@
 #risks .app .safe p { margin: 0; color: inherit; }
 /* What came in that day, by name. */
 .day-what > * + * { border-top: 1px solid var(--line); }
-.day-what > .apps > .app:first-child { border-top: 0; }
+.day-what > .apps > .app:first-child, .day-what > .first-ones > .apps:first-child > .app:first-child { border-top: 0; }
 .arrivals { padding: 14px 0 18px; }
 .arrivals h4 { font: 600 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
 .arrived { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 2px 20px; margin: 10px 0 0; padding: 0; list-style: none; }
@@ -92,14 +123,13 @@
 .turn-what .level { color: var(--text); }
 @media (max-width: 30em) { .arrived { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; } }
 .news-notes { position: relative; }
-.news-notes summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; cursor: pointer; }
+.news-notes summary { position: relative; display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; cursor: pointer; }
 .news-notes .notes { margin: 4px 0 10px; padding-left: 18px; border-left: 2px solid var(--line); color: var(--text); overflow-wrap: anywhere; }
 .news-notes .notes > * + * { margin-top: 10px; }
 .news-notes .notes :is(ul, ol) { padding-left: 1.2em; }
 .news-notes .notes p { color: inherit; } .news-notes .notes-title { font-weight: 600; }
 .news-before { font-size: 0.9375rem; }
-.app .news-before a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
-.app .news-before a::after { content: none; }
+.app .news-before a { margin-inline: 6px; } .app .news-before a::after { content: none; }
 @media (max-width: 56.25em) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h3 { padding-left: 0; } .day > h3::before { left: -28px; } }
 @media (max-width: 37.5em) { .day { padding-left: 22px; } .day > h3::before { left: -22px; } }
 

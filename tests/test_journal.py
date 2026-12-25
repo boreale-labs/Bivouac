@@ -128,6 +128,22 @@ class Told(Building):
         self.assertIn("New in Bivouac: 1", page)
         self.assertIn("No longer maintained", page)
 
+    def test_the_latest_week_is_open_and_the_others_behind_their_dates(self):
+        page = (self.told() / "news" / "index.html").read_text(encoding="utf-8")
+        before, old = page.split('<details class="week">')
+        self.assertIn('datetime="2026-12-23"', before)
+        self.assertNotIn('datetime="2026-12-01"', before)
+        self.assertIn('datetime="2026-12-01"', old)
+        self.assertIn("Noted: ", before[before.index('id="risks"'):before.index('id="news"')])
+
+    def test_an_authors_notes_are_written_once(self):
+        notes = [{"kind": "text", "spans": [{"text": "The lamp turns."}]}]
+        out = self.build(app("lamp", file(notes_blocks=notes)))
+        page = (out / "news" / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("The lamp turns.", page)
+        self.assertIn('data-notes="lamp"', page)
+        self.assertIn("The lamp turns.", json.loads((out / "news" / "notes.json").read_text(encoding="utf-8"))["notes"]["lamp"])
+
     def test_nothing_changed_yet(self):
         page = (self.build(app()) / "news" / "index.html").read_text(encoding="utf-8")
         self.assertNotIn('id="risks"', page)

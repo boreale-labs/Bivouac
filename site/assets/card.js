@@ -1,6 +1,6 @@
 // The page that reads a visitor's SD card (site/README.md, "The card"). card-reader.js opens the files, here in the
-// browser; this shows what it found. Everything the page needs is asked for when it opens, the same for everyone:
-// nothing asked for afterwards depends on the card, so no request can tell what is on it.
+// browser; this shows what it found. Everything it takes is asked for at the first press or the first card held over the page, the same for
+// everyone and before the card is looked at: no request depends on the card, so none can tell what is on it.
 import { fromEntry, fromFiles, fromHandle, look } from "./card-reader.js";
 
 const { root, home } = document.body.dataset;
@@ -28,7 +28,7 @@ one('[data-note="folder"]', reader).hidden = folders;
 one('[data-note="upload"]', reader).hidden = picker || !folders;
 press.files.classList.toggle("primary", !folders);
 
-// ---- What it takes to read one, asked for at once.
+// ---- What it takes to read one: about 0.7 MB, which who only passes by does not pay for.
 const picture = async (address) => {
   const image = new Image();
   image.src = address;
@@ -44,10 +44,14 @@ const load = async () => {
   return { known, icons, at: new Map(known.icons.ids.map((id, place) => [id, place])),
     rows: new Map(lists.flat().map((app) => [app.key, app])), facts: new Map(known.apps.map((app) => [`${app.id}@${app.on}`, app])) };
 };
-let loading = load();
-loading.catch(() => {});
-window.camp?.ready();
-document.fonts.load('400 1rem "JetBrains Mono"').catch(() => {});
+let loading = null;
+const prepare = () => {
+  if (loading) return;
+  loading = load();
+  loading.catch(() => {});
+  window.camp?.ready();
+  document.fonts.load('400 1rem "JetBrains Mono"').catch(() => {});
+};
 
 const drawn = ({ known: { icons: { side, across } }, icons, at }, app) => {
   if (!app.tile.includes("<img")) return app.picture();
@@ -191,13 +195,15 @@ const run = async (picked) => {
   clear();
   shown([]);
   ground.dataset.state = "reading";
-  say(words.card_reading);
+  prepare();
+  say(words.card_ready);
   bar.removeAttribute("value");
   bar.hidden = false;
   let page = null;
   try {
     loading = loading.catch(load);      // Asked again if it had failed.
     page = await loading;
+    say(words.card_reading);
     const result = await look(await picked(), page.known, (done, total) => { bar.max = total || 1; bar.value = done; });
     bar.hidden = true;
     show(result, page);
@@ -212,6 +218,7 @@ const run = async (picked) => {
 
 // ---- The ways to give it one.
 const choose = (folder) => {
+  prepare();
   const input = field(folder);
   input.addEventListener("change", () => { if (input.files.length) run(async () => fromFiles(input.files)); });
   input.click();
@@ -219,6 +226,7 @@ const choose = (folder) => {
 press.files.addEventListener("click", () => choose(false));
 press.folder.addEventListener("click", async () => {
   if (!picker) { choose(true); return; }
+  prepare();
   try {
     const handle = await window.showDirectoryPicker({ mode: "read", id: "card" });
     run(async () => [fromHandle(handle)]);
@@ -239,7 +247,7 @@ press.take.addEventListener("click", () => {
 let over = 0;
 const held = (event) => event.dataTransfer?.types.includes("Files");
 const leave = () => { over = 0; ground.classList.remove("over"); };
-addEventListener("dragenter", (event) => { if (held(event)) { event.preventDefault(); over += 1; ground.classList.toggle("over", !busy); } });
+addEventListener("dragenter", (event) => { if (held(event)) { event.preventDefault(); over += 1; prepare(); ground.classList.toggle("over", !busy); } });
 addEventListener("dragleave", (event) => { if (held(event) && (over -= 1) <= 0) leave(); });
 addEventListener("dragover", (event) => { if (held(event)) { event.preventDefault(); event.dataTransfer.dropEffect = "copy"; } });
 addEventListener("drop", (event) => {
