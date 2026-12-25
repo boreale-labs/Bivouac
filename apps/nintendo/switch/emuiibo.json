@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "emuiibo",
+  "name": "emuiibo",
+  "summary": "Makes games read virtual amiibo figures kept on the SD card",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 181557579,
+    "name": "XorTroll/emuiibo"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "emuiibo.zip"
+    }
+  ],
+  "needs": "Tesla or another overlay menu to choose a figure",
+  "know": "Copied while the console is on, it only works after a restart.",
+  "reviewed": "2026-12-25"
+}

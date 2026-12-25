@@ -29,7 +29,7 @@ PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extrac
             "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
             "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi", "emulator-virtual-boy",
             "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
-            "fighting-game", "file-manager", "file-server", "file-transfer", "for-children", "frame-rate", "ftp-server",
+            "fighting-game", "figure-emulation", "file-manager", "file-server", "file-transfer", "for-children", "frame-rate", "ftp-server",
             "game-dumper", "game-engine", "game-hiding", "game-images", "game-language", "game-map", "game-mods", "game-mounter",
             "game-news", "game-patches", "game-picker", "game-plugins", "game-translation", "game-updates", "home-automation",
             "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu",

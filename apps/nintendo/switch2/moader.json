@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "moader",
+  "name": "Moader",
+  "summary": "Adds, turns on and turns off game mods on Switch 2, from the console or a browser",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1458421689,
+    "name": "H644b/Moader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Moader-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN, with the backend Moader provides",
+  "know": "Its author has put the project on hold, with no date to resume.",
+  "reviewed": "2026-12-25"
+}
