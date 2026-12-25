@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "alembic",
+  "name": "Alembic",
+  "summary": "Converts your PS5 and PS4 games from one format to another",
+  "category": "files",
+  "purposes": [
+    "game-images"
+  ],
+  "repository": {
+    "id": 1425605839,
+    "name": "fthdgn-gh/Alembic"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "alembic-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and ShadowMountPlus",
+  "features": [
+    "Handles packages, folders and images, compressed or not",
+    "Used with the controller, from a web page",
+    "Can hand the work to a computer on your network"
+  ],
+  "reviewed": "2026-12-25"
+}

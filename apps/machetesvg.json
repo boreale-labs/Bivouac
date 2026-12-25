@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "machetesvg",
+  "name": "MacheteSVG",
+  "summary": "Backs up and restores the saves of PS5 and PS4 games",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1412572916,
+    "name": "VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99700.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and an ELF loader",
+  "features": [
+    "Sends and receives saves from a phone's or a computer's browser",
+    "Restores a save made on another console"
+  ],
+  "reviewed": "2026-12-25"
+}

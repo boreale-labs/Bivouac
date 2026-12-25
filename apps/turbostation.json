@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "turbostation",
+  "name": "TurboStation-PS5",
+  "summary": "PC Engine and TurboGrafx-16 emulator, built on Geargrafx",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-engine"
+  ],
+  "repository": {
+    "id": 1474816642,
+    "name": "JJBurtenshaw/TurboStation-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "TurboStation-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "features": [
+    "Shows your games on a shelf, with their boxes",
+    "Plays HuCard, CD-ROM² and SuperGrafx games"
+  ],
+  "reviewed": "2026-12-25"
+}

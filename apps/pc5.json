@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pc5",
+  "name": "PC5",
+  "summary": "Runs the PC games you own on the PS5",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1430301888,
+    "name": "bornaradusin/PC5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA11018.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "The project provides no games and downloads none.",
+  "features": [
+    "Installs games from a USB drive",
+    "Shows them as a row of covers",
+    "Runs them through Wine, with prospero-win"
+  ],
+  "reviewed": "2026-12-25"
+}

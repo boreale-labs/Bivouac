@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "blackwire",
+  "name": "Blackwire",
+  "summary": "Runs PS5 games stored on a computer's network share",
+  "category": "files",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1429260163,
+    "name": "XXD3V3L0P3RXX/BlackwireSMB"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Blackwire.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "Verified firmware scope: the 13.00 family"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and an ELF loader",
+  "features": [
+    "Keeps on the console only the files needed to start",
+    "Needs no program on the computer"
+  ],
+  "reviewed": "2026-12-25"
+}

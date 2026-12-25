@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "trinityxsx",
+  "name": "TrinityXSX",
+  "summary": "Runs your own Xbox Series and PC games on the PS5",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1471024187,
+    "name": "grzegorz2047/TrinityXSX"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA83601.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "know": "The project provides no games. Which ones run varies a lot from one to the next.",
+  "features": [
+    "Library of games with covers, used with the controller",
+    "Backs up saves from a phone or a computer",
+    "Early support for Xbox One games"
+  ],
+  "reviewed": "2026-12-25"
+}

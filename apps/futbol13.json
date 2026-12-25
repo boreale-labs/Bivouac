@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "futbol13",
+  "name": "FUTBOL13",
+  "summary": "Runs your own PC copy of Pro Evolution Soccer 2013",
+  "category": "games",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1428258268,
+    "name": "7tg/futbol13"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99405.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Developed for firmware 13.60 with kstuff-lite, ShadowMount+"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and your own PC copy of the game",
+  "know": "It runs your own copy of the game, which it does not provide.",
+  "features": [
+    "Installs the game without changing your copy",
+    "Downloads nothing"
+  ],
+  "reviewed": "2026-12-25"
+}

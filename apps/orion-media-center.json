@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "orion-media-center",
+  "name": "ORION Media Center",
+  "summary": "Launcher for games, homebrew, media apps and emulated games",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1428732320,
+    "name": "XeN-Made/Orion-Media-Center"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and an ELF loader",
+  "features": [
+    "All in one library, with box art, favourites and your own tabs",
+    "Used with the controller"
+  ],
+  "reviewed": "2026-12-25"
+}

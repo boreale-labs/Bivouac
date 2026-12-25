@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "cyberworld-endless",
+  "name": "Cyberworld Endless",
+  "summary": "Endless roguelike built on Mega Man Battle Network 6",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1383658138,
+    "name": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "cyberworld-endless-ps5.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and your own copies of Mega Man Battle Network 4, 5 and 6",
+  "features": [
+    "A new net to explore in every run",
+    "Meet other players online"
+  ],
+  "reviewed": "2026-12-25"
+}

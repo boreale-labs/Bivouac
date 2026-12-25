@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "redstation",
+  "name": "RedStation-PS5",
+  "summary": "Virtual Boy emulator, made for the PS VR2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 1482232495,
+    "name": "JJBurtenshaw/RedStation-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "RedStation-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "features": [
+    "Shows the games in 3D in the headset",
+    "Also plays on a TV, with or without 3D"
+  ],
+  "reviewed": "2026-12-25"
+}

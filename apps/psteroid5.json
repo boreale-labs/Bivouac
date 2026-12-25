@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "psteroid5",
+  "name": "PSteroid5",
+  "summary": "Asteroid shooter, alone, in pairs or online",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1431502836,
+    "name": "futurepr0n/PSteroid5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA77305.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on PS5 Phat/BD, firmware 4.03."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Shares its online world with the browser version",
+    "Ship editor"
+  ],
+  "reviewed": "2026-12-25"
+}

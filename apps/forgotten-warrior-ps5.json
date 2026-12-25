@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "forgotten-warrior-ps5",
+  "name": "Forgotten Warrior PS5",
+  "summary": "The Java phone game Forgotten Warrior, rewritten for the PS5",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1444969427,
+    "name": "youss17x/Forgotten-Warrior-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "FWRG00001-v*.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on PS5 firmware **13.60** with a homebrew game-folder setup."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and the .jar file of your copy of the game",
+  "features": [
+    "Picture in 4K, in the original proportions",
+    "Vibration, and settings for the speed and the brightness"
+  ],
+  "reviewed": "2026-12-25"
+}
