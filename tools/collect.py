@@ -48,6 +48,7 @@ BATCH = 15                          # repositories in one request
 RELEASES = 20                       # the last ones looked at, to find a file for each console
 LARGEST = 400 * 1024 * 1024         # a release file larger than this is not downloaded
 VERSIONS = 5                        # the last ones named, for each console
+LIVES = 200                         # repositories whose life is asked for in one run (life.py)
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
@@ -200,8 +201,9 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
              "versions": versions(repository["releases"]["nodes"], entry["file"])}
     same = ("url", "size", "updated")
     if before and before.get("reader") == READER and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
-        known = before.get("by_workflow")
-        return {**before, **facts, "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
+        known, proof = before.get("by_workflow"), before.get("attested")         # None: GitHub did not say, it is asked again.
+        return {**before, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
+                "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
     if entry["console"] in playstation.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
@@ -256,7 +258,8 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
     """The repository's life and the pictures. What could not be read today stays as the last run had it, or is left out."""
     name, old = sheet["repository"]["name"], before or {}
     if name in lives:
-        one["life"] = life.life(lives[name], [entry["file"] for entry in sheet["files"]], datetime.datetime.now(datetime.UTC).date())
+        today = datetime.datetime.now(datetime.UTC).date()
+        one["life"] = {"read": f"{today}", **life.life(lives[name], [entry["file"] for entry in sheet["files"]], today)}
     elif "life" in old:
         one["life"] = old["life"]
     if out:
@@ -283,15 +286,21 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
     return {entry["id"]: entry for entry in data[field]} if data.get("schema") == SCHEMA else {}
 
 
+def due(wanted: list[dict], last: dict[str, dict], today: datetime.date) -> list[str]:
+    """The repositories whose life is asked for in this run: those never read, then those read the longest ago. GitHub
+    gives a workflow a thousand requests an hour, and one life takes two or three."""
+    read = {sheet["repository"]["name"]: last.get(sheet["id"], {}).get("life", {}).get("read", "") for sheet in wanted}
+    return sorted((name for name, date in read.items() if date < f"{today}"), key=lambda name: (read[name], name))[:LIVES]
+
+
 def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None,
             captures: Path | None = None) -> tuple[list[dict], list[dict]]:
     """The homebrews read, and the problems met. A file that could not be read
     today leaves the last run's facts; a repository gone or renamed hides the
     homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`."""
     found, wrong = [], []
-    names = [sheet["repository"]["name"] for sheet in wanted]
-    facts = repositories(names)
-    lives = life.read([name for name in names if facts.get(name)], datetime.datetime.now(datetime.UTC).date())
+    facts, today = repositories([sheet["repository"]["name"] for sheet in wanted]), datetime.datetime.now(datetime.UTC).date()
+    lives = life.read([name for name in due(wanted, last, today) if facts.get(name)], today)
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
     for sheet in wanted:
         more = shown.get(sheet["id"]), own.get(sheet["id"], {"files": []} if own else None)
