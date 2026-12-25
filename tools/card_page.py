@@ -1,0 +1,118 @@
+"""The page that reads a visitor's SD card (site/assets/card.js), and what it recognises homebrews by:
+card/known.json, the programs of every Switch homebrew, and card/icons.webp, their icons in one picture.
+
+The browser reads the card, and nothing of it is sent. So the page asks for the same files whatever the card
+holds: one picture with every icon, never one for each homebrew found, which would tell the server which they are.
+known.json is the site's own, not a format to read: other programs have api/1/.
+"""
+import json
+import re
+from pathlib import Path
+
+import lists
+import site_art as art
+from boreale_site import attribute, landscape
+from content import TITLE
+from site_parts import MARKED, form, on
+
+try:
+    from PIL import Image
+except ImportError:                     # Without it, each homebrew has its category's drawing.
+    Image = None
+
+ICON, ACROSS, QUALITY = 112, 24, 78     # an icon's side in icons.webp, how many to a line, and how light
+DIGEST = 16                             # hexadecimal digits of a SHA-256 kept: with the size, enough to tell a file
+
+# What card.js says, besides what the page already holds.
+WORDS = ("card_reading", "card_found", "card_found_text", "card_none", "card_none_text", "card_empty", "card_refused", "card_refused_text", "card_failed",
+         "card_have", "card_late", "card_last", "card_newer", "card_other", "card_unsure", "card_risk", "card_risk_fixed", "card_twice", "card_alone", "card_missing",
+         "card_either", "card_taken", "card_skipped", "card_broken", "camp_clash", "camp_after", "rel_camp", "state_risk")
+
+
+def numbers(version: str) -> tuple:
+    """The numbers a version starts with; card-reader.js reads them the same way."""
+    found = [int(one) for one in re.findall(r"\d+", re.split(r"[-+ ]", re.sub(r"^\D*", "", version or ""))[0])]
+    while found and not found[-1]:
+        found.pop()
+    return tuple(found)
+
+
+def programs(app: dict, file: dict) -> list:
+    """What each program of a file is known by: [its name on the card, the name, the author and the version it gives itself,
+    its size, its SHA-256's first digits, whether that version follows the release's]. A background program has its
+    folder's number for a name. Those a game loads, or that stay inside another program's folder, are left out."""
+    found = []
+    for program in file.get("programs") or []:
+        path, said = program["path"], program.get("said") or {}
+        if not said and program["path"].lower().endswith(".nro") and sum(one["path"].lower().endswith(".nro") for one in file["programs"]) == 1:
+            said = (file.get("inside") or {}).get("said") or {}          # Read before each program was told apart.
+        folder = TITLE.search(path)
+        if path.lower().endswith((".nro", ".ovl")) and not folder:
+            name = path.rsplit("/", 1)[-1]
+        elif folder and path.lower().endswith("/exefs.nsp"):
+            name = folder[1].upper()
+        else:
+            continue
+        size, digest = program.get("size"), program.get("sha256")
+        if not digest and path == file["name"]:                          # The file is the program.
+            size, digest = file.get("size"), file.get("sha256")
+        version = said.get("version") or ""
+        follows = bool(version) and numbers(version) == numbers(file["version"]) != ()
+        found.append([name, said.get("name") or "", said.get("author") or "", version, size or 0, (digest or "")[:DIGEST], int(follows)])
+    return found
+
+
+def known(index: dict) -> list:
+    """[{id, on, programs}] for each homebrew and console whose card can be read, and when there is something to say: `left`, its author no
+    longer looks after it; `after`, the one its author names in its place, or `instead`, those that can take it; `needs`, each a list of
+    which one is enough."""
+    names, found = {app["id"] for app in index["apps"]}, []
+    for console in MARKED:
+        for app in on(index["apps"], console):
+            own = programs(app, next(file for file in app["files"] if file["console"] == console))
+            if not own:
+                continue
+            links = app.get("links") or {}
+            others = [one for one in links.get("replacements", []) if one.get("id") in names]
+            facts = {
+                "left": int((app.get("upkeep") or {}).get("state") in ("archived", "unmaintained")),
+                "after": [one["id"] for one in others if one["how"] == "successor"][:1], "instead": [one["id"] for one in others if one["how"] != "successor"],
+                # One that is not in Bivouac cannot be looked for: nothing is said of that need.
+                "needs": [[one["id"] for one in need["any"]] for need in links.get("needs", []) if all(one.get("id") in names for one in need["any"])],
+            }
+            found.append({"id": app["id"], "on": console, "programs": own, **{key: value for key, value in facts.items() if value}})
+    return found
+
+
+def publish(out: Path, index: dict) -> None:
+    """card/known.json, and card/icons.webp when Pillow is there to make it."""
+    apps, folder = known(index), out / "card"
+    folder.mkdir(exist_ok=True)
+    pictures, there = {app["id"]: (app.get("pictures") or {}).get("icon") for app in index["apps"]}, []
+    if Image:
+        for name in dict.fromkeys(app["id"] for app in apps if pictures[app["id"]]):
+            try:
+                with Image.open(out / pictures[name]["file"]) as icon:
+                    there.append((name, icon.convert("RGBA").resize((ICON, ICON), Image.LANCZOS)))
+            except OSError:
+                continue
+    if there:
+        sheet = Image.new("RGBA", (ICON * ACROSS, ICON * -(-len(there) // ACROSS)))
+        for at, (_, icon) in enumerate(there):
+            sheet.paste(icon, (at % ACROSS * ICON, at // ACROSS * ICON))
+        sheet.save(folder / "icons.webp", quality=QUALITY, method=4)
+    lists.write(folder / "known.json", {"icons": {"side": ICON, "across": ACROSS, "ids": [name for name, _ in there]}, "apps": apps})
+
+
+def page(catalog: dict, home: str) -> dict:
+    words = {key: catalog[key] for key in WORDS}
+    picks = "".join(f'<button class="button{css}" type="button" data-do="{do}" hidden>{catalog[key]}</button>'
+                    for do, key, css in (("folder", "card_choose", " primary"), ("files", "card_files", "")))
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["card_title"]}</h1>\n    <p class="lede">{catalog["card_lede"]}</p>\n  </section>',
+        "words": attribute(json.dumps(words, ensure_ascii=False)), "clearing": art.clearing(), "drawn": art.card(), "tent": art.alone(), "picks": picks,
+        "facts": landscape.facts((catalog[f"card_{key}"], catalog[f"card_{key}_text"]) for key in ("stays", "reads", "folders")),
+        "ways": landscape.rows((catalog[f"card_{key}"], f'<p>{catalog[f"card_{key}_text"]}</p>{more}') for key, more in (
+            ("phone", ""), ("copy", ""), ("tap", f'<p><a class="button" href="{home}camp/">{catalog["nav_camp"]}</a></p>'))),
+        "propose": form("propose"),
+    }

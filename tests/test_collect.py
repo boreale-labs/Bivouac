@@ -59,6 +59,21 @@ class App(unittest.TestCase):
             data = archive({"lamp.nro": nro(), "exefs.nsp": other})
             self.assertEqual(self.look(data, sheet, name="lamp-1.zip")["files"][0]["status"], status)
 
+    def test_its_programs_are_told_apart(self):
+        data = nro()
+        (found,) = self.look(data)["files"][0]["programs"]
+        self.assertEqual((found["size"], found["sha256"], found["said"]), (len(data), hashlib.sha256(data).hexdigest(), None))
+
+    def test_a_file_read_before_they_were_is_completed(self):
+        data = nro()
+        file = self.look(data)["files"][0]
+        before = {**file, "programs": [{key: value for key, value in one.items() if key not in ("size", "sha256", "said")} for one in file["programs"]]}
+        with mock.patch.object(collect, "download", return_value=data):
+            collect.tell_apart(before)
+        self.assertEqual(before, file)
+        with mock.patch.object(collect, "download", return_value=b"other"), self.assertRaisesRegex(collect.Problem, "not the file"):
+            collect.tell_apart(before)
+
     def test_an_unread_archive_is_not_verifiable(self):
         sheet = {**SHEET, "files": [{"console": "switch", "file": "lamp-*.zip"}]}
         self.assertEqual(self.look(b"nothing", sheet, name="lamp-1.zip")["files"][0]["status"], "not-verifiable")
