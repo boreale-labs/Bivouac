@@ -28,6 +28,8 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 
 The drawings (the camp, the tents, the categories' tiles) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon is never shown: it is its author's.
 
+The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
+
 ## Rules
 
 - A page says what the file says, never more: "up to date", "may crash", "not verifiable" ([rules](../docs/rules.md)).
