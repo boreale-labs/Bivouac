@@ -69,7 +69,7 @@ class Finding(Building):
         named("mission-control", "MissionControl", file("switch"), category="controllers", summary="Connects other consoles' controllers over Bluetooth, without an adapter",
             quality=level("ridge"), risks=[{"kind": "brick", "what": "x", "protect": "y", "source": "https://github.com/example/x", "date": "2026-12-20"}]),
         named("sys-clk", "sys-clk", file("switch"), category="system", summary="Changes the console's clock speeds", quality=level("ridge"),
-              touches={"changes": [{"what": "clocks", "source": "https://github.com/example/sys-clk/blob/1/a.c"}]}),
+              reviewed="2026-12-24", touches={"changes": [{"what": "clocks", "source": "https://github.com/example/sys-clk/blob/1/a.c"}]}),
         named("websrv", "websrv", file("ps5", None, kind="elf", programs=[], opened=True), category="launchers", summary="Homebrew launcher in a web page", quality=level("trail")),
     )
 

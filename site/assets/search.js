@@ -32,7 +32,7 @@
   // ---- What it reads, once.
   let loading = null, ready = null, told = null, facts = null, engine = null;
   const json = async (name, again) => {
-    const answer = await fetch(`${root}search/${name}.json`, again ? { cache: "reload" } : {});
+    const answer = await fetch(`${root}search/${name}.json`, { cache: again ? "reload" : "no-cache" });
     if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
     return answer.json();
   };
