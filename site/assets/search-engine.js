@@ -96,9 +96,9 @@ export function prepare(facts, told) {
   return { apps, vocabulary, whole, uses, near, consoles: Object.keys(facts.consoles) };
 }
 
-/** What is asked, in words. "PS 5", "Switch 2" and "3 DS" are one. */
+/** What is asked, in words. "PS 5", "Switch 2", "3 DS" and "Wii U" are one. */
 export function terms(query) {
-  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds");
+  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds").replace(/\bwii\s+u\b/g, "wiiu");
   const found = (said.match(/[\p{L}\p{N}]+/gu) ?? []).flatMap((word) => word.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+|[^\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+/gu));
   const useful = found.filter((word) => !EMPTY.has(word));
   return [...new Set(useful.length ? useful : found)];

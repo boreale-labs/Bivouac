@@ -63,6 +63,13 @@ Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what i
 - A homebrew made for the DS is listed for the DS alone, though a 3DS can open it.
 - A program made from a commercial game's own code, by decompiling or recompiling the whole game, is refused even when it asks for the user's copy: the published file holds that code. An engine rebuilt to read the user's files is accepted, as everywhere.
 
+## On a Wii U or a Wii
+
+- **Wii U.** Nothing here runs on a console as it is sold: it needs a custom firmware, Aroma today, Tiramisu or the Homebrew Launcher before it. A sheet says what its file is (a program to open, a plugin or a module of Aroma, or a title to install), and names in `needs` only what comes on top of that.
+- **Wii.** A program opens from the Homebrew Channel, which its user has installed; a title is installed by a WAD manager. A Wii U opens a Wii program too, in its Wii mode: such a homebrew is listed for the Wii alone, and for both when its author publishes a file for each.
+- **GameCube.** A homebrew for both consoles is listed when it has a file that a Wii opens. One for the GameCube alone waits.
+- A channel or a forwarder that holds a console maker's title, and a loader that offers copied games, are refused as everywhere. A loader that opens the copies its user made is accepted, with its warning.
+
 ## On a television
 
 LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns on Developer Mode, which the maker offers. Some homebrew asks for more: a *rooted* television, whose system lets a program do anything. A sheet names which of the two it needs, in `needs`.
@@ -95,7 +102,7 @@ Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
 
-These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
+These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii U, a Wii, a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
 
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 
@@ -141,4 +148,4 @@ A sheet can also lead to the threads where a homebrew is talked about. On GBAtem
 
 ## Other catalogues
 
-No text, picture or data is taken from another catalogue. Each sheet is written from the project's own repository. They help to find projects, never to describe them. For the Wii, [Open Shop Channel](https://oscwii.org).
+No text, picture or data is taken from another catalogue. Each sheet is written from the project's own repository. They help to find projects, never to describe them.

@@ -33,8 +33,8 @@ HOMEBREW, WHO, REPOSITORY = "Which homebrew", "You are", "Its repository on GitH
 CONSOLE, CATEGORY, SUMMARY, FILE = "Console", "Category", "What it does, in one line", "Which release file to read"
 RIGHTS = "A rights holder"
 READ = (".nro", ".ovl", ".nsp", ".zip", ".7z")          # the files tools/programs.py opens, the plainest first
-ASKED = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"], "Nintendo 3DS": ["n3ds"], "Nintendo DS": ["nds"], "PlayStation 4": ["ps4"], "PlayStation 5": ["ps5"], "LG TV (webOS)": ["webos"], "Samsung TV (Tizen)": ["tizen"]}
-OPENED = {"n3ds": (".cia", ".3dsx", ".3gx", ".firm", ".zip", ".7z"), "nds": (".nds", ".dsi", ".zip", ".7z"), "ps4": (".pkg", ".elf", ".bin", ".zip"), "ps5": (".zip", ".elf", ".pkg", ".bin"), "webos": (".ipk",), "tizen": (".wgt", ".tpk")}      # and tools/handheld.py's, tools/playstation.py's, tools/television.py's
+ASKED = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"], "Nintendo 3DS": ["n3ds"], "Nintendo DS": ["nds"], "Nintendo Wii U": ["wiiu"], "Nintendo Wii": ["wii"], "PlayStation 4": ["ps4"], "PlayStation 5": ["ps5"], "LG TV (webOS)": ["webos"], "Samsung TV (Tizen)": ["tizen"]}
+OPENED = {"n3ds": (".cia", ".3dsx", ".3gx", ".firm", ".zip", ".7z"), "nds": (".nds", ".dsi", ".zip", ".7z"), "wiiu": (".wuhb", ".rpx", ".wps", ".wms", ".elf", ".zip", ".7z"), "wii": (".dol", ".elf", ".wad", ".zip", ".7z"), "ps4": (".pkg", ".elf", ".bin", ".zip"), "ps5": (".zip", ".elf", ".pkg", ".bin"), "webos": (".ipk",), "tizen": (".wgt", ".tpk")}      # and tools/handheld.py's, tools/playstation.py's, tools/television.py's, tools/wii.py's
 ADDRESS = re.compile(r"(?:https?://)?(?:www\.)?(?:github\.com/)?([A-Za-z0-9-]+)/([A-Za-z0-9._-]+?)(?:\.git)?/?(?:[/?#]\S*)?")
 
 
@@ -188,7 +188,7 @@ def said_kind(console: str, name: str) -> dict:
         return {}
     end = name.lower().rsplit(".", 1)[-1]
     # An archive does not say: the most common of what comes in one.
-    return {"kind": end if end in kinds else {"n3ds": "3dsx", "nds": "nds", "ps5": "app"}.get(console, "prx")}
+    return {"kind": end if end in kinds else {"n3ds": "3dsx", "nds": "nds", "wiiu": "hbl" if end == "elf" else "rpx", "wii": "dol", "ps5": "app"}.get(console, "prx")}
 
 
 def draft(said: dict, repository: dict, release: dict, asset: dict, known: list[dict]) -> dict:

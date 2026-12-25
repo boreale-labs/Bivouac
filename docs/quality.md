@@ -34,7 +34,7 @@ A homebrew with a file for each of two consoles must follow a rule with both.
 | `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it | missing |
 | `guarded` | what it opens to the network asks for a password or a pairing (`touches.listens`) | missing when open; exempt when it opens nothing; unknown when nobody has read its code |
 | `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable; exempt on every other device |
-| `firmware` | its author gives the system versions it is for (PS4, PS5, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS or a DS, whose system no longer changes |
+| `firmware` | its author gives the system versions it is for (PS4, PS5, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U or a Wii, whose system no longer changes |
 | `stable` | the release shown is not a pre-release | missing |
 | `reports` | the repository has open issues or discussions, and is not archived | missing |
 | `tended` | the code changed in the last 548 days, or at most 5 issues are open: a finished project is not an abandoned one | missing, and always when archived |

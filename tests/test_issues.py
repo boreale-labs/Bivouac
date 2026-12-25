@@ -128,9 +128,11 @@ class Issues(unittest.TestCase):
         self.releases = [release("lamp.nro")]
         self.assertIn("`.pkg`", self.proposed(CONSOLE="PlayStation 4"))
 
-    def test_a_proposal_for_a_3ds_or_a_ds(self):
+    def test_a_proposal_for_a_console_before_the_switch(self):
         for name, asked, console, kind in (("lamp.cia", "Nintendo 3DS", "n3ds", "cia"), ("lamp.zip", "Nintendo 3DS", "n3ds", "3dsx"),
-                                           ("lamp.nds", "Nintendo DS", "nds", "nds"), ("lamp.dsi", "Nintendo DS", "nds", "nds")):
+                                           ("lamp.nds", "Nintendo DS", "nds", "nds"), ("lamp.dsi", "Nintendo DS", "nds", "nds"),
+                                           ("lamp.wuhb", "Nintendo Wii U", "wiiu", "wuhb"), ("lamp.elf", "Nintendo Wii U", "wiiu", "hbl"), ("lamp.zip", "Nintendo Wii U", "wiiu", "rpx"),
+                                           ("lamp.elf", "Nintendo Wii", "wii", "dol"), ("lamp.wad", "Nintendo Wii", "wii", "wad")):
             self.releases = [release(name)]
             sheet = self.sheet(self.proposed(CONSOLE=asked))
             self.assertEqual(sheet["files"], [{"console": console, "file": name, "kind": kind}])

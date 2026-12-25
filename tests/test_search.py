@@ -94,6 +94,8 @@ class Finding(Building):
         named("hearth", "Hearth", file("webos", None, kind="ipk", programs=[], opened=True), category="launchers", summary="Another home screen", quality=level("valley")),
         named("websrv", "websrv", file("ps5", None, kind="elf", programs=[], opened=True), category="launchers", summary="Homebrew launcher in a web page", quality=level("trail")),
         named("lantern-fish", "Lantern Fish", file("n3ds", None, kind="cia", programs=[], opened=True), category="media", summary="Lights the room", quality=level("trail")),
+        named("big-lamp", "Big Lamp", file("wiiu", None, kind="wuhb", programs=[], opened=True), category="media", summary="Lights a house", quality=level("trail")),
+        named("old-lamp", "Old Lamp", file("wii", None, kind="dol", programs=[], opened=True), category="media", summary="Lights a street", quality=level("trail")),
         named("pocket-lamp", "Pocket Lamp", file("nds", None, kind="nds", programs=[], opened=True), category="media", summary="Lights a pocket", quality=level("trail")),
     )
 
@@ -129,6 +131,8 @@ class Finding(Building):
     def test_a_console_by_its_short_name(self):
         self.assertEqual([one["ids"] for one in self.find("3ds", "3 DS", "Nintendo 3DS")], [["lantern-fish"]] * 3)
         self.assertEqual([one["ids"] for one in self.find("ds", "dsi")], [["pocket-lamp"]] * 2)
+        self.assertEqual([one["ids"] for one in self.find("wiiu", "Wii U")], [["big-lamp"]] * 2)
+        self.assertEqual([one["ids"][:1] for one in self.find("wii", "Nintendo Wii")], [["old-lamp"]] * 2)
 
     def test_what_it_changes_is_a_need_too(self):
         self.assertEqual([one["ids"] for one in self.find("overclock", "surcadencer", language="fr")], [["sys-clk"]] * 2)

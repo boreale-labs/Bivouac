@@ -155,7 +155,6 @@ def search_field(catalog: dict) -> str:
 
 def home_page(index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     apps = index["apps"]
-    outside = {"wii": '<a href="https://oscwii.org">Open Shop Channel</a>'}
     return {
         "hero": f'<section class="hero">\n    <h1>{catalog["hero_title"]}</h1>\n    <p class="lede">{catalog["hero_lede"]}</p>\n'
                 f'    <form class="finder" role="search" data-audience="filter" action="{home}apps/">{console_field(apps, catalog)}'
@@ -167,7 +166,6 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
         "needs": needs(apps, catalog, home), "mine": attribute(catalog["mine_new"]),
         "start": landscape.rows((catalog[f"start_{key}"], catalog[f"start_{key}_text"]) for key in ("open", "cost", "go")),
         "answers": answers(catalog),
-        "other": fill(catalog["q_other_text"].replace("{wii}", "{{wii}}"), outside),
     }
 
 
