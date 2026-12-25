@@ -158,7 +158,15 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 The journal tells what happened to a homebrew, not to us: a level that moves because an answer was unknown, or because the scale changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.
 
-`report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again.
+`report.json` is `{schema, date, sheets, problems, read}`: how many sheets were asked for, those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again. `read` says, for each homebrew, when it was last read without a problem (`at`) and a digest of its sheet that day (`sheet`).
+
+### What a run reads
+
+- **Once a day**, every homebrew: the new and changed sheets first, then those read the longest ago.
+- **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last whole run; when that day is older than yesterday, the merge's run is a whole one.
+- **A run that lasts too long** (35 minutes), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
+
+A change to a tool shows in the facts that need GitHub or a file with the next daily run, or when `daily` is started by hand.
 
 ### Between two daily runs
 
