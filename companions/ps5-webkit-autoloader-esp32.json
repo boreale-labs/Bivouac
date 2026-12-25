@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-webkit-autoloader-esp32",
+  "name": "PS5 WebKit Autoloader for ESP32",
+  "summary": "Serves PS5 WebKit Autoloader to the console from a small board, without internet",
+  "repository": {
+    "id": 1428469830,
+    "name": "percdotdev/ps5-webkit-autoloader-esp32"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "esp32-arduino.s3.merged.bin"
+    }
+  ],
+  "needs": "An ESP32 board; the button's file is for the S3, the other boards have theirs with the author",
+  "goes_with": [
+    "ps5-webkit-autoloader"
+  ]
+}

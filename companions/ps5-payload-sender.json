@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-payload-sender",
+  "name": "PS5 Payload Sender",
+  "summary": "Sends payloads to a PS5 from an iPhone, an iPad or a Mac",
+  "repository": {
+    "id": 1195312083,
+    "name": "jujuforce/PS5PayloadSender-iOS"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "ios",
+      "file": "PS5PayloadSender.ipa"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PS5PayloadSender-macOS.zip"
+    }
+  ],
+  "needs": "A payload loader running on the console",
+  "goes_with": [
+    "elfldr"
+  ]
+}

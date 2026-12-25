@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-save-mounter",
+  "name": "PlayStation 5 Save Mounter",
+  "summary": "Opens a PS5's saved games so that their files can be copied or replaced",
+  "repository": {
+    "id": 1008622201,
+    "name": "n0llptr/Playstation-5-Save-Mounter"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "save-mounter.zip"
+    }
+  ],
+  "needs": "The elfldr loader and an FTP server on the console",
+  "goes_with": [
+    "elfldr"
+  ]
+}

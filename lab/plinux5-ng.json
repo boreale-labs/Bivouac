@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "plinux5-ng",
+  "name": "pLinux5-NG",
+  "summary": "Starts Linux on a PS5 whose firmware is too recent for the usual loader",
+  "repository": {
+    "id": 1416298503,
+    "name": "pLabs5/pLinux5-NG"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "ps5"
+  ],
+  "missing": [
+    "The graphics chip never worked",
+    "Firmware versions other than 13.20"
+  ],
+  "quote": "i have stopped development on this repo.",
+  "source": "https://github.com/pLabs5/pLinux5-NG#readme",
+  "know": "To read, not to run: its author apologises to those who tried it and failed."
+}

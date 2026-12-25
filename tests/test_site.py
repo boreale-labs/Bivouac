@@ -34,12 +34,12 @@ def app(name="lamp", *files, **more) -> dict:
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
 class Building(unittest.TestCase):
-    def build(self, *apps, pictures=()) -> Path:
+    def build(self, *apps, pictures=(), **more) -> Path:
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         data, out = Path(folder.name) / "data", Path(folder.name) / "out"
         data.mkdir()
-        (data / "index.json").write_text(json.dumps({"schema": 1, "date": "2026-12-24", "apps": list(apps)}), encoding="utf-8")
+        (data / "index.json").write_text(json.dumps({"schema": 1, "date": "2026-12-24", "apps": list(apps), **more}), encoding="utf-8")
         for path in pictures:
             (data / path).parent.mkdir(parents=True, exist_ok=True)
             (data / path).write_bytes(b"webp")
