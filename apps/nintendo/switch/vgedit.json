@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "vgedit",
+  "name": "vgedit+",
+  "summary": "Text editor for the controller or the touch screen",
+  "category": "files",
+  "purposes": [
+    "text-editor"
+  ],
+  "repository": {
+    "id": 163672867,
+    "name": "vgmoose/vgedit"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "vgedit.nro"
+    }
+  ],
+  "know": "Other homebrew can open it to change a file.",
+  "touches": {
+    "read": "c5b900ab41ef545da922ee120131b483a40c262c",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25",
+  "shots": [
+    {
+      "url": "https://user-images.githubusercontent.com/2467473/83720891-fb573600-a607-11ea-9c18-42e5e75994fe.png"
+    },
+    {
+      "url": "https://user-images.githubusercontent.com/2467473/83720896-fdb99000-a607-11ea-9f8c-439da907aa76.png"
+    }
+  ]
+}

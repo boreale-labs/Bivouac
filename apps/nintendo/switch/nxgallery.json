@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nxgallery",
+  "name": "NXGallery",
+  "summary": "Sends the console's screenshots to a phone",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 262799035,
+    "name": "iUltimateLP/NXGallery"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXGallery_*.zip"
+    }
+  ],
+  "touches": {
+    "read": "15c23663a31191e49c7cd03072154fb3fd6ec75c",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "app/source/core/server.cpp#L84"
+    }
+  },
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/iUltimateLP/NXGallery#readme"
+}

@@ -2,19 +2,50 @@
 """Checks every sheet, without asking anything of the network.
 
     tools/check.py
+    tools/check.py --move     first puts each sheet in its folder
 """
 import json
 import sys
+from pathlib import Path
 
 import discover
 import relations
 import sheets
 
 
+def misplaced(path: Path, sheet: dict, root: Path = sheets.ROOT) -> list[str]:
+    """What is wrong with a good sheet's folder, in words."""
+    place, here = sheets.place(sheet), path.relative_to(root).as_posix()
+    if here == place:
+        return []
+    return [f"is in {here.rpartition('/')[0]}/, but the first console of its `files` is {sheet['files'][0]['console']}: "
+            f"it goes in {place.rpartition('/')[0]}/ (`python3 tools/check.py --move` puts it there)"]
+
+
+def move(root: Path = sheets.ROOT) -> list[str]:
+    """Puts each good sheet in its folder, and says where. One whose place is taken stays."""
+    moved = []
+    for path in sheets.paths(root / "apps"):
+        try:
+            sheet = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if sheets.problems(path.stem, sheet) or not misplaced(path, sheet, root) or (root / sheets.place(sheet)).exists():
+            continue
+        (root / sheets.place(sheet)).parent.mkdir(parents=True, exist_ok=True)
+        path.rename(root / sheets.place(sheet))
+        moved.append(f"{path.relative_to(root).as_posix()} -> {sheets.place(sheet)}")
+    return moved
+
+
 def main() -> int:
-    wrong, repositories, linked = [], {}, {}
+    if sys.argv[1:] not in ([], ["--move"]):
+        sys.exit(__doc__)
+    if sys.argv[1:]:
+        print("\n".join(move()) or "every sheet is in its folder")
+    wrong, repositories, linked, ids = [], {}, {}, {}
     refused = sheets.withdrawn()
-    for path in sorted((sheets.ROOT / "apps").iterdir()):
+    for path in sorted((path for path in (sheets.ROOT / "apps").rglob("*") if not path.is_dir()), key=lambda path: path.name):
         try:
             if path.suffix != ".json":
                 raise ValueError("only sheets go in apps/")
@@ -24,7 +55,11 @@ def main() -> int:
             wrong.append(f"{path.name}: {error}")
             continue
         found = sheets.problems(path.stem, sheet)
+        if path.stem in ids:
+            found.append(f"has the id of {ids[path.stem]}")
+        ids[path.stem] = path.relative_to(sheets.ROOT).as_posix()
         if not found:
+            found += misplaced(path, sheet)
             if text != json.dumps(sheet, indent=2, ensure_ascii=False) + "\n":
                 found.append("is not written as `json.dumps(indent=2)` writes it")
             number = sheet["repository"]["id"]

@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "onefamily",
+  "name": "OneFamily",
+  "summary": "Connects other controllers, the DualSense included",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1435760299,
+    "name": "ChiricoG/OneFamily"
+  },
+  "logo": false,
+  "files": [
+    {
+      "console": "ps4",
+      "file": "onefamily_companion.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "The Bluetooth part needs firmware 9.00 or later.",
+  "features": [
+    "Many USB controllers",
+    "Up to four DualSense controllers over Bluetooth",
+    "Can start with the console"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "companion homebrew application for jailbroken PlayStation 4 consoles running **GoldHEN**.",
+      "source": "https://github.com/ChiricoG/OneFamily/blob/a70823a13237b9056677ed13901a15c5a1009f6d/README.md?plain=1#L39"
+    }
+  ],
+  "touches": {
+    "read": "a70823a13237b9056677ed13901a15c5a1009f6d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "daemon/src/bt_driver.c#L1998"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25",
+  "shots": [
+    "assets/screenshots/04_settings_tab.jpg",
+    "assets/screenshots/05_tester_calibration.jpg",
+    "assets/screenshots/06_HID_configuration.jpg",
+    "assets/screenshots/03_setup_guide.jpg"
+  ]
+}

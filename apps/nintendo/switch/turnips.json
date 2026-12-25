@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "turnips",
+  "name": "Turnips",
+  "summary": "Shows the turnip prices of the week in Animal Crossing: New Horizons",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 257403751,
+    "name": "averne/Turnips"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Turnips-*.zip",
+      "install": {
+        "how": "archive",
+        "from": "out/",
+        "to": "switch/",
+        "take": [
+          "Turnips.nro"
+        ]
+      }
+    }
+  ],
+  "know": "It reads the game's save: its author advises a backup first.",
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/averne/Turnips#readme"
+}

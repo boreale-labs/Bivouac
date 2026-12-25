@@ -1,8 +1,11 @@
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from tests import builders  # noqa: F401  (puts tools/ on the path)
 
+import check
 import sheets
 
 GOOD = {"schema": 1, "id": "lamp", "name": "Lamp", "summary": "Lights a lamp", "category": "system",
@@ -54,8 +57,33 @@ class Problems(unittest.TestCase):
             self.assertTrue(sheets.problems("lamp", {**GOOD, "risks": [{k: v for k, v in risk.items() if k != field}]}), field)
 
     def test_the_sheets_of_the_repository(self):
-        for path in (sheets.ROOT / "apps").glob("*.json"):
-            self.assertEqual(sheets.problems(path.stem, json.loads(path.read_text(encoding="utf-8"))), [], path.name)
+        self.assertTrue(sheets.paths())
+        for path in sheets.paths():
+            sheet = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(sheets.problems(path.stem, sheet) or check.misplaced(path, sheet), [], path.name)
+
+    def test_each_sheet_has_one_folder(self):
+        ps4, ps5 = ({"console": console, "file": "lamp.elf", "kind": "elf"} for console in ("ps4", "ps5"))
+        for files, place in ((GOOD["files"], "apps/nintendo/switch/lamp.json"), ([ps5], "apps/playstation/ps5/lamp.json"),
+                             ([ps4, ps5], "apps/playstation/ps4/lamp.json"), ([*GOOD["files"], ps4], "apps/nintendo/switch/lamp.json")):
+            self.assertEqual(sheets.place({**GOOD, "files": files}), place)
+        self.assertEqual({sheets.place({**GOOD, "files": [{"console": console}]}).split("/")[2] for console in sheets.CONSOLES}, set(sheets.CONSOLES))
+
+    def test_a_sheet_in_the_wrong_folder_is_refused_then_moved(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            torch = {**GOOD, "id": "torch", "files": [{"console": "ps5", "file": "torch.elf", "kind": "elf"}]}
+            for name, sheet in (("apps/lamp.json", GOOD), ("apps/nintendo/switch/torch.json", torch)):
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_text(json.dumps(sheet), encoding="utf-8")
+            wrong = check.misplaced(root / "apps/nintendo/switch/torch.json", torch, root)
+            self.assertIn("is in apps/nintendo/switch/", wrong[0])
+            self.assertIn("goes in apps/playstation/ps5/", wrong[0])
+            self.assertEqual(len(check.move(root)), 2)
+            self.assertEqual([path.relative_to(root).as_posix() for path in sheets.paths(root / "apps")],
+                             ["apps/nintendo/switch/lamp.json", "apps/playstation/ps5/torch.json"])
+            self.assertEqual([sheet["id"] for sheet in sheets.load(root / "apps")], ["lamp", "torch"])
+            self.assertEqual(check.move(root), [])
 
 
 if __name__ == "__main__":
