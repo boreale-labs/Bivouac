@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "linuxonvita",
+  "name": "LinuxOnVita",
+  "summary": "Starts Linux on the console, with a keyboard, a network and a package manager",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1380273847,
+    "name": "devwithzachary/LinuxOnVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LinuxOnVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

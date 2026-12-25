@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "godmode9i",
+  "name": "GodMode9i",
+  "summary": "File manager that also copies cartridges and saves",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 151291209,
+    "name": "DS-Homebrew/GodMode9i"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "GodMode9i.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

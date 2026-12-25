@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "modmoon",
+  "name": "ModMoon",
+  "summary": "Turns game mods on and off, title by title",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 126337749,
+    "name": "Swiftloke/ModMoon"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ModMoon.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

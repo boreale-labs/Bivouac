@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "adrenaline-bubble-manager",
+  "name": "Adrenaline Bubble Manager",
+  "summary": "Makes a home screen icon for each of your PSP and PS1 games",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 96242709,
+    "name": "ONElua/AdrenalineBubbleManager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AdrenalineBubbleManager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Adrenaline",
+  "features": [
+    "Chooses the icon, title and start page of each game",
+    "Sets the driver and options of each game"
+  ],
+  "reviewed": "2026-12-25"
+}

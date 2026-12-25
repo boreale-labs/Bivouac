@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "safenandmanager",
+  "name": "SafeNANDManager",
+  "summary": "Copies the whole memory of a DSi, and restores it",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 318086490,
+    "name": "DS-Homebrew/SafeNANDManager"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "SafeNANDManager.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-25"
+}

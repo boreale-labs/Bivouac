@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsi-wifi-manager",
+  "name": "DSi Wi-Fi Manager",
+  "summary": "Backs up and restores the console's Wi-Fi connections",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1317899056,
+    "name": "tasken/dsi-wifi-manager"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi_wifi_manager.dsi",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-25"
+}

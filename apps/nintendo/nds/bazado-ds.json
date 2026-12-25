@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bazado-ds",
+  "name": "Bazado DS",
+  "summary": "Spanish card game where you guess how many tricks you will take",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1339102443,
+    "name": "zdextiny/Bazado-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Bazado-DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-25"
+}

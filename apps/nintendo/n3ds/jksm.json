@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jksm",
+  "name": "JKSM",
+  "summary": "Backs up and restores game saves and extra data",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 140691676,
+    "name": "J-D-K/JKSM"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "JKSM.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

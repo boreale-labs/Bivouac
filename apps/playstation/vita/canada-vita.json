@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "canada-vita",
+  "name": "Death Road to Canada",
+  "summary": "Runs the Android version of Death Road to Canada, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 518119924,
+    "name": "Rinnegatamante/Death-Road-to-Canada-Lite"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Canada.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

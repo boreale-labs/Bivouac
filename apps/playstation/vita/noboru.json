@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "noboru",
+  "name": "NOBORU",
+  "summary": "Reads manga and comics, from the memory card or from many sites",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 230457558,
+    "name": "Creckeryop/NOBORU"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Noboru.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

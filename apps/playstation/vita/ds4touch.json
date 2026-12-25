@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds4touch",
+  "name": "ds4touch",
+  "summary": "Lets a DualShock 4's touchpad work as the touchscreen on a PS TV",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 294913530,
+    "name": "MERLev/ds4Touch"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ds4touch.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

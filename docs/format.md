@@ -26,8 +26,8 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `summary` | what it does, in English, 120 characters at most, no full stop, no praise |
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
-| `files[].console` | `switch`, `switch2`, `ps4`, `ps5`, `webos` (LG) or `tizen` (Samsung), one entry each |
-| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
+| `files[].console` | `switch`, `switch2`, `n3ds` (Nintendo 3DS), `nds` (Nintendo DS), `ps4`, `ps5`, `vita` (the PS Vita and the PS TV), `webos` (LG) or `tizen` (Samsung), one entry each |
+| `files[].kind` | on a 3DS, what the file is, alone or in a zip or a 7z: `cia` (a title to install), `3dsx` (for the Homebrew Launcher), `3gx` (a plugin of Luma3DS) or `firm` (what starts before the system). On a DS, `nds`. On a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a PS Vita, `vpk` (an app, alone or in a zip), `app` (a zip with an app's folder), `skprx` (a plugin of the system's kernel) or `suprx` (a plugin of an app), alone or in a zip; one with both kinds is `skprx`. On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
@@ -64,8 +64,8 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 
 | Family | Folders |
 |---|---|
-| `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/` |
-| `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/` |
+| `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/`, `apps/nintendo/n3ds/`, `apps/nintendo/nds/` |
+| `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/`, `apps/playstation/vita/` |
 | `lg` | `apps/lg/webos/` |
 | `samsung` | `apps/samsung/tizen/` |
 
@@ -114,7 +114,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
-| `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on a PlayStation or a television, where no such mark exists |
+| `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on every other device, where no such mark exists |
 | `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known); `size` and `sha256`, the program's own even inside an archive; `said`, the `name`, `author` and `version` it gives itself (`null`: none). The last three are missing from a file read before December 2026, until it is opened again |
 | `.wanted` | the sheet's `programs` |
 | `.reader` | the version of the reading: a file read by another one is opened again |
@@ -162,8 +162,8 @@ The journal tells what happened to a homebrew, not to us: a level that moves bec
 
 ### What a run reads
 
-- **Once a day**, every homebrew: the new and changed sheets first, then those read the longest ago.
-- **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last whole run; when that day is older than yesterday, the merge's run is a whole one.
+- **Once a day**, every homebrew, in four runs two hours apart (1 to 7 o'clock UTC): each reads up to 1,500 of those not read for twenty hours, the new and changed sheets first, then those read the longest ago. One run for all would need more than GitHub allows in an hour.
+- **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last scheduled run; when that day is older than yesterday, the merge's run does what a scheduled one does.
 - **A run that lasts too long** (35 minutes), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
 
 A change to a tool shows in the facts that need GitHub or a file with the next daily run, or when `daily` is started by hand.
@@ -177,7 +177,7 @@ A change to a tool shows in the facts that need GitHub or a file with the next d
 - **A file it cannot read**: for an hour, nothing is said, since its author may still be sending it. After that, it is a problem as in a daily run, said once.
 - **The site**: made again when the data has something new, thirty minutes at least after it last was. Releases close to each other go together.
 - **What waits for the daily run**: a repository renamed, gone or archived, notes rewritten, companions and the lab.
-- **What it costs**: two of the thousand points an hour GitHub gives the repository, for fifty homebrews. It stops when less than 400 are left, and does nothing while a daily run is on its way.
+- **What it costs**: two of the thousand points an hour GitHub gives the repository, for fifty homebrews, and 2,500 homebrews at most in one run: with more, the next run goes on with the others. It stops when less than 400 are left, and does nothing while a daily run is on its way.
 
 ## `captures.json`, on the `captures` branch
 
@@ -204,4 +204,4 @@ Bivouac's own captures, before they are made small: `{schema, apps}`, each homeb
 | `duplicate` | copies another one that has a sheet, without a change of its own ([what a fork must add](relations.md#what-a-fork-must-add)) |
 | `unfinished` | is a test or a sketch |
 
-`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It also looks at the forks of the homebrews listed here, and names apart those whose release has commits of their own. Started by hand with `names`, it looks at those repositories only, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
+`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It also looks at the forks of the homebrews listed here, and names apart those whose release has commits of their own. Started by hand with `names`, it looks at those repositories only, with the other consoles of what has a sheet and what the others published, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.

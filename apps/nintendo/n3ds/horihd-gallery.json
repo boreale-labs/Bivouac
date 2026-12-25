@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "horihd-gallery",
+  "name": "Horizon HD Gallery",
+  "summary": "Shows pictures at 800 pixels wide on the top screen",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "demo"
+  ],
+  "repository": {
+    "id": 99383355,
+    "name": "RocketRobz/HoriHD-Gallery"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HoriHD-Gallery.7z",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

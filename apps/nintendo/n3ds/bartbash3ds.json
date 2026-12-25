@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bartbash3ds",
+  "name": "Bart Bash 3DS",
+  "summary": "Remake of Bart Bash, where falling Barts score points",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1010171879,
+    "name": "Jermurder/BartBash3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bartbash.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

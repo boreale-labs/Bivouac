@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cthulhu",
+  "name": "Cthulhu",
+  "summary": "Clears or changes the play times, the step count and cached icons",
+  "category": "system",
+  "purposes": [
+    "play-times",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 66235284,
+    "name": "Ryuzaki-MrL/Cthulhu"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Cthulhu.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

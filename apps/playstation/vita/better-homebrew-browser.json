@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "better-homebrew-browser",
+  "name": "Better Homebrew Browser",
+  "summary": "Browses and installs homebrew from several catalogues, in the background",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 402489727,
+    "name": "Ibrahim778/BetterHomebrewBrowser"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BetterHomebrewBrowser.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

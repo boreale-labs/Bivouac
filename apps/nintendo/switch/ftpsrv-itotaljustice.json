@@ -15,6 +15,16 @@
     {
       "console": "switch",
       "file": "switch_application.zip"
+    },
+    {
+      "console": "n3ds",
+      "file": "3ds.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "nds.zip",
+      "kind": "nds"
     }
   ],
   "know": "It asks for a user name and a password, or for a clear choice to go without.",

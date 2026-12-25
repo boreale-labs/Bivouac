@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bstone-vita",
+  "name": "BStone for Vita",
+  "summary": "The two Blake Stone games on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 144364682,
+    "name": "01y/bstone-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bstone-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of a Blake Stone game",
+  "reviewed": "2026-12-25"
+}

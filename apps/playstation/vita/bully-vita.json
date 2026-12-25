@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bully-vita",
+  "name": "Bully: Anniversary Edition",
+  "summary": "Runs the Android version of Bully: Anniversary Edition, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 337220349,
+    "name": "TheOfficialFloW/bully_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Bully.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

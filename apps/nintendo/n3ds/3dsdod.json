@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsdod",
+  "name": "Dungeons of Daggorath 3DS",
+  "summary": "Dungeon game of 1982, played by typing orders",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 240364375,
+    "name": "pyroticinsanity/3dsdod"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsdod-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

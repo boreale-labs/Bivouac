@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "alolan-ctrpluginframework",
+  "name": "Alolan CTRPluginFramework",
+  "summary": "Adds cheats and tools to Pokémon Sun, Moon and their Ultra versions",
+  "category": "mods",
+  "purposes": [
+    "pokemon-tools",
+    "cheats",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 842692847,
+    "name": "biometrix76/AlolanCTRPluginFramework"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "luma.zip",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "0syscall6",
+  "name": "0syscall6",
+  "summary": "Lets apps and games made for newer firmware start on an older one",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 224504720,
+    "name": "SKGleba/0syscall6"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "0syscall6.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "On a hybrid firmware (HFW), take the file made for it.",
+  "reviewed": "2026-12-25"
+}

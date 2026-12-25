@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "3deins",
+  "name": "3DEins",
+  "summary": "Card game where the colours or the numbers must match",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 222499870,
+    "name": "Universal-Team/3DEins"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DEins.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "DSEins.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

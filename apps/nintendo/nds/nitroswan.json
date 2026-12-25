@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nitroswan",
+  "name": "NitroSwan",
+  "summary": "Plays WonderSwan games on a DS",
+  "category": "emulators",
+  "repository": {
+    "id": 418228488,
+    "name": "FluBBaOfWard/NitroSwan"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NitroSwan.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

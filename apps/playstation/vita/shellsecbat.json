@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "shellsecbat",
+  "name": "ShellSecBat",
+  "summary": "Shows the seconds and the battery's percentage in the status bar",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 98804430,
+    "name": "OperationNT414C/ShellSecBat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "shellsecbat.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

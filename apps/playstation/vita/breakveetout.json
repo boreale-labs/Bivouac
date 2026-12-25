@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "breakveetout",
+  "name": "BreakVeetOut",
+  "summary": "Brick breaker",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 64629419,
+    "name": "ddB0515/BreakVeetOut"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BreakVeetOut_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

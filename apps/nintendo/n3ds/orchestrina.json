@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "orchestrina",
+  "name": "Orchestrina",
+  "summary": "Plays Zelda songs on a choice of instruments",
+  "category": "games",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 62931815,
+    "name": "GlimmerDev/orchestrina"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Orchestrina.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

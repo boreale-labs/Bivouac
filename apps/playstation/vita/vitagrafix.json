@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitagrafix",
+  "name": "VitaGrafix",
+  "summary": "Changes the resolution and frame rate of Vita games",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 143932479,
+    "name": "Electry/VitaGrafix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaGrafix.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

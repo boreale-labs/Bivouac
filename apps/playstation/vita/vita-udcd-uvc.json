@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-udcd-uvc",
+  "name": "USB video for Vita",
+  "summary": "Shows the console's screen on a computer, through the USB cable",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "live-broadcast"
+  ],
+  "repository": {
+    "id": 148004654,
+    "name": "xerpi/vita-udcd-uvc"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "udcd_uvc.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "The computer sees the console as a webcam.",
+  "reviewed": "2026-12-25"
+}

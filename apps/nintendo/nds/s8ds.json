@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "s8ds",
+  "name": "S8DS",
+  "summary": "Plays Master System, Game Gear and SG-1000 games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 403291625,
+    "name": "FluBBaOfWard/S8DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "S8DS.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "36xudhelper",
+  "name": "36XUD Helper",
+  "summary": "Moves the console to firmware 3.60, 3.65 or 3.68",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 187672720,
+    "name": "ONElua/36XUDHelper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "36XUDHelper.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

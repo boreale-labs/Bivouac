@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vita-turbo-storage",
+  "name": "Turbo Storage",
+  "summary": "Makes an SD2Vita adapter and the memory card faster",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1434966667,
+    "name": "juanjsebgarcia/vita-turbo-storage"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "storageturbo_kernel.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.74",
+        "source": "A taiHEN plugin (kernel module + Settings page) for HENkaku/Ensō on firmware 3.60–3.74."
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

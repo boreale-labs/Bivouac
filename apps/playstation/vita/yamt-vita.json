@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "yamt-vita",
+  "name": "YAMT",
+  "summary": "Chooses which storage device each part of the system uses",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 191054246,
+    "name": "SKGleba/yamt-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "yamt.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Ensō",
+  "know": "For firmware 3.60 and 3.65 only.",
+  "reviewed": "2026-12-25"
+}

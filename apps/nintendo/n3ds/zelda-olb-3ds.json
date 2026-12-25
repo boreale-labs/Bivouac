@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "zelda-olb-3ds",
+  "name": "Zelda: Oni Link Begins",
+  "summary": "Zelda fan game, seen from above",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 60548253,
+    "name": "nop90/ZeldaOLB"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ZeldaOLB_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

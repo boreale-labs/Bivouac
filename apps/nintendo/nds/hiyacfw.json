@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hiyacfw",
+  "name": "hiyaCFW",
+  "summary": "Runs a DSi from a copy of its memory on the SD card",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 98149633,
+    "name": "DS-Homebrew/hiyaCFW"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "hiyaCFW.7z",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

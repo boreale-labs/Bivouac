@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitacid",
+  "name": "VitaCID",
+  "summary": "Shows the console's identifier",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 65990311,
+    "name": "MajorTomSec/VitaCID"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCID.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

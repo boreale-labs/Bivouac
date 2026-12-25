@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "safeb9sinstaller",
+  "name": "SafeB9SInstaller",
+  "summary": "Installs boot9strap, which opens the 3DS for good, and checks each step",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 80514122,
+    "name": "d0k3/SafeB9SInstaller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SafeB9SInstaller-*.zip",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

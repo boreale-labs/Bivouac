@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsdirstat",
+  "name": "3dsDirStat",
+  "summary": "Shows what fills the SD card, in blocks sized by file",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1463167888,
+    "name": "Phibonacci/3dsDirStat"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsDirStat.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

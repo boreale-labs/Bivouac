@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-cookie-clicker",
+  "name": "3DS Cookie Clicker",
+  "summary": "Clicking game: bake cookies and buy what bakes more",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 81745511,
+    "name": "Creckeryop/3dsCookieClicker"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CookieClicker.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

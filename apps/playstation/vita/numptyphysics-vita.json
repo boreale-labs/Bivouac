@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "numptyphysics-vita",
+  "name": "Numpty Physics",
+  "summary": "Draw lines that become objects, to bring a ball to its goal",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 48214818,
+    "name": "meetpatty/numpty-physics-for-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NumptyPhysics.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

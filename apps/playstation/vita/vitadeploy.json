@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "vitadeploy",
+  "name": "VitaDeploy",
+  "summary": "Toolbox to prepare a console: firmware, storage and base apps",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 349514229,
+    "name": "SKGleba/VitaDeploy"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDeploy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Installs another firmware",
+    "Installs the base homebrew",
+    "Prepares an SD card or the internal storage",
+    "Has a file manager"
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

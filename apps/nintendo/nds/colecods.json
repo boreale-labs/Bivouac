@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "colecods",
+  "name": "ColecoDS",
+  "summary": "Plays ColecoVision, ADAM and MSX games on a DS",
+  "category": "emulators",
+  "repository": {
+    "id": 426387576,
+    "name": "wavemotion-dave/ColecoDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ColecoDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs the ColecoVision's own start-up file.",
+  "reviewed": "2026-12-25"
+}

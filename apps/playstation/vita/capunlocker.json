@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "capunlocker",
+  "name": "CapUnlocker",
+  "summary": "Gives homebrew functions that the system keeps for itself",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 272768600,
+    "name": "GrapheneCt/CapUnlocker"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CapUnlocker.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "features": [
+    "Lets homebrew mount some virtual drives",
+    "Lets homebrew use the fourth processor core"
+  ],
+  "reviewed": "2026-12-25"
+}

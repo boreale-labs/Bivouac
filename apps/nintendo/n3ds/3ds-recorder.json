@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-recorder",
+  "name": "3DS Recorder",
+  "summary": "Records both screens with their sound, in games and menus",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1450078301,
+    "name": "BolgarMaxym97/3ds-recorder"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-recorder.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

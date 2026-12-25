@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "enso-365",
+  "name": "Ensō for 3.65",
+  "summary": "Starts HENkaku by itself each time a console on firmware 3.65 starts",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "bootloader",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 137937463,
+    "name": "TheOfficialFloW/enso"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "enso.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "A failed installation can stop the console for good: follow its guide.",
+  "reviewed": "2026-12-25"
+}

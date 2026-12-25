@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blimp-chicken-ds",
+  "name": "Blimp Chicken DS",
+  "summary": "Fly an airship among fighter jets and skyscrapers, in 3D",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1298646031,
+    "name": "My-name-is-TJ/blimp-chicken-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "BlimpChicken.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

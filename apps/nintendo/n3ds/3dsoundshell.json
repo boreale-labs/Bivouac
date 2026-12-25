@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsoundshell",
+  "name": "3DSoundShell",
+  "summary": "Plays the music on the SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1231018562,
+    "name": "Adritrain09/3DSoundShell"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

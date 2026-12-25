@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitapluginsmanager",
+  "name": "VITAPluginsManager",
+  "summary": "Turns the plugins of a dumped game on and off",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 70142151,
+    "name": "NeoLTK/VITAPluginsManager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VITAPluginsManager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

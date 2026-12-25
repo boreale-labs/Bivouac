@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "animedownloader",
+  "name": "AnimeDownloader",
+  "summary": "Watches and downloads anime from sites in Spanish",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 364049562,
+    "name": "ONElua/AnimeDownloader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AnimeDownloader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

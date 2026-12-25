@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yanbf",
+  "name": "YANBF",
+  "summary": "Shortcuts to DS games on the 3DS HOME menu, made on a computer",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 377421356,
+    "name": "YANBForwarder/YANBF"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bootstrap.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

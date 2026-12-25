@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "analogstickdisable",
+  "name": "AnalogStickDisable",
+  "summary": "Turns off one or both sticks, when they move by themselves",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 162096929,
+    "name": "Hack-Usagi/AnalogStickDisable"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AnalogStickDisable.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Does not work in every game.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pandaflow",
+  "name": "PandaFlow",
+  "summary": "Music player with covers and lyrics, even with the console closed",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1265701524,
+    "name": "PandaAkiraNakai/PandaFlow"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pandaflow.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-25"
+}

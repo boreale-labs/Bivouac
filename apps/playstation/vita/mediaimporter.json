@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mediaimporter",
+  "name": "Media Importer",
+  "summary": "Adds the videos and music on the memory card to the console's own players",
+  "category": "files",
+  "purposes": [
+    "music-player",
+    "video-player"
+  ],
+  "repository": {
+    "id": 91059169,
+    "name": "cnsldv/MediaImporter"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MediaImporter.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

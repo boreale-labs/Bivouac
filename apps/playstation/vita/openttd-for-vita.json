@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openttd-for-vita",
+  "name": "OpenTTD for Vita",
+  "summary": "Builds a transport company: trains, buses, ships and planes",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 173455933,
+    "name": "angguss/OpenTTD"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "openttd.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

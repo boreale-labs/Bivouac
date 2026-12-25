@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "batterypercent-vita",
+  "name": "batteryPercent",
+  "summary": "Shows the battery's percentage in the status bar",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 87757078,
+    "name": "joel16/VITABattery"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "batteryPercent.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

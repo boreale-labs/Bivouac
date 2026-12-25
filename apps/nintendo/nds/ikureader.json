@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ikureader",
+  "name": "IkuReader",
+  "summary": "Reads books on a DS",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 680086695,
+    "name": "awkitsune/IkuReader"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "IkuReader.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

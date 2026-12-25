@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bootntr-selector",
+  "name": "BootNTR Selector",
+  "summary": "Starts NTR, which streams the screens to a computer and loads plugins",
+  "category": "system",
+  "purposes": [
+    "pc-streaming",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 56778440,
+    "name": "Nanquitas/BootNTR"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "BootNTRSelector.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

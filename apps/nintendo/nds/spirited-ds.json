@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spirited-ds",
+  "name": "Spirited DS",
+  "summary": "Card game against the console, with 33 cards",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 758876509,
+    "name": "KahnerC/SpiritedDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "spirited_ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

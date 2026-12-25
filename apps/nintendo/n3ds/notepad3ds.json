@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "notepad3ds",
+  "name": "Notepad3DS",
+  "summary": "Opens and edits text files",
+  "category": "files",
+  "purposes": [
+    "text-editor"
+  ],
+  "repository": {
+    "id": 93556757,
+    "name": "MaeveMcT/Notepad3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Notepad3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

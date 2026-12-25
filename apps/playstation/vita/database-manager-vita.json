@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "database-manager-vita",
+  "name": "Database Manager",
+  "summary": "Repairs and changes the home screen's list of games",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 105390981,
+    "name": "deltaclock/Database-Manager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Database.Manager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

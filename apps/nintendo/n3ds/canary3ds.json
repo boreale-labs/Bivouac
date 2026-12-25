@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "canary3ds",
+  "name": "Canary",
+  "summary": "Plays music, with queues and playlists, even with the console closed",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 827492933,
+    "name": "narayanx/Canary3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Canary.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sharkf00d",
+  "name": "ShaRKF00D",
+  "summary": "Extracts libshacccg.suprx, the library many ports ask for, on the console",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 275767231,
+    "name": "OsirizX/ShaRKF00D"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ShaRKF00D.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "firmware",
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

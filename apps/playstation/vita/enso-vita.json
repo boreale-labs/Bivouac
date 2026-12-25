@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "enso-vita",
+  "name": "Ensō",
+  "summary": "Starts HENkaku by itself each time the console starts",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "bootloader",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 98711366,
+    "name": "henkaku/enso"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "enso.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "A failed installation can stop the console for good: follow its guide.",
+  "reviewed": "2026-12-25"
+}

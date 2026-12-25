@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "picodrive-twl",
+  "name": "PicoDriveTWL",
+  "summary": "Plays Mega Drive games on a DS or a DSi",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 168909665,
+    "name": "DS-Homebrew/PicoDriveTWL"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "PicoDriveTWL.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

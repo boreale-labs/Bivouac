@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "icytower-3ds",
+  "name": "Icy Tower 3DS",
+  "summary": "Remake of Icy Tower: jump from floor to floor, ever higher",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1393410200,
+    "name": "breakgimme/icytower-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "icytower.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

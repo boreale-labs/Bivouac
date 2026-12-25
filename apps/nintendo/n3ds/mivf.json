@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mivf",
+  "name": "MIVF",
+  "summary": "Plays films made ready on a computer, with covers and subtitles",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1282552247,
+    "name": "Oldhimaster1/MIVF"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mivf_player_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-25"
+}

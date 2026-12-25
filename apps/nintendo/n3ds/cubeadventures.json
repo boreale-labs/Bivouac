@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cubeadventures",
+  "name": "Cube Adventures",
+  "summary": "Lead a red cube through levels full of lava",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 957230337,
+    "name": "TheHighTide/CubeAdventures"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CubeAdventures.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "uxnds",
+  "name": "uxnds",
+  "summary": "Runs the small programs made for the Uxn virtual computer",
+  "category": "emulators",
+  "repository": {
+    "id": 368643879,
+    "name": "asiekierka/uxnds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "uxnds*.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

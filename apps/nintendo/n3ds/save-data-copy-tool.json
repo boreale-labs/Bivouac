@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "save-data-copy-tool",
+  "name": "save-data-copy-tool",
+  "summary": "Copies saves between a cartridge and the digital version of its game",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 473556386,
+    "name": "ihaveamac/save-data-copy-tool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "save-data-copy-tool.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nopsmdrm",
+  "name": "NoPsmDrm",
+  "summary": "Lets PlayStation Mobile games run without a license check",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 106919633,
+    "name": "frangarcj/NoPsmDrm"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nopsmdrm.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Its author means it for personal use only.",
+  "warns": [
+    "keys",
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

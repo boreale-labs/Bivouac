@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ntr-hr",
+  "name": "NTR-HR",
+  "summary": "Streams the screens to a computer at a higher quality, and loads plugins",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 462528310,
+    "name": "xzn/ntr-hr"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "BootNTRSelector-PabloMK7-Banner.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

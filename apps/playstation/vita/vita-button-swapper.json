@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-button-swapper",
+  "name": "Button Swapper",
+  "summary": "Swaps the cross and circle buttons that confirm and cancel",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 65473933,
+    "name": "xyzz/vita-button-swapper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "button-swapper.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

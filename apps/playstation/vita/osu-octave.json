@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "osu-octave",
+  "name": "osu!octave",
+  "summary": "Rhythm game that plays osu! songs",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 453321083,
+    "name": "v-atamanenko/osu-octave"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "osu-octave.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

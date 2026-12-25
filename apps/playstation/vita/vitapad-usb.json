@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitapad-usb",
+  "name": "VitaPad",
+  "summary": "Turns the console into a USB controller for a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 542399142,
+    "name": "carlelieser/vitapad"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitapad.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -57,7 +57,7 @@ jobs:
           # GitHub would not let every one be read again for each push.
           mapfile -t ids < <({
             git diff --name-only -M100% --diff-filter=dr HEAD^1 HEAD -- apps
-            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|life|notes|pictures|playstation|popularity|programs|quality|relations|sheets|table|television|threads)\.py$'; then
+            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|handheld|life|notes|pictures|playstation|popularity|programs|quality|relations|sheets|table|television|threads|vita)\.py$'; then
               find apps -name '*.json' -printf '%f\n' | while read -r name; do echo "$(sha256sum <<< "$name") $name"; done | sort | head -n 80 | sed 's/.* //'
             fi
           } | sed 's|.*/||; s/\.json$//' | sort -u)

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doors-3ds",
+  "name": "Doors 3DS",
+  "summary": "Fan remake of the horror game Doors, from Roblox",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1180357194,
+    "name": "Doors-3ds-Development-Team/Doors-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Doors_3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

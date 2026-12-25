@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "artemis-os-3ds",
+  "name": "Artemis OS 3DS",
+  "summary": "Desktop in the style of Windows 95, with windows and small apps",
+  "category": "system",
+  "purposes": [
+    "demo",
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1234571000,
+    "name": "SnowyStorm00/artemis-os-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "artemis-os-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vsoi",
+  "name": "VSOI",
+  "summary": "Puts VitaShell in place of a system app, in one press",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 125132585,
+    "name": "gnmmarechal/VSOI"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VSOI.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -20,6 +20,21 @@
       "console": "ps4",
       "file": "scratch-ps4.pkg",
       "kind": "pkg"
+    },
+    {
+      "console": "n3ds",
+      "file": "scratch-3ds.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "scratch-ds.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "vita",
+      "file": "scratch-vita.vpk",
+      "kind": "vpk"
     }
   ],
   "know": "It comes without any project, and some do not run correctly, say its authors.",

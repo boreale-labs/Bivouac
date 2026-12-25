@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "repohub-vita",
+  "name": "RepoHub",
+  "summary": "Browses GitHub, and downloads the files its projects publish",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 197634301,
+    "name": "robDevs/RepoHub"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RepoHub.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

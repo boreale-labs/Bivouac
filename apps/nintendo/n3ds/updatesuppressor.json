@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "updatesuppressor",
+  "name": "UpdateSuppressor",
+  "summary": "Silences the update request of a game for a while",
+  "category": "system",
+  "purposes": [
+    "update-blocker",
+    "game-updates"
+  ],
+  "repository": {
+    "id": 47055516,
+    "name": "GiantBlargg/UpdateSuppressor"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "UpdateSuppressor.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

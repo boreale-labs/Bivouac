@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "deadspace-vita",
+  "name": "Dead Space",
+  "summary": "Runs the Android version of Dead Space, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 512038122,
+    "name": "v-atamanenko/deadspace-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Dead.Space.v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "modoru",
+  "name": "modoru",
+  "summary": "Brings the console back to an older firmware",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 170574180,
+    "name": "TheOfficialFloW/modoru"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "modoru.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Turn every plugin off and charge the battery first, as its author asks.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

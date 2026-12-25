@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snes9x-3ds",
+  "name": "Snes9x for 3DS",
+  "summary": "Plays Super Nintendo games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 70990624,
+    "name": "bubble2k16/snes9x_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x_3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

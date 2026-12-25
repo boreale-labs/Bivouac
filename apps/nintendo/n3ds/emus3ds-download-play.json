@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "emus3ds-download-play",
+  "name": "Emus3DS Download Play",
+  "summary": "Plays two-player NES games on two consoles",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1338735825,
+    "name": "b00t3r/emus3ds-download-play"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "virtuanes_3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "virtuanes-3ds"
+      ],
+      "adds": "Two-player games between two consoles nearby",
+      "quote": "This fork adds native local multiplayer to the VirtuaNES core",
+      "source": "https://github.com/b00t3r/emus3ds-download-play/blob/fa1fe6c48ba5b5288a60878d582620cbe00e7a3e/readme-virtuanes-download-play.md?plain=1#L3"
+    }
+  ]
+}

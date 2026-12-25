@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ikachan-ds",
+  "name": "Ikachan DS",
+  "summary": "Swimming adventure of a little squid, rebuilt from the 2000 game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 551514897,
+    "name": "awkitsune/IkachanDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "IkachanDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

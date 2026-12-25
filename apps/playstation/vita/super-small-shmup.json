@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "super-small-shmup",
+  "name": "A Super Small Shmup",
+  "summary": "Space shooter with ten waves and a boss",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 426766941,
+    "name": "island-games/A-Super-Small-Shmup"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ASUPERSMALLSHMUP.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

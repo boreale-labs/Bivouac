@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "terraria-ds",
+  "name": "TerrariaDS",
+  "summary": "Remake of Terraria, written anew for the DS",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1029269895,
+    "name": "AzizBgBoss/TerrariaDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "TerrariaDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

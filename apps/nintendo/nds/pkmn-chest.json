@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pkmn-chest",
+  "name": "Pokémon Chest",
+  "summary": "Stores the Pokémon of the DS and Game Boy Advance games",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 190833483,
+    "name": "Universal-Team/pkmn-chest"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "pkmn-chest.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

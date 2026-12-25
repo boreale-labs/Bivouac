@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitacord",
+  "name": "VitaCord",
+  "summary": "Discord client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 94128261,
+    "name": "devingDev/VitaCord"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_cord.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

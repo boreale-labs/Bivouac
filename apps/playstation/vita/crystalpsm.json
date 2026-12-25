@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crystalpsm",
+  "name": "CrystalPSM",
+  "summary": "Downloads and installs what PlayStation Mobile games need to run",
+  "category": "system",
+  "purposes": [
+    "system-libraries",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 416620160,
+    "name": "EliCrystal2001/CrystalPSM"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CrystalPSM.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

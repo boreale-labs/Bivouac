@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "calculathreeds",
+  "name": "CalculaThreeDS",
+  "summary": "Scientific calculator that writes formulas as on paper",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 308942375,
+    "name": "LiquidFenrir/CalculaThreeDS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CalculaThreeDS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

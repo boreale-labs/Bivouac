@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "raptor-consoles",
+  "name": "Raptor: Call of the Shadows",
+  "summary": "Plays Raptor: Call of the Shadows, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 535133368,
+    "name": "RetroGamer02/raptor-consoles"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RAPTOR-3DS-SDL2-V*.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "RAPTOR-NDS-V*.zip",
+      "kind": "nds"
+    },
+    {
+      "console": "switch",
+      "file": "RAPTOR-Switch-V*.zip"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

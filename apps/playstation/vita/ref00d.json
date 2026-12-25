@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ref00d",
+  "name": "reF00D",
+  "summary": "Runs apps and games that the console's firmware cannot decrypt by itself",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 165145938,
+    "name": "dots-tb/reF00D"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reF00D.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.73",
+        "source": "Unsupported system version. Currently supported system versions are 3.60 to 3.73."
+      }
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

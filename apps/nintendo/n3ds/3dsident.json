@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsident",
+  "name": "3DSident",
+  "summary": "Shows the console's versions, parts and settings",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 64176365,
+    "name": "joel16/3DSident"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSident.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

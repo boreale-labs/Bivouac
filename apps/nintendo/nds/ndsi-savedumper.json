@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ndsi-savedumper",
+  "name": "ndsi-savedumper",
+  "summary": "Copies the saves of DS cartridges, and writes them back, on a DSi",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 144873359,
+    "name": "edo9300/ndsi-savedumper"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "savedumper.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

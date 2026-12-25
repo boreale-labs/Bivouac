@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "telegram-3ds",
+  "name": "AAhead",
+  "summary": "Telegram client with stickers, voice messages and calls",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1361384738,
+    "name": "Memetrix/telegram-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Telegram-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-25"
+}

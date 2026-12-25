@@ -9,7 +9,8 @@ have commits of their own. Nothing it finds enters the index by itself.
 Writes found.json (every one, the most downloaded first) and found.md, the
 first of them, for the issue tools/found.sh keeps. --days: only the projects
 that moved in that many days. --names: those, whatever they are about, in place
-of a search: an old project often has neither topic nor description. What has a sheet, was withdrawn, or was read and
+of a search: an old project often has neither topic nor description; and the
+other consoles of what has a sheet. Otherwise, what has a sheet, was withdrawn, or was read and
 left out (left-out.json) is not named again. Needs GITHUB_TOKEN (public access
 is enough).
 """
@@ -40,24 +41,33 @@ TOPICS = {
     "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
                "ultrahand", "ultrahand-overlay", "libtesla", "switchbrew", "horizon-os", "sysmodule", "devkita64", "nro"),
     "switch2": ("nintendo-switch-2", "switch2-homebrew", "switch-2-homebrew"),
+    "n3ds": ("3ds-homebrew", "3ds", "nintendo-3ds", "nintendo-3ds-homebrew", "citro2d", "citro3d", "libctru", "3ds-hacking", "luma3ds", "3dsx", "3gx", "ctrpluginframework", "devkitarm"),
+    "nds": ("nds", "nds-homebrew", "nintendo-ds", "nintendo-ds-homebrew", "ds-homebrew", "libnds", "blocksds", "dsi-homebrew", "dsiware", "nintendo-dsi"),
     "ps4": ("ps4-homebrew", "ps4-payload", "ps4-jailbreak", "orbisdev", "openorbis", "goldhen"),
     "ps5": ("ps5-homebrew", "ps5-payload", "ps5-jailbreak", "ps5-payload-sdk", "etahen"),
+    "vita": ("psvita", "ps-vita", "playstation-vita", "vita-homebrew", "psvita-homebrew", "ps-vita-homebrew", "vitasdk", "taihen", "henkaku", "vitagl", "pstv"),
     "webos": ("webos-homebrew", "webosbrew", "webos-tv", "lg-webos", "webos-app", "lg-tv"),
     "tizen": ("tizen-tv", "tizenbrew", "samsung-tv", "tizen-app", "tizen"),
 }
 WORDS = {
     "switch": ("nintendo switch homebrew", "switch homebrew", "libnx", "switch sysmodule", "tesla overlay switch", "ultrahand overlay", "nintendo switch port", "atmosphere sysmodule"),
     "switch2": ("switch 2 homebrew", "ns2 homebrew"),
+    "n3ds": ("3ds homebrew", "nintendo 3ds", "3ds port", "for the 3ds", "libctru", "citro2d", "luma3ds plugin"),
+    "nds": ("nintendo ds homebrew", "nds homebrew", "nintendo ds port", "dsi homebrew", "nintendo dsi", "libnds", "blocksds"),
     "ps4": ("ps4 homebrew", "ps4 payload", "ps4 port", "openorbis", "goldhen plugin"),
     "ps5": ("ps5 homebrew", "ps5 payload", "ps5 port", "ps5 elf"),
+    "vita": ("psvita", "ps vita", "playstation vita", "vitasdk", "taihen", "henkaku", "vita homebrew", "vita port", "vita plugin"),
     "webos": ("webos tv", "webosbrew", "lg webos", "webos homebrew"),
     "tizen": ("tizen tv", "tizenbrew", "samsung tizen", "samsung tv app"),
 }
 # A release file of one of the consoles. An archive says nothing by its name: it counts, and a person looks.
 FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(zip|7z)$", re.IGNORECASE),
          "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
+         "n3ds": re.compile(r"\.(cia|3dsx|3gx|firm)$|(?<![a-z])(n?3ds|ctr|luma).*\.(zip|7z)$", re.IGNORECASE),
+         "nds": re.compile(r"\.(nds|dsi|srl)$|(?<![a-z0-9])(nds|dsi?|twl)(?![a-z]).*\.(zip|7z)$", re.IGNORECASE),
          "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE),
+         "vita": re.compile(r"\.(vpk|skprx|suprx)$|vita.*\.(zip|7z)$", re.IGNORECASE),
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),
          "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE)}
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
@@ -163,10 +173,17 @@ def discover(known: set[int], since: datetime.date | None) -> list[dict]:
     return ranked([told(facts[one["full_name"]], one["consoles"]) for one in met.values() if one["full_name"] in facts], known)
 
 
-def named(names: list[str], known: set[int]) -> list[dict]:
-    """The same, for repositories a person names. One that was renamed has its name of today."""
+def named(names: list[str], known: set[int], listed: dict[int, set[str]] | None = None) -> list[dict]:
+    """The same, for repositories a person names. One that was renamed has its name of today. One with a sheet (`listed`: its
+    number, and the consoles of its files) is told for the other consoles; one with no file for a console, with all it published."""
+    listed = listed or {}
     asked = [name for name in dict.fromkeys(name.lower() for name in names) if re.fullmatch(r"[\w.-]+/[\w.-]+", name)]
-    return ranked([told(about, {console}) for about in releases(asked).values() for console in FILES], known)
+    found, known = [], known - set(listed)
+    for about in releases(asked).values():
+        number = about["databaseId"]
+        several = [one for console in FILES if console not in listed.get(number, ()) and (one := told(about, {console}))["files"]]
+        found += several or ([] if number in listed else [told(about, set(), "*")])
+    return ranked(found, known, files=False)
 
 
 def told(about: dict, consoles: set[str], like: str = "") -> dict:
@@ -176,12 +193,12 @@ def told(about: dict, consoles: set[str], like: str = "") -> dict:
             "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles, like)}
 
 
-def ranked(projects: list[dict], known: set[int]) -> list[dict]:
-    """Those with a file and no sheet, each once, the most downloaded first."""
+def ranked(projects: list[dict], known: set[int], files: bool = True) -> list[dict]:
+    """Those with a file (or not, without `files`) and no sheet, each once, the most downloaded first."""
     found = {}
     for one in projects:
         number = one["repository"]["id"]
-        if one["files"] and number not in known:
+        if (one["files"] or not files) and number not in known:
             before = found.setdefault(number, one)
             before["consoles"] = sorted({*before["consoles"], *one["consoles"]})
             before["files"] += [file for file in one["files"] if file not in before["files"]]
@@ -219,7 +236,8 @@ def main() -> int:
     known = {sheet["repository"]["id"] for sheet in (*sheets.load(), *aside.load("companions"), *aside.load("lab"))} | sheets.withdrawn() | left_out()
     since = today - datetime.timedelta(days=options.days) if options.days else None
     if options.names:
-        found = named(options.names, known)
+        listed = {sheet["repository"]["id"]: {entry["console"] for entry in sheet["files"]} for sheet in sheets.load()}
+        found = named(options.names, known, listed)
     else:
         apart, empty = forks(sheets.load(), known, since)
         found = ranked([*apart, *discover(known | empty, since)], known)

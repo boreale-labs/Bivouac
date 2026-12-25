@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ntr-forwarder",
+  "name": "NTR Forwarder",
+  "summary": "Puts shortcuts to DS games on the menu of a DSi or a 3DS",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts",
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 81761651,
+    "name": "RocketRobz/NTR_Forwarder"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DS.Game.Forwarder.pack.nds-bootstrap.7z",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

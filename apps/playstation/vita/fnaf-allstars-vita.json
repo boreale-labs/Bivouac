@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fnaf-allstars-vita",
+  "name": "FNaF Allstars",
+  "summary": "A fan remake of the first four Five Nights at Freddy's",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 440958095,
+    "name": "WeegeeDEVELOPER/FNaF-Allstars-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Allstars_*_test.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

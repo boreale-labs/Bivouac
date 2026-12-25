@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "powder-3ds",
+  "name": "POWDER 3DS",
+  "summary": "Dungeon game where each floor is drawn at random",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 78004682,
+    "name": "nop90/POWDER-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Powder_3DSX_v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

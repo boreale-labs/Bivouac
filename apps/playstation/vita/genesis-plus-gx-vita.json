@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "genesis-plus-gx-vita",
+  "name": "Genesis Plus GX for Vita",
+  "summary": "Emulates the Mega Drive, Master System, Game Gear and Mega-CD",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 41355062,
+    "name": "frangarcj/Genesis-Plus-GX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GenesisPlusGXVITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

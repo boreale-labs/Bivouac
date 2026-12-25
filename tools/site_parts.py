@@ -15,7 +15,7 @@ from once import EVERY, ROOT, Mark
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
-CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "ps4": "PS4", "ps5": "PS5", "webos": "LG\u00a0webOS", "tizen": "Samsung\u00a0Tizen"}
+CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "n3ds": "3DS", "nds": "DS", "ps4": "PS4", "ps5": "PS5", "vita": "PS\u00a0Vita", "webos": "webOS", "tizen": "Tizen"}
 SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
@@ -83,7 +83,7 @@ def on(apps: list, console: str) -> list:
 
 
 def marked(app: dict) -> list:
-    """Its files that can be up to date or not: a PlayStation or a television has nothing of the kind."""
+    """Its files that can be up to date or not: the other devices have nothing of the kind."""
     return [file for file in app["files"] if file["console"] in MARKED]
 
 

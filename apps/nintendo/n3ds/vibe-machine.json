@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vibe-machine",
+  "name": "Vibe Machine",
+  "summary": "Makes beats in the sound of the 1990s, with a synthesizer and samples",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1465373452,
+    "name": "noble1911/vibe-machine"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "vibe-machine.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

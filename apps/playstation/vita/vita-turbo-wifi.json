@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "vita-turbo-wifi",
+  "name": "Turbo Wi-Fi",
+  "summary": "Makes the console's Wi-Fi faster, and reconnects by itself",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1430721870,
+    "name": "juanjsebgarcia/vita-turbo-wifi"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "wifiturbo_kernel.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.74",
+        "source": "A taiHEN plugin (kernel + user modules) for HENkaku/Ensō on firmware 3.60 to 3.74."
+      }
+    }
+  ],
+  "features": [
+    "Connects when the console starts",
+    "Uses wider channels",
+    "Shows the signal's strength on screen"
+  ],
+  "reviewed": "2026-12-25"
+}

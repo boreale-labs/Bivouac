@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lswtcs-vita",
+  "name": "Lego Star Wars: The Complete Saga",
+  "summary": "Runs the Android version of Lego Star Wars: The Complete Saga, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 834496315,
+    "name": "gm666q/lswtcs-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "lswtcs.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

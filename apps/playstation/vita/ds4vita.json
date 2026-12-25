@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds4vita",
+  "name": "ds4vita",
+  "summary": "Uses a DualShock 4 controller on a PS Vita",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 77392287,
+    "name": "xerpi/ds4vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ds4vita.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
