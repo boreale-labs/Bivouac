@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-ai-cli",
+  "name": "PS5 AI CLI",
+  "summary": "Opens a coding assistant's terminal on the console, from the controller or a phone",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1403370826,
+    "name": "saawant12/ps5-ai-cli"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-ai-cli.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An internet connection and an account with the assistant's service",
+  "reviewed": "2026-12-25"
+}
