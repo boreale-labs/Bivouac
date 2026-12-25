@@ -11,6 +11,9 @@ on:
       days:
         description: "Only the projects that moved in that many days (0: all)"
         default: "8"
+      names:
+        description: "Only these repositories, owner/name, with a space between them. The issue stays as it is"
+        default: ""
 
 permissions:
   contents: read
@@ -31,8 +34,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           DAYS: ${{ inputs.days || '8' }}
+          NAMES: ${{ inputs.names }}
         run: |
-          python3 tools/discover.py out --days "$DAYS"
+          read -ra names <<< "$NAMES"
+          if [ ${#names[@]} -gt 0 ]; then
+            python3 tools/discover.py out --names "${names[@]}"
+          else
+            python3 tools/discover.py out --days "$DAYS"
+          fi
           cat out/found.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -42,6 +51,7 @@ jobs:
 
   issue:
     needs: search
+    if: ${{ !inputs.names }}
     runs-on: ubuntu-26.04
     timeout-minutes: 5
     permissions:
