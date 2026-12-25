@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tapo-webos",
+  "name": "Cámaras Tapo TV",
+  "summary": "Shows the live picture of your Tapo cameras, up to eight at once",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1497037430,
+    "name": "Sans700-beep/tapo-webos-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.micasa.camarastv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-25"
+}

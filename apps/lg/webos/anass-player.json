@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "anass-player",
+  "name": "ANASS Player",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1440331778,
+    "name": "mouakkid/anass-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.anass.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

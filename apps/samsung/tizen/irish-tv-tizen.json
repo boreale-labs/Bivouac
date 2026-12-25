@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "irish-tv-tizen",
+  "name": "Irish TV for old Samsungs",
+  "summary": "Watches RTÉ Player on Samsung TVs with Tizen 2.4",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1455996237,
+    "name": "cln-b/irish-tv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "rte-player-*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The same project patches Virgin Media Play and TG4+.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "vodmax",
+  "name": "VodMax",
+  "summary": "Watches live TV, films and series from your own VodMax server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1438167264,
+    "name": "silirim/VodMax"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.vodmax.client_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "VodMax.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs its own server, and comes without any content.",
+  "reviewed": "2026-12-25"
+}

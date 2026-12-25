@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "telalivre",
+  "name": "Tela Livre",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1492768015,
+    "name": "raphmsc/telalivre"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "TelaLivre-lgos-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel. Its interface is in Portuguese.",
+  "reviewed": "2026-12-25"
+}

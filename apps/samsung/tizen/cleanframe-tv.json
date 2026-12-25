@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "cleanframe-tv",
+  "name": "CleanFrame for The Frame",
+  "summary": "Home screen of glass for The Frame, that follows the sun",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1451620382,
+    "name": "Shizub/cleanframe-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "CleanFrame-public-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0 and later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
+  "reviewed": "2026-12-25"
+}

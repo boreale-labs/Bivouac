@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tv-home-webos",
+  "name": "TV Home",
+  "summary": "Home screen without ads: a clock, your apps and the weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "weather"
+  ],
+  "repository": {
+    "id": 1508050385,
+    "name": "gabrielsitta4/tv-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tvhome.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

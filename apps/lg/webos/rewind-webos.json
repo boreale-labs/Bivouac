@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rewind-webos",
+  "name": "Rewind",
+  "summary": "Screensaver with the films and series of your Trakt history",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1497592506,
+    "name": "robhannan/rewind-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "rewind.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

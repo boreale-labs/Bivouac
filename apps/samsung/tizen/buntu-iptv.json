@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "buntu-iptv",
+  "name": "Buntu",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1445698723,
+    "name": "coundia/buntu"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Buntu_*_Tizen.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "Tizen 3.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

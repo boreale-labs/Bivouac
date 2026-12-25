@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizenkeydebug",
+  "name": "TizenKeyDebug",
+  "summary": "Shows the code of each key of the remote",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1186279133,
+    "name": "vo087/TizenKeyDebug"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenKeyDebugRelease.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author no longer maintains it.",
+  "reviewed": "2026-12-25"
+}

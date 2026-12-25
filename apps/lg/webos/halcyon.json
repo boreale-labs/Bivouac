@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "halcyon",
+  "name": "Halcyon",
+  "summary": "Home screen under a sky that follows the time of day, with the weather and Home Assistant",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1455484423,
+    "name": "ipatek420/halcyon"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.halcyon_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

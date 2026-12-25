@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "jefflix",
+  "name": "Jefflix",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1449952626,
+    "name": "JeffreyLauDev/jefflix"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.jeffrey.jefflix_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

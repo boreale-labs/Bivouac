@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stremio-old-tizen",
+  "name": "Stremio for old Tizen",
+  "summary": "Stremio for Samsung TVs from 2017, which the official app leaves out",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1370372543,
+    "name": "vladidraganov/stremio-for-old-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Stremio-Tizen3-v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

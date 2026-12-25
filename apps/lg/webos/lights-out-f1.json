@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lights-out-f1",
+  "name": "Lights Out",
+  "summary": "Watches F1 TV, with the timing tower and the track map",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1421241220,
+    "name": "The-DarkMatter/lightsout-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.thedarkmatter.lightsout_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "7.0",
+        "source": "webOS 7 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs your own F1 TV subscription.",
+  "reviewed": "2026-12-25"
+}

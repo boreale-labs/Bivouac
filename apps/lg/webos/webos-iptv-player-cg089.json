@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-iptv-player-cg089",
+  "name": "IPTV Player by cg089",
+  "summary": "Plays your playlists, and the channels of an Enigma2 receiver",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1467379356,
+    "name": "cg089/webos-iptv-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.iptvplayer.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in German.",
+  "reviewed": "2026-12-25"
+}

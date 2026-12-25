@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "dado-player",
+  "name": "Dado Player",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1455810368,
+    "name": "tariktech7/dado-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Dado-Player-LG-TV.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Dado-Player-Tizen-*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The Samsung file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "plxnative-livetv",
+  "name": "PlxNative with Live TV",
+  "summary": "Fast native client for your Plex server, with live TV and recordings",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1429877760,
+    "name": "frannraf/plx-native"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.beb.plxnative_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

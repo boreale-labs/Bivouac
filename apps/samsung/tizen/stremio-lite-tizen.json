@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "stremio-lite-tizen",
+  "name": "Stremio Lite",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1423160349,
+    "name": "Ws3r211/stremio-lite-tizenbrew"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "StremioLite-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Experimental, for Samsung TVs from 2017.",
+  "reviewed": "2026-12-25"
+}

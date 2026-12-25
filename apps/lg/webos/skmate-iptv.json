@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "skmate-iptv",
+  "name": "SkMate IPTV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1439118214,
+    "name": "swensi17/skmate-iptv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "SkMate-IPTV-webos-v*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "SkMate-IPTV-tizen-v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "iptv-webos-ouagkamel",
+  "name": "IPTV webOS",
+  "summary": "Plays the TV channels of your own playlists, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1363857066,
+    "name": "ouagkamel/iptv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "iptv-webos-enact-v20-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

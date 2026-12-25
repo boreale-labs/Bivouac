@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "youpipe-tv",
+  "name": "YouPipe TV",
+  "summary": "YouTube without ads, laid out like YouTube on TV",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1438283819,
+    "name": "SanuSanal/YouPipe-TV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "YouPipe-TV-v*-samsung.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "7.0",
+        "source": "Tizen 7.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
+  "reviewed": "2026-12-25"
+}

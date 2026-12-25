@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "noir-iptv",
+  "name": "Noir",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1447825499,
+    "name": "aielbaz/noir"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.aielbaz.noir_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

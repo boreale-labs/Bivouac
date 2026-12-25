@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "smartys-iptv",
+  "name": "Smartys IPTV",
+  "summary": "Plays the TV channels of your own playlists, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1422785875,
+    "name": "smartonaut/smartys-iptv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.smartys.iptv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in German.",
+  "reviewed": "2026-12-25"
+}

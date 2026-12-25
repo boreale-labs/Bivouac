@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lg-ha-voice",
+  "name": "HA Voice",
+  "summary": "Talks to Home Assistant with the remote's microphone button",
+  "category": "system",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1185737031,
+    "name": "lorek123/lg-ha-voice"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homebrew.havoice_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

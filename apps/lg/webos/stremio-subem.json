@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stremio-subem",
+  "name": "Stremio SubEm",
+  "summary": "Stremio that prefers the subtitles held in the video file",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1414123581,
+    "name": "BarrFarr/Stremio-WebOS-SubEm"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.barrfarr.stremio.subem_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

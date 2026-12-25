@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "twitch-extended-webos",
+  "name": "Twitch Extended",
+  "summary": "Twitch's own TV app, with more settings",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 665963844,
+    "name": "nourlie/twitch-extended-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.twitchex_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

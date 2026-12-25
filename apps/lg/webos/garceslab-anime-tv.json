@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "garceslab-anime-tv",
+  "name": "Garceslab Anime TV",
+  "summary": "Plays the anime of your own Garceslab Anime server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1469249313,
+    "name": "YTvictorworld/garceslab-anime-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.seanime.tenji_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

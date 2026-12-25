@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "couchtunes",
+  "name": "Couchtunes",
+  "summary": "Plays the music of your Navidrome server, in the style of Apple Music",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1441967249,
+    "name": "CaptechOmar/Couchtunes"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cadence.navidrome_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a second file: an early native version.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kick-tv-mrvipper",
+  "name": "Kick TV",
+  "summary": "Watches the live streams and past videos of Kick",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1423484589,
+    "name": "MrViPPer1/kick-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.kickapp.unified_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

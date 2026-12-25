@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "nuvio-iptv",
+  "name": "Nuvio + IPTV",
+  "summary": "Nuvio with live TV from your own playlists added",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1505114754,
+    "name": "tacodong/NuvioPlusIPTV-SmartTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "NuvioTV-webOS-?.*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "NuvioTV-Tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author calls it a work in progress. It is not an official Nuvio app.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nuvio-tv"
+      ],
+      "adds": "Live TV from your own playlists",
+      "quote": "This is a community build that adds the",
+      "source": "https://github.com/tacodong/NuvioPlusIPTV-SmartTV/blob/d1bcb9c3b889755d7175e4c7666971709652fe0a/README.md?plain=1#L3"
+    }
+  ]
+}

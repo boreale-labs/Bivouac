@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "shorts-stopper",
+  "name": "Shorts Stopper",
+  "summary": "Replaces YouTube Shorts with a video of your choice",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1508844390,
+    "name": "suprememoocow/shorts-stopper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "me.newdigate.shortsstopper_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jellyfin-tizen-plugins",
+  "name": "Jellyfin Tizen with plugins",
+  "summary": "Jellyfin's app, which also loads the web plugins of your server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1391433192,
+    "name": "pcmunro/jellyfin-tizen-plugins"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Jellyfin-Frame-plugins-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested on a single TV.",
+  "reviewed": "2026-12-25"
+}

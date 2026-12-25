@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "arc-restore",
+  "name": "ARC Restore",
+  "summary": "Brings the sound back to the soundbar when a Bluetooth speaker disconnects",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1467282035,
+    "name": "braunglasrakete/lg-webos-arcrestore"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.arc-restore.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bu-iptv",
+  "name": "Bu IPTV",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1476574762,
+    "name": "cocabin/BUIPTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "BUIPTV-*-webos.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "reviewed": "2026-12-25"
+}

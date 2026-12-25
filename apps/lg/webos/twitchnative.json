@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "twitchnative",
+  "name": "TwitchNative",
+  "summary": "Native Twitch client without ads, for live streams, past broadcasts and clips",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1499228710,
+    "name": "cchrkk/twitchnative"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.cchrkk.twitchnative_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

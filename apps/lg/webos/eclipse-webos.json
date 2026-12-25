@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "eclipse-webos",
+  "name": "Eclipse",
+  "summary": "Streams the games of a PC to the TV, for one player or two on two PCs",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1413154825,
+    "name": "PreceptorOfMagic/Eclipse"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.aurora.gamestream_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

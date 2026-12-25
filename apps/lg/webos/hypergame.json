@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hypergame",
+  "name": "HyperGame",
+  "summary": "Makes the lights behind the TV react to the game, such as police lights in GTA VI",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1482184025,
+    "name": "weeurey/hypergame"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "uk.co.alpacasarecool.hypergame_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs HyperHDR and PicCap on the TV.",
+  "reviewed": "2026-12-25"
+}

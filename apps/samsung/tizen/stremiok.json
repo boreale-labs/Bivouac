@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stremiok",
+  "name": "StremioK",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1423384400,
+    "name": "Kepler75/StremioK"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "StremioK-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "2.4",
+        "source": "Tizen 2.4+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

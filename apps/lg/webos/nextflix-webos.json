@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nextflix-webos",
+  "name": "NextFlix",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1436208630,
+    "name": "marcpnut/nextflix-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.nextflix.iptv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

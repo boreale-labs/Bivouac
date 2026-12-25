@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ostromo-lg",
+  "name": "Ostromo",
+  "summary": "Home screen that looks like the computers of the film Alien",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1428674006,
+    "name": "Staiola/Ostromo-for-LG"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "ostromo_*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author does not call it finished.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "srb2-webos",
+  "name": "Sonic Robo Blast 2",
+  "summary": "Free 3D platform game made by Sonic fans",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1505444728,
+    "name": "tolgakurtuluss/srb2-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.srb2_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A controller is needed. The remote does not reach the game yet.",
+  "reviewed": "2026-12-25"
+}

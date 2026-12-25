@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "litestream-webos",
+  "name": "LiteStream",
+  "summary": "Light Stremio client for LG TVs from 2016 to 2019",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1404794156,
+    "name": "SinanKulen/webos-legacy-stremio"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "litestream-*-release-nokeys.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

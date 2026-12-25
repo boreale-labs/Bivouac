@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "translateos",
+  "name": "TranslateOS",
+  "summary": "Shows live Turkish subtitles over a PS5 game, without a computer",
+  "category": "media",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1455852191,
+    "name": "emrah-aydin/TranslateOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.translateos.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

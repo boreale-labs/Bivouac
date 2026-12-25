@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "nightcap",
+  "name": "Nightcap",
+  "summary": "Plays the films and series of your own Nightcap server, alone or together",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1456067396,
+    "name": "chiragd03/nightcap"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "nightcap-samsung-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs its own server at home. The LG version is in another release.",
+  "reviewed": "2026-12-25"
+}

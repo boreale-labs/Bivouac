@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ambisun",
+  "name": "AmbiSun",
+  "summary": "Turns HyperHDR's lights on at sunset, and by app or input",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1335162437,
+    "name": "Serjio193/AmbiSun"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.serjio193.ambisun_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs HyperHDR.",
+  "reviewed": "2026-12-25"
+}

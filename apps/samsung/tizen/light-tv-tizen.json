@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "light-tv-tizen",
+  "name": "Light TV",
+  "summary": "Light live TV player for Samsung TVs from 2017, with your playlists and add-ons",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1470229752,
+    "name": "yusufbeyazit/light-tv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "LightTV-Tizen3-v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes with the official channels of TRT, the Turkish public broadcaster.",
+  "reviewed": "2026-12-25"
+}

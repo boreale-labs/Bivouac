@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "dirigera-tizen",
+  "name": "Dirigera Tizen JS",
+  "summary": "Controls the lights and scenes of an IKEA DIRIGERA hub",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1471219008,
+    "name": "3n9/DirigeraTizenJS"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "DirigeraJS-v*-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A test version. The file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

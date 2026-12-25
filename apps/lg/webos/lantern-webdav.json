@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lantern-webdav",
+  "name": "Lantern (WebDAV player)",
+  "summary": "Plays the films and series of a WebDAV folder, on a NAS or online",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1510493920,
+    "name": "CraigJDuffy/lantern"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.craigjduffy.lantern_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For webOS 23 and later, tested on a single TV.",
+  "reviewed": "2026-12-25"
+}

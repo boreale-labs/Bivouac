@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aerial-tv",
+  "name": "Aerial TV",
+  "summary": "Shows 89 aerial videos in 4K, with the time and a greeting",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1427278893,
+    "name": "taljeri/aerial-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.example.aerialtv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

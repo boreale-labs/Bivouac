@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bosque-webos",
+  "name": "Bosque",
+  "summary": "Quiet home screen with a misty forest, a clock and your apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1431467203,
+    "name": "soycaxte-lab/bosque-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.bosque.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Spanish. Its author has not tested it on a TV yet.",
+  "reviewed": "2026-12-25"
+}

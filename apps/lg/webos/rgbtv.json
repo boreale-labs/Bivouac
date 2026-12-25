@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rgbtv",
+  "name": "RGBTv",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1360750649,
+    "name": "bahaeddineragueb-oss/RGBTv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "RGBTv_v*.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

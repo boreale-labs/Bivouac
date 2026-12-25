@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bilibili-for-webos",
+  "name": "Bilibili for webOS",
+  "summary": "Watches the videos, series and live streams of Bilibili",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1469000323,
+    "name": "jmxin7g/bilibili-for-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.jmxin7g.bilibili_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

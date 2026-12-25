@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stremio-gpui",
+  "name": "Stremio GPUI",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1509227964,
+    "name": "rafelis1997/stremio-gpui"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.rafelis1997.stremiogpui_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

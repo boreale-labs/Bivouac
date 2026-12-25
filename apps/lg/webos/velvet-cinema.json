@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "velvet-cinema",
+  "name": "Velvet (home cinema)",
+  "summary": "Plays your files, your servers and your Stremio add-ons from one wall",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1489014623,
+    "name": "getvelvet/velvet"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "velvet-webos.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version. It needs its own server, on a computer at home.",
+  "reviewed": "2026-12-25"
+}

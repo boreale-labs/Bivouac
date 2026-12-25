@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "youtube-webos1",
+  "name": "YouTube AdFree for webOS 1",
+  "summary": "YouTube without ads, for the first LG TVs with webOS",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1441529195,
+    "name": "brittenpoon/youtube-webos1-compat"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Install the second file of the release too, YouTube AdFree Compat, and open that one.",
+  "reviewed": "2026-12-25"
+}

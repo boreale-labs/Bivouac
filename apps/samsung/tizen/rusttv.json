@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rusttv",
+  "name": "rustTV",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1449075252,
+    "name": "Renuzu/rustTV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "rustTV-samsung-tv.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs its own server at home, and comes without any channel.",
+  "reviewed": "2026-12-25"
+}

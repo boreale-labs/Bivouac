@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "stremio-enhanced-webos",
+  "name": "Stremio Enhanced TV",
+  "summary": "Stremio with plugins and themes",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1486449982,
+    "name": "jonathanmercutio2013/stremio-enhanced-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.unofficial.stremioenhancedtv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version. It comes without any add-on.",
+  "reviewed": "2026-12-25"
+}

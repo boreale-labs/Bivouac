@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "mtnview",
+  "name": "MTNview",
+  "summary": "Minimalist home screen, without ads",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1471522128,
+    "name": "ethanimooney/mtnview"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mtnview.launcher_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "mtnview_*_tizen-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The Samsung file is a test version, not signed.",
+  "reviewed": "2026-12-25"
+}

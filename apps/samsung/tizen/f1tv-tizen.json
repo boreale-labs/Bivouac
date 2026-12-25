@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "f1tv-tizen",
+  "name": "F1TV Tizen",
+  "summary": "Watches F1 TV in 4K with HDR, with several cameras and the live timing",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1432088976,
+    "name": "nicbra/f1tv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "F1TV.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs your own F1 TV subscription.",
+  "reviewed": "2026-12-25"
+}

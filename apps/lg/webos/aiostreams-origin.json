@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "aiostreams-origin",
+  "name": "AIOStreams Origin",
+  "summary": "Native client for your own AIOStreams server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1492984995,
+    "name": "Abdelrahman-7gab/aiostreams-origin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.abdelrahman7gab.nativeaio_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a second file, with a live TV player.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "stremio-origin-webos"
+      ],
+      "adds": "Plays from your own AIOStreams server",
+      "quote": "with your AIOStreams server as its data source",
+      "source": "https://github.com/Abdelrahman-7gab/aiostreams-origin/blob/fb31bf974687b076f00c6766a6b0dd00ea836947/README.md?plain=1#L5"
+    }
+  ]
+}

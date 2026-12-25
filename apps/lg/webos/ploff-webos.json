@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ploff-webos",
+  "name": "Ploff",
+  "summary": "Light Plex client for older LG TVs",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1305977144,
+    "name": "lucabravi/ploff-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.rhapsodos.ploff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

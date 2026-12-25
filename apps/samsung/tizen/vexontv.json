@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vexontv",
+  "name": "VexonTV",
+  "summary": "Plays the TV channels of your own playlists, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1372876151,
+    "name": "DvzZDev/VexonTV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "VexonTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested only on Tizen 8.",
+  "reviewed": "2026-12-25"
+}

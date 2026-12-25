@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "streamiso",
+  "name": "StreamISO",
+  "summary": "Plays your DVD images with their real menus, from your own server",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1452067058,
+    "name": "getstreamiso/streamiso-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.rubinhos.streamiso_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version, made and tested on a single TV.",
+  "reviewed": "2026-12-25"
+}

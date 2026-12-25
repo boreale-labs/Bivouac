@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "couchsubs",
+  "name": "CouchSubs",
+  "summary": "Shows live Turkish subtitles over a PS5, PS4 or Xbox game",
+  "category": "media",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1440870086,
+    "name": "yorulmazsinan/couchsubs"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.couchsubs.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs its program on a computer, which reads the game's text.",
+  "reviewed": "2026-12-25"
+}

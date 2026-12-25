@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "clicktoplay",
+  "name": "ClickToPlay",
+  "summary": "Opens a website of your choice in full screen",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1368535432,
+    "name": "alexxic/clicktoplay"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.clicktoplay_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

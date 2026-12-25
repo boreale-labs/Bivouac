@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-quick-menu",
+  "name": "webOS Quick Menu",
+  "summary": "Replaces LG's quick settings with a faster menu",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1508105023,
+    "name": "Luciano-Gert/webos-quick-menu"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.lucianogert.quickmenu_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "better-xcloud-tizen",
+  "name": "Better xCloud TV",
+  "summary": "Plays Xbox Cloud Gaming on the TV, with Better xCloud's settings",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1454104419,
+    "name": "arrietaoadrian/better-xcloud-samsung-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Better-xCloud-TV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs an account with access to Xbox Cloud Gaming.",
+  "reviewed": "2026-12-25"
+}

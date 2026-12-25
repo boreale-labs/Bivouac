@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "wiim-tv",
+  "name": "WiiM TV",
+  "summary": "Shows and controls the music of a WiiM streamer, with a turntable or level meters",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1491990872,
+    "name": "Balgio-ca/wiim-app-tizen-samsung-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "WiiM-TV-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0 and up"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

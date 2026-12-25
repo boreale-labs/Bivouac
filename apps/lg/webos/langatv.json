@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "langatv",
+  "name": "LangaTV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1498467481,
+    "name": "1Guilhermee/LangaTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "LangaTV-*-LG.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5+"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "LangaTV-*-Samsung.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel. Its interface is in Portuguese.",
+  "reviewed": "2026-12-25"
+}

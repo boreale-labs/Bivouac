@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "luch",
+  "name": "Luch",
+  "summary": "YouTube client with a family mode and your own Xray server",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1508962998,
+    "name": "neonfourx/Luch"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.local.luch_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-25"
+}

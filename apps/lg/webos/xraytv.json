@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xraytv",
+  "name": "XrayTV",
+  "summary": "Sends YouTube alone through your own Xray server",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1413097516,
+    "name": "ildarin22/xraytv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "xraytv.app_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-25"
+}

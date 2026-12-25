@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nebula-player",
+  "name": "Nebula",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1301775926,
+    "name": "retrocodes12/nebula-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.nebula.player.native_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

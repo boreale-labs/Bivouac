@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bloomee-webos",
+  "name": "Bloomee for webOS",
+  "summary": "Plays YouTube Music and the music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1429331757,
+    "name": "fabiodalez-dev/BloomeeWebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.bloomee.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

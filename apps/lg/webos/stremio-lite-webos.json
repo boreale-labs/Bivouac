@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "stremio-lite-webos",
+  "name": "Stremio Lite for webOS",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1375423700,
+    "name": "HimAndRobot/stremio--webos-port"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.stremio.c9poc_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Experimental, with known bugs, says its author.",
+  "reviewed": "2026-12-25"
+}

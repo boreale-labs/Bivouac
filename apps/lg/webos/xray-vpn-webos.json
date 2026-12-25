@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xray-vpn-webos",
+  "name": "Xray VPN",
+  "summary": "Runs a VPN for the whole TV, with your own Xray servers",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1444901388,
+    "name": "teocreate/xray-vpn-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.teocreate.xrayvpn_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

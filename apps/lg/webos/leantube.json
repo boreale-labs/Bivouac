@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "leantube",
+  "name": "LeanTube",
+  "summary": "Light native YouTube client, without ads",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1434768629,
+    "name": "hyperpuncher/leantube"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.hyperpuncher.leantube_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dispatcharr-tv",
+  "name": "Dispatcharr TV",
+  "summary": "Watches the channels of your Dispatcharr server, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1419834037,
+    "name": "andrewmagness/webos-dispatcharr"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.magness.dispatcharrtv_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

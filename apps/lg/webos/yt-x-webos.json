@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "yt-x-webos",
+  "name": "YT-X",
+  "summary": "YouTube without ads, and with more settings",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1415608326,
+    "name": "nerowentah/webos-addons"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

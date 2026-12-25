@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "f1tv-webos",
+  "name": "F1 TV for webOS",
+  "summary": "Watches F1 TV, live and replayed, with your own subscription",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1079025725,
+    "name": "mariovalney/f1tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.formula1.f1tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It does not play in 4K.",
+  "reviewed": "2026-12-25"
+}

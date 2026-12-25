@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prysm",
+  "name": "Prysm",
+  "summary": "Drives WLED lights that follow the picture, with a control panel in the browser",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1156285860,
+    "name": "ericschaal/prysm"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.ericschaal.prysm-full_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "The release has a second file, for a TV helped by a computer.",
+  "reviewed": "2026-12-25"
+}

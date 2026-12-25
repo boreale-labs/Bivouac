@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nuvio-noir",
+  "name": "Nuvio Noir",
+  "summary": "Plays your Nuvio or Stremio library in a native app",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1492446722,
+    "name": "rrishi0309/nuvio-noir"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.rrishi0309.nuvionoir_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

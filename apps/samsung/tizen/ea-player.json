@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ea-player",
+  "name": "EA Player",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1494996051,
+    "name": "life4kill/ea-player"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "EAPlayer-TV-imzasiz.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any channel. The file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

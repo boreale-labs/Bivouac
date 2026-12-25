@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "crunchyroll-tizen",
+  "name": "Crunchyroll Tizen",
+  "summary": "Watches Crunchyroll, with your own account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 429971106,
+    "name": "jhassan8/crunchyroll-tizen"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "crunchyroll_*_lg.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has offline versions too, which hold the whole app.",
+  "reviewed": "2026-12-25"
+}

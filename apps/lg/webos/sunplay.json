@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sunplay",
+  "name": "SunPlay",
+  "summary": "Video player for large 4K files with HDR, with subtitles",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1368773682,
+    "name": "Sundeeppazhoor/SunPlay"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sunplay.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version.",
+  "reviewed": "2026-12-25"
+}

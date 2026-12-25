@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hotsoff",
+  "name": "HotsOff",
+  "summary": "Removes the ads of the TV's JioHotstar app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1449260912,
+    "name": "Shantil-K/HotsOff"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.shantil-k.hotsoff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

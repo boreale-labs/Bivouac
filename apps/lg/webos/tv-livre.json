@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tv-livre",
+  "name": "TV Livre",
+  "summary": "Home screen for LG TVs, from a kit that makes them faster and more private",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "tv-privacy"
+  ],
+  "repository": {
+    "id": 1432564010,
+    "name": "fernandofasolo/tv-livre"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.fernandofasolo.tvlivre_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Portuguese.",
+  "reviewed": "2026-12-25"
+}

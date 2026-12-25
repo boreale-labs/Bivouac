@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "i-stream",
+  "name": "i-Stream",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1490088454,
+    "name": "Jaacern/i-Stream"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.jaacern.istream_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-25"
+}

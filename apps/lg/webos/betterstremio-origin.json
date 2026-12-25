@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "betterstremio-origin",
+  "name": "BetterStremio Origin",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1449720520,
+    "name": "betterstremio/origin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.betterstremio.origin_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3 or later"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "io.github.betterstremio.origin_*_tizen-beta.tpk",
+      "kind": "tpk",
+      "firmware": {
+        "min": "4.0",
+        "source": "Tizen 4 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "On Samsung TVs it is a preview, not yet tried on a real one.",
+  "reviewed": "2026-12-25"
+}

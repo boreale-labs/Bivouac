@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "hackertube",
+  "name": "HackerTube",
+  "summary": "Browses the YouTube videos recommended on Hacker News",
+  "category": "media",
+  "purposes": [
+    "video-sites",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1442623843,
+    "name": "layatai/hackertube-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.hackertube.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It opens them in YouTube AdFree, which has to be installed too.",
+  "reviewed": "2026-12-25"
+}

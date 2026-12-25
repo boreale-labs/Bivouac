@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-adblock",
+  "name": "webOS AdBlocker",
+  "summary": "Blocks ads, trackers and LG's telemetry for the whole TV",
+  "category": "system",
+  "purposes": [
+    "tv-privacy",
+    "dns-server"
+  ],
+  "repository": {
+    "id": 1418031499,
+    "name": "mxruyama/webos-adblock"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.community.webos.adblocker_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

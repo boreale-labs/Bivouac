@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "minimal-home-webos",
+  "name": "Minimal Home",
+  "summary": "Minimalist home screen: a clock, your apps and your inputs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1361521139,
+    "name": "Pragalbha-Patil/webos-minimal-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.minimal.home_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

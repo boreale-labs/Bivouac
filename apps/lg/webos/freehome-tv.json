@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "freehome-tv",
+  "name": "FreeHome TV",
+  "summary": "Quiet home screen without ads, with your apps and your background",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1510449631,
+    "name": "cayetanogros/freehome-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.freehome.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a second file, for the Home button.",
+  "reviewed": "2026-12-25"
+}

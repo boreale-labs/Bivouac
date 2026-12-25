@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "filimo-webos",
+  "name": "Filimo for webOS",
+  "summary": "Watches Filimo, an Iranian video service, with a Persian keyboard",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1433427126,
+    "name": "hamedafra/filimo-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "filimo.tv.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs your own Filimo account.",
+  "reviewed": "2026-12-25"
+}
