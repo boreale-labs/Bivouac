@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ha-webos-pip",
+  "name": "HA PIP",
+  "summary": "Shows a Home Assistant camera in a corner of the TV, over what you are watching",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1433598841,
+    "name": "iDaddyCz/ha-lg-webos-pip"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.idaddycz.lgwebospip_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It also needs the project's Home Assistant integration.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "droidpppwn",
+  "name": "DroidPPPwn",
+  "summary": "Runs the PPPwn exploit on a PS4 from a rooted Android phone",
+  "repository": {
+    "id": 805462782,
+    "name": "deviato/DroidPPPwn"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "DroidPPPwn-*.apk"
+    }
+  ],
+  "needs": "A USB network adapter and a network cable",
+  "know": "For firmware 7.00 to 11.00."
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "twellie",
+  "name": "Twellie",
+  "summary": "Light Twitch client for Samsung TVs, old ones included",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 15438705,
+    "name": "nkatchik/smarttv-twitch"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Twellie.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Live streams, past broadcasts, clips and chat",
+    "Interface in 12 languages"
+  ],
+  "shots_elsewhere": "https://github.com/nkatchik/smarttv-twitch#readme",
+  "reviewed": "2026-12-25"
+}

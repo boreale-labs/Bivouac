@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "uxplay-webos",
+  "name": "UxPlay webOS",
+  "summary": "Shows the screen of an iPhone, an iPad or a Mac on the TV, over AirPlay",
+  "category": "streaming",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1361943818,
+    "name": "danlflh/uxplay-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.danlflh.uxplaywebos_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Experimental, and tested on a single TV, on webOS 3.9.",
+  "reviewed": "2026-12-25"
+}

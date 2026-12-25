@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "balatro-webos",
+  "name": "Balatro for webOS",
+  "summary": "Plays Balatro on the TV, with the files of the copy you bought",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1439400017,
+    "name": "QED18/balatro-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Balatro-for-webOS-v*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It holds nothing of the game: you send the file of your Steam copy from a computer.",
+  "reviewed": "2026-12-25"
+}

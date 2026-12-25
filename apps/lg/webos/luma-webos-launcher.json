@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "luma-webos-launcher",
+  "name": "Luma",
+  "summary": "Home screen with video wallpapers, widgets, your Jellyfin library and your PC games",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1434376249,
+    "name": "funnymataleao/luma-webos-launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.denisefremov.luma_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "To play Jellyfin or Plex videos, install the second file of the release too: Luma Player.",
+  "features": [
+    "Starts your PC games through Moonlight",
+    "Controls your Home Assistant devices"
+  ],
+  "shots_elsewhere": "https://github.com/funnymataleao/luma-webos-launcher#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "light-flow-sync",
+  "name": "Light Flow Sync",
+  "summary": "Makes Philips Hue lights follow the picture of a Samsung TV",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1482785782,
+    "name": "vinaybothra/light-flow-sync"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "LightFlowSync-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Early: check on the project's page that your TV is supported.",
+  "shots_elsewhere": "https://github.com/vinaybothra/light-flow-sync#readme",
+  "reviewed": "2026-12-25"
+}

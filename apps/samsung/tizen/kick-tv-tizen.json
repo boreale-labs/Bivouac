@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "kick-tv-tizen",
+  "name": "Kick TV for Tizen",
+  "summary": "Watches the live streams of Kick on a Samsung TV",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1302042463,
+    "name": "corekill/kick-tv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "KickTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "There is a lighter version for TVs on Tizen 3.",
+  "features": [
+    "Chat with animated emotes",
+    "History that shows who is live"
+  ],
+  "shots_elsewhere": "https://github.com/corekill/kick-tv-tizen#readme",
+  "reviewed": "2026-12-25"
+}

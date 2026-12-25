@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "openiptv",
+  "name": "OpenIPTV",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1335215772,
+    "name": "shayanline/OpenIPTV"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "OpenIPTV.wgt",
+      "kind": "wgt"
+    },
+    {
+      "console": "webos",
+      "file": "OpenIPTV-webos-experimental.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel. The version for LG TVs is experimental.",
+  "shots_elsewhere": "https://github.com/shayanline/OpenIPTV#readme",
+  "reviewed": "2026-12-25"
+}

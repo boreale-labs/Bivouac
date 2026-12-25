@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "network-mitm",
+  "name": "network_mitm",
+  "summary": "Records a game's encrypted traffic in a file, to study it on a computer",
+  "category": "network",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 606138766,
+    "name": "nookingtons/network_mitm"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "network_mitm-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "qoder-iptv",
+  "name": "Qoder IPTV Player",
+  "summary": "Plays the TV channels of your own playlists, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1416546217,
+    "name": "HCLGitHub/qoder-iptv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.qoder.iptv_*.[0-9][0-9]_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.3",
+        "source": "webOS 5.3+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel. The release has other files, for older TVs and Full HD ones.",
+  "features": [
+    "Several playlists at once",
+    "Catch-up, with speed control"
+  ],
+  "shots_elsewhere": "https://github.com/HCLGitHub/qoder-iptv#screenshots",
+  "reviewed": "2026-12-25"
+}

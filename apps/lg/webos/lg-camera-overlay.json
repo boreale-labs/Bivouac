@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lg-camera-overlay",
+  "name": "LG Camera Overlay",
+  "summary": "Shows a live camera over what you are watching, when Home Assistant asks for it",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1421387733,
+    "name": "mbsintegrations/LG-Camera-Overlay"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mbs.cameraoverlay_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "On some TVs, the camera is hidden while an app plays a video.",
+  "shots_elsewhere": "https://github.com/mbsintegrations/LG-Camera-Overlay#readme",
+  "reviewed": "2026-12-25"
+}

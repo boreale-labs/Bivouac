@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ocenfin",
+  "name": "OcenFin",
+  "summary": "Plays the films and series of your Jellyfin server as they are, without conversion",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1252611652,
+    "name": "seluce/OcenFin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ocenfin.app_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "10.0",
+        "source": "webOS 25 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It has neither live TV nor music.",
+  "features": [
+    "Subtitles drawn by the TV, not by the server",
+    "Skips intros, recaps and credits"
+  ],
+  "shots_elsewhere": "https://github.com/seluce/OcenFin#screenshots",
+  "reviewed": "2026-12-25"
+}

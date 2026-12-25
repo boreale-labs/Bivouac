@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "moonlight-tizen-nacl",
+  "name": "Moonlight Tizen NaCl",
+  "summary": "Streams games from a PC to older Samsung TVs",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 813711692,
+    "name": "OneLiberty/moonlight-tizen-nacl"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "MoonlightNaCl.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "max": "6.0",
+        "source": "Tizen OS (3.0 to 6.0)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author calls it a proof of concept: do not expect it to run smoothly.",
+  "reviewed": "2026-12-25"
+}

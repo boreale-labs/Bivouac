@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "webos-file-manager",
+  "name": "File Manager for webOS",
+  "summary": "Browses USB drives and shared folders, and plays their videos, music and photos",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1454654001,
+    "name": "pulpoff/webos-file-manager"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.pulp.smbbrowser_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It only reads the files: it never changes or deletes them.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "A rooted TV with the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel).",
+      "source": "https://github.com/pulpoff/webos-file-manager/blob/b14c2ec1bf6659d4eecc01d95ee5611e6631354b/README.md?plain=1#L24"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/pulpoff/webos-file-manager#screenshots",
+  "reviewed": "2026-12-25"
+}

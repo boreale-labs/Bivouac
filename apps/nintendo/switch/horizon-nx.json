@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "horizon-nx",
+  "name": "Horizon for Switch",
+  "summary": "Plays Minecraft: Java Edition worlds with a program rewritten in Rust",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1460358436,
+    "name": "Lciarallo/horizon-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "horizon.nro"
+    }
+  ],
+  "needs": "Your own Minecraft: Java Edition 26.3, prepared on a computer",
+  "know": "Experimental: 25 to 30 images a second, single player. Start it with R held on a game, not from the album.",
+  "reviewed": "2026-12-25"
+}

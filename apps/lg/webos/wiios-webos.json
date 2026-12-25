@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "wiios-webos",
+  "name": "WiiOS",
+  "summary": "Home screen that looks like the Wii's, with your apps as channels",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1431734366,
+    "name": "KaykCaputo/WiiOS-webOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.wiios.launcher_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS TV 4.0"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "To open it with the Home button, the TV must be rooted and have Home Chooser: install that one first.",
+  "features": [
+    "Background music and sound effects",
+    "Dark mode"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "webos-home-chooser"
+      ],
+      "quote": "and confirm in Home Chooser.",
+      "source": "https://github.com/KaykCaputo/WiiOS-webOS/blob/65d53175f059a7c8d177e9220fb52dbec86a02c0/README.md?plain=1#L48"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/KaykCaputo/WiiOS-webOS#readme",
+  "reviewed": "2026-12-25"
+}

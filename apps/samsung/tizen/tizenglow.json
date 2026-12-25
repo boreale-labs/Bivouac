@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "tizenglow",
+  "name": "TizenGlow",
+  "summary": "Makes the lights behind the TV follow the picture, films and HDMI included",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1421566517,
+    "name": "DuckieOnQuacks/TizenGlow"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenGlow-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.5",
+        "source": "Tizen 6.5 or newer (2022+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Drives WLED lights without a server",
+    "Ignores the black bars of films"
+  ],
+  "reviewed": "2026-12-25"
+}

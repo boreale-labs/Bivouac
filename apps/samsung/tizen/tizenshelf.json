@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tizenshelf",
+  "name": "TizenShelf",
+  "summary": "App store for Samsung TVs: installs and updates apps with the remote",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1483591771,
+    "name": "tizenshelf/tizenshelf"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "tizenshelf-store-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "Tizen 3.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Set it up with its own installer, for a phone or a computer: the file here is not signed.",
+  "reviewed": "2026-12-25"
+}

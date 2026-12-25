@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "retrosync",
+  "name": "RetroSync",
+  "summary": "Keeps emulator saves and settings the same on a PC and a PS5",
+  "repository": {
+    "id": 1426298713,
+    "name": "aleksejsgx/RetroSync"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "RetroSync-*-win-x64-setup.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "RetroSync-*-linux-x64-experimental.tar.gz"
+    }
+  ]
+}

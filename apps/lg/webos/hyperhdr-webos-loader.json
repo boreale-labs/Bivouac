@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "hyperhdr-webos-loader",
+  "name": "HyperHDR for webOS",
+  "summary": "Runs a HyperHDR server on the TV itself, to drive lights behind the screen",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 491665772,
+    "name": "webosbrew/hyperhdr-webos-loader"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.hyperhdr.loader_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "HyperHDR",
+        "url": "https://github.com/awawa-dev/HyperHDR"
+      },
+      "quote": "HyperHDR for WebOS",
+      "source": "https://github.com/webosbrew/hyperhdr-webos-loader/blob/5eab12da5a5bbe2f8e54dff33f4471fe47f51e03/README.md?plain=1#L1"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

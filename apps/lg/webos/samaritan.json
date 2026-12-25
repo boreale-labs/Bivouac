@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "samaritan",
+  "name": "Samaritan",
+  "summary": "Shows the picture of your network cameras",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 161955444,
+    "name": "emanuele-falzone/Samaritan"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.samaritan.app_*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

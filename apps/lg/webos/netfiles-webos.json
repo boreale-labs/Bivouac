@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "netfiles-webos",
+  "name": "Netfiles",
+  "summary": "Plays and manages the files of your servers, computers and cloud storage",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "video-player",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1455612189,
+    "name": "hamedafra/netfiles-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.hamedafra.netfiles_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 (2018) or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Twelve kinds of servers, from SMB to Google Drive",
+    "Finds the computers of your network"
+  ],
+  "shots_elsewhere": "https://github.com/hamedafra/netfiles-webos#screenshots",
+  "reviewed": "2026-12-25"
+}

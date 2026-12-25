@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "emulanders",
+  "name": "Emulanders",
+  "summary": "Shows Skylanders: Imaginators copies of the user's own figures",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 1207331659,
+    "name": "joaohypo/emulanders"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Emulanders-Bundle-*.zip"
+    }
+  ],
+  "features": [
+    "Copies a figure with a right Joy-Con or a Pro Controller",
+    "Changes figure during the game, from an overlay menu"
+  ],
+  "reviewed": "2026-12-25"
+}

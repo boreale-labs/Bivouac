@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "home-assistant-webos",
+  "name": "Home Assistant for webOS",
+  "summary": "Shows your Home Assistant dashboard in full screen",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1450248338,
+    "name": "bruvv/Home-Assistant-for-LG-webOS-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "nl.local.homeassistanttv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

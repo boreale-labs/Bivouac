@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pctltcp",
+  "name": "pctltcp",
+  "summary": "Sets play time limits from a browser, at home or away",
+  "category": "network",
+  "purposes": [
+    "parental-control",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1263935754,
+    "name": "gmaitxqqq/switch-pctltcp-remoteandlocal"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pctltcp-sysmodule.zip"
+    }
+  ],
+  "needs": "A server of your own, and Atmosphère",
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

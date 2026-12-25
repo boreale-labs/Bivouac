@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "magic4pc",
+  "name": "Magic4PC",
+  "summary": "Uses LG's Magic Remote as a mouse for a Windows PC",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 391366444,
+    "name": "Wouterdek/magic4pc"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "me.wouterdek.magic4pc_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It also needs its Windows program, in the same release.",
+  "reviewed": "2026-12-25"
+}

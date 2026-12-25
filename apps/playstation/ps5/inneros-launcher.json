@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "inneros-launcher",
+  "name": "InnerOS Launcher",
+  "summary": "Installs and opens Linux desktops inside the PS5's own system",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1475173081,
+    "name": "netham45/InnerOS-Launcher"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "inneros-launcher.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Its author only publishes test versions so far.",
+  "docs": "https://github.com/netham45/InnerOS-Launcher#readme",
+  "reviewed": "2026-12-25"
+}

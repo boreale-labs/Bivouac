@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "velox-tizen",
+  "name": "Velox",
+  "summary": "Fast client for your Plex server on Samsung TVs",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1441825553,
+    "name": "SuperDOS/velox"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "velox.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Made for TVs from 2020 on.",
+  "features": [
+    "Opens in about a second",
+    "Plays almost every file as it is"
+  ],
+  "shots_elsewhere": "https://github.com/SuperDOS/velox#readme",
+  "reviewed": "2026-12-25"
+}

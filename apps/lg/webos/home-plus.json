@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "home-plus",
+  "name": "Home+",
+  "summary": "Home screen without ads, with what you were watching on your media servers",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1427124192,
+    "name": "pbalazaar/home-plus"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.pbalazaar.homeplus_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 (2018) or later"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Resumes titles from Plex, Jellyfin or Emby",
+    "Quick settings over any app"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Your LG TV is rooted and has the",
+      "source": "https://github.com/pbalazaar/home-plus/blob/f9d3cda0cbf4987f2dfc2f898dec7c7b85147910/README.md?plain=1#L16"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/pbalazaar/home-plus#readme",
+  "reviewed": "2026-12-25"
+}

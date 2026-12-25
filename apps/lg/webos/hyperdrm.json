@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hyperdrm",
+  "name": "HyperDRM",
+  "summary": "Sends the picture's main colours to a Hyperion or HyperHDR server, for lights behind the TV",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1435512380,
+    "name": "matze19999/HyperDRM"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "HyperDRM_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It works only on some TVs and firmwares: the project's page lists them.",
+  "reviewed": "2026-12-25"
+}

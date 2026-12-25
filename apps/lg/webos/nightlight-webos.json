@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "nightlight-webos",
+  "name": "NightLight",
+  "summary": "Turns the TV's blue light filter on in the evening and off in the morning",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1456571402,
+    "name": "evilbananas/nightlight-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.nightlightwebos.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Open it once after each update, to start it again.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "A rooted LG webOS TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) installed.",
+      "source": "https://github.com/evilbananas/nightlight-webos/blob/fb060fd6d4a550c927cc11078d802a0c530277d6/README.md?plain=1#L15"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "bilibili-tizen",
+  "name": "bilibili for Tizen",
+  "summary": "Watches the videos and live streams of Bilibili on a Samsung TV",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1319664572,
+    "name": "titlog/bilibili-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "bilibili-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Comments scrolling over the picture",
+    "Several accounts",
+    "Resumes a video begun on a phone"
+  ],
+  "shots_elsewhere": "https://github.com/titlog/bilibili-tizen#readme",
+  "reviewed": "2026-12-25"
+}

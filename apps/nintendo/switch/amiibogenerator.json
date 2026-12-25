@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "amiibogenerator",
+  "name": "AmiiboGenerator",
+  "summary": "Creates virtual amiibo figures for emuiibo, one by one or all at once",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 556283250,
+    "name": "Slluxx/AmiiboGenerator"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AmiiboGenerator.nro"
+    }
+  ],
+  "needs": "emuiibo",
+  "reviewed": "2026-12-25"
+}

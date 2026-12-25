@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "navidrome-stage",
+  "name": "Navidrome Stage",
+  "summary": "Plays the music of your Navidrome server, with its lyrics in full screen",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1313866605,
+    "name": "CheerChen/navidrome-stage-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cheerchen.navidromestage_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Nine ways to show the lyrics",
+    "Lyrics in time with the music"
+  ],
+  "shots_elsewhere": "https://github.com/CheerChen/navidrome-stage-webos#readme",
+  "reviewed": "2026-12-25"
+}

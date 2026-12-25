@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tizen-ambilight",
+  "name": "TizenAmbilight",
+  "summary": "Makes a WLED light strip follow the picture, without any server",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1429295201,
+    "name": "RitwickVerma/TizenAmbilight"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenAmbilight-v*-default-cert.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Early, and made on a TV of 2025: older ones may need a version built for them.",
+  "features": [
+    "Handles HDR pictures",
+    "Falls back on a coarser measure when an app protects its video"
+  ],
+  "reviewed": "2026-12-25"
+}

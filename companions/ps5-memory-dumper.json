@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-memory-dumper",
+  "name": "PS5 Memory Dumper",
+  "summary": "Saves the PS5's memory to a computer, to study a program",
+  "repository": {
+    "id": 1437482546,
+    "name": "ramalhoboss/ps5-memory-dumper"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps5"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS5-Memory-Dumper-*-win64.zip"
+    }
+  ],
+  "needs": "ps5debug-NG on the console",
+  "know": "Reading the kernel can restart the console."
+}

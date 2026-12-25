@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "homecraft-webos",
+  "name": "Homecraft",
+  "summary": "Catalogue of homebrew quick to browse with the remote",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1494239981,
+    "name": "mbenitez343/homecraft"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.mbenitez343.homecraft_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Updates one app or all of them",
+    "Several sources of apps"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "You need a rooted TV with the Homebrew Channel installed.",
+      "source": "https://github.com/mbenitez343/homecraft/blob/d328ca61464c13fbd8037d0a0bc6243f8f8f2a0d/README.md?plain=1#L25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

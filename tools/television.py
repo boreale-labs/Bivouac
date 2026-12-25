@@ -2,7 +2,7 @@
 
 An app for LG's webOS (ipk) is an `ar` archive like Debian's: a description, then the app's files in a tar.
 An app for Samsung's Tizen is a zip: a web app (wgt) has config.xml at its root, a native one (tpk) has
-tizen-manifest.xml.
+tizen-manifest.xml. A web app with a native part has both, and is a wgt.
 """
 import io
 import json
@@ -81,11 +81,11 @@ def tizen(data: bytes) -> tuple[str | None, bytes | None]:
         with zipfile.ZipFile(io.BytesIO(data)) as archive:
             files = {entry.filename: entry for entry in archive.infolist() if not entry.is_dir() and entry.file_size <= LARGEST}
             read = lambda name: archive.read(files[name]) if name in files else None   # noqa: E731
-            if (said := read("tizen-manifest.xml")) is not None:
+            if (said := read("config.xml")) is not None and b"<widget" in said:   # first: a web app can carry a native part
+                kind, places = "wgt", re.findall(r"<icon\b[^>]*\bsrc\s*=\s*[\"']([^\"']+)[\"']", said.decode("utf-8", "replace"))
+            elif (said := read("tizen-manifest.xml")) is not None:
                 names = [basename(one) for one in re.findall(r"<icon\b[^>]*>\s*([^<]+?)\s*</icon>", said.decode("utf-8", "replace"))]
                 kind, places = "tpk", [path for name in names for path in sorted(files) if basename(path) == name]
-            elif (said := read("config.xml")) is not None and b"<widget" in said:
-                kind, places = "wgt", re.findall(r"<icon\b[^>]*\bsrc\s*=\s*[\"']([^\"']+)[\"']", said.decode("utf-8", "replace"))
             else:
                 return None, None
             try:

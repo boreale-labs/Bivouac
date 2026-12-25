@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ssbu-mod-manager",
+  "name": "Homebrew Mod Manager SSBU",
+  "summary": "Turns Super Smash Bros. Ultimate mods on and off, one by one or all at once",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1011449297,
+    "name": "K-Schmitt/HomebrewModManagerSSBU"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ssbu-mod-manager.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
