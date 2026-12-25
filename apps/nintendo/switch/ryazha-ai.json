@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ryazha-ai",
+  "name": "RyazhaAI",
+  "summary": "Opens in the browser an assistant that answers questions about homebrew",
+  "category": "network",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1092007679,
+    "name": "Dimasick-git/RyazhaAI"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ryazha-ai.nro"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}
