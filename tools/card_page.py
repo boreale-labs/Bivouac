@@ -24,7 +24,7 @@ ICON, ACROSS, QUALITY = 112, 24, 78     # an icon's side in icons.webp, how many
 DIGEST = 16                             # hexadecimal digits of a SHA-256 kept: with the size, enough to tell a file
 
 # What card.js says, besides what the page already holds.
-WORDS = ("card_reading", "card_found", "card_found_text", "card_none", "card_none_text", "card_empty", "card_refused", "card_refused_text", "card_failed",
+WORDS = ("card_ready", "card_reading", "card_found", "card_found_text", "card_none", "card_none_text", "card_empty", "card_refused", "card_refused_text", "card_failed",
          "card_have", "card_late", "card_last", "card_newer", "card_other", "card_unsure", "card_risk", "card_risk_fixed", "card_twice", "card_alone", "card_missing",
          "card_either", "card_taken", "card_skipped", "card_broken", "camp_clash", "camp_after", "rel_too_quiet", "rel_camp", "state_risk")
 

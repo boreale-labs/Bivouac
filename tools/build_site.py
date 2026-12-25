@@ -219,11 +219,11 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
 def all_page(index: dict, console: str, catalog: dict, home: str) -> dict:
     """Every homebrew of a console by name, for who has no script and for the search engines."""
     apps = sorted(on(index["apps"], console), key=lambda app: app["name"].lower())
-    lines = "\n".join(f'<li><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></li>' for app in apps)
+    lines = [(app["name"], f'<li><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></li>') for app in apps]
     return {
         "hero": f'<section class="hero hero-inner">\n    <p class="trail-line"><a href="{home}apps/{console}/">{catalog["apps_for"].replace("{console}", CONSOLES[console])}</a></p>\n'
                 f'    <h1>{CONSOLES[console]}, A – Z</h1>\n    <p class="lede">{catalog["found"].replace("{n}", str(len(apps)))}</p>\n  </section>',
-        "names": f'<ul class="names">{lines}</ul>',
+        "names": site_parts.by_letter(lines, catalog, catalog["find_label"], catalog["found"]),
     }
 
 
@@ -385,6 +385,7 @@ def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict) -> s
     for console in CONSOLES:
         if on(index["apps"], console):
             lists.write(out / "apps" / console / "rows.json", {"apps": lists.rows(index, console, words)})
+    lists.write(out / "news" / "notes.json", {"notes": news_page.notes(index)})
     lists.write(out / "apps" / "repositories.json", {"apps": {app["repository"]["name"].lower(): [app["id"], app["name"]] for app in index["apps"]}})
     # A search finds a homebrew by its category and its need too.
     return words.used | {f"{kind}_{category}" for kind in ("cat", "need") for category in {app["category"] for app in index["apps"]} if f"{kind}_{category}" in catalog}

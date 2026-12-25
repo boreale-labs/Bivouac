@@ -227,7 +227,8 @@
   const more = document.querySelector(".more-of");
   const starts = filters.querySelector(".starts");
   const first = filters.elements.sort.options[0], used = first.textContent;
-  const FIRST = 40;
+  // Half as many on a phone, where each takes four times the height.
+  const FIRST = matchMedia("(max-width: 37.5em)").matches ? 20 : 40;
   let most = FIRST;
   more.addEventListener("click", async (event) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey) return;
@@ -304,6 +305,7 @@
   if (starts) starts.hidden = Object.values(read()).some(Boolean);
   filters.classList.add("ready");
   more.hidden = total <= FIRST;
+  for (const row of all(":scope > .app", list).slice(FIRST)) row.remove();
   if (Object.values(read()).some(Boolean)) update();
   filters.querySelector(".chip input:checked").closest(".chip").scrollIntoView({ block: "nearest", inline: "center" });
   filters.addEventListener("submit", (event) => { event.preventDefault(); document.activeElement.blur(); });

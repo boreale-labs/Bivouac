@@ -31,8 +31,10 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
+| `assets/names.js` | the field that finds a name among those put by letter: the authors, a console's homebrews |
+| `assets/news.js` | the news: their filters, and an author's notes when they are asked for |
 | `assets/choose.js` | on a console's list, the choice of those to compare |
-| `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself; the news' filters. The look is loaded on those two pages only |
+| `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself. The look is loaded there and on the news only |
 | `sw.js`, `assets/offline.js` | the camp and its sheets when there is no internet ([Without internet](#without-internet)): what reads the copy, what keeps it |
 | `assets/carry.js`, `assets/camp-link.js`, `assets/qr.js` | the camp taken along: that part of its page, what a camp's link holds, the QR code drawn in the browser. The last two have nothing of the page, so that the tests run them |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
@@ -62,7 +64,13 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
 - The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
-- A list's page has its first forty rows; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
+- A list's page has its first forty rows, and shows twenty of them on a phone; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
+- What is long starts short, and says how many more there are: a button, never a scroll that fills itself. Without script it is all in the page, behind `<details>`.
+- The news open on the latest seven days; each week before is behind its dates. A day shows its three most downloaded releases first. A risk's day there is the one it was noted on, and the page says "Noted": the risk itself is often older.
+- A sheet has a summary under its answer, made from the parts it has (`summary()` in `tools/sheet_page.py`). The risks and the download come before it. On a phone, what a sheet marks `tight` starts closed.
+- The authors and a console's names are put by letter (`by_letter()` in `tools/site_parts.py`), with a field to find one. An author is found by the name of a homebrew of theirs too.
+- The news draw each category's tile once (`shared()` in `tools/site_art.py`): hundreds of homebrews can come in on one day, and the page has to stay under what `check_site.py` lets it load.
+- What a finger presses is 24 pixels high at least.
 - The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
 - It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
 - `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
@@ -95,7 +103,7 @@ Among equals, the most downloaded. It counts as ten times less when nobody looks
 
 `card/` reads the SD card of a Switch or a Switch 2 in the visitor's browser and says which homebrews are on it, which are behind, which deserve a look and what can take their place. The camp can then be filled at once.
 
-- **Nothing of the card leaves the browser.** The page asks for all it needs when it opens, the same files for everyone: `card/known.json`, `card/icons.webp`, the consoles' `rows.json`, the versions. Nothing asked for later depends on the card. That is why the icons are one picture: one request for each homebrew found would tell the server which they are.
+- **Nothing of the card leaves the browser.** Opening the page loads nothing more than the page. At the first press of a button, or the first card held over it, it asks for all it needs, the same files for everyone and before the card is looked at: `card/known.json`, `card/icons.webp`, the consoles' `rows.json`, the versions. Nothing asked for later depends on the card. That is why the icons are one picture: one request for each homebrew found would tell the server which they are.
 - It only reads. The folder is asked for with `mode: "read"`, and no code there can write.
 - Only `switch/`, `atmosphere/contents/` and the card's own `.nro` files are looked at, a few kilobytes of each. A file is read whole only when its size is that of an author's latest: its SHA-256 then says whether it is that one.
 - A homebrew is recognised by that digest; then by the name and the author its program gives itself; a background program by its folder's number. A file's name alone is enough only when the program says no other.
@@ -140,6 +148,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 |---|---|
 | `app/<id>/sheet.json` | the rest of a sheet (`rest.html`) and its mountains |
 | `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
+| `news/notes.json` | the authors' notes on the latest releases, as they wrote them |
 | `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
 | `<language>/risks.json` | the documented risks and how to be safe, for the camp |
