@@ -11,12 +11,11 @@ import zlib
 from datetime import date
 from itertools import groupby
 
-import boreale_site as boreale
 import quality_page
 import relations_page
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, level_mark, link, listing, lit, marked, newest, number, on, said, said_of, site_root, size,
+from site_parts import (CONSOLES, MARKED, STATES, author, by_date, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
@@ -50,8 +49,8 @@ def section(name: str, title: str, body: str, lede: str = "", split: bool = True
 # ---- The top: who it is, its answer, its file, three numbers.
 
 def sky(app: dict) -> str:
-    """The opening of the page's sky: this homebrew's own camp, lit unless a file may crash or cannot tell."""
-    return f'<div class="sky sky-own {tint(app)}">\n  {art.land(app["id"], lit(app))}'
+    """The opening of the page's sky; sheet.js puts this homebrew's own land in it."""
+    return f'<div class="sky sky-own {tint(app)}">'
 
 
 def downloads(app: dict, catalog: dict) -> str:
@@ -65,8 +64,8 @@ def downloads(app: dict, catalog: dict) -> str:
 def keep(app: dict, catalog: dict) -> str:
     """The way into the visitor's own camp (camp.js); for each console, the version shown today."""
     keys = " ".join(f'{app["id"]}@{file["console"]}' for file in app["files"])
-    return (f'<button class="button keep" type="button" data-keys="{keys}" data-versions="{text(json.dumps([file["version"] for file in app["files"]]))}" data-in="{attribute(catalog["camp_in"])}" hidden>'
-            f'{art.alone()}<span>{catalog["camp_add"]}</span></button>')
+    return (f'<button class="button keep" type="button" data-keys="{keys}" data-versions="{text(json.dumps([file["version"] for file in app["files"]]))}" data-in="{attribute(catalog["camp_in"])}" data-draw="tent" hidden>'
+            f'<span>{catalog["camp_add"]}</span></button>')
 
 
 def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
@@ -74,7 +73,7 @@ def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
     file is and the system versions its author gives: there is no other answer there."""
     files, stations = marked(app), [file for file in app["files"] if file["console"] not in MARKED]
     kinds = {file["status"] for file in files}
-    read_on = catalog["answer_read"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
+    read_on = catalog["answer_read"].replace("{date}", day(index["date"], language))
     lines = [(state(files[0]["status"], catalog, f'{CONSOLES[files[0]["console"]]}: ' if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
         (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
     words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" and not (status == "may-crash" and app.get("risks")) else "")
@@ -132,9 +131,11 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
     return f'<section class="section shots" id="shots" {said}>\n    <h2 class="sr">{catalog["s_shots"]}</h2>\n{row}{more}  </section>'
 
 
-def own_level(app: dict, catalog: dict) -> str:
-    found = level_mark(app, catalog)
-    return f'<p class="own-level"><a href="#quality">{found}</a></p>' if found else ""
+def own_level(app: dict, catalog: dict, home: str) -> str:
+    """Its level, to what the levels mean; once the rest of the sheet is there, to its rules (sheet.js).
+    Its mountain is frame.js's to draw, like the tent of keep(): the same few on every sheet."""
+    found = level_mark(app, catalog, drawn=False)
+    return f'<p class="own-level"><a href="{home}quality/">{found}</a></p>' if found else ""
 
 
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
@@ -147,9 +148,9 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     return f'''<section class="hero hero-inner sheet">
     <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
-      <p>{author(app, catalog, home)}{relations_page.co_authors(app, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
+      <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
     {quality_page.risks(app, language, catalog, known)}
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{answer(app, index, language, catalog)}{own_level(app, catalog)}{instead}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}</div>
     <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{"GitHub" if app.get("closed") else catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
@@ -238,7 +239,7 @@ def chart(points: list, start: date, end: date, catalog: dict, language: str) ->
         css = " top" if point is most and point["downloads"] else " last" if point is points[-1] else ""
         counted = f': {number(point["downloads"], language)}' if point["downloads"] else ""
         peaks.append(f'<svg x="{place(date.fromisoformat(point["date"])):.1f}%" y="{BASE}"><path class="peak{css}" d="M-{half} 0L0-{high}L{half} 0z">'
-                     f'<title>{text(point["version"])}, {boreale.day(date.fromisoformat(point["date"]), language)}{counted}</title></path></svg>')
+                     f'<title>{text(point["version"])}, {day(point["date"], language)}{counted}</title></path></svg>')
     years = [date(year, 1, 1) for year in range(start.year + 1, end.year + 1)]
     years = years[::max(1, -(-len(years) // 5))]
     ticks = "".join(f'<svg x="{place(day):.1f}%" y="{BASE}"><path class="tick" d="M0 1v7"/><text y="27" text-anchor="{"end" if place(day) > 93 else "start" if place(day) < 7 else "middle"}">{day.year}</text></svg>' for day in years)
@@ -269,7 +270,7 @@ def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = ""
     points, end = life["releases"], date.fromisoformat(index["date"])
     start = min(date.fromisoformat(day) for day in [life["created"], *(point["date"] for point in points)])
     drawn = len(points) > 1 and (end - start).days >= TIGHT
-    shares = ", ".join(f'{text(one["name"])} {round(one["share"] * 100)}{chr(0xA0) if language in ("fr", "de", "es", "ru", "fr-CA") else ""}%' for one in life["languages"])
+    shares = ", ".join(f'{text(one["name"])} {round(one["share"] * 100)}{percent(language)}%' for one in life["languages"])
     facts = [(catalog["s_born"], when(life["created"], language)), (catalog["s_versions"], number(len(points), language) if points else ""),
              (catalog["s_people"], number(life["people"], language) if life["people"] else ""),
              (catalog["s_commits"], number(life["commits_year"], language) if life["commits_year"] is not None else ""),
@@ -401,19 +402,63 @@ def badge(app: dict, home: str, language: str, catalog: dict, url: str) -> str:
             f'<a class="button" href="{home}data/#badges">{catalog["badge_more"]}</a></div></div></div>')
 
 
-def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str, url: str = "", follow: str = "") -> dict:
-    """The parts of a sheet, for site/sheet.html. `url` is the site's address, `follow` its feed's."""
-    # Of the same category, and for the same console.
+@kept
+def shelves(index: dict) -> dict:
+    """{(console, category): its homebrews, the latest release first}."""
+    found = {}
+    for console in CONSOLES:
+        for app in by_date(on(index["apps"], console), console):
+            found.setdefault((console, app["category"]), []).append(app)
+    return found
+
+
+@kept
+def alikes(index: dict) -> dict:
+    return {}
+
+
+def also(app: dict, index: dict) -> list:
+    """What likes() finds, worked out once for a homebrew."""
+    found = alikes(index)
+    if app["id"] not in found:
+        found[app["id"]] = likes(app, index)
+    return found[app["id"]]
+
+
+def likes(app: dict, index: dict) -> list:
+    """Those like it; before the index says which, others of its category, for the same console."""
+    if found := relations_page.alike(app, index):
+        return found
     console = app["files"][0]["console"]
-    also = [one for one in by_date(on(index["apps"], console), console) if one["category"] == app["category"] and one["id"] != app["id"]]
+    found = [one for one in shelves(index)[console, app["category"]] if one["id"] != app["id"]]
     # Not always the same ones on every sheet of a category: they start from this homebrew's own place.
-    turn = zlib.crc32(app["id"].encode()) % len(also) if also else 0
-    also = by_date((also[turn:] + also[:turn])[:ALSO], console)
+    turn = zlib.crc32(app["id"].encode()) % len(found) if found else 0
+    return by_date((found[turn:] + found[:turn])[:ALSO], console)
+
+
+# ---- The two halves of a sheet (site/README.md, "Weight").
+
+def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
+    """What a page holds in its own language, for site/sheet.html: what it is, its risks, its file, what it does, and the
+    way to those like it. It reads without a script."""
+    names = "".join(f'<li data-said="{one["id"]}"><a href="{home}app/{one["id"]}/">{text(one["name"])}</a> <span>{said(one, known, language)}</span></li>'
+                    for one in also(app, index)[:relations_page.SHOWN])
+    title = catalog["rel_similar" if relations_page.alike(app, index) else "also_title"]
     return {
         "sky": sky(app),
         "hero": hero(app, index, language, catalog, known, home),
         "shots": shots(app, site_root(home, language), language, catalog),
         "does": does(app, known, language, catalog),
+        "rest": f'{site_root(home, language)}app/{app["id"]}/sheet.json',
+        "others": f'<section class="section others"><h2>{title}</h2><ul>{names}</ul></section>' if names else "",
+    }
+
+
+def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: str = "", follow: str = "") -> dict:
+    """What is written once for every language (once.py), for site/rest.html: the scale, what it changes and touches, its
+    life, its notes, its file. `url` is the site's address, `follow` its feed's."""
+    console, found = app["files"][0]["console"], also(app, index)
+    return {
         "quality": quality_page.scale(app, language, catalog, home),
         "changes": quality_page.changes(app, language, catalog),
         "touches": touches(app, language, catalog),
@@ -422,7 +467,7 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
         "notes": notes_of(newest(app), catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
         "file_facts": landscape.rows(facts_of(app, language, catalog)),
-        "also": relations_page.similar(app, index, language, catalog, known, home) or (
-            section("also", catalog["also_title"], listing(also, language, catalog, known, home, console=console), split=False) if also else ""),
+        "also": relations_page.similar(app, index, language, catalog, {}, home) or (
+            section("also", catalog["also_title"], listing(found, language, catalog, {}, home, console=console), split=False) if found else ""),
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }

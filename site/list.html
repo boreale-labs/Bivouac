@@ -1,5 +1,5 @@
   <section class="section" id="catalogue">
-    <form class="filters" role="search" aria-label="{{filters_label}}" data-found="{{found_words}}" data-console="{{console}}">
+    <form class="filters" role="search" aria-label="{{filters_label}}" data-found="{{found_words}}" data-console="{{console}}" data-total="{{total}}">
       <div class="filters-top">
         <div class="filters-words">{{search_field}}</div>
       </div>
@@ -11,7 +11,7 @@
       </div>
     </form>
     {{list}}
-    <p class="more-of" hidden><button class="button" type="button">{{s_rest}}</button></p>
+    {{more}}
     <div class="none" hidden>
       <svg class="tent dark" viewBox="0 0 40 30" aria-hidden="true"><path class="b-tent" d="M1 30Q14 19 20 4Q26 19 39 30Z"/><path class="b-pole" d="M19.2 0h1.6v6h-1.6z"/></svg>
       <h2>{{none_title}}</h2><p>{{none_text}}</p><button class="button" type="button">{{none_reset}}</button>
