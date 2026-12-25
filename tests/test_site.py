@@ -228,8 +228,9 @@ class Site(Building):
         self.assertIn('<span class="kind">App folder (ZIP)</span>', page)
         self.assertIn("from system 4.03 to 12.00", page)
         self.assertIn('lang="en">“Works &lt;on&gt; 4.03-12.00”</blockquote>', page)
+        own = page[page.index("<section"):page.index("<footer")]        # The footer has a link to the page that reads a card.
         for words in ("Up to date", "May crash", "Not verifiable", "libnx", "SD card", "Built for the Switch"):
-            self.assertNotIn(words, page)
+            self.assertNotIn(words, own)
         self.assertIn("Its author does not say which system versions", self.sheet(app("lamp", self.station())))
 
     def test_a_file_that_was_not_opened_is_not_said_to_be_read(self):

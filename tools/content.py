@@ -10,6 +10,7 @@ its bytes: nothing is run (docs/format.md, `inside`).
   with the names known here. One found: the program holds the code that opens
   it, not that it does so each time.
 """
+import hashlib
 import re
 import subprocess
 import tempfile
@@ -83,6 +84,16 @@ def nacp(data: bytes) -> dict:
         if name:
             return {"name": name, "author": author or None, "version": text(0x3060, 0x10) or None}
     return {}
+
+
+def named(program: bytes) -> dict:
+    """What tells one program from the others, on a visitor's own card: its size, its SHA-256, and the
+    name, author and version it gives itself."""
+    try:
+        kept = assets(program).get("nacp")
+    except Unreadable:
+        kept = None
+    return {"size": len(program), "sha256": hashlib.sha256(program).hexdigest(), "said": nacp(kept) or None if kept else None}
 
 
 def romfs(data: bytes) -> list[str]:
