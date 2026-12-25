@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cybercamera",
+  "name": "CyberCamera",
+  "summary": "Camera with live filters, a timer and a gallery",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1288649561,
+    "name": "Taifuoguru/CyberCamera"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CyberCamera.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

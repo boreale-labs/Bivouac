@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "demo-reset",
+  "name": "Demo-Reset",
+  "summary": "Resets the number of times a demo can be started",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 280175871,
+    "name": "NPXTobi/Demo-Reset"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Demo-Reset.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

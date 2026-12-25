@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gbarunner2",
+  "name": "GBARunner2",
+  "summary": "Plays Game Boy Advance games on a DS from its memory card",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 65925365,
+    "name": "Gericom/GBARunner2"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "GBARunner2_arm7dldi_ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

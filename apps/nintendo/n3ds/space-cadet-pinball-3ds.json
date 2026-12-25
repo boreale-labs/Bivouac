@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "space-cadet-pinball-3ds",
+  "name": "Space Cadet Pinball 3DS",
+  "summary": "The pinball table that came with Windows",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 417470991,
+    "name": "MaikelChan/SpaceCadetPinball"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SpaceCadetPinball-3DS-v*.7z",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

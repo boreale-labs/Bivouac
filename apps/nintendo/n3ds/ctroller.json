@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ctroller",
+  "name": "ctroller",
+  "summary": "Turns the 3DS into a controller for Linux",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 58392872,
+    "name": "phijor/ctroller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctroller.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

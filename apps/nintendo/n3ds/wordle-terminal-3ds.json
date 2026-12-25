@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wordle-terminal-3ds",
+  "name": "Wordle Terminal 3DS",
+  "summary": "Word to guess in six tries",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 999913868,
+    "name": "TheHighTide/WordleTerminal3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HTWordleTerminal.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

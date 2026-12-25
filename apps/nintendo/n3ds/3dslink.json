@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dslink",
+  "name": "3DSLink",
+  "summary": "Moves files between the SD card and a phone or computer, behind a PIN",
+  "category": "network",
+  "purposes": [
+    "file-server",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1358240997,
+    "name": "s4ammy/3DSLink"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSLink.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -72,7 +72,13 @@ class Discover(unittest.TestCase):
             found = discover.named(["b/Old", "b/old", "a/known", "a/desk", "not a name"], {5})
         self.assertEqual(asked.call_args.args[0], ["b/old", "a/known", "a/desk"])
         self.assertEqual([(one["repository"]["name"], one["consoles"], [file["name"] for file in one["files"]]) for one in found],
-                         [("b/New", ["ps4", "switch", "switch2"], ["both.nro", "both.pkg"])])
+                         [("b/New", ["ps4", "switch", "switch2"], ["both.nro", "both.pkg"]), ("a/desk", [], ["desk.exe"])])
+
+    def test_a_named_one_with_a_sheet_is_told_for_the_other_consoles(self):
+        facts = {"a/known": repository(release("v1", "known.nro", "known.3dsx"), number=5, name="a/known"), "a/desk": self.FACTS["a/desk"] | {"databaseId": 6}}
+        with mock.patch.object(discover, "releases", return_value=facts):
+            found = discover.named(list(facts), {5, 6}, {5: {"switch", "switch2"}, 6: {"switch"}})
+        self.assertEqual([(one["repository"]["name"], one["consoles"], [file["name"] for file in one["files"]]) for one in found], [("a/known", ["n3ds"], ["known.3dsx"])])
 
     def test_a_search_can_ask_for_what_moved(self):
         self.assertTrue(all(text.endswith(" pushed:>=2026-12-17") for _, text in discover.searches(datetime.date(2026, 12, 17))))

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "blockblast-3ds",
+  "name": "Block Blast 3DS",
+  "summary": "Puzzle game: drag blocks onto a grid and fill its lines",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1313751006,
+    "name": "TheFilipcom4607/BlockBlast-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "blockblast.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "green-flash-timer",
+  "name": "Green Flash Timer",
+  "summary": "Timer that flashes the notification light, even with the console closed",
+  "category": "system",
+  "purposes": [
+    "timer",
+    "console-lights"
+  ],
+  "repository": {
+    "id": 1328315233,
+    "name": "DisLoPik/3DS-StreetPass-Light"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GreenFlashTimer.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

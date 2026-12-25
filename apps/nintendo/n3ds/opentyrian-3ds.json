@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "opentyrian-3ds",
+  "name": "OpenTyrian",
+  "summary": "Space shooter of 1995, made to run again",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 83872557,
+    "name": "nop90/Opentyrian-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Opentyrian_v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

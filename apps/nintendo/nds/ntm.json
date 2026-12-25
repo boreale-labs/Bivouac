@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ntm",
+  "name": "NAND Title Manager",
+  "summary": "Installs, removes and copies the titles of a DSi's own memory",
+  "category": "system",
+  "purposes": [
+    "title-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 446011858,
+    "name": "Epicpkmn11/NTM"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NTM.dsi",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-25"
+}

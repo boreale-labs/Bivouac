@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sharedfonttool",
+  "name": "SharedFontTool",
+  "summary": "Replaces the font shared by the system and the games",
+  "category": "themes",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 57935690,
+    "name": "dnasdw/SharedFontTool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SFontT.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

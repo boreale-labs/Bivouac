@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "faketik",
+  "name": "faketik",
+  "summary": "Makes installed titles that vanished from the HOME menu show again",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 147476544,
+    "name": "ihaveamac/faketik"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "faketik.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

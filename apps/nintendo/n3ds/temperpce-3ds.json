@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "temperpce-3ds",
+  "name": "TemperPCE for 3DS",
+  "summary": "Plays PC Engine games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-engine"
+  ],
+  "repository": {
+    "id": 94697764,
+    "name": "bubble2k16/temperpce_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "temperpce_3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its code is in another repository of its author, emus3ds.",
+  "reviewed": "2026-12-25"
+}

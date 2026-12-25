@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "drawattack",
+  "name": "DrawAttack",
+  "summary": "Drawing battles between players nearby",
+  "category": "games",
+  "purposes": [
+    "drawing",
+    "local-play"
+  ],
+  "repository": {
+    "id": 41375862,
+    "name": "Cruel/DrawAttack"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DrawAttack.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

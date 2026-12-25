@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "punch-a-rooney",
+  "name": "Punch-A-Rooney",
+  "summary": "Boxing game, alone or against a friend nearby",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1316841979,
+    "name": "seaners42/Punch-A-Rooney"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Punch-A-Rooney.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

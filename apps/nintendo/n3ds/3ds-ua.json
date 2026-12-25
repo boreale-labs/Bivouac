@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-ua",
+  "name": "3DS UA",
+  "summary": "Puts the console's menus in Ukrainian",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1317424570,
+    "name": "BolgarMaxym97/3ds-ua"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-ua-installer-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

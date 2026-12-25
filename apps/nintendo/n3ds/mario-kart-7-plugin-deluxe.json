@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mario-kart-7-plugin-deluxe",
+  "name": "Mario Kart 7 Plugin Deluxe",
+  "summary": "Adds cheats to Mario Kart 7",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 821048768,
+    "name": "SFC-hacker/Mario-Kart-7-Plugin-Deluxe"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "plugin.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "know": "Its author warns that using it online on Pretendo may ban the console for good.",
+  "reviewed": "2026-12-25"
+}

@@ -81,3 +81,37 @@ def ipk(files: dict[str, bytes]) -> bytes:
     for name, data in (("debian-binary", b"2.0\n"), ("control.tar.gz", packed({"control": b"Package: lamp\n"})), ("data.tar.gz", packed(files))):
         out += f"{name:<16}{0:<12}{0:<6}{0:<6}{100644:<8}{len(data):<10}".encode() + b"`\n" + data + b"\n" * (len(data) % 2)
     return out
+
+
+def smdh(colour=0xF800) -> bytes:
+    """What names a 3DS program: its large icon in one colour but for its first point, which is green."""
+    data = bytearray(0x36C0)
+    data[:4] = b"SMDH"
+    struct.pack_into("<2304H", data, 0x24C0, 0x07E0, *[colour] * 2303)
+    return bytes(data)
+
+
+def threedsx(icon: bytes | None = None) -> bytes:
+    """A program for the 3DS's Homebrew Launcher."""
+    if icon is None:
+        return b"3DSX" + struct.pack("<HH", 0x20, 8) + bytes(24)
+    return b"3DSX" + struct.pack("<HH", 0x2C, 8) + bytes(24) + struct.pack("<III", 0x2C, len(icon), 0) + icon
+
+
+def cia(icon: bytes | None = None, inside: bytes = b"") -> bytes:
+    """A 3DS title: `icon` in the part kept after its content, `inside` in the content itself."""
+    even = lambda data: data + bytes(-len(data) % 64)   # noqa: E731
+    meta = bytes(0x400) + icon if icon else b""
+    content = bytes(100) + inside
+    header = struct.pack("<IHHIIIIQ", 0x2020, 0, 0, 10, 20, 30, len(meta), len(content)) + bytes(0x2000)
+    return even(header) + even(bytes(10)) + even(bytes(20)) + even(bytes(30)) + even(content) + meta
+
+
+def nds(drawn=True) -> bytes:
+    """A DS program: its header with its checksum, and a banner whose icon is red but for its first point, which is clear."""
+    import handheld
+    header = bytearray(0x200)
+    header[:12] = b"LAMP".ljust(12, b"\0")
+    struct.pack_into("<I", header, 0x68, 0x200 if drawn else 0)
+    struct.pack_into("<H", header, 0x15E, handheld.crc16(bytes(header[:0x15E])))
+    return bytes(header) + bytes(0x20) + b"\x10" + b"\x11" * 511 + struct.pack("<16H", 0x7FFF, 0x001F, *[0] * 14)

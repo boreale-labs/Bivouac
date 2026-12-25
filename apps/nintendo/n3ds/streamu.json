@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "streamu",
+  "name": "StreaMu",
+  "summary": "Searches and plays the sound of YouTube, through your computer",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1189506424,
+    "name": "imissuuuu/StreaMu"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "streamu.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

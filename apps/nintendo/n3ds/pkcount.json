@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "pkcount",
+  "name": "PKCount",
+  "summary": "Counts the encounters of a hunt for shiny Pokémon",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 225260651,
+    "name": "SuperSaiyajinStackZ/PKCount"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PKCount.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "PKCount.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

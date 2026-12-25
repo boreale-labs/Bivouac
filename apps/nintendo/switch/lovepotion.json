@@ -22,6 +22,11 @@
           "lovepotion.nro"
         ]
       }
+    },
+    {
+      "console": "n3ds",
+      "file": "Nintendo.3DS-*.zip",
+      "kind": "3dsx"
     }
   ],
   "needs": "A game made with LÖVE",

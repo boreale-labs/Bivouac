@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fbwo-3ds",
+  "name": "Falling Blocks: Watch Out!",
+  "summary": "Falling blocks to fit together, in the style of the DS",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 50717042,
+    "name": "Spaqin/fbwo-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "fbwo.v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

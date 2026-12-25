@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsfetch",
+  "name": "DSFetch",
+  "summary": "Shows the details of a DS or a DSi, as Linux terminals do",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1274931731,
+    "name": "xPsycho999/DSFetch"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSFetch.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

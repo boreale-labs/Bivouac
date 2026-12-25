@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "twilight-menu",
+  "name": "TWiLight Menu++",
+  "summary": "Menu for DS, DSi and older games, with several looks",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "rom-library",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 90439661,
+    "name": "DS-Homebrew/TWiLightMenu"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TWiLightMenu-3DS.7z",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "TWiLightMenu-DSi.7z",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

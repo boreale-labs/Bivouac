@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "dsidl",
+  "name": "dsidl",
+  "summary": "Downloads files from the address in a QR code, on a DSi",
+  "category": "network",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 503258270,
+    "name": "Epicpkmn11/dsidl"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "dsidl.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "dsidl.dsi",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "a8ds",
+  "name": "A8DS",
+  "summary": "Plays Atari 8-bit computer games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 334539045,
+    "name": "wavemotion-dave/A8DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "A8DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "logo": false
+}

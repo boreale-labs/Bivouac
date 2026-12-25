@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ollama3ds",
+  "name": "Ollama 3DS",
+  "summary": "Talks to the language models of an Ollama server",
+  "category": "network",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1168687018,
+    "name": "Dzhmelyk135/Ollama3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ollama3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An Ollama server",
+  "reviewed": "2026-12-25"
+}

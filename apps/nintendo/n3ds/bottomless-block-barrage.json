@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bottomless-block-barrage",
+  "name": "Bottomless Block Barrage",
+  "summary": "Puzzle game: swap blocks to line up three of a colour",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 53118370,
+    "name": "TricksterGuy/bottomless-block-barrage"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bottomless-block-barrage.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

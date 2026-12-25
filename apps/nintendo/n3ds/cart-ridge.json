@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cart-ridge",
+  "name": "Cart Ridge",
+  "summary": "Shooter where you reload by pulling the cartridge out of the console",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1324746718,
+    "name": "bigtuna824/cart-ridge"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "cart-ridge.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

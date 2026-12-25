@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dslibris",
+  "name": "dslibris",
+  "summary": "Reads EPUB books on a DS",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 110367156,
+    "name": "rhaleblian/dslibris"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dslibris-*.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

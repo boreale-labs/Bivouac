@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "indigo-3ds",
+  "name": "Indigo",
+  "summary": "Bluesky client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1402417597,
+    "name": "ewanc26/indigo"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "indigo.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

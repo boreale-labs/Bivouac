@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "random-title-picker",
+  "name": "Random Title Picker",
+  "summary": "Starts a game chosen at random on the SD card",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 713999012,
+    "name": "einso/3ds-randomtitlepicker"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RandomTitlePicker.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

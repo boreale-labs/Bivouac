@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fbge-installer",
+  "name": "fbge-installer",
+  "summary": "Installs 3ds-fbge, which starts Linux to play Game Boy games",
+  "category": "system",
+  "purposes": [
+    "emulator-game-boy",
+    "linux"
+  ],
+  "repository": {
+    "id": 1226598414,
+    "name": "AtexBg/fbge-installer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "fbge-installer.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

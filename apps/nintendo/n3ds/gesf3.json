@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gesf3",
+  "name": "GESF3",
+  "summary": "Converts Game Boy Advance saves between emulators and open_agb_firm",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1241786667,
+    "name": "Foxy-no/GESF3"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GESF3.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

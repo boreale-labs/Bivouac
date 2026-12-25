@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "uc2",
+  "name": "UC2",
+  "summary": "Shows and controls the 3DS from a computer, through a camera",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1041025172,
+    "name": "cylin577/UC2"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "uc2_calib.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

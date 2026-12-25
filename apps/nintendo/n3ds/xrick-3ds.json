@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xrick-3ds",
+  "name": "xrick",
+  "summary": "Remake of Rick Dangerous",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 83610674,
+    "name": "nop90/Xrick-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Xrick_v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

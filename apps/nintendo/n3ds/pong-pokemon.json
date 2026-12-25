@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pong-pokemon",
+  "name": "Pong Pokémon",
+  "summary": "Pong dressed in Pokémon, against a wall, a friend or the console",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 812029556,
+    "name": "Sunrase/Pong-Pokemon-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Pong_Pokemon.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

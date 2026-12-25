@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gametipper3ds",
+  "name": "GameTipper3DS",
+  "summary": "Gives tips for playing on a 3DS",
+  "category": "system",
+  "repository": {
+    "id": 820568503,
+    "name": "TheHighTide/GameTipper3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HTGameTipper3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

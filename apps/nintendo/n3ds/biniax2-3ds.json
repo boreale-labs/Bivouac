@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "biniax2-3ds",
+  "name": "Biniax2",
+  "summary": "Puzzle game: move through pairs of elements by matching one of them",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 62259245,
+    "name": "nop90/Biniax2-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Biniax2_3DSX.v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

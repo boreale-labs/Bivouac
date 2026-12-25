@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "parkour-labs-3ds",
+  "name": "Parkour Labs",
+  "summary": "Platform game of running and jumping, first made for the PS Vita",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 668716225,
+    "name": "soykhaler/ParkourLabs_godot"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ParkourLabs.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

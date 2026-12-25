@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-quick-reboot",
+  "name": "3DS Quick Reboot",
+  "summary": "Restarts the console at once",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 58850029,
+    "name": "Asellus/3DS_Quick_Reboot"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSQuickReboot-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

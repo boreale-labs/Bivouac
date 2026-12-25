@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "white-space-ds",
+  "name": "WHITE SPACE DS",
+  "summary": "Fan game based on OMORI: a calm room to explore",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1143445462,
+    "name": "cavv-dev/WHITE-SPACE-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "WHITE-SPACE-DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

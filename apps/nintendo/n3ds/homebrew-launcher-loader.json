@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "homebrew-launcher-loader",
+  "name": "Homebrew Launcher Loader",
+  "summary": "Opens the Homebrew Launcher from the HOME menu",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 142495321,
+    "name": "PabloMK7/homebrew_launcher_dummy"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Homebrew_Launcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

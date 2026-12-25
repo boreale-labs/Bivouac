@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cereal-box-snow",
+  "name": "Cereal Box Snow",
+  "summary": "Snow and fire to play with, in pixels",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 906421545,
+    "name": "tallHouse64/CerealBoxSnow"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "CerealBoxSnowNds*.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

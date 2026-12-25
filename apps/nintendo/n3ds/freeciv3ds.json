@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "freeciv3ds",
+  "name": "Freeciv 3DS",
+  "summary": "Build a civilization, turn after turn, against the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1299865632,
+    "name": "xPsycho999/freeciv3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_port.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "artic-setup-tool",
+  "name": "Azahar Artic Setup Tool",
+  "summary": "Sets up the Azahar emulator with the console's own system files",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 943948073,
+    "name": "azahar-emu/ArticSetupTool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "AzaharArticSetup.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

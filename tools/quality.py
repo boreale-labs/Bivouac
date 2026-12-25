@@ -20,6 +20,7 @@ RULES = {
 }
 AREAS = ("security", "compatibility", "upkeep", "openness")
 MARKED = ("switch", "switch2")
+SETTLED = ("n3ds", "nds")   # their system has stopped changing, or never changed: no version to ask an author for
 QUIET = 548                 # days without a change (a year and a half) before we look at what is waiting
 WAITING = 5                 # open reports that a finished project may leave
 # What a homebrew can change on the console, the deepest first, and how far each goes.
@@ -80,7 +81,7 @@ def current(app: dict) -> dict:
 
 
 def firmware(app: dict) -> dict:
-    files = [file for file in app["files"] if file["console"] not in MARKED]
+    files = [file for file in app["files"] if file["console"] not in MARKED + SETTLED]
     if not files:
         return answer(EXEMPT)
     return answer(MET if all(file.get("firmware") for file in files) else UNKNOWN, source=app["repository"]["url"])

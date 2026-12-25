@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "thextech",
+  "name": "TheXTech",
+  "summary": "Plays the levels made for Super Mario Bros. X",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 240103545,
+    "name": "TheXTech/TheXTech"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "thextech-3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The data files of the game, which its page links to",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

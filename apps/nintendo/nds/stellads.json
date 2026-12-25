@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stellads",
+  "name": "StellaDS",
+  "summary": "Plays Atari 2600 games on a DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 316020245,
+    "name": "wavemotion-dave/StellaDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "StellaDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

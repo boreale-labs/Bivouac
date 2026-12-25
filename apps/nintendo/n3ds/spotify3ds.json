@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "spotify3ds",
+  "name": "Spotify3DS",
+  "summary": "Controls Spotify, with your library and the lyrics",
+  "category": "media",
+  "purposes": [
+    "remote-control",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1322361123,
+    "name": "avncharlie/spotify3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Spotify3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tic-tac-ds",
+  "name": "Tic Tac DS",
+  "summary": "Tic-tac-toe, against a friend or the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 275628370,
+    "name": "Jonatan6/Tic-Tac-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "tic-tac-ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

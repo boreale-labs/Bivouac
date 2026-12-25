@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "potatostream",
+  "name": "PotatoStream",
+  "summary": "Plays the PC's games on the console, on the first 3DS too",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1214016042,
+    "name": "PainDe0Mie/PotatoStream"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "streampotato.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "moonlight-n3ds"
+      ],
+      "adds": "A mode of its own for the first 3DS and the 2DS",
+      "quote": "Potato mode activates automatically on Old 3DS/2DS",
+      "source": "https://github.com/PainDe0Mie/PotatoStream/blob/e4b10df293ba87e91a1565868d5d6e2bb9eb18b5/README.md?plain=1#L26"
+    }
+  ]
+}

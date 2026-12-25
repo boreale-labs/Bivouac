@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "forecast-3ds",
+  "name": "Forecast",
+  "summary": "Shows the weather",
+  "category": "network",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 97598177,
+    "name": "NatTupper/Forecast"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Forecast-*.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

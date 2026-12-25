@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-controller",
+  "name": "3DS Controller",
+  "summary": "Turns the 3DS into a wireless controller for Windows and Linux",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1064281820,
+    "name": "icicle1133/3ds-Controller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_controller.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

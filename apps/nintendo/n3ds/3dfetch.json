@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3dfetch",
+  "name": "3dfetch",
+  "summary": "Shows the console's details in colour, as Linux terminals do",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 94850553,
+    "name": "aliceinpalth/3dfetch"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dfetch.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

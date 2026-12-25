@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "payload-spinner-3ds",
+  "name": "PayloadSpinner3DS",
+  "summary": "Changes which custom firmware the console starts",
+  "category": "system",
+  "purposes": [
+    "payload-loader"
+  ],
+  "repository": {
+    "id": 107168312,
+    "name": "SaturnSH2x2/PayloadSpinner3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PayloadSpinner3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

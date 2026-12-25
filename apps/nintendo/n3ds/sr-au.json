@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sr-au",
+  "name": "SR:AU",
+  "summary": "Opens what Metroid: Samus Returns keeps for amiibo owners",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 128668061,
+    "name": "noirscape/SRAU"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SRAU.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

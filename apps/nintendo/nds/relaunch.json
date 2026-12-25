@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "relaunch",
+  "name": "Relaunch",
+  "summary": "Starts homebrew when a button is held as the DSi turns on",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 183811882,
+    "name": "Universal-Team/Relaunch"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Relaunch.7z",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

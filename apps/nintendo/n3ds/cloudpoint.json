@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cloudpoint",
+  "name": "Cloudpoint",
+  "summary": "Keeps saves the same on all your consoles, through a server",
+  "category": "saves",
+  "purposes": [
+    "cloud-storage",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1105918753,
+    "name": "dwalker109/cloudpoint"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "cloudpoint.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

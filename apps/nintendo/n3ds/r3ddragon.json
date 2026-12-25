@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "r3ddragon",
+  "name": "r3Ddragon",
+  "summary": "Plays Virtual Boy games in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 26780479,
+    "name": "mrdanielps/r3Ddragon"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "r3Ddragon.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "successor",
+      "to": [
+        "red-viper"
+      ],
+      "quote": "instead, a fork with better game support and performance.",
+      "source": "https://github.com/mrdanielps/r3Ddragon/blob/c5032a88d2703f2dcfbddca4a342fbde095d9377/README.md?plain=1#L8"
+    }
+  ]
+}
