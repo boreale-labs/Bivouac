@@ -1,0 +1,121 @@
+# New releases, looked for between two daily runs (tools/watch.py): only the
+# homebrews whose file changed are read again, and nothing is published without
+# one. GitHub starts a schedule when it can, sometimes hours late: nothing here
+# promises a time.
+name: watch
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read     # whether a daily run is on its way, and when the site was last made
+    outputs:
+      ids: ${{ steps.look.outputs.ids }}
+      site: ${{ steps.look.outputs.site }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: look
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --quiet --depth 1 --filter=blob:none origin data
+          mkdir last
+          for f in index.json report.json; do git show "FETCH_HEAD:$f" > "last/$f"; done
+          python3 tools/watch.py look last --unless-daily
+
+  # Opens files other people publish: no write access here.
+  read:
+    needs: look
+    if: needs.look.outputs.ids != ''
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.read.outputs.changed }}
+      seen: ${{ steps.last.outputs.seen }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/seven
+      - uses: ./.github/actions/pillow
+      - id: last
+        name: The last run's files, and Bivouac's own captures
+        run: |
+          mkdir last captures
+          git fetch --quiet --depth 1 origin data
+          echo "seen=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+          git archive FETCH_HEAD | tar -x -C last
+          if git fetch --quiet --depth 1 origin captures; then git archive FETCH_HEAD | tar -x -C captures; fi
+      - id: read
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          IDS: ${{ needs.look.outputs.ids }}
+        run: |
+          read -ra ids <<< "$IDS"
+          python3 tools/watch.py read out --last last --captures captures "${ids[@]}"
+      - if: steps.read.outputs.changed == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: out
+          path: out/
+          retention-days: 3
+
+  publish:
+    needs: read
+    if: needs.read.outputs.changed == 'true'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write   # the data branch
+      issues: write     # a file that cannot be read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: out
+          path: out
+      - run: tools/publish.sh out "watch $(date -u +%Y-%m-%dT%H:%MZ)" data "$SEEN"
+        env:
+          SEEN: ${{ needs.read.outputs.seen }}
+      - run: tools/alert.sh out/new.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULTS: ${{ needs.read.result }}
+
+  # The whole site is made again for one release: those close to each other wait for the same one.
+  site:
+    needs: [look, read, publish]
+    if: ${{ !cancelled() && (needs.publish.result == 'success' || needs.look.outputs.site == 'true') }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write    # starting site.yml
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: due
+        run: python3 tools/watch.py site
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - if: steps.due.outputs.site == 'true'
+        run: gh workflow run site.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -69,8 +69,8 @@ jobs:
       - name: Publish
         run: tools/publish.sh out "daily $(date -u +%Y-%m-%d)"
       # GitHub turns off a public repository's schedules after 60 days without
-      # activity: turning this one on again every day starts them over.
-      - run: gh workflow enable daily.yml
+      # activity: turning them on again every day starts them over.
+      - run: gh workflow enable daily.yml && gh workflow enable watch.yml
         env:
           GH_TOKEN: ${{ github.token }}
 
@@ -82,6 +82,7 @@ jobs:
     permissions:
       contents: read
       issues: write
+      actions: read     # when watch.yml last succeeded
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -91,6 +92,16 @@ jobs:
         with:
           name: out
           path: out
+      # It runs too often to say each failure itself.
+      - name: Whether new releases are still looked for
+        run: |
+          last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/watch.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // empty')
+          if [ -n "$last" ] && [ "$(date -d "$last" +%s)" -lt "$(date -d '1 day ago' +%s)" ]; then
+            mkdir -p out
+            echo "- No \`watch\` run has succeeded since $last: new releases wait for the daily run." >> out/new.md
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: tools/alert.sh out/new.md
         env:
           GH_TOKEN: ${{ github.token }}

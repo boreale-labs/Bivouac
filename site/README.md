@@ -13,7 +13,7 @@ python3 -m http.server -d build
 python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/sphaira/   # phones to desktop (Playwright)
 ```
 
-[`site.yml`](../.github/workflows/site.yml) publishes it after each daily run, at each push to `main` that touches it, and on demand. A pull request that touches it runs the same build and checks.
+[`site.yml`](../.github/workflows/site.yml) publishes it after each daily run, when [`watch`](../docs/format.md#between-two-daily-runs) saw a new release, at each push to `main` that touches it, and on demand. A pull request that touches it runs the same build and checks.
 
 ## Files
 
