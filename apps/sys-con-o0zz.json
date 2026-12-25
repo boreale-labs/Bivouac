@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "sys-con-o0zz",
+  "name": "sys-con (o0Zz)",
+  "summary": "Supports USB controllers of every kind",
+  "category": "controllers",
+  "repository": {
+    "id": 772286309,
+    "name": "o0Zz/sys-con"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-con-*.zip"
+    }
+  ],
+  "know": "USB only: for Bluetooth, its author advises MissionControl.",
+  "features": [
+    "PlayStation, Xbox, Wii and PC controllers, and steering wheels",
+    "Buttons, sticks and dead zones are set in a file, for each controller"
+  ],
+  "touches": {
+    "read": "9d17be1d472bc7038b63ceb5b92e84ece4b11f58",
+    "changes": [
+      {
+        "what": "services",
+        "where": "src/platform/ams/HidMitmModule.cpp#L98"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

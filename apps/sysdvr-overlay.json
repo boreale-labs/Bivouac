@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sysdvr-overlay",
+  "name": "SysDVR Overlay",
+  "summary": "Changes SysDVR's mode during a game",
+  "category": "overlays",
+  "repository": {
+    "id": 340753654,
+    "name": "Hartie95/sysdvr-overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SysDVR-Overlay-*.zip"
+    }
+  ],
+  "needs": "SysDVR, and an overlay menu, Tesla or Ultrahand",
+  "shots": [
+    "media/preview_off.jpg"
+  ],
+  "reviewed": "2026-12-25"
+}

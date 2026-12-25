@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "lovepotion",
+  "name": "LÖVE Potion",
+  "summary": "Runs games written with LÖVE",
+  "category": "games",
+  "repository": {
+    "id": 43768227,
+    "name": "lovebrew/lovepotion"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Nintendo.Switch-*.zip"
+    }
+  ],
+  "needs": "A game made with LÖVE",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "green-nx",
+  "name": "green-nx",
+  "summary": "Client for Xbox cloud gaming",
+  "category": "streaming",
+  "repository": {
+    "id": 1308656440,
+    "name": "rmrf404/green-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "green-nx.nro"
+    }
+  ],
+  "needs": "A Microsoft account with a Game Pass plan that includes cloud gaming",
+  "know": "To be opened from a game, holding R.",
+  "features": [
+    "Up to 1080p at 60 frames per second",
+    "Searches the whole catalogue"
+  ],
+  "reviewed": "2026-12-25"
+}

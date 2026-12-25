@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "turnips",
+  "name": "Turnips",
+  "summary": "Shows the turnip prices of the week in Animal Crossing: New Horizons",
+  "category": "saves",
+  "repository": {
+    "id": 257403751,
+    "name": "averne/Turnips"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Turnips-*.zip"
+    }
+  ],
+  "know": "It reads the game's save: its author advises a backup first.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "capturesight",
+  "name": "CaptureSight",
+  "summary": "Shows the hidden data of Pokémon during the game",
+  "category": "overlays",
+  "repository": {
+    "id": 224570285,
+    "name": "zaksabeast/CaptureSight"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "capturesight.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "know": "For Sword and Shield, Brilliant Diamond and Shining Pearl, and Legends: Arceus.",
+  "features": [
+    "Species, moves and values of wild and party Pokémon",
+    "Tells when the next shiny one comes in a raid"
+  ],
+  "reviewed": "2026-12-25"
+}

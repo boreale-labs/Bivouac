@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "simplemoddownloader",
+  "name": "SimpleModDownloader",
+  "summary": "Downloads game mods from GameBanana",
+  "category": "mods",
+  "repository": {
+    "id": 652745210,
+    "name": "PoloNX/SimpleModDownloader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SimpleModDownloader.nro"
+    }
+  ],
+  "know": "Needs an internet connection.",
+  "features": [
+    "Works on the console, without a computer",
+    "Installs the mods with SimpleModManager"
+  ],
+  "touches": {
+    "read": "5558286609544d01abf4e30de3a7549cf759f743",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

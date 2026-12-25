@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "nxquake",
+  "name": "NXQuake",
+  "summary": "Quake on the TyrQuake engine",
+  "category": "games",
+  "repository": {
+    "id": 145340343,
+    "name": "fgsfdsfgs/nxquake"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxquake_*.zip"
+    }
+  ],
+  "needs": "The data files of Quake or of its shareware version",
+  "know": "Also plays the two expansions, and mods.",
+  "reviewed": "2026-12-25"
+}

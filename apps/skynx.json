@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "skynx",
+  "name": "SkyNX",
+  "summary": "Plays a computer's games over the network",
+  "category": "streaming",
+  "repository": {
+    "id": 255819860,
+    "name": "DevL0rd/SkyNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SkyNX.zip"
+    }
+  ],
+  "needs": "A Windows computer with the project's program",
+  "features": [
+    "Up to eight pairs of Joy-Con",
+    "Moves the mouse with the sticks, by motion or by touch",
+    "Can serve as a controller only, without the picture"
+  ],
+  "shots": [
+    "Screenshots/App.jpg"
+  ],
+  "touches": {
+    "read": "fd4b2b1a74ac455303a3a17aebd4b3ffd5a3bb64",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "SkyNX/source/main.c#L75"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "SkyNX/source/network.c#L66"
+    }
+  },
+  "reviewed": "2026-12-25"
+}
