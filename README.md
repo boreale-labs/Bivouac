@@ -20,6 +20,8 @@ An index of homebrew for the Nintendo Switch, the Switch 2, the PS4 and the PS5:
 > [!NOTE]
 > **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added. The site moves to `bivouac.boreale.dev` once its domain is set.
 
+The site can also [read your console's SD card](https://boreale-labs.github.io/Bivouac/card/): it says which homebrews are on it, which are behind and what can replace those left alone. The browser reads the card by itself, and nothing of it is sent.
+
 ## Use the data
 
 The homebrew built before system 21.0.0's change, with the version read:

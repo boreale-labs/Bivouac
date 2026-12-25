@@ -15,6 +15,7 @@ Exits 1 when a sheet asked for with --only has a problem, or when so many
 sheets failed that the source, not they, is at fault: nothing is written then.
 """
 import argparse
+import contextlib
 import datetime
 import hashlib
 import json
@@ -50,6 +51,7 @@ LARGEST = 400 * 1024 * 1024         # a release file larger than this is not dow
 VERSIONS = 5                        # the last ones named, for each console
 LIVES = 200                         # repositories whose life is asked for in one run (life.py)
 FRESH = 3                           # days before it is asked for again
+AGAIN = 150                         # files read before their programs were told apart, opened again in one run
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
@@ -221,7 +223,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     except programs.Unreadable:
         inside = {}
     wanted = entry.get("programs")
-    found = [{"path": path, **programs.read(content)} for path, content in sorted(inside.items())
+    found = [{"path": path, **programs.read(program), **content.named(program)} for path, program in sorted(inside.items())
              if not wanted or fnmatchcase(path, wanted)]
     if wanted and inside and not found:
         raise Problem(f"`{asset['name']}` has no program `{wanted}`")
@@ -234,6 +236,20 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     return {**facts, "sha256": digest, "digest_published": bool(published),
             "attested": attested(repository["nameWithOwner"], digest), "wanted": wanted,
             "status": status(found), "programs": found, "inside": held, "reader": READER}
+
+
+def tell_apart(file: dict) -> None:
+    """Gives the programs of a file read before December 2026 what `content.named` says of them. It only downloads the
+    file again: GitHub is asked nothing, so its allowance is left alone."""
+    data = download(file["url"])
+    if hashlib.sha256(data).hexdigest() != file["sha256"]:
+        raise Problem(f"`{file['name']}` is not the file that was read")
+    try:
+        inside = programs.inside(file["name"], data)
+    except programs.Unreadable:
+        inside = {}
+    for program in file["programs"]:
+        program |= content.named(inside[program["path"]]) if program["path"] in inside else {"size": None, "sha256": None, "said": None}
 
 
 def app(sheet: dict, repository: dict | None, before: dict | None, icons: list[bytes] | None = None) -> dict:
@@ -310,6 +326,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     facts, today = repositories([sheet["repository"]["name"] for sheet in wanted]), datetime.datetime.now(datetime.UTC).date()
     lives = life.read([name for name in due(wanted, last, today) if facts.get(name)], today)
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
+    again = AGAIN
     for sheet in wanted:
         more = shown.get(sheet["id"]), own.get(sheet["id"], {"files": []} if own else None)
         name, before = sheet["repository"]["name"], last.get(sheet["id"])
@@ -318,6 +335,11 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
                 raise Problem("GitHub did not answer for its repository")
             icons = []
             one = app(sheet, facts[name], before, icons)
+            for file in one["files"]:
+                if again and any("sha256" not in program for program in file["programs"]):
+                    again -= 1
+                    with contextlib.suppress(Problem):      # Tried again by the next run.
+                        tell_apart(file)
             enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder, *more)
             found.append(one)
             wrong += [{"id": sheet["id"], "problem": f"{what} is no longer written where it was read: does it still stand?", "shown": True} for what in unsaid(sheet)]

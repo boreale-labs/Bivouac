@@ -297,6 +297,9 @@ h1, h2, h3 { hyphens: auto; }
 .more-of[hidden] { display: none; }
 @media (max-width: 760px) { .console.other { display: none; } }
 
+.read-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.read-card span { flex: 1 1 280px; max-width: 56ch; color: var(--muted); }
+
 /* ---- A phone's filters: what is less used, behind a button. */
 .refine { display: none; }
 .picks .only span { min-height: 44px; padding: 0 16px; }

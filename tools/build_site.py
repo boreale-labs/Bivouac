@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
+import card_page  # noqa: E402
 import open_data  # noqa: E402
 import own_source  # noqa: E402
 import quality_page  # noqa: E402
@@ -287,9 +288,9 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
     """A page's header and footer."""
     return search_index.into(landscape.header(site, language, catalog, root, path, latest=versions, github=GITHUB,
                             links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}news/"), ("nav_camp", f"{home}camp/", {"class": "nav-camp"}), ("nav_how", f"{home}how/")],
-                            cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "authors": "nav_apps", "news": "nav_new", "camp": "nav_camp", "how": "nav_how"}.get(page)), search_index.button(catalog, home)), \
+                            cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "authors": "nav_apps", "news": "nav_new", "camp": "nav_camp", "card": "nav_camp", "how": "nav_how"}.get(page)), search_index.button(catalog, home)), \
         landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["nav_add"], f"{home}yours/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
                                          (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
 
@@ -324,7 +325,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "og_locale": boreale.OG_LOCALES[language], "share_image": values.get("share_image") or site.share_image(language, catalog["title_home"]),
         "indexing": indexing, "theme": landscape.theme(root if page == "home" else None),
         "skip": site.skip(catalog), "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root, exclude_hash="true"),
-        "styles": f'<link rel="stylesheet" href="{root}assets/camp.css">' if page in ("camp", "news") else f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "",
+        "styles": f'<link rel="stylesheet" href="{root}assets/camp.css">' + (f'<link rel="stylesheet" href="{root}assets/card.css">' if page == "card" else "") if page in ("camp", "card", "news") else f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "",
         "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]),
     }
     if not slim:
@@ -420,6 +421,7 @@ def in_language(language: str) -> None:
         write("list", path, lambda home: list_page(index, console, language, catalog, words, home), title, words_of("description_list"), extra=head(path) + found)
         write("all", f"{path}all/", lambda home: all_page(index, console, catalog, home), f"{CONSOLES[console]}, A – Z · Bivouac", words_of("description_list"))
     write("news", "news/", lambda home: releases.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"].replace("{n}", str(releases.days(index))), extra=news)
+    write("card", "card/", lambda home: card_page.page(catalog, home), f'{catalog["nav_card"]} · Bivouac', catalog["card_lede"])
     write("camp", "camp/", lambda home: camp_page.page(index, catalog), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"])
     write("how", "how/", lambda home: how_page(index, catalog, home), catalog["title_how"], catalog["how_lede"])
     write("quality", "quality/", lambda home: quality_page.page(index, catalog, home), catalog["qual_page_title"], catalog["qual_lede"])
@@ -456,6 +458,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
     pictures(out, index, data)
+    card_page.publish(out, index)
     own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
     shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
     open_data.publish(out, index, site)
@@ -474,7 +477,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
         for language in CODES:
             in_language(language)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "news/", "camp/", "how/", "quality/", "data/", "yours/", "authors/",
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "news/", "camp/", "card/", "how/", "quality/", "data/", "yours/", "authors/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{app['id']}/" for app in index["apps"])]
     sitemaps(out, site, paths)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")
