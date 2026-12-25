@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "devilutionx-wii",
+  "name": "DevilutionX Wii",
+  "summary": "Plays Diablo and Hellfire from the files of your own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1479342095,
+    "name": "clankershrink/devilutionx-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "devilutionx-wii-clankershrink-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "reviewed": "2026-12-25"
+}

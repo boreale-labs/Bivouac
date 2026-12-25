@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "first-chess",
+  "name": "First Chess",
+  "summary": "Chess against the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 45108250,
+    "name": "odrevet/firstchess-devkitpro"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "project.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiu-screenfilter",
+  "name": "Screen Filter",
+  "summary": "Changes the colours of the TV and of the GamePad, each on its own",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1486118044,
+    "name": "WildGian/WiiU-ScreenFilter"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "screenfilters.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

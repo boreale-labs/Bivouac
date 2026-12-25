@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "connect4u",
+  "name": "Connect4U",
+  "summary": "Four in a row against the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 936515562,
+    "name": "MartinButlerAAA/Connect4U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Connect4U.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

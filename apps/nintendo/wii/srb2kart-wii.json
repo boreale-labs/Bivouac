@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "srb2kart-wii",
+  "name": "SRB2Kart Wii",
+  "summary": "Races Sonic's friends in karts, still in progress",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1503170864,
+    "name": "PaulAtreides67/srb2kart-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "srb2kart-wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

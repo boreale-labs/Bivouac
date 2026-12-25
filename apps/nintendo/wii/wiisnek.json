@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiisnek",
+  "name": "WiiSNEK",
+  "summary": "Snake, for the Wii",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 293868775,
+    "name": "michelelorusso05/WiiSNEK"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "snek.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

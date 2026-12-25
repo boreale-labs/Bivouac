@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "wii-store",
+  "name": "Wii Store",
+  "summary": "Shows your games on a 3D shelf and installs homebrews",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "homebrew-store",
+    "chat"
+  ],
+  "repository": {
+    "id": 1505851929,
+    "name": "emanuelediluzio/wii-store"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii-Store-Homebrew.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

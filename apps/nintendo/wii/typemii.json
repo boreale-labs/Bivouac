@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "typemii",
+  "name": "TypeMii",
+  "summary": "Tests a USB keyboard on the Wii",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 833879811,
+    "name": "August-WW/TypeMii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "TypeMii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

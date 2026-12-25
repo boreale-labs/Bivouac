@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vwii-decaffeinator",
+  "name": "vWii Decaffeinator",
+  "summary": "Repairs the Wii mode by having the console download its files again",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 267723963,
+    "name": "GaryOderNichts/vWii-Decaffeinator"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "decaffeinator.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "Its author asks for a backup of SLCCMPT and OTP first",
+  "reviewed": "2026-12-25"
+}

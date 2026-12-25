@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "screenshot-unlocker",
+  "name": "Screenshot Unlocker",
+  "summary": "Allows screenshots in every game and app",
+  "category": "system",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 840115769,
+    "name": "dkosmari/Screenshot-Unlocker"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "screenshot-unlocker.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

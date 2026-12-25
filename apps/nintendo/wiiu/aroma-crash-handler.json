@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "aroma-crash-handler",
+  "name": "Aroma Crash Handler",
+  "summary": "Shows what went wrong when a program crashes",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1433763443,
+    "name": "JerrySM64/aroma-crash-handler-module"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ExceptionHandler.wms",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

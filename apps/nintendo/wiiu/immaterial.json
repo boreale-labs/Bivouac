@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "immaterial",
+  "name": "Immaterial",
+  "summary": "Demo with music and 3D, shown at the Revision demoparty",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 737881266,
+    "name": "glastonbridge/immaterial-wiiu-demo"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "immaterial_wiiu_demo.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

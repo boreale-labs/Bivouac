@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "coffeeflix",
+  "name": "CoffeeFlix",
+  "summary": "Plays YouTube, Twitch, Jellyfin, radio, podcasts and your files",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "media-server-client",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1113292572,
+    "name": "Roastedd/CoffeeFlix"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "coffeeflix.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

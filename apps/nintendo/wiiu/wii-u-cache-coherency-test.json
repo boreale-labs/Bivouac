@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-cache-coherency-test",
+  "name": "Wii U Cache Coherency Test",
+  "summary": "Tests how the cores of the Wii U share their memory",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1158814266,
+    "name": "FranLMSP/wiiu-cache-coherency-test"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu-cache-test.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

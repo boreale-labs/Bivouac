@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gecko-reader",
+  "name": "Gecko Reader",
+  "summary": "Shows what a USB Gecko receives, on screen and over the network",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 821616492,
+    "name": "dkosmari/gecko-reader"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gecko-reader.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A USB Gecko",
+  "reviewed": "2026-12-25"
+}

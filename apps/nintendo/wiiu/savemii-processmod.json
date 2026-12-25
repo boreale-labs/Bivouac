@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "savemii-processmod",
+  "name": "SaveMii ProcessMod",
+  "summary": "Backs up and restores saves and Miis, many games at once",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 815889122,
+    "name": "w3irDv/savemii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SaveMiiProcessMod-Aroma.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

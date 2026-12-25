@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "payload-loader-installer",
+  "name": "Payload Loader Installer",
+  "summary": "Makes the Wii U start its homebrew environment by itself",
+  "category": "system",
+  "purposes": [
+    "payload-loader"
+  ],
+  "repository": {
+    "id": 317285626,
+    "name": "wiiu-env/PayloadLoaderInstaller"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PayloadLoaderInstaller_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "know": "Its author says there is always a risk of bricking the console.",
+  "warns": [
+    "firmware"
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

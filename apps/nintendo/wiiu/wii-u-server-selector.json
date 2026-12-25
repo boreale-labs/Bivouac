@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-server-selector",
+  "name": "Wii U Server Selector",
+  "summary": "Changes the online service from the HOME Menu",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1362027178,
+    "name": "hadley557/wiiu-serverselector"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiuserverselector.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

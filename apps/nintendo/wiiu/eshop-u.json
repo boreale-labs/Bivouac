@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "eshop-u",
+  "name": "eShop-U",
+  "summary": "Opens the console's own shop on a catalogue of homebrews",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1481485223,
+    "name": "eithancrea-true/eshop-u"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "eshop-u.wps",
+      "kind": "wps"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

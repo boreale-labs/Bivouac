@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "chiaki-wii-u",
+  "name": "Chiaki Wii U",
+  "summary": "Plays a PlayStation 4 or 5 from the Wii U, on the home network",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1495038866,
+    "name": "ChristianMassaIAB24-26/Chiaki-WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "chiaki.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A PlayStation with Remote Play",
+  "know": "The PlayStation 5 is not tested yet",
+  "reviewed": "2026-12-25"
+}

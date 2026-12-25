@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wiicolem",
+  "name": "WiiColEm",
+  "summary": "Plays ColecoVision games",
+  "category": "emulators",
+  "repository": {
+    "id": 37587387,
+    "name": "raz0red/wiicolem"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiicolem-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

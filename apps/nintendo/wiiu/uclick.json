@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uclick",
+  "name": "UClick",
+  "summary": "Click as fast as you can",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 68609225,
+    "name": "rw-r-r-0644/lib_easy_example__UClick"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "UClick.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "phantom",
+  "name": "Phantom",
+  "summary": "Connects the Wii U to the online service of Plasma Network",
+  "category": "network",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1315662596,
+    "name": "Plasma-Network-Emu/Phantom"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Phantom-plasma.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

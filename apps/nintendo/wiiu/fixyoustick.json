@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fixyoustick",
+  "name": "FixYouStick",
+  "summary": "Corrects sticks that move by themselves",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 384174752,
+    "name": "Xpl0itU/fixyoustick"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "fixyoustick_*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

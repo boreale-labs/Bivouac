@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "multidrcspacedemo",
+  "name": "MultiDRCSpaceDemo",
+  "summary": "Space shooter that shows two GamePads on one Wii U",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "demo"
+  ],
+  "repository": {
+    "id": 529428344,
+    "name": "GaryOderNichts/MultiDRCSpaceDemo"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MultiDRCSpaceDemo.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

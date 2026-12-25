@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mercurygx2",
+  "name": "MercuryGX2",
+  "summary": "Plays Saturn games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-saturn"
+  ],
+  "repository": {
+    "id": 1475047499,
+    "name": "Rrhapsod/mercurygx2"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MercuryGX2.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The BIOS of the console",
+  "reviewed": "2026-12-25"
+}

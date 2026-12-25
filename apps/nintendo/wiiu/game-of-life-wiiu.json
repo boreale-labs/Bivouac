@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-of-life-wiiu",
+  "name": "Game of Life",
+  "summary": "Conway's Game of Life",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 794267972,
+    "name": "BenchatonDev/conway-life-sdl2-wii-u"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GameofLife.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

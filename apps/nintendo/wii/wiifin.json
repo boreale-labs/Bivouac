@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiifin",
+  "name": "WiiFin",
+  "summary": "Plays the films, series and music of a Jellyfin server",
+  "category": "streaming",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 988493488,
+    "name": "fabienmillet/WiiFin"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiFin-hbc.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

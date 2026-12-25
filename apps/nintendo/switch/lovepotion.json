@@ -27,6 +27,11 @@
       "console": "n3ds",
       "file": "Nintendo.3DS-*.zip",
       "kind": "3dsx"
+    },
+    {
+      "console": "wiiu",
+      "file": "Nintendo.Wii.U-*.zip",
+      "kind": "wuhb"
     }
   ],
   "needs": "A game made with LÖVE",

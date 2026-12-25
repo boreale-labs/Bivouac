@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "discdrivedatechecker",
+  "name": "DiscDriveDateChecker",
+  "summary": "Tells the date of the disc drive",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 945234938,
+    "name": "Aeplet/DiscDriveDateChecker"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "DiscDriveDateChecker.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

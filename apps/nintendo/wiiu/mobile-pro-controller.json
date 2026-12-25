@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mobile-pro-controller",
+  "name": "Mobile Pro Controller",
+  "summary": "A phone or a computer becomes a Pro Controller",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1340245711,
+    "name": "Sb-Bot-s/Mobileprocontroller"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Mobileprocontroller.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the phone or the computer",
+  "reviewed": "2026-12-25"
+}

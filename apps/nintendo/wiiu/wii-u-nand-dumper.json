@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-u-nand-dumper",
+  "name": "Wii U NAND Dumper",
+  "summary": "Backs up the console's internal memory and its keys",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 86183393,
+    "name": "koolkdev/wiiu-nanddumper"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "nanddumper.zip",
+      "kind": "hbl"
+    }
+  ],
+  "know": "Keep the backup to yourself: it holds the console's own keys",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bermuda-syndrome-wii",
+  "name": "Bermuda Syndrome Wii",
+  "summary": "Plays the 1995 adventure Bermuda Syndrome",
+  "category": "games",
+  "repository": {
+    "id": 139154293,
+    "name": "Wiimpathy/Bermuda-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Bermuda_Syndrome_Wii_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "reviewed": "2026-12-25"
+}

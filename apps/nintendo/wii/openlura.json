@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openlura",
+  "name": "OpenLura",
+  "summary": "Shows an animated face that reacts",
+  "category": "system",
+  "purposes": [
+    "desktop-pets"
+  ],
+  "repository": {
+    "id": 1475148684,
+    "name": "KostyaTheSon/openlura-all-devices"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "openlura-wii-homebrew.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

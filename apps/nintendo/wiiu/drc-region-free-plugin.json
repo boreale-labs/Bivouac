@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drc-region-free-plugin",
+  "name": "DRC Region Free Plugin",
+  "summary": "Pairs a GamePad from any region",
+  "category": "controllers",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 412525417,
+    "name": "wiiu-env/drc_region_free_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "drc_region_free_plugin_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-bt-tool",
+  "name": "Wii BT Tool",
+  "summary": "Shows and edits the list of paired Bluetooth devices",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1078673933,
+    "name": "mardy/wii-bt-tool"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-bt-tool.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

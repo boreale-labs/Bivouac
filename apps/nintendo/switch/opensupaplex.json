@@ -25,6 +25,16 @@
       "console": "nds",
       "file": "OpenSupaplex.nds",
       "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "OpenSupaplex-wiiu.zip",
+      "kind": "rpx"
+    },
+    {
+      "console": "wii",
+      "file": "OpenSupaplex-wii.zip",
+      "kind": "dol"
     }
   ],
   "warns": [

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "funnymu-wii",
+  "name": "FunnyMu Wii",
+  "summary": "Plays CreatiVision games",
+  "category": "emulators",
+  "repository": {
+    "id": 139157959,
+    "name": "Wiimpathy/FunnyMu-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "FunnyMu_Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The BIOS of the console",
+  "reviewed": "2026-12-25"
+}

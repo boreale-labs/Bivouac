@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "pac-the-man-x",
+  "name": "Pac the Man X",
+  "summary": "Eat every dot of the maze, and draw your own levels",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1427501864,
+    "name": "quatric/PactheManX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pacx-switch.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "pacx-3ds.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wiiu",
+      "file": "pacx-wiiu.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "pacx-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "diibugger",
+  "name": "diibugger",
+  "summary": "Debugger, for consoles without Aroma",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 113809720,
+    "name": "jam1garner/diibugger-hbl"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "diibugger.elf",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

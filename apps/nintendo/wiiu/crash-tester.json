@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "crash-tester",
+  "name": "Crash Tester",
+  "summary": "Makes the Wii U crash on purpose, to test a crash handler",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1433782290,
+    "name": "JerrySM64/CafeCrashTest"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "cafecrashtest.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

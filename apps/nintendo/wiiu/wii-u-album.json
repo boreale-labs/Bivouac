@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-u-album",
+  "name": "Wii U Album",
+  "summary": "Shows, edits and sends to a phone the console's screenshots and videos",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1303289816,
+    "name": "Sudachi-E/WiiUAlbum"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUAlbum.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

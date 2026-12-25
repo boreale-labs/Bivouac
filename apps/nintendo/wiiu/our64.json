@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "our64",
+  "name": "Our64",
+  "summary": "Nintendo 64 emulator, with its picture drawn by the Wii U's graphics chip",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1442052452,
+    "name": "Ch0nbo/Our64"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "our64.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "screenshot-plugin",
+  "name": "Screenshot Plugin",
+  "summary": "Takes screenshots of the TV and of the GamePad",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 139346888,
+    "name": "wiiu-env/ScreenshotWUPS"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "screenshot_plugin_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

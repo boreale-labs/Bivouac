@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tev-gops-bench",
+  "name": "TEV GOPS Bench",
+  "summary": "Measures the speed of the Wii's graphics chip",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1482041026,
+    "name": "KostyaTheSon/tev-gops-bench"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "tev_gops_bench.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

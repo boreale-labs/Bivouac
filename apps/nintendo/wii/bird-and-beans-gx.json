@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bird-and-beans-gx",
+  "name": "Bird & Beans GX",
+  "summary": "Runs Bird & Beans on the Wii, from your copy of the game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1396696120,
+    "name": "cmyksoda/Bird-and-Beans-GX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Bird-and-Beans-GX.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of the game",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

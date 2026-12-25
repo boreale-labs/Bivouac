@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiuident",
+  "name": "WiiUIdent",
+  "summary": "Shows the model, the parts and the versions of the console",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 525560618,
+    "name": "GaryOderNichts/WiiUIdent"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiuident.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

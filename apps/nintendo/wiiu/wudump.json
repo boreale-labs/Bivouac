@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wudump",
+  "name": "wudump",
+  "summary": "Copies a Wii U disc, for consoles without Aroma",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 75452662,
+    "name": "FIX94/wudump"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wudump.elf",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "23.3 GB free on a card or a drive",
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

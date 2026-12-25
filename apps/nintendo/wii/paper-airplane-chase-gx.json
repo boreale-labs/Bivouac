@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "paper-airplane-chase-gx",
+  "name": "Paper Airplane Chase GX",
+  "summary": "Runs Paper Airplane Chase on the Wii, from your copy of the game",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1409395248,
+    "name": "cmyksoda/Paper-Airplane-Chase-GX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Paper-Airplane-Chase-GX.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of the game",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

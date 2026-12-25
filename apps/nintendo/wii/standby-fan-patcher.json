@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "standby-fan-patcher",
+  "name": "Standby Fan Patcher",
+  "summary": "Keeps the fan of an early Wii turning in standby",
+  "category": "system",
+  "purposes": [
+    "fan-control"
+  ],
+  "repository": {
+    "id": 1224431030,
+    "name": "abdelali221/Standby-Fan-Patcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "know": "It writes to the memory of the console.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

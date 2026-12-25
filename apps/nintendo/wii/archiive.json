@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "archiive",
+  "name": "Archiive",
+  "summary": "Browses the Internet Archive: videos, music, pictures and books",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1502785796,
+    "name": "giggles848/Archiive"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Archiive.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mochapayload",
+  "name": "MochaPayload",
+  "summary": "The custom firmware on which Aroma and Tiramisu run",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 259639700,
+    "name": "wiiu-env/MochaPayload"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MochaPayload_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

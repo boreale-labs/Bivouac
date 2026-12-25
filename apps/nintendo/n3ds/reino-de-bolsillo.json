@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "reino-de-bolsillo",
+  "name": "Reino de Bolsillo",
+  "summary": "Build a medieval town in a natural 3D world",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1484888324,
+    "name": "aitortellechear-3wiids64vitau/MEDIEVAL-VITA"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ReinoDeBolsillo.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wiiu",
+      "file": "ReinoDeBolsillo.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mpii3",
+  "name": "mpii3",
+  "summary": "Plays music with playlists and pictures that follow the sound",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1400540872,
+    "name": "S1mplector/mpii3"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mpii3-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "An early version",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "plumbers-dont-wear-ties",
+  "name": "Plumbers Don't Wear Ties",
+  "summary": "Plumbers Don't Wear Ties on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 428015919,
+    "name": "MaikelChan/PlumbersDontWearTies-SDL"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PlumbersDontWearTies-wiiu-*.zip",
+      "kind": "rpx"
+    },
+    {
+      "console": "wii",
+      "file": "PlumbersDontWearTies-Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

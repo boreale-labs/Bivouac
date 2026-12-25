@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "azahar-wiiu",
+  "name": "Azahar for Wii U",
+  "summary": "3DS emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1491179721,
+    "name": "perfcrash26/azahar_wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "azahar-exp6.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "Experimental: its page tells the speed of each game",
+  "reviewed": "2026-12-25"
+}

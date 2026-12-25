@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lightsout",
+  "name": "LightsOut",
+  "summary": "Turn off all the lights of the board",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 13487601,
+    "name": "jigpu/LightsOut"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "LightsOut_*_Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "polylatte",
+  "name": "PolyLatte",
+  "summary": "Plays PlayStation games at up to four times their resolution",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1508487776,
+    "name": "Etsitpab/PolyLatte"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PolyLatte-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cubecraft",
+  "name": "CubeCraft",
+  "summary": "Endless world of cubes",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 75664834,
+    "name": "camthesaxman/cubecraft"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "cubecraft-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "An early version",
+  "reviewed": "2026-12-25"
+}

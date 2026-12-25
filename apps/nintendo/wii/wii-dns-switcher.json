@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-dns-switcher",
+  "name": "Wii DNS Switcher",
+  "summary": "Changes the DNS of the saved Wi-Fi connections",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1352810252,
+    "name": "quatric/Wii-DNS-Switcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii-DNS-Switcher.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "title-switcher-plugin",
+  "name": "Title Switcher Plugin",
+  "summary": "Changes game from a menu, without going back to the Wii U Menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1115568875,
+    "name": "R11/WiiU_TitleSwitcherPlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TitleSwitcherPlugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "minimalauncher",
+  "name": "MinimaLauncher",
+  "summary": "Starts the disc straight away, from any region, with cheats",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter",
+    "cheats"
+  ],
+  "repository": {
+    "id": 20419625,
+    "name": "iGlitch/MinimaLauncher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "MinimaLauncher.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

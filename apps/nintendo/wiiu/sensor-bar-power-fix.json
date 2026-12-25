@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "sensor-bar-power-fix",
+  "name": "Sensor Bar Power Fix",
+  "summary": "Turns the sensor bar on as soon as the Wii U starts",
+  "category": "controllers",
+  "repository": {
+    "id": 1422936073,
+    "name": "Easy301/wiiu-sensor-bar-power-fix"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sensorbarfix-menubar.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

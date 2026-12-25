@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "silver-falls-freeze-fix",
+  "name": "Silver Falls Freeze Fix",
+  "summary": "Gets out of the freezes of the Silver Falls games",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1432474654,
+    "name": "kaitosan135/SilverFallsFreezeFix"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SilverFallsFreezeFix.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

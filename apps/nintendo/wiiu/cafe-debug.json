@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cafe-debug",
+  "name": "Cafe Debug",
+  "summary": "Shows why a homebrew crashed, and its messages from the computer",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1467285412,
+    "name": "sunryze-git/cafe-debug"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "cafe-debug-*-agent-installer.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

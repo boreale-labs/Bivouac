@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "memory-mapping-module",
+  "name": "Memory Mapping Module",
+  "summary": "Gives more memory to the modules and plugins of Aroma",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 267921115,
+    "name": "wiiu-env/MemoryMappingModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MemoryMappingModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

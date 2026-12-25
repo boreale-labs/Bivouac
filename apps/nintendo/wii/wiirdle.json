@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiirdle",
+  "name": "Wiirdle",
+  "summary": "Finds a five-letter word in six tries, a new one each day",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 477440611,
+    "name": "htv04/wiilove-wiirdle"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiirdle.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

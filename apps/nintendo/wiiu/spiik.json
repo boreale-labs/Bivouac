@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spiik",
+  "name": "Spiik",
+  "summary": "Starts a game in another region and language",
+  "category": "system",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 84652229,
+    "name": "marco-calautti/spiik"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "spiik.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

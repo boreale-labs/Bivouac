@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vboy-color-gx",
+  "name": "VBoy Color GX",
+  "summary": "Virtual Boy emulator that adds colours",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 1420118725,
+    "name": "cmyksoda/vbcgx"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "vbcgx-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

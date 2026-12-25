@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hbl2hbc",
+  "name": "hbl2hbc",
+  "summary": "Goes from the Homebrew Launcher straight to the Homebrew Channel",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 77988574,
+    "name": "FIX94/hbl2hbc"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "hbl2hbc.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

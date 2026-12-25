@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tcpgecko-aroma",
+  "name": "TCPGecko Aroma",
+  "summary": "Reads and changes the memory of a game from a computer",
+  "category": "mods",
+  "purposes": [
+    "memory-editor"
+  ],
+  "repository": {
+    "id": 980160493,
+    "name": "Teotia444/TCPGeckoAroma"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TCPGecko.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

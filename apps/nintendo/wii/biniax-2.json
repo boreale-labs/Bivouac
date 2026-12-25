@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "biniax-2",
+  "name": "Biniax-2",
+  "summary": "A quick puzzle game of pairs of symbols",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 139155052,
+    "name": "Wiimpathy/Biniax"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Biniax_wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

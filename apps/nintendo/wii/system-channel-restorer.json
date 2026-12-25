@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "system-channel-restorer",
+  "name": "System Channel Restorer",
+  "summary": "Puts back the Wii's own channels",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 812642884,
+    "name": "Naim2000/system-channel-restorer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "system-channel-restorer.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

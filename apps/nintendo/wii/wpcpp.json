@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wpcpp",
+  "name": "WPCPP",
+  "summary": "Computes the digits of pi",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 856054049,
+    "name": "DeltaResero/WPCPP"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WPCPP-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

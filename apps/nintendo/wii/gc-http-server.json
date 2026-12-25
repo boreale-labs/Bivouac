@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gc-http-server",
+  "name": "GC HTTP Server",
+  "summary": "Serves files from the console to a web browser",
+  "category": "network",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1130144336,
+    "name": "emukidid/gchttpserver"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gchttpserver-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

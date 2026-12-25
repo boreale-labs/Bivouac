@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiilink-patcher-wii",
+  "name": "WiiLink Patcher Wii",
+  "summary": "Prepares the WiiLink channels on the Wii, without a computer",
+  "category": "network",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1333919226,
+    "name": "Darksitomx/wii-link-hbc"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiilink-patcher-wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

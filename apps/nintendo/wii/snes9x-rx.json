@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snes9x-rx",
+  "name": "Snes9x RX",
+  "summary": "Super Nintendo emulator, based on Snes9x GX",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 163029016,
+    "name": "niuus/Snes9xRX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Snes9x-RX-Wii_vWiiChannel-SNRX.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

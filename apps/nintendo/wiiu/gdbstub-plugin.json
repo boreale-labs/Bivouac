@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gdbstub-plugin",
+  "name": "GDBStub Plugin",
+  "summary": "Lets a computer debug a Wii U program",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 603819990,
+    "name": "wiiu-env/gdbstub_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "gdbstub_plugin_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A USB serial cable",
+  "reviewed": "2026-12-25"
+}

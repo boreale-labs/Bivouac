@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tictactoe",
+  "name": "TicTacToe",
+  "summary": "Tic-tac-toe",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 55865352,
+    "name": "rw-r-r-0644/TicTacToe-WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "boot.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

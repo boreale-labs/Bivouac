@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiilink-account-linker",
+  "name": "WiiLink Account Linker",
+  "summary": "Links the Wii to a WiiLink account",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 840824015,
+    "name": "WiiLink24/AccountLinker"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "account_linker.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

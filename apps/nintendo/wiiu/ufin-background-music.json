@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ufin-background-music",
+  "name": "Ufin Background Music",
+  "summary": "Plays the music of a Jellyfin server while you play",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1508446573,
+    "name": "antu2010/Ufin-BGM"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Ufin-BGM-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

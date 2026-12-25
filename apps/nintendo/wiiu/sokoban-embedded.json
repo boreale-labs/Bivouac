@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sokoban-embedded",
+  "name": "Sokoban Embedded",
+  "summary": "Push every box to its place, over nineteen sets of levels",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1372462127,
+    "name": "joyrider3774/sokoban_embedded"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiU_Sokoban.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "Wii_Sokoban.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

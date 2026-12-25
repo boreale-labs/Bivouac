@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "roguewii",
+  "name": "RogueWii",
+  "summary": "Plays Rogue, the first dungeon crawler of its kind",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 194320603,
+    "name": "nebiun/rogueWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "rogueWii.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

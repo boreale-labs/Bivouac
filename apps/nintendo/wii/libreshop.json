@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "libreshop",
+  "name": "LibreShop",
+  "summary": "Finds and downloads homebrews from the Open Shop Channel",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 792877299,
+    "name": "OpenShopChannel/libreshop-client"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "libreshop.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

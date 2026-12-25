@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wuphax",
+  "name": "wuphax",
+  "summary": "Opens the Wii mode to homebrew from the Wii U",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 72362723,
+    "name": "FIX94/wuphax"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wuphax.elf",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "The HackMii installer",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

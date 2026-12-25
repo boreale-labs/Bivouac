@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gc-controller-test",
+  "name": "GC Controller Test",
+  "summary": "Tests GameCube controllers",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 18892941,
+    "name": "corenting/GC-Controller-Test"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-1-2.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "csm-installer",
+  "name": "csm-installer",
+  "summary": "Installs themes in the Wii menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 720545799,
+    "name": "Naim2000/csm-installer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "csm-installer.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

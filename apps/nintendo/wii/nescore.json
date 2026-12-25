@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nescore",
+  "name": "nescore",
+  "summary": "Plays NES games, with exact timing",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1444857154,
+    "name": "h2b7pfv6hc-eng/nescore"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "nescore-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

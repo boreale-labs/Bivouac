@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "function-patcher-module",
+  "name": "Function Patcher Module",
+  "summary": "Lets plugins change how the system behaves",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 270093142,
+    "name": "wiiu-env/FunctionPatcherModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "FunctionPatcherModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

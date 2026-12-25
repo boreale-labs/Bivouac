@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiustation",
+  "name": "WiiUStation",
+  "summary": "PlayStation emulator, with covers, cheats and RetroAchievements",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation",
+    "achievements"
+  ],
+  "repository": {
+    "id": 1466829368,
+    "name": "cassiojsl/WiiUStation"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUStation.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

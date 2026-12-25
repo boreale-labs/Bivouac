@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "homebrew-on-menu",
+  "name": "Homebrew on Menu",
+  "summary": "Shows the SD card's homebrews in the Wii U menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 223746775,
+    "name": "wiiu-env/homebrew_on_menu_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "homebrew_on_menu_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

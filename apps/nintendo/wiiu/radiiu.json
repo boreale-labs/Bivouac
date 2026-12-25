@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "radiiu",
+  "name": "RadiiU",
+  "summary": "Plays Internet radios",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1044068649,
+    "name": "dkosmari/RadiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "radiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

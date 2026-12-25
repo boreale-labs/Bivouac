@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pcsx-rearmed-upscaled",
+  "name": "PCSX ReARMed Upscaled",
+  "summary": "PlayStation emulator that sharpens the picture",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1492137074,
+    "name": "perfcrash26/pcsx_rearmed_wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "pcsx_player.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "Experimental: its page tells the speed of each game",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "parallax",
+  "name": "Parallax",
+  "summary": "A light web browser, still an early version",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1495591601,
+    "name": "Parallax-Browser/Parallax"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "parallax.rpx",
+      "kind": "rpx"
+    },
+    {
+      "console": "wii",
+      "file": "parallax.dol",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

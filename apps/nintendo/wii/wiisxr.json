@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiisxr",
+  "name": "WiiSXR",
+  "summary": "PlayStation emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 40320181,
+    "name": "Mystro256/wiisxr"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiiSXR-beta*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

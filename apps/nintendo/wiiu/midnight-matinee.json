@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "midnight-matinee",
+  "name": "Midnight Matinee",
+  "summary": "Run and shoot through a haunted park drawn like a 1930s cartoon",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1454610254,
+    "name": "efrain702/midnight-matinee"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "midnight_matinee.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

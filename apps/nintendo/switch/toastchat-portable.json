@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "toastchat-portable",
+  "name": "ToastChat Portable",
+  "summary": "Chats on ToastChat",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1359434691,
+    "name": "Breadboio/ToastChat-Portable"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ToastChat-Switch.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "ToastChat-3DS.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wii",
+      "file": "ToastChat-Wii-HBC.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

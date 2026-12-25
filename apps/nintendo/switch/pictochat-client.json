@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "pictochat-client",
+  "name": "PictoChat Client",
+  "summary": "Writes and draws in chat rooms that look like PictoChat",
+  "category": "network",
+  "purposes": [
+    "chat",
+    "drawing"
+  ],
+  "repository": {
+    "id": 1419909401,
+    "name": "quatric/PictoChat-Client"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PictoChat.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "PictoChat-3DS.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "PictoChat.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "PictoChat.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "PictoChat-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

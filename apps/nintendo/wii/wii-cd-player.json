@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-cd-player",
+  "name": "Wii CD Player",
+  "summary": "Plays audio CDs from a USB drive",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1436312788,
+    "name": "quatric/vibribbon-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "*-hbc.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A USB CD drive",
+  "reviewed": "2026-12-25"
+}

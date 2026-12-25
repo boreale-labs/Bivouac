@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bootmii-configuration-editor",
+  "name": "BootMii Configuration Editor",
+  "summary": "Edits the settings of BootMii",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 32199353,
+    "name": "dpembo/bootmiiconfigurationeditor"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Bootmii_cfg_ed.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

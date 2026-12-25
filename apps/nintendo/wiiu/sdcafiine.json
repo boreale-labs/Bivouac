@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdcafiine",
+  "name": "SDCafiine",
+  "summary": "Loads modified game files from the SD card",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 355229252,
+    "name": "wiiu-env/sdcafiine_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sdcafiine_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

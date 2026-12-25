@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "butter-and-jelly",
+  "name": "Butter and Jelly",
+  "summary": "Plays the films, series and music of a Jellyfin server",
+  "category": "streaming",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1360719240,
+    "name": "Horrible-Dev/ButterAndJelly"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "butterandjelly-*-wiiu.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

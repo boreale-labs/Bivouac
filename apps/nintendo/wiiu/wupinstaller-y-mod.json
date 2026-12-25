@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wupinstaller-y-mod",
+  "name": "WUP Installer Y Mod",
+  "summary": "Installs the user's own packages from the SD card, several at once",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 71523041,
+    "name": "Yardape8000/wupinstaller"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wupinstaller.y.mod.*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

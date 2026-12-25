@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "twwhd-randomizer",
+  "name": "The Wind Waker HD Randomizer",
+  "summary": "Shuffles the items of The Wind Waker HD, on the console itself",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 359919201,
+    "name": "SuperDude88/TWWHD-Randomizer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wwhd_rando.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The game",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "splashscreen-module",
+  "name": "Splashscreen Module",
+  "summary": "Shows a picture of your choice while Aroma starts",
+  "category": "themes",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 824882864,
+    "name": "wiiu-env/SplashscreenModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SplashscreenModule_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

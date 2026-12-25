@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "usb-loader-gx-riivolution-edition",
+  "name": "USB Loader GX Riivolution Edition",
+  "summary": "A version of USB Loader GX that applies Riivolution mods",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1318011400,
+    "name": "KakarottoCake/usbloadergx-riivolution"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

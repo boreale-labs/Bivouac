@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiucertplugin",
+  "name": "Wii U Root Certificate Plugin",
+  "summary": "Lets the browser open secure sites again, with up-to-date certificates",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1005056457,
+    "name": "auggeeo/WiiUCertPlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUCertPlugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

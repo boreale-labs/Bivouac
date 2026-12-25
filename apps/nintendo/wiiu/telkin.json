@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "telkin",
+  "name": "Telkin",
+  "summary": "Loads mods into Wii U games as they start",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1075172824,
+    "name": "Zenith-Team/Telkin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Telkin-Aroma.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

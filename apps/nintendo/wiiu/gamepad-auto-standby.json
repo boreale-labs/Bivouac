@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-auto-standby",
+  "name": "GamePad Auto Standby",
+  "summary": "Puts the GamePad to sleep or turns it off when it is not used",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 607658399,
+    "name": "Lynx64/GamepadAutoStandby"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "gamepad_auto_standby.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

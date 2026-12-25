@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pacman-ishu",
+  "name": "PacMan-ishU",
+  "summary": "A variation on Pac-Man",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 918265811,
+    "name": "MartinButlerAAA/PacMan-ishU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PacMan-ishU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

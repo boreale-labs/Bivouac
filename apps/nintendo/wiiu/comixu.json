@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "comixu",
+  "name": "ComixU",
+  "summary": "Reads comics, with the GamePad held upright",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 983197300,
+    "name": "Slushi-Github/ComixU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ComixUApp.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

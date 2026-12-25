@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sonic-3-a-i-r-plus",
+  "name": "Sonic 3 A.I.R. Plus",
+  "summary": "Plays a remastered Sonic 3 from the files of your own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1183765024,
+    "name": "PortPak/sonic3air-plus"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sonic3air.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "reviewed": "2026-12-25"
+}

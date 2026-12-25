@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wiiu-usb-loader-plugin",
+  "name": "Wii U USB Loader Plugin",
+  "summary": "Shows in the Wii U Menu games kept on an ordinary USB drive",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1498523709,
+    "name": "sw684/WiiU-USB-Loader-Plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUUSBLoader.wps",
+      "kind": "wps"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

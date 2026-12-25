@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "riibootmii",
+  "name": "RiibootMii",
+  "summary": "Restarts or turns off the console with a button combination",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 1138677333,
+    "name": "Sudachi-E/RiiBootMii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RiibootMii.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

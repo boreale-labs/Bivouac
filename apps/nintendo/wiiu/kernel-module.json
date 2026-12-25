@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kernel-module",
+  "name": "Kernel Module",
+  "summary": "Gives the modules of Aroma access to the kernel",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 267682776,
+    "name": "wiiu-env/KernelModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "KernelModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

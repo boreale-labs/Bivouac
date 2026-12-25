@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "godmodeu",
+  "name": "GodModeU",
+  "summary": "Text-mode file manager that reaches every part of the Wii U",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1416192144,
+    "name": "quatric/GodModeU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GodModeU.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "Changing the system memory can stop the console from starting.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yasnd-wiiu",
+  "name": "YASND-WiiU",
+  "summary": "Backs up the console's internal memory",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1496484478,
+    "name": "rufotheone-fr/YASND-WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "YASND-WiiU-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

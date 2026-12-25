@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cafefetch",
+  "name": "CafeFetch",
+  "summary": "Shows the console's details in the manner of fastfetch",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1504237873,
+    "name": "Kaydn913/CafeFetch"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CafeFetch.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "iwbtg-music-video",
+  "name": "I Wanna Be the Guy, the music video",
+  "summary": "An animated music video, played by the Wii",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1190184503,
+    "name": "xOx-Liy-Codez-XD-oXo/guy"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "guy_1-0.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

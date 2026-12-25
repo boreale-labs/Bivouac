@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sd-mii",
+  "name": "SD Mii",
+  "summary": "Tests the SD card slot without writing to the card",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1312914508,
+    "name": "urbanshadow/sd-mii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "sd-mii-v*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

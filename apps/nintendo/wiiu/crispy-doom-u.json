@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "crispy-doom-u",
+  "name": "Crispy Doom U",
+  "summary": "Doom on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 348564206,
+    "name": "thearst3rd/crispy-doom-u"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "crispy-doom-*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "btaudio",
+  "name": "BTAudio",
+  "summary": "Sends the sound to Bluetooth headphones, and connects controllers like Bloopair",
+  "category": "media",
+  "purposes": [
+    "bluetooth-audio",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1429010917,
+    "name": "Skyler-xiao/BTAudio"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "BTAudio_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

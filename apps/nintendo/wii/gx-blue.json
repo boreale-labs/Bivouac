@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "gx-blue",
+  "name": "GX Blue",
+  "summary": "Animated menu for Wii games, based on USB Loader GX",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1511659092,
+    "name": "thatOPdude/GX-Blue"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GX-Blue-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

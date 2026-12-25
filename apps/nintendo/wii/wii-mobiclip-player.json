@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-mobiclip-player",
+  "name": "Wii Mobiclip Player",
+  "summary": "Plays Mobiclip videos and Flipnotes without converting them",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1283348674,
+    "name": "quatric/wii-mobiclip-player"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-mobiclip-player.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

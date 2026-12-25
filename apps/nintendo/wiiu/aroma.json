@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "aroma",
+  "name": "Aroma",
+  "summary": "Environment that opens the Wii U to homebrews, plugins and modules",
+  "category": "system",
+  "purposes": [
+    "custom-firmware",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 530670260,
+    "name": "wiiu-env/Aroma"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "aroma-*.zip",
+      "kind": "wms"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

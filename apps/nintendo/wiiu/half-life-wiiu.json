@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "half-life-wiiu",
+  "name": "Half-Life for Wii U",
+  "summary": "Half-Life on a rebuilt engine, with its two add-ons",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1418183100,
+    "name": "NanoBunTV/Wii-U-Half-Life"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Wii-U-Half-Life-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "reviewed": "2026-12-25"
+}

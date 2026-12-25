@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "wii-u-kiosk-homebrew",
+  "name": "Wii U Kiosk Homebrew",
+  "summary": "Rewritten apps for the menu of a Wii U shop kiosk",
+  "category": "system",
+  "repository": {
+    "id": 1338356211,
+    "name": "pumpk-bit/Wii-U-Kiosk-Homebrew"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "All-In-One.zip",
+      "kind": "wup"
+    }
+  ],
+  "needs": "A Wii U shop kiosk",
+  "reviewed": "2026-12-25"
+}

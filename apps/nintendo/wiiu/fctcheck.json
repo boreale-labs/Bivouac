@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fctcheck",
+  "name": "FCTCheck",
+  "summary": "Looks for leftover factory data in the Wii U",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1215440035,
+    "name": "Spletz47/FCTCheck"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "FCTCheck.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

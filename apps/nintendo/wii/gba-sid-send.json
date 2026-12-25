@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gba-sid-send",
+  "name": "GBA SID Send",
+  "summary": "Sends Commodore 64 music to a Game Boy Advance",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 109548904,
+    "name": "FIX94/GBA-SID-Send"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GBA-SID-Send_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

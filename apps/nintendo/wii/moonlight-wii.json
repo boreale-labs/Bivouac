@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-wii",
+  "name": "Moonlight Wii",
+  "summary": "Plays the games of a computer over the network",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1356620850,
+    "name": "lint-os/moonlight-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "moonlight-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Sunshine or GeForce Experience on the computer",
+  "reviewed": "2026-12-25"
+}

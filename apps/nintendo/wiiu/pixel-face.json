@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pixel-face",
+  "name": "Pixel-Face",
+  "summary": "A face on the GamePad that answers questions",
+  "category": "media",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1445653559,
+    "name": "Hendrik03/pixel-face-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "pixel-face.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An AI server compatible with OpenAI's",
+  "reviewed": "2026-12-25"
+}

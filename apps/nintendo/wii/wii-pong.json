@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-pong",
+  "name": "Wii Pong",
+  "summary": "Pong for two players",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 914109427,
+    "name": "RiceTheDev/wii-pong"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Compiled.Build.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

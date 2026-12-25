@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "haltfix",
+  "name": "HaltFix",
+  "summary": "Restarts the Wii U after a game crash",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 674934915,
+    "name": "shutterbug2000/HaltFix"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HaltFix.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

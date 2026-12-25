@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii88",
+  "name": "wii88",
+  "summary": "Plays PC-8801 computer games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-98"
+  ],
+  "repository": {
+    "id": 98914767,
+    "name": "jpzm/wii88"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii88-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The ROM of the computer",
+  "reviewed": "2026-12-25"
+}

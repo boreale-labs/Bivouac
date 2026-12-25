@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wiiforce",
+  "name": "WiiForce",
+  "summary": "Plays GeForce NOW games on the Wii",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1507352220,
+    "name": "ImperioYoshi363/WiiForce"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiForce-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Experimental",
+  "reviewed": "2026-12-25"
+}

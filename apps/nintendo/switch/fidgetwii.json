@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "fidgetwii",
+  "name": "FidgetWii",
+  "summary": "A fidget spinner to flick, shake and colour",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1419300861,
+    "name": "quatric/FidgetWii"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FidgetSwitch.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "Fidget3DS.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "FidgetDS.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "FidgetWiiU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

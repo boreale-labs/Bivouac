@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wiiflow-lite",
+  "name": "WiiFlow Lite",
+  "summary": "Shows Wii, GameCube and other games as a wall of covers",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 144065000,
+    "name": "Fledge68/WiiFlow_Lite"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiiflow_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

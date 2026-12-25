@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "menutextpatcher",
+  "name": "MenuTextPatcher",
+  "summary": "Changes the texts of the Wii U menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 686509948,
+    "name": "literally2084/MenuTextPatcher-plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "menutextpatcher-plugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

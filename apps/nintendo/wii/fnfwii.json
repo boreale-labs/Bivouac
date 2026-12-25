@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fnfwii",
+  "name": "FNFWii",
+  "summary": "Plays Friday Night Funkin', arrow by arrow",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1447668084,
+    "name": "quatric/FNFWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "FNFWii.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

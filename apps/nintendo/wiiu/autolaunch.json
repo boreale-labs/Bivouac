@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autolaunch",
+  "name": "AutoLaunch",
+  "summary": "Starts a game or a homebrew when the console turns on",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1478871259,
+    "name": "Skyler-xiao/WiiU-AutoLaunch"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AutoLaunch_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

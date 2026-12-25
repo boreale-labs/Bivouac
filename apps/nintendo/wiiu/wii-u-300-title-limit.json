@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-300-title-limit",
+  "name": "Wii U 300-Title Limit",
+  "summary": "Shows more than 300 titles in the Wii U Menu",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1358199719,
+    "name": "haimbilia/WiiU-300-Limit-Circumvention"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUMenuTitleLimit-*.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

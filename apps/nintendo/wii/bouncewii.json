@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bouncewii",
+  "name": "BounceWii",
+  "summary": "A Wii logo bounces around the screen, with several themes",
+  "category": "games",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 394101759,
+    "name": "Greeg0/BounceWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "BounceWii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

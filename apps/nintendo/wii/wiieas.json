@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiieas",
+  "name": "WiiEAS",
+  "summary": "Shows the emergency alerts of the United States like a cable TV",
+  "category": "network",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1329147920,
+    "name": "cmyksoda/WiiEAS"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiEAS.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

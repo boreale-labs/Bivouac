@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ledheadwii",
+  "name": "ledHeadWii",
+  "summary": "The electronic pocket games of the 1970s",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 243046301,
+    "name": "nebiun/ledHeadWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ledHeadWii_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

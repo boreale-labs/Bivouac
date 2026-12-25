@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hid-test",
+  "name": "HID-TEST",
+  "summary": "Shows what a USB controller sends",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 64877075,
+    "name": "Maschell/hid_test"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "release.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

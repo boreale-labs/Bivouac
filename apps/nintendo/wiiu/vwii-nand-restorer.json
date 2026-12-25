@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vwii-nand-restorer",
+  "name": "vWii NAND Restorer",
+  "summary": "Restores a backup of the Wii mode's memory",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 250520830,
+    "name": "GaryOderNichts/vWii-NAND-Restorer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "vwii-nand-restorer.elf",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "A backup of that console and its keys",
+  "know": "Its author recommends vWii Decaffeinator instead",
+  "reviewed": "2026-12-25"
+}

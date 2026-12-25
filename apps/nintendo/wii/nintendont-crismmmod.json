@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nintendont-crismmmod",
+  "name": "Nintendont CrisMMMod",
+  "summary": "Nintendont with the GameCube's start screen, backgrounds, music and themes",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 328519199,
+    "name": "Special-Niewbie/Nintendont-CrisMMMod"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

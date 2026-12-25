@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rift-store",
+  "name": "Rift Store",
+  "summary": "Finds, installs and updates homebrews from the RiftWii catalogue",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1472654366,
+    "name": "RiftWii/rift-store"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "rift-store-wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

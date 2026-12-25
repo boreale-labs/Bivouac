@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wii-bad-apple-player",
+  "name": "Wii Bad Apple Player",
+  "summary": "Plays the Bad Apple animation",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1144314296,
+    "name": "Axolat000/BadApple-wii-homebrew"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "BadAppleWii.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

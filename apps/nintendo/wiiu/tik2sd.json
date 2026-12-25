@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tik2sd",
+  "name": "tik2sd",
+  "summary": "Copies the console's tickets to the SD card",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 75020162,
+    "name": "FIX94/tik2sd"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "tik2sd.elf",
+      "kind": "hbl"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fuse-wii",
+  "name": "Fuse Wii",
+  "summary": "Plays ZX Spectrum games",
+  "category": "emulators",
+  "repository": {
+    "id": 1431497022,
+    "name": "jfroco/fuse"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

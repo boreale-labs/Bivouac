@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wup-network-installer-gx2",
+  "name": "WUP Network Installer GX2",
+  "summary": "Installs titles from the SD card or a shared network folder",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1477603540,
+    "name": "Zwiebelo/wup-network-installer-gx2"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wup_network_installer_gx2.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

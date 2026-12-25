@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "grabmii",
+  "name": "GrabMii",
+  "summary": "Saves, restores and converts Miis",
+  "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 1433616520,
+    "name": "DevNull-l1r/GrabMii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GrabMii.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

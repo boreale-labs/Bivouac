@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-channel-creator",
+  "name": "Wii Channel Creator",
+  "summary": "Makes a Wii channel that opens a homebrew",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1502499636,
+    "name": "MegaCode111REAL/Wii-Channel-Creator"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiChannelCreator-HBC.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

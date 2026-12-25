@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hokakucafe",
+  "name": "HokakuCafe",
+  "summary": "Records the network traffic of the Wii U",
+  "category": "network",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 461918436,
+    "name": "PretendoNetwork/HokakuCafe"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HokakuCafe.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "know": "Its captures hold account tokens: do not share them.",
+  "reviewed": "2026-12-25"
+}

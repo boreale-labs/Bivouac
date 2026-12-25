@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-system-info",
+  "name": "Wii System Info",
+  "summary": "Shows the details of the Wii",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1031075055,
+    "name": "Naim2000/wii-system-info"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-system-info.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

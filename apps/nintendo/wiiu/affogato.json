@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "affogato",
+  "name": "Affogato",
+  "summary": "Uses a USB mouse and keyboard as a Wii Remote",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1496882216,
+    "name": "jakershaker1/Affogato"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "affogato.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

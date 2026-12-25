@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "empty-slot-creator",
+  "name": "Empty Slot Creator",
+  "summary": "Makes shortcuts that look like an empty slot of the Wii menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1439170784,
+    "name": "cmyksoda/empty-slot-creator"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "EmptySlotCreator-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "titiritero",
+  "name": "Titiritero",
+  "summary": "Shows the GamePad in a phone's browser, to play, open games and send files",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1424922751,
+    "name": "iCleyvin/titiritero"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "titiritero.wps",
+      "kind": "wps"
+    }
+  ],
+  "know": "It opens a server on the home network",
+  "reviewed": "2026-12-25"
+}

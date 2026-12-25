@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nimble",
+  "name": "Nimble",
+  "summary": "Lets the Wii U receive the background content of Pretendo",
+  "category": "network",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 402237665,
+    "name": "PretendoNetwork/Nimble"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "30_nimble.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

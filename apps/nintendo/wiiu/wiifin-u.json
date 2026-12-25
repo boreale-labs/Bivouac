@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiifin-u",
+  "name": "WiiFin U",
+  "summary": "Plays the films, series and music of a Jellyfin server",
+  "category": "streaming",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1454447469,
+    "name": "fabienmillet/WiiFinU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiFinU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

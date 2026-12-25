@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fce-ultra-rx",
+  "name": "FCE Ultra RX",
+  "summary": "Plays NES games, with extra palettes and picture settings",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 164261815,
+    "name": "niuus/FCEUltraRX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "FCEUltraRX-*[0-9].zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

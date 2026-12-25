@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cafemp",
+  "name": "CaféMP",
+  "summary": "Plays videos and music from the SD card",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 967069582,
+    "name": "whateveritwas/cafemp"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "cafemp.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "Experimental",
+  "reviewed": "2026-12-25"
+}

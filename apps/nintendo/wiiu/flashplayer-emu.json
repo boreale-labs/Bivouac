@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flashplayer-emu",
+  "name": "Flashplayer Emu",
+  "summary": "Plays your Flash games, with Ruffle",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1441254419,
+    "name": "Charliebear31/wiiuflashplayer-emu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "flashplayeremu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

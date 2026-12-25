@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "utheme",
+  "name": "UTheme",
+  "summary": "Finds, previews and installs themes for the Wii U menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1097517039,
+    "name": "Xziip/UTheme"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "UTheme.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

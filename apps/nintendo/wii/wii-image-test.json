@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-image-test",
+  "name": "Wii Image Test",
+  "summary": "A first test program that shows a picture",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 18469485,
+    "name": "jamessucla/wii-imagetest"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

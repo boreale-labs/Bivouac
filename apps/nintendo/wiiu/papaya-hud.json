@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "papaya-hud",
+  "name": "Papaya HUD",
+  "summary": "Shows the time, the frame rate and the console's load over games",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 825221530,
+    "name": "dkosmari/Papaya-HUD"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "papaya-hud.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

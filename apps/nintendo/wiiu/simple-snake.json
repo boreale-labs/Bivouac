@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "simple-snake",
+  "name": "Simple Snake",
+  "summary": "Snake",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 249080607,
+    "name": "ulquiorra-dev/Simple_SDL_Snake_WiiU_Port"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SimpleSDLSnake.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "menu-sort-aroma",
+  "name": "Menu Sort Aroma",
+  "summary": "Sorts the Wii U menu by name",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1292957254,
+    "name": "Yirr777/menu_sort-aroma"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "menu_sort_aroma.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

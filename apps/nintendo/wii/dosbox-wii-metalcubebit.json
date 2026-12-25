@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dosbox-wii-metalcubebit",
+  "name": "DOSBox Wii MetalCubeBit",
+  "summary": "Plays MS-DOS games from a list, without typing commands",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1505192275,
+    "name": "humbertinione/dosbox-wii-metalcubebit"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "DOSBoxWii_MetalCubeBit_*_SD.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

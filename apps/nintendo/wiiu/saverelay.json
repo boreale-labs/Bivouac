@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "saverelay",
+  "name": "SaveRelay",
+  "summary": "Passes saves between your consoles over the home network",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1487668264,
+    "name": "jnsoso/SaveRelay"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "saverelay.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

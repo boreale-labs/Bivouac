@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "padcon",
+  "name": "Padcon",
+  "summary": "Turns off the GamePad's screen and keeps its buttons",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 154817549,
+    "name": "WiiDatabase/Padcon-Plugin-Mod"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "padcon-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

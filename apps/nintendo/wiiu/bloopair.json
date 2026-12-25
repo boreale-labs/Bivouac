@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bloopair",
+  "name": "Bloopair",
+  "summary": "Connects the controllers of other consoles over Bluetooth",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 407826864,
+    "name": "GaryOderNichts/Bloopair"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Bloopair_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

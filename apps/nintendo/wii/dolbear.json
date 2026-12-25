@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dolbear",
+  "name": "Dolbear",
+  "summary": "A small game about a bear, the first of its author",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 520030023,
+    "name": "Sevenanths/dolbear"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "dolbear-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

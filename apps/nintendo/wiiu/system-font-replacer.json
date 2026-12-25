@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "system-font-replacer",
+  "name": "System Font Replacer",
+  "summary": "Replaces the system's font until the console restarts",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 840550059,
+    "name": "dkosmari/System-Font-Replacer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "system-font-replacer.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

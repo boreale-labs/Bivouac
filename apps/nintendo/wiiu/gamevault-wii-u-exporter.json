@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamevault-wii-u-exporter",
+  "name": "GameVault Wii U Exporter",
+  "summary": "Writes the list of installed games to a file for GameVault",
+  "category": "files",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1460675419,
+    "name": "domhit/GameVault-WiiU-Exporter"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GameVault-WiiU-Exporter.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

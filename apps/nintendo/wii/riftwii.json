@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "riftwii",
+  "name": "RiftWii",
+  "summary": "Menu for Wii and GameCube games, channels and homebrews, with mods and cheats",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "game-mods",
+    "cheats",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1378858500,
+    "name": "KakarottoCake/Riftwii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "riftwii.dol",
+      "kind": "dol"
+    }
+  ],
+  "know": "It can also fetch homebrews from its own store",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

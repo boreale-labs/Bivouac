@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "karaoke-party-u",
+  "name": "Karaoke Party U",
+  "summary": "Sing along to your own UltraStar songs",
+  "category": "games",
+  "purposes": [
+    "rhythm-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1509230410,
+    "name": "ZuppiGames/Karaoke-Party-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "karaoke-party-u.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "udpih",
+  "name": "UDPIH",
+  "summary": "Repairs a Wii U that no longer starts, from its USB port",
+  "repository": {
+    "id": 500475319,
+    "name": "GaryOderNichts/udpih"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "udpih_pico.uf2"
+    },
+    {
+      "runs_on": "board",
+      "file": "udpih_pico2.uf2"
+    },
+    {
+      "runs_on": "board",
+      "file": "udpih_esp32-s2.zip"
+    },
+    {
+      "runs_on": "board",
+      "file": "udpih_esp32-s3.zip"
+    }
+  ],
+  "serves": [
+    "wiiu"
+  ]
+}

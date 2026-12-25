@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rpx-loading-module",
+  "name": "RPX Loading Module",
+  "summary": "Lets Aroma start programs kept on the SD card",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 325894853,
+    "name": "wiiu-env/RPXLoadingModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RPXLoadingModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

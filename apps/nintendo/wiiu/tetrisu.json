@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tetrisu",
+  "name": "TetrisU",
+  "summary": "Falling blocks to fit together",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 249859006,
+    "name": "ulquiorra-dev/SDL_TETRIS_WiiU_Port"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TetrisU.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

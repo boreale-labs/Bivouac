@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xyzzy-mod",
+  "name": "Xyzzy Mod",
+  "summary": "Saves the keys of your own Wii to a file",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 64581030,
+    "name": "DarkMatterCore/xyzzy-mod"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "xyzzy-mod_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

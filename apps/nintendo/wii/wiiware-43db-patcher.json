@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wiiware-43db-patcher",
+  "name": "WiiWare 43DB Patcher",
+  "summary": "Shows WiiWare in full screen on a Wii U",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 274823833,
+    "name": "DarkMatterCore/ww-43db-patcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ww-43db-patcher_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "It changes the menu of the Wii mode.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

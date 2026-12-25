@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "titles-sorter",
+  "name": "Titles Sorter",
+  "summary": "Sorts the Wii U menu, with a preview first",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1446647318,
+    "name": "Apache811/WiiU-Titles-Sorter"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TitlesSorted-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

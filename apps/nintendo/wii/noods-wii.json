@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "noods-wii",
+  "name": "NooDS Wii",
+  "summary": "Plays Nintendo DS games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1293109524,
+    "name": "radicalten/NooDS-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "NooDS-Wii-v3pt1.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The BIOS and firmware of a Nintendo DS",
+  "reviewed": "2026-12-25"
+}

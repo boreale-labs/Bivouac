@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wii-heimdall",
+  "name": "Wii Heimdall",
+  "summary": "Writes firmware to a Samsung phone from the Wii",
+  "category": "system",
+  "repository": {
+    "id": 1158208538,
+    "name": "tbriggs123-byte/Wii-heimdall"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "heim.1.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

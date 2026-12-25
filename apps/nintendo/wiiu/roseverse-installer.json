@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "roseverse-installer",
+  "name": "Roséverse Installer",
+  "summary": "Connects the Wii U to Roséverse, or back to Pretendo",
+  "category": "network",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1237036393,
+    "name": "Project-Rose/Roseverse-Installer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "roseverse_installer.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

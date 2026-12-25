@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "turbiine",
+  "name": "Turbiine",
+  "summary": "Repeats a button by itself while it is held",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 858450253,
+    "name": "dkosmari/Turbiine"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "turbiine.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

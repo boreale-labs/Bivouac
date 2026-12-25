@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-rumble-tester",
+  "name": "Wii U Rumble Tester",
+  "summary": "Tests the GamePad's rumble",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 348169086,
+    "name": "Fangal-Airbag/WiiU-Rumble-Tester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Rumble_Tester.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

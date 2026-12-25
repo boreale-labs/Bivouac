@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "text-snak",
+  "name": "Text-Snak",
+  "summary": "Snake, drawn with letters",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1208670276,
+    "name": "Nj1Fr0mScratch/Text-Snak"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "TextSnak.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

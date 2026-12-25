@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "savemii-wut",
+  "name": "SaveMii WUT Port",
+  "summary": "Backs up and restores the saves of the Wii U and its Wii mode",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 466604838,
+    "name": "Xpl0itU/savemii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SaveMiiModWUTPort-Aroma.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiunx2",
+  "name": "WiiUNX2",
+  "summary": "Menu for games and homebrews, in one row, inspired by the Switch 2",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1436391338,
+    "name": "Wiirizon/WiiUNX2"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUNX2-menu-*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

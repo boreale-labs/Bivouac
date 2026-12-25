@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "content-redirection-module",
+  "name": "Content Redirection Module",
+  "summary": "Lets plugins replace the files of a game",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 481741358,
+    "name": "wiiu-env/ContentRedirectionModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ContentRedirectionModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

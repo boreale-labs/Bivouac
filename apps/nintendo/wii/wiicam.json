@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiicam",
+  "name": "WiiCam",
+  "summary": "Takes photos and videos with a USB camera",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1428889464,
+    "name": "cmyksoda/WiiCam"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiCam-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "One of the cameras listed on its page",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dreampresent",
+  "name": "Dreampresent",
+  "summary": "Shows a presentation, written as a text file, from the console",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 711334186,
+    "name": "yujiyokoo/dreampresent-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "dreampresent-wii.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

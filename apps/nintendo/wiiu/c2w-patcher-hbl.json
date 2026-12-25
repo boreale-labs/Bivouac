@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "c2w-patcher-hbl",
+  "name": "C2W Patcher",
+  "summary": "Lets the Wii part of the Wii U run at full speed until it is turned off",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 105121490,
+    "name": "FIX94/c2w_patcher"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "c2w_patcher_*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

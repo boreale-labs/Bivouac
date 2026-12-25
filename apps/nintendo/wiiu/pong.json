@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pong",
+  "name": "Pong",
+  "summary": "Pong",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1285127146,
+    "name": "youdontknowmeaf/pong-sdl1.2"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "pong_u.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

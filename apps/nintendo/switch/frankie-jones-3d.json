@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "frankie-jones-3d",
+  "name": "Frankie Jones 3D",
+  "summary": "Explore a first-person world drawn as in the days of MS-DOS",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1485585661,
+    "name": "axelei/fjones"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fjones-*-switch.zip"
+    },
+    {
+      "console": "n3ds",
+      "file": "fjones-*-3ds.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wii",
+      "file": "fjones-*-wii.zip",
+      "kind": "dol"
+    },
+    {
+      "console": "ps4",
+      "file": "fjones-*-ps4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

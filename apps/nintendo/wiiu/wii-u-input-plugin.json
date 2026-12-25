@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-input-plugin",
+  "name": "Wii U Input Plugin",
+  "summary": "Uses one kind of controller in place of another",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1497155403,
+    "name": "Awesome-guyy/WiiUInputPlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUInputPlugin.*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

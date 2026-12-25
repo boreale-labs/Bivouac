@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "uforce",
+  "name": "UForce",
+  "summary": "Plays GeForce NOW games on the TV and the GamePad",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1492059685,
+    "name": "ImperioYoshi363/UForce"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "uforce.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

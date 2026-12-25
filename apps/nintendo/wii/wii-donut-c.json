@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-donut-c",
+  "name": "Wii-donut.c",
+  "summary": "A turning donut made of text",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 280067135,
+    "name": "AndrewPiroli/Wii-donut.c"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii_release.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

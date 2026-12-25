@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiixplorer-wupc",
+  "name": "WiiXplorer WUPC",
+  "summary": "A version of WiiXplorer that takes a Wii U Pro Controller",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 504319682,
+    "name": "saulfabregwiivc/wiixplorer-wupc"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiXplorer+WUPC+UStealth-*-saulfabreg.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

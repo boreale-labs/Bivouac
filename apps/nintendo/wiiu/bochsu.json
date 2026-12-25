@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bochsu",
+  "name": "BochsU",
+  "summary": "Runs the systems of old PCs, slowly",
+  "category": "emulators",
+  "repository": {
+    "id": 1273853650,
+    "name": "MaxNiftyNine/BochsU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

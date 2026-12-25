@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-swiss-booter",
+  "name": "Wii Swiss Booter",
+  "summary": "Starts Swiss or another GameCube program from the Wii",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 891443638,
+    "name": "pyorot/wii-swiss-booter"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-swiss-booter.7z",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "wiibeam-for-home-assistant",
+  "name": "WiiBeam for Home Assistant",
+  "summary": "Installs copies of your own Wii discs, prepared by Home Assistant",
+  "category": "system",
+  "purposes": [
+    "home-automation",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1504416146,
+    "name": "prodromospapaS/WiiBeamAppHAOS"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiibeam.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Home Assistant server",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

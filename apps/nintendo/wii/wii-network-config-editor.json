@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-network-config-editor",
+  "name": "Wii Network Config Editor",
+  "summary": "Changes the Wi-Fi settings without the Wii menu",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 651988057,
+    "name": "Bazmoc/Wii-Network-Config-Editor"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WNCE.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

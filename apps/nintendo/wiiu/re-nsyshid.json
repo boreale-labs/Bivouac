@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "re-nsyshid",
+  "name": "re_nsyshid",
+  "summary": "Stands in for the Skylanders, Disney Infinity and LEGO Dimensions portals",
+  "category": "games",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 958207251,
+    "name": "deReeperJosh/re_nsyshid"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "re_nsyshid.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "The game and copies of your own figures",
+  "know": "Work in progress",
+  "reviewed": "2026-12-25"
+}

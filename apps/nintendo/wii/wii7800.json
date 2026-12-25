@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii7800",
+  "name": "Wii7800",
+  "summary": "Plays Atari 7800 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 37587768,
+    "name": "raz0red/wii7800"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii7800-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

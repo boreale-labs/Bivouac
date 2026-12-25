@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "inti3ds",
+  "name": "Inti3DS",
+  "summary": "Tries to play Nintendo 3DS games, still an experiment",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1506259232,
+    "name": "ClaudiWolf2056/Inti3DS"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Inti3DS.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

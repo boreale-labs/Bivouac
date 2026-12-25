@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-time-changer",
+  "name": "Wii Time Changer",
+  "summary": "Sets the console's date and time",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1331721818,
+    "name": "AlvaroEPena/wii-time-changer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-time-changer-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

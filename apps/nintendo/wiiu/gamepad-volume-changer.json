@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-volume-changer",
+  "name": "Gamepad Volume Changer",
+  "summary": "Changes the GamePad's volume without its slider",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 625736165,
+    "name": "Fangal-Airbag/Gamepad-Volume-Changer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Gamepad-Volume-Changer.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

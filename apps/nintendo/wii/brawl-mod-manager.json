@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brawl-mod-manager",
+  "name": "Brawl Mod Manager",
+  "summary": "Sorts the mods of Super Smash Bros. Brawl on the SD card",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1451983645,
+    "name": "kamenriderspider1-coder/Brawl-mod-manager-"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "brawl-mod-manager-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

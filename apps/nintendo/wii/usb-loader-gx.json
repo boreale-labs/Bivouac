@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "usb-loader-gx",
+  "name": "USB Loader GX",
+  "summary": "Menu for Wii and GameCube games on a USB drive or SD card",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "cheats",
+    "game-images"
+  ],
+  "repository": {
+    "id": 204522898,
+    "name": "wiidev/usbloadergx"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "usbloadergx_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

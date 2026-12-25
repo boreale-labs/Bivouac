@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiimednafen",
+  "name": "WiiMednafen",
+  "summary": "Plays games of several older consoles, from the Mednafen emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-engine",
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 37552013,
+    "name": "raz0red/wii-mednafen"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiimednafen-*_pre.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

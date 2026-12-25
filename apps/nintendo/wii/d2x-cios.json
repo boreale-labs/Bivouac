@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "d2x-cios",
+  "name": "d2x cIOS",
+  "summary": "System module that homebrews use to read games and accessories over USB",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 584173691,
+    "name": "wiidev/d2x-cios"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "*-vWii.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "Its page says not to use the original d2x on a Wii mini",
+  "reviewed": "2026-12-25"
+}

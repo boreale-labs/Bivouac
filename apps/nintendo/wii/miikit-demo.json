@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "miikit-demo",
+  "name": "MiiKit Demo",
+  "summary": "Shows the console's Miis in 3D",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1439218650,
+    "name": "cmyksoda/MiiKit-Demo"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "MiiKit-Demo-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

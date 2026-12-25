@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "miitune",
+  "name": "MiiTune",
+  "summary": "Finds and plays music from YouTube Music, on the GamePad",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1415413376,
+    "name": "KatsuMaki1/MiiTune"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MiiTune.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

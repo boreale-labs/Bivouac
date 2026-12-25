@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wii-mini-sd-patcher",
+  "name": "Wii mini SD Patcher",
+  "summary": "Helps a Wii mini use an SD card again",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 465178590,
+    "name": "Wii-Mini-Hacking/wiini-sd-patcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wiini-SD-Patcher.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "It installs system modules, for a Wii mini with an SD slot soldered on.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

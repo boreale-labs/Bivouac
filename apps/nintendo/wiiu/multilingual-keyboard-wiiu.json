@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "multilingual-keyboard-wiiu",
+  "name": "Multilingual Keyboard for Wii U",
+  "summary": "Adds Korean, Chinese and Russian to the Wii U's keyboard",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1505486159,
+    "name": "hamsterb0t/multilingual-keyboard-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "multilingual-keyboard-wiiu-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

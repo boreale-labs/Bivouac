@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "illumiinate",
+  "name": "IlluMiinate",
+  "summary": "Lights up the disc slot of the Wii",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 827609676,
+    "name": "August-WW/IlluMiinate"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "IlluMiinate.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

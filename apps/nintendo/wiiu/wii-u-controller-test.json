@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-controller-test",
+  "name": "Wii U Controller Test",
+  "summary": "Shows the buttons and sticks of a controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 672502561,
+    "name": "Xpl0itU/WiiUControllerTest"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUControllerTest.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

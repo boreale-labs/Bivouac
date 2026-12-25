@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retro-snake",
+  "name": "Retro Snake",
+  "summary": "Snake, installed as a Wii channel",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 507198448,
+    "name": "ZombieNW/Retro-Snake"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Retro_Snake_RRSE_Wii_Channel.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

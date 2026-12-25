@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "miisendu-wii",
+  "name": "MiisendU Wii",
+  "summary": "Sends the buttons of the Wii Remotes and GameCube controllers to the computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 406059638,
+    "name": "Crayon2000/MiisendU-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "miisendu-wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "UsendMii on the computer",
+  "reviewed": "2026-12-25"
+}

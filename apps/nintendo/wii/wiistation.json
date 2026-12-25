@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiistation",
+  "name": "WiiStation",
+  "summary": "Plays PlayStation games on the Wii and the Wii U",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 506663910,
+    "name": "xjsxjs197/WiiSXRX_2022"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiStation_Ver*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

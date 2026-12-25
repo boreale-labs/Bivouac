@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "frame-tap-u",
+  "name": "Frame Tap U",
+  "summary": "Shows the picture of a Switch on the Wii U and controls it",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1478984110,
+    "name": "youcannotadvance6378-debug/c--megia-"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu-frametap-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "Switch Frame Tap on the Switch",
+  "reviewed": "2026-12-25"
+}

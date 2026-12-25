@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiather",
+  "name": "Wiiather",
+  "summary": "Shows the weather of the United States like a 1990s channel",
+  "category": "system",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1419292507,
+    "name": "WolffTech/Wiiather"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wiiather-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bluemii",
+  "name": "BlueMii",
+  "summary": "Uses one Wii to install homebrews on another",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1041674283,
+    "name": "Zarithya/BlueMii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "BlueMii.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A second Wii",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

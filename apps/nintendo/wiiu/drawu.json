@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drawu",
+  "name": "DrawU",
+  "summary": "Draws dots on the GamePad",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 734477307,
+    "name": "misterfonka/DrawU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DrawU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

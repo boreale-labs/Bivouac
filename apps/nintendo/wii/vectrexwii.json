@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vectrexwii",
+  "name": "VectrexWii",
+  "summary": "Vectrex emulator, with games",
+  "category": "emulators",
+  "repository": {
+    "id": 1310157173,
+    "name": "cmyksoda/vectrexwii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "vecxwii.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

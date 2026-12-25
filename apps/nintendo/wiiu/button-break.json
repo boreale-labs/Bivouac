@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "button-break",
+  "name": "Button Break",
+  "summary": "Counts the presses of each button of the GamePad",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 533993009,
+    "name": "Nightkingale/Button-Break"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Button_Break.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rivo",
+  "name": "Rivo",
+  "summary": "Menu for Wii, GameCube, Nintendo 64 and older games, by generation",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1473817207,
+    "name": "pudding-pudding00/rivo"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "rivo-*.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

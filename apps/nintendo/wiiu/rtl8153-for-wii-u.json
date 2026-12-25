@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rtl8153-for-wii-u",
+  "name": "RTL8153 for Wii U",
+  "summary": "Makes USB network adapters with an RTL8153 chip work",
+  "category": "network",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1450735032,
+    "name": "GiaNTizmO/rtl8153-wiiu-driver"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RTL8153Module.wms",
+      "kind": "wms"
+    }
+  ],
+  "needs": "A USB network adapter",
+  "reviewed": "2026-12-25"
+}

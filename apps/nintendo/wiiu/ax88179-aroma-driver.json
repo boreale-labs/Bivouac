@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ax88179-aroma-driver",
+  "name": "AX88179 Aroma Driver",
+  "summary": "Driver for faster USB network adapters, with the AX88179 chip",
+  "category": "network",
+  "repository": {
+    "id": 1373328757,
+    "name": "wozt/ax88179_aroma_driver"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AX88179Module.wms",
+      "kind": "wms"
+    }
+  ],
+  "needs": "A USB adapter with that chip",
+  "know": "Experimental",
+  "reviewed": "2026-12-25"
+}

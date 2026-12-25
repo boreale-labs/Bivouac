@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-screenshot-manager",
+  "name": "Wii U Screenshot Manager",
+  "summary": "Shows and sorts the console's screenshots",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 670236557,
+    "name": "Xpl0itU/WiiUScreenshotManager"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ScreenshotManager-Aroma.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

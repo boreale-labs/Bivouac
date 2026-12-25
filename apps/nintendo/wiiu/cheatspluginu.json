@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cheatspluginu",
+  "name": "CheatsPluginU",
+  "summary": "Finds and applies cheat codes for the running game",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 1430168780,
+    "name": "10574084-cmd/CheatsPluginU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CheatsPlugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "minesweeper-wiiu",
+  "name": "Minesweeper",
+  "summary": "Find the mines without setting one off",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 149887512,
+    "name": "rw-r-r-0644/Minesweeper_WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Minesweeper.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

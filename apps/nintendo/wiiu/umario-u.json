@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "umario-u",
+  "name": "uMario-U",
+  "summary": "A widescreen remake of a classic platform game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1469146497,
+    "name": "PortBREW/uMario-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "uMarioU-sd.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

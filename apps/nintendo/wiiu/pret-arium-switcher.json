@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pret-arium-switcher",
+  "name": "Pret-arium Switcher",
+  "summary": "Switches between the online services of Pretendo and Protarium",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1370745925,
+    "name": "PDS-second-account/Prot-endo-Switcher"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "pretarium_switcher.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

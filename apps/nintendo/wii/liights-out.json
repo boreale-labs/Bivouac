@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "liights-out",
+  "name": "Liights Out!",
+  "summary": "Turn off all the lights of the board",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 3462007,
+    "name": "BHSPitMonkey/LiightsOut"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "liightsout-beta5-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

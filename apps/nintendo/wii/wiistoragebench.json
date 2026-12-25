@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiistoragebench",
+  "name": "WiiStorageBench",
+  "summary": "Measures how fast an SD card or USB drive is read",
+  "category": "files",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 279095954,
+    "name": "AndrewPiroli/WiiStorageBench"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

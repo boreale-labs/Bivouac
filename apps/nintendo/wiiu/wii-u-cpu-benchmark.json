@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-cpu-benchmark",
+  "name": "Wii U CPU Benchmark",
+  "summary": "Measures the speed of the Wii U's processor",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 142486616,
+    "name": "cemu-project/WiiU-BenchmarkTool"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "benchmark.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
