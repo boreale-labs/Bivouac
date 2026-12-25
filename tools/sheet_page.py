@@ -442,6 +442,17 @@ def likes(app: dict, index: dict) -> list:
     return by_date((found[turn:] + found[:turn])[:ALSO], console)
 
 
+def games(app: dict, catalog: dict) -> str:
+    """The games it was made for, each to its page in Atlas (tools/atlas.py), by what it does for them."""
+    found = app.get("games") or []
+    if not found:
+        return ""
+    line = lambda those: f'<ul class="mates games">{"".join(f"""<li><a href="{text(one["url"])}">{text(one["name"])}</a></li>""" for one in those)}</ul>'   # noqa: E731
+    rows = [(catalog[f"game_{kind}"], line(those)) for kind, those in groupby(found, key=lambda one: one["kind"])]
+    return (f'<section class="section split" id="games">\n    <div class="section-head"><h2>{catalog["game_one" if len(found) == 1 else "game_many"]}</h2><p>{catalog["game_text"]}</p></div>\n'
+            f'    {landscape.rows(rows)}\n  </section>')
+
+
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
@@ -471,6 +482,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "life": lives(app, index, language, catalog, follow and f'<div class="follow"><h3>{catalog["follow_title"]}</h3><p>{catalog["follow_text"]}</p>{follow}</div>'),
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(newest(app), catalog),
+        "games": games(app, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
         "file_facts": file_facts(app, language, catalog),
         "also": relations_page.similar(app, index, language, catalog, {}, home) or (

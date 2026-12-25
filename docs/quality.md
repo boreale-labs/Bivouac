@@ -75,6 +75,10 @@ Before a homebrew that changes the system's files or installs titles, the sheet 
 
 This is a reading, not an audit. It does not count in the level, and a sheet that nobody has read says so. It is not a risk either: an installer has to install.
 
+## When the scale changes
+
+A rule added, removed or read in another way moves levels without anything new in the homebrews. Raise `SCALE` in `tools/quality.py` in the same change: that day's moves are then left out of [the journal](format.md).
+
 ## What the scale does not say
 
 A high level does not prove that a homebrew is safe, and a low one does not mean that it is dangerous. Many of the lowest are small finished tools without a license.

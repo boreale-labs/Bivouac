@@ -1,0 +1,88 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://bivouac.boreale.dev/api/1/schema/changes.json",
+ "title": "Bivouac, what changed lately",
+ "description": "The journal of the last ninety days, the latest first. Releases are in versions.json.",
+ "type": "object",
+ "properties": {
+  "schema": {
+   "const": 1,
+   "description": "A reader that finds a newer one treats the file as absent."
+  },
+  "date": {
+   "type": "string",
+   "description": "When the index was made",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "at": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$",
+   "description": "When the index was made. Keep it: at the next visit, what has a later `at` is new to you"
+  },
+  "changes": {
+   "type": "array",
+   "description": "Skip a `kind` you do not know",
+   "items": {
+    "type": "object",
+    "properties": {
+     "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$",
+      "description": "The run that saw it"
+     },
+     "id": {
+      "type": "string",
+      "description": "The homebrew's"
+     },
+     "kind": {
+      "type": "string",
+      "description": "arrived: it came into the index. risk: a risk was documented. cleared: one is no longer there. left: nobody looks after it any more. back: someone does again. level: its level moved"
+     },
+     "risk": {
+      "type": "string",
+      "description": "Of a risk and a cleared: its kind"
+     },
+     "read": {
+      "type": "boolean",
+      "description": "True for the risk read in the file itself, without a proof written by anyone"
+     },
+     "date": {
+      "type": "string",
+      "description": "Of a documented risk: the day of its entry in the sheet",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "state": {
+      "type": "string",
+      "description": "Of a left: archived or unmaintained"
+     },
+     "from": {
+      "type": "string",
+      "description": "Of a level: the one before"
+     },
+     "to": {
+      "type": "string",
+      "description": "Of a level: the one it has now"
+     },
+     "rules": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Of a level: the rules it began or ceased to follow"
+     }
+    },
+    "required": [
+     "at",
+     "id",
+     "kind"
+    ]
+   }
+  }
+ },
+ "required": [
+  "schema",
+  "date",
+  "at",
+  "changes"
+ ]
+}

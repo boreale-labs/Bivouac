@@ -31,7 +31,9 @@ import open_data  # noqa: E402
 import own_source  # noqa: E402
 import quality_page  # noqa: E402
 import relations_page  # noqa: E402
+import journal  # noqa: E402
 import lists  # noqa: E402
+import news_page  # noqa: E402
 import once  # noqa: E402
 import releases  # noqa: E402
 import search_index  # noqa: E402
@@ -94,6 +96,7 @@ def read(data: Path) -> dict:
         sys.exit(f"build_site: {data}/index.json is not of schema {SCHEMA}, or is empty")
     index = once.clean(index)
     index["apps"] = [app for app in index["apps"] if app.get("files") and re.fullmatch(r"[a-z0-9-]+", app["id"])]
+    index["journal"] = journal.read(data, index)
     return index
 
 
@@ -263,7 +266,7 @@ def data_page(index: dict, catalog: dict, site: boreale.Site, home: str, root: s
     first = next((app for app in index["apps"] if (app.get("pictures") or {}).get("icon")), index["apps"][0])
     copy = lambda address: releases.address(address, catalog)   # noqa: E731
     lines = [("open_source", f"{api}source.json"), ("open_whole", f"{open_data.RAW}index.json"), ("open_light", f"{api}apps.json"), ("open_one", f"{api}app/{first['id']}.json"),
-             ("open_versions", f"{api}versions.json"), ("open_schema", f"{api}schema/apps.json"), ("open_feeds", site.address("en-US", "feed.xml"))]
+             ("open_versions", f"{api}versions.json"), ("open_changes", f"{api}changes.json"), ("open_schema", f"{api}schema/apps.json"), ("open_feeds", site.address("en-US", "feed.xml"))]
     badges = [("badge_small", ""), ("badge_large", "-card")]
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["data_title"]}</h1>\n    <p class="lede">{catalog["open_lede"]}</p>\n  </section>',
@@ -298,7 +301,7 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
 def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dict) -> str:
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
-    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"]},
+    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"]},
            "drawn": {"tent": art.alone(), **{f"peak-{at}": art.peak(at) for at in range(4)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
@@ -335,7 +338,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "indexing": indexing, "theme": landscape.theme(root if page == "home" else None),
         "skip": site.skip(catalog).replace('"#main"', '"#top"'), "hero": opening(values["hero"]), "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root, exclude_hash="true"),
         "styles": f'<link rel="stylesheet" href="{root}assets/camp.css">' + (f'<link rel="stylesheet" href="{root}assets/card.css">' if page == "card" else "") if page in ("camp", "card", "news") else f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "",
-        "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]),
+        "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]),
     }
     if not slim:
         own["header"], own["footer"] = chrome(site, versions, language, catalog, root, home, "" if lost else path, page)
@@ -378,7 +381,7 @@ def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict) -> s
         path = f"app/{app['id']}/"
         (out / path).mkdir(parents=True, exist_ok=True)
         # The authors write their notes in one language: a feed in each would say the same.
-        (out / path / "feed.xml").write_text(releases.feed(site, [app], "en-US", catalog, {}, f"{path}feed.xml", path, f"{app['name']} · Bivouac"), encoding="utf-8")
+        (out / path / "feed.xml").write_text(releases.feed(site, [app], "en-US", catalog, {}, f"{path}feed.xml", path, f"{app['name']} · Bivouac", changes=index["journal"]["changes"]), encoding="utf-8")
         parts = sheet_page.rest(app, index, once.EVERY, words, once.HOME, site.url, releases.address(f"{site.url}{path}feed.xml", words))
         rest = fill(template("rest.html"), ChainMap({**parts, "home": once.HOME, "root": once.ROOT}, words))
         # links_out() reads what comes before <main> as the menu.
@@ -410,7 +413,7 @@ def in_language(language: str) -> None:
     def follow(path: str, page: str, title: str, apps: list, console: str = "") -> str:
         """Writes a page's feed, and says where it is to the readers that look for it."""
         (own / path).parent.mkdir(parents=True, exist_ok=True)
-        (own / path).write_text(releases.feed(site, apps, language, catalog, words, path, page, title, console), encoding="utf-8")
+        (own / path).write_text(releases.feed(site, apps, language, catalog, words, path, page, title, console, index["journal"]["changes"]), encoding="utf-8")
         return releases.discover(up(page), path, title)
 
     head = lambda path: f'<link rel="search" type="application/opensearchdescription+xml" title="Bivouac" href="{up(path)}opensearch.xml">'   # noqa: E731
@@ -429,7 +432,7 @@ def in_language(language: str) -> None:
         found = follow(f"{path}feed.xml", path, title, on(index["apps"], console), console)
         write("list", path, lambda home: list_page(index, console, language, catalog, words, home), title, words_of("description_list"), extra=head(path) + found)
         write("all", f"{path}all/", lambda home: all_page(index, console, catalog, home), f"{CONSOLES[console]}, A – Z · Bivouac", words_of("description_list"))
-    write("news", "news/", lambda home: releases.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"].replace("{n}", str(releases.days(index))), extra=news)
+    write("news", "news/", lambda home: news_page.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"].replace("{n}", str(news_page.days(index))), extra=news)
     write("card", "card/", lambda home: card_page.page(catalog, home), f'{catalog["nav_card"]} · Bivouac', catalog["card_lede"])
     write("camp", "camp/", lambda home: camp_page.page(index, catalog), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"])
     write("how", "how/", lambda home: how_page(index, catalog, home), catalog["title_how"], catalog["how_lede"])
@@ -497,7 +500,8 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
          ("The open format", f"{GITHUB}/blob/main/docs/source.md", "how to read source.json, and how to publish a source of one's own"),
          ("apps.json", f"{site.url}{open_data.API}apps.json", "a light list: names, versions, files, levels, risks"),
          ("versions.json", f"{site.url}{open_data.API}versions.json", "the latest version of each homebrew, by console"),
-         ("feed.xml", f"{site.url}feed.xml", "the latest releases, an Atom feed"),
+         ("changes.json", f"{site.url}{open_data.API}changes.json", "what changed lately: homebrew that came in, risks, projects that stopped, levels"),
+         ("feed.xml", f"{site.url}feed.xml", "the latest releases, risks and changes, an Atom feed"),
          ("For other programs", f"{GITHUB}/blob/main/docs/interoperability.md", "every address, the badges, the feeds and the link of a camp"),
          ("Its format", f"{GITHUB}/blob/main/docs/format.md", "the fields of index.json"),
          ("The quality scale", f"{GITHUB}/blob/main/docs/quality.md", "the levels, their rules and the risks"),
