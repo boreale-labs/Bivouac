@@ -4,6 +4,9 @@
   "name": "PS4 Multiboot",
   "summary": "Menu that installs and starts Linux on the PS4, with the controller",
   "category": "system",
+  "purposes": [
+    "linux"
+  ],
   "repository": {
     "id": 1448302910,
     "name": "blue0x1/PS4-Multiboot"
@@ -27,8 +30,15 @@
     "Installs to the console or to a USB drive",
     "Leaves the PS4's own system as it is"
   ],
-  "goes_with": [
-    "goldhen"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "A jailbroken PS4 with **GoldHEN**",
+      "source": "https://github.com/blue0x1/PS4-Multiboot/blob/5ddf74610c054a4e66ab847cf7ad99c47eb87064/README.md?plain=1#L22"
+    }
   ],
   "reviewed": "2026-12-25"
 }

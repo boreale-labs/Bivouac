@@ -4,6 +4,10 @@
   "name": "ps5debug-NG",
   "summary": "Debugger for homebrew developers, driven from a computer",
   "category": "system",
+  "purposes": [
+    "debugger",
+    "memory-editor"
+  ],
   "repository": {
     "id": 1238473565,
     "name": "Pharaoh2k/ps5debug-NG"
@@ -20,8 +24,24 @@
     "Reads and changes running processes and the kernel",
     "Works with the clients made for ps5debug"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "same_project",
+      "to": [
+        "ps4debug-ng"
+      ],
+      "quote": "Official PlayStation 4 version [ps4debug-NG](https://github.com/Pharaoh2k/ps4debug-NG)",
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG/blob/48631043209685aa9f761e262517990fbd4da848/README.md?plain=1#L14"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "elfldr from etaHEN-class loaders).",
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG/blob/48631043209685aa9f761e262517990fbd4da848/README.md?plain=1#L373"
+    }
   ],
   "touches": {
     "read": "48631043209685aa9f761e262517990fbd4da848",

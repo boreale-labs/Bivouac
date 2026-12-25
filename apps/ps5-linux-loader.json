@@ -4,6 +4,9 @@
   "name": "PS5 Linux Loader",
   "summary": "Starts Linux on the PS5",
   "category": "system",
+  "purposes": [
+    "linux"
+  ],
   "repository": {
     "id": 1220026502,
     "name": "ps5-linux/ps5-linux-loader"
@@ -26,6 +29,17 @@
     "4K video and sound over HDMI",
     "Can use the M.2 drive",
     "Bluetooth, Ethernet and the disc drive work"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr",
+        "etahen"
+      ],
+      "quote": "socat -t 99999999 - TCP:$PS5IP:9021 < ps5-linux-loader.elf",
+      "source": "https://github.com/ps5-linux/ps5-linux-loader/blob/14276a7bdbd735c3b87dcd80a7deabbf351aa0b3/README.md?plain=1#L162"
+    }
   ],
   "touches": {
     "read": "14276a7bdbd735c3b87dcd80a7deabbf351aa0b3",

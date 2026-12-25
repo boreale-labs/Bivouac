@@ -45,8 +45,9 @@ These are optional too. A person writes them from the project's own repository, 
 | `features` | two to five things it does, 100 characters each at most, no full stop |
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
 | `docs` | the address of its manual, an `https` one the repository gives |
-| `goes_with` | the ids of the sheets it needs or works with |
-| `replaced_by` | `{name, url}`: the project its author names as its successor |
+| `purposes` | one or more codes from the list in `tools/sheets.py` (`PURPOSES`): what one uses it for. Two homebrews with a purpose in common are [similar](relations.md#similar) |
+| `relations[]` | what its author says of another homebrew: `kind`, `to`, the `quote`, word for word, and its `source` ([the relations](relations.md)) |
+| `authors[]` | `{login, quote, source}`: a GitHub account the project names as an author, beside the one that owns the repository |
 | `shots` | up to four captures, by their path in the repository ([the rules](rules.md#pictures)) |
 | `logo` | a picture's path in the repository, when the program carries no icon of its own; `false`: draw Bivouac's tile |
 | `touches` | what a person read in its source code, at the commit `read`: `changes[]`, each a `what` and `where` (`path#L12`), empty when nothing was found and absent when nobody has looked; `listens`, `how` it is reachable from the network (`no`, `guarded` by a password or a pairing, or `open`) and `where`. `what` is one of `system`, `titles`, `shortcut`, `accounts`, `saves`, `settings`, `home`, `modules`, `services`, `memory` and `clocks` ([the scale](quality.md#what-it-changes-on-the-console)) |
@@ -58,10 +59,13 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `closed`, `know`, `features`, `controls`, `docs`, `goes_with`, `replaced_by` and `reviewed`, and:
+`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `closed`, `know`, `features`, `controls`, `docs`, `purposes`, `authors` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
+| `owner` | `id`, `login` and `kind` (`person` or `organisation`) of the account that owns the repository; its number survives a rename |
+| `upkeep` | `state`: `active`, `finished` (quiet, and nobody waits), `unmaintained`, `archived` or `unknown`; `crashes`: a file may crash on the current system |
+| `links` | the relations, worked out both ways ([the lists](relations.md#in-the-index)). A list with nothing in it is absent; skip a list, a `kind` or a `how` you do not know |
 | `repository` | `id`, `name`, `url`, `archived`, `pushed` (last push), `stars`, `license` (SPDX, `other` when GitHub finds a license it cannot name, `null` when it finds none) |
 | `files[]` | one per console: |
 | `.kind` | the sheet's, checked in the file; `null` for a Switch |
@@ -99,6 +103,10 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 `history.json` is `{schema, weeks}`: one point a week, `{date, apps}`, each homebrew's `downloads` and `stars` that day. GitHub only gives today's.
 
 `report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index).
+
+## `authors.json`, on `main`
+
+`{schema, authors}`: the accounts that changed name, each with its `login` of today and those it `was`. The page at a former name sends to today's.
 
 ## `withdrawn.json`, on `main`
 

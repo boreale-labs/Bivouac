@@ -4,6 +4,9 @@
   "name": "prospero-win",
   "summary": "Runs Windows games, with Wine",
   "category": "system",
+  "purposes": [
+    "windows-games"
+  ],
   "repository": {
     "id": 1370457406,
     "name": "mpereiraesaa/prospero-win"
@@ -21,6 +24,16 @@
     "Programs for 32-bit and 64-bit Windows",
     "Direct3D 8 to 11 and OpenGL",
     "DualSense, keyboard and mouse"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "elfldr listening on local port 9021, and a loader that installs apps from",
+      "source": "https://github.com/mpereiraesaa/prospero-win/blob/18115ce13e07cc3d70ca1a8a5a10ea6c8ef63dbe/README.md?plain=1#L78"
+    }
   ],
   "reviewed": "2026-12-25"
 }

@@ -13,9 +13,10 @@ from itertools import groupby
 
 import boreale_site as boreale
 import quality_page
+import relations_page
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, level_mark, link, listing, lit, marked, newest, number, on, rivals, said, said_of, site_root, size,
+from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, level_mark, link, listing, lit, marked, newest, number, on, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
@@ -125,14 +126,13 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     different = {one["url"]: one for one in app["files"]}
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
     needs = f'<p class="needs">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
-    after = app.get("replaced_by")
-    went = (f'<p class="needs">{catalog["s_after"].replace("{name}", f"""<a href="{link(after["url"])}">{text(after["name"])}</a>""")}</p>' if after else "")
+    instead = relations_page.instead(app, index, language, catalog, home)
     return f'''<section class="hero hero-inner sheet">
     <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
-      <p>{author(app, catalog)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p></div></div>
+      <p>{author(app, catalog, home)}{relations_page.co_authors(app, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
     {quality_page.risks(app, language, catalog, known)}
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{went}{answer(app, index, language, catalog)}{own_level(app, catalog)}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{answer(app, index, language, catalog)}{own_level(app, catalog)}{instead}</div>
     <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{"GitHub" if app.get("closed") else catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
@@ -301,19 +301,6 @@ def notes_of(file: dict, catalog: dict) -> str:
                    f'<p>{catalog["notes_text"]}</p>')
 
 
-# ---- What goes with it, and what cannot.
-
-def around(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    apps = {one["id"]: one for one in index["apps"]}
-    mates = [apps[name] for name in app.get("goes_with", []) if name in apps]
-    apart = {one["id"]: one for file in marked(app) for one in rivals(app, by_date(on(index["apps"], file["console"])), file["console"])}.values()
-    if not mates and not apart:
-        return ""
-    names = ", ".join(f'<a href="{home}app/{one["id"]}/">{text(one["name"])}</a>' for one in apart)
-    clash = f'<p class="clash">{catalog["s_clash"].replace("{names}", names)}</p>' if apart else ""
-    return section("around", catalog["s_with"], (listing(mates, language, catalog, known, home) if mates else "") + clash, split=False)
-
-
 # ---- What its file says.
 
 def hash_row(file: dict, catalog: dict, name: str = "") -> str:
@@ -401,7 +388,7 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     """The parts of a sheet, for site/sheet.html. `url` is the site's address, `follow` its feed's."""
     # Of the same category, and for the same console.
     console = app["files"][0]["console"]
-    also = [one for one in by_date(on(index["apps"], console), console) if one["category"] == app["category"] and one["id"] != app["id"] and one["id"] not in app.get("goes_with", [])]
+    also = [one for one in by_date(on(index["apps"], console), console) if one["category"] == app["category"] and one["id"] != app["id"]]
     # Not always the same ones on every sheet of a category: they start from this homebrew's own place.
     turn = zlib.crc32(app["id"].encode()) % len(also) if also else 0
     also = by_date((also[turn:] + also[:turn])[:ALSO], console)
@@ -416,8 +403,9 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
         "life": lives(app, index, language, catalog, follow and f'<div class="follow"><h3>{catalog["follow_title"]}</h3><p>{catalog["follow_text"]}</p>{follow}</div>'),
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(newest(app), catalog),
-        "around": around(app, index, language, catalog, known, home),
+        "around": relations_page.needs(app, index, language, catalog, home),
         "file_facts": landscape.rows(facts_of(app, language, catalog)),
-        "also": section("also", catalog["also_title"], listing(also, language, catalog, known, home, console=console), split=False) if also else "",
+        "also": relations_page.similar(app, index, language, catalog, known, home) or (
+            section("also", catalog["also_title"], listing(also, language, catalog, known, home, console=console), split=False) if also else ""),
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }

@@ -4,6 +4,11 @@
   "name": "Sphaira",
   "summary": "Homebrew menu with a file browser, themes and an installer",
   "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-manager",
+    "package-installer"
+  ],
   "repository": {
     "id": 904411506,
     "name": "NaGaa95/sphaira"
@@ -28,9 +33,6 @@
     "Opens a file with the homebrew made for it"
   ],
   "docs": "https://github.com/ITotalJustice/sphaira/wiki/Install",
-  "goes_with": [
-    "nx-hbmenu"
-  ],
   "shots": [
     "assets/screenshots/homebrew.jpg",
     "assets/screenshots/file_browser.jpg",

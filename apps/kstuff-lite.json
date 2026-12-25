@@ -4,6 +4,9 @@
   "name": "kstuff-lite",
   "summary": "Lighter kstuff, which lets the PS5 start homebrew packages and programs",
   "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
   "repository": {
     "id": 1146410319,
     "name": "EchoStretch/kstuff-lite"
@@ -16,9 +19,6 @@
     }
   ],
   "needs": "An exploit and an ELF loader",
-  "goes_with": [
-    "elfldr"
-  ],
   "touches": {
     "read": "aaf921e608c9a3aaff753d92d4b3b16d2724b32d",
     "changes": [

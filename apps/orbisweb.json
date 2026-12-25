@@ -4,6 +4,9 @@
   "name": "OrbisWeb",
   "summary": "Web browser built on WebKit",
   "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
   "repository": {
     "id": 1473443110,
     "name": "iHaiDeeZ/OrbisWeb"
@@ -24,8 +27,15 @@
     "WebAssembly, WebGL and WebGPU",
     "Download manager, file manager and media player"
   ],
-  "goes_with": [
-    "goldhen"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "**You need:** a jailbroken PS4 with **GoldHEN**.",
+      "source": "https://github.com/iHaiDeeZ/OrbisWeb/blob/fe99bc0cc7aa9cd86466762413559357101c5888/README.md?plain=1#L78"
+    }
   ],
   "reviewed": "2026-12-25"
 }

@@ -4,6 +4,9 @@
   "name": "Garlic Save Manager",
   "summary": "Opens and changes the console's saves from a web page",
   "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
   "repository": {
     "id": 1170153116,
     "name": "earthonion/garlic-savemgr"
@@ -21,8 +24,15 @@
     "Adds and replaces files by dropping them on the page",
     "Backs up saves online"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "Send `garlic-savemgr.elf` to elfldr",
+      "source": "https://github.com/earthonion/garlic-savemgr/blob/bba8227e1472cf48ab44bc8fe458661c93c78caa/README.md?plain=1#L7"
+    }
   ],
   "touches": {
     "read": "bba8227e1472cf48ab44bc8fe458661c93c78caa",

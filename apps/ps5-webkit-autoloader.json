@@ -4,6 +4,9 @@
   "name": "PS5 WebKit Autoloader",
   "summary": "Runs the exploit and the chosen payloads from the home screen, offline",
   "category": "launchers",
+  "purposes": [
+    "exploit-launcher"
+  ],
   "repository": {
     "id": 1324396902,
     "name": "itsPLK/ps5-webkit-autoloader"
@@ -26,8 +29,15 @@
     "Works without the internet nor someone else's server",
     "Starts PS5 Payload Manager, or a list of payloads"
   ],
-  "goes_with": [
-    "ps5-payload-manager"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "ps5-payload-manager"
+      ],
+      "quote": "If no `autoload.txt` config is found, the autoloader will automatically launch **[Payload Manager](https://github.com/itsPLK/ps5-payload-manager)**",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/blob/8736becf670a0471a24cad09dee19c393d63e8a4/README.md?plain=1#L52"
+    }
   ],
   "reviewed": "2026-12-25"
 }

@@ -4,6 +4,9 @@
   "name": "sys-clk",
   "summary": "Sets the clocks of the processor, graphics and memory for each game",
   "category": "system",
+  "purposes": [
+    "clocks"
+  ],
   "repository": {
     "id": 170715573,
     "name": "retronx-team/sys-clk"
@@ -20,10 +23,32 @@
     "Keeps the normal clocks when nothing is set",
     "Can write a log of clocks and temperatures"
   ],
-  "goes_with": [
-    "tesla-menu",
-    "ultrahand-overlay",
-    "status-monitor"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "**Note:** sys-clk-overlay requires to have [Tesla](https://gbatemp.net/threads/tesla-the-nintendo-switch-overlay-menu.557362/) installed and running",
+      "source": "https://github.com/retronx-team/sys-clk/blob/1fd95096eb08e21e390b50d8cc05223d0ebb6795/README.md?plain=1#L10"
+    }
+  ],
+  "authors": [
+    {
+      "login": "m4xw",
+      "quote": "**sys-clk team (m4xw, p-sam, natinusala)** - sys-clk",
+      "source": "https://github.com/Horizon-OC/Horizon-OC/blob/2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42/README.md?plain=1#L235"
+    },
+    {
+      "login": "p-sam",
+      "quote": "**sys-clk team (m4xw, p-sam, natinusala)** - sys-clk",
+      "source": "https://github.com/Horizon-OC/Horizon-OC/blob/2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42/README.md?plain=1#L235"
+    },
+    {
+      "login": "natinusala",
+      "quote": "**sys-clk team (m4xw, p-sam, natinusala)** - sys-clk",
+      "source": "https://github.com/Horizon-OC/Horizon-OC/blob/2f71c9bdf57de0acd5f8b3ff044cb8ec3cc4fa42/README.md?plain=1#L235"
+    }
   ],
   "touches": {
     "read": "1fd95096eb08e21e390b50d8cc05223d0ebb6795",
