@@ -124,9 +124,19 @@ class Collect(unittest.TestCase):
             path.write_text(json.dumps({"schema": 2, "apps": [{"id": "lamp"}]}))
             self.assertEqual(collect.previous(Path(folder)), {})
 
+    def test_a_sheet_its_author_withdrew_is_left_out_at_once(self):
+        for asked, read in (({}, ["someone/lamp"]), ({"lamp": 12}, [])):
+            with tempfile.TemporaryDirectory() as folder, mock.patch("sys.argv", ["collect.py", folder + "/out"]), \
+                    mock.patch.object(collect.sheets, "load", return_value=[SHEET]), mock.patch("builtins.print"), \
+                    mock.patch.object(collect.issues, "withdrawals", return_value=asked), \
+                    mock.patch.object(collect, "repositories", return_value={}) as repositories:
+                collect.main()
+                self.assertEqual(repositories.call_args.args[0], read)
+
     def test_nothing_is_written_when_the_source_is_at_fault(self):
         with tempfile.TemporaryDirectory() as folder, mock.patch("sys.argv", ["collect.py", folder + "/out"]), \
                 mock.patch.object(collect.sheets, "load", return_value=[SHEET]), \
+                mock.patch.object(collect.issues, "withdrawals", return_value={}), \
                 mock.patch.object(collect, "repositories", return_value={}), mock.patch("builtins.print"):
             self.assertEqual(collect.main(), 1)
             self.assertFalse(Path(folder, "out").exists())

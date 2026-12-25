@@ -17,7 +17,6 @@ import argparse
 import datetime
 import hashlib
 import json
-import os
 import sys
 import time
 import urllib.error
@@ -25,13 +24,14 @@ import urllib.request
 from fnmatch import fnmatchcase
 from pathlib import Path
 
+import issues
 import notes
 import programs
 import sheets
 import table
+from github import API, ask
 
 SCHEMA = 1
-API = "https://api.github.com"
 BATCH = 15                          # repositories in one request
 RELEASES = 20                       # the last ones looked at, to find a file for each console
 LARGEST = 400 * 1024 * 1024         # a release file larger than this is not downloaded
@@ -50,26 +50,6 @@ class Problem(Exception):
     def __init__(self, text: str, gone: bool = False):
         super().__init__(text)
         self.gone = gone
-
-
-def ask(url: str, body: dict | None = None, tries: int = 3) -> dict:
-    """GitHub's JSON answer; an error that may pass is asked again."""
-    headers = {"User-Agent": "bivouac", "Accept": "application/vnd.github+json"}
-    if os.environ.get("GITHUB_TOKEN"):
-        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
-    data = json.dumps(body).encode() if body is not None else None
-    for left in range(tries - 1, -1, -1):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, data, headers), timeout=60) as answer:
-                return json.load(answer)
-        except urllib.error.HTTPError as error:
-            if error.code in (401, 404) or not left:
-                raise
-        except (OSError, ValueError):
-            if not left:
-                raise
-        time.sleep(20)
-    raise AssertionError
 
 
 def repositories(names: list[str]) -> dict[str, dict | None]:
@@ -145,11 +125,13 @@ def status(found: list[dict]) -> str:
 def look(entry: dict, repository: dict, before: dict | None) -> dict:
     """The facts of one release file."""
     release, asset = pick(repository["releases"]["nodes"], entry["file"])
+    written = notes.blocks(release.get("description"))
     published = (asset["digest"] or "").removeprefix("sha256:") or None
     facts = {"console": entry["console"], "version": release["tagName"], "date": release["publishedAt"][:10],
              "prerelease": release["isPrerelease"], "page": release["url"], "name": asset["name"],
              "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"],
-             "notes": notes.plain(release.get("description")), "versions": versions(repository["releases"]["nodes"], entry["file"])}
+             "notes": notes.plain(written), "notes_blocks": written,
+             "versions": versions(repository["releases"]["nodes"], entry["file"])}
     same = ("url", "size", "updated")
     if before and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
         return {**before, **facts}
@@ -231,6 +213,13 @@ def main() -> int:
     refused = sheets.withdrawn()
     wanted = [sheet for sheet in sheets.load() if sheet["repository"]["id"] not in refused
               and (not options.only or sheet["id"] in options.only)]
+    if not options.only:
+        # Its author asked for it on GitHub: out at once, before a person has removed the sheet.
+        asked = issues.withdrawals(wanted)
+        for sheet in wanted:
+            if sheet["id"] in asked:
+                print(f"{sheet['id']:24} withdrawn by its author (#{asked[sheet['id']]})")
+        wanted = [sheet for sheet in wanted if sheet["id"] not in asked]
     found, wrong = collect(wanted, previous(options.last))
     for entry in found:
         for file in entry["files"]:

@@ -1,6 +1,6 @@
 # The formats
 
-Two of them: the sheets people write (`apps/`, on `main`) and the files the daily run writes (the `data` branch). Each carries an integer `schema`. A field can be added without changing it; a field that changes meaning raises it. A reader skips what it does not know, and treats a newer `schema` as absent.
+The sheets people write (`apps/`, on `main`), the list of those withdrawn, and the files the daily run writes (the `data` branch). Each carries an integer `schema`. A field can be added without changing it; a field that changes meaning raises it. A reader skips what it does not know, and treats a newer `schema` as absent.
 
 ## A sheet, `apps/<id>.json`
 
@@ -43,7 +43,8 @@ Versions, dates, licenses and links are not written by hand: the daily run reads
 | `files[]` | one per console: |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
-| `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or code; `null` when there is nothing to show |
+| `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or blocks of code; `null` when there is nothing to show |
+| `.notes_blocks[]` | the same notes, to show with their bold and code: `kind` (`text`, `title`, `point`, or `step` with its `number`) and `spans[]`, each a `text` and maybe a `style` (`strong` or `code`). The texts are plain: escape them. Empty when `notes` is `null` |
 | `.versions[]` | the last five releases that have the file, newest first: `version`, `date`, `prerelease`, `page` |
 | `.sha256` | computed on the file downloaded |
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
@@ -53,3 +54,7 @@ Versions, dates, licenses and links are not written by hand: the daily run reads
 | `.wanted` | the sheet's `programs` |
 
 `report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index).
+
+## `withdrawn.json`, on `main`
+
+`{schema, withdrawn}`: the repositories whose author asked to be left out, each with its GitHub number (`repository`) and the `issue` that asked. `tools/withdraw.py` writes it.

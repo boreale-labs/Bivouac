@@ -16,6 +16,7 @@ import re
 import shutil
 import sys
 from datetime import date
+from itertools import groupby
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
@@ -278,20 +279,28 @@ def programs(files: list, catalog: dict) -> str:
     return f'<details class="programs"><summary>{catalog["programs"].replace("{n}", str(len(found)))}</summary><ul>{lines}</ul></details>'
 
 
+def pieces(block: dict) -> str:
+    """A block's text: ours are the only tags in it, whatever the index holds."""
+    tags = {"strong": "strong", "code": "code"}
+    return "".join(f"<{tag}>{text(span['text'])}</{tag}>" if (tag := tags.get(span.get("style"))) else text(span["text"]) for span in block["spans"])
+
+
 def notes_of(file: dict, catalog: dict) -> str:
     page = f'<p><a href="{link(file["page"])}">{catalog["notes_link"]}</a></p>'
-    if not file.get("notes"):
+    if not file.get("notes_blocks"):
         return f'<p class="section-text">{catalog["notes_none"]}</p>{page}'
-    parts, points = [], []
-    for line in [*file["notes"].split("\n"), None]:
-        if line is not None and line.startswith("\u2022 "):
-            points.append(f"<li>{text(line[2:])}</li>")
-            continue
-        if points:
-            parts.append(f'<ul>{"".join(points)}</ul>')
-            points = []
-        if line:
-            parts.append(f"<p>{text(line)}</p>")
+    parts = []
+    # The points that follow each other are one list, and so are the steps.
+    for kind, inside in groupby(file["notes_blocks"], key=lambda block: block["kind"]):
+        blocks = list(inside)
+        lines = [pieces(block) for block in blocks]
+        if kind == "point":
+            parts.append(f'<ul>{"".join(f"<li>{line}</li>" for line in lines)}</ul>')
+        elif kind == "step":
+            items = "".join(f'<li value="{int(block["number"])}">{line}</li>' for block, line in zip(blocks, lines))
+            parts.append(f"<ol>{items}</ol>")
+        else:
+            parts += [f'<p class="notes-title">{line}</p>' if kind == "title" else f"<p>{line}</p>" for line in lines]
     # In whatever language its author wrote it.
     return f'<blockquote class="notes" lang="und" translate="yes">{"".join(parts)}</blockquote>{page}'
 
@@ -340,7 +349,7 @@ def sheet_page(app: dict, index: dict, language: str, catalog: dict, known: dict
   </section>''',
         "file_facts": landscape.rows(facts_of(app, language, catalog)),
         "notes_heading": catalog["notes_title"].replace("{version}", text(file["version"])),
-        "notes_lede": f'<p>{catalog["notes_text"]}</p>' if file.get("notes") else "",
+        "notes_lede": f'<p>{catalog["notes_text"]}</p>' if file.get("notes_blocks") else "",
         "notes": notes_of(file, catalog), "versions": versions_of(app, language, catalog),
         "also": f'<section class="section" id="also">\n    <div class="section-head"><h2>{catalog["also_title"]}</h2></div>\n    '
                 f'{listing(also, language, catalog, known, home)}\n  </section>' if also else "",
@@ -354,6 +363,27 @@ def how_page(catalog: dict) -> dict:
         "steps": landscape.steps((catalog[f"step_{key}"], catalog[f"step_{key}_text"]) for key in ("take", "open", "compare", "again")),
         "answers": answers(catalog),
         "rules": landscape.rows((catalog[f"rule_{key}"], catalog[f"rule_{key}_text"]) for key in ("in", "out", "same")),
+    }
+
+
+def yours_page(index: dict, catalog: dict, home: str) -> dict:
+    """For authors: the three requests, and how we know them. The field finds the sheet already there (site.js)."""
+    apps = {app["repository"]["name"].lower(): [app["id"], app["name"]] for app in index["apps"]}
+    label = attribute(catalog["own_label"])
+    ways = [("add", "propose", "nav_add"), ("fix", "correct", "yours_fix"), ("remove", "withdraw", "yours_remove")]
+    finder = (f'<form class="finder own" hidden novalidate data-apps="{text(json.dumps(apps, ensure_ascii=False, separators=(",", ":")))}" data-sheet="{home}app/" '
+              f'data-add="{form("propose")}" data-fix="{form("correct")}" data-remove="{form("withdraw")}">'
+              f'<div class="finder-words"><input type="text" inputmode="url" name="repository" aria-label="{label}" aria-describedby="own-said" placeholder="github.com/owner/name" '
+              f'autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="button primary" type="submit">{catalog["own_button"]}</button></div>'
+              f'<p class="own-said" id="own-said" role="status" data-known="{attribute(catalog["own_known"])}" data-wrong="{attribute(catalog["own_wrong"])}">{catalog["own_note"]}</p>'
+              f'<div class="actions own-known" hidden><a class="button primary" data-way="sheet" href="{home}apps/">{catalog["own_see"]}</a>'
+              f'<a class="button" data-way="fix" href="{form("correct")}">{catalog["yours_fix"]}</a>'
+              f'<a class="button" data-way="remove" href="{form("withdraw")}">{catalog["yours_remove"]}</a></div></form>')
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["own_title"]}</h1>\n    <p class="lede">{catalog["own_lede"]}</p>\n    {finder}\n  </section>',
+        "ways": landscape.rows((catalog[f"way_{key}"], f'<p>{catalog[f"way_{key}_text"]}</p><p><a class="button" href="{form(template)}">{catalog[name]}</a></p>')
+                               for key, template, name in ways),
+        "who": landscape.rows((catalog[f"who_{key}"], catalog[f"who_{key}_text"]) for key in ("account", "group", "other", "rights")),
     }
 
 
@@ -381,9 +411,9 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "skip": site.skip(catalog), "sky": landscape.sky() if page == "home" else site.sky(), "audience": site.audience(root),
         "header": landscape.header(site, language, catalog, root, "" if lost else path, latest=versions, github=GITHUB,
                                    links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}#new"), ("nav_how", f"{home}how/")],
-                                   cta=("nav_add", form("propose")), current={"apps": "nav_apps", "how": "nav_how"}.get(page)),
+                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "how": "nav_how"}.get(page)),
         "footer": landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}#new"), (catalog["nav_how"], f"{home}how/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}#new"), (catalog["nav_how"], f"{home}how/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
                                          (catalog["footer_data"], f"{GITHUB}/blob/main/docs/format.md"), (catalog["footer_issue"], f"{GITHUB}/issues")])]),
     }
@@ -400,7 +430,7 @@ def build(out: Path, index: dict, url: str = None) -> list:
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
-    paths = ["", "apps/", "how/", *(f"app/{app['id']}/" for app in index["apps"])]
+    paths = ["", "apps/", "how/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
     for language, _, _, _ in LANGUAGES:
         catalog, words = catalogs[language], known[language]
 
@@ -414,6 +444,7 @@ def build(out: Path, index: dict, url: str = None) -> list:
         write("home", "", lambda home: home_page(index, language, catalog, words, home), catalog["title_home"], catalog["description_home"])
         write("apps", "apps/", lambda home: apps_page(index, language, catalog, words, home), catalog["title_apps"], catalog["description_apps"])
         write("how", "how/", lambda home: how_page(catalog), catalog["title_how"], catalog["how_lede"])
+        write("yours", "yours/", lambda home: yours_page(index, catalog, home), catalog["title_own"], catalog["own_lede"])
         write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")
         for app in index["apps"]:
             summary = words.get(app["summary"], app["summary"])

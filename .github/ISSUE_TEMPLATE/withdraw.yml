@@ -7,13 +7,14 @@ body:
     id: id
     attributes:
       label: Which homebrew
+      description: The name on its sheet, or the address of its repository.
     validations:
       required: true
   - type: dropdown
     id: who
     attributes:
       label: You are
-      description: As its author, open this issue from the account that owns the repository (or a public member of the organization that does).
+      description: As its author, open this issue from the account that owns the repository (or a public member of the organization that does), and the sheet leaves at once. Otherwise the answer to this issue says how to show that it is yours.
       options: [Its author, A rights holder]
     validations:
       required: true

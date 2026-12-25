@@ -1,0 +1,46 @@
+# Answers the forms that propose, correct or withdraw a homebrew
+# (tools/issues.py), and again when the author of the issue edits it or comments.
+# An author's withdrawal starts the daily run at once: it leaves the sheet out.
+name: issues
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "The issue to answer again."
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: issues-${{ github.event.issue.number || inputs.issue }}
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (!github.event.issue.pull_request && github.event.comment.user.id == github.event.issue.user.id)
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+      actions: write    # starting the daily run
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: answer
+        env:
+          NUMBER: ${{ github.event.issue.number || inputs.issue }}
+        run: python3 tools/issues.py "$NUMBER"
+      - if: steps.answer.outputs.leaves == 'true'
+        run: gh workflow run daily.yml

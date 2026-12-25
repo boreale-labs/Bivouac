@@ -41,6 +41,14 @@ h1, h2, h3 { hyphens: auto; }
 
 @media (max-width: 480px) { .finder-words .button { padding-inline: 18px; } .finder-words input { padding: 0 4px 0 14px; font-size: 1rem; } }
 
+/* An author's repository: the sheet it has, or the form. */
+.own[hidden], .own-known[hidden] { display: none; }
+.own { justify-items: start; }
+.own-said { color: var(--text); font-size: 0.9375rem; }
+.own:has([aria-invalid]) .finder-words { border-color: var(--risk); }
+.own .own-known { margin-top: 0; }
+#ways .rows .button { margin-top: 6px; }
+
 /* A choice of one: the console. */
 .pick { display: inline-flex; min-width: 0; margin: 0; padding: 4px; border: 1px solid var(--edge); border-radius: 999px; background: color-mix(in srgb, var(--menu) 82%, transparent); }
 .pick label { position: relative; cursor: pointer; }
@@ -217,7 +225,12 @@ h1, h2, h3 { hyphens: auto; }
 
 /* An author's notes, as written, and the versions. */
 .notes { display: grid; gap: 12px; margin: 0; padding: 0 0 0 24px; border-left: 2px solid var(--line); font-size: 1.0625rem; overflow-wrap: anywhere; }
-.notes ul { display: grid; gap: 6px; padding-left: 20px; }
+.notes :is(ul, ol) { display: grid; gap: 6px; padding-left: 20px; }
+.notes ol { padding-left: 26px; }
+.notes-title { font-weight: 600; color: var(--text); }
+.notes > * + .notes-title { margin-top: 8px; }
+.notes strong { font-weight: 600; color: var(--text); }
+.notes code { padding: 1px 6px; border-radius: 6px; background: color-mix(in srgb, var(--text) 9%, transparent); color: var(--text); font: 400 0.9em var(--mono); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .notes + p { margin-top: 14px; }
 .versions { padding: 0; list-style: none; }
 .versions li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 60px; padding: 6px 0; border-top: 1px solid var(--line); }
