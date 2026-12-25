@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx-plaza",
+  "name": "NX Plaza",
+  "summary": "Swaps small cards with other players, as StreetPass did",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1350639554,
+    "name": "Insektaure/NX-Plaza"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-plaza.zip"
+    }
+  ],
+  "features": [
+    "Your card shows a name, a greeting and a Mii",
+    "Never sends your account's name nor your friend code",
+    "Can hide the game you play"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "luanti-nx",
+  "name": "Luanti-NX",
+  "summary": "Luanti, a free world of blocks once called Minetest",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1421604042,
+    "name": "adumah/Luanti-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Luanti-NX-v*.zip"
+    }
+  ],
+  "features": [
+    "Worlds of your own, with buttons or touch",
+    "Downloads games, mods and textures from inside"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Luanti",
+        "url": "https://github.com/luanti-org/luanti"
+      },
+      "quote": "**An unofficial port of [Luanti](https://www.luanti.org/) (formerly Minetest) to the",
+      "source": "https://github.com/adumah/Luanti-NX/blob/50d402e7f790d862c4f31b17f0c33acc4fee518b/README.md?plain=1#L3"
+    }
+  ]
+}

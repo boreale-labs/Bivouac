@@ -40,7 +40,7 @@ These are optional too. A person writes them from the project's own repository, 
 | Field | Content |
 |---|---|
 | `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”) |
-| `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles |
+| `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles. `from` may have a `*`, for a folder named after the version (`Lamp-*/`) |
 | `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
@@ -90,7 +90,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.notes_blocks[]` | the same notes, to show with their bold and code: `kind` (`text`, `title`, `point`, or `step` with its `number`) and `spans[]`, each a `text` and maybe a `style` (`strong` or `code`). The texts are plain: escape them. Empty when `notes` is `null` |
 | `.versions[]` | the last five releases that have the file, newest first: `version`, `date`, `prerelease`, `page` |
 | `.sha256` | computed on the file downloaded; GitHub's own when `.opened` is `false` |
-| `.opened` | on a PlayStation: `false` for a file over 400 MB, which is not downloaded |
+| `.opened` | `false` for a file over 400 MB, which is not downloaded: nothing is said of what it holds. On a Switch, only there when `false` |
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |

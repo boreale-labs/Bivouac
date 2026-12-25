@@ -14,7 +14,11 @@
   "files": [
     {
       "console": "switch",
-      "file": "hbl.nsp"
+      "file": "hbl.nsp",
+      "install": {
+        "how": "file",
+        "to": "atmosphere/hbl.nsp"
+      }
     }
   ],
   "know": "Atmosphère already includes it.",

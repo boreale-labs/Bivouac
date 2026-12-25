@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "dinorunnx",
+  "name": "Switch Dino Runner",
+  "summary": "The dinosaur game that Chrome shows without internet",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 184660760,
+    "name": "HarryPeach/DinoRunNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "DinoRunNX*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Chromium's dinosaur game"
+      },
+      "quote": "Port of the Chromium \"No Internet Dino\" game for the Nintendo Switch console.",
+      "source": "https://github.com/HarryPeach/DinoRunNX/blob/ce2f738235071b49e858d0132aa64637e6bc3ec8/README.md?plain=1#L4"
+    }
+  ]
+}

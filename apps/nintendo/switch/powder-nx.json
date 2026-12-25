@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "powder-nx",
+  "name": "powder-nx",
+  "summary": "The Powder Toy, a sandbox where substances react",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 206350650,
+    "name": "VelocityRa/powder-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "powder-nx_v*.nro"
+    }
+  ],
+  "features": [
+    "Air pressure, heat, gravity and electricity",
+    "Works with touch"
+  ],
+  "reviewed": "2026-12-25"
+}

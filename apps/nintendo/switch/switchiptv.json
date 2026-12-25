@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "switchiptv",
+  "name": "IPTV Player (gomprime)",
+  "summary": "Player for your own IPTV subscription, in Portuguese",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1305842199,
+    "name": "gomprime/switchiptv"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "IptvPlayerSwitch.nro"
+    }
+  ],
+  "needs": "An IPTV subscription or an M3U list",
+  "know": "It comes with no channels.",
+  "features": [
+    "Live channels with their programme, films and series",
+    "Goes on where you stopped"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "srb2kart",
+  "name": "SRB2Kart",
+  "summary": "Kart racing game made by fans of Sonic",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 809156471,
+    "name": "Craftyawesome/Kart-Public"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kartswitch_*.zip"
+    }
+  ],
+  "know": "Open it from a game rather than from the album: it needs all the memory.",
+  "features": [
+    "Plays online with the other versions",
+    "Works with a mouse and a keyboard"
+  ],
+  "reviewed": "2026-12-25"
+}

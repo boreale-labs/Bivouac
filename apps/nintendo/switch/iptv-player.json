@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "iptv-player",
+  "name": "IPTV Player (murat303)",
+  "summary": "Player for your own IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1389637380,
+    "name": "murat303/iptv-player"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "iptv-player.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/iptv-player/iptv-player.nro"
+      }
+    }
+  ],
+  "needs": "An IPTV subscription or an M3U list",
+  "know": "It comes with no channels.",
+  "features": [
+    "Live channels with their programme, films and series",
+    "Goes on where you stopped",
+    "Suggests what to watch among what your provider has"
+  ],
+  "reviewed": "2026-12-25"
+}

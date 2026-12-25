@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "nsteamlink",
+  "name": "NSteamLink",
+  "summary": "Plays a computer's Steam games over the network",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1349290975,
+    "name": "kxn/nsteamlink"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NSteamLink-*.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/nsteamlink/nsteamlink.nro"
+      }
+    }
+  ],
+  "needs": "A computer with Steam",
+  "features": [
+    "Shows your recent games with their pictures",
+    "Sends the console's movements to Steam",
+    "Adds shortcuts to the home menu"
+  ],
+  "reviewed": "2026-12-25"
+}

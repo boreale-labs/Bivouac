@@ -14,7 +14,11 @@
   "files": [
     {
       "console": "switch2",
-      "file": "hbmenu.nro"
+      "file": "hbmenu.nro",
+      "install": {
+        "how": "file",
+        "to": "hbmenu.nro"
+      }
     }
   ],
   "features": [

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "switchseerr",
+  "name": "Switchseerr",
+  "summary": "Asks for films and series on your Jellyseerr server",
+  "category": "media",
+  "purposes": [
+    "media-requests"
+  ],
+  "repository": {
+    "id": 1019017399,
+    "name": "PoloNX/Switchseerr"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Switchseerr-switch-*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "Switchseerr.nro"
+        ]
+      }
+    }
+  ],
+  "needs": "A Jellyseerr server",
+  "reviewed": "2026-12-25"
+}

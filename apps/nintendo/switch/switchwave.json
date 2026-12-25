@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switchwave",
+  "name": "SwitchWave",
+  "summary": "Video player that uses the console's hardware",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 397284319,
+    "name": "averne/SwitchWave"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchWave-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

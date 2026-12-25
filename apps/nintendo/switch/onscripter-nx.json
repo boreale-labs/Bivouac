@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "onscripter-nx",
+  "name": "ONScripter NX",
+  "summary": "Engine for older visual novels made with NScripter",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 450654951,
+    "name": "clamintus/ONScripter-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "onscripter-nx.zip"
+    }
+  ],
+  "needs": "The files of your own games",
+  "features": [
+    "Works with buttons and touch",
+    "Keeps the picture in its first shape, 4:3"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "onscripter-20060724-insani-sdl2",
+        "url": "https://github.com/clamintus/onscripter-20060724-insani-sdl2"
+      },
+      "quote": "A port of [onscripter-20060724-insani-sdl2](http://www.github.com/clamintus/onscripter-20060724-insani-sdl2) to the Switch.",
+      "source": "https://github.com/clamintus/ONScripter-NX/blob/a8439a86393f74c503d28df176f010ca544af56f/README.md?plain=1#L6"
+    }
+  ]
+}

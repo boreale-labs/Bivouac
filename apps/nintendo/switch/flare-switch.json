@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "flare-switch",
+  "name": "Flare",
+  "summary": "Action role-playing game in a dark world",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 236057338,
+    "name": "Riviera71/Flare-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "flare-v*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "flare/"
+        ]
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

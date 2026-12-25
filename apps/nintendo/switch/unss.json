@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "unss",
+  "name": "uNX Save Sync",
+  "summary": "Shares saves between several consoles, through your own server",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 975530275,
+    "name": "prodeveloper0/uNSS"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "uNSS.zip"
+    }
+  ],
+  "needs": "A Windows computer with the project's program",
+  "reviewed": "2026-12-25"
+}

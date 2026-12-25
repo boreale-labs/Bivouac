@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "showifi",
+  "name": "ShoWiFi",
+  "summary": "Shows the Wi-Fi network in use, with a code to share it",
+  "category": "network",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 530781669,
+    "name": "vgmoose/ShoWiFi"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ShoWiFi.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
