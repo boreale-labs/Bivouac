@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "trophynx",
+  "name": "TrophyNX",
+  "summary": "Adds achievements to your games",
+  "category": "system",
+  "repository": {
+    "id": 1464471482,
+    "name": "Imp3r1us/TrophyNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TrophyNX-sd.zip"
+    }
+  ],
+  "features": [
+    "Reads the play times and the saves, without changing them",
+    "Shows a message during the game when you earn one",
+    "Opens lists of achievements that you write yourself"
+  ],
+  "touches": {
+    "read": "c19792dc4ba39ef6b675a08341cac347ba6b2232",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/platform_switch.cpp#L553"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/share_server.cpp#L33"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

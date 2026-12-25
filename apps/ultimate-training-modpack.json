@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ultimate-training-modpack",
+  "name": "Ultimate Training Modpack",
+  "summary": "Adds options to the training mode of Super Smash Bros. Ultimate",
+  "category": "mods",
+  "repository": {
+    "id": 177383499,
+    "name": "jugeeya/UltimateTrainingModpack"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TrainingModpack.zip"
+    }
+  ],
+  "needs": "Skyline and the game",
+  "know": "Online, no guarantee against a ban, say its authors.",
+  "features": [
+    "Chooses how the computer's character reacts and defends",
+    "Saves the position of both fighters, and puts them back"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "arcropolis",
+  "name": "ARCropolis",
+  "summary": "Loads mods and plugins for Super Smash Bros. Ultimate",
+  "category": "mods",
+  "repository": {
+    "id": 281490352,
+    "name": "Raytwo/ARCropolis"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "release.zip"
+    }
+  ],
+  "needs": "Skyline and the game",
+  "features": [
+    "Manages the mods in a menu inside the game",
+    "Handles the conflicts between mods",
+    "Updates itself"
+  ],
+  "reviewed": "2026-12-25"
+}

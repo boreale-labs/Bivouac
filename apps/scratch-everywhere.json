@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "scratch-everywhere",
+  "name": "Scratch Everywhere!",
+  "summary": "Plays Scratch 3 projects",
+  "category": "games",
+  "repository": {
+    "id": 976168502,
+    "name": "ScratchEverywhere/ScratchEverywhere"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "scratch-nx.nro"
+    },
+    {
+      "console": "ps4",
+      "file": "scratch-ps4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "It comes without any project, and some do not run correctly, say its authors.",
+  "features": [
+    "Can lift some limits of Scratch, such as the number of clones",
+    "A project can open another one"
+  ],
+  "reviewed": "2026-12-25"
+}

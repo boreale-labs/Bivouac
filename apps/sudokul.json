@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "sudokul",
+  "name": "SuDokuL",
+  "summary": "Sudoku in four levels of difficulty",
+  "category": "games",
+  "repository": {
+    "id": 411071644,
+    "name": "Mode8fx/SuDokuL"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SuDokuL-*-switch.zip"
+    }
+  ],
+  "features": [
+    "Makes new puzzles without end",
+    "Buttons or touch screen",
+    "Optional help when you are stuck"
+  ],
+  "shots": [
+    "screenshots/screenshot-1920-1080_1.png"
+  ],
+  "touches": {
+    "read": "ef32fb770c7bfbc4e55f9b165590b9ab8256d0d4",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

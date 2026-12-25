@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nsp-forwarder",
+  "name": "NSP Forwarder Generator",
+  "summary": "Adds homebrew to the HOME menu",
+  "category": "launchers",
+  "repository": {
+    "id": 883321814,
+    "name": "TooTallNate/switch-nsp-forwarder"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nsp-forwarder.nro"
+    }
+  ],
+  "needs": "The keys of your own console, in a file",
+  "reviewed": "2026-12-25"
+}

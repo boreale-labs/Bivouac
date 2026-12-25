@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-cli",
+  "name": "3DS-CLI",
+  "summary": "Runs Linux in a terminal",
+  "category": "system",
+  "repository": {
+    "id": 1234364718,
+    "name": "cmdada/3DS-CLI"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hbas-switch-3ds-cli.zip"
+    }
+  ],
+  "know": "Despite its name, it also runs on the Switch.",
+  "features": [
+    "A colour terminal with a touch keyboard",
+    "Reaches the network, with ssh and wget",
+    "Comes with bash, vim and nano"
+  ],
+  "reviewed": "2026-12-25"
+}

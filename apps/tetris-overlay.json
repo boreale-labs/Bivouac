@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "tetris-overlay",
+  "name": "Tetris Overlay",
+  "summary": "A falling blocks game to play over another game",
+  "category": "overlays",
+  "repository": {
+    "id": 859715567,
+    "name": "ppkantorski/Tetris-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tetris.ovl",
+      "firmware": {
+        "min": "16.0.0"
+      }
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Shows the next pieces, and can hold one",
+    "Saves the game under way and the best score"
+  ],
+  "controls": [
+    {
+      "press": "A / B",
+      "does": "Turn the piece"
+    },
+    {
+      "press": "Up",
+      "does": "Drop the piece at once"
+    },
+    {
+      "press": "L",
+      "does": "Hold the piece"
+    }
+  ],
+  "shots": [
+    ".pics/screenshot_1.png"
+  ],
+  "touches": {
+    "read": "a67d96f470d85360946c26a07e23c64c988dbd57",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

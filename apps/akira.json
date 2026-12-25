@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "akira",
+  "name": "Akira",
+  "summary": "Plays a PS4 or a PS5 from the Switch",
+  "category": "streaming",
+  "repository": {
+    "id": 1122911494,
+    "name": "chiaki-ng/akira"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "akira.nro"
+    }
+  ],
+  "needs": "A PS4 or a PS5 with Remote Play turned on",
+  "features": [
+    "Several PlayStation accounts",
+    "Every button can be changed",
+    "Reaches the console from outside, with WireGuard built in"
+  ],
+  "touches": {
+    "read": "4f8dcf7891db2186f913b17d1d24b552b3076cc9",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/consoles/pair_listener.cpp#L170"
+    }
+  },
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "The Switch 2 build crashes a first Switch, and the other way round",
+      "protect": "Take the file made for your console: each has its own project",
+      "quote": "running the wrong one will crash your console",
+      "source": "https://github.com/chiaki-ng/akira/blob/4f8dcf7891db2186f913b17d1d24b552b3076cc9/README.md?plain=1#L31",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

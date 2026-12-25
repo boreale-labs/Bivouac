@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "taisei",
+  "name": "Taisei Project",
+  "summary": "A bullet hell shooter, fan game of the Tōhō series",
+  "category": "games",
+  "repository": {
+    "id": 977986,
+    "name": "taisei-project/taisei"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Taisei-*-switch-aarch64.zip"
+    }
+  ],
+  "know": "The Switch version is experimental, say its authors.",
+  "reviewed": "2026-12-25"
+}

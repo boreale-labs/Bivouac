@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "payload-launcher",
+  "name": "PayloadLauncher",
+  "summary": "Restarts the console into the payload you choose",
+  "category": "launchers",
+  "repository": {
+    "id": 174811044,
+    "name": "suchmememanyskill/Payload_Launcher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Payload_Launcher.nro"
+    }
+  ],
+  "features": [
+    "Lists the payloads of the SD card",
+    "Starts a favourite one with a single button"
+  ],
+  "shots": [
+    "screenshot.jpg"
+  ],
+  "reviewed": "2026-12-25"
+}
