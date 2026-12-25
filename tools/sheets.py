@@ -11,8 +11,14 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 CONSOLES = ("switch", "switch2")
 SUMMARY = 120
-FIELDS = {"schema", "id", "name", "summary", "category", "repository", "files", "needs", "ours", "reviewed"}
-REQUIRED = FIELDS - {"needs", "ours"}
+REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
+# What a sheet may say besides, read in its project's repository. TOLD is translated (site/summaries/).
+TOLD = ("summary", "needs", "about", "features", "controls")
+MORE = ("about", "features", "controls", "links", "minimum", "goes_with", "replaced_by")
+FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
+ABOUT, FEATURE, DOES = 320, 100, 70                    # characters
+LINKS = ("site", "docs", "chat", "support")
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
@@ -22,10 +28,54 @@ def load(folder: Path = ROOT / "apps") -> list[dict]:
     return [sheet for sheet in found if sheet.get("schema") == SCHEMA]
 
 
+def told(sheet: dict) -> list[str]:
+    """Every English text of a sheet that the site translates."""
+    lines = [sheet["summary"], *(sheet[field] for field in ("needs", "about") if sheet.get(field)), *sheet.get("features", [])]
+    return lines + [control["does"] for control in sheet.get("controls", [])]
+
+
 def withdrawn(root: Path = ROOT) -> set[int]:
     """The repositories whose author asked to be left out."""
     data = json.loads((root / "withdrawn.json").read_text(encoding="utf-8"))
     return {entry["repository"] for entry in data["withdrawn"]} if data.get("schema") == SCHEMA else set()
+
+
+def line(value, longest: int) -> bool:
+    return isinstance(value, str) and 0 < len(value) <= longest and value == value.strip() and "\n" not in value and not ADDRESS.search(value)
+
+
+def more(sheet: dict) -> list[str]:
+    """What is wrong with the optional fields."""
+    wrong = []
+    if "about" in sheet and not line(sheet["about"], ABOUT):
+        wrong.append(f"`about` is one paragraph of {ABOUT} characters at most")
+    features = sheet.get("features", ["-", "-"])
+    if not isinstance(features, list) or not 2 <= len(features) <= 5 or not all(line(one, FEATURE) and one[-1] != "." for one in features):
+        wrong.append(f"`features` is two to five lines of {FEATURE} characters at most, without a full stop")
+    controls = sheet.get("controls", [{"press": "-", "does": "-"}])
+    if (not isinstance(controls, list) or not 1 <= len(controls) <= 8
+            or not all(isinstance(one, dict) and set(one) == {"press", "does"} and line(one["press"], 30) and line(one["does"], DOES) for one in controls)):
+        wrong.append("`controls` is a list of {press, does}, eight at most")
+    links = sheet.get("links", {})
+    if not isinstance(links, dict) or not set(links) <= set(LINKS) or not all(line(url, 200) and re.fullmatch(r"https://[\w.-]+(/\S*)?", url) for url in links.values()):
+        wrong.append(f"`links` has {', '.join(LINKS)}, each an https address")
+    minimum = sheet.get("minimum", {})
+    if not isinstance(minimum, dict) or not set(minimum) <= {"system", "atmosphere"} or not all(re.fullmatch(r"\d+\.\d+\.\d+", str(value)) for value in minimum.values()):
+        wrong.append("`minimum` has `system` and `atmosphere`, versions such as 9.0.0")
+    with_ = sheet.get("goes_with", [])
+    if not isinstance(with_, list) or not all(isinstance(one, str) and one != sheet["id"] for one in with_):
+        wrong.append("`goes_with` is a list of other sheets' ids")
+    after = sheet.get("replaced_by", {"name": "-", "url": "https://github.com/a/b"})
+    if not isinstance(after, dict) or set(after) != {"name", "url"} or not re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+", str(after["url"])):
+        wrong.append("`replaced_by` is {name, url}, a GitHub repository its author names")
+    shots, logo = sheet.get("shots", []), sheet.get("logo", False)
+    if not isinstance(shots, list) or len(shots) > 4 or not all(path(one) for one in shots) or not (logo is False or path(logo)):
+        wrong.append("`shots` (four at most) and `logo` are pictures' paths in the repository; `logo` may be false")
+    return wrong
+
+
+def path(value) -> bool:
+    return isinstance(value, str) and bool(re.fullmatch(r"[\w. /()-]+\.(png|jpe?g|webp|gif)", value, re.IGNORECASE)) and ".." not in value and value[0] != "/"
 
 
 def problems(name: str, sheet: dict) -> list[str]:
@@ -50,6 +100,7 @@ def problems(name: str, sheet: dict) -> list[str]:
             wrong.append(f"`{field}` holds an e-mail address")
     if isinstance(sheet["summary"], str) and sheet["summary"].endswith("."):
         wrong.append("`summary` is a line, without a full stop")
+    wrong += more(sheet)
     if sheet["category"] not in CATEGORIES:
         wrong.append(f"`category` must be one of {', '.join(CATEGORIES)}")
     if sheet.get("ours", True) is not True:

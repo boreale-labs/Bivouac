@@ -5,7 +5,8 @@ and its releases from GitHub, then each release file, downloaded and read
 
     tools/collect.py <out-dir> [--last <data-dir>] [--only <id> ...]
 
-Writes index.json, report.json and README.md (docs/format.md), and new.md: the
+Writes index.json, report.json, history.json, README.md and pictures/
+(docs/format.md; the pictures need Pillow), and new.md: the
 problems the last run did not have, for tools/alert.sh. --last is the data
 branch: a file it already describes, unchanged on GitHub, is not downloaded
 again. Needs GITHUB_TOKEN (public access is enough).
@@ -17,21 +18,27 @@ import argparse
 import datetime
 import hashlib
 import json
+import shutil
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
 from fnmatch import fnmatchcase
 from pathlib import Path
 
+import content
 import issues
+import life
 import notes
+import pictures
 import programs
 import sheets
 import table
 from github import API, ask
 
 SCHEMA = 1
+READER = 1                          # raised when more is read of a file: each is then opened again
 BATCH = 15                          # repositories in one request
 RELEASES = 20                       # the last ones looked at, to find a file for each console
 LARGEST = 400 * 1024 * 1024         # a release file larger than this is not downloaded
@@ -122,8 +129,8 @@ def status(found: list[dict]) -> str:
     return UP_TO_DATE if marks == {programs.CURRENT} else NOT_VERIFIABLE
 
 
-def look(entry: dict, repository: dict, before: dict | None) -> dict:
-    """The facts of one release file."""
+def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes]) -> dict:
+    """The facts of one release file. The icon it carries goes to `icons`, when it had to be opened."""
     release, asset = pick(repository["releases"]["nodes"], entry["file"])
     written = notes.blocks(release.get("description"))
     published = (asset["digest"] or "").removeprefix("sha256:") or None
@@ -133,7 +140,7 @@ def look(entry: dict, repository: dict, before: dict | None) -> dict:
              "notes": notes.plain(written), "notes_blocks": written,
              "versions": versions(repository["releases"]["nodes"], entry["file"])}
     same = ("url", "size", "updated")
-    if before and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
+    if before and before.get("reader") == READER and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
         return {**before, **facts}
     data = download(asset["downloadUrl"])
     digest = hashlib.sha256(data).hexdigest()
@@ -151,13 +158,16 @@ def look(entry: dict, repository: dict, before: dict | None) -> dict:
     for program in found:
         if program["switch2"] is not None and program["switch2"] != (entry["console"] == "switch2"):
             raise Problem(f"`{program['path']}` is not built for the console the sheet says")
+    held, icon = content.inside(asset["name"], data, {path: program for path, program in inside.items() if not wanted or fnmatchcase(path, wanted)})
+    if icon:
+        icons.append(icon)
     return {**facts, "sha256": digest, "digest_published": bool(published),
             "attested": attested(repository["nameWithOwner"], digest), "wanted": wanted,
-            "status": status(found), "programs": found}
+            "status": status(found), "programs": found, "inside": held, "reader": READER}
 
 
-def app(sheet: dict, repository: dict | None, before: dict | None) -> dict:
-    """What the index says of one homebrew."""
+def app(sheet: dict, repository: dict | None, before: dict | None, icons: list[bytes] | None = None) -> dict:
+    """What the index says of one homebrew. The icons its files carry are added to `icons`."""
     if not repository:
         raise Problem("its repository is gone", gone=True)
     known = sheet["repository"]
@@ -167,12 +177,26 @@ def app(sheet: dict, repository: dict | None, before: dict | None) -> dict:
         raise Problem(f"its repository is now {repository['nameWithOwner']}", gone=True)
     last = {entry["console"]: entry for entry in (before or {}).get("files", [])}
     licence = (repository["licenseInfo"] or {}).get("spdxId")
-    kept = {key: sheet[key] for key in ("id", "name", "summary", "category", "needs", "ours", "reviewed") if key in sheet}
+    kept = {key: sheet[key] for key in sheets.SHOWN if key in sheet}
+    icons = icons if icons is not None else []
     return {**kept, "repository": {
         "id": known["id"], "name": repository["nameWithOwner"], "url": repository["url"],
         "archived": repository["isArchived"], "pushed": repository["pushedAt"][:10],
         "stars": repository["stargazerCount"], "license": "other" if licence == "NOASSERTION" else licence,
-    }, "files": [look(entry, repository, last.get(entry["console"])) for entry in sheet["files"]]}
+    }, "files": [look(entry, repository, last.get(entry["console"]), icons) for entry in sheet["files"]]}
+
+
+def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict | None, out: Path | None, last: Path | None) -> None:
+    """The repository's life and the pictures. What could not be read today stays as the last run had it, or is left out."""
+    name, old = sheet["repository"]["name"], before or {}
+    if name in lives:
+        one["life"] = life.life(lives[name], [entry["file"] for entry in sheet["files"]])
+    elif "life" in old:
+        one["life"] = old["life"]
+    if out:
+        commit = ((lives.get(name, {}).get("defaultBranchRef") or {}).get("target") or {}).get("oid")
+        if made := pictures.make(sheet, one, icon, commit, out, last, old.get("pictures")):
+            one["pictures"] = made
 
 
 def previous(folder: Path | None, name: str = "index.json", field: str = "apps") -> dict[str, dict]:
@@ -184,22 +208,28 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
     return {entry["id"]: entry for entry in data[field]} if data.get("schema") == SCHEMA else {}
 
 
-def collect(wanted: list[dict], last: dict[str, dict]) -> tuple[list[dict], list[dict]]:
+def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None) -> tuple[list[dict], list[dict]]:
     """The homebrews read, and the problems met. A file that could not be read
     today leaves the last run's facts; a repository gone or renamed hides the
-    homebrew until a person has looked at its sheet."""
+    homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`."""
     found, wrong = [], []
-    facts = repositories([sheet["repository"]["name"] for sheet in wanted])
+    names = [sheet["repository"]["name"] for sheet in wanted]
+    facts = repositories(names)
+    lives = life.read([name for name in names if facts.get(name)], datetime.datetime.now(datetime.UTC).date())
     for sheet in wanted:
         name, before = sheet["repository"]["name"], last.get(sheet["id"])
         try:
             if name not in facts:
                 raise Problem("GitHub did not answer for its repository")
-            found.append(app(sheet, facts[name], before))
+            icons = []
+            one = app(sheet, facts[name], before, icons)
+            enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder)
+            found.append(one)
         except Problem as problem:
             kept = before if before and not problem.gone else None
             wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept)})
             if kept:
+                enrich(sheet, kept, None, lives, kept, out, folder)
                 found.append(kept)
     return found, wrong
 
@@ -220,7 +250,8 @@ def main() -> int:
             if sheet["id"] in asked:
                 print(f"{sheet['id']:24} withdrawn by its author (#{asked[sheet['id']]})")
         wanted = [sheet for sheet in wanted if sheet["id"] not in asked]
-    found, wrong = collect(wanted, previous(options.last))
+    made = Path(tempfile.mkdtemp())
+    found, wrong = collect(wanted, previous(options.last), made, options.last)
     for entry in found:
         for file in entry["files"]:
             print(f"{entry['id']:24} {file['console']:8} {file['status']:15} {file['version']:16} {file['date']}  {file['name']}")
@@ -231,8 +262,11 @@ def main() -> int:
         return 1
     today = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
     options.out.mkdir(parents=True, exist_ok=True)
+    if (made / "pictures").is_dir():
+        shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
     write(options.out / "index.json", {"schema": SCHEMA, "date": today, "apps": found})
     write(options.out / "report.json", {"schema": SCHEMA, "date": today, "sheets": len(wanted), "problems": wrong})
+    write(options.out / "history.json", history(found, options.last, today))
     known = previous(options.last, "report.json", "problems")
     new = [problem for problem in wrong if problem != known.get(problem["id"])]
     (options.out / "new.md").write_text("".join(
@@ -240,6 +274,19 @@ def main() -> int:
         for problem in new), encoding="utf-8")
     (options.out / "README.md").write_text(table.page(found, today), encoding="utf-8")
     return 1 if options.only and wrong else 0
+
+
+def history(found: list[dict], last: Path | None, today: str) -> dict:
+    """Each homebrew's downloads and stars, one point a week: GitHub gives only today's."""
+    try:
+        data = json.loads((last / "history.json").read_text(encoding="utf-8")) if last else {}
+    except (OSError, ValueError):
+        data = {}
+    weeks = data["weeks"] if data.get("schema") == SCHEMA else []
+    if not weeks or (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(weeks[-1]["date"])).days >= 7:
+        weeks = [*weeks, {"date": today, "apps": {one["id"]: {"downloads": one.get("life", {}).get("downloads"), "stars": one["repository"]["stars"]}
+                                                 for one in found}}]
+    return {"schema": SCHEMA, "weeks": weeks}
 
 
 def write(path: Path, data: dict) -> None:

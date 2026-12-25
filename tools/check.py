@@ -10,7 +10,7 @@ import sheets
 
 
 def main() -> int:
-    wrong, repositories = [], {}
+    wrong, repositories, linked = [], {}, {}
     refused = sheets.withdrawn()
     for path in sorted((sheets.ROOT / "apps").iterdir()):
         try:
@@ -31,7 +31,10 @@ def main() -> int:
             if number in repositories:
                 found.append(f"is the same repository as {repositories[number]}")
             repositories[number] = path.name
+            linked[path.name] = sheet.get("goes_with", [])
         wrong += [f"{path.name}: {problem}" for problem in found]
+    here = {name.removesuffix(".json") for name in linked}
+    wrong += [f"{name}: `goes_with` names {one}, which has no sheet" for name, ids in linked.items() for one in ids if one not in here]
     print("\n".join(wrong) or f"{len(repositories)} sheets, nothing wrong")
     return 1 if wrong else 0
 

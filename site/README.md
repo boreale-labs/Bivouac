@@ -26,7 +26,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The drawings (the camp, the tents, the categories' tiles) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon is never shown: it is its author's.
+The drawings (the camp, the tents, the categories' tiles) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 ## Rules
 

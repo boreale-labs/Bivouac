@@ -24,6 +24,7 @@ jobs:
           persist-credentials: false
           submodules: true   # the site's tests build it with library/boreale-site
       - uses: ./.github/actions/seven
+      - uses: ./.github/actions/pillow
       - run: python3 tools/check.py
       - run: python3 -m unittest discover -s tests -v
       - name: ruff
@@ -47,11 +48,12 @@ jobs:
           persist-credentials: false
           fetch-depth: 2
       - uses: ./.github/actions/seven
+      - uses: ./.github/actions/pillow
       - name: Read them
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|github|notes|programs|sheets|table)\.py$'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|life|notes|pictures|programs|sheets|table)\.py$'; then
             mapfile -t ids < <(find apps -name '*.json' -printf '%f\n' | sed 's/\.json$//' | sort)
           else
             mapfile -t ids < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- apps | sed 's|^apps/||; s/\.json$//')
@@ -61,6 +63,14 @@ jobs:
           python3 tools/collect.py out --only "${ids[@]}" || status=$?
           if [ -f out/README.md ]; then cat out/README.md >> "$GITHUB_STEP_SUMMARY"; fi
           exit "$status"
+      # What the site would show of them, to be looked at before the merge.
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: out
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 7
 
   # The site, when a pull request touches it: a page that would stop the
   # deployment is seen before the merge.
