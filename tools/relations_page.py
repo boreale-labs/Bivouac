@@ -243,7 +243,7 @@ def authors_page(index: dict, language: str, catalog: dict, home: str) -> dict:
     many = sorted(paged(index).values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))
     cards = "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in all_of(one)[:CARD])}</span>'
                     f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(all_of(one))))}</span></a></li>' for one in many)
-    single = "".join(f'<li><a href="https://github.com/{text(one["login"])}">{text(one["login"])}</a> <a class="made" href="{home}app/{all_of(one)[0]["id"]}/">{text(all_of(one)[0]["name"])}</a></li>'
+    single = "".join(f'<li>{text(one["login"])} <a class="made" href="{home}app/{all_of(one)[0]["id"]}/">{text(all_of(one)[0]["name"])}</a></li>'
                      for name, one in everyone.items() if name not in paged(index))
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["aut_title"]}</h1>\n    <p class="lede">{catalog["aut_lede"]}</p>\n  </section>',
