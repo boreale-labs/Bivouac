@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset=".github/readme/banner-light.webp">
-  <img src=".github/readme/banner-dark.webp" alt="Bivouac: An index of homebrew for the Switch, the Switch 2, the PS4 and the PS5" width="760">
+  <img src=".github/readme/banner-dark.webp" alt="Bivouac: An index of homebrew for the Switch, the Switch 2, the PS4, the PS5 and LG and Samsung TVs" width="760">
 </picture>
 
 </div>
 
 # Bivouac
 
-An index of homebrew for the Nintendo Switch, the Switch 2, the PS4 and the PS5: a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for a PlayStation, what kind of file it is. It hosts no program: every link goes to the author's own file.
+An index of homebrew for the Nintendo Switch, the Switch 2, the PS4, the PS5 and the televisions of LG (webOS) and Samsung (Tizen): a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for a PlayStation, what kind of file it is. It hosts no program: every link goes to the author's own file.
 
 [![status: early preview](https://img.shields.io/badge/status-early%20preview-orange)](README.md)
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
@@ -47,6 +47,8 @@ System 21.0.0 changed a rule homebrew relied on: a program not rebuilt with libn
 
 For the PS4 and the PS5 there is no such mark. Bivouac checks that the file is of the kind its sheet says (a package, an ELF program, a payload, plugins or an app's folder) and quotes the system versions its author gives.
 
+The same goes for televisions: the file is a webOS package (`.ipk`), or a Tizen one (`.wgt` or `.tpk`).
+
 Programs are read, never run. "Up to date" does not mean that a homebrew works, nor that it is safe.
 
 ## Known limits
@@ -70,10 +72,10 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 | Path | Content |
 |---|---|
 | [`companions/`](companions/), [`lab/`](lab/) | [beside the catalogue](docs/rules.md#beside-the-catalogue): the programs that serve a console from a computer, a phone or a board, and the unfinished projects |
-| [`apps/`](apps/) | the sheets, one per homebrew, by family then console: `apps/nintendo/switch/`, `apps/playstation/ps5/`… ([which folder](docs/format.md#its-folder)) |
+| [`apps/`](apps/) | the sheets, one per homebrew, by family then console: `apps/nintendo/switch/`, `apps/playstation/ps5/`, `apps/lg/webos/`… ([which folder](docs/format.md#its-folder)) |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
 | [`left-out.json`](left-out.json) | the repositories a person read and did not keep |
-| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `discover.py` (finds projects to read), `capture.py` (Bivouac's own captures), `table.py`, `build_site.py` and `check_site.py` (the site), `source.py` (makes and checks a source in the open format), `own_source.py` (Bivouac's own) |
+| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `television.py` (what a television's file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `discover.py` (finds projects to read), `capture.py` (Bivouac's own captures), `table.py`, `build_site.py` and `check_site.py` (the site), `source.py` (makes and checks a source in the open format), `own_source.py` (Bivouac's own) |
 | [`site/`](site/) | the website: pages, look, texts and the summaries' translations |
 | [`library/boreale-site`](https://github.com/boreale-labs/boreale-site) | what Boréale's sites share, a submodule |
 | [`docs/`](docs/) | the rules, the formats, and what other programs can read |
@@ -98,4 +100,4 @@ Nothing in the app calls an AI service. More on [boreale.dev](https://boreale.de
 
 AGPL-3.0-only, see [`LICENSE`](LICENSE), for the code (`tools/`, `tests/`, the workflows). The facts of the index are free to reuse. Each homebrew, its name and its files belong to their authors, under the license its sheet shows. Maintained by [JigSawFr](https://github.com/JigSawFr), part of [Boréale](https://boreale.dev/?utm_source=github&utm_medium=readme).
 
-Bivouac is not affiliated with or endorsed by Nintendo or Sony Interactive Entertainment. Nintendo Switch is a trademark of Nintendo; PlayStation, PS4 and PS5 are trademarks of Sony Interactive Entertainment.
+Bivouac is not affiliated with or endorsed by Nintendo, Sony Interactive Entertainment, LG Electronics or Samsung Electronics. Nintendo Switch is a trademark of Nintendo; PlayStation, PS4 and PS5 are trademarks of Sony Interactive Entertainment; LG and webOS are trademarks of LG Electronics; Samsung and Tizen are trademarks of Samsung Electronics.

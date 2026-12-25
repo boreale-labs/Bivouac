@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ihsplay",
+  "name": "IHSplay",
+  "summary": "Plays the games of a computer that runs Steam, on the TV",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 468756664,
+    "name": "mariotaku/ihsplay"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.mariotaku.ihsplay_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Driven with a remote or a controller",
+    "Mouse and keyboard too"
+  ],
+  "reviewed": "2026-12-25"
+}

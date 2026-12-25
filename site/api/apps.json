@@ -62,14 +62,14 @@
       "properties": {
        "console": {
         "type": "string",
-        "description": "switch, switch2, ps4, ps5. An open list: skip a value you do not know."
+        "description": "switch, switch2, ps4, ps5, webos, tizen. An open list: skip a value you do not know."
        },
        "kind": {
         "type": [
          "string",
          "null"
         ],
-        "description": "On a PlayStation: pkg, elf, bin, prx or app; null on a Switch"
+        "description": "On a PlayStation: pkg, elf, bin, prx or app. On a television: ipk, wgt or tpk. Null on a Switch"
        },
        "version": {
         "type": "string"
@@ -87,7 +87,7 @@
          "string",
          "null"
         ],
-        "description": "up-to-date, may-crash or not-verifiable; null on a PlayStation, where a file carries no such mark"
+        "description": "up-to-date, may-crash or not-verifiable; null on a PlayStation or a television, where a file carries no such mark"
        },
        "url": {
         "type": "string",

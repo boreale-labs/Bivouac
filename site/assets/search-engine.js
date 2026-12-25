@@ -17,6 +17,9 @@ const LETTERS = { ß: "ss", œ: "oe", æ: "ae", ø: "o", ł: "l", đ: "d", ı: "
 /** A text without its accents, its capitals or its widths. */
 export const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[ßœæøłđı]/g, (letter) => LETTERS[letter]);
 const parts = (text) => plain(text).match(/[\p{L}\p{N}]+/gu) ?? [];
+/** The other words a television is asked for with: its maker's, more known than its system's. */
+const MAKERS = { webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
+
 /** A name's words, whole and as its capitals part them: MissionControl, PS5Upload, sys-clk. */
 const named = (name) => {
   const whole = parts(name);
@@ -68,7 +71,7 @@ export function prepare(facts, told) {
     const about = new Set([...named(app.author), ...cut(app.summary)]);
     for (const word of about) add(word, at, ABOUT);
     for (const word of new Set(cut(app.features.join(" ")))) if (!about.has(word)) add(word, at, MORE);
-    for (const console of Object.keys(app.consoles)) add(console, at, ABOUT);
+    for (const console of Object.keys(app.consoles)) for (const word of [console, ...(MAKERS[console] ?? [])]) add(word, at, ABOUT);
     for (const change of app.changes) for (const word of new Set(parts(told.changes[change]))) add(word, at, NEAR);
     inside.set(app.category, [...(inside.get(app.category) ?? []), at]);
   });

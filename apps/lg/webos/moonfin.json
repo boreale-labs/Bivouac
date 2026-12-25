@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "moonfin",
+  "name": "Moonfin",
+  "summary": "Plays the library of your Jellyfin, Emby or Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1122628500,
+    "name": "Moonfin-Client/Smart-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Moonfin_webOS_v*.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "LG Smart TVs (2016+, webOS 3.0+)"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "Moonfin_Tizen_Regular_v*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "from Samsung 2017 sets (Tizen 3.0)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Several servers at once",
+    "Surround sound sent as it is to a receiver that takes it"
+  ],
+  "shots_elsewhere": "https://github.com/Moonfin-Client/Smart-TV#readme",
+  "reviewed": "2026-12-25"
+}

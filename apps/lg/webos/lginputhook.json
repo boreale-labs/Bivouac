@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "lginputhook",
+  "name": "LG Input Hook",
+  "summary": "Gives the remote's buttons another use",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 583532764,
+    "name": "Simon34545/lginputhook"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.inputhook_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Open it once: it then stays active, even after a restart.",
+  "features": [
+    "Replaces a button with another, or turns it off",
+    "Runs a command when a button is pressed"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "with root access is required for this to work!",
+      "source": "https://github.com/Simon34545/lginputhook/blob/a607900118e088208f83f0f0c7a5a5b922092594/README.md?plain=1#L4"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

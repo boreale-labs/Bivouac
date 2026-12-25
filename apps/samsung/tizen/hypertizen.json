@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "hypertizen",
+  "name": "HyperTizen",
+  "summary": "Sends the picture's colours to a Hyperion server, for lights behind the TV",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 896611942,
+    "name": "reisxd/HyperTizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.gh.reisxd.HyperTizen-*.tpk",
+      "kind": "tpk",
+      "firmware": {
+        "min": "6.5",
+        "source": "at least Tizen 6.5 (2022+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tizenbrew"
+      ],
+      "quote": "Install TizenBrew to your TV.",
+      "source": "https://github.com/reisxd/HyperTizen/blob/9e71bf2f65e5b2e5d17e625ac5b60d680cc1a069/docs/README.md?plain=1#L24"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

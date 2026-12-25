@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "webos-home-chooser",
+  "name": "Home Chooser",
+  "summary": "Chooses which home screen the remote's Home button opens",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1431766935,
+    "name": "webosbrew/home-chooser"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.homechooser_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "max": "12.0",
+        "source": "An LG TV running webOS 4 to 12."
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It brings no home screen of its own: install one first.",
+  "features": [
+    "Your choice stays after a restart",
+    "LG's own home screen comes back if the one chosen is removed"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "installed and running with root access.",
+      "source": "https://github.com/webosbrew/home-chooser/blob/cb4ae46ed30540337b814b92eed6a723e49cbb6f/README.md?plain=1#L14"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/webosbrew/home-chooser#readme",
+  "reviewed": "2026-12-25"
+}

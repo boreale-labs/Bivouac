@@ -26,8 +26,8 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `summary` | what it does, in English, 120 characters at most, no full stop, no praise |
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
-| `files[].console` | `switch`, `switch2`, `ps4` or `ps5`, one entry each |
-| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
+| `files[].console` | `switch`, `switch2`, `ps4`, `ps5`, `webos` (LG) or `tizen` (Samsung), one entry each |
+| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
@@ -39,7 +39,7 @@ These are optional too. A person writes them from the project's own repository, 
 
 | Field | Content |
 |---|---|
-| `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”) |
+| `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”). For a television, the version of webOS or Tizen |
 | `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles. `from` may have a `*`, for a folder named after the version (`Lamp-*/`) |
 | `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
@@ -64,6 +64,8 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 |---|---|
 | `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/` |
 | `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/` |
+| `lg` | `apps/lg/webos/` |
+| `samsung` | `apps/samsung/tizen/` |
 
 A homebrew has one sheet, even for several consoles or two families: it goes in the folder of **the first console of its `files`**, and the site lists it under each of them. Adding a console after the first does not move it. An `id` is used once, whatever the folder: it makes the page's address, which does not depend on where the sheet is.
 
@@ -110,7 +112,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
-| `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on a PlayStation, where no such mark exists |
+| `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on a PlayStation or a television, where no such mark exists |
 | `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known); `size` and `sha256`, the program's own even inside an archive; `said`, the `name`, `author` and `version` it gives itself (`null`: none). The last three are missing from a file read before December 2026, until it is opened again |
 | `.wanted` | the sheet's `programs` |
 | `.reader` | the version of the reading: a file read by another one is opened again |

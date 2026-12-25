@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "sonance",
+  "name": "Sonance",
+  "summary": "Plays the music of your Navidrome, Subsonic or Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1224783460,
+    "name": "MrSimmo/sonance3"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Sonance3.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "2019 or newer (Tizen 5.0+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Synchronised lyrics",
+    "Playlists, genres and search"
+  ],
+  "shots": [
+    "screenshots/grid.png"
+  ],
+  "reviewed": "2026-12-25"
+}
