@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "sys-tune-ppkantorski",
+  "name": "sys-tune (ppkantorski)",
+  "summary": "Plays music in the background",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1183979292,
+    "name": "ppkantorski/sys-tune"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sdout.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Plays MP3, FLAC and WAV files from the SD card",
+    "Is controlled from an overlay, without leaving the game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-tune"
+      ],
+      "adds": "Asks less of the processor",
+      "quote": "Significantly improved CPU performance for the system module (event based synchronization).",
+      "source": "https://github.com/ppkantorski/sys-tune/releases/tag/v2.1.0%2Br2"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/ppkantorski/sys-tune#readme",
+  "touches": {
+    "read": "8abe20c01c90c896f299de8bf09e2f0804028e4c",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}
