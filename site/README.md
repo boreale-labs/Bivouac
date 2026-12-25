@@ -25,6 +25,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
+| `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
 The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).

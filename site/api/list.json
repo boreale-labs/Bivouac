@@ -1,0 +1,117 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://bivouac.boreale.dev/api/1/schema/list.json",
+ "title": "The homebrew of one console",
+ "description": "Enough for a screen of them, and to know which changed.",
+ "type": "object",
+ "required": [
+  "schema",
+  "console",
+  "apps"
+ ],
+ "properties": {
+  "schema": {
+   "const": 1
+  },
+  "console": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9]{1,15}$",
+   "description": "switch, switch2, ps4, ps5; another one may come"
+  },
+  "apps": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "rev",
+     "name",
+     "summary",
+     "version",
+     "installs"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+     },
+     "rev": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$",
+      "description": "The first 16 digits of the SHA-256 of its own file"
+     },
+     "name": {
+      "type": "string"
+     },
+     "summary": {
+      "type": "string",
+      "maxLength": 120
+     },
+     "category": {
+      "type": "string"
+     },
+     "author": {
+      "type": "string"
+     },
+     "icon": {
+      "type": "string"
+     },
+     "level": {
+      "type": "string"
+     },
+     "risk": {
+      "type": "string",
+      "description": "The gravest documented risk: brick, security, crash"
+     },
+     "upkeep": {
+      "type": "string"
+     },
+     "replaced_by": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+     },
+     "version": {
+      "type": "string"
+     },
+     "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "status": {
+      "type": "string"
+     },
+     "firmware": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "properties": {
+       "min": {
+        "type": "string"
+       },
+       "max": {
+        "type": "string"
+       },
+       "source": {
+        "type": "string"
+       }
+      }
+     },
+     "size": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "installs": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}
