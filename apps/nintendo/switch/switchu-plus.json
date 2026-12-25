@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "switchu-plus",
+  "name": "SwitchU Plus",
+  "summary": "Replaces the HOME menu with one in the style of the Wii U",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1459910800,
+    "name": "paparys/switchu-plus"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchU-sd.zip"
+    }
+  ],
+  "know": "Holding the console upright is experimental, says its author.",
+  "features": [
+    "Points with the tilt of up to four controllers",
+    "Themes to download",
+    "Is also in Korean"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "switchu"
+      ],
+      "adds": "Adds the layouts of the Wii and Wii U menus, and a hand pointer",
+      "quote": "**Wii (channels) layout.** **Home layout** also gains **Wii**",
+      "source": "https://github.com/paparys/switchu-plus/blob/4f9824b1a468f5adac2416f93b55e795e4aa80f6/README.md?plain=1#L185"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/paparys/switchu-plus#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "status-monitor-ppkantorski",
+  "name": "Status Monitor Overlay (ppkantorski)",
+  "summary": "Shows clocks, temperatures, load and frame rate over a game",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 644044456,
+    "name": "ppkantorski/Status-Monitor-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Status-Monitor-Overlay.ovl",
+      "firmware": {
+        "min": "16.0.0",
+        "source": "☆ Status Monitor Overlay (HOS 16.0.0+)"
+      }
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Six displays, from a full page to a single number",
+    "Shows temperatures, fan, battery and memory",
+    "Shows the frame rate when SaltyNX is installed"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "status-monitor"
+      ],
+      "adds": "Shows only the figures you choose, anywhere on the screen",
+      "quote": "| **Mini** | A compact panel with the stats you choose, anywhere on the screen |",
+      "source": "https://github.com/ppkantorski/Status-Monitor-Overlay/blob/2b5f616d57b66d9bf6e9b26c5e0ba452d1edf877/README.md?plain=1#L22"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "saltynx"
+      ],
+      "quote": "- **[SaltyNX](https://github.com/masagrator/SaltyNX/releases)**: FPS, PFPS, resolutions and read speed",
+      "source": "https://github.com/ppkantorski/Status-Monitor-Overlay/blob/2b5f616d57b66d9bf6e9b26c5e0ba452d1edf877/README.md?plain=1#L54"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "horizon-oc"
+      ],
+      "quote": "**[hoc-clk](https://github.com/Horizon-OC/Horizon-OC/releases/latest)**, or **[sys-clk](https://github.com/retronx-team/sys-clk)**: real clocks, RAM load and the power mode",
+      "source": "https://github.com/ppkantorski/Status-Monitor-Overlay/blob/2b5f616d57b66d9bf6e9b26c5e0ba452d1edf877/README.md?plain=1#L53"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "sys-clk"
+      ],
+      "quote": "**[hoc-clk](https://github.com/Horizon-OC/Horizon-OC/releases/latest)**, or **[sys-clk](https://github.com/retronx-team/sys-clk)**: real clocks, RAM load and the power mode",
+      "source": "https://github.com/ppkantorski/Status-Monitor-Overlay/blob/2b5f616d57b66d9bf6e9b26c5e0ba452d1edf877/README.md?plain=1#L53"
+    }
+  ],
+  "touches": {
+    "read": "2b5f616d57b66d9bf6e9b26c5e0ba452d1edf877",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

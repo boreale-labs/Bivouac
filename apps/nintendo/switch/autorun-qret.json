@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "autorun-qret",
+  "name": "Autorun (qret)",
+  "summary": "Runs Windows games and programs",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1420792215,
+    "name": "qret/autorun"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "autorun_release_V*.zip"
+    }
+  ],
+  "needs": "Your own PC games",
+  "features": [
+    "Older 32-bit games start without changing the system",
+    "Keeps compiled shaders, to wait less the next time",
+    "Rumble on the controllers"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "autorun"
+      ],
+      "adds": "Compresses memory, so that bigger games fit on the console",
+      "quote": "The fork is about three things: more games start, they run faster, and big ones fit into the",
+      "source": "https://github.com/qret/autorun/blob/bfb58f8b77fce70d6bee5cdb9bd19df1ab8b36fa/README.md?plain=1#L13"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/qret/autorun#readme",
+  "reviewed": "2026-12-25"
+}

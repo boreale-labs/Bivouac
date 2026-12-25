@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "nx-activity-log-zdm65477730",
+  "name": "NX Activity Log (zdm65477730)",
+  "summary": "Shows play times in detail",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 612802408,
+    "name": "zdm65477730/NX-Activity-Log"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Activity-Log.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/NX-Activity-Log/NX-Activity-Log.nro"
+      }
+    }
+  ],
+  "features": [
+    "Time, number of starts and each session of a game",
+    "Graphs by day, month or year",
+    "Can take the place of the user page"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx-activity-log"
+      ],
+      "adds": "Fixes a crash when it is opened from the user page",
+      "quote": "Resolve My Page crash by aligning with the latest nx-hbloader",
+      "source": "https://github.com/zdm65477730/NX-Activity-Log/releases/tag/v1.5.9"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/zdm65477730/NX-Activity-Log#readme",
+  "touches": {
+    "read": "06aaf6094e50eb714513abd8ea26fe8b559a0d85",
+    "changes": [
+      {
+        "what": "home",
+        "where": "Application/source/utils/Forwarder.cpp#L24"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

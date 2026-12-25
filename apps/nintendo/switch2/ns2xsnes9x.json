@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "ns2xsnes9x",
+  "name": "NS2xSNES9x",
+  "summary": "SNES emulator for the Switch 2, based on Snes9x",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1470668087,
+    "name": "blueshockz47/NS2xSNES9x"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NS2xSNES9x-v?.?.?.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "features": [
+    "For two players, each with one Joy-Con",
+    "Finds games with a search, as a list or as covers"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sw2snes"
+      ],
+      "adds": "Reads games from a network drive, and adds cheats",
+      "quote": "**NAS library (SMB 2/3)**",
+      "source": "https://github.com/blueshockz47/NS2xSNES9x/blob/02e03cf815499899feb7d47d106c9a8445b14cbd/README.md?plain=1#L33"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/blueshockz47/NS2xSNES9x#readme",
+  "reviewed": "2026-12-25"
+}

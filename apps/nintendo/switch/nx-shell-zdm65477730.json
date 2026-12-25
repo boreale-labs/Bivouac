@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "nx-shell-zdm65477730",
+  "name": "NX-Shell (zdm65477730)",
+  "summary": "File manager with image and text viewers",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 579255694,
+    "name": "zdm65477730/NX-Shell"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Shell.nro"
+    }
+  ],
+  "features": [
+    "Copies, moves, renames and deletes files and folders",
+    "Shows pictures: JPG, PNG, GIF, WEBP, PSD and more",
+    "Also opens USB drives and the console's partitions"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx-shell"
+      ],
+      "adds": "Its language is chosen in its settings, among twelve",
+      "quote": "Refact the config module and add the language settings drop-down menu.",
+      "source": "https://github.com/zdm65477730/NX-Shell/releases/tag/v4.1.4"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/zdm65477730/NX-Shell#readme",
+  "touches": {
+    "read": "2d05fcb8e43d0986f56ef02c38519aaef5e094f7",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.cpp#L28"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

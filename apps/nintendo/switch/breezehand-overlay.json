@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "breezehand-overlay",
+  "name": "Breezehand Overlay",
+  "summary": "Turns a game's cheats on and off from an overlay",
+  "category": "overlays",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 1137899065,
+    "name": "tomvita/Breezehand-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "breezehand.zip"
+    }
+  ],
+  "needs": "An overlay loader (nx-ovlloader)",
+  "features": [
+    "Turns each cheat on or off during the game",
+    "Wraps long descriptions, with a text size for each game",
+    "Shows the notes that come with the cheats"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "adds": "Made for cheats, with folders, notes and long descriptions",
+      "quote": "**Folder Support**: Organize cheats into folders when dealing with many cheats",
+      "source": "https://github.com/tomvita/Breezehand-Overlay/blob/bed32c155d0f8b245aa69c61d2300be8b47c4adb/README.md?plain=1#L50"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader",
+        "nx-ovlloader-werwolv"
+      ],
+      "quote": "- [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) installed",
+      "source": "https://github.com/tomvita/Breezehand-Overlay/blob/bed32c155d0f8b245aa69c61d2300be8b47c4adb/README.md?plain=1#L60"
+    }
+  ],
+  "touches": {
+    "read": "bed32c155d0f8b245aa69c61d2300be8b47c4adb",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sysmodules/breezehand_net/source/main.c#L305"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sysmodules/breezehand_net/source/main.c#L602"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

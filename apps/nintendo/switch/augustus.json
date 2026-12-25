@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "augustus",
+  "name": "Augustus",
+  "summary": "Caesar III on a rebuilt engine, with new rules",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 234331549,
+    "name": "Keriew/augustus"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "augustus-*-switch.nro"
+    }
+  ],
+  "needs": "The data files of Caesar III",
+  "know": "Its saved games do not open in Caesar III or in Julius.",
+  "features": [
+    "Orders goods for each market and stores less in a warehouse",
+    "Opens the saved games of the original"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "julius"
+      ],
+      "adds": "Adds roadblocks, a workforce shared by the whole city and larger limits",
+      "quote": "The aim of this project is to provide enhanced, customizable gameplay to Caesar 3 using project Julius UI enhancements.",
+      "source": "https://github.com/Keriew/augustus/blob/472944eb210cc71c061b098fa548df9108327fd2/README.md?plain=1#L30"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/Keriew/augustus#readme",
+  "touches": {
+    "read": "472944eb210cc71c061b098fa548df9108327fd2",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "docs": "https://github.com/Keriew/augustus/raw/master/res/manual/augustus_manual_en_4_0.pdf",
+  "reviewed": "2026-12-25"
+}

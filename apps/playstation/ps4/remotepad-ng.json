@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "remotepad-ng",
+  "name": "RemotePad NG",
+  "summary": "Uses a phone or a computer as a PS4 controller",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1402026220,
+    "name": "MoHadiShibli/remotePad-ng"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "remote_pad.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Up to four more players",
+    "Takes the controllers connected to the phone or computer",
+    "Nothing to install on the phone or computer"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "remotepad"
+      ],
+      "adds": "Is kept up to date, and lets you move, resize or hide each button",
+      "quote": "Drag, resize or hide any button, with \"Reset to default\".",
+      "source": "https://github.com/MoHadiShibli/remotePad-ng/blob/ab0a2654f0b127829e4fed153d62da665dc32179/README.md?plain=1#L48"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/MoHadiShibli/remotePad-ng#readme",
+  "reviewed": "2026-12-25"
+}

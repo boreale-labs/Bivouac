@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "switch2now",
+  "name": "SwitchNOW (davidkalil10)",
+  "summary": "GeForce NOW cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1460691356,
+    "name": "davidkalil10/Switch2NOW"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SwitchNOW-switch2.nro"
+    },
+    {
+      "console": "switch",
+      "file": "SwitchNOW.nro"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "switchnow"
+      ],
+      "adds": "Also runs on the Switch 2, and is translated into Brazilian Portuguese",
+      "quote": "hardware H.264 decoding) and Brazilian Portuguese (`pt-BR`) localization by",
+      "source": "https://github.com/davidkalil10/Switch2NOW/blob/2c90cfe688b0f2894f4b3ee4d672369112061798/README.md?plain=1#L10"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/davidkalil10/Switch2NOW#readme",
+  "reviewed": "2026-12-25"
+}
