@@ -98,3 +98,17 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 ## `withdrawn.json`, on `main`
 
 `{schema, withdrawn}`: the repositories whose author asked to be left out, each with its GitHub number (`repository`) and the `issue` that asked. `tools/withdraw.py` writes it.
+
+## `left-out.json`, on `main`
+
+`{schema, left_out}`: the repositories a person read and did not keep, so that [`tools/discover.py`](../tools/discover.py) does not name them again. Each has its GitHub number (`repository`) and `why`:
+
+| `why` | The project |
+|---|---|
+| `rules` | does something [the rules](rules.md) refuse |
+| `no-file` | publishes no file for a console |
+| `not-homebrew` | runs elsewhere, or is a library, a theme or a list |
+| `duplicate` | copies another one that has a sheet, without a change of its own |
+| `unfinished` | is a test or a sketch |
+
+`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
