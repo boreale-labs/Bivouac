@@ -9,7 +9,7 @@ from content import ROOTS
 ABOUT = {
     "id": "dev.boreale.bivouac",
     "name": "Bivouac",
-    "about": "Homebrew for the Switch, the Switch 2, the PS4, the PS5 and LG and Samsung televisions, each accepted by a person and read again every day",
+    "about": "Homebrew for the Switch, the Switch 2, the PS4, the PS5, the PS Vita and LG and Samsung televisions, each accepted by a person and read again every day",
 }
 # What moves every day without anything new to say: left to stats.json, so that a sheet's `rev` only
 # changes with something to show.

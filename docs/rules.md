@@ -54,7 +54,14 @@ Custom firmware, homebrew enablers, the kernel patches that come with them, expl
 - **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
 - **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 
-Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
+Nothing runs on a PS4, a PS5 or a PS Vita before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
+
+## On a PS Vita
+
+Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise: both are one device here.
+
+- **An app or a plugin.** An app is installed. A plugin is added to the system by hand, and changes how it works: one that loads in the kernel (`skprx`) can stop the console from starting. The sheet says which of the two it is.
+- **A port that asks for a game's own files** is accepted like any other: it holds nothing of the game, and `needs` says whose files it wants.
 
 ## On a television
 

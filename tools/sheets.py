@@ -15,10 +15,11 @@ SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 # The folders of apps/: a family, then a console.
-FAMILIES = {"nintendo": ("switch", "switch2"), "playstation": ("ps4", "ps5"), "lg": ("webos",), "samsung": ("tizen",)}
+FAMILIES = {"nintendo": ("switch", "switch2"), "playstation": ("ps4", "ps5", "vita"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
-# What a file is, on the consoles where its name does not say it (tools/playstation.py and tools/television.py check it).
-KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"), "webos": ("ipk",), "tizen": ("wgt", "tpk")}
+# What a file is, on the consoles where its name does not say it (tools/playstation.py, tools/vita.py and tools/television.py check it).
+KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"), "vita": ("vpk", "app", "skprx", "suprx"),
+         "webos": ("ipk",), "tizen": ("wgt", "tpk")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
 PURPOSES = ("account-activation", "achievements", "ambient-lighting", "android-games", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
             "bluetooth-controllers", "book-reader", "boot-logos", "bootloader", "bootloader-settings", "button-remapping", "calculator", "chat",

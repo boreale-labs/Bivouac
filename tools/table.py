@@ -1,8 +1,9 @@
 """The data branch's README.md: the index as a table people can read."""
 
 WORDS = {"up-to-date": "🟢 up to date", "may-crash": "🔶 may crash", "not-verifiable": "⚪ not verifiable"}
-CONSOLES = {"switch": "Nintendo Switch", "switch2": "Nintendo Switch 2", "ps4": "PlayStation 4", "ps5": "PlayStation 5", "webos": "LG webOS", "tizen": "Samsung Tizen"}
-KINDS = {"pkg": "package", "elf": "ELF program", "bin": "payload", "prx": "plugin", "app": "app folder", "ipk": "webOS app", "wgt": "web app", "tpk": "native app"}
+CONSOLES = {"switch": "Nintendo Switch", "switch2": "Nintendo Switch 2", "ps4": "PlayStation 4", "ps5": "PlayStation 5", "vita": "PlayStation Vita", "webos": "LG webOS", "tizen": "Samsung Tizen"}
+KINDS = {"pkg": "package", "elf": "ELF program", "bin": "payload", "prx": "plugin", "app": "app folder", "ipk": "webOS app", "wgt": "web app", "tpk": "native app",
+         "vpk": "app", "skprx": "kernel plugin", "suprx": "plugin"}
 REPOSITORY = "https://github.com/boreale-labs/Bivouac"
 
 
@@ -35,7 +36,7 @@ def page(apps: list[dict], day: str) -> str:
              "- **Up to date**: every program read carries libnx 4.10's mark, so it was built after the change of system 21.0.0.",
              "- **May crash**: a program was read and does not carry it. It *can* crash since that change; many still work.",
              "- **Not verifiable**: the file does not let us tell.", "",
-             "Only homebrew for the Switch and the Switch 2 has such a mark. For the PlayStation 4 and 5 and for televisions, the table says what kind of file it is.", "",
+             "Only homebrew for the Switch and the Switch 2 has such a mark. For the PlayStation 4, 5 and Vita and for televisions, the table says what kind of file it is.", "",
              f"None of this says a homebrew works or is safe ([what is checked]({REPOSITORY}/blob/main/docs/rules.md)).", ""]
     for console, title in CONSOLES.items():
         lines = rows(apps, console)

@@ -92,6 +92,7 @@ class Finding(Building):
         named("sys-clk", "sys-clk", file("switch"), category="system", summary="Changes the console's clock speeds", quality=level("ridge"),
               reviewed="2026-12-24", touches={"changes": [{"what": "clocks", "source": "https://github.com/example/sys-clk/blob/1/a.c"}]}),
         named("hearth", "Hearth", file("webos", None, kind="ipk", programs=[], opened=True), category="launchers", summary="Another home screen", quality=level("valley")),
+        named("lantern", "Lantern", file("vita", None, kind="vpk", programs=[], opened=True), category="files", summary="Another file manager", quality=level("valley")),
         named("websrv", "websrv", file("ps5", None, kind="elf", programs=[], opened=True), category="launchers", summary="Homebrew launcher in a web page", quality=level("trail")),
     )
 
@@ -123,6 +124,9 @@ class Finding(Building):
 
     def test_a_television_by_its_maker(self):
         self.assertEqual([one["ids"][:1] for one in self.find("webos", "lg", "LG TV")], [["hearth"]] * 3)
+
+    def test_a_vita_by_its_names(self):
+        self.assertEqual([one["ids"][:1] for one in self.find("vita", "PS Vita", "PSVita", "PlayStation Vita", "PS TV")], [["lantern"]] * 5)
 
     def test_what_it_changes_is_a_need_too(self):
         self.assertEqual([one["ids"] for one in self.find("overclock", "surcadencer", language="fr")], [["sys-clk"]] * 2)
