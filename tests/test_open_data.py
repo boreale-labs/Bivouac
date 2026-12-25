@@ -116,8 +116,8 @@ class OpenData(test_site.Building):
         for address in ("app/lamp/", "fr/app/torch/", "ja/apps/switch/"):
             self.assertIn(f"<loc>https://bivouac.example.org/{address}</loc>", written)
 
-    def test_what_follows_the_hash_is_not_counted(self):
-        self.assertIn('data-exclude-hash="true"', (self.build(app()) / "camp" / "index.html").read_text(encoding="utf-8"))
+    def test_what_a_visitor_typed_is_not_counted(self):
+        self.assertIn('data-before-send="borealeSeen"', (self.build(app()) / "camp" / "index.html").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
