@@ -151,6 +151,30 @@ class Pick(unittest.TestCase):
         self.assertEqual([one["prerelease"] for one in named][:2], [True, False])
 
 
+class Repositories(unittest.TestCase):
+    """What is done of an answer GitHub could not finish: null in place of a release or a file."""
+    NEW, OLD = release("v2", asset("lamp-2.nro", b"2")), release("v1", asset("lamp-1.nro", b"1"))
+
+    def read(self, *answers: dict) -> tuple[dict, int]:
+        with mock.patch.object(collect, "ask", side_effect=[{"data": answer} for answer in answers]) as ask:
+            return collect.repositories(["someone/lamp", "someone/torch"]), ask.call_count
+
+    def test_a_hole_is_asked_for_again(self):
+        for hole in (None, {**self.NEW, "releaseAssets": {"nodes": [None]}}):
+            found, asked = self.read({"r0": repository(hole, self.OLD), "r1": repository(self.OLD)}, {"r0": repository(self.NEW, self.OLD)})
+            self.assertEqual(asked, 2)
+            self.assertEqual(collect.pick(found["someone/lamp"]["releases"]["nodes"], "lamp-*.nro")[0]["tagName"], "v2")
+
+    def test_what_github_cannot_show_is_left_out(self):
+        holed = repository(None, {**self.NEW, "releaseAssets": {"nodes": [None]}}, self.OLD)
+        found, _ = self.read({"r0": holed, "r1": repository(self.OLD)}, {"r0": holed})
+        self.assertEqual(collect.pick(found["someone/lamp"]["releases"]["nodes"], "lamp-*.nro")[0]["tagName"], "v1")
+
+    def test_one_that_does_not_answer_again_keeps_its_last_facts(self):
+        found, _ = self.read({"r0": repository(None), "r1": repository(self.OLD)}, {"r0": None})
+        self.assertEqual(list(found), ["someone/torch"])
+
+
 class Collect(unittest.TestCase):
     def test_a_failure_keeps_the_last_facts_unless_the_repository_is_gone(self):
         last = {"lamp": {"id": "lamp", "files": []}}
