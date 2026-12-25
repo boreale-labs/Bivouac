@@ -23,6 +23,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, the page for authors |
 | `news.html`, `camp.html`, `data.html` | what came out lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
+| `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what came out since, the page itself; the news' filters. The look is loaded on those two pages only |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
@@ -31,7 +32,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/releases.py`](../tools/releases.py) makes the news and the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/releases.py`](../tools/releases.py) makes the news and the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -48,7 +49,11 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
 - A list shows its first forty rows and the news about fifteen, the rest behind a button: the index is made to hold several hundred homebrews.
 - The camp's page is light: every homebrew, as a row and as a tile, comes after it from `camp/rows.json`, in the page's language. It is the site's own, not a format to read: other programs have `api/1/`.
-- Without script, a catalogue is the whole list and each page reads whole; only the camp needs one.
+- The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
+- It puts the closest first (the name, then what a homebrew is for, then what else it does, then the other words of its need), and among those the highest level, the least risk, the most downloaded. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
+- `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
+- What is looked for is never sent: it is at most in the address, after the `#`.
+- Without script, a catalogue is the whole list and each page reads whole; the search's button leads to the catalogue, and only the camp needs a script.
 
 ## When bivouac.boreale.dev is set
 

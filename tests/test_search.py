@@ -1,0 +1,130 @@
+"""The search: what its two files hold, and what it finds (site/assets/search-engine.js, run by Node.js)."""
+import json
+import re
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+from tests.test_site import LIBRARY, ROOT, Building, app, file
+
+NODE = shutil.which("node")
+ENGINE = ROOT / "site" / "assets" / "search-engine.js"
+RUN = """
+import { readFileSync } from "node:fs";
+const { engine, folder, language, asked } = JSON.parse(readFileSync(0));
+const { prepare, search, marked, reason } = await import(engine);
+const read = (name) => JSON.parse(readFileSync(`${folder}/${name}.json`));
+const ready = prepare(read("index"), read(language));
+console.log(JSON.stringify(asked.map(([query, on]) => {
+  const { apps, counts, total, close, words } = search(ready, query, on);
+  return { ids: apps.map((one) => one.id), counts, total, close, lit: apps.map((one) => marked(one.name + " | " + one.summary, words).filter(([, found]) => found).map(([text]) => text)), why: apps.map((one) => reason(one, words)) };
+})));
+"""
+
+
+def named(key: str, name: str, *files, **more) -> dict:
+    return app(key, *files, **more) | {"name": name}
+
+
+def level(name: str) -> dict:
+    return {"level": name, "rules": []}
+
+
+@unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
+class Index(Building):
+    def test_the_two_files_go_together_in_each_language(self):
+        out = self.build(app("torch"), app("lamp", features=["Dims <it>"]))
+        read = lambda name: json.loads((out / "search" / f"{name}.json").read_text(encoding="utf-8"))   # noqa: E731
+        facts = read("index")
+        self.assertEqual([one[0] for one in facts["apps"]], ["lamp", "torch"])
+        languages = {re.search(r'<html lang="([^"]+)"', path.read_text(encoding="utf-8"))[1] for path in out.glob("**/how/index.html")}
+        self.assertEqual({path.stem for path in (out / "search").glob("*.json")}, languages | {"index"})
+        for language in languages:
+            words = read(language)
+            self.assertEqual((words["stamp"], len(words["apps"])), (facts["stamp"], 2))
+        self.assertEqual(read("en")["apps"][0], ["Lights the <lamp>", ["Dims <it>"]])
+        self.assertEqual(read("fr")["apps"][0][2], 1)              # Still in English: the page says so.
+
+    def test_each_page_has_the_way_to_it_and_not_the_index(self):
+        out = self.build(app())
+        for path, home in (("index.html", ""), ("fr/app/lamp/index.html", "../../../fr/")):
+            page = (out / path).read_text(encoding="utf-8")
+            self.assertEqual(page.count('class="top-find"'), 1)
+            self.assertIn(f'<a class="top-find" href="{home}apps/"', page)
+            self.assertNotIn("search-engine.js", page)
+        self.assertIn('template="https://bivouac.example.org/#find={searchTerms}"', (out / "opensearch.xml").read_text(encoding="utf-8"))
+
+
+@unittest.skipUnless(LIBRARY and NODE, "library/boreale-site or Node.js is missing")
+class Finding(Building):
+    APPS = (
+        named("jksv", "JKSV", file("switch"), category="saves", summary="Backs up and restores game saves", quality=level("ridge")),
+        named("jksv-ns2", "JKSV-NS2", file("switch2"), category="saves", summary="Backs up and restores game saves; a port of JKSV", quality=level("ridge")),
+        named("old-saver", "Old Saver", file("switch", "may-crash"), category="saves", summary="Backs up and restores game saves", quality=level("ridge")),
+        named("ftpd", "ftpd", file("switch"), category="network", summary="FTP server for the SD card", quality=level("trail")),
+        named("sphaira", "Sphaira", file("switch"), file("switch2"), category="launchers", summary="Homebrew menu with a file browser, themes and an installer",
+            features=["Also an FTP server", "Starts homebrew"], quality=level("summit")),
+        named("mission-control", "MissionControl", file("switch"), category="controllers", summary="Connects other consoles' controllers over Bluetooth, without an adapter",
+            quality=level("ridge"), risks=[{"kind": "brick", "what": "x", "protect": "y", "source": "https://github.com/example/x", "date": "2026-12-20"}]),
+        named("sys-clk", "sys-clk", file("switch"), category="system", summary="Changes the console's clock speeds", quality=level("ridge"),
+              touches={"changes": [{"what": "clocks", "source": "https://github.com/example/sys-clk/blob/1/a.c"}]}),
+        named("websrv", "websrv", file("ps5", None, kind="elf", programs=[], opened=True), category="launchers", summary="Homebrew launcher in a web page", quality=level("trail")),
+    )
+
+    @classmethod
+    def setUpClass(cls):
+        cls.kept = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(cls.kept.cleanup)
+        one = cls("find")
+        shutil.copytree(one.build(*cls.APPS) / "search", Path(cls.kept.name) / "search")
+        one.doCleanups()
+
+    def find(self, *asked, language="en") -> list:
+        sent = {"engine": ENGINE.as_uri(), "folder": f"{self.kept.name}/search", "language": language, "asked": [one if isinstance(one, tuple) else (one, "") for one in asked]}
+        done = subprocess.run([NODE, "--input-type=module", "-e", RUN], input=json.dumps(sent), capture_output=True, text=True, timeout=60)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return json.loads(done.stdout)
+
+    def test_a_name_however_it_is_typed(self):
+        asked = ("sphaira", "SPHAIRA", "shpaira", "sphara", "sph", "mission control", "missioncontrol", "jskv", "sphäira")
+        for query, found in zip(asked, self.find(*asked), strict=True):
+            with self.subTest(query):
+                self.assertIn(found["ids"][0], ("sphaira", "mission-control", "jksv"))
+                self.assertFalse(found["close"])
+
+    def test_a_need_in_the_pages_language(self):
+        saves = ["jksv", "jksv-ns2", "old-saver"]
+        for language, queries in {"en": ("back up my saves", "backup"), "fr": ("sauvegardes", "Sauvegarder mes parties", "sauvgarde", "récupérer"), "de": ("Spielstände", "spielstande"),
+                                  "ja": ("セーブデータ", "バックアップ"), "ko": ("백업",), "ru": ("сохранения",), "zh-Hans": ("存档",)}.items():
+            for query, found in zip(queries, self.find(*queries, language=language), strict=True):
+                with self.subTest(language=language, query=query):
+                    self.assertEqual(sorted(found["ids"][:3]), saves)
+
+    def test_what_it_changes_is_a_need_too(self):
+        self.assertEqual([one["ids"] for one in self.find("overclock", "surcadencer", language="fr")], [["sys-clk"]] * 2)
+
+    def test_the_best_rated_first_and_the_least_risk(self):
+        by_name, ftp = self.find("saves", "ftp")
+        self.assertEqual(by_name["ids"][-1], "old-saver")          # The same level, but it may crash.
+        self.assertEqual(ftp["ids"], ["ftpd", "sphaira"])          # Its name first; then the one that also does it.
+        self.assertEqual(ftp["why"], ["", "Also an FTP server"])
+
+    def test_on_one_console_and_how_many_on_the_others(self):
+        saves, ps5, other = self.find(("saves", "switch2"), "ps 5 launcher", ("websrv", "switch"))
+        self.assertEqual((saves["ids"], saves["counts"]["switch"], saves["total"]), (["jksv-ns2"], 2, 3))
+        self.assertEqual(ps5["ids"][0], "websrv")
+        self.assertEqual((other["ids"], other["total"]), ([], 1))
+
+    def test_words_nobody_has_leave_the_closest(self):
+        some, none = self.find("ftp zzzzzz", "zzzzzz")
+        self.assertEqual((some["ids"][0], some["close"]), ("ftpd", True))
+        self.assertEqual(none["ids"], [])
+
+    def test_what_was_found_is_marked(self):
+        self.assertEqual(self.find("ftp")[0]["lit"][0], ["ftpd", "FTP"])
+
+
+if __name__ == "__main__":
+    unittest.main()

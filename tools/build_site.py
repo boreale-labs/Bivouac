@@ -26,6 +26,7 @@ import open_data  # noqa: E402
 import own_source  # noqa: E402
 import quality_page  # noqa: E402
 import releases  # noqa: E402
+import search_index  # noqa: E402
 import share  # noqa: E402
 import site_art as art  # noqa: E402
 import sheet_page  # noqa: E402
@@ -271,9 +272,9 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "skip": site.skip(catalog), "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root, exclude_hash="true"),
         "styles": (f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "") + (f'<link rel="stylesheet" href="{root}assets/camp.css">' if page in ("camp", "news") else ""),
         "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]),
-        "header": landscape.header(site, language, catalog, root, "" if lost else path, latest=versions, github=GITHUB,
+        "header": search_index.into(landscape.header(site, language, catalog, root, "" if lost else path, latest=versions, github=GITHUB,
                                    links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}news/"), ("nav_camp", f"{home}camp/", {"class": "nav-camp"}), ("nav_how", f"{home}how/")],
-                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "news": "nav_new", "camp": "nav_camp", "how": "nav_how"}.get(page)),
+                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "news": "nav_new", "camp": "nav_camp", "how": "nav_how"}.get(page)), search_index.button(catalog, home)),
         "footer": landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
             (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
@@ -310,6 +311,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
     shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
     open_data.publish(out, index, site)
+    search_index.publish(out / "search", index, catalogs, known, NEEDS)
     shared = share.draw(out, index)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
     paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "news/", "camp/", "how/", "quality/", "data/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]

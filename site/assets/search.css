@@ -1,0 +1,99 @@
+/* The search over every console (search.js): its button in the header, and its
+   window. A phone gives it the whole screen, a wider one a panel under the sky. */
+
+.top-find { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; color: var(--text); transition: background-color 0.15s; }
+.top-find svg, .find-icon { width: 22px; height: 22px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; }
+@media (hover: hover) { .top-find:hover { background: var(--hover); } }
+@media (max-width: 1200px) { .top-find { width: 44px; height: 44px; } }
+
+:root { --find-sky: #0d1f42; --find-far: #1f3a66; --find-star: #cfe0fa; }
+@media (prefers-color-scheme: light) { :root { --find-sky: #cfe0f6; --find-far: #93aad0; --find-star: transparent; } }
+html.finding { overflow: hidden; }
+.find { --side: 24px; width: min(760px, calc(100% - 48px)); max-width: none; height: fit-content; max-height: min(780px, calc(100dvh - 96px)); margin: 72px auto auto; padding: 0; overflow: hidden; border: 1px solid var(--edge); border-radius: 28px; background: var(--bg); color: var(--text); box-shadow: var(--shot-shadow); }
+.find[open] { display: grid; grid-template: auto auto auto minmax(0, 1fr) auto / minmax(0, 1fr); }
+.find::backdrop { background: rgb(4 9 22 / 0.62); }
+
+/* The field, on its horizon. */
+.find-top { position: relative; padding: 20px 20px 56px; background: linear-gradient(var(--sky-1), var(--find-sky)); }
+.find-land { position: absolute; inset: auto 0 -1px; width: 100%; height: 54px; }
+.f-star { fill: var(--find-star); opacity: 0.7; } .f-far { fill: var(--find-far); } .f-near { fill: var(--bg); } .f-tent { fill: var(--build); } .f-light { fill: var(--window); }
+.find-field { position: relative; z-index: 1; display: flex; align-items: center; gap: 4px; padding: 5px 5px 5px 18px; border: 1px solid var(--edge); border-radius: 999px; background: var(--menu); box-shadow: var(--card-shadow); }
+.find-field:has(input:focus-visible) { border-color: transparent; outline: 2px solid var(--link); outline-offset: 1px; }
+.find-field > .find-icon { flex: none; color: var(--muted); }
+.find-field input { flex: 1; min-width: 0; min-height: 46px; padding: 0 8px; border: 0; outline: none; background: none; color: var(--text); font: 500 1.125rem var(--body); -webkit-appearance: none; appearance: none; }
+.find-field input::placeholder { color: var(--muted); opacity: 1; }
+.find-field input::-webkit-search-cancel-button { display: none; }
+.find-shut { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--text); cursor: pointer; }
+@media (hover: hover) { .find-shut:hover { background: var(--hover); } }
+
+.find-consoles { display: flex; gap: 8px; min-width: 0; margin: 0; padding: 6px var(--side); overflow-x: auto; overscroll-behavior-x: contain; border: 0; scrollbar-width: none; }
+.find-consoles::-webkit-scrollbar { display: none; }
+.find-consoles .chip { flex: none; }
+.find-consoles .chip span { min-height: 40px; }
+.find-consoles .chip.empty:not(:has(:checked)) { opacity: 1; } .find-consoles .chip.empty input:not(:checked) + span { color: var(--muted); border-style: dashed; }
+.find-consoles small:empty { display: none; }
+.find-said { padding: 12px var(--side) 10px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+.find:not(.asked) .find-said { color: var(--text); font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
+.find-said b { color: var(--text); font-variant-numeric: tabular-nums; }
+.find-order::before { content: "·"; margin: 0 0.5em; }
+.find-body { min-height: 0; padding: 0 var(--side) 20px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.find[aria-busy] :is(.find-consoles, .find-said) { visibility: hidden; min-height: 52px; }
+.find[aria-busy] .find-body { min-height: 260px; }
+
+/* The narrowest phones have no room left beside the languages. */
+@media (max-width: 350px) { .top .top-end { gap: 0; } .top .lang-button { padding: 0 8px; } .top :is(.lang-button, .switch) .chevron { display: none; } }
+
+/* An answer: its icon, its name, what it does; then its risks and its level. */
+.hits, .find-needs { margin: 0; padding: 0; list-style: none; }
+.hit { position: relative; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 6px 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.hit .tile, .need .tile { width: 48px; height: 48px; border-radius: 12px; }
+.hit p { color: var(--muted); font-size: 1rem; line-height: 1.45; }
+.hit .hit-name { color: var(--text); font: 600 1.125rem/1.35 var(--display); letter-spacing: -0.02em; }
+.hit-name small { margin-left: 3px; color: var(--muted); font: 400 0.9375rem var(--body); letter-spacing: 0; }
+.hit a { color: inherit; text-decoration: none; }
+.hit a::after { content: ""; position: absolute; inset: 4px -12px; border-radius: 16px; }
+.hit a:focus-visible { outline: none; }
+.hit a:focus-visible::after { outline: 2px solid var(--link); outline-offset: -2px; }
+.hit .hit-why { margin-top: 2px; color: var(--text); font-size: 0.9375rem; }
+.hit-why::before { content: "+ "; color: var(--accent); font-weight: 600; }
+.hit mark { border-radius: 3px; background: color-mix(in srgb, var(--accent) 20%, transparent); color: var(--text); }
+.hit-marks { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; font-size: 0.9375rem; }
+.hit-consoles { color: var(--muted); font-size: 0.9375rem; }
+@media (hover: hover) { .hit:hover a::after { background: var(--hover); } .asked .hit:first-child:not(:hover) a::after { background: color-mix(in srgb, var(--hover) 55%, transparent); } .asked .hits:has(.hit:hover, a:focus-visible) .hit:first-child:not(:hover) a::after { background: none; } }
+
+.find-needs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.need { display: flex; align-items: center; gap: 14px; width: 100%; height: 100%; min-height: 68px; padding: 10px 0; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--text); font: 600 1.0625rem/1.3 var(--display); letter-spacing: -0.015em; text-align: start; cursor: pointer; }
+.need .tile { width: 40px; height: 40px; border-radius: 11px; }
+.need span { min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
+@media (hover: hover) { .need:hover span { text-decoration: underline; text-underline-offset: 0.2em; } }
+.find-more { margin: 20px auto 0; }
+.find-add { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 14px; }
+.find-none { display: grid; justify-items: center; gap: 12px; padding: 28px 0 20px; text-align: center; }
+.find-none p { max-width: 44ch; color: var(--muted); }
+.find-none .tent { width: 76px; height: 57px; }
+.find-none .b-tent { fill: var(--line); } .find-none .b-pole { fill: var(--muted); }
+
+.find-keys { display: flex; gap: 22px; padding: 10px var(--side); border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+.find-keys kbd { display: inline-grid; place-items: center; min-width: 26px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); font: 500 0.875rem/1.35 var(--body); }
+@media (hover: none) { .find-keys { display: none; } }
+
+@media (max-width: 600px) {
+  /* The height left by the phone's keyboard (search.js). */
+  .find { --side: var(--gutter-l); width: 100%; height: var(--find-high, 100dvh); max-height: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .find-top { padding: calc(8px + env(safe-area-inset-top)) 12px 42px; }
+  .find-land { height: 40px; }
+  .find-consoles { padding-block: 3px; }
+  .find-said { padding-block: 8px; }
+  .find-body { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+  .find-order { display: block; } .find-order::before { content: none; }
+  .hit { gap: 6px 14px; padding: 14px 0; }
+  .find-needs { gap: 0 18px; }
+  .need { gap: 10px; min-height: 64px; font-size: 1rem; }
+  .find-keys { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .find[open] { animation: find-in 0.2s cubic-bezier(0.3, 0, 0.1, 1); }
+  @keyframes find-in { from { opacity: 0; translate: 0 10px; } }
+}
+@media (forced-colors: active) { .find { border: 1px solid; } .hit mark { background: Mark; color: MarkText; } }
+@media print { .find { display: none; } }
