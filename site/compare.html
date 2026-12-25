@@ -1,0 +1,25 @@
+  <noscript><section class="section"><p class="section-text">{{cmp_noscript}}</p></section></noscript>
+  <section class="section" id="compared" data-words="{{words}}" data-consoles="{{consoles}}" data-marked="{{marked}}" data-texts="{{texts}}" hidden>
+    <div class="heights">{{clearing}}<ul></ul></div>
+    <p class="compare-said" role="status"></p>
+    <ul class="between"></ul>
+    <div class="actions"><button class="button" type="button" data-do="add">{{cmp_add}}</button><button class="button" type="button" data-do="share">{{camp_link_copy}}</button></div>
+    <template id="drawn">{{drawn}}</template>
+  </section>
+
+  <section class="section split" id="brief" hidden>
+    <div class="section-head"><h2>{{cmp_brief}}</h2><p>{{cmp_brief_text}}</p></div>
+    <dl class="rows"></dl>
+  </section>
+
+  <section class="section" id="facts" hidden>
+    <h2 class="sr">{{cmp_facts}}</h2>
+    <table class="versus" role="table"></table>
+    <p class="more-of"><button class="button" type="button" data-do="whole" aria-expanded="false"></button></p>
+  </section>
+
+  <section class="section" id="choose" hidden>
+    <div class="section-head"><h2 tabindex="-1">{{cmp_pick}}</h2><p>{{cmp_pick_text}}</p></div>
+    <div class="picker">{{picker}}<h3 class="like" hidden>{{rel_similar}}</h3><ul class="pick-all"></ul><p class="pick-none" role="status"></p></div>
+  </section>
+  <script type="module" src="{{root}}assets/compare.js"></script>

@@ -70,7 +70,7 @@ Required: `schema`, `id`, `name`, `summary` (English, 120 characters at most) an
 `install` is one of:
 
 - `{"how": "file", "to": "switch/paper-lamp.nro"}`: the file, put there.
-- `{"how": "archive", "from": "Lamp-1.2/", "to": "", "take": ["config/", "switch/"]}`: a zip or a 7z. What is under `from` goes under `to` (both `""` by default: the root), only what `take` names when it is there.
+- `{"how": "archive", "from": "Lamp-1.2/", "to": "", "take": ["config/", "switch/"]}`: a zip or a 7z. What is under `from` goes under `to` (both `""` by default: the root), only what `take` names when it is there. A path written `./switch/…` in the archive is `switch/…`.
 
 Every path is relative to the card's root, without `..`, a drive or a backslash. A later `how` is to be treated as `null`.
 
