@@ -73,7 +73,7 @@ class Collect(unittest.TestCase):
 
     def test_the_table(self):
         page = table.page([self.look(lamp())], "2026-12-25")
-        self.assertIn("## LG webOS\n\n| Homebrew | What it does | Kind of file |", page)
+        self.assertIn("## webOS\n\n| Homebrew | What it does | Kind of file |", page)
 
 
 if __name__ == "__main__":
