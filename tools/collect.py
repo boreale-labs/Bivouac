@@ -36,6 +36,7 @@ import issues
 import journal
 import life
 import notes
+import own_source
 import pictures
 import playstation
 import programs
@@ -379,6 +380,8 @@ def main() -> int:
     made = Path(tempfile.mkdtemp())
     before = previous(options.last)             # Its own copy: collect() writes in the facts it keeps.
     found, wrong = collect(wanted, previous(options.last), made, options.last, options.captures)
+    if options.only:                            # A pull request: what would stop the site is said before the merge.
+        wrong += [{"id": entry["id"], "problem": problem, "shown": True} for entry in found for problem in own_source.wrong(entry)]
     for entry in found:
         for file in entry["files"]:
             print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")

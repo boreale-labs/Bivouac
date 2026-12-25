@@ -101,10 +101,19 @@ class Format(unittest.TestCase):
 
 
 class Own(unittest.TestCase):
+    def test_a_sheet_the_format_refuses_is_said_before_the_merge(self):
+        said = json.loads((EXAMPLE / "app/paper-lamp.json").read_text(encoding="utf-8"))
+        app = said | {"repository": {"name": "org/lamp"}, "files": [file("lamp.zip", "lamp.nro") | {
+            "version": "1", "url": "https://example.org/lamp.zip", "size": 1, "sha256": "0" * 64}]}
+        self.assertEqual(own_source.wrong(app), [])
+        app["files"][0]["install"] = {"how": "archive", "from": "./"}
+        self.assertEqual(len(own_source.wrong(app)), 1)
+
     def test_where_a_file_goes(self):
         self.assertEqual(own_source.install(file()), {"how": "file", "to": "switch/lamp.nro"})
         self.assertEqual(own_source.install(file("lamp.ovl")), {"how": "file", "to": "switch/.overlays/lamp.ovl"})
         self.assertEqual(own_source.install(file("lamp.zip", "Lamp-1/switch/lamp/lamp.nro")), {"how": "archive", "from": "Lamp-1/", "take": ["switch/"]})
+        self.assertEqual(own_source.install(file("lamp.zip", "./switch/lamp/lamp.nro")), {"how": "archive", "from": "", "take": ["switch/"]})
 
     def test_what_is_not_known_is_not_guessed(self):
         self.assertIsNone(own_source.install(file("lamp.zip", "lamp.nro")))
