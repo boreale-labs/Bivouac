@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "beam-tv",
+  "name": "Beam",
+  "summary": "Plays videos, music and pictures from a USB drive or your network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1311854758,
+    "name": "TAGISWILD/beam-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Beam-TV-v*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "The application manifest currently targets Tizen 6.0 or newer."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Subtitles in separate files",
+    "Resumes where you stopped"
+  ],
+  "reviewed": "2026-12-25"
+}

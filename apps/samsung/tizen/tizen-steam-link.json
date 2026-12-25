@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "tizen-steam-link",
+  "name": "Tizen Steam Link",
+  "summary": "Plays the games of a computer that runs Steam, on the TV",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1422503885,
+    "name": "pebeto/tizen-steam-link"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenSteamLink-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "A Samsung TV or smart monitor on Tizen 5.5 or later."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Finds the computers of your network",
+    "Controllers, mouse and keyboard plugged into the TV"
+  ],
+  "shots": [
+    "docs/images/home.png",
+    "docs/images/pairing.png",
+    "docs/images/settings.png"
+  ],
+  "reviewed": "2026-12-25"
+}

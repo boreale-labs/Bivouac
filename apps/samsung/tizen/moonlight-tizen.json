@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "moonlight-tizen",
+  "name": "Moonlight Tizen",
+  "summary": "Streams games from a PC to the TV",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 713545799,
+    "name": "brightcraft/moonlight-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Moonlight.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Samsung TV running Tizen 5.5 or newer (model year 2020 onwards)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author has announced the end of its development.",
+  "shots": [
+    "preview/01-Hosts_View.png",
+    "preview/02-Settings_View.png"
+  ],
+  "reviewed": "2026-12-25"
+}

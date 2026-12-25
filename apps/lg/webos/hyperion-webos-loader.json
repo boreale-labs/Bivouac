@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "hyperion-webos-loader",
+  "name": "Hyperion.NG for webOS",
+  "summary": "Runs a Hyperion server on the TV itself, to drive lights behind the screen",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 467952374,
+    "name": "webosbrew/hyperion.ng-webos-loader"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.hyperion.ng.loader_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Hyperion.NG",
+        "url": "https://github.com/hyperion-project/hyperion.ng"
+      },
+      "quote": "Hyperion.NG for webOS",
+      "source": "https://github.com/webosbrew/hyperion.ng-webos-loader/blob/93216f64ce94a0ca06893a0326844c2f1e21c262/README.md?plain=1#L1"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

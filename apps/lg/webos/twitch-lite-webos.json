@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "twitch-lite-webos",
+  "name": "Twitch Lite",
+  "summary": "Light Twitch client, for live streams, past broadcasts and chat",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1442271746,
+    "name": "adamff-dev/twitch-lite-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.twitchlite.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Resumes a video where you left it",
+    "Lists live streams, categories and channels"
+  ],
+  "shots_elsewhere": "https://github.com/adamff-dev/twitch-lite-webos#readme",
+  "reviewed": "2026-12-25"
+}

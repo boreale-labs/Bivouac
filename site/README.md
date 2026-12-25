@@ -62,7 +62,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` (`FAMILIES`, which also names its folder in `apps/`) and `tools/table.py`, and its name in the proposal form.
-- “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
+- “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). The sheet of a PlayStation or television homebrew says what its file is and quotes its author on the system versions.
 - The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
 - A list's page has its first forty rows, and shows twenty of them on a phone; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
@@ -80,7 +80,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
 
 - A list starts with the most downloaded; the latest release, the name, the level and the risk are the other orders.
-- What a PlayStation file is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
+- What a PlayStation or television file is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
 
 ## Finding by need
 
