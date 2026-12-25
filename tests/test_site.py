@@ -396,7 +396,7 @@ class Site(Building):
                     build_site.read(Path(folder))
 
     def test_the_menu_names_bivouac_once(self):
-        keys = [site["key"] for _, sites in build_site.groups() for site in sites]
+        keys = [site["key"] for _, sites in build_site.site_of().groups for site in sites]
         self.assertEqual(keys.count("bivouac"), 1)
 
     def test_same_words_to_fill_in_each_language(self):

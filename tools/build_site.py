@@ -48,8 +48,6 @@ from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, STATES, by_date, by_us
 
 SITE = ROOT / "site"
 SCHEMA = 1
-ADDRESS = "https://bivouac.boreale.dev/"
-ENTRY = {"key": "bivouac", "name": "Bivouac", "url": ADDRESS, "utm": "bivouac", "repo": None, "status": "preview"}
 FIRST = 40                  # rows a console's list has in the page; the rest is in rows.json (lists.py)
 TENTS = 24                  # at most, for a category of the camp
 MANY = 60                   # homebrews from which the languages are built side by side
@@ -59,21 +57,12 @@ NEW = 3                     # homebrews of each console on the home page
 NEEDS = ("saves", "emulators", "streaming", "media", "themes", "controllers", "files", "games", "overlays", "launchers", "mods", "network", "stores", "system")
 
 
-def groups() -> list:
-    """The menu of Boréale's sites, with this one in it: boreale-site's sites.json names Bivouac once
-    bivouac.boreale.dev answers, and this adds nothing from then on."""
-    found = boreale.read_sites()
-    if any(site["key"] == ENTRY["key"] for _, sites in found for site in sites):
-        return found
-    return [(title, [*sites, ENTRY] if title == "sites_open" else sites) for title, sites in found]
-
-
 def site_of(url: str = None) -> boreale.Site:
-    return boreale.Site("bivouac", url or os.environ.get("SITE_URL") or None, groups())
+    return boreale.Site("bivouac", url or os.environ.get("SITE_URL") or None)
 
 
 def texts() -> dict:
-    """Each language's texts: the site's and the common ones, whose sites_bivouac wins once it is there."""
+    """Each language's texts: the site's and the common ones."""
     found = boreale.catalogs(SITE / "i18n")
     # Neither name is cut at the end of a line.
     return {code: {key: value.replace("Switch 2", "Switch\u00a02") for key, value in words.items()} for code, words in found.items()}

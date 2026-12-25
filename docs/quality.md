@@ -1,6 +1,6 @@
 # The quality scale
 
-What each level asks of a homebrew, how each answer is found, and how the documented risks are shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://boreale-labs.github.io/Bivouac/quality/).
+What each level asks of a homebrew, how each answer is found, and how the documented risks are shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://bivouac.boreale.dev/quality/).
 
 ## Four answers
 

@@ -1,6 +1,6 @@
 # Bivouac's website
 
-Served at `https://boreale-labs.github.io/Bivouac/` until `bivouac.boreale.dev` is set. Every link inside it is relative, so it works at both; the build asks GitHub Pages for its address.
+Served at `https://bivouac.boreale.dev/`. Every link inside it is relative; the build asks GitHub Pages for its address.
 
 ## Build and checks
 
@@ -46,7 +46,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 
 The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/news_page.py`](../tools/news_page.py) makes the news, from the releases and the journal ([`tools/journal.py`](../tools/journal.py)), [`tools/releases.py`](../tools/releases.py) the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/compare_page.py`](../tools/compare_page.py) the page that compares and the ways to it, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
-The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
+The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
 ## Rules
 
@@ -159,10 +159,8 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 `check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
-## When bivouac.boreale.dev is set
+## The first address
 
-The sooner the better: a browser keeps a camp for one address, so those pitched at the old one are not at the new one. `sw.js` takes a camp along: once the old address redirects, the visitor's next page there leads to the new camp's page, which offers to add it. That works for who came back to the site with a camp since the camp works without internet, as long as the old address redirects `api/1/versions.json` to the new one. For the others, the camp's own link carries it over.
+Until 2026-12-25 the site was at `https://boreale-labs.github.io/Bivouac/`. GitHub Pages sends every page of it to the same one here, as long as the repository keeps its name and its domain.
 
-1. Settings › Pages: the custom domain, then *Enforce HTTPS*. Run the `site` workflow: the new address is read from there.
-2. boreale-site names Bivouac (`sites.json`, `assets/marks/`, `i18n/`). With that commit in the submodule, remove here `ENTRY` and `groups()` of `tools/build_site.py`, `assets/marks/bivouac.svg` and the `sites_bivouac` texts.
-3. The address in the two READMEs, the repository's website field and `boreale.dev`.
+A browser keeps a camp for one address, so one pitched there is not here by itself. `sw.js` takes it along: the visitor's next page at the old address leads to the camp's page here, which offers to add it. That works for who came back to the site with a camp since the camp works without internet, as long as the old address redirects `api/1/versions.json` to the new one, on `https`. For the others, the camp's own link carries it over.
