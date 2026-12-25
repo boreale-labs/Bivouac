@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "yall-are-nuts",
+  "name": "Y'allAreNUTs",
+  "summary": "Copies game saves to the SD card, one by one or all at once",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 132849407,
+    "name": "3096/nut"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nut.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

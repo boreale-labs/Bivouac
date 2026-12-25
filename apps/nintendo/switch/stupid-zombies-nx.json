@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "stupid-zombies-nx",
+  "name": "Stupid Zombies NX",
+  "summary": "Runs the Android version of Stupid Zombies, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1404864253,
+    "name": "Terremotixx/Stupid-Zombies-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Stupid-Zombies-NX-v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

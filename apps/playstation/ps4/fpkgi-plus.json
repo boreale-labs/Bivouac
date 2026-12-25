@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fpkgi-plus",
+  "name": "FPKGi+",
+  "summary": "Browses package lists of your choice, then downloads and installs from the PS4",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1461685631,
+    "name": "jw-notes/FPKGiPLUS-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

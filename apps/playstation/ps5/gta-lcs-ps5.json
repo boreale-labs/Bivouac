@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "gta-lcs-ps5",
+  "name": "GTA Liberty City Stories",
+  "summary": "Runs the Android version of Grand Theft Auto: Liberty City Stories, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1482484845,
+    "name": "Press5elect/LCS"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5_GTALCS-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

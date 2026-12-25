@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-dev-dumper",
+  "name": "PS5 Dev Dumper",
+  "summary": "Copies system files that developers need, from a menu on the console",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1490673100,
+    "name": "geodox/ps5-dev-dumper"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-dev-dumper.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

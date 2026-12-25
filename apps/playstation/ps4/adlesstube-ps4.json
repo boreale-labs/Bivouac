@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "adlesstube-ps4",
+  "name": "AdlessTube",
+  "summary": "Skips adverts and sponsored parts in the YouTube app",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1452661291,
+    "name": "FourZeroCode/ps4_yt_adsponsorblock"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4_yt_adsponsorblock.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

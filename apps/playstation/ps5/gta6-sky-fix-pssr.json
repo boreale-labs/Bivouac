@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gta6-sky-fix-pssr",
+  "name": "GTA VI Sky Fix",
+  "summary": "Stops the sky from flashing in Grand Theft Auto VI on PS5 Pro",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1504376962,
+    "name": "Maksio2019/gta6-sky-fix-pssr"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gta6-sky-fix-pssr.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

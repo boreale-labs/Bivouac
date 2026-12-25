@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "bedroplnd-nx1",
+  "name": "bedropLND-nx1",
+  "summary": "Unlocks a Switch 2 from a Switch, through Minecraft",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1500097278,
+    "name": "xiangpenpendexiaoye/bedropLND-nx1"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bedropLND-nx1.nro"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "bedROPldn",
+        "url": "https://github.com/Belopode/bedROPldn"
+      },
+      "adds": "Hosts from a Switch, where the original needs a Linux computer",
+      "quote": "with a native Switch 1 implementation",
+      "source": "https://github.com/xiangpenpendexiaoye/bedropLND-nx1/blob/6b98f0135360f1c33fc273891d076bfa2be337ec/README.md?plain=1#L25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

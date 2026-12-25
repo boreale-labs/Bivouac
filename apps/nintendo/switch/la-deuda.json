@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "la-deuda",
+  "name": "La Deuda",
+  "summary": "The independent game La Deuda, with its source",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1117161060,
+    "name": "soykhaler/LaDeuda"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "La.Deuda_switch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ryazhahand-overlay",
+  "name": "Ryazhahand Overlay",
+  "summary": "An overlay menu that starts other overlays and packages of commands",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "overlay-loader"
+  ],
+  "repository": {
+    "id": 1079301217,
+    "name": "Dimasick-git/Ryazhahand-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sdout.zip"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "Ultrahand Overlay",
+        "url": "https://github.com/ppkantorski/Ultrahand-Overlay"
+      },
+      "adds": "Drives the lights of the HOME button and of the Joy-Con",
+      "quote": "GPIO PWM кнопки HOME на Switch Lite и `hidsys` notification LED Joy-Con на Erista / Mariko / OLED",
+      "source": "https://github.com/Dimasick-git/Ryazhahand-Overlay/blob/ca34d964d3f6eeb9a9172384e61c0a0b0698f308/README.md?plain=1#L53"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

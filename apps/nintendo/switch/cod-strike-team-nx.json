@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cod-strike-team-nx",
+  "name": "COD Strike Team NX",
+  "summary": "Runs the Android version of Call of Duty: Strike Team, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1449112295,
+    "name": "Zumoly/cod-strike-team-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cod_st_nx-v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

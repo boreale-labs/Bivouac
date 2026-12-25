@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nxtree",
+  "name": "NXTree",
+  "summary": "Shows what takes up room on the SD card and the console",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1502007609,
+    "name": "Falluck/NXTree"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXTree-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

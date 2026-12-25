@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "melonds-optimized",
+  "name": "MelonDS Switch Optimized",
+  "summary": "Plays Nintendo DS games, with sharper 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1502372678,
+    "name": "Mystic99K/MelonDS-Switch-Optimized"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "melonDS.nro"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

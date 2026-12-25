@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fern-nx",
+  "name": "fern",
+  "summary": "Music, podcasts and internet radio in one app",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1506236439,
+    "name": "Fanxy13/fern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fern.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

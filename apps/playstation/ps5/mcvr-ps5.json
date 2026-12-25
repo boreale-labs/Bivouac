@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mcvr-ps5",
+  "name": "MCVR",
+  "summary": "Runs Minecraft Java Edition, with split screen and virtual reality, from your copy",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1499776288,
+    "name": "Shadow1363/MCVR"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA73642.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wk-store",
+  "name": "WK Store",
+  "summary": "Unlocks the PS5 from a tile on its home screen, without a computer",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1405870050,
+    "name": "X-F1REBALL-X/wk-store"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "WK_Store_V*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

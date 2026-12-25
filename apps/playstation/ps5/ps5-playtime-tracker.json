@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-playtime-tracker",
+  "name": "PS5 Playtime Tracker",
+  "summary": "Counts hours played, sessions and trophies for each game",
+  "category": "system",
+  "purposes": [
+    "play-times",
+    "achievements"
+  ],
+  "repository": {
+    "id": 1451201776,
+    "name": "gowithme-club/ps5-playtime-tracker"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gowithme.club_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

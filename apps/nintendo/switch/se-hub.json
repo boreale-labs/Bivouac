@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "se-hub",
+  "name": "SE Hub",
+  "summary": "Edits saves of Zelda, Diablo II and other games on the console",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1481512854,
+    "name": "lehoaian/se-hub"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "se-hub.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

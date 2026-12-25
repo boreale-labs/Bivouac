@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mc2bp-nx",
+  "name": "Modern Combat 2: Black Pegasus",
+  "summary": "Runs the Android version of Modern Combat 2: Black Pegasus, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1474648189,
+    "name": "mzy1996/mc2bp_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mc2bp_nx_v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

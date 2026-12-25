@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fps-nx",
+  "name": "FPS dos Ports",
+  "summary": "Tells how fast each game adapted by fans runs, and with which speed settings",
+  "category": "system",
+  "purposes": [
+    "frame-rate",
+    "clocks"
+  ],
+  "repository": {
+    "id": 1504969450,
+    "name": "joaods800-sketch/fps-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fps-nx-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

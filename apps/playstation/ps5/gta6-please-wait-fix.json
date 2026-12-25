@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "gta6-please-wait-fix",
+  "name": "GTA VI Please Wait Fix",
+  "summary": "Gets Grand Theft Auto VI past an endless “Please wait” screen",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1504715860,
+    "name": "kerrdec97/gta6-please-wait-fix"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA01547-please-wait-fix.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

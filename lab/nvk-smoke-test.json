@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nvk-smoke-test",
+  "name": "NVK Smoke Test",
+  "summary": "Checks, step by step, that Vulkan graphics start on the Switch",
+  "repository": {
+    "id": 1219457805,
+    "name": "danfromtico/vulkan-smoke-test-switch"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "switch"
+  ],
+  "missing": [
+    "Anything beyond a plain coloured screen"
+  ],
+  "quote": "Minimal Vulkan bring-up probe for Nintendo Switch homebrew.",
+  "source": "https://github.com/danfromtico/vulkan-smoke-test-switch/blob/a4c8de29cebc972687b0e71d054d631ecb2a82a9/README.md?plain=1"
+}

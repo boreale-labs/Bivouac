@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-mcp",
+  "name": "ps5-mcp",
+  "summary": "Lets a program on the home network see the screen and press the buttons",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1483861375,
+    "name": "Gl0ttis/ps5-mcp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-mcp-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

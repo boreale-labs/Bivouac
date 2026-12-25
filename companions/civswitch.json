@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "civswitch",
+  "name": "CivSwitch",
+  "summary": "Runs code on a Switch or a Switch 2 through the Civilization VII cartridge",
+  "repository": {
+    "id": 1441849727,
+    "name": "Gezine/CivSwitch"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "civ7-pico_v*.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "needs": "The cartridge of Civilization VII in version 1.0.0"
+}

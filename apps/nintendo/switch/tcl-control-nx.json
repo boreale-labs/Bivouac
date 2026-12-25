@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tcl-control-nx",
+  "name": "TCL Control NX",
+  "summary": "Controls a TCL air conditioner from the console",
+  "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1501421594,
+    "name": "FelipheStival/tcl-control-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tcl-control-nx.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

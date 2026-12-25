@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pcvalley-theme-ps4",
+  "name": "PCValley Themes",
+  "summary": "Two farm themes for the PS4 home screen, by day and by night",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1502409064,
+    "name": "PCValley/PCValley-theme-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PCValley-Day.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

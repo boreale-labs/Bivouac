@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "xenosaves-donor-worker",
+  "name": "XenoSaves Donor Worker",
+  "summary": "Lends your PS5 to a XenoSaves server that converts saves for others",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1501419430,
+    "name": "XENOKING123/xenosaves-donor-worker"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "xeno-donor-worker.elf",
+      "kind": "elf"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "garlic-worker"
+      ],
+      "adds": "Works with XenoSaves servers",
+      "quote": "Based on GarlicTransfer / garlic-worker by earthonion (GPL-3.0), modified by XenoSaves.",
+      "source": "https://github.com/XENOKING123/xenosaves-donor-worker/blob/74d6b8305c6de62a08d2b8eca8843d0b1e611871/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

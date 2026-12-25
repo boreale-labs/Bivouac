@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ps4-account-activator",
+  "name": "PS4 Account Activator",
+  "summary": "Activates a PS4 account offline, needed by some games and saves",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1501171843,
+    "name": "bit2bytecle/ps4-account-activator"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "AccountActivator-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "ps4-web-activator",
+        "url": "https://github.com/sleirsgoevy/ps4-web-activator"
+      },
+      "adds": "A package to install, which does without the browser exploit",
+      "quote": "This version moves the same registry logic into a normal PS4 homebrew package",
+      "source": "https://github.com/bit2bytecle/ps4-account-activator/blob/6fd6c10f0669257039c06964c7422f910f76fbda/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "othervisor",
+  "name": "Othervisor",
+  "summary": "Plays PlayStation VR2 games with a Meta Quest headset, over Wi-Fi",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1506964371,
+    "name": "bps2414/othervisor"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "othervisor.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

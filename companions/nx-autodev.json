@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "nx-autodev",
+  "name": "nx-autodev",
+  "summary": "Tests a homebrew on a real Switch by itself: sends, starts and plays it",
+  "repository": {
+    "id": 1479595096,
+    "name": "SebasKitten/nx-autodev"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nx-autodev-*.zip"
+    }
+  ],
+  "serves": [
+    "switch"
+  ]
+}

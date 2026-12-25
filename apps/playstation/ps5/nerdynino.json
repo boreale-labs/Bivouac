@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nerdynino",
+  "name": "NerdyNino",
+  "summary": "Unlocks the PS5 from its home screen, with no internet nor computer",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1510715686,
+    "name": "Nerdykidtech/NerdyNino"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "nerdynino-installer.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

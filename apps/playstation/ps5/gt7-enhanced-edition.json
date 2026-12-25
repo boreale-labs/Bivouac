@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gt7-enhanced-edition",
+  "name": "GT7 Enhanced Edition",
+  "summary": "Plays Gran Turismo 7 offline with your online career, fairer prizes and backups",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1509932949,
+    "name": "lowbit/gt7-enhanced-edition"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gt7-ee.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

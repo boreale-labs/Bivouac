@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quran-ps4",
+  "name": "Quran",
+  "summary": "Listens to the Quran, online or downloaded, with favourites",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1507829816,
+    "name": "Mikadolebg/Quran-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-QRAN00001_00-QURANPS400000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "4henrs",
+  "name": "4HENrs",
+  "summary": "Shows details of packages, saves and the network, for PS4 homebrew makers",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1501197638,
+    "name": "Bloby22/4HENrs"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "4HENrs-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

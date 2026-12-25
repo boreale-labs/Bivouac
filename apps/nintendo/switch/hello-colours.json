@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hello-colours",
+  "name": "Hello Colours",
+  "summary": "A first program: the text changes colour at the press of a button",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 465072832,
+    "name": "OkiStuff/hello_colours"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hello_colours.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

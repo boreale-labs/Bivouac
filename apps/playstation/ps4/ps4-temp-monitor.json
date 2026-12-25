@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps4-temp-monitor",
+  "name": "PS4 Temp Monitor",
+  "summary": "Shows the PS4's temperature in small messages on the screen",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1510253135,
+    "name": "KoalaTrade/ps4_temp_monitor"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4_temp_monitor.bin",
+      "kind": "bin"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

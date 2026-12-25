@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lumrift-comet",
+  "name": "Lumrift Comet",
+  "summary": "Runs old consoles' games for a launcher, with its own pause menu",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-dreamcast",
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 1477070508,
+    "name": "jayrillix/lumrift-comet"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "comet-fceumm.nro"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "botw-bettervr-ps5",
+  "name": "BotW VR on PS5",
+  "summary": "Plays The Legend of Zelda: Breath of the Wild in the PlayStation VR2 headset",
+  "category": "emulators",
+  "purposes": [
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1442146697,
+    "name": "Papyszoo/botw-bettervr-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "BotW-VR-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "emulates",
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "floridaperf",
+  "name": "FloridaPerf",
+  "summary": "Generated frames and sharper upscaling for Grand Theft Auto VI on a standard PS5",
+  "category": "mods",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1500396887,
+    "name": "cicalooo/FloridaPerf"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "floridaperf.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

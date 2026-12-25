@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "glibren",
+  "name": "glibren",
+  "summary": "Tidies the games folder from a web page: rename, copy, move, delete",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1445492230,
+    "name": "pristmc-code/ps5-glibren-releases"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "glibren.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

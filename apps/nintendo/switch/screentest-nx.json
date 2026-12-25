@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "screentest-nx",
+  "name": "ScreenTest",
+  "summary": "Finds dead pixels, burn-in and light leaks on the screen",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1510297169,
+    "name": "ALIXENDERar901/ScreenTest-SwitchHB"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ScreenTest.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

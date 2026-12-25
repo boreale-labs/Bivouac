@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "infinityblade-nx",
+  "name": "Infinity Blade",
+  "summary": "Runs the Android version of Infinity Blade, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1353235779,
+    "name": "aks796/infinityblade_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "infinityblade_nx.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

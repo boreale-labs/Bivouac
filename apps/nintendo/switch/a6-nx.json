@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "a6-nx",
+  "name": "Asphalt 6: Adrenaline HD",
+  "summary": "Runs the Android version of Asphalt 6: Adrenaline HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1462168644,
+    "name": "7UNC46/a6_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "a6_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

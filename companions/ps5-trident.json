@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps5-trident",
+  "name": "PS5 Trident",
+  "summary": "Unlocks a PS5 on 14.xx from a Mac, and sends it programs",
+  "repository": {
+    "id": 1507793984,
+    "name": "goryachy/ps5-trident"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "PS5-Trident-*-macos-universal.zip"
+    }
+  ],
+  "serves": [
+    "ps5"
+  ]
+}

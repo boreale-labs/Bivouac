@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "7th-heaven-nx",
+  "name": "7th Heaven NX",
+  "summary": "Turns computer mods of Final Fantasy VII into mods for the Switch",
+  "repository": {
+    "id": 1307238452,
+    "name": "ppkantorski/7th-Heaven-NX"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "7th-Heaven-NX-*-windows-x64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "7th-Heaven-NX-*-macos-arm64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "7th-Heaven-NX-*-linux-x64.zip"
+    }
+  ],
+  "serves": [
+    "switch"
+  ]
+}

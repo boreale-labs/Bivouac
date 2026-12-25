@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "devilutionx-nx2",
+  "name": "DevilutionX-NX2",
+  "summary": "Plays Diablo with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1507812100,
+    "name": "cyberpunkych/DevilutionX-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "DevilutionX-Switch2.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

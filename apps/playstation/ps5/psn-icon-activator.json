@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psn-icon-activator",
+  "name": "PSN Icon Activator",
+  "summary": "Shows or hides the PS Plus, Store, Welcome and Discover icons",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1504397185,
+    "name": "azurejelly/psn-icon-activator"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "psn-icon-activator-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "izpsx",
+  "name": "IZPSX",
+  "summary": "Plays PlayStation games on the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1452118801,
+    "name": "byizmysh/IZPSX-emulator"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "izpsx-emulator-*.zip"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "needs": "IZ2S",
+  "reviewed": "2026-12-25"
+}

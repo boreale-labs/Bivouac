@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-remote-debugger",
+  "name": "PS5 Remote Debugger",
+  "summary": "Follows a program step by step on the PS5, from a computer",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1502598314,
+    "name": "Gl0ttis/ps5-remote-debugger"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5rdbg-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

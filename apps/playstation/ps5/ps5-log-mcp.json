@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-log-mcp",
+  "name": "ps5-log-mcp",
+  "summary": "Shares the PS5's system log live on the home network",
+  "category": "network",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 1510263148,
+    "name": "renan-marcel/ps5-log-mcp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-logd.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

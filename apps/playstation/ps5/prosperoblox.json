@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prosperoblox",
+  "name": "ProsperoBlox",
+  "summary": "Runs the Android version of Roblox, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1493357225,
+    "name": "donoigabriel6-a11y/ProsperoBlox"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA90001.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

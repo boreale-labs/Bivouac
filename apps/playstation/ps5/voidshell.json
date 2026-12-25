@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "voidshell",
+  "name": "VoidShell",
+  "summary": "Installs apps and stops programs on the PS5 from a web page",
+  "category": "system",
+  "purposes": [
+    "title-manager",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1433569243,
+    "name": "nefarius/voidshell"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "voidshell.elf",
+      "kind": "elf"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "VoidShell",
+        "url": "https://github.com/amilarajans/voidshell"
+      },
+      "adds": "Starts on system versions that lack one of the install functions",
+      "quote": "so a missing export does not stop the payload from starting",
+      "source": "https://github.com/nefarius/voidshell/blob/67a50e54431f8eb0cdd3cfbec9060188fbe6acba/README.md?plain=1#L19"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

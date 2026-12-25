@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "quake3-switch",
+  "name": "Quake III Arena with gyro",
+  "summary": "Plays Quake III Arena by tilting the console, from your own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 1508591226,
+    "name": "SixSilica/quake3-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ioquake3nx.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ioquake3-nx"
+      ],
+      "adds": "Aiming by motion, aim help and menus by touch",
+      "quote": "Built from [fgsfdsfgs's ioq3 Switch port]",
+      "source": "https://github.com/SixSilica/quake3-switch/blob/60dd3187758635626f78a0c899f77dc03f291f21/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

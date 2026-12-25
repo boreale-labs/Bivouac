@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-java25",
+  "name": "Java 25 for PS5",
+  "summary": "Runs programs written in Java on the PS5",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1415879962,
+    "name": "mateo-cogeanu/ps5-java25-homebrew"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99877.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ondes-ps4",
+  "name": "Ondes",
+  "summary": "Watches Twitch live streams on the PS4",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1504280595,
+    "name": "NanineRL/Ondes-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Ondes-PS4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

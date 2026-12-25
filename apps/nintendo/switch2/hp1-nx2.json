@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hp1-nx2",
+  "name": "Flipendo for Switch 2",
+  "summary": "Plays Harry Potter and the Philosopher's Stone (PC) with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1507808867,
+    "name": "cyberpunkych/hp1-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Flipendo-Switch2.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

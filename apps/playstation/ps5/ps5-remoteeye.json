@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-remoteeye",
+  "name": "RemoteEye",
+  "summary": "Lets a program on the home network see the screen and press the buttons",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1416680725,
+    "name": "Darkatek7/ps5-mcp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "RemoteEye.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

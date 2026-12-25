@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "faina",
+  "name": "faina",
+  "summary": "Teaches network security by looking at your own home network",
+  "category": "network",
+  "purposes": [
+    "dns-tester"
+  ],
+  "repository": {
+    "id": 1507024612,
+    "name": "lapht/faina"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "faina.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

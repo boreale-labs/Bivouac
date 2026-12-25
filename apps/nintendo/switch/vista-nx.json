@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vista-nx",
+  "name": "Vista",
+  "summary": "Plays PlayStation Vita games, with a home screen like the Vita's",
+  "category": "emulators",
+  "purposes": [
+    "emulator-vita"
+  ],
+  "repository": {
+    "id": 1478950298,
+    "name": "aks796/Vista"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "vista.nro"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fare-frenzy",
+  "name": "Fare Frenzy",
+  "summary": "An arcade taxi game with tricks, in a sunny seaside city",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1509286482,
+    "name": "roieeedouek/fare-frenzy"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "FareFrenzy-PS5.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

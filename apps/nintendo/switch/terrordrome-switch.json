@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "terrordrome-switch",
+  "name": "Terrordrome",
+  "summary": "Plays the free fan game Terrordrome, a fight between film monsters",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1506679987,
+    "name": "DomazinUS/Terrordrome-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "terrordrome.nro"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "alienshooter-nx",
+  "name": "Alien Shooter",
+  "summary": "Plays Alien Shooter with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1508107743,
+    "name": "Bonanno1234/AlienShooter-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AlienShooter.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

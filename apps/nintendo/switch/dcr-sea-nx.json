@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dcr-sea-nx",
+  "name": "Disney Crossy Road",
+  "summary": "Runs the Android version of Disney Crossy Road, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1397886892,
+    "name": "aks796/dcr_sea_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "dcr_sea_nx.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

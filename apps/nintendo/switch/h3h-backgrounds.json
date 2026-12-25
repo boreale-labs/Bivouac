@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "h3h-backgrounds",
+  "name": "H3H Backgrounds",
+  "summary": "Downloads animated backgrounds for the 4IFIR home menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1425119510,
+    "name": "Holy3holy-dev/H3H-Backgrounds"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "H3H-Backgrounds.nro"
+    }
+  ],
+  "warns": [
+    "fetches",
+    "borrowed"
+  ],
+  "needs": "4IFIR",
+  "reviewed": "2026-12-25"
+}

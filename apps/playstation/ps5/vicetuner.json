@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vicetuner",
+  "name": "ViceTuner",
+  "summary": "Adds generated frames to Grand Theft Auto VI and lifts its frame rate limit",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1472887718,
+    "name": "HSgod/ViceTuner"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ViceTuner_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

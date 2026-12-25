@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ps-multi-tools",
+  "name": "PS Multi Tools",
+  "summary": "Manages, converts and creates files for every PlayStation",
+  "repository": {
+    "id": 637874485,
+    "name": "SvenGDK/PS-Multi-Tools"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS.Multi.Tools.v*.Windows.x64.NET9.7z"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PS.Multi.Tools.v*.macOS.App.x64.NET9.7z"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PS.Multi.Tools.v*.Linux.x64.NET9.7z"
+    }
+  ],
+  "serves": [
+    "ps5",
+    "ps4"
+  ],
+  "warns": [
+    "firmware",
+    "fetches"
+  ]
+}

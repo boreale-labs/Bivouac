@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kodi-switch",
+  "name": "Kodi for Switch",
+  "summary": "Plays films, series and music from the SD card or the home network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1505274270,
+    "name": "ddk1800/kodi-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kodi-switch-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-oled-protector",
+  "name": "OLED Protector",
+  "summary": "Protects an OLED TV with a standby picture that waits during films",
+  "category": "system",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1504050671,
+    "name": "CamdenDk/ps5-oled-protector"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-oled-protector.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

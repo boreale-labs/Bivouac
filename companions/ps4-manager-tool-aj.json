@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps4-manager-tool-aj",
+  "name": "PS4 Manager Tools AJ",
+  "summary": "Manages a PS4 from a computer or phone: games, saves, captures, fan",
+  "repository": {
+    "id": 1355253357,
+    "name": "AJfiles/PS4-MANAGER-TOOL-AJ"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS4-Manager-Tools-AJ-PC-v*.zip"
+    }
+  ],
+  "serves": [
+    "ps4"
+  ]
+}

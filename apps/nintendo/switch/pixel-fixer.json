@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pixel-fixer",
+  "name": "Pixel Fixer",
+  "summary": "Flashes colours to try to free a stuck pixel",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1510562816,
+    "name": "ARmERio/pixel-fixer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pixel-fixer.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gta6-save-transfer",
+  "name": "GTA VI Save Transfer",
+  "summary": "Moves saves from one release of Grand Theft Auto VI to the other",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1503810044,
+    "name": "kerrdec97/gta6-save-transfer"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gta6-save-transfer.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

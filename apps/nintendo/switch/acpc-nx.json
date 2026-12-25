@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "acpc-nx",
+  "name": "Animal Crossing: Pocket Camp Complete",
+  "summary": "Runs the Android version of Animal Crossing: Pocket Camp Complete, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1304483449,
+    "name": "NaGaa95/acpc_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "acpc_nx.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "testgpu-orbis",
+  "name": "TestGPU",
+  "summary": "Checks the PS4's graphics chip and measures its speed",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1508306430,
+    "name": "PapaGeekLab/TestGPU-Orbis"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "TestGPU-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

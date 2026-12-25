@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hl2nx-builder",
+  "name": "HL2NX Builder",
+  "summary": "Builds a Half-Life 2 for your Switch from your own copies of two games",
+  "repository": {
+    "id": 1502520164,
+    "name": "Randomgamerw/hl2-nx-native-builder"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "HL2NX-Builder-*-windows.zip"
+    }
+  ],
+  "serves": [
+    "switch"
+  ],
+  "warns": [
+    "copies",
+    "keys"
+  ]
+}

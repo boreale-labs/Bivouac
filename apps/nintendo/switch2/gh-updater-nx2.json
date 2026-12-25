@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gh-updater-nx2",
+  "name": "GH Updater",
+  "summary": "Updates Switch 2 homebrew from GitHub, and can go back",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1498526672,
+    "name": "Garnet0115/gh-updater"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "gh-updater.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

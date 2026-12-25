@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-mod-env",
+  "name": "PS5 Mod Env",
+  "summary": "Reads and changes a running game's memory, from a computer",
+  "category": "mods",
+  "purposes": [
+    "memory-editor",
+    "debugger"
+  ],
+  "repository": {
+    "id": 1496871649,
+    "name": "RandomLuckyG/ps5-mod-env"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5_mod_env.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

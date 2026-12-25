@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "switchtr-manager",
+  "name": "SwitchTR Manager",
+  "summary": "Installs and updates the Turkish translation of the console's menus",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1461641363,
+    "name": "miyqwx-dev/SwitchTR-Manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchTR-Manager.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

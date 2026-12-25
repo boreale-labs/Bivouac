@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "prodinfoenabler",
+  "name": "ProdInfoEnabler",
+  "summary": "Allows or blocks writing to the part of memory that identifies the console",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 221273319,
+    "name": "darkxex/prodinfoenabler"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ProdInfoEnabler.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

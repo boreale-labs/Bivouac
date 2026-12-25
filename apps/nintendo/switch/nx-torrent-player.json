@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nx-torrent-player",
+  "name": "NX Torrent Player",
+  "summary": "Plays videos from Stremio add-ons, torrents included, as they download",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1305526085,
+    "name": "shodowlo/NX-torrent-player"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-torrent-player.nro"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

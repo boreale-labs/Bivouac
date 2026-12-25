@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nx-pilot",
+  "name": "NX Pilot",
+  "summary": "Tries homebrew on a Switch from a computer, and replays what was pressed",
+  "repository": {
+    "id": 1506245455,
+    "name": "spetrosyan94/nx-pilot"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NX-Pilot-Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "NX-Pilot-Mac.zip"
+    }
+  ],
+  "serves": [
+    "switch"
+  ]
+}

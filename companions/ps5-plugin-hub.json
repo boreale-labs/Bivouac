@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps5-plugin-hub",
+  "name": "PS5 Plugin Hub",
+  "summary": "Lists PS5 homebrew day by day, and downloads it to a Windows computer",
+  "repository": {
+    "id": 1438172077,
+    "name": "liweili/PS5-Toolkit"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS5-Plugin-Hub.zip"
+    }
+  ],
+  "serves": [
+    "ps5"
+  ]
+}

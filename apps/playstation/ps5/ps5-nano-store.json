@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-nano-store",
+  "name": "PS5 Nano Store",
+  "summary": "Adds home screen shortcuts that unlock the PS5 offline",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1508683879,
+    "name": "victorgmbraga/ps5-nano-store"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "nano-store_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

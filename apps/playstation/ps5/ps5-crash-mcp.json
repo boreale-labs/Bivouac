@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-crash-mcp",
+  "name": "ps5-crash-mcp",
+  "summary": "Shares the PS5's crash reports on the home network, to find the cause",
+  "category": "network",
+  "purposes": [
+    "system-log",
+    "debugger"
+  ],
+  "repository": {
+    "id": 1510236464,
+    "name": "renan-marcel/ps5-crash-mcp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-crashd.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

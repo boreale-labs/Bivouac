@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dantheman-nx",
+  "name": "Dan the Man",
+  "summary": "Runs the Android version of Dan the Man, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1404447948,
+    "name": "hazevauks/dantheman_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "dantheman_nx-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

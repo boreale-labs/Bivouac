@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gta6-dynamic-weather",
+  "name": "GTA VI Dynamic Weather",
+  "summary": "Brings your city's real weather, or the one you pick, to Grand Theft Auto VI",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "weather"
+  ],
+  "repository": {
+    "id": 1503886146,
+    "name": "K1tsune12/gta6-dynamic-weather-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gta6-dynamic-weather.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

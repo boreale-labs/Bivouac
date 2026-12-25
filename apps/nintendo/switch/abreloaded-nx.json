@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "abreloaded-nx",
+  "name": "Angry Birds Reloaded",
+  "summary": "Runs the Android version of Angry Birds Reloaded, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1352108325,
+    "name": "aks796/abreloaded_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "abreloaded.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

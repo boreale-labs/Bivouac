@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rb4dx-plugin",
+  "name": "RB4DX Plugin",
+  "summary": "Loads the additions of the Rock Band 4 Deluxe project into the game",
+  "category": "mods",
+  "purposes": [
+    "game-plugins",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 742063445,
+    "name": "LlysiX/RB4DX-Plugin"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "RB4DX-Plugin.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
