@@ -158,7 +158,7 @@ def correction(issue: dict, said: dict, known: list[dict]) -> str:
     known_by = proof(issue, repository)
     return ((f"This comes from the author of **{sheet['name']}**: {known_by}. " if known_by else "")
             + "A person checks it in the project's repository, then corrects the sheet.\n\n"
-            f"Faster: [edit the sheet]({SITE}/edit/main/apps/{sheet['id']}.json) and propose the change as a pull request "
+            f"Faster: [edit the sheet]({SITE}/edit/main/{sheets.place(sheet)}) and propose the change as a pull request "
             f"([its format]({SITE}/blob/main/docs/format.md)). The version, the date, the licence and the files are read every day "
             "in the repository: what is wrong there is corrected there.")
 
@@ -215,7 +215,7 @@ def proposal(issue: dict, said: dict, known: list[dict]) -> str:
         return f"There is no public repository at `{name}`. Its source code has to be public ([the rules]({SITE}/blob/main/docs/rules.md))."
     listed = next((sheet for sheet in known if sheet["repository"]["id"] == repository["id"]), None)
     if listed:
-        return (f"**{listed['name']}** already has [its sheet]({SITE}/blob/main/apps/{listed['id']}.json). To change what it says, "
+        return (f"**{listed['name']}** already has [its sheet]({SITE}/blob/main/{sheets.place(listed)}). To change what it says, "
                 f"[correct it]({SITE}/issues/new?{urlencode({'template': 'correct.yml', 'id': listed['id']})}).")
     known_by = proof(issue, repository)
     if repository["id"] in sheets.withdrawn():
@@ -230,7 +230,7 @@ def proposal(issue: dict, said: dict, known: list[dict]) -> str:
     licence = (repository["license"] or {}).get("spdx_id")
     sheet = draft(said, repository, release, asset, known)
     text = json.dumps(sheet, indent=2, ensure_ascii=False) + "\n"
-    where = f"{SITE}/new/main?" + urlencode({"filename": f"apps/{sheet['id']}.json", "value": text}, quote_via=quote)
+    where = f"{SITE}/new/main?" + urlencode({"filename": sheets.place(sheet), "value": text}, quote_via=quote)
     facts = [f"Repository: [{repository['full_name']}](https://github.com/{repository['full_name']})"
              + (", a fork: is the original the one to list?" if repository["fork"] else "") + (", archived" if repository["archived"] else ""),
              f"Proposed by its author: {'yes, ' + known_by if known_by else 'not known, and not needed'}",
