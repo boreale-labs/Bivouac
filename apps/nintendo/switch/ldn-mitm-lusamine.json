@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ldn-mitm-lusamine",
+  "name": "ldn_mitm (Lusamine)",
+  "summary": "Carries local wireless play over a network",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 686841722,
+    "name": "Lusamine/ldn_mitm"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ldn_mitm_FW_*.zip"
+    }
+  ],
+  "know": "Made for bots in Pokémon Sword and Shield: it may lack functions of the original.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ldn-mitm"
+      ],
+      "adds": "Does not crash after a dozen restarts in Pokémon Sword and Shield",
+      "quote": "since the official repo crashes after around a dozen reboots in SWSH.",
+      "source": "https://github.com/Lusamine/ldn_mitm/releases/tag/v23.6.0"
+    }
+  ],
+  "logo": false,
+  "reviewed": "2026-12-25"
+}

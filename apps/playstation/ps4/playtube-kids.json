@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "playtube-kids",
+  "name": "Playtube Kids",
+  "summary": "YouTube Kids client",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1477027269,
+    "name": "kidseib/PlaytubePS4-kidsyoutube"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Playtube-Kids.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Three age groups to choose from",
+    "Keeps no history, and asks for no account",
+    "Installs beside Playtube, without replacing it"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "playtube"
+      ],
+      "adds": "Made for children: the YouTube Kids catalogue, and settings behind a parent's code",
+      "quote": "**YouTube Kids' own catalogue:** the home by shows and music, its search",
+      "source": "https://github.com/kidseib/PlaytubePS4-kidsyoutube/blob/219aa398d45ab3368826d6ecc1ba1d41b12c4b18/README.md?plain=1#L42"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

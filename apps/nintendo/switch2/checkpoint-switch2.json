@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "checkpoint-switch2",
+  "name": "Checkpoint (Switch 2)",
+  "summary": "Backs up and restores game saves",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1457269853,
+    "name": "wowilookgood/Checkpoint"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Checkpoint-hen.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "It does not update itself, unlike the original.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "checkpoint"
+      ],
+      "adds": "Runs on the Switch 2, and backs up saves with very deep folders",
+      "quote": "Saves with folders nested deeper than the system's path limit, such as Seedsow's, can be backed up and restored.",
+      "source": "https://github.com/wowilookgood/Checkpoint/blob/656840ad85e1c31b93cf34e01f0e1baf830cb501/README.md?plain=1#L10"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/wowilookgood/Checkpoint#readme",
+  "reviewed": "2026-12-25"
+}
