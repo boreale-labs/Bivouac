@@ -71,6 +71,7 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 
 | Path | Content |
 |---|---|
+| [`companions/`](companions/), [`lab/`](lab/) | [beside the catalogue](docs/rules.md#beside-the-catalogue): the programs that serve a console from a computer, a phone or a board, and the unfinished projects |
 | [`apps/`](apps/) | the sheets, one per homebrew, by family then console: `apps/nintendo/switch/`, `apps/playstation/ps5/`, `apps/lg/webos/`… ([which folder](docs/format.md#its-folder)) |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
 | [`left-out.json`](left-out.json) | the repositories a person read and did not keep |

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "liborbispkg",
+  "name": "LibOrbisPkg",
+  "summary": "Opens, checks, extracts and builds PS4 packages",
+  "repository": {
+    "id": 140782598,
+    "name": "maxton/LibOrbisPkg"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PkgEditor-*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PkgTool.Core-linux-x64-*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PkgTool.Core-osx-x64-*.zip"
+    }
+  ]
+}

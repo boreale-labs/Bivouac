@@ -1,4 +1,5 @@
 """Programs made up for the tests: headers only, nothing that runs."""
+import gzip
 import io
 import struct
 import sys
@@ -70,12 +71,12 @@ def ipk(files: dict[str, bytes]) -> bytes:
     """A webOS app: an `ar` archive with its files in a tar."""
     def packed(inside: dict[str, bytes]) -> bytes:
         out = io.BytesIO()
-        with tarfile.open(fileobj=out, mode="w:gz") as tar:
+        with tarfile.open(fileobj=out, mode="w") as tar:
             for name, data in inside.items():
                 entry = tarfile.TarInfo(name)
                 entry.size = len(data)
                 tar.addfile(entry, io.BytesIO(data))
-        return out.getvalue()
+        return gzip.compress(out.getvalue(), mtime=0)
     out = b"!<arch>\n"
     for name, data in (("debian-binary", b"2.0\n"), ("control.tar.gz", packed({"control": b"Package: lamp\n"})), ("data.tar.gz", packed(files))):
         out += f"{name:<16}{0:<12}{0:<6}{0:<6}{100644:<8}{len(data):<10}".encode() + b"`\n" + data + b"\n" * (len(data) % 2)

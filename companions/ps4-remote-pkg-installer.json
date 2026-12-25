@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps4-remote-pkg-installer",
+  "name": "PS4 Remote PKG Installer",
+  "summary": "Sends packages from the computer to the PS4 and follows each install",
+  "repository": {
+    "id": 331398033,
+    "name": "BenjaminFaal/ps4-remote-pkg-installer"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "ps4"
+  ],
+  "files": [
+    {
+      "runs_on": "windows"
+    },
+    {
+      "runs_on": "macos"
+    },
+    {
+      "runs_on": "linux"
+    }
+  ],
+  "needs": "Java 8 or later, and flatz's Remote PKG Installer on the console"
+}

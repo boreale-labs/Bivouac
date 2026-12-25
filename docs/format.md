@@ -71,6 +71,22 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 `tools/check.py` refuses a sheet in another folder, and `tools/check.py --move` puts each one in its place. One more family is a line in `FAMILIES` of `tools/sheets.py`.
 
+## A companion, `companions/<id>.json`, and a project of the lab, `lab/<id>.json`
+
+[What stands beside the catalogue](rules.md#beside-the-catalogue). Both have `schema`, `id`, `name`, `summary`, `repository` and `reviewed`, as a sheet does, and `know` if something must be known first. An id is its file's name. A repository has one sheet, in one place.
+
+| Field | In | Content |
+|---|---|---|
+| `serves` | companion | the consoles it is for, the main one first |
+| `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web` or `board`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
+| `needs` | companion | what it needs besides, in 120 characters |
+| `features` | companion | up to five things it does |
+| `docs` | companion | its manual, on GitHub |
+| `goes_with` | companion | the ids of the homebrews it works with; their sheets then name it |
+| `consoles` | lab | the consoles it is meant for |
+| `works`, `missing` | lab | what works and what is missing, up to five lines each; `missing` is required |
+| `quote`, `source` | lab | the author's own words on how far it is, 200 characters at most, and their address on GitHub |
+
 ## `index.json`, on the `data` branch
 
 `{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `know`, `features`, `controls`, `docs`, `purposes`, `authors` and `reviewed`, and:
@@ -134,6 +150,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.cleared` | a risk is no longer there (`risk`) |
 | `.left`, `.back` | nobody looks after it any more (`state`: `archived` or `unmaintained`); someone does again |
 | `.level` | its level moved, `from` one `to` another, for the `rules` it began or ceased to follow |
+| `companions[]`, `lab[]` | [what stands beside the catalogue](#a-companion-companionsidjson-and-a-project-of-the-lab-labidjson): the sheet's fields, `repository` with its `url`, `license`, `stars`, `pushed` and `archived`; a companion's `files[]` with the published file (`name`, `url`, `version`, `date`, `size`, `sha256`) when there is one, a lab project's last stable version in `released`. Bivouac does not open these files |
 | `scale` | the version of the [quality scale](quality.md) that gave the levels |
 
 The journal tells what happened to a homebrew, not to us: a level that moves because an answer was unknown, or because the scale changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.

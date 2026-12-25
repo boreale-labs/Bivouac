@@ -49,6 +49,13 @@ LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns
 - A client for a public service (YouTube, Twitch) is accepted, as on a console. One made to watch paid content without paying is refused.
 - An app its author only offers in the maker's store, or as a file without its source code, is not listed.
 
+## Beside the catalogue
+
+Two parts stand apart from the homebrews: they are in no list, count, search or comparison, and [the open source](source.md) does not hold them, so no app offers them. The same rule on source code holds.
+
+- **The companions** run on a computer, a phone, a browser or a small board, and serve a console. Each says where it runs, for which console and what it needs. A program that only uses a console's controller on a computer is not one, nor is a library.
+- **The lab** holds what its author has not finished: prototypes, trials, proofs of concept. Each says what is missing, in our words, with the author's own sentence and its address. It has no download button. When its author publishes a stable version after the day its sheet was read, the daily run asks for a new reading: it moves to the catalogue, or stays.
+
 ## Boréale's own apps
 
 Same checks, same order in every list, and "by Boréale" on their sheet. Never put forward. An app without a published release is not listed.

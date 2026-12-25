@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "tegrarcmgui",
+  "name": "TegraRcmGUI",
+  "summary": "Sends a payload to a Switch in recovery mode over USB, and mounts its storage on the PC",
+  "repository": {
+    "id": 132961386,
+    "name": "eliboa/TegraRcmGUI"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows"
+    }
+  ],
+  "needs": "A Switch made before mid-2018, whose recovery mode is not patched"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "nxcontroller",
+  "name": "NXController",
+  "summary": "Plays on a Switch with the computer's keyboard",
+  "repository": {
+    "id": 237337613,
+    "name": "wwwwwwzx/NXController"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows"
+    },
+    {
+      "runs_on": "macos"
+    },
+    {
+      "runs_on": "linux"
+    }
+  ],
+  "needs": "An Arduino-type board, or sys-botbase on the console",
+  "goes_with": [
+    "sys-botbase"
+  ]
+}
