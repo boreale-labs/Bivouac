@@ -34,7 +34,7 @@ class Problems(unittest.TestCase):
         self.assertTrue(sheets.problems("lamp", {**GOOD, "unlocks": False}))
 
     def test_a_warning_is_one_the_site_has_words_for(self):
-        self.assertEqual(sheets.problems("lamp", {**GOOD, "warns": ["copies", "keys"]}), [])
+        self.assertEqual(sheets.problems("lamp", {**GOOD, "warns": ["game", "keys"]}), [])
         for warns in ([], ["copies", "copies"], ["danger"], "copies", [1], [["copies"]]):
             self.assertTrue(sheets.problems("lamp", {**GOOD, "warns": warns}), warns)
         for path in sorted((sheets.ROOT / "site/i18n").glob("*.json")):

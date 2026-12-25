@@ -33,7 +33,7 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `needs` | optional: what the user must have besides |
 | `ours` | optional, `true`: made by Boréale |
 | `unlocks` | `true` on what unlocks a console, starts it another way or works before its system does ([the rule](rules.md#what-unlocks-a-console)): the sheet warns before the download, and no app installs the file. Asked for by the purposes `bootloader`, `custom-firmware`, `exploit-launcher` and `homebrew-enabler` |
-| `warns` | what its sheet warns of before the download, a list ([what each says](rules.md#what-a-sheet-warns-of)): `copies`, `emulates`, `fetches`, `firmware`, `keys`, `borrowed`, `others`, `discs`, `sources`, `channels`. The words are the site's, in every language, and no app installs the file. A companion and a project of the lab can have it too |
+| `warns` | what its sheet warns of before the download, a list ([what each says](rules.md#what-a-sheet-warns-of)): `game`, `copies`, `emulates`, `fetches`, `firmware`, `keys`, `borrowed`, `others`, `discs`, `sources`, `channels`. The words are the site's, in every language, and no app installs the file. A companion and a project of the lab can have it too |
 | `reviewed` | the day a person last read it |
 
 These are optional too. A person writes them from the project's own repository, and leaves out what it does not say:
