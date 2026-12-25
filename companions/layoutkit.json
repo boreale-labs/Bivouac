@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "layoutkit",
+  "name": "LayoutKit",
+  "summary": "Edits Switch menu layouts and sends them to the console over FTP",
+  "repository": {
+    "id": 351193375,
+    "name": "ThemezerNX/LayoutKit"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "setup-*.exe"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "stremnx",
+  "name": "StremNX",
+  "summary": "Unofficial Stremio player, with the add-ons the user installs",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1424736558,
+    "name": "denpingus/StremNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "stremnx.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

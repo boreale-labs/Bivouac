@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "deskpuck",
+  "name": "Deskpuck",
+  "summary": "Uses a Switch 2 Joy-Con as the computer's mouse and keyboard",
+  "repository": {
+    "id": 1406179816,
+    "name": "Pyronewbic/deskpuck"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch2"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "Deskpuck-*.dmg"
+    }
+  ]
+}

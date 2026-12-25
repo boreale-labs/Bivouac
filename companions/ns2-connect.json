@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ns2-connect",
+  "name": "NS2-Connect",
+  "summary": "Makes a Switch 2 controller an Xbox 360 one for Windows, over Bluetooth",
+  "repository": {
+    "id": 1007970829,
+    "name": "Nohzockt/Switch2-Controllers"
+  },
+  "reviewed": "2026-12-25",
+  "serves": [
+    "switch2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NS2-Connect.zip"
+    }
+  ],
+  "needs": "The ViGEmBus driver"
+}
