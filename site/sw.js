@@ -38,7 +38,9 @@ async function page(event) {
   const address = origin + pathname;
   const copy = await copyOf(address);
   const fromCopy = () => { if (event.resultingClientId) old.add(event.resultingClientId); return copy; };
-  const asked = fetch(event.request);
+  // The browser's own cache may answer for ten minutes: a page there is a copy asks the site itself, or without internet
+  // it would neither say its day nor know that the page wanted is out of reach.
+  const asked = copy ? fetch(event.request, { cache: "no-cache" }) : fetch(event.request);
   try {
     const answer = await (copy ? Promise.race([asked, new Promise((_, no) => { setTimeout(no, WAIT); })]) : asked);
     if (answer.type === "opaqueredirect") {
