@@ -118,11 +118,11 @@ A sheet can also lead to the threads where a homebrew is talked about. On GBAtem
 
 - **The author's thread first.** The project's own page on GitHub names it as its own, or the account that opened it has the name of the repository's owner or of a co-author the sheet names, and its first message leads to that repository.
 - **A discussion** opened by someone else gets in only when the project's page names it.
-- **A person opens it first**, as for a manual, and writes the day. A first message that offers a file refused above, or leads to one, gets no link. The replies are not Bivouac's to vouch for, and the sheet says that these pages can change.
+- **It is opened and read first**, once, and the sheet has the day. The pages are read one at a time, on the maintainer's decision, through a service that loads a page for a program. A first message that offers a file refused above, or leads to one, gets no link. The replies are not Bivouac's to vouch for, and the sheet says that these pages can change.
 - The sheet has the link, the thread's title, whose it is and that day. No text of the forum, no summary, no count of messages or views.
 - Every sheet follows the same rule, Boréale's own included.
 
-**A thread that is gone.** GBAtemp's `robots.txt` lets threads be read, but the forum answers programs with a check meant for browsers. Bivouac does not get round it, so nothing automatic asks the forum anything. The daily run looks where it can: it reports a thread the project's page no longer names, and one that nobody has opened for 180 days. A person then opens it, and writes the new day or removes the link.
+**A thread that is gone.** GBAtemp's `robots.txt` lets threads be read, but the forum answers programs with a check meant for browsers. The service above gets the page all the same, so it serves only for that one reading: nothing that runs on its own asks the forum anything. The daily run looks where it can: it reports a thread the project's page no longer names, and one that nobody has opened for 180 days. A person then opens it, and writes the new day or removes the link.
 
 ## Correct, withdraw
 
