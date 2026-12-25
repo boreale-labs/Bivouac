@@ -38,9 +38,10 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors")
-FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "touches", "risks", "relations", *MORE}
+FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", "closed", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
+HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
@@ -95,8 +96,13 @@ def more(sheet: dict) -> list[str]:
     if "authors" in sheet and not (isinstance(sheet["authors"], list) and sheet["authors"] and all(relations.author(one) for one in sheet["authors"])):
         wrong.append("each of `authors` is {login, quote, source}: a co-author, besides the repository's owner")
     shots, logo = sheet.get("shots", []), sheet.get("logo", False)
-    if not isinstance(shots, list) or len(shots) > 4 or not all(path(one) for one in shots) or not (logo is False or path(logo)):
-        wrong.append("`shots` (four at most) and `logo` are pictures' paths in the repository; `logo` may be false")
+    if not isinstance(shots, list) or len(shots) > 4 or not all(picture(one) for one in shots):
+        wrong.append("`shots` is four pictures at most, each a path in the repository, or {path or url, version} (docs/format.md)")
+    if not (logo is False or path(logo)):
+        wrong.append("`logo` is a picture's path in the repository, or false")
+    if "shots_elsewhere" in sheet and not (isinstance(sheet["repository"], dict) and re.fullmatch(
+            rf"https://github\.com/{re.escape(str(sheet['repository'].get('name')))}[/#]\S+", str(sheet["shots_elsewhere"]))):
+        wrong.append("`shots_elsewhere` is the address of a page of its repository that shows pictures")
     if "touches" in sheet and not touches(sheet["touches"]):
         wrong.append("`touches` is {read, changes, listens} (docs/format.md)")
     if "risks" in sheet and not (isinstance(sheet["risks"], list) and sheet["risks"] and all(risk(one) for one in sheet["risks"])):
@@ -128,6 +134,19 @@ def risk(value) -> bool:
 
 def path(value) -> bool:
     return isinstance(value, str) and bool(re.fullmatch(r"[\w. /()-]+\.(png|jpe?g|webp|gif)", value, re.IGNORECASE)) and ".." not in value and value[0] != "/"
+
+
+def shot(value: str | dict) -> dict:
+    """A capture as a sheet names it: {path} in the repository or {url} its README shows, and maybe the `version` it shows."""
+    return value if isinstance(value, dict) else {"path": value}
+
+
+def picture(value) -> bool:
+    if isinstance(value, str):
+        return path(value)
+    if not isinstance(value, dict) or set(value) - {"version"} not in ({"path"}, {"url"}) or not line(value.get("version", "-"), 40):
+        return False
+    return path(value["path"]) if "path" in value else bool(re.fullmatch(rf"https://({HOSTS})/[\w./-]+", str(value["url"])))
 
 
 def problems(name: str, sheet: dict) -> list[str]:
