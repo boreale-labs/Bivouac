@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-five-letters",
+  "name": "Five Letters",
+  "summary": "Word game: guess the five-letter word in six tries with the remote",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1511368796,
+    "name": "duntik/tizen_game_5letters"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "FiveLetters.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer or phone to install it from",
+  "features": [
+    "A word of the day, the same on every TV",
+    "Free play, hints and statistics",
+    "English and Russian word lists"
+  ],
+  "shots": [
+    "five-letters/docs/screenshots/01-home-en.png",
+    "five-letters/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tizen-mafia",
+  "name": "Mafia",
+  "summary": "Mafia for 5 to 16 players: the TV hosts and narrates, secret roles are on the phones",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1511582370,
+    "name": "duntik/tizen_game_mafia"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Mafia.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "features": [
+    "Night moves, nominations and votes on the phones",
+    "Classic, tournament and custom role sets",
+    "A children's look where nobody gets killed"
+  ],
+  "shots": [
+    "mafia/docs/screenshots/01-home-en.png",
+    "mafia/docs/screenshots/02-play-en.png"
+  ],
+  "reviewed": "2026-12-25"
+}
