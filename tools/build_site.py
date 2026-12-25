@@ -147,7 +147,7 @@ def console_links(console: str, apps: list, catalog: dict, home: str) -> str:
 
 def search_field(catalog: dict) -> str:
     label = attribute(catalog["find_label"])
-    return (f'<input type="search" name="q" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
+    return (f'<input type="search" name="q" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
             'spellcheck="false" enterkeyhint="search">')
 
 
@@ -158,7 +158,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
     outside = {"ds": '<a href="https://db.universal-team.net">Universal-DB</a>', "wii": '<a href="https://oscwii.org">Open Shop Channel</a>'}
     return {
         "hero": f'<section class="hero">\n    <h1>{catalog["hero_title"]}</h1>\n    <p class="lede">{catalog["hero_lede"]}</p>\n'
-                f'    <form class="finder" role="search" action="{home}apps/">{console_field(catalog)}'
+                f'    <form class="finder" role="search" data-audience="filter" action="{home}apps/">{console_field(catalog)}'
                 f'<div class="finder-words">{search_field(catalog)}<button class="button primary" type="submit">{catalog["find_button"]}</button></div></form>\n'
                 f'    <p class="hero-note"><a class="early" href="{home}how/">{catalog["sites_preview"]}</a> <span>{catalog["hero_note"].replace("{n}", str(len(apps)))}</span></p>\n  </section>\n  '
                 + landscape.scene(art.camp(), catalog["scene_label"]),
@@ -236,7 +236,7 @@ def yours_page(index: dict, catalog: dict, home: str) -> dict:
     """For authors: the three requests, and how we know them. The field finds the sheet already there (site.js)."""
     label = attribute(catalog["own_label"])
     ways = [("add", "propose", "nav_add"), ("fix", "correct", "yours_fix"), ("remove", "withdraw", "yours_remove")]
-    finder = (f'<form class="finder own" hidden novalidate data-sheet="{home}app/" '
+    finder = (f'<form class="finder own" data-audience="private" hidden novalidate data-sheet="{home}app/" '
               f'data-add="{form("propose")}" data-fix="{form("correct")}" data-remove="{form("withdraw")}">'
               f'<div class="finder-words"><input type="text" inputmode="url" name="repository" aria-label="{label}" aria-describedby="own-said" placeholder="github.com/owner/name" '
               f'autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="button primary" type="submit">{catalog["own_button"]}</button></div>'
@@ -325,7 +325,9 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "indexing": indexing, "theme": landscape.theme(root if page == "home" else None),
         "skip": site.skip(catalog), "hero": values["hero"], "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root),
         "styles": "".join(f'<link rel="stylesheet" href="{root}assets/{name}.css">' for name in STYLES.get(page, ())),
-        "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
+        "extra": values.get("extra", ""),
+        # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
+        "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
     }
     if not slim:
         own["header"], own["footer"] = chrome(site, versions, language, catalog, root, home, "" if lost else path, page)

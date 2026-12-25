@@ -119,6 +119,13 @@ class OpenData(test_site.Building):
     def test_what_a_visitor_typed_is_not_counted(self):
         self.assertIn('data-before-send="borealeSeen"', (self.build(app()) / "camp" / "index.html").read_text(encoding="utf-8"))
 
+    def test_nothing_is_counted_of_a_visitors_own(self):
+        out = self.build(app())
+        for page in ("camp", "card"):
+            self.assertIn('<main id="main" data-audience="private">', (out / page / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('<form class="finder own" data-audience="private"', (out / "yours" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('<input type="search" name="q" data-audience="search"', (out / "index.html").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     sys.exit(unittest.main())
