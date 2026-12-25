@@ -4,6 +4,9 @@
   "name": "SimpleModDownloader",
   "summary": "Downloads game mods from GameBanana",
   "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
   "repository": {
     "id": 652745210,
     "name": "PoloNX/SimpleModDownloader"
@@ -26,5 +29,15 @@
       "how": "no"
     }
   },
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "simple-mod-manager"
+      ],
+      "quote": "Install mods directly from your switch with [SimpleModManager](https://github.com/nadrino/SimpleModManager)",
+      "source": "https://github.com/PoloNX/SimpleModDownloader/blob/5558286609544d01abf4e30de3a7549cf759f743/readme.md?plain=1#L31"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

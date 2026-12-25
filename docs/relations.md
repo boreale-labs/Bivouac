@@ -84,4 +84,4 @@ Two background programs with the same number: the console keeps only one. It is 
 
 ## Authors
 
-Each account has a page, `author/<login>/`: its homebrews, its forks and ports of others' projects, and those of other accounts it took part in. An account that changed name is in `authors.json`, and its former address leads to the new one.
+Each account with two homebrews or more has a page, `author/<login>/` (the name of the others leads to their GitHub account): its homebrews, its forks and ports of others' projects, and those of other accounts it took part in. An account that changed name is in `authors.json`, and its former address leads to the new one.

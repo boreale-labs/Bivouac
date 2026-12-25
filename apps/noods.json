@@ -4,6 +4,10 @@
   "name": "NooDS",
   "summary": "DS and Game Boy Advance emulator",
   "category": "emulators",
+  "purposes": [
+    "emulator-ds",
+    "emulator-game-boy"
+  ],
   "repository": {
     "id": 188506173,
     "name": "Hydr8gon/NooDS"

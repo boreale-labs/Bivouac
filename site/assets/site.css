@@ -240,8 +240,7 @@ h1, h2, h3 { hyphens: auto; }
 .author-names { columns: 3 260px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
 .author-names li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; min-height: 48px; border-bottom: 1px solid var(--line); break-inside: avoid; }
 .author-names a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; overflow-wrap: anywhere; }
-.author-names li > span { color: var(--muted); font-size: 0.9375rem; }
-.author-names li > span > a { font-weight: 400; }
+.author-names .made { color: var(--muted); font-size: 0.9375rem; font-weight: 400; }
 /* Every name of a console, in columns (apps/<console>/all/). */
 .names { columns: 4 220px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
 .names li { break-inside: avoid; border-bottom: 1px solid var(--line); }
