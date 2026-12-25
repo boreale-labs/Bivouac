@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "earthritu",
+  "name": "EarthRitu",
+  "summary": "Shows the weather on a globe",
+  "category": "system",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1468196258,
+    "name": "MasterShivnath007/earthritu-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99060-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "Needs an internet connection.",
+  "features": [
+    "Temperature, rain and wind, on satellite pictures",
+    "From space down to a city's streets"
+  ],
+  "reviewed": "2026-12-25",
+  "shots": [
+    "docs/screenshots/earth-from-space.png",
+    "docs/screenshots/temperature.png",
+    "docs/screenshots/rain.png",
+    "docs/screenshots/screensaver.png"
+  ]
+}

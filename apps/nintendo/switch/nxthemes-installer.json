@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "nxthemes-installer",
+  "name": "NXThemes Installer",
+  "summary": "Installs custom themes for the HOME menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 150124830,
+    "name": "exelix11/SwitchThemeInjector"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXThemesInstaller.nro"
+    }
+  ],
+  "know": "Remove the theme before you update the console: an old one can stop it from starting.",
+  "features": [
+    "Installs .nxtheme files from the themes folder of the SD card",
+    "Changes the background, colours and layout of the HOME menu",
+    "Removes a theme from the same screen"
+  ],
+  "touches": {
+    "read": "66ccc56c6370908cbc1b09059122004cbb6ee605",
+    "changes": [
+      {
+        "what": "home",
+        "where": "SwitchThemesNX/source/SwitchTools/PatchMng.cpp#L105"
+      }
+    ]
+  },
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "After a system update, or with a bad theme, the console can crash as it starts",
+      "protect": "Remove the theme before you update. If it is too late, delete atmosphere/contents/0100000000001000 from the SD card",
+      "quote": "If you install a bad theme or update your firmware without removing the current theme your console may crash on boot",
+      "source": "https://github.com/exelix11/SwitchThemeInjector/blob/66ccc56c6370908cbc1b09059122004cbb6ee605/readme.md?plain=1#L38",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/exelix11/SwitchThemeInjector#readme"
+}

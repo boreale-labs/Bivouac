@@ -3,14 +3,12 @@ and changes, the filters of a list, and the page that explains it all.
 
 An index made before the scale has none of its fields: nothing is shown then.
 """
-from datetime import date
 from itertools import groupby
 
-import boreale_site as boreale
 import quality
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import GITHUB, limits, link, rank, said, text, when
+from site_parts import GITHUB, day, limits, link, rank, said, text, when
 
 SIGNS = {"met": '<path d="M4 10.5l4 4 8-9"/>', "missing": '<path d="M5 5l10 10M15 5L5 15"/>', "exempt": '<path d="M4 10h12"/>',
          "unknown": '<path d="M6.5 7.5a3.5 3.5 0 1 1 5.2 3.1c-1.1.6-1.7 1.2-1.7 2.4"/><path d="M10 16.4v.2"/>'}
@@ -84,7 +82,7 @@ def changes(app: dict, language: str, catalog: dict) -> str:
     elif deep & {"system", "titles", "saves", "accounts"}:
         first = f'<p class="backup">{catalog["chg_backup"]}</p>'
     body = f'{first}<ul class="changes">{lines}</ul>' if lines else f'<p class="section-text">{catalog["chg_none"]}</p>'
-    said_on = catalog["chg_text"].replace("{date}", boreale.day(date.fromisoformat(app["reviewed"]), language))
+    said_on = catalog["chg_text"].replace("{date}", day(app["reviewed"], language))
     return f'<section class="section split" id="changes">\n    {head}<p>{said_on}</p></div>\n    <div>{body}</div>\n  </section>'
 
 

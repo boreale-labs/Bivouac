@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "reversenx-rt",
+  "name": "ReverseNX-RT",
+  "summary": "Switches a game between handheld and docked mode while it runs",
+  "category": "overlays",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 270008444,
+    "name": "masagrator/ReverseNX-RT"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ReverseNX-RT-ovl.ovl"
+    }
+  ],
+  "needs": "SaltyNX",
+  "know": "Does not work with games whose code never asks which mode it is in.",
+  "features": [
+    "Goes from one mode to the other without restarting the game",
+    "Changes the picture's resolution in the games that allow it",
+    "Keeps the choice for each game"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "saltynx"
+      ],
+      "quote": "Requires SaltyNX 1.4.3+ and Tesla environment installed.",
+      "source": "https://github.com/masagrator/ReverseNX-RT/blob/725eb2792c716dd844cbf03d7f645f4557803b8b/README.md?plain=1#L5"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "Requires SaltyNX 1.4.3+ and Tesla environment installed.",
+      "source": "https://github.com/masagrator/ReverseNX-RT/blob/725eb2792c716dd844cbf03d7f645f4557803b8b/README.md?plain=1#L5"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/masagrator/ReverseNX-RT#readme",
+  "reviewed": "2026-12-25"
+}

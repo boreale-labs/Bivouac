@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "luxray",
+  "name": "Luxray",
+  "summary": "Moves the date forward in Pokémon games",
+  "category": "overlays",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 229151173,
+    "name": "3096/luxray"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "luxray-r*-1.zip"
+    }
+  ],
+  "touches": {
+    "read": "c100373fdd7bb1fae49413501aab8abd49fbf6cf",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "launcher/source/main.cpp#L26"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/3096/luxray#readme"
+}

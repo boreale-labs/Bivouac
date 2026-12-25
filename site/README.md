@@ -20,9 +20,14 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | Path | Content |
 |---|---|
 | `template.html` | every page's frame |
+| `slim.html`, `frame.js` | the frame of the pages there are thousands of (sheets, authors), and what completes it: the menus once for each language ([Weight](#weight)) |
+| `rest.html` | the part of a sheet written once for every language |
+| `all.html` | every name of a console, for who has no script and for search engines |
+| `assets/once.js`, `assets/sheet.js` | what is written once, put in the page's language; the rest of a sheet |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what came out lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
+| `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what came out since, the page itself; the news' filters. The look is loaded on those two pages only |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
@@ -31,7 +36,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/releases.py`](../tools/releases.py) makes the news and the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/releases.py`](../tools/releases.py) makes the news and the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -44,12 +49,33 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
 - A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
-- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
+- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` (`FAMILIES`, which also names its folder in `apps/`) and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
-- A list shows its first forty rows and the news about fifteen, the rest behind a button: the index is made to hold several hundred homebrews.
-- The camp's page is light: every homebrew, as a row and as a tile, comes after it from `camp/rows.json`, in the page's language. It is the site's own, not a format to read: other programs have `api/1/`.
-- Without script, a catalogue is the whole list and each page reads whole; only the camp needs one.
+- A list's page has its first forty rows; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
+- The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
+- It puts the closest first (the name, then what a homebrew is for, then what else it does, then the other words of its need), and among those the highest level, the least risk, the most downloaded. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
+- `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
+- What is looked for is never sent: it is at most in the address, after the `#`.
+- Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does.
+- An author has a page from two homebrews up. With one, the name leads to the GitHub account.
+
+## Weight
+
+GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page repeats, so a sheet's page only holds what must be read there, in each language: by a visitor in a hurry, a search engine, a link's preview, or someone without a script. The rest is written once:
+
+| File | Holds |
+|---|---|
+| `app/<id>/sheet.json` | the rest of a sheet (`rest.html`) and its mountains |
+| `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
+| `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
+| `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
+| `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
+| `<language>/frame.js` | the header, the footer and the scripts of the slim pages |
+
+[`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
+
+`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
 ## When bivouac.boreale.dev is set
 

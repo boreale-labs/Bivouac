@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "tomotoolnx",
+  "name": "TomoToolNX",
+  "summary": "Edits the save of Tomodachi Life",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1224900862,
+    "name": "miiazertyy/TomoToolNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TomoToolNX.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/TomoToolNX/TomoToolNX.nro"
+      }
+    }
+  ],
+  "features": [
+    "Copies the save to the SD card before any change",
+    "Also works from a phone's browser"
+  ],
+  "touches": {
+    "read": "a7b17d686ffe9c048c561b5ffb0d332147ff8fd9",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/save_mount.cpp#L76"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/http_server.cpp#L1691"
+    }
+  },
+  "reviewed": "2026-12-25",
+  "shots_elsewhere": "https://github.com/miiazertyy/TomoToolNX#readme"
+}

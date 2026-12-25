@@ -1,0 +1,198 @@
+// How the search finds (search.js shows it): no page, no network, so that the
+// tests run it as it is (tests/test_search.py). Loaded when the search is first opened.
+
+// Small words that say nothing of a need, in the languages that part their words.
+const EMPTY = new Set(("a an the of for to on in with and or my your i want how from is it do can "
+  + "le la les l un une des de du d au aux et ou mon ma mes pour sur dans avec je veux comment sans en qui que est "
+  + "der die das ein eine einen den dem des und oder mein meine fur auf im mit ich wie von zu "
+  + "el los las una unos y o mi mis para por con quiero como del al "
+  + "il lo gli i di e un uno mio mia miei mie per con da voglio che del della "
+  + "het een en of mijn voor op met ik van te naar "
+  + "os as um uma meu minha meus minhas com quero no na nos nas do da dos das "
+  + "и в на с для мои мой моя как из по не я к").split(" "));
+
+const CJK = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]/u;
+const LETTERS = { ß: "ss", œ: "oe", æ: "ae", ø: "o", ł: "l", đ: "d", ı: "i" };
+
+/** A text without its accents, its capitals or its widths. */
+export const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[ßœæøłđı]/g, (letter) => LETTERS[letter]);
+const parts = (text) => plain(text).match(/[\p{L}\p{N}]+/gu) ?? [];
+/** A name's words, whole and as its capitals part them: MissionControl, PS5Upload, sys-clk. */
+const named = (name) => {
+  const whole = parts(name);
+  return new Set([...whole, ...parts(name.replace(/(\p{Ll}|\p{N})(\p{Lu})/gu, "$1 $2")), ...(whole.length < 4 ? [whole.join("")] : [])]);
+};
+
+/** The changes from one word to the other, two letters swapped being one; more than `most` is only "more". */
+export function apart(a, b, most) {
+  if (Math.abs(a.length - b.length) > most) return most + 1;
+  let before = [], last = Array.from({ length: b.length + 1 }, (_, at) => at);
+  for (let i = 1; i <= a.length; i++) {
+    const now = [i];
+    let least = i;
+    for (let j = 1; j <= b.length; j++) {
+      now[j] = Math.min(last[j] + 1, now[j - 1] + 1, last[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) now[j] = Math.min(now[j], before[j - 2] + 1);
+      least = Math.min(least, now[j]);
+    }
+    if (least > most) return most + 1;
+    [before, last] = [last, now];
+  }
+  return last[b.length];
+}
+
+// Where a word is found, the best place first: the name; what it is for; what else it does; the other words its need is asked with.
+const NAME = 0, ABOUT = 1, MORE = 2, NEAR = 3;
+
+/** What the search needs of search/index.json and search/<language>.json. */
+export function prepare(facts, told) {
+  const apps = facts.apps.map(([id, name, author, category, icon, consoles, level, risks, reach, downloads, changes], at) => ({
+    id, name, author, category, icon, consoles, level, risks, reach, downloads, changes,
+    summary: told.apps[at][0], features: told.apps[at][1], english: Boolean(told.apps[at][2]), plain: plain(name),
+  }));
+  // word: the homebrews it is in, each as place * 4 + its number of the kind above.
+  const vocabulary = new Map();
+  const add = (word, at, where) => { const found = vocabulary.get(word); if (found) found.push(at * 4 + where); else vocabulary.set(word, [at * 4 + where]); };
+  // The same words come back in every text: each is cut once.
+  const known = new Map();
+  const cut = (text) => (text.toLowerCase().match(/[\p{L}\p{N}\p{M}]+/gu) ?? []).flatMap((word) => {
+    let found = known.get(word);
+    if (!found) known.set(word, found = parts(word));
+    return found;
+  });
+  const inside = new Map();
+  apps.forEach((app, at) => {
+    for (const word of named(app.name)) add(word, at, NAME);
+    const about = new Set([...named(app.author), ...cut(app.summary)]);
+    for (const word of about) add(word, at, ABOUT);
+    for (const word of new Set(cut(app.features.join(" ")))) if (!about.has(word)) add(word, at, MORE);
+    for (const console of Object.keys(app.consoles)) add(console, at, ABOUT);
+    for (const change of app.changes) for (const word of new Set(parts(told.changes[change]))) add(word, at, NEAR);
+    inside.set(app.category, [...(inside.get(app.category) ?? []), at]);
+  });
+  // A category's words are its homebrews'.
+  const near = Object.entries(told.needs).filter(([key]) => inside.has(key)).map(([key, [need, name, also]]) => ({ key, need, name, about: plain(`${need} ${name}`), more: plain(also) }));
+  for (const { key, need, name, more } of near) {
+    const about = new Set([...parts(need), ...parts(name)].filter((word) => !EMPTY.has(word)));
+    const also = new Set(parts(more).filter((word) => !EMPTY.has(word) && !about.has(word)));
+    for (const at of inside.get(key)) {
+      for (const word of about) add(word, at, ABOUT);
+      for (const word of also) add(word, at, NEAR);
+    }
+  }
+  // Without spaces between its words, a text is looked into as it is.
+  const spaced = !CJK.test(near.map((one) => one.need).join(""));
+  const whole = spaced ? null : apps.map((app) => {
+    const need = near.find((one) => one.key === app.category);
+    return [app.plain, `${plain(app.summary)} ${need?.about ?? ""}`, plain(app.features.join(" ")), `${need?.more ?? ""} ${app.changes.map((change) => plain(told.changes[change])).join(" ")}`];
+  });
+  return { apps, vocabulary, whole, consoles: Object.keys(facts.consoles) };
+}
+
+/** What is asked, in words. "PS 5" and "Switch 2" are one. */
+export function terms(query) {
+  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2");
+  const found = (said.match(/[\p{L}\p{N}]+/gu) ?? []).flatMap((word) => word.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+|[^\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+/gu));
+  const useful = found.filter((word) => !EMPTY.has(word));
+  return [...new Set(useful.length ? useful : found)];
+}
+
+/** For one word: the best place and the way it is found in each homebrew (the less, the better), and the index's words it stands for. */
+function look(ready, term) {
+  const best = new Map(), words = new Set();
+  const keep = (at, cost) => { if (!(best.get(at) <= cost)) best.set(at, cost); };
+  if (CJK.test(term)) {
+    if (!ready.whole) return { best, words };
+    const pairs = Array.from({ length: term.length - 1 }, (_, at) => term.slice(at, at + 2));
+    ready.whole.forEach((texts, at) => texts.forEach((text, where) => { if (text.includes(term)) keep(at, where); }));
+    if (best.size) words.add(term);
+    else if (pairs.length > 1) {
+      ready.whole.forEach((texts, at) => {
+        const found = pairs.filter((pair) => texts.some((text) => text.includes(pair)));
+        if (found.length >= pairs.length * 0.6) { keep(at, 6); for (const pair of found) words.add(pair); }
+      });
+    }
+    return { best, words };
+  }
+  const take = (word, cost) => {
+    words.add(word);
+    for (const place of ready.vocabulary.get(word)) keep(place >> 2, (place & 3) + (typeof cost === "number" ? cost : cost(place & 3)));
+  };
+  for (const word of ready.vocabulary.keys()) {
+    const more = word.length - term.length;
+    // The word itself or another ending of it; then a longer one it begins, still being typed.
+    if (word === term || (term.length > 3 && more > 0 && more < 3 && word.startsWith(term)) || (word.length > 3 && more < 0 && more > -3 && term.startsWith(word))) take(word, 0);
+    else if (more > 0 && word.startsWith(term)) take(word, (where) => (where === NAME ? 0 : 0.5));
+  }
+  if (words.size || term.length < 3) return { best, words };
+  // Nothing starts so: inside a word, or with a slip of the finger.
+  const most = term.length > 7 ? 2 : term.length > 3 ? 1 : 0;
+  for (const word of ready.vocabulary.keys()) {
+    if (word.includes(term)) { take(word, 2); continue; }
+    if (!most || word.length < 3) continue;
+    let far = apart(term, word, most);
+    if (far > most && term.length > 4 && word.length > term.length) far = apart(term, word.slice(0, term.length), 1) > 1 ? far : 1;
+    if (far <= most) take(word, 1 + 2 * far);
+  }
+  return { best, words };
+}
+
+const grave = { brick: 3, crash: 2, security: 1 };
+/** How much a homebrew's risks weigh, on one console or on all of its own. */
+const weight = (app, console) => Math.max(0, ...app.risks.map((kind) => grave[kind] ?? 0), mayCrash(app, console) ? 2 : 0);
+/** A file built before system 21.0.0, on this console or on any. */
+export const mayCrash = (app, console) => (console ? app.consoles[console] === "risk" : Object.values(app.consoles).includes("risk"));
+
+/**
+ * The homebrews that answer, the closest first, then the best rated: the highest level, the least risk, the most downloaded.
+ * `close`: none has every word, these have the most of them. `counts`: how many on each console, whichever is asked.
+ */
+export function search(ready, query, console = "") {
+  const asked = terms(query);
+  const found = asked.map((term) => look(ready, term));
+  const said = asked.join("");
+  const hits = new Map();
+  for (const { best } of found) {
+    for (const [at, cost] of best) {
+      const hit = hits.get(at) ?? { app: ready.apps[at], has: 0, cost: 0 };
+      hit.has += 1;
+      hit.cost = Math.max(hit.cost, cost);
+      hits.set(at, hit);
+    }
+  }
+  const most = Math.max(0, ...[...hits.values()].map((hit) => hit.has));
+  const all = [...hits.values()].filter((hit) => hit.has === most);
+  for (const hit of all) if (parts(hit.app.name).join("") === said) hit.cost = -1;
+  const counts = Object.fromEntries(ready.consoles.map((key) => [key, all.filter(({ app }) => key in app.consoles).length]));
+  const apps = all.filter(({ app }) => !console || console in app.consoles)
+    .sort((a, b) => a.cost - b.cost || (b.app.level ?? 0) - (a.app.level ?? 0) || weight(a.app, console) - weight(b.app, console)
+      || a.app.reach - b.app.reach || b.app.downloads - a.app.downloads || (a.app.plain < b.app.plain ? -1 : 1))
+    .map(({ app }) => app);
+  return { apps, counts, total: all.length, close: Boolean(asked.length) && most < asked.length, words: new Set(found.flatMap((one) => [...one.words])) };
+}
+
+/** A text cut where the words found are: [[text, found?], ...]. */
+export function marked(text, words) {
+  const done = [];
+  const put = (piece, found) => { if (piece) done.push([piece, found]); };
+  let at = 0;
+  for (const { 0: word, index } of text.matchAll(/[\p{L}\p{N}\p{M}]+/gu)) {
+    put(text.slice(at, index), false);
+    at = index + word.length;
+    if (!CJK.test(word)) { put(word, [...named(word)].some((one) => words.has(one))); continue; }
+    // No spaces: each letter knows whether it is in a word found.
+    const letters = [...word], lit = letters.map(() => false), from = [];
+    letters.forEach((letter, place) => { for (const _ of plain(letter)) from.push(place); });
+    const whole = letters.map(plain).join("");
+    for (const one of words) for (let start = whole.indexOf(one); start >= 0; start = whole.indexOf(one, start + 1)) lit.fill(true, from[start], from[start + one.length - 1] + 1);
+    letters.forEach((letter, place) => { if (place && lit[place] === lit[place - 1]) done.at(-1)[0] += letter; else put(letter, lit[place]); });
+  }
+  put(text.slice(at), false);
+  return done;
+}
+
+/** What else it does that says why it is here, when neither its name nor its summary does. */
+export function reason(app, words) {
+  const has = (text) => marked(text, words).some(([, found]) => found);
+  return has(app.name) || has(app.author) || has(app.summary) ? "" : app.features.find(has) ?? "";
+}
