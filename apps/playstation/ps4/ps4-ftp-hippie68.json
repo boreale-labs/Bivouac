@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps4-ftp-hippie68",
+  "name": "FTP server for PS4",
+  "summary": "Opens the console's files on a computer, over FTP",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 425362217,
+    "name": "hippie68/ps4-ftp"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ftp_server_v*.bin",
+      "kind": "bin"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

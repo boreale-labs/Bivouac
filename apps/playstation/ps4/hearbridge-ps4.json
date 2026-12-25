@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "hearbridge-ps4",
+  "name": "HearBridge PS4",
+  "summary": "Plays the PS4's sound on Bluetooth headphones",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1423347810,
+    "name": "X-F1REBALL-X/HearBridge-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "HearBridge-PS4-*-up-t*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN and a USB Bluetooth adapter",
+  "know": "The release has another file for firmware 14.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- A jailbroken PS4 running GoldHEN with Plugin Loader turned on.",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS4/blob/7f9b08ea8f5a6b070b328c44847b1734a2e6c607/README.md?plain=1#L58"
+    }
+  ]
+}

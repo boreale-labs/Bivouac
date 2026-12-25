@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "probador-de-control",
+  "name": "Probador de Control",
+  "summary": "Tests a DualShock 4 and corrects its drift",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1490822715,
+    "name": "ESRAVEN3/probador-de-control"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ProbadorDeControl-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "A guided check, step by step",
+    "Settings for each game"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "1. Necesitas una PS4 con [GoldHEN](https://github.com/GoldHEN/GoldHEN).",
+      "source": "https://github.com/ESRAVEN3/probador-de-control/blob/49aea459887329376c270ec802e9d0ac924d9b61/README.md?plain=1#L51"
+    }
+  ]
+}

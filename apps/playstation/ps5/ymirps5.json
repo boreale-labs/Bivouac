@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ymirps5",
+  "name": "YmirPS5",
+  "summary": "Sega Saturn emulator, built on Ymir",
+  "category": "emulators",
+  "purposes": [
+    "emulator-saturn"
+  ],
+  "repository": {
+    "id": 1464598769,
+    "name": "Wamphyre/YmirPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "YmirPS5-*-PPSA98567.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Reads your Saturn discs in a USB drive",
+    "Library with the covers"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Ymir",
+        "url": "https://github.com/ymir-emu/Ymir"
+      },
+      "quote": "It is a port of [Ymir](https://github.com/ymir-emu/Ymir) with a DualSense interface",
+      "source": "https://github.com/Wamphyre/YmirPS5/blob/2d6f7269948727def63c027bc51123b3d5641490/README.md?plain=1#L5"
+    }
+  ]
+}

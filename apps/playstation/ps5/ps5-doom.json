@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-doom",
+  "name": "DOOM for PS5",
+  "summary": "Doom on the PS5, with its free first episode",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1403371277,
+    "name": "lowbit/ps5-doom"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99666.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Adds your other Doom games from a browser",
+    "Analog sticks and rumble"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-pc-game-launcher",
+  "name": "PS5 PC Game Launcher",
+  "summary": "Runs the Windows games that you own",
+  "category": "launchers",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1494258588,
+    "name": "sysophelper-droid/ps5pcgl"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99587-*.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Signs in to Steam, Epic Games or GOG",
+    "Installs to the console or a USB drive"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "anypad-ps4",
+  "name": "AnyPad PS4",
+  "summary": "Plays on the PS4 with other controllers, or with a phone",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1424829311,
+    "name": "Vld439/AnyPad-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "AnyPad-PS4-*.bin",
+      "kind": "bin"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its page has no password: anyone on your network can open it",
+      "protect": "Use it on your own network only",
+      "quote": "have no password: anyone on your network can open them",
+      "source": "https://github.com/Vld439/AnyPad-PS4/blob/3d61a513e43b79af8d2443c7f2efbaa10abf08f2/README.md?plain=1#L197",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "AnyPad PS5"
+      },
+      "quote": "AnyPad PS4 is a PS4-only port of [AnyPad PS5](https://codeberg.org/elmonomalva0/Any-Pad-ps5) by **elmonomalvad0**.",
+      "source": "https://github.com/Vld439/AnyPad-PS4/blob/3d61a513e43b79af8d2443c7f2efbaa10abf08f2/README.md?plain=1#L11"
+    }
+  ]
+}

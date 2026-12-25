@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vita5",
+  "name": "VITA5",
+  "summary": "Shows a PS Vita on the TV, through the PS5",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1409574186,
+    "name": "StonedModder/VITA5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA17035.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A PS Vita with the VitaUSBStream plugin",
+  "features": [
+    "Picture and sound over one USB cable",
+    "Plays with the DualSense"
+  ],
+  "reviewed": "2026-12-25"
+}

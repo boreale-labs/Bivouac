@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-syslang",
+  "name": "ps5-syslang",
+  "summary": "Changes the language of the PS5's menus",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1282230219,
+    "name": "owendswang/ps5-syslang"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "syslang-en-US-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "The release has one file for each language. A Japanese console goes back to Japanese when it restarts.",
+  "reviewed": "2026-12-25"
+}

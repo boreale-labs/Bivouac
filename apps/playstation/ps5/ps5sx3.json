@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5sx3",
+  "name": "PS5SX3",
+  "summary": "PlayStation 3 emulator, built on RPCS3",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps3"
+  ],
+  "repository": {
+    "id": 1510341571,
+    "name": "Swordpdf/PS5SX3"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5SX3-?.?.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

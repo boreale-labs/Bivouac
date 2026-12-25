@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "fallout2-ce-ps4",
+  "name": "Fallout 2 CE for PS4",
+  "summary": "Fallout 2 on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1296417606,
+    "name": "jaca772/fallout2-ce-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0001-FALL20002_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Fallout 2 for PC",
+  "features": [
+    "Aims with the touchpad",
+    "Chooses the mod when it starts"
+  ],
+  "reviewed": "2026-12-25"
+}

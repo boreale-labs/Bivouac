@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "estante",
+  "name": "Estante",
+  "summary": "Sorts your games on a 3D shelf",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1422660483,
+    "name": "kauansilvalopes/estante"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Estante-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and Elf Arsenal",
+  "features": [
+    "Collections and favourites",
+    "The games of your emulators, with their covers"
+  ],
+  "reviewed": "2026-12-25"
+}

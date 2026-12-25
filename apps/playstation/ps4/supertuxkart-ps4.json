@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "supertuxkart-ps4",
+  "name": "SuperTuxKart for PS4",
+  "summary": "The free kart racing game SuperTuxKart",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1464816763,
+    "name": "shitastical/supertuxkart-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "SuperTuxKart-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Tried by its author on one console only.",
+  "features": [
+    "44 tracks and 18 karts",
+    "Nothing to add: the file has all the game"
+  ],
+  "reviewed": "2026-12-25"
+}

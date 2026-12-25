@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "disk-space-analyzer",
+  "name": "Disk Space Analyzer",
+  "summary": "Shows what takes up the space on the console",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1474172100,
+    "name": "igorwojda/ps5-disk-space-analyzer"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "disk-space-analyzer-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "The real size of each game",
+    "Finds what was left behind"
+  ],
+  "reviewed": "2026-12-25"
+}

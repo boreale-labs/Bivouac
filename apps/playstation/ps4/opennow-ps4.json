@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "opennow-ps4",
+  "name": "OpenNOW PS4",
+  "summary": "GeForce NOW cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1478750516,
+    "name": "iHaiDeeZ/OpenNOW-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OpenNOW-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "opennow-ps5"
+      ],
+      "quote": "It is the PS4 port of [OpenNOW PS5](https://github.com/OpenCloudGaming/OpenNOW-PS5), the native PS5",
+      "source": "https://github.com/iHaiDeeZ/OpenNOW-PS4/blob/099731268c328c829e56b88ba9ffef5ad2d14f0c/README.md?plain=1#L32"
+    }
+  ]
+}

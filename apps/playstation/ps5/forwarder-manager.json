@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "forwarder-manager",
+  "name": "Forwarder Manager",
+  "summary": "Puts a game of an emulator on the home screen",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1410953897,
+    "name": "heydemoura/ps5-forwarder-manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99930.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "An emulator that can be started with a game",
+  "reviewed": "2026-12-25"
+}

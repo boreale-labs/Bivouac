@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "wfm-7zip-helper",
+  "name": "WFM 7-Zip Helper",
+  "summary": "Lets PS5 Web File Manager unpack archives",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1361514280,
+    "name": "owendswang/wfm-7zip-helper"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "wfm-7zip-helper-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "PS5 Web File Manager",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ps5-web-file-manager"
+      ],
+      "quote": "PS5 Web File Manager will start it through the local ELF loader during startup.",
+      "source": "https://github.com/owendswang/wfm-7zip-helper/blob/8d9814f4acac44cb60cb045f6f2ae9a64eed2bcd/README.md?plain=1#L15"
+    }
+  ]
+}

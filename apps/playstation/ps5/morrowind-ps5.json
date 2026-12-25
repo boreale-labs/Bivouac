@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "morrowind-ps5",
+  "name": "OpenMW for PS5",
+  "summary": "Morrowind on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1400391032,
+    "name": "mshivam019/morrowind-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99630.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The files of Morrowind",
+  "reviewed": "2026-12-25"
+}

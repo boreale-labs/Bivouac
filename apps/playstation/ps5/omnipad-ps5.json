@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "omnipad-ps5",
+  "name": "OmniPad PS5",
+  "summary": "Plays on the PS5 with other controllers",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1405759303,
+    "name": "diegobarbosaa/OmniPad-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OmniPad-PS5-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

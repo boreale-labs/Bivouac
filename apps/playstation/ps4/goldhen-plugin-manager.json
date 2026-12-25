@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "goldhen-plugin-manager",
+  "name": "GoldHEN Plugin Manager",
+  "summary": "Turns GoldHEN plugins on or off for each game",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1367653354,
+    "name": "ezecernadas/goldhen-plugin-manager"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "goldhen-plugin-manager-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "A minimal PlayStation 4 homebrew application for [GoldHEN](https://github.com/GoldHEN/GoldHEN)",
+      "source": "https://github.com/ezecernadas/goldhen-plugin-manager/blob/5b36afacab0e3b1e8eb212ee07640c9b9556a414/README.md?plain=1#L3"
+    }
+  ]
+}

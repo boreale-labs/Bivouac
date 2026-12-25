@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "quake3e-ps5",
+  "name": "Quake3e for PS5",
+  "summary": "Quake III Arena on the Quake3e engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1413561088,
+    "name": "griches/PS5_Quake3e"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Quake3-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The data files of Quake III Arena",
+  "features": [
+    "Split screen for two to four players",
+    "Aims by moving the controller"
+  ],
+  "reviewed": "2026-12-25"
+}

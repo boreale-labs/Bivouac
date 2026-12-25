@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "elfldr-ps4",
+  "name": "ps4-payload-elfldr",
+  "summary": "Receives payloads from the network and starts them",
+  "category": "system",
+  "purposes": [
+    "payload-loader"
+  ],
+  "repository": {
+    "id": 1015651832,
+    "name": "ps4-payload-dev/elfldr"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "elfldr.bin",
+      "kind": "bin"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

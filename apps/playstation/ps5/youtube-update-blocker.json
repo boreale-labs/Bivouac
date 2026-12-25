@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "youtube-update-blocker",
+  "name": "YouTube Update Blocker",
+  "summary": "Stops the YouTube app from updating",
+  "category": "system",
+  "purposes": [
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 1442199094,
+    "name": "Forte500/ps5-youtube-update-blocker"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "youtube-update-blocker.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

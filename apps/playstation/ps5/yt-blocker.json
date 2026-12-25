@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yt-blocker",
+  "name": "YT-Blocker",
+  "summary": "Stops the YouTube app from updating",
+  "category": "system",
+  "purposes": [
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 1424107563,
+    "name": "Epinorr/y2jb-update-blocker"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "YT-Blocker_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "It changes the console's list of apps: its author asks to back it up first.",
+  "reviewed": "2026-12-25"
+}

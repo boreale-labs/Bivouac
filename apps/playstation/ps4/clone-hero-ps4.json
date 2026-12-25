@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "clone-hero-ps4",
+  "name": "Clone Hero PS4",
+  "summary": "Guitar rhythm game, for songs made for Clone Hero",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1437418305,
+    "name": "rieuxmin/Clone-Hero-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "hero_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Songs made for Clone Hero",
+  "reviewed": "2026-12-25"
+}

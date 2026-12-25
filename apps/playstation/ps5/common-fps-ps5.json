@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "common-fps-ps5",
+  "name": "Common FPS",
+  "summary": "Shows the frames per second during a game",
+  "category": "overlays",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1345342688,
+    "name": "porhe911/Common-FPS-for-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Common_FPS_PS5_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

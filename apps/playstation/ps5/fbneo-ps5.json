@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fbneo-ps5",
+  "name": "FBNeo PS5",
+  "summary": "Arcade emulator, built on FinalBurn Neo",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1410891354,
+    "name": "MisterTemaki/fbneo-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "FBNeoPS5-v*-PPSA99924.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Art around the picture",
+    "Can turn the picture for an upright TV"
+  ],
+  "reviewed": "2026-12-25"
+}

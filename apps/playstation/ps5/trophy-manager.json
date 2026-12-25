@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "trophy-manager",
+  "name": "Trophy Manager",
+  "summary": "Shows, unlocks and locks the trophies of your games",
+  "category": "saves",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1434767279,
+    "name": "kauansilvalopes/trophy"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Trophy-Manager-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "It changes nothing while PSN is within reach. Its use can be noticed if you go online later.",
+  "features": [
+    "Copies the trophies before each change",
+    "Puts back the original ones"
+  ],
+  "reviewed": "2026-12-25"
+}

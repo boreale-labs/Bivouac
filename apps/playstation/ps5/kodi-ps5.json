@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kodi-ps5",
+  "name": "Kodi (Notedop)",
+  "summary": "The Kodi media centre",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1405768023,
+    "name": "Notedop/xbmc-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99420.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

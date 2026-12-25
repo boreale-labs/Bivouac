@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "art-swap",
+  "name": "Art Swap",
+  "summary": "Changes the icon and the background of your games",
+  "category": "themes",
+  "purposes": [
+    "home-themes",
+    "game-images"
+  ],
+  "repository": {
+    "id": 1428681620,
+    "name": "griches/PS5_ArtSwap"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5_ArtSwap-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Pictures from SteamGridDB, or your own",
+    "Keeps the original, to put it back"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "A rename needs **ShadowMountPlus 1.7 or later**, running",
+      "source": "https://github.com/griches/PS5_ArtSwap/blob/326e1d82d4af49116c0bc6b4ff1f0acbefd835b3/README.md?plain=1#L194"
+    }
+  ]
+}

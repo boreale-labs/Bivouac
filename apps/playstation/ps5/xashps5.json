@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "xashps5",
+  "name": "XashPS5",
+  "summary": "Half-Life on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1403361930,
+    "name": "GordonProsperoMan/xash3d-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA19111.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The files of Half-Life",
+  "features": [
+    "Opposing Force, Blue Shift and Counter-Strike too",
+    "Up to 120 frames per second"
+  ],
+  "reviewed": "2026-12-25"
+}

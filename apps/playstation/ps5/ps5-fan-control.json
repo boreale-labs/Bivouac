@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ps5-fan-control",
+  "name": "ps5-fan-control",
+  "summary": "Sets the temperature from which the PS5's fan speeds up",
+  "category": "system",
+  "purposes": [
+    "fan-control"
+  ],
+  "repository": {
+    "id": 1295139576,
+    "name": "owendswang/ps5-fan-control"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-fan-control-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Its author has stopped working on it: ShadowMountPlus now does the same.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "successor",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "# Archived. It's been embedded in [`ShadowMountPlus`](https://github.com/drakmor/ShadowMountPlus) already.",
+      "source": "https://github.com/owendswang/ps5-fan-control/blob/9879f4971897933f2097ea66ca083ff5db6377d6/README.md?plain=1#L1"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openrct2-ps5",
+  "name": "OpenRCT2 for PS5",
+  "summary": "RollerCoaster Tycoon 2 on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1407271063,
+    "name": "lowbit/ps5-openrct2"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99728.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The files of RollerCoaster Tycoon 2",
+  "features": [
+    "Made for the DualSense alone",
+    "Receives the game's files from a browser"
+  ],
+  "reviewed": "2026-12-25"
+}

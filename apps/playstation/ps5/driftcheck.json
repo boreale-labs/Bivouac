@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "driftcheck",
+  "name": "DriftCheck",
+  "summary": "Measures the drift of a DualSense's sticks",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1413555204,
+    "name": "felipemelchior/driftcheck5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98766.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lapy-jb-daemon",
+  "name": "Lapy JB Daemon",
+  "summary": "Gives homebrew the access they ask for, without etaHEN",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1256334206,
+    "name": "itsPLK/PS5-Lapy-JB-Daemon"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "lapy_jb_daemon-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

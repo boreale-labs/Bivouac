@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mediathek-ps5",
+  "name": "Mediathek",
+  "summary": "Library and player for your own films and series",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1438107504,
+    "name": "M0S4YSH3LL0/mediathek-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Mediathek-PPSA66120-*.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Finds the posters and the descriptions",
+    "From the console, a USB drive or a NAS"
+  ],
+  "reviewed": "2026-12-25"
+}

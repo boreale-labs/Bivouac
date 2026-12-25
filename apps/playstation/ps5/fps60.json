@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "fps60",
+  "name": "fps60",
+  "summary": "Turns on the 60 FPS patches of your games",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1419847875,
+    "name": "eladharels/ps5-60FPS"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "fps60.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "One switch for each game",
+    "Leaves the game's files as they are"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "scummvm-ps4",
+  "name": "ScummVM for PS4",
+  "summary": "Plays hundreds of classic adventure games",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1443427589,
+    "name": "NichlasEk/ScummVM-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ScummVM-PS4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of the games",
+  "reviewed": "2026-12-25"
+}

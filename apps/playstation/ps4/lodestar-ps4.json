@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lodestar-ps4",
+  "name": "Lodestar",
+  "summary": "Sorts your packages and runs them from a USB drive",
+  "category": "files",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1473103355,
+    "name": "felipebasurto/Lodestar-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "lodestar-panel.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "poords4",
+  "name": "PoorDS4",
+  "summary": "Plays PS5 games with a wireless DualShock 4",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1318828556,
+    "name": "ItsBlurf/PoorDS4"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PoorDS4.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Back up your saves first, as its author asks.",
+  "features": [
+    "Follows you from game to game",
+    "Works next to a DualSense"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "xps360",
+  "name": "XPS360",
+  "summary": "Xbox 360 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox-360"
+  ],
+  "repository": {
+    "id": 1472576819,
+    "name": "ZiZc3/XPS360"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA93442.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Games for the Xbox 360, copied from your own discs",
+  "features": [
+    "Home screen in three styles",
+    "Achievements"
+  ],
+  "reviewed": "2026-12-25"
+}

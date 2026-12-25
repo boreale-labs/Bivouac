@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "apotris-ps5",
+  "name": "Apotris for PS5",
+  "summary": "Falling-block game with many settings",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1430355980,
+    "name": "darkxex/Apotris-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98513.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ps4-plugins-manager",
+  "name": "PS4 Plugins Manager",
+  "summary": "Chooses the GoldHEN plugins of each game",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1445604044,
+    "name": "aidam1980/ps4-plugins-manager"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "plugins.manager.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Downloads plugins or takes them from USB",
+    "Backs up the settings"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- Plugin configuration is managed through GoldHEN's `plugins.ini`.",
+      "source": "https://github.com/aidam1980/ps4-plugins-manager/blob/8fdd17143ece2caa6a0e7a868995f699abbcc2c9/README.md?plain=1#L116"
+    }
+  ]
+}

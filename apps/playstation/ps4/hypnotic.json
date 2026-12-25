@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hypnotic",
+  "name": "HYPNOTIC",
+  "summary": "Music player with moving pictures",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1449314066,
+    "name": "viktor23423512/HYPNOTIC"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "HYPNOTIC-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "features": [
+    "Music from USB, YouTube Music and SoundCloud",
+    "Lyrics and an equaliser"
+  ],
+  "reviewed": "2026-12-25"
+}

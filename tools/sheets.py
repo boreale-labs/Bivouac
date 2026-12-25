@@ -21,13 +21,14 @@ KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
 PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "benchmark", "bluetooth-audio",
             "bluetooth-controllers", "book-reader", "boot-logos", "bootloader-settings", "button-remapping", "calculator", "chat",
-            "cheats", "clocks", "cloud-gaming", "cloud-storage", "console-details", "console-language", "controller-lights",
-            "controller-tester", "debugger", "demo", "desktop-pets", "dictionary", "discord-status", "dns-server", "dns-tester",
-            "docked-mode", "drawing", "emulator-3ds", "emulator-amiga", "emulator-arcade", "emulator-chip-8", "emulator-dreamcast",
-            "emulator-ds", "emulator-game-boy", "emulator-gamecube", "emulator-intellivision", "emulator-java-phone",
-            "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation",
-            "emulator-ps2", "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi",
-            "emulator-virtual-boy", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher",
+            "cheats", "clocks", "cloud-gaming", "cloud-storage", "console-details", "console-language", "console-lights",
+            "controller-lights", "controller-tester", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
+            "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds", "emulator-amiga", "emulator-arcade",
+            "emulator-atari", "emulator-chip-8", "emulator-dreamcast", "emulator-ds", "emulator-flash", "emulator-game-boy",
+            "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-n64",
+            "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
+            "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi", "emulator-virtual-boy",
+            "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
             "fighting-game", "file-manager", "file-server", "file-transfer", "for-children", "frame-rate", "ftp-server",
             "game-dumper", "game-engine", "game-hiding", "game-images", "game-language", "game-map", "game-mods", "game-mounter",
             "game-news", "game-patches", "game-picker", "game-plugins", "game-translation", "game-updates", "home-automation",
@@ -41,8 +42,8 @@ PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extrac
             "rhythm-game", "role-playing-game", "rom-library", "sandbox-game", "save-editor", "save-manager", "screen-capture",
             "screen-colours", "screen-lights", "screen-test", "screenshot-sharing", "shooter-game", "storage-space",
             "strategy-game", "system-libraries", "system-log", "system-monitor", "system-settings", "text-editor", "timer",
-            "title-manager", "torrent-client", "usb-controllers", "usb-keyboard", "usb-transfer", "video-player", "video-sites",
-            "visual-novels", "volume", "vpn", "weather", "web-browser", "windows-games", "youtube")
+            "title-manager", "torrent-client", "update-blocker", "usb-controllers", "usb-keyboard", "usb-transfer", "video-player",
+            "video-sites", "visual-novels", "volume", "vpn", "weather", "web-browser", "windows-games", "youtube")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "remote-pkg-installer-oosdk",
+  "name": "Remote Package Installer (OOSDK)",
+  "summary": "Installs packages sent from a computer",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 448696221,
+    "name": "Backporter/ps4_remote_pkg_installer-OOSDK"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-KPBR01111_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

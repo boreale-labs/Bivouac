@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "dropbear-ps4",
+  "name": "Dropbear SSH for PS4",
+  "summary": "Command line for the console, reached from a computer",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1317313547,
+    "name": "RuxaXa/ps4-dropbear-ssh"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-BREW00010_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Experimental.",
+  "risks": [
+    {
+      "kind": "security",
+      "what": "It accepts a password known to all: root",
+      "protect": "Use it on your own network only, never open to the internet",
+      "quote": "accepts the compatibility credential `root` / `root`;",
+      "source": "https://github.com/RuxaXa/ps4-dropbear-ssh/blob/0c1f0140b5332bcc8226c3a329e9b788bb40e23b/README.md?plain=1#L32",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

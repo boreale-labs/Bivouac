@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cloud-play-ps5",
+  "name": "Cloud Play",
+  "summary": "Streams the games of the PlayStation Plus catalogue",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1410747829,
+    "name": "tertiumndatur/ps5-cloud-play"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "CloudPlay-PS5.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A PlayStation Plus Premium subscription",
+  "reviewed": "2026-12-25"
+}

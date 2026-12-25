@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-themes",
+  "name": "PS5 Themes",
+  "summary": "Changes the backgrounds, icons and sounds of the home screen",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1414318042,
+    "name": "Blaze414/ps5-theme"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-theme.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Changes nothing for good",
+    "Several themes to switch between"
+  ],
+  "reviewed": "2026-12-25"
+}

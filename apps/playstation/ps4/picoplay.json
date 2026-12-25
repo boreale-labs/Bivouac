@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "picoplay",
+  "name": "PicoPlay",
+  "summary": "Plays games made for PICO-8",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pico-8"
+  ],
+  "repository": {
+    "id": 1430069270,
+    "name": "birth1mark/picoplay-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "picoplay-ps4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
