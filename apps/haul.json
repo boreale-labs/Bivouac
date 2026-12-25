@@ -4,6 +4,10 @@
   "name": "Haul",
   "summary": "Sorts games between the console, USB drives and a computer",
   "category": "files",
+  "purposes": [
+    "usb-transfer",
+    "file-manager"
+  ],
   "repository": {
     "id": 1481901132,
     "name": "Dang3rZone/Haul"

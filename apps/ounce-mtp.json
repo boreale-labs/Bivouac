@@ -4,6 +4,9 @@
   "name": "ounce-mtp",
   "summary": "Opens the console's files on a computer over USB (MTP)",
   "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
   "repository": {
     "id": 1480866247,
     "name": "asuasu/ounce-mtp"

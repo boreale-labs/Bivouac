@@ -4,6 +4,9 @@
   "name": "ps5-exporter",
   "summary": "Sends the console's measures to Prometheus",
   "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
   "repository": {
     "id": 1404694608,
     "name": "Marice/ps5-exporter"

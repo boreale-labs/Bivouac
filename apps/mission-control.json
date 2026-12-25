@@ -4,6 +4,9 @@
   "name": "MissionControl",
   "summary": "Connects other consoles' controllers over Bluetooth, without an adapter",
   "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
   "repository": {
     "id": 245268140,
     "name": "ndeadly/MissionControl"
@@ -21,8 +24,15 @@
     "Rumble and motion on the controllers that have them",
     "Pairs from the console's own menu"
   ],
-  "goes_with": [
-    "sys-con"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "sys-con"
+      ],
+      "quote": "Yes, the two can be run simultaneously without issue.",
+      "source": "https://github.com/ndeadly/MissionControl/blob/ae377e662e4801b4c363a3fd696f23f7958c8ff1/README.md?plain=1#L240"
+    }
   ],
   "touches": {
     "read": "ae377e662e4801b4c363a3fd696f23f7958c8ff1",

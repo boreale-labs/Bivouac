@@ -4,6 +4,9 @@
   "name": "Media Player Classic PS5",
   "summary": "Media Player Classic, with its Windows look, on the PS5",
   "category": "media",
+  "purposes": [
+    "video-player"
+  ],
   "repository": {
     "id": 1421302385,
     "name": "MisterTemaki/MediaPlayerClassicPS5"
@@ -20,5 +23,15 @@
     "Plays from USB drives, the console and network shares",
     "Reads unencrypted DVD and Blu-ray discs"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Media Player Classic - Home Cinema"
+      },
+      "quote": "A port of **Media Player Classic - Home Cinema** (MPC-HC 1.7.13) to the PlayStation 5",
+      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/blob/ce7344a8fdecec440cd651b2ae992188f46ba667/README.md?plain=1#L3"
+    }
+  ]
 }

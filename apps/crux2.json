@@ -4,6 +4,9 @@
   "name": "Crux2",
   "summary": "PS2 emulator, based on PCSX2",
   "category": "emulators",
+  "purposes": [
+    "emulator-ps2"
+  ],
   "repository": {
     "id": 1430504705,
     "name": "Press5elect/Crux2"
@@ -21,5 +24,16 @@
     "Reads games from the console, USB drives, the network and discs",
     "Menus made for the television and the controller"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "PCSX2",
+        "url": "https://github.com/PCSX2/pcsx2"
+      },
+      "quote": "A native PS5 homebrew port of <a href=\"https://github.com/PCSX2/pcsx2\">PCSX2</a>",
+      "source": "https://github.com/Press5elect/Crux2/blob/be943ea2d3220f5a80323547e967204a0296c2f2/README.md?plain=1#L9"
+    }
+  ]
 }

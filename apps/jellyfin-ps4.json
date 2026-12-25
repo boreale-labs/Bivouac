@@ -4,6 +4,10 @@
   "name": "JellyFin [PS] for PS4",
   "summary": "Client for a Jellyfin server",
   "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
   "repository": {
     "id": 1433199492,
     "name": "jw-notes/JellyFin-PS4"

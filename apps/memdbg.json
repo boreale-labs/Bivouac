@@ -4,6 +4,10 @@
   "name": "MemDBG",
   "summary": "Memory search and debugging tool for developers",
   "category": "system",
+  "purposes": [
+    "memory-editor",
+    "debugger"
+  ],
   "repository": {
     "id": 1270020952,
     "name": "seregonwar/MemDBG"

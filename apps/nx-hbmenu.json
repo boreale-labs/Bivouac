@@ -4,6 +4,9 @@
   "name": "Homebrew Menu",
   "summary": "The menu that starts homebrew",
   "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
   "repository": {
     "id": 121178203,
     "name": "switchbrew/nx-hbmenu"
@@ -24,9 +27,6 @@
     "Lists the .nro programs in the SD card's switch folder",
     "Receives a program sent by a computer over the network",
     "Has themes"
-  ],
-  "goes_with": [
-    "sphaira"
   ],
   "touches": {
     "read": "6a532bcbd2f2c4580bcd2e2e2f5314be8aa76489",

@@ -4,6 +4,9 @@
   "name": "nx-ovlloader",
   "summary": "Loads overlays; the original, used by Tesla Menu",
   "category": "overlays",
+  "purposes": [
+    "overlay-loader"
+  ],
   "repository": {
     "id": 234928010,
     "name": "WerWolv/nx-ovlloader"
@@ -18,9 +21,6 @@
   "features": [
     "Starts with the console and opens Tesla Menu",
     "Goes from one overlay to another on request"
-  ],
-  "goes_with": [
-    "tesla-menu"
   ],
   "reviewed": "2026-12-25"
 }

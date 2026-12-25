@@ -4,6 +4,9 @@
   "name": "Kraken Mount",
   "summary": "Puts the games and homebrew found on the drives on the home screen",
   "category": "system",
+  "purposes": [
+    "game-mounter"
+  ],
   "repository": {
     "id": 1456290080,
     "name": "quer3q/kraken-mount"
@@ -22,8 +25,48 @@
     "Reads NTFS drives and shared folders",
     "Fan settings for each game"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "and send it to elfldr's port 9021 (`nc -w 3 <ps5-ip> 9021 < kraken-mount.elf`) or load it with",
+      "source": "https://github.com/quer3q/kraken-mount/blob/1c8b045e4626c462750f9063f6c924a1bb586a61/README.md?plain=1#L31"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "fake-signed games need kstuff to start",
+      "source": "https://github.com/quer3q/kraken-mount/blob/1c8b045e4626c462750f9063f6c924a1bb586a61/README.md?plain=1#L35"
+    },
+    {
+      "kind": "conflicts",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "ShadowMount+ must not be running; Kraken Mount waits until it stops.",
+      "source": "https://github.com/quer3q/kraken-mount/blob/1c8b045e4626c462750f9063f6c924a1bb586a61/README.md?plain=1#L34"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "playden-ps5"
+      ],
+      "quote": "launchers such as Playden and RecompStore work with it.",
+      "source": "https://github.com/quer3q/kraken-mount/blob/1c8b045e4626c462750f9063f6c924a1bb586a61/README.md?plain=1#L25"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "recompstore"
+      ],
+      "quote": "launchers such as Playden and RecompStore work with it.",
+      "source": "https://github.com/quer3q/kraken-mount/blob/1c8b045e4626c462750f9063f6c924a1bb586a61/README.md?plain=1#L25"
+    }
   ],
   "touches": {
     "read": "1c8b045e4626c462750f9063f6c924a1bb586a61",

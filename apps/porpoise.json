@@ -4,6 +4,10 @@
   "name": "Porpoise",
   "summary": "GameCube and Wii emulator, built on Dolphin",
   "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
   "repository": {
     "id": 1403848767,
     "name": "elripalda/Porpoise"
@@ -22,9 +26,33 @@
     "Memory card manager",
     "Settings for each game"
   ],
-  "goes_with": [
-    "etahen",
-    "kstuff-lite"
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Dolphin",
+        "url": "https://github.com/dolphin-emu/dolphin"
+      },
+      "quote": "<a href=\"https://dolphin-emu.org\">Dolphin</a>, with its own launcher for the TV and the DualSense.",
+      "source": "https://github.com/elripalda/Porpoise/blob/eade082a340f266694db6b80b5008fe5b39f272f/README.md?plain=1#L14"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "A PS5 able to run homebrew, with **etaHEN** and **kstuff** loaded and",
+      "source": "https://github.com/elripalda/Porpoise/blob/eade082a340f266694db6b80b5008fe5b39f272f/README.md?plain=1#L370"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "quote": "A PS5 able to run homebrew, with **etaHEN** and **kstuff** loaded and",
+      "source": "https://github.com/elripalda/Porpoise/blob/eade082a340f266694db6b80b5008fe5b39f272f/README.md?plain=1#L370"
+    }
   ],
   "reviewed": "2026-12-25"
 }

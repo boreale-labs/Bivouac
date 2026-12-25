@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 import quality
+import relations
 import source
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,11 +16,29 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
 CONSOLES = ("switch", "switch2", "ps4", "ps5")
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
+# What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
+PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extractor", "battery", "bluetooth-audio", "bluetooth-controllers",
+            "book-reader", "bootloader-settings", "button-remapping", "chat", "cheats", "clocks", "cloud-gaming", "console-details",
+            "controller-lights", "debugger", "discord-status", "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds",
+            "emulator-amiga", "emulator-arcade", "emulator-dreamcast", "emulator-ds", "emulator-game-boy", "emulator-gamecube",
+            "emulator-mega-drive", "emulator-n64", "emulator-nes", "emulator-pico-8", "emulator-playstation", "emulator-ps2", "emulator-ps3",
+            "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360",
+            "exploit-launcher", "file-manager", "file-server", "frame-rate", "ftp-server", "game-dumper", "game-engine", "game-images",
+            "game-language", "game-mods", "game-mounter", "game-patches", "game-picker", "game-plugins", "game-updates", "home-automation",
+            "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu", "homebrew-store",
+            "image-generator", "input-display", "kernel-patches", "language-model", "linux", "live-broadcast", "live-tv", "local-play",
+            "media-requests", "media-server-client", "memory-editor", "mii-editor", "module-manager", "motion-aiming", "music-player",
+            "overlay-loader", "overlay-menu", "package-installer", "parental-control", "payload-launcher", "payload-loader", "pc-streaming",
+            "platform-game", "play-times", "pokemon-tools", "profile-pictures", "puzzle-game", "racing-game", "remote-control", "remote-play",
+            "remote-shell", "rhythm-game", "role-playing-game", "rom-library", "sandbox-game", "save-editor", "save-manager",
+            "screen-capture", "screen-colours", "screen-lights", "screenshot-sharing", "shooter-game", "strategy-game", "system-libraries",
+            "system-log", "system-monitor", "text-editor", "title-manager", "usb-controllers", "usb-transfer", "video-player", "video-sites",
+            "volume", "weather", "web-browser", "windows-games", "youtube")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
-MORE = ("know", "features", "controls", "docs", "goes_with", "replaced_by")
-FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "touches", "risks", *MORE}
+MORE = ("know", "features", "controls", "docs", "purposes", "authors")
+FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "touches", "risks", "relations", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", "closed", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
@@ -68,12 +87,13 @@ def more(sheet: dict) -> list[str]:
         wrong.append("`controls` is a list of {press, does}, eight at most")
     if "docs" in sheet and not (line(sheet["docs"], 200) and re.fullmatch(r"https://[\w.-]+(/\S*)?", sheet["docs"])):
         wrong.append("`docs` is an https address")
-    with_ = sheet.get("goes_with", [])
-    if not isinstance(with_, list) or not all(isinstance(one, str) and one != sheet["id"] for one in with_):
-        wrong.append("`goes_with` is a list of other sheets' ids")
-    after = sheet.get("replaced_by", {"name": "-", "url": "https://github.com/a/b"})
-    if not isinstance(after, dict) or set(after) != {"name", "url"} or not re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+", str(after["url"])):
-        wrong.append("`replaced_by` is {name, url}, a GitHub repository its author names")
+    purposes = sheet.get("purposes", ["-"])
+    if not isinstance(purposes, list) or not purposes or len(set(map(str, purposes))) != len(purposes) or ("purposes" in sheet and not set(map(str, purposes)) <= set(PURPOSES)):
+        wrong.append("`purposes` is a list of what it is used for, among PURPOSES (tools/sheets.py)")
+    if "relations" in sheet and not (isinstance(sheet["relations"], list) and sheet["relations"] and all(relations.relation(one, sheet["id"]) for one in sheet["relations"])):
+        wrong.append("each of `relations` is {kind, to, quote, source} (docs/relations.md)")
+    if "authors" in sheet and not (isinstance(sheet["authors"], list) and sheet["authors"] and all(relations.author(one) for one in sheet["authors"])):
+        wrong.append("each of `authors` is {login, quote, source}: a co-author, besides the repository's owner")
     shots, logo = sheet.get("shots", []), sheet.get("logo", False)
     if not isinstance(shots, list) or len(shots) > 4 or not all(path(one) for one in shots) or not (logo is False or path(logo)):
         wrong.append("`shots` (four at most) and `logo` are pictures' paths in the repository; `logo` may be false")

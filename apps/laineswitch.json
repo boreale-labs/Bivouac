@@ -4,6 +4,9 @@
   "name": "LaiNESwitch",
   "summary": "A small NES emulator",
   "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
   "repository": {
     "id": 134505588,
     "name": "Kevoot/LaiNESwitch"
@@ -23,6 +26,17 @@
     {
       "press": "R",
       "does": "Open the menu during a game"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "LaiNES",
+        "url": "https://github.com/AndreaOrru/LaiNES"
+      },
+      "quote": "Original by [AndreaOrru](https://github.com/AndreaOrru/LaiNES)",
+      "source": "https://github.com/Kevoot/LaiNESwitch/blob/0f24e99cc3ae302cabb282731d6c8ec192215650/README.md?plain=1#L3"
     }
   ],
   "reviewed": "2026-12-25"

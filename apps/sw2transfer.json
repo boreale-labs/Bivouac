@@ -4,6 +4,10 @@
   "name": "SW2Transfer",
   "summary": "File server reached from a browser, a command line or FTP",
   "category": "network",
+  "purposes": [
+    "file-server",
+    "ftp-server"
+  ],
   "repository": {
     "id": 1462043758,
     "name": "Rodpad/SW2Transfer"

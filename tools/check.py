@@ -7,6 +7,7 @@ import json
 import sys
 
 import discover
+import relations
 import sheets
 
 
@@ -32,10 +33,11 @@ def main() -> int:
             if number in repositories:
                 found.append(f"is the same repository as {repositories[number]}")
             repositories[number] = path.name
-            linked[path.name] = sheet.get("goes_with", [])
+            linked[path.stem] = sheet
         wrong += [f"{path.name}: {problem}" for problem in found]
-    here = {name.removesuffix(".json") for name in linked}
-    wrong += [f"{name}: `goes_with` names {one}, which has no sheet" for name, ids in linked.items() for one in ids if one not in here]
+    wrong += relations.between(linked)
+    if aimless := [name for name, sheet in linked.items() if not sheet.get("purposes")]:
+        print(f"::warning::no `purposes`, so nothing similar to show: {', '.join(aimless)}")
     aside = json.loads((sheets.ROOT / "left-out.json").read_text(encoding="utf-8"))["left_out"]
     wrong += [f"left-out.json: {entry} is not {{repository, why}}" for entry in aside
               if set(entry) != {"repository", "why"} or not isinstance(entry["repository"], int) or entry["why"] not in discover.REASONS]

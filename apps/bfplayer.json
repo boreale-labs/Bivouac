@@ -4,6 +4,10 @@
   "name": "BFplayer",
   "summary": "Media library and player for films, series and music",
   "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
   "repository": {
     "id": 1310511215,
     "name": "ItsBlurf/BFplayer"

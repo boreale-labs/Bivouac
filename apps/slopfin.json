@@ -4,6 +4,10 @@
   "name": "SlopFin",
   "summary": "Client for a Jellyfin server",
   "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
   "repository": {
     "id": 1403116560,
     "name": "BeLikeBrett/SlopFin"

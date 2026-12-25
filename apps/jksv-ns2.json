@@ -4,6 +4,9 @@
   "name": "JKSV-NS2",
   "summary": "Backs up and restores game saves; a port of JKSV",
   "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
   "repository": {
     "id": 1457443899,
     "name": "Aster145/JKSV-NS2"
@@ -33,8 +36,15 @@
       "does": "Leave the FTP page and stop the server"
     }
   ],
-  "goes_with": [
-    "jksv"
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "jksv"
+      ],
+      "quote": "JKSV-NS2 is a Switch 2 port of [JKSV by J-D-K (JK)](https://github.com/J-D-K/JKSV), maintained by 果冻扭扭 for kaiHEN.",
+      "source": "https://github.com/Aster145/JKSV-NS2/blob/1609f08a11c33c5ebd89b64ac7a8523ba6355835/README.MD?plain=1#L31"
+    }
   ],
   "touches": {
     "read": "1609f08a11c33c5ebd89b64ac7a8523ba6355835",

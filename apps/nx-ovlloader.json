@@ -4,6 +4,9 @@
   "name": "nx-ovlloader (ppkantorski)",
   "summary": "Loads overlays; the fork used by Ultrahand",
   "category": "overlays",
+  "purposes": [
+    "overlay-loader"
+  ],
   "repository": {
     "id": 843608888,
     "name": "ppkantorski/nx-ovlloader"
@@ -23,8 +26,15 @@
     "Changes the memory given to overlays without a restart",
     "Starts again by itself if it stops"
   ],
-  "goes_with": [
-    "ultrahand-overlay"
+  "relations": [
+    {
+      "kind": "stands_in_for",
+      "to": [
+        "nx-ovlloader-werwolv"
+      ],
+      "quote": "**Overlay chainloading:** loads `/switch/.overlays/ovlmenu.ovl` (Ultrahand Overlay or Tesla Menu) at boot and again whenever an overlay exits.",
+      "source": "https://github.com/ppkantorski/nx-ovlloader/blob/26dbbbc51826776b656ca37b76fac1ee56d68007/README.md?plain=1#L19"
+    }
   ],
   "reviewed": "2026-12-25"
 }

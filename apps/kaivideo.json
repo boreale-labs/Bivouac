@@ -4,6 +4,10 @@
   "name": "KaiVideo",
   "summary": "Video player for the microSD card, shared folders and media servers",
   "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
   "repository": {
     "id": 1460937495,
     "name": "mizuiroame/kaivideo"
@@ -25,14 +29,21 @@
     "Resumes where you stopped, and goes on to the next episode",
     "Subtitles with a choice of size, colour and font"
   ],
-  "goes_with": [
-    "kaiplayer"
-  ],
   "shots": [
     "docs/screenshots/home.png",
     "docs/screenshots/series.png",
     "docs/screenshots/subtitles.png",
     "docs/screenshots/live_tv.png"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "kaiplayer"
+      ],
+      "quote": "[KaiPlayer](https://github.com/mizuiroame/kaiplayer) and",
+      "source": "https://github.com/mizuiroame/kaivideo/blob/e68c4e016a50e3eb0ca37251271dced4f11440ec/README.md?plain=1#L12"
+    }
   ],
   "touches": {
     "read": "e68c4e016a50e3eb0ca37251271dced4f11440ec",

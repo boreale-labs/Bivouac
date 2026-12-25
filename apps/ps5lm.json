@@ -4,6 +4,9 @@
   "name": "PS5LM",
   "summary": "Runs a language model on the console, for the whole local network",
   "category": "system",
+  "purposes": [
+    "language-model"
+  ],
   "repository": {
     "id": 1400723317,
     "name": "cobanov/PS5LM"
@@ -27,9 +30,39 @@
     "Runs on the graphics chip",
     "Answers other devices over an API"
   ],
-  "goes_with": [
-    "etahen",
-    "kstuff-lite"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "temperature, power and real free space, through ps5-exporter; full-speed downloads, through the app's own ftpsrv | recommended |",
+      "source": "https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md?plain=1#L114"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "ftpsrv"
+      ],
+      "quote": "installing the app, copying models from a PC; downloads write through it when it runs | recommended |",
+      "source": "https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md?plain=1#L115"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-lite"
+      ],
+      "quote": "| [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | the kernel patches homebrew runs on | required |",
+      "source": "https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md?plain=1#L111"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "| [etaHEN](https://github.com/etaHEN/etaHEN) | homebrew support | required |",
+      "source": "https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md?plain=1#L112"
+    }
   ],
   "reviewed": "2026-12-25"
 }

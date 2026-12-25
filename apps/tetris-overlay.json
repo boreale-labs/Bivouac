@@ -4,6 +4,9 @@
   "name": "Tetris Overlay",
   "summary": "A falling blocks game to play over another game",
   "category": "overlays",
+  "purposes": [
+    "puzzle-game"
+  ],
   "repository": {
     "id": 859715567,
     "name": "ppkantorski/Tetris-Overlay"
@@ -46,5 +49,16 @@
       "how": "no"
     }
   },
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay",
+        "tesla-menu"
+      ],
+      "quote": "Launch the overlay directly within games using Ultrahand Overlay (or Tesla Menu).",
+      "source": "https://github.com/ppkantorski/Tetris-Overlay/blob/a67d96f470d85360946c26a07e23c64c988dbd57/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

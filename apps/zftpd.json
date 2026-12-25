@@ -4,6 +4,9 @@
   "name": "zftpd",
   "summary": "Fast FTP server, with a file manager in the browser",
   "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
   "repository": {
     "id": 1157251302,
     "name": "seregonwar/zftpd"
@@ -25,8 +28,23 @@
     "Up to the full speed of the network cable",
     "Also runs on Linux and macOS"
   ],
-  "goes_with": [
-    "elfldr"
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "`zftpd` requires a payload loader to run on console (WebKit / PPPwn / GoldHEN on PS4; etaHEN or equivalent on PS5).",
+      "source": "https://github.com/seregonwar/zftpd/blob/b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c/README.md?plain=1#L217"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "etahen"
+      ],
+      "quote": "`zftpd` requires a payload loader to run on console (WebKit / PPPwn / GoldHEN on PS4; etaHEN or equivalent on PS5).",
+      "source": "https://github.com/seregonwar/zftpd/blob/b9aedfdb6ea994e1ef3ed93b0e77a3f6bb601a0c/README.md?plain=1#L217"
+    }
   ],
   "risks": [
     {

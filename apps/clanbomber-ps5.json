@@ -4,6 +4,9 @@
   "name": "Clan Bomber for PS5",
   "summary": "A bomb and maze game for several players",
   "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
   "repository": {
     "id": 1450662436,
     "name": "GUMMIBRI/ClanBomber-PS5"
@@ -20,5 +23,16 @@
     "Against the computer, on the same console",
     "A choice of characters"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "ClanBomber2",
+        "url": "https://github.com/viti95/ClanBomber2"
+      },
+      "quote": "Native PS5 homebrew port of the GPL ClanBomber 2 SDL2 lineage, with local CPU matches and selectable character skins.",
+      "source": "https://github.com/GUMMIBRI/ClanBomber-PS5/blob/0aa58c8942b7f6fa3856da495fc4a287aef5d119/README.md?plain=1#L3"
+    }
+  ]
 }

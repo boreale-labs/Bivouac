@@ -4,6 +4,10 @@
   "name": "CheatSpecter",
   "summary": "Finds and turns on cheats from a browser",
   "category": "system",
+  "purposes": [
+    "cheats",
+    "memory-editor"
+  ],
   "repository": {
     "id": 1413463657,
     "name": "TiagoVal97/cheatspecter"
@@ -26,5 +30,15 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ps5debug-ng"
+      ],
+      "quote": "2. On the PS5, start **ps5debug-NG** (etaHEN can start it from its toolbox).",
+      "source": "https://github.com/TiagoVal97/cheatspecter/blob/589c74e9065881ab0fa00a519677341d0d8d3e73/README.md?plain=1#L27"
+    }
+  ]
 }
