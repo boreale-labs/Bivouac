@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cpuaffinitychanger-vita",
+  "name": "CpuAffinityChanger",
+  "summary": "Lets the system's own apps use every processor core",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 234414675,
+    "name": "GrapheneCt/Affinity-Changer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CpuAffinityChanger.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

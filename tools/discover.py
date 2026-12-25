@@ -45,6 +45,7 @@ TOPICS = {
     "nds": ("nds", "nds-homebrew", "nintendo-ds", "nintendo-ds-homebrew", "ds-homebrew", "libnds", "blocksds", "dsi-homebrew", "dsiware", "nintendo-dsi"),
     "ps4": ("ps4-homebrew", "ps4-payload", "ps4-jailbreak", "orbisdev", "openorbis", "goldhen"),
     "ps5": ("ps5-homebrew", "ps5-payload", "ps5-jailbreak", "ps5-payload-sdk", "etahen"),
+    "vita": ("psvita", "ps-vita", "playstation-vita", "vita-homebrew", "psvita-homebrew", "ps-vita-homebrew", "vitasdk", "taihen", "henkaku", "vitagl", "pstv"),
     "webos": ("webos-homebrew", "webosbrew", "webos-tv", "lg-webos", "webos-app", "lg-tv"),
     "tizen": ("tizen-tv", "tizenbrew", "samsung-tv", "tizen-app", "tizen"),
 }
@@ -55,6 +56,7 @@ WORDS = {
     "nds": ("nintendo ds homebrew", "nds homebrew", "nintendo ds port", "dsi homebrew", "nintendo dsi", "libnds", "blocksds"),
     "ps4": ("ps4 homebrew", "ps4 payload", "ps4 port", "openorbis", "goldhen plugin"),
     "ps5": ("ps5 homebrew", "ps5 payload", "ps5 port", "ps5 elf"),
+    "vita": ("psvita", "ps vita", "playstation vita", "vitasdk", "taihen", "henkaku", "vita homebrew", "vita port", "vita plugin"),
     "webos": ("webos tv", "webosbrew", "lg webos", "webos homebrew"),
     "tizen": ("tizen tv", "tizenbrew", "samsung tizen", "samsung tv app"),
 }
@@ -65,6 +67,7 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "nds": re.compile(r"\.(nds|dsi|srl)$|(?<![a-z0-9])(nds|dsi?|twl)(?![a-z]).*\.(zip|7z)$", re.IGNORECASE),
          "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE),
+         "vita": re.compile(r"\.(vpk|skprx|suprx)$|vita.*\.(zip|7z)$", re.IGNORECASE),
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),
          "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE)}
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount

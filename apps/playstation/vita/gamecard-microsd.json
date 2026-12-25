@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamecard-microsd",
+  "name": "gamecard-microsd",
+  "summary": "Uses a microSD card, in an adapter, in place of a game card",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 95903923,
+    "name": "xyzz/gamecard-microsd"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gamesd.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

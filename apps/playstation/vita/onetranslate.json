@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "onetranslate",
+  "name": "ONEtranslate",
+  "summary": "Translates texts, with Google Translate",
+  "category": "media",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 84461201,
+    "name": "DavisDev/ONEtranslate"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ONEtranslate.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

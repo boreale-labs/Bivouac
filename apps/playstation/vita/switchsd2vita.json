@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchsd2vita",
+  "name": "SwitchSD2Vita",
+  "summary": "Chooses whether an SD2Vita adapter holds the games or serves beside them",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 99024239,
+    "name": "Applelo/SwitchSD2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "switch_sd2vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

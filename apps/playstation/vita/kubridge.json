@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kubridge",
+  "name": "kubridge",
+  "summary": "A base that the ports of Android games need",
+  "category": "system",
+  "purposes": [
+    "kernel-patches",
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 332195510,
+    "name": "TheOfficialFloW/kubridge"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kubridge.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

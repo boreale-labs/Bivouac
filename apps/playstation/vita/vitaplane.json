@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaplane",
+  "name": "VitaPlane",
+  "summary": "Unofficial Telegram client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1386107341,
+    "name": "ing156/VitaPlane"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaPlane-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

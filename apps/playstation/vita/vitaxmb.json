@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaxmb",
+  "name": "VitaXMB",
+  "summary": "Home screen in the style of the PSP's menu",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1404951197,
+    "name": "dekiller82/VitaXMB"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaXMB-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

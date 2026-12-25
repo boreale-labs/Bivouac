@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfshp-vita",
+  "name": "Need for Speed: Hot Pursuit",
+  "summary": "Runs the Android version of Need for Speed: Hot Pursuit, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 409640727,
+    "name": "Electry/nfshp_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NFSHP.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

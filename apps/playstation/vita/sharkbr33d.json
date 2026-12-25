@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sharkbr33d",
+  "name": "ShaRKBR33D",
+  "summary": "Installs libshacccg.suprx, the library many ports ask for, in one press",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 554181297,
+    "name": "Rinnegatamante/ShaRKBR33D"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ShaRKBR33D.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

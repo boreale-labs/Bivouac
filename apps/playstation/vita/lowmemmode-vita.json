@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lowmemmode-vita",
+  "name": "LowMemMode",
+  "summary": "Opens other apps beside a game that uses all the memory",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 231280017,
+    "name": "GrapheneCt/LowMemMode"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LowMemMode.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

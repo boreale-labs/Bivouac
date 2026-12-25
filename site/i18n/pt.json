@@ -180,7 +180,7 @@
   "footer_rules": "As regras",
   "footer_issue": "Comunicar um problema",
   "footer_about": "Código sob AGPL-3.0. Cada homebrew pertence ao seu autor.",
-  "footer_trademarks": "Nintendo Switch, Nintendo 3DS e Nintendo DS são marcas da Nintendo. PlayStation, PS4 e PS5 são marcas da Sony Interactive Entertainment. LG e webOS são marcas da LG Electronics. Samsung e Tizen são marcas da Samsung Electronics. O Bivouac não está afiliado a nenhuma delas.",
+  "footer_trademarks": "Nintendo Switch, Nintendo 3DS e Nintendo DS são marcas da Nintendo. PlayStation, PS4, PS5 e PS Vita são marcas da Sony Interactive Entertainment. LG e webOS são marcas da LG Electronics. Samsung e Tizen são marcas da Samsung Electronics. O Bivouac não está afiliado a nenhuma delas.",
   "lost_page_title": "Fora do trilho · Bivouac",
   "lost_title": "Fora do trilho",
   "lost_text": "Esta página não existe, ou já não existe.",
@@ -738,5 +738,11 @@
   "lab_note": "Nada aqui está terminado. Cada projeto fica à parte do catálogo até o autor publicar uma versão a sério.",
   "lab_works": "O que funciona",
   "lab_missing": "O que falta",
-  "lab_says": "O que diz o autor"
+  "lab_says": "O que diz o autor",
+  "kind_vpk": "A instalar (VPK)",
+  "kind_vpk_text": "Instala-se na consola com um gestor de ficheiros como o VitaShell, como uma aplicação.",
+  "kind_skprx": "Plugin do kernel (SKPRX)",
+  "kind_skprx_text": "Um complemento que o taiHEN carrega no coração do sistema quando a consola arranca. Se não for adequado ao teu sistema, pode impedi-lo de arrancar: o seu autor diz onde o colocar.",
+  "kind_suprx": "Plugin a adicionar (SUPRX)",
+  "kind_suprx_text": "Um complemento que o taiHEN carrega numa aplicação, num jogo ou no ecrã inicial. O seu autor diz onde o colocar."
 }

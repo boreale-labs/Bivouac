@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "hexflow-launcher",
+  "name": "HexFlow Launcher",
+  "summary": "Shows games and homebrew as a row of covers in 3D",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "game-picker",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 305825146,
+    "name": "VitaHEX-Games/HexFlow-Launcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HEXFlow.Launcher_*.VitaHEX.Games.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Shows covers and game boxes in 3D",
+    "Sorts by PS Vita, PSP, PS1 and homebrew",
+    "Has themes and backgrounds"
+  ],
+  "reviewed": "2026-12-25"
+}

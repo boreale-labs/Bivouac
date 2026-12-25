@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "elevenmpv-a",
+  "name": "ElevenMPV-A",
+  "summary": "Music player that keeps playing in the background",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 261012593,
+    "name": "GrapheneCt/ElevenMPV-A"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ElevenMPV-A.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

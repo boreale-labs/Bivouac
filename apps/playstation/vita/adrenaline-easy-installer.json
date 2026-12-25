@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "adrenaline-easy-installer",
+  "name": "Adrenaline Easy Installer",
+  "summary": "Installs Adrenaline, versions 1.0 to 5.1",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 78150328,
+    "name": "Freakler/vita-AdrenalineEasyInstaller"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AdrenalineEasyInstaller_v115.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "For the old Adrenaline, as a plugin. Its author advises against it with USB storage on a PS TV.",
+  "reviewed": "2026-12-25"
+}

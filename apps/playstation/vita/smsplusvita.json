@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "smsplusvita",
+  "name": "SMSplusVITA",
+  "summary": "Master System and Game Gear emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 39337816,
+    "name": "frangarcj/SMSplusVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "smsplusvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

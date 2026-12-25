@@ -180,7 +180,7 @@
   "footer_rules": "規則",
   "footer_issue": "回報問題",
   "footer_about": "程式碼採用 AGPL-3.0。每個自製軟體歸其作者所有。",
-  "footer_trademarks": "Nintendo Switch、Nintendo 3DS 和 Nintendo DS 是任天堂的商標。PlayStation、PS4 和 PS5 是 Sony Interactive Entertainment 的商標。LG 和 webOS 是 LG Electronics 的商標。Samsung 和 Tizen 是三星電子的商標。Bivouac 與它們皆無關聯。",
+  "footer_trademarks": "Nintendo Switch、Nintendo 3DS 和 Nintendo DS 是任天堂的商標。PlayStation、PS4、PS5 和 PS Vita 是 Sony Interactive Entertainment 的商標。LG 和 webOS 是 LG Electronics 的商標。Samsung 和 Tizen 是三星電子的商標。Bivouac 與它們皆無關聯。",
   "lost_page_title": "偏離了小徑 · Bivouac",
   "lost_title": "偏離了小徑",
   "lost_text": "此頁面不存在，或已不存在。",
@@ -738,5 +738,11 @@
   "lab_note": "這裡的專案都尚未完成。在作者發布正式版本之前，它們不會進入目錄。",
   "lab_works": "已可用",
   "lab_missing": "尚缺",
-  "lab_says": "作者的話"
+  "lab_says": "作者的話",
+  "kind_vpk": "需安裝（VPK）",
+  "kind_vpk_text": "用 VitaShell 等檔案管理程式像應用程式一樣安裝到主機上。",
+  "kind_skprx": "核心外掛（SKPRX）",
+  "kind_skprx_text": "主機啟動時由 taiHEN 載入到系統核心的附加功能。如果不適合您的系統，可能導致無法啟動。放在哪裡，作者有說明。",
+  "kind_suprx": "需加入的外掛（SUPRX）",
+  "kind_suprx_text": "由 taiHEN 載入到應用程式、遊戲或主畫面中的附加功能。放在哪裡，作者有說明。"
 }

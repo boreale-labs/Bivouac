@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flappy-bird-vita",
+  "name": "Flappy Bird Classic",
+  "summary": "A clone of Flappy Bird",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 213224848,
+    "name": "Creckeryop/Flappy-Bird-Classic-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FBClassic.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

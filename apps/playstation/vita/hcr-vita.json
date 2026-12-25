@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hcr-vita",
+  "name": "Hill Climb Racing",
+  "summary": "Runs the Android version of Hill Climb Racing, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1073282127,
+    "name": "memory-hunter/hill-climb-racing-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "hcr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

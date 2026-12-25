@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "easy-power-refresh",
+  "name": "Easy Power Refresh",
+  "summary": "Turns the console off, restarts it, and refreshes its list of games",
+  "category": "system",
+  "purposes": [
+    "power-menu",
+    "title-manager"
+  ],
+  "repository": {
+    "id": 107440017,
+    "name": "ONElua/Easy-Power-Refresh"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Easy-Power-Refresh.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

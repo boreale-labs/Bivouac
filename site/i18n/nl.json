@@ -180,7 +180,7 @@
   "footer_rules": "De regels",
   "footer_issue": "Meld een probleem",
   "footer_about": "Code onder AGPL-3.0. Elke homebrew is van zijn maker.",
-  "footer_trademarks": "Nintendo Switch, Nintendo 3DS en Nintendo DS zijn merken van Nintendo. PlayStation, PS4 en PS5 zijn merken van Sony Interactive Entertainment. LG en webOS zijn merken van LG Electronics. Samsung en Tizen zijn merken van Samsung Electronics. Bivouac is aan geen van hen verbonden.",
+  "footer_trademarks": "Nintendo Switch, Nintendo 3DS en Nintendo DS zijn merken van Nintendo. PlayStation, PS4, PS5 en PS Vita zijn merken van Sony Interactive Entertainment. LG en webOS zijn merken van LG Electronics. Samsung en Tizen zijn merken van Samsung Electronics. Bivouac is aan geen van hen verbonden.",
   "lost_page_title": "Van het pad af · Bivouac",
   "lost_title": "Van het pad af",
   "lost_text": "Deze pagina bestaat niet, of niet meer.",
@@ -738,5 +738,11 @@
   "lab_note": "Niets hier is af. Elk project blijft buiten de catalogus tot de maker een echte versie uitbrengt.",
   "lab_works": "Wat werkt",
   "lab_missing": "Wat ontbreekt",
-  "lab_says": "Wat de maker zegt"
+  "lab_says": "Wat de maker zegt",
+  "kind_vpk": "Om te installeren (VPK)",
+  "kind_vpk_text": "Het wordt op de console geïnstalleerd met een bestandsbeheerder zoals VitaShell, zoals een app.",
+  "kind_skprx": "Kernelplug-in (SKPRX)",
+  "kind_skprx_text": "Een aanvulling die taiHEN bij het starten van de console in de kern van het systeem laadt. Past die niet bij je systeem, dan start het misschien niet meer: de maker zegt waar die hoort.",
+  "kind_suprx": "Plug-in om toe te voegen (SUPRX)",
+  "kind_suprx_text": "Een aanvulling die taiHEN in een app, een spel of het beginscherm laadt. De maker zegt waar die hoort."
 }

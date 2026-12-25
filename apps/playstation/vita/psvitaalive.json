@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psvitaalive",
+  "name": "PSVitaAlive",
+  "summary": "Store of homebrew and plugins, with a catalogue open on GitHub",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1322416117,
+    "name": "VegettoSan/PSVitaAlive"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVitaAlive.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

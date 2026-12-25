@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "catsfc-vita",
+  "name": "CATSFC for Vita",
+  "summary": "SNES emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 41273210,
+    "name": "skogaby/CATSFC-libretro"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CATSFC-libretro-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

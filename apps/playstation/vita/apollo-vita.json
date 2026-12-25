@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "apollo-vita",
+  "name": "Apollo Save Tool for Vita",
+  "summary": "Copies, restores and changes saves and trophies",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "save-editor",
+    "achievements"
+  ],
+  "repository": {
+    "id": 496411753,
+    "name": "bucanero/apollo-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "apollo-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Copies saves between the memory card and USB",
+    "Resigns a save for another account",
+    "Changes a save with ready-made codes"
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

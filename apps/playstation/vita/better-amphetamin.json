@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "better-amphetamin",
+  "name": "Better Amphetamin",
+  "summary": "Raises the console's clocks",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 68283581,
+    "name": "dreampiggy/BetterAmphetaminPlugin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "amphetamin.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

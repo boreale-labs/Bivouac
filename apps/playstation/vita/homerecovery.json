@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "homerecovery",
+  "name": "HomeRecovery",
+  "summary": "Recovery menu, opened while the console starts",
+  "category": "system",
+  "purposes": [
+    "file-manager",
+    "power-menu"
+  ],
+  "repository": {
+    "id": 124968500,
+    "name": "Ninoh-FOX/HomeRecovery"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HomeRecovery_ENG.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Ensō",
+  "know": "Its author warns that it can be a dangerous process.",
+  "reviewed": "2026-12-25"
+}

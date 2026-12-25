@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psv-vsh-menu",
+  "name": "PSV VSH Menu",
+  "summary": "Menu over games: clocks, battery, brightness and volume",
+  "category": "overlays",
+  "purposes": [
+    "clocks",
+    "battery",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 97159575,
+    "name": "joel16/PSV-VSH-Menu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vsh.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "Its author no longer maintains it.",
+  "reviewed": "2026-12-25"
+}

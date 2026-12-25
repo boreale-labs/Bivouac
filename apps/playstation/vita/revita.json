@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "revita",
+  "name": "reVita",
+  "summary": "Changes what each button, stick, touch and motion does, game by game",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping",
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 310107074,
+    "name": "MERLev/reVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reVita.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "features": [
+    "Keeps a profile for each game",
+    "Supports turbo, macros and motion",
+    "Reads a DualShock 3 or 4 controller"
+  ],
+  "reviewed": "2026-12-25"
+}

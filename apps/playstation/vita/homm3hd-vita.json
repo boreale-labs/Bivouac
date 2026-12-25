@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "homm3hd-vita",
+  "name": "Heroes of Might and Magic III HD",
+  "summary": "Runs the Android version of Heroes of Might and Magic III HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 481325676,
+    "name": "Northfear/homm3hd-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HOMM3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

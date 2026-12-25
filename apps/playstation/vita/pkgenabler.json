@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pkgenabler",
+  "name": "PKG Enabler",
+  "summary": "Brings back the system's own package installer",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 288250922,
+    "name": "Freakler/vita-PKGEnabler"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PKGEnabler_v100.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

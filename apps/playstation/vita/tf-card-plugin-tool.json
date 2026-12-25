@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tf-card-plugin-tool",
+  "name": "TF Card Plugin Tool",
+  "summary": "Installs the drivers of an SD2Vita adapter, and removes them",
+  "category": "system",
+  "purposes": [
+    "storage-space",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 125707681,
+    "name": "theheroGAC/TF-Card-Plugin-Tool"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TF.Card.Plugin.Tool.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitalbum",
+  "name": "VITAlbum",
+  "summary": "Shows the pictures on the memory card",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 277696048,
+    "name": "joel16/VITAlbum"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VITAlbum.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

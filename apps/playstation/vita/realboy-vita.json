@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "realboy-vita",
+  "name": "RealBoy for Vita",
+  "summary": "Game Boy and Game Boy Color emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 38907411,
+    "name": "xerpi/realboy-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "realboy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

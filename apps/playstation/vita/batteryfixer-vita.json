@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "batteryfixer-vita",
+  "name": "Battery Fixer",
+  "summary": "Clears the battery chip's temporary data, to fix a wrong charge level",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 187529248,
+    "name": "SKGleba/PSP2-batteryFixer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "batteryFixer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snes9xvita",
+  "name": "Snes9xVITA",
+  "summary": "SNES emulator, with two cores to choose from",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 41887240,
+    "name": "frangarcj/Snes9xVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Snes9xVITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

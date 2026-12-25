@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mc3-vita",
+  "name": "Modern Combat 3: Fallen Nation",
+  "summary": "Runs the Android version of Modern Combat 3: Fallen Nation, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 764643355,
+    "name": "v-atamanenko/mc3-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ModernCombat3-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

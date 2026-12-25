@@ -180,7 +180,7 @@
   "footer_rules": "ルール",
   "footer_issue": "問題を報告",
   "footer_about": "コードは AGPL-3.0。自作ソフトはそれぞれの作者のものです。",
-  "footer_trademarks": "Nintendo Switch、ニンテンドー3DS、ニンテンドーDS は任天堂の商標です。PlayStation、PS4、PS5 は Sony Interactive Entertainment の商標です。LG と webOS は LG Electronics の商標です。Samsung と Tizen は Samsung Electronics の商標です。Bivouac はいずれとも関係ありません。",
+  "footer_trademarks": "Nintendo Switch、ニンテンドー3DS、ニンテンドーDS は任天堂の商標です。PlayStation、PS4、PS5、PS Vita は Sony Interactive Entertainment の商標です。LG と webOS は LG Electronics の商標です。Samsung と Tizen は Samsung Electronics の商標です。Bivouac はいずれとも関係ありません。",
   "lost_page_title": "道に迷いました · Bivouac",
   "lost_title": "道に迷いました",
   "lost_text": "このページは存在しないか、なくなりました。",
@@ -738,5 +738,11 @@
   "lab_note": "ここにあるものはどれも未完成です。作者が正式なバージョンを公開するまで、カタログには載りません。",
   "lab_works": "動くもの",
   "lab_missing": "足りないもの",
-  "lab_says": "作者の言葉"
+  "lab_says": "作者の言葉",
+  "kind_vpk": "インストールする（VPK）",
+  "kind_vpk_text": "VitaShell などのファイルマネージャーを使い、アプリのように本体にインストールします。",
+  "kind_skprx": "カーネルプラグイン（SKPRX）",
+  "kind_skprx_text": "本体の起動時に taiHEN がシステムの中核に読み込む追加機能です。お使いのシステムに合わないと起動しなくなることがあります。置く場所は作者が説明しています。",
+  "kind_suprx": "追加するプラグイン（SUPRX）",
+  "kind_suprx_text": "taiHEN がアプリ、ゲーム、ホーム画面に読み込む追加機能です。置く場所は作者が説明しています。"
 }

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pluginbox",
+  "name": "PluginBox",
+  "summary": "Downloads, installs and removes plugins",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 116867810,
+    "name": "DavisDev/PluginBox"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PluginBox.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

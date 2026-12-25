@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "arkfast",
+  "name": "ArkFast",
+  "summary": "Installs ARK-2, a PSP system, on a console with firmware 3.60",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 93675141,
+    "name": "ONElua/ArkFast"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ArkFast.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

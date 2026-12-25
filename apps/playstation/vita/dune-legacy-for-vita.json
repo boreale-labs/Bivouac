@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dune-legacy-for-vita",
+  "name": "Dune Legacy for Vita",
+  "summary": "Dune II on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 409158486,
+    "name": "Northfear/dunelegacy-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dunelegacy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Dune II",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psvshellplus",
+  "name": "PSVshellPlus",
+  "summary": "Overlay in the quick menu: clocks, frame rate and memory",
+  "category": "overlays",
+  "purposes": [
+    "clocks",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 516924254,
+    "name": "GrapheneCt/PSVshellPlus"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVshellPlus_Kernel.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Not to be used with the original PSVshell.",
+  "reviewed": "2026-12-25"
+}

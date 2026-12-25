@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "green-vita",
+  "name": "Green Vita",
+  "summary": "Plays Xbox Cloud Gaming on the console",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1299343897,
+    "name": "Day-OS/green-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "green-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An Xbox account with Game Pass",
+  "reviewed": "2026-12-25"
+}

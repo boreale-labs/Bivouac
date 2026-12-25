@@ -180,7 +180,7 @@
   "footer_rules": "Les règles",
   "footer_issue": "Signaler un problème",
   "footer_about": "Code sous AGPL-3.0. Chaque homebrew appartient à son auteur.",
-  "footer_trademarks": "Nintendo Switch, Nintendo 3DS et Nintendo DS sont des marques de Nintendo. PlayStation, PS4 et PS5 sont des marques de Sony Interactive Entertainment. LG et webOS sont des marques de LG Electronics. Samsung et Tizen sont des marques de Samsung Electronics. Bivouac n'est affilié à aucun d'eux.",
+  "footer_trademarks": "Nintendo Switch, Nintendo 3DS et Nintendo DS sont des marques de Nintendo. PlayStation, PS4, PS5 et PS Vita sont des marques de Sony Interactive Entertainment. LG et webOS sont des marques de LG Electronics. Samsung et Tizen sont des marques de Samsung Electronics. Bivouac n'est affilié à aucun d'eux.",
   "lost_page_title": "Hors du sentier · Bivouac",
   "lost_title": "Hors du sentier",
   "lost_text": "Cette page n'existe pas, ou plus.",
@@ -738,5 +738,11 @@
   "lab_note": "Rien ici n'est terminé. Chaque projet reste à part du catalogue tant que son auteur n'a pas publié de vraie version.",
   "lab_works": "Ce qui marche",
   "lab_missing": "Ce qui manque",
-  "lab_says": "Ce que dit son auteur"
+  "lab_says": "Ce que dit son auteur",
+  "kind_vpk": "À installer (VPK)",
+  "kind_vpk_text": "Il s'installe sur la console avec un gestionnaire de fichiers comme VitaShell, comme une app.",
+  "kind_skprx": "Plugin du noyau (SKPRX)",
+  "kind_skprx_text": "Un ajout que taiHEN charge au cœur du système, au démarrage de la console. S'il ne convient pas à votre système, il peut l'empêcher de démarrer : son auteur dit où le mettre.",
+  "kind_suprx": "Plugin à ajouter (SUPRX)",
+  "kind_suprx_text": "Un ajout que taiHEN charge dans une app, un jeu ou l'écran d'accueil. Son auteur dit où le mettre."
 }

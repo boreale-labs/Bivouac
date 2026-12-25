@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "repatch-redux0",
+  "name": "rePatch reDux0",
+  "summary": "Loads mods and patches over a game, which stays unchanged",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 126677446,
+    "name": "dots-tb/rePatch-reDux0"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "repatch.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

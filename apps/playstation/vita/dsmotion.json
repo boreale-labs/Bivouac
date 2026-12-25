@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsmotion",
+  "name": "DSMotion",
+  "summary": "Brings a DualShock controller's motion to the games of a PS TV",
+  "category": "controllers",
+  "purposes": [
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 100421344,
+    "name": "OperationNT414C/DSMotion"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dsmotion.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

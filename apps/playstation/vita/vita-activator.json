@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-activator",
+  "name": "vita-activator",
+  "summary": "Retrieves the data that activates the console, for development",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 66126778,
+    "name": "yhtez/vita-activator"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-activator.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

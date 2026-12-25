@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "youtubeonvita",
+  "name": "YouTubeOnVita",
+  "summary": "YouTube with the look it has on televisions",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1461524890,
+    "name": "WolffsRoom/YouTubeOnVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "YouTube-Lite.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "kubridge",
+  "reviewed": "2026-12-25"
+}

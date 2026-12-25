@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2wpp-reload",
+  "name": "psp2wpp-reload",
+  "summary": "Reloads the wave behind the home screen, after a change made with psp2wpp",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 526150822,
+    "name": "Princess-of-Sleeping/psp2wpp-reload"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psp2wpp_reload.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
