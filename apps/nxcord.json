@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "nxcord",
+  "name": "NXCord",
+  "summary": "An unofficial Discord client",
+  "category": "network",
+  "repository": {
+    "id": 226593809,
+    "name": "Grarak/NXCord"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "release.zip"
+    }
+  ],
+  "know": "Discord forbids unofficial clients: its author advises a bot account.",
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "Opening a large Discord server can crash the console",
+      "protect": "Join only one or two small servers",
+      "quote": "Fetching channel information of big discord servers will probably crash your switch.",
+      "source": "https://github.com/Grarak/NXCord/blob/7ba09804c79cdc74da0d4f4766e6d8a1a8a10279/README.md?plain=1#L34",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

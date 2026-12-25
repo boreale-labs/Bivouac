@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "switchu",
+  "name": "SwitchU",
+  "summary": "Replaces the HOME menu with one in the style of the Wii U",
+  "category": "launchers",
+  "repository": {
+    "id": 1162800260,
+    "name": "PoloNX/SwitchU"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchU.zip"
+    }
+  ],
+  "know": "Its author advises an emuMMC: on a console that goes online with Nintendo, there is a risk of a ban.",
+  "features": [
+    "Folders, widgets and a lock screen",
+    "Themes to download",
+    "Can be turned off at any time"
+  ],
+  "touches": {
+    "read": "04ead9f6de59b7c44747c5dc27322979c78f0614",
+    "changes": [
+      {
+        "what": "home",
+        "where": "projects/manager/src/SwitchUInstallation.hpp#L44"
+      },
+      {
+        "what": "settings",
+        "where": "projects/menu/src/main.cpp#L378"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

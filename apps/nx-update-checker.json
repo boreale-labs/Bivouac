@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "nx-update-checker",
+  "name": "NX-Update-Checker",
+  "summary": "Lists the games that have an update or new add-ons",
+  "category": "system",
+  "repository": {
+    "id": 239370904,
+    "name": "16BitWonder/NX-Update-Checker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Update-Checker.nro"
+    }
+  ],
+  "features": [
+    "Writes the list in a file on the SD card",
+    "Can leave out the games you choose"
+  ],
+  "touches": {
+    "read": "0f7b2cd8fea3efe05b5e7ae0e9140f1eceaf6a60",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

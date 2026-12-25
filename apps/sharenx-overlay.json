@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sharenx-overlay",
+  "name": "ShareNX Overlay",
+  "summary": "Puts the last screenshot online during a game",
+  "category": "overlays",
+  "repository": {
+    "id": 238002055,
+    "name": "HookedBehemoth/ShareNX-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ovlShareNX.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "know": "Needs an internet connection.",
+  "touches": {
+    "read": "dd6f0593b069abb30e2c5617a04c5ce4f9c6a031",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

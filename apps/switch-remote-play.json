@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "switch-remote-play",
+  "name": "switch-remote-play",
+  "summary": "Plays a computer's games over the network",
+  "category": "streaming",
+  "repository": {
+    "id": 293502494,
+    "name": "Moehammered/switch-remote-play"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-remote-play-install_v*.zip"
+    }
+  ],
+  "needs": "A Windows computer with the project's program",
+  "features": [
+    "Sends the computer's sound to the console",
+    "Acts as an Xbox controller, a DualShock 4 or a mouse"
+  ],
+  "touches": {
+    "read": "581fb0cda3544557dc34373e782341d672cd138f",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "switch-project/source/network/Connection.cpp#L31"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

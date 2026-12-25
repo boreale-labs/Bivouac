@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "noods",
+  "name": "NooDS",
+  "summary": "DS and Game Boy Advance emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 188506173,
+    "name": "Hydr8gon/NooDS"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "noods-switch.zip"
+    }
+  ],
+  "know": "The project provides no games.",
+  "features": [
+    "Can draw the games in a higher resolution",
+    "Needs the DS system files only to open the DS menu"
+  ],
+  "reviewed": "2026-12-25"
+}

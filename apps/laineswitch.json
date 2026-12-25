@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "laineswitch",
+  "name": "LaiNESwitch",
+  "summary": "A small NES emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 134505588,
+    "name": "Kevoot/LaiNESwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "LaiNESwitch_*.7z"
+    }
+  ],
+  "know": "The project provides no games.",
+  "features": [
+    "Supports the most common kinds of cartridges",
+    "Browses the SD card to choose a game"
+  ],
+  "controls": [
+    {
+      "press": "R",
+      "does": "Open the menu during a game"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

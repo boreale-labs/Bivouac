@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ftpsrv-itotaljustice",
+  "name": "ftpsrv (ITotalJustice)",
+  "summary": "FTP server for the SD card",
+  "category": "network",
+  "repository": {
+    "id": 894197064,
+    "name": "ITotalJustice/ftpsrv"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch_application.zip"
+    }
+  ],
+  "know": "It asks for a user name and a password, or for a clear choice to go without.",
+  "features": [
+    "Also opens the saves",
+    "Its settings are in a file on the SD card"
+  ],
+  "touches": {
+    "read": "99253bdd62fac99f251f1bf25043afdf3f4b38e7",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/platform/nx/vfs/vfs_nx_save.c#L451"
+      },
+      {
+        "what": "system",
+        "where": "src/platform/nx/utils.c#L71"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "src/platform/nx/socket_nx.h#L93"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

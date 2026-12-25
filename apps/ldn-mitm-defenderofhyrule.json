@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "ldn-mitm-defenderofhyrule",
+  "name": "ldn_mitm (DefenderOfHyrule)",
+  "summary": "Carries local wireless play over a network",
+  "category": "network",
+  "repository": {
+    "id": 618853127,
+    "name": "DefenderOfHyrule/ldn_mitm"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ldn_mitm.zip"
+    }
+  ],
+  "know": "Each version is made for one version of Atmosphère: check the author's table before you update.",
+  "features": [
+    "Makes games believe that players on the network are in the same room",
+    "Is usually used with switch-lan-play, to play at a distance"
+  ],
+  "touches": {
+    "read": "0d2d792ced0d751744c1190b9b6198925440234c",
+    "changes": [
+      {
+        "what": "services",
+        "where": "ldn_mitm/source/ldnmitm_main.cpp#L249"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "ldn_mitm/source/lan_discovery.cpp#L292"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

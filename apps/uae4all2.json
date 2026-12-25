@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "uae4all2",
+  "name": "Uae4all2",
+  "summary": "Amiga emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 76691391,
+    "name": "rsn8887/uae4all2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "uae4all2_*_switch.zip"
+    }
+  ],
+  "needs": "The Kickstart files of an Amiga",
+  "know": "The project provides no games.",
+  "features": [
+    "Supports the OCS, ECS and AGA chips",
+    "Reads hard disks and WHDLoad games",
+    "Saves the game at any moment"
+  ],
+  "reviewed": "2026-12-25"
+}

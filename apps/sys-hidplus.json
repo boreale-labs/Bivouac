@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sys-hidplus",
+  "name": "sys-hidplus",
+  "summary": "Controls the console with a computer's controllers",
+  "category": "controllers",
+  "repository": {
+    "id": 272309992,
+    "name": "luvvyamy/sys-hidplus"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-hidplus-*7z"
+    }
+  ],
+  "needs": "A computer with Python",
+  "know": "No motion, no rumble, and no SL and SR buttons.",
+  "touches": {
+    "read": "aa843b80fd93f3491320f6c86d2fec7c88f615b9",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/udp_manager.cpp#L48"
+    }
+  },
+  "reviewed": "2026-12-25"
+}
