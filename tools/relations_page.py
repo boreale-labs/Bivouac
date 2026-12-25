@@ -11,7 +11,7 @@ from pathlib import Path
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, GITHUB, day, kept, level_mark, link, listing, on, site_root, text, tile
+from site_parts import CONSOLES, GITHUB, day, kept, left, level_mark, link, listing, marks, on, site_root, states, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -71,11 +71,11 @@ def versions(app: dict, index: dict, catalog: dict, home: str) -> str:
 def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> str:
     """Under its state, when nobody looks after it any more or it may crash: why, and what takes its place."""
     state, found, apps = app.get("upkeep") or {}, links(app, "replacements"), by_id(index)
-    left = state.get("state") in ("archived", "unmaintained")
-    if not left and not found:
+    ended = left(app)
+    if not ended and not found:
         return ""
     why = ""
-    if left:
+    if ended:
         named = any(one["how"] == "successor" for one in found)
         key = "rel_archived" if state["state"] == "archived" else "rel_ended" if named else "rel_quiet"
         why = f'<p>{catalog[key].replace("{date}", day(app["repository"]["pushed"], language))}</p>'
@@ -87,17 +87,21 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
         if "id" in one and not other:
             continue
         how = f'<span>{catalog[f"rel_how_{one["how"]}"]}</span>{proof(one, catalog, names_of(one, apps))}'
-        lines.append(f'<li>{mate(one, apps, home, root)}<small>{how}{level_mark(other, catalog) if other else ""}</small></li>')
-    title = catalog["rel_left"] if left else catalog["rel_instead"]
-    body = (f'<h3>{catalog["rel_instead"]}</h3>' if left else "") + f'<ul>{"".join(lines)}</ul>' if lines else f'<p>{catalog["rel_nothing"]}</p>'
+        # What would be a reason not to take it is said here, not found out on its own sheet.
+        known = f'{marks(other, catalog, without_read=True)}{states(other, catalog) if one["how"] == "successor" else ""}{level_mark(other, catalog)}' if other else ""
+        too = f'<p class="left-too">{catalog["rel_too_archived" if other["upkeep"]["state"] == "archived" else "rel_too_quiet"]}</p>' if other and left(other) else ""
+        lines.append(f'<li>{mate(one, apps, home, root)}<small>{how}{known}</small>{too}</li>')
+    title = catalog["rel_left"] if ended else catalog["rel_instead"]
+    body = (f'<h3>{catalog["rel_instead"]}</h3>' if ended else "") + f'<ul>{"".join(lines)}</ul>' if lines else f'<p>{catalog["rel_nothing"]}</p>'
     return f'<section class="instead" aria-labelledby="instead"><h2 id="instead">{title}</h2>{why}{body}</section>'
 
 
 def after(app: dict, names: dict) -> dict:
-    """What the camp says of one that is no longer kept up: its author's successor, or else what can take its place."""
-    found = [(one["how"], names.get(one.get("id"), one.get("name", ""))) for one in links(app, "replacements")]
-    named = [name for how, name in found if how == "successor" and name]
-    return {"after": named[0] if named else "", "instead": "" if named else ", ".join(name for _, name in found if name)}
+    """What the camp says of one that is no longer kept up: its author's successor, or else what can take its place.
+    `names`: {id: homebrew}. `too`: that successor is no longer kept up either."""
+    found = [(one["how"], names[one["id"]] if one.get("id") in names else {"name": one.get("name", "")}) for one in links(app, "replacements")]
+    named = [one for how, one in found if how == "successor" and one["name"]]
+    return {"after": named[0]["name"] if named else "", "too": bool(named) and left(named[0]), "instead": "" if named else ", ".join(one["name"] for _, one in found if one["name"])}
 
 
 # ---- What it needs, and what goes with it.

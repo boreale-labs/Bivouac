@@ -10,7 +10,7 @@ from boreale_site import attribute
 from site_parts import CONSOLES, on
 
 # What camp.js says, besides what the page already holds.
-WORDS = ("camp_lit_of", "camp_new_for", "camp_seen", "camp_out", "camp_clash", "camp_after", "rel_camp", "camp_shared_title", "camp_shared_text", "copied", "none_title")
+WORDS = ("camp_lit_of", "camp_new_for", "camp_seen", "camp_out", "camp_clash", "camp_after", "rel_camp", "rel_too_quiet", "camp_shared_title", "camp_shared_text", "copied", "none_title")
 
 
 def picker(index: dict, catalog: dict) -> str:
@@ -20,7 +20,7 @@ def picker(index: dict, catalog: dict) -> str:
     label = attribute(catalog["find_label"])
     return (f'<div class="pick-top"><fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{choice}</fieldset>'
             f'<div class="filters-words"><input type="search" id="pick-find" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" spellcheck="false"></div></div>'
-            f'<ul class="pick-all"></ul><p class="pick-none" role="status"></p>')
+            f'<ul class="pick-all"></ul><p class="more-of" hidden><button class="button" type="button">{catalog["s_rest"]}</button></p><p class="pick-none" role="status"></p>')
 
 
 def page(index: dict, catalog: dict) -> dict:

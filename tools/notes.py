@@ -16,6 +16,9 @@ CONTROL = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")
 CODE = re.compile(r"(?<!`)(`+)(?!`)((?:(?!\n\s*\n).)+?)(?<!`)\1(?!`)", re.S)
 ADDRESSES = re.compile(r"<?https?://[^\s<>)]+>?|[\w.+-]+@[\w-]+\.[\w.-]+", re.IGNORECASE)
 # In this order: a fence may hold anything, and code may hold what looks like a tag.
+# A table: its heads and the line under them go, each row is a point.
+TABLE = re.compile(r"^[ \t]*\|.*\|[ \t]*\n[ \t]*\|(?:[ \t]*:?-+:?[ \t]*\|)+[ \t]*$", re.M)
+ROW = re.compile(r"^[ \t]*\|(.+)\|[ \t]*$", re.M)
 BLOCKS = [re.compile(pattern, flags) for pattern, flags in (
     (r"<!--.*?-->", re.S), (r"^ *(```|~~~).*?^ *\1[^\n]*$", re.S | re.M), (r"^ *(```|~~~).*", re.S | re.M))]
 REMOVED = [(re.compile(pattern, flags), by) for pattern, flags, by in (
@@ -129,6 +132,7 @@ def blocks(markdown: str | None) -> list[dict]:
         return f"\0{len(codes) - 1}\0"
 
     text = CODE.sub(keep, text)
+    text = ROW.sub(lambda row: "- " + " \u00b7 ".join(cell.strip() for cell in re.split(r"(?<!\\)\|", row[1]) if cell.strip()), TABLE.sub("", text))
     for pattern, by in REMOVED:
         text = pattern.sub(by, text)
     found = [{**{key: value for key, value in block.items() if key != "text"}, "spans": spans(block["text"], codes)} for block in split(text)]

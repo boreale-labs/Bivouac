@@ -90,7 +90,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `.notes_blocks[]` | the same notes, to show with their bold and code: `kind` (`text`, `title`, `point`, or `step` with its `number`) and `spans[]`, each a `text` and maybe a `style` (`strong` or `code`). The texts are plain: escape them. Empty when `notes` is `null` |
 | `.versions[]` | the last five releases that have the file, newest first: `version`, `date`, `prerelease`, `page` |
 | `.sha256` | computed on the file downloaded; GitHub's own when `.opened` is `false` |
-| `.opened` | on a PlayStation: `false` for a file over 400 MB, which is not downloaded |
+| `.opened` | `false` for a file over 400 MB, which is not downloaded: nothing is said of what it holds. On a Switch, only there when `false` |
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
