@@ -193,7 +193,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
     chips = [("", catalog["console_all"], len(apps))] + [(key, catalog.get(f"cat_{key}", key), len(inside)) for key, inside in categories(apps, catalog)]
     choice = "".join(f'<label class="chip"><input type="radio" name="category" value="{key}"{"" if key else " checked"}>'
                      f'<span>{name} <small>{number}</small></span></label>' for key, name, number in chips)
-    lede = catalog["apps_lede"].replace("{date}", day(index["date"], language))
+    lede = " ".join(part for part in (catalog.get(f"system_{console}"), catalog["apps_lede"].replace("{date}", day(index["date"], language))) if part)
     only = f'<label class="only"><input type="checkbox" name="state" value="up"><span>{catalog["filter_up"]}</span></label>' if console in MARKED else ""
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["apps_for"].replace("{console}", CONSOLES[console])}</h1>\n    <p class="lede">{lede}</p>\n    {console_links(console, index["apps"], catalog, home)}\n  </section>',
@@ -423,8 +423,9 @@ def in_language(language: str) -> None:
     for console in consoles:
         words_of = lambda key: catalog[key].replace("{console}", CONSOLES[console])   # noqa: B023, E731
         path, title = f"apps/{console}/", f'{words_of("apps_for")} · Bivouac'
+        about = " ".join(part for part in (words_of("description_list"), catalog.get(f"system_{console}")) if part)      # its maker, whom people look for
         found = follow(f"{path}feed.xml", path, title, on(index["apps"], console), console)
-        write("list", path, lambda home: list_page(index, console, language, catalog, words, home), title, words_of("description_list"), extra=head(path) + found)
+        write("list", path, lambda home: list_page(index, console, language, catalog, words, home), title, about, extra=head(path) + found)
         write("all", f"{path}all/", lambda home: all_page(index, console, catalog, home), f"{CONSOLES[console]}, A – Z · Bivouac", words_of("description_list"))
     for part, key in (("companions", "mates"), ("lab", "lab")):
         write("aside", f"{part}/", lambda home: aside_page.page(index, part, language, catalog, words, home), f'{catalog[f"{key}_title"]} · Bivouac', catalog[f"{key}_lede"])   # noqa: B023

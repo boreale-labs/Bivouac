@@ -15,7 +15,7 @@ from once import EVERY, ROOT, Mark
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
-CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "n3ds": "3DS", "nds": "DS", "ps4": "PS4", "ps5": "PS5", "webos": "LG\u00a0webOS", "tizen": "Samsung\u00a0Tizen"}
+CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "n3ds": "3DS", "nds": "DS", "ps4": "PS4", "ps5": "PS5", "webos": "webOS", "tizen": "Tizen"}
 SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
