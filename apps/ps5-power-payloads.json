@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-power-payloads",
+  "name": "PS5 Power Payloads",
+  "summary": "Turns the console off or restarts it",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 1291171912,
+    "name": "MasterPS0/PS5-Power-Payloads-Project"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "reboot.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "This file restarts the console; poweroff.elf turns it off.",
+  "reviewed": "2026-12-25"
+}

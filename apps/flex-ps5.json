@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "flex-ps5",
+  "name": "FLEX",
+  "summary": "Plays the films kept on your computer",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1439181230,
+    "name": "MrRobotto512/FLEX"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "FLEX-ps5-app.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The FLEX server on a computer with Windows",
+  "reviewed": "2026-12-25"
+}

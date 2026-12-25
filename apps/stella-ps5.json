@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stella-ps5",
+  "name": "Stella PS5",
+  "summary": "Emulator for the Atari 2600, 5200, 7800 and Lynx",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 1438424683,
+    "name": "MisterTemaki/stellaPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "StellaPS5-v*-PPSA99927.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

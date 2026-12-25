@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5save",
+  "name": "PS5Save",
+  "summary": "Copies your saves to a USB drive by itself every day",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1424902321,
+    "name": "heni0xyz/PS5Save"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "backup.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A file of settings on the USB drive",
+  "features": [
+    "PS5, PS4 and emulator saves",
+    "Other files of your choice"
+  ],
+  "reviewed": "2026-12-25"
+}

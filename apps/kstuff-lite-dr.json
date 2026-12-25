@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kstuff-lite-dr",
+  "name": "kstuff-lite-dr",
+  "summary": "Kernel patches that let the PS5 run homebrew packages",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1178375741,
+    "name": "drakmor/kstuff-lite"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "kstuff.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "A test version of kstuff-lite, by another author.",
+  "reviewed": "2026-12-25"
+}

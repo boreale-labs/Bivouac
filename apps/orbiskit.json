@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "orbiskit",
+  "name": "OrbisKit",
+  "summary": "File manager with a payload launcher and tools",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "payload-launcher",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1455801822,
+    "name": "hiya1985/OrbisKit"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OrbisKit-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its page has no password: anyone on your network can open it",
+      "protect": "Use it on your own network only",
+      "quote": "The web server has no password.",
+      "source": "https://github.com/hiya1985/OrbisKit/blob/19e59033800cc6e1d77094ad49822baf0cca04f2/README.md?plain=1#L137",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "Needs a jailbroken PS4 with GoldHEN loaded",
+      "source": "https://github.com/hiya1985/OrbisKit/blob/19e59033800cc6e1d77094ad49822baf0cca04f2/README.md?plain=1#L7"
+    }
+  ]
+}

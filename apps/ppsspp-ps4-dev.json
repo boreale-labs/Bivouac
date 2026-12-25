@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ppsspp-ps4-dev",
+  "name": "PPSSPP for the PS4",
+  "summary": "PSP emulator, built on PPSSPP",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1449546167,
+    "name": "ps4-homebrew-dev/ppsspp"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-PPSS00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

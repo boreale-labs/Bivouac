@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "screentester5",
+  "name": "ScreenTester5",
+  "summary": "Fills the screen with one colour to find dead pixels",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1383322309,
+    "name": "Marice/ScreenTester5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA69420.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "reviewed": "2026-12-25"
+}

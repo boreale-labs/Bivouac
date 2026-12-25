@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "srb2-ps4",
+  "name": "SRB2-PS4",
+  "summary": "Sonic Robo Blast 2, a 3D platform game made by fans",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1412790121,
+    "name": "iHaiDeeZ/SRB2-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "SRB2-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "Install the pkg with GoldHEN's Package Installer.",
+      "source": "https://github.com/iHaiDeeZ/SRB2-PS4/blob/8ef10195b503a0faeaaf23ac1edcd3856ade51dd/README.md?plain=1#L70"
+    }
+  ]
+}

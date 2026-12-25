@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "remote-pkg-installer-nextgen",
+  "name": "Remote PKG Installer NextGen",
+  "summary": "Installs packages sent from a computer",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1435739581,
+    "name": "AldySan/ps4_remote_pkg_installer_nextgen"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "RemotePkgInstallerNextGen-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "features": [
+    "Shows the speed and the time left",
+    "Pauses and goes on"
+  ],
+  "reviewed": "2026-12-25"
+}

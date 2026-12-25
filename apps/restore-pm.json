@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "restore-pm",
+  "name": "RESTORE_PM",
+  "summary": "Puts PS5 Payload Manager back on the home screen",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1325570002,
+    "name": "KINGDKAK/RESTORE_PM"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "RESTORE_PM.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "PS5 Payload Manager",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ps5-payload-manager"
+      ],
+      "quote": "If Payload Manager is missing",
+      "source": "https://github.com/KINGDKAK/RESTORE_PM/blob/76a1fe83e78366136df1524eae0d76d6e849126b/README.md?plain=1#L7"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "np2kai-ps4",
+  "name": "NP2kai PS4",
+  "summary": "PC-98 emulator, built on NP2kai",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-98"
+  ],
+  "repository": {
+    "id": 1314537624,
+    "name": "EmiiBytee/np2kai-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-BREW00984_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN, and the BIOS and the font of a PC-98",
+  "features": [
+    "Saves where you are",
+    "USB keyboard"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- A PlayStation 4 running **GoldHEN**.",
+      "source": "https://github.com/EmiiBytee/np2kai-ps4/blob/602bd55ebc439652354e2b8bc5536c7d43b99928/README.md?plain=1#L27"
+    }
+  ]
+}

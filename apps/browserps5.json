@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "browserps5",
+  "name": "BrowserPS5 RN",
+  "summary": "Full web browser, built on WebKit",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1461506848,
+    "name": "ramalhoboss/BrowserPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "BrowserPS5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

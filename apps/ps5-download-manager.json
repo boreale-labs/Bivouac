@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ps5-download-manager",
+  "name": "PS5 Download Manager",
+  "summary": "Downloads files to the console from a link",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1480009037,
+    "name": "jpemendonca/PS5-Download-Manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-Download-Manager.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Several connections at once",
+    "Unpacks archives and installs packages"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its page has no password: anyone on your network can open it",
+      "protect": "Use it on your own network only",
+      "quote": "It has no password. Use it on a network you trust.",
+      "source": "https://github.com/jpemendonca/PS5-Download-Manager/blob/1a76df0d61582134245f61c599672145740c2440/README.md?plain=1#L71",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

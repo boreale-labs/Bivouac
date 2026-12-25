@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "prosperoai",
+  "name": "ProsperoAI",
+  "summary": "Runs language models on the console itself",
+  "category": "system",
+  "purposes": [
+    "language-model",
+    "image-generator"
+  ],
+  "repository": {
+    "id": 1353078105,
+    "name": "quatrixone/ProsperoAI"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99004.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A model that you provide",
+  "know": "Experimental.",
+  "features": [
+    "Makes pictures and sounds too",
+    "Reads its answers aloud"
+  ],
+  "reviewed": "2026-12-25"
+}

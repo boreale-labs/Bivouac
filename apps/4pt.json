@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "4pt",
+  "name": "4PT",
+  "summary": "Homebrew store that takes several lists",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 445634446,
+    "name": "victorrjimenezz/PS4-4PT"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-PAPT00260_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

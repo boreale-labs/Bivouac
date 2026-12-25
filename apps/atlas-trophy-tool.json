@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "atlas-trophy-tool",
+  "name": "Atlas Trophy Tool",
+  "summary": "Shows and unlocks the trophies of your games",
+  "category": "saves",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1446395029,
+    "name": "Pauloxzak/atlas-trophy-tool"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Atlas-Trophy-Tool-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "The console may send the changed trophies to PSN.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- GoldHEN running with its FTP server enabled on the console.",
+      "source": "https://github.com/Pauloxzak/atlas-trophy-tool/blob/9d54476711be00ea82a5a0654cc4d37f7a206aa5/README.md?plain=1#L10"
+    }
+  ]
+}

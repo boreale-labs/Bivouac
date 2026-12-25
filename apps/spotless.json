@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spotless",
+  "name": "Spotless",
+  "summary": "Lets the Spotify app sign in without a PSN account",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1426170291,
+    "name": "abhi245y/spotless"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Spotless.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "The Spotify app, on firmware 12.00 or later",
+  "reviewed": "2026-12-25"
+}

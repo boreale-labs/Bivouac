@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "garlic-save-companion",
+  "name": "Garlic Save Companion",
+  "summary": "Copies your saves to a USB drive and puts them back",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1475315767,
+    "name": "earthonion/garlic-save-companion"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99137.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nanodns-encore",
+  "name": "nanoDNS Encore",
+  "summary": "Blocks the servers of the console's maker, and ads",
+  "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
+  "repository": {
+    "id": 1464149420,
+    "name": "niakw/nanoDNS-Encore"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "nanodns.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Made for firmware 13.60.",
+  "reviewed": "2026-12-25"
+}

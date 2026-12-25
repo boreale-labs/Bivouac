@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "psswanstation",
+  "name": "PSSwanStation",
+  "summary": "PlayStation emulator, built on SwanStation",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1405323887,
+    "name": "Press5elect/PSSwanStation"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PSSwanStation-PS5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "SwanStation"
+      },
+      "quote": "PSSwanStation brings **SwanStation** — the libretro fork of DuckStation — to PS5 as a standalone homebrew title",
+      "source": "https://github.com/Press5elect/PSSwanStation/blob/c3b7a40ec1b349362162ba9c0ea68c9e75954a74/README.md?plain=1#L8"
+    }
+  ]
+}

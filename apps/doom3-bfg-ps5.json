@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "doom3-bfg-ps5",
+  "name": "Doom 3 BFG for PS5",
+  "summary": "Doom 3 BFG Edition on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1419788657,
+    "name": "griches/PS5_Doom3"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Doom3BFG-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The data files of Doom 3 BFG Edition",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps4hub",
+  "name": "PS4Hub",
+  "summary": "Installs packages from an NTFS drive and sorts the home screen",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1470996066,
+    "name": "laroping/ps4hub"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4hub.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Its author has not tried the rebuilding of the game list: it can damage it.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "orbisrpc",
+  "name": "orbisRPC",
+  "summary": "Shows on Discord the game you are playing",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1387827718,
+    "name": "SirHumza/orbisRPC"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "orbisRPC-setup-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- Jailbroken PS4 running GoldHEN.",
+      "source": "https://github.com/SirHumza/orbisRPC/blob/88cae766c24f64392e68bc09b6b9927ed4aa8048/README.md?plain=1#L43"
+    }
+  ]
+}

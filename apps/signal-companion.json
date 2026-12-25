@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "signal-companion",
+  "name": "Signal Companion",
+  "summary": "Sets the colour of the console's light and its startup tune",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 1422502068,
+    "name": "Marice/ps5-signal-companion"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA69426.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

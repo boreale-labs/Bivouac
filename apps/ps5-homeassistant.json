@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5-homeassistant",
+  "name": "ps5-homeassistant",
+  "summary": "Makes the PS5 a device of Home Assistant",
+  "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1424743220,
+    "name": "Marice/ps5-homeassistant"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-homeassistant.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Home Assistant and an MQTT server",
+  "features": [
+    "Temperatures, power and the game being played",
+    "Shows its notifications on the TV"
+  ],
+  "reviewed": "2026-12-25"
+}

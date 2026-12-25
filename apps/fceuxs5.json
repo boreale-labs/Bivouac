@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "fceuxs5",
+  "name": "fceuxs5",
+  "summary": "NES emulator, built on FCEUX",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1464832799,
+    "name": "Richie133/fceuxs5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "fceuxs5-v*-PPSA51855.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "FCEUX",
+        "url": "https://github.com/TASEmulators/fceux"
+      },
+      "quote": "An NES and Famicom emulator for jailbroken PS5 consoles, built on **[FCEUX](https://github.com/TASEmulators/fceux)**.",
+      "source": "https://github.com/Richie133/fceuxs5/blob/6a05b220087cb9a8712ccab67ca463dd5b71e7f7/README.md?plain=1#L3"
+    }
+  ]
+}

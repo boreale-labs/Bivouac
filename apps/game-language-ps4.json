@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "game-language-ps4",
+  "name": "Game Language",
+  "summary": "Chooses the language that PS4 games start in",
+  "category": "mods",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 1456850143,
+    "name": "Jorditomasg/ps4-game-language"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "GameLanguage-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- [GoldHEN](https://github.com/GoldHEN/GoldHEN) with the plugin loader on",
+      "source": "https://github.com/Jorditomasg/ps4-game-language/blob/e0aefc4595c9b87a09c85e7c021c55f9ca2af8bb/README.md?plain=1#L11"
+    }
+  ]
+}

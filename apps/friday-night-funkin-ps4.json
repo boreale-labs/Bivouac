@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "friday-night-funkin-ps4",
+  "name": "Friday Night Funkin' PS4",
+  "summary": "Rhythm game: win the song duels",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 682361144,
+    "name": "marcussacana/FridayNightFunkin"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-BREW01859_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "A port made by a fan, not by the game's team.",
+  "reviewed": "2026-12-25"
+}

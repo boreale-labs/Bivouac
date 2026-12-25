@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tabshifter",
+  "name": "PS5 TabShifter",
+  "summary": "Moves apps between the Games and Media tabs",
+  "category": "launchers",
+  "purposes": [
+    "game-hiding"
+  ],
+  "repository": {
+    "id": 1418318971,
+    "name": "xvvulcanvx/PS5-TabShifter"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "TabShifter.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Hides the console's apps that you do not use",
+    "Can be removed from the home screen"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tvhp",
+  "name": "tvhp",
+  "summary": "Watches the TV channels of your Tvheadend server",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1432299204,
+    "name": "ps4-homebrew-dev/tvhp"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "tvhp-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Tvheadend server, 4.2 or newer",
+  "know": "It also works on a PS5.",
+  "reviewed": "2026-12-25"
+}

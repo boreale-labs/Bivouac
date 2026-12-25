@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nexo-x4",
+  "name": "Nexo X4",
+  "summary": "Xbox cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1422771851,
+    "name": "giruai/nexo-x4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Nexo-X4-v*-ps4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "An Xbox account with cloud gaming",
+  "reviewed": "2026-12-25"
+}

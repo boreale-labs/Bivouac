@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-account-tools",
+  "name": "PS5 Account Tools",
+  "summary": "Activates the console's local accounts without a network",
+  "category": "system",
+  "purposes": [
+    "account-activation",
+    "profile-pictures"
+  ],
+  "repository": {
+    "id": 1296711074,
+    "name": "MangoScango/ps5-account-tools"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-account-tools-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Block the access to PSN, or the console may notice that you are not signed in.",
+  "features": [
+    "Makes Remote Play possible without PSN",
+    "Changes the picture of a profile"
+  ],
+  "reviewed": "2026-12-25"
+}

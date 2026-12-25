@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "etahen-gronedwaffel",
+  "name": "etaHEN Unified (GronedWaffel)",
+  "summary": "etaHEN for newer firmware, by another author",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1396834661,
+    "name": "GronedWaffel/etahen-11.00-13.60"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "etaHEN-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "It is not an official version of etaHEN. The files are named after the firmware they are for.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pizza-hen",
+  "name": "PIZZA HEN",
+  "summary": "Lets the PS5 run homebrew, with a toolbox",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1329301801,
+    "name": "Michele-M-Media/PIZZA-HEN"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PIZZA-HEN-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Experimental.",
+  "reviewed": "2026-12-25"
+}

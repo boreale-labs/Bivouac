@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aj-geforce-now",
+  "name": "AJ GeForce NOW",
+  "summary": "GeForce NOW cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1408066526,
+    "name": "AJfiles/AJ-GeforceNow-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "AJ-GeforceNowPS4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "reviewed": "2026-12-25"
+}

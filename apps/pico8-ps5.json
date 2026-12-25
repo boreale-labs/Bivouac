@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pico8-ps5",
+  "name": "PICO-8 for PS5",
+  "summary": "Runs the official PICO-8 on the PS5",
+  "category": "games",
+  "purposes": [
+    "emulator-pico-8"
+  ],
+  "repository": {
+    "id": 1400612959,
+    "name": "RafaelNGP/pico8-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99808.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "PICO-8 for Linux, bought from its author",
+  "reviewed": "2026-12-25"
+}

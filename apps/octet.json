@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "octet",
+  "name": "octet",
+  "summary": "Adds up to four other controllers to the PS5",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1407270471,
+    "name": "sub0x00001/octet"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "octet-?.?.?.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Through an 8BitDo adapter or an Xbox 360 receiver",
+    "Rumble in PS4 games"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ps5-tailscale",
+  "name": "Tailscale for PS5",
+  "summary": "Reaches the PS5 from anywhere through Tailscale",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1401892793,
+    "name": "holdmysocks/ps5-tailscale"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "tailscale-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A Tailscale account",
+  "features": [
+    "Remote Play without opening your router",
+    "Streams from a computer far away"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its page has no password until you set one",
+      "protect": "Set a password as soon as you start it",
+      "quote": "The status page and its controls have no password until you set one.",
+      "source": "https://github.com/holdmysocks/ps5-tailscale/blob/872a4e9e9b25fa2605ed21a0c59161654cd24715/README.md?plain=1#L472",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

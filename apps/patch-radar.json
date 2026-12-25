@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "patch-radar",
+  "name": "Patch Radar",
+  "summary": "Tells you when a game has a newer version",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1485987247,
+    "name": "Anostraca/patch-radar-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99562.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "It downloads nothing.",
+  "reviewed": "2026-12-25"
+}

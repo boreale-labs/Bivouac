@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fgg-playpods",
+  "name": "FGG-PlayPods",
+  "summary": "Plays the PS5's sound on Bluetooth headphones",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1389469059,
+    "name": "FGGstore/FGG-PlayPods"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "fgg-playpods.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Experimental.",
+  "reviewed": "2026-12-25"
+}

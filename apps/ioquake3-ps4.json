@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ioquake3-ps4",
+  "name": "ioQuake3 PS4",
+  "summary": "Quake III Arena on the ioquake3 engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1225892267,
+    "name": "Mayo1970/ioQuake3-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-QUAK03000_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The data files of Quake III Arena",
+  "know": "The release has a file of its own for Team Arena, Open Arena and Elite Force.",
+  "features": [
+    "Online play",
+    "Against the console too"
+  ],
+  "reviewed": "2026-12-25"
+}

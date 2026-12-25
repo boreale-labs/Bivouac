@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "omega-dashboard",
+  "name": "Omega",
+  "summary": "Replaces the home screen, with a homebrew store",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1403295870,
+    "name": "TheCriicom/omega-dashboard"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "omega-installer.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Music, radio and a phone as remote control",
+    "Voice chat with friends"
+  ],
+  "reviewed": "2026-12-25"
+}

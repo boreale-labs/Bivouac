@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ruffle-ps5",
+  "name": "Ruffle Flash PS5",
+  "summary": "Plays Flash games and animations, with Ruffle",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1402139597,
+    "name": "ZiZc3/Ruffle-Flash-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA68091.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Any button can stand for a key or a click",
+    "USB mouse and keyboard"
+  ],
+  "reviewed": "2026-12-25"
+}

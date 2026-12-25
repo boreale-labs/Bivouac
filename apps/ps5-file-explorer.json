@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-file-explorer",
+  "name": "PS5 File Explorer",
+  "summary": "Manages the console's files from a browser",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "file-server"
+  ],
+  "repository": {
+    "id": 1259678363,
+    "name": "juma-sayeh/PS5-File-Explorer"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "file-explorer.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

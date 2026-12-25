@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prospero-disk",
+  "name": "Prospero Disk",
+  "summary": "Shows what takes up the space on the console",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1470855948,
+    "name": "leolobato/prospero-disk"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "prospero-disk-*.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Drawn as rings, next to a sorted list",
+    "Deletes what you choose, after asking twice"
+  ],
+  "reviewed": "2026-12-25"
+}

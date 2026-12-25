@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "r2retro",
+  "name": "R2RETRO",
+  "summary": "Emulator for the N64, SNES, NES and Game Boy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64",
+    "emulator-snes",
+    "emulator-nes",
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1407624333,
+    "name": "R2two/R2RETRO"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "R2RETRO-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Experimental.",
+  "features": [
+    "One library for all of them",
+    "Downloads the covers"
+  ],
+  "reviewed": "2026-12-25"
+}

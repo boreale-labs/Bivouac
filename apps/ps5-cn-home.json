@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-cn-home",
+  "name": "ps5-cn-home",
+  "summary": "Puts a Japanese PS5 in Chinese, then goes back to the home screen",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1480098810,
+    "name": "diyforfun/ps5-cn-home"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-chs.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "This file is for simplified Chinese; ps5-cht.elf is for traditional Chinese.",
+  "reviewed": "2026-12-25"
+}

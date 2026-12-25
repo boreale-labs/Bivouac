@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "orbit-ps4",
+  "name": "ORBIT",
+  "summary": "Text and voice chat between PS3 and PS4",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1457885573,
+    "name": "C2V4ZA/ORBIT"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ORBIT-PS4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "features": [
+    "Friends and communities",
+    "No PSN account needed"
+  ],
+  "reviewed": "2026-12-25"
+}

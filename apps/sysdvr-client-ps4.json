@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "sysdvr-client-ps4",
+  "name": "SysDVR for PS4",
+  "summary": "Shows a Switch on the TV, through the PS4",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1434266065,
+    "name": "ayka-667/SysDVRClient-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-SDVR00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Switch with SysDVR",
+  "know": "Its author has not yet tried it on a real PS4.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "sysdvr"
+      ],
+      "quote": "The Switch runs the SysDVR sysmodule and streams its screen and sound over Wi-Fi or a USB cable.",
+      "source": "https://github.com/ayka-667/SysDVRClient-PS4/blob/4bc8a9f69fcf30420543f675143c116f5abd2730/README.md?plain=1#L5"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-date-time-sync",
+  "name": "PS5 Time & Date Sync",
+  "summary": "Sets the PS5's clock when its battery is flat",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1345054472,
+    "name": "kerrdec97/ps5-date-time-sync"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-date-time-sync.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

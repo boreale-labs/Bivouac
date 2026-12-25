@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mira",
+  "name": "Mira",
+  "summary": "Lets the PS4 run homebrew, on old firmware",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 194936883,
+    "name": "OpenOrbis/mira-project"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "MiraLoader_Orbis_MIRA_PLATFORM_ORBIS_BSD_672.bin",
+      "kind": "bin"
+    }
+  ],
+  "know": "This file is for firmware 6.72; the release has another for 5.05.",
+  "reviewed": "2026-12-25"
+}

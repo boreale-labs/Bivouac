@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "beetle-pce-ps5",
+  "name": "Beetle PCE PS5",
+  "summary": "PC Engine emulator, CD games included",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-engine"
+  ],
+  "repository": {
+    "id": 1422267462,
+    "name": "MisterTemaki/beetlepcePS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "BeetlePCEPS5-v*-PPSA99925.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A System Card for the CD games",
+  "reviewed": "2026-12-25"
+}

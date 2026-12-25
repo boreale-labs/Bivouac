@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mundocraft",
+  "name": "MundoCraft",
+  "summary": "Block-building game, with the Luanti engine",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1431800357,
+    "name": "giruai/mundocraft-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "MundoCraft-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Experimental.",
+  "reviewed": "2026-12-25"
+}

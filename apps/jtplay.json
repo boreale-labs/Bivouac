@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jtplay",
+  "name": "jtplay",
+  "summary": "Video player for the console, a NAS and a media server",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1432588225,
+    "name": "ps4-homebrew-dev/jtplay"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "jtplay-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "It also works on a PS5.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "svt-play-ps5",
+  "name": "SVT Play",
+  "summary": "Watches the Swedish public television SVT",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1323268400,
+    "name": "ps5-payload-dev/svtplay"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "svtplay-install.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Most programmes can be watched from Sweden only.",
+  "reviewed": "2026-12-25"
+}

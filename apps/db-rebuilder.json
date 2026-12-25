@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "db-rebuilder",
+  "name": "DB-REbuilder",
+  "summary": "Brings back the apps missing from the PS4's menu",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1298291028,
+    "name": "m2k7m/DB-REbuilder"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "db-rebuilder-v*.bin",
+      "kind": "bin"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

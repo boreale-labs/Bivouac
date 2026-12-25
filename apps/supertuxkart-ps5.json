@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "supertuxkart-ps5",
+  "name": "SuperTuxKart for PS5",
+  "summary": "The free kart racing game SuperTuxKart",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1416110373,
+    "name": "Marice/stk-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA69421.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "A first test version, without online play.",
+  "reviewed": "2026-12-25"
+}

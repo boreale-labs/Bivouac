@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "spot5",
+  "name": "Spot5",
+  "summary": "Spotify client",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1418784057,
+    "name": "abhi245y/spot5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99061.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A Spotify account",
+  "know": "It is not made by Spotify.",
+  "features": [
+    "Library, playlists and artists",
+    "No PSN account needed"
+  ],
+  "reviewed": "2026-12-25"
+}

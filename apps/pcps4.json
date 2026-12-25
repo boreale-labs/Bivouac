@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pcps4",
+  "name": "PCPS4",
+  "summary": "Runs Windows games, with Wine",
+  "category": "launchers",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1438386389,
+    "name": "Skysbed/PCPS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PCPS4-launcher-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Experimental: most games do not start yet.",
+  "reviewed": "2026-12-25"
+}

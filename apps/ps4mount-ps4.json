@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ps4mount-ps4",
+  "name": "PS4Mount PS4",
+  "summary": "Runs packages from a USB drive without installing them",
+  "category": "files",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1425083500,
+    "name": "Vld439/PS4Mount-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4mount-panel.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "A test version: back up your saves first.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "ps4mount"
+      ],
+      "quote": "PS4Mount PS4 is a PS4-only port of [PS4Mount](https://github.com/gasb07/ps4mount) by **gasb07** (for the PS5).",
+      "source": "https://github.com/Vld439/PS4Mount-PS4/blob/a5eadb64e16dfbbd78ff46d8218660a68d30b9e8/README.md?plain=1#L11"
+    }
+  ]
+}

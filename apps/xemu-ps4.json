@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xemu-ps4",
+  "name": "xemu for PS4",
+  "summary": "Emulator of the first Xbox, built on xemu",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1420490527,
+    "name": "iHaiDeeZ/xemu-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "xemu-ps4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Its author has stopped working on it: most games are too slow.",
+  "reviewed": "2026-12-25"
+}

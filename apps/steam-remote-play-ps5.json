@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "steam-remote-play-ps5",
+  "name": "Steam Remote Play for PS5",
+  "summary": "Plays your computer's Steam games on the PS5",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1413584341,
+    "name": "jmelovich/Steam-Link-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99350.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A computer with Steam on the same network",
+  "know": "It is not made by Valve.",
+  "reviewed": "2026-12-25"
+}

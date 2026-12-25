@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "serious-sam-ps4",
+  "name": "Serious Sam PS4",
+  "summary": "Serious Sam: The First Encounter from its open engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1452577223,
+    "name": "JarnoVos/SeriousSamPS4-RADV"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-SSAM00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of the game",
+  "know": "The release has another file for The Second Encounter.",
+  "reviewed": "2026-12-25"
+}

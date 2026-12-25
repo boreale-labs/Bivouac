@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps4-bluetooth-audio",
+  "name": "PS4 Bluetooth Audio",
+  "summary": "Plays the PS4's sound on Bluetooth headphones",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1449844939,
+    "name": "vypr/ps4-bluetooth-audio"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "BTA-Audio-*.bin",
+      "kind": "bin"
+    }
+  ],
+  "know": "Tried by its author on firmware 14.00 only.",
+  "reviewed": "2026-12-25"
+}

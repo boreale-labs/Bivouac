@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-mp-ps4",
+  "name": "Moonlight MP",
+  "summary": "Plays your computer's games, for up to four players",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1446945164,
+    "name": "natkokrasevac/moonlight-mp-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "moonlight-mp-ps4_*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A computer with Sunshine",
+  "reviewed": "2026-12-25"
+}

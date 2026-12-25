@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "breeze",
+  "name": "Breeze",
+  "summary": "Sets how fast the PS5's fan turns at each temperature",
+  "category": "system",
+  "purposes": [
+    "fan-control"
+  ],
+  "repository": {
+    "id": 1422666896,
+    "name": "MiladRTX/Breeze"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "breeze.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Keep an eye on the temperatures.",
+  "features": [
+    "Settings on the console or in a browser",
+    "Temperatures of the last 24 hours"
+  ],
+  "reviewed": "2026-12-25"
+}

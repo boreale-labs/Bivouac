@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "pscloud",
+  "name": "PSCloud",
+  "summary": "Backs up your saves to your own cloud",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1410654974,
+    "name": "bc160201983/ps5-cloud-save"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pscloud-dashboard.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "When you close a game or every night",
+    "Keeps two PS5s in step"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its page has no password: anyone on your network can open it",
+      "protect": "Use it on your own network only",
+      "quote": "Anyone on your home network can open it, so never expose",
+      "source": "https://github.com/bc160201983/ps5-cloud-save/blob/b85b99c082243212e613b68790736348c75d448e/README.md?plain=1#L194",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "isshelf",
+  "name": "isShelf",
+  "summary": "Library for the games of your emulators",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1432701111,
+    "name": "Iswebro/console-shelf-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99541.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "A first test version.",
+  "reviewed": "2026-12-25"
+}

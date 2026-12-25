@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "pshare-ps4",
+  "name": "PShare for PS4",
+  "summary": "Sends your screenshots and clips to Discord, Telegram and others",
+  "category": "network",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1415982959,
+    "name": "Fraudware/PShare-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PShare-PS4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "What you send can be seen by anyone who has its link.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "pshare"
+      ],
+      "quote": "from the console. It's a port of **PShare 1.0 for PS5 by StonedModder** to",
+      "source": "https://github.com/Fraudware/PShare-PS4/blob/a39ae4dbfa3800c652f8e3612936452f4b16c6ba/README.md?plain=1#L5"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- A jailbroken PS4 with **GoldHEN** enabled.",
+      "source": "https://github.com/Fraudware/PShare-PS4/blob/a39ae4dbfa3800c652f8e3612936452f4b16c6ba/README.md?plain=1#L11"
+    }
+  ]
+}

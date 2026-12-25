@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "adlesstube-installer",
+  "name": "AdlessTube Installer",
+  "summary": "Skips the ads and the sponsored parts of the YouTube app",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1442993581,
+    "name": "FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-SBCK00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "- Install/update the PRX and manage its GoldHEN & nexHEN `plugins.ini` entry.",
+      "source": "https://github.com/FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer/blob/d76692c737dafe0c6b346bff026cc56d04b162f0/README.md?plain=1#L22"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cd-player",
+  "name": "CD Player",
+  "summary": "Plays audio CDs",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1418164288,
+    "name": "LoZazaMastro/CD-Player"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98427.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A USB CD drive",
+  "reviewed": "2026-12-25"
+}

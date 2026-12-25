@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-backup-center",
+  "name": "PS5 Backup Center",
+  "summary": "Backs up and compares games and saves between consoles",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1455647599,
+    "name": "consolecenterstudio/ps5-backup-center"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99950.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "To a USB drive, a NAS or another PS5",
+    "On the console or in a browser"
+  ],
+  "reviewed": "2026-12-25"
+}

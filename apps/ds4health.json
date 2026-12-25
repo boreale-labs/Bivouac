@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds4health",
+  "name": "DS4Health",
+  "summary": "Tests a DualShock 4: sticks, buttons, touchpad and rumble",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1475015508,
+    "name": "albertolicea00/DS4Health"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-BREW00437_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "omnipad-ce",
+  "name": "OmniPad CE",
+  "summary": "Plays on the PS5 with Xbox, 8BitDo, Switch and other controllers",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1430308846,
+    "name": "jpemendonca/OmniPad-CE"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OmniPad-CE.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "By USB or with a wireless receiver",
+    "Bluetooth through a USB adapter"
+  ],
+  "reviewed": "2026-12-25"
+}

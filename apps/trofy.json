@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "trofy",
+  "name": "Trofy",
+  "summary": "Shows your games, your play time and your trophies",
+  "category": "system",
+  "purposes": [
+    "play-times",
+    "achievements"
+  ],
+  "repository": {
+    "id": 1460915465,
+    "name": "eudanh/Trofy"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA09111.zip",
+      "kind": "app"
+    }
+  ],
+  "features": [
+    "Your screenshots and clips too",
+    "Opens on a phone or a computer"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "play-4-now",
+  "name": "Play 4 Now",
+  "summary": "GeForce NOW cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1475026846,
+    "name": "J04N-57/Play_4_Now"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PLAY4NOWPS400001_*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "reviewed": "2026-12-25"
+}

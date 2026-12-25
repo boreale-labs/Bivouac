@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "flycast-ps4-dev",
+  "name": "Flycast for PS4",
+  "summary": "Dreamcast and Naomi emulator, built on Flycast",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast",
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1449392911,
+    "name": "ps4-homebrew-dev/flycast"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-FLYH00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

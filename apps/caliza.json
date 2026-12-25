@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "caliza",
+  "name": "Caliza",
+  "summary": "PlayStation 2 emulator, built on PCSX2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps2"
+  ],
+  "repository": {
+    "id": 1473140945,
+    "name": "felipebasurto/caliza"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "caliza-v*-ps4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The BIOS of your own PlayStation 2",
+  "know": "Experimental: back up your saves first.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiliwili-ps5",
+  "name": "wiliwili (PS5)",
+  "summary": "Bilibili client",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1423894023,
+    "name": "carlchina/wiliwili"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "wiliwili-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
