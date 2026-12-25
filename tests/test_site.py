@@ -15,6 +15,8 @@ import source  # noqa: E402
 LIBRARY = (ROOT / "library" / "boreale-site" / "boreale_site").is_dir()
 if LIBRARY:
     import build_site
+    import once
+    import whole
 
 
 def file(console="switch", status="up-to-date", **more) -> dict:
@@ -45,8 +47,9 @@ class Building(unittest.TestCase):
             build_site.build(out, build_site.read(data), data)
         return out
 
-    def sheet(self, one: dict, language="") -> str:
-        return (self.build(one) / language / "app" / one["id"] / "index.html").read_text(encoding="utf-8")
+    def sheet(self, one: dict, language="en-US") -> str:
+        """The whole of it, as a browser puts it together."""
+        return whole.page(self.build(one), f"app/{one['id']}/", language)
 
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
@@ -81,8 +84,9 @@ class Site(Building):
                       '<ul><li>One</li><li><code>--a &lt;b&gt;</code></li></ul><ol><li value="2">Two</li></ol>', page)
 
     def test_authors_find_their_sheet_and_the_forms(self):
-        page = (self.build(app()) / "yours" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('data-apps="{&quot;example/lamp&quot;:[&quot;lamp&quot;,&quot;Lamp&quot;]}"', page)
+        out = self.build(app())
+        page = (out / "yours" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(whole.read(out / "apps" / "repositories.json"), {"schema": 1, "apps": {"example/lamp": ["lamp", "Lamp"]}})
         for template in ("propose", "correct", "withdraw"):
             self.assertIn(f'<a class="button" href="https://github.com/boreale-labs/Bivouac/issues/new?template={template}.yml"', page)
 
@@ -117,8 +121,10 @@ class Site(Building):
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
         lamp, moth = (next(row for row in page.split("<li") if f"app/{name}/" in row) for name in ("lamp", "moth"))
         self.assertIn("Security risk", lamp)
-        self.assertIn('data-level="2"', lamp)
-        self.assertNotIn("risk", re.sub(r'data-risk="\d+"', "", moth))
+        self.assertNotIn("risk", moth)
+        facts = {one["id"]: one for one in whole.read(out / "apps" / "switch" / "rows.json")["apps"]}
+        self.assertEqual((facts["lamp"]["level"], facts["lamp"]["danger"]), (2, True))
+        self.assertNotIn("danger", facts["moth"])
         self.assertIn('name="risk"', page)
         self.assertIn('value="level"', page)
 
@@ -134,7 +140,7 @@ class Site(Building):
 
     def test_an_index_older_than_the_scale_shows_nothing_of_it(self):
         out = self.build(app())
-        page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        page = whole.page(out, "app/lamp/")
         self.assertNotIn('id="quality"', page)
         self.assertNotIn('id="changes"', page)
         self.assertNotIn('name="level"', (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
@@ -143,16 +149,16 @@ class Site(Building):
         old = app("lamp", upkeep={"state": "archived", "crashes": False}, links={"replacements": [
             {"id": "torch", "how": "successor", "quote": "Use <Torch>", "source": "https://github.com/example/lamp/issues/1"}, {"id": "gone", "how": "fork"}, {"name": "Sun", "how": "later"}]})
         out = self.build(old, app("torch"))
-        page = (out / "app/lamp/index.html").read_text(encoding="utf-8")
+        page = whole.page(out, "app/lamp/")
         block = page[page.index('class="instead"'):].split("</section>")[0]
         self.assertIn('/app/torch/"', block)
         self.assertIn("Use &lt;Torch&gt;", block)
         self.assertEqual(block.count("<li>"), 1)
-        self.assertNotIn('class="instead"', (out / "app/torch/index.html").read_text(encoding="utf-8"))
+        self.assertNotIn('class="instead"', whole.page(out, "app/torch/"))
 
     def test_the_consoles_of_one_project_are_a_switch(self):
         out = self.build(app("four", file("ps4", None, kind="pkg"), links={"versions": [{"id": "five"}]}), app("five", file("ps5", None, kind="elf")))
-        page = (out / "app/four/index.html").read_text(encoding="utf-8")
+        page = whole.page(out, "app/four/")
         self.assertRegex(page, r'versions-pick[^>]*><a href="[^"]*app/four/" aria-current="page">PS4</a><a href="[^"]*app/five/">PS5</a>')
 
     def test_what_it_needs_is_named_once_enough(self):
@@ -161,15 +167,44 @@ class Site(Building):
 
     def test_an_author_has_a_page(self):
         port = app("port", links={"port_of": [{"name": "Game"}]})
-        out = self.build(app(authors=[{"login": "Friend"}, {"login": "Guest"}]), port, app("torch", authors=[{"login": "Friend"}]))
-        page = (out / "author/example/index.html").read_text(encoding="utf-8")
+        out = self.build(app(authors=[{"login": "Friend"}]), port)
+        page = whole.page(out, "author/example/")
         self.assertLess(page.index('id="own"'), page.index('id="others"'))
-        self.assertIn('id="shared"', (out / "author/friend/index.html").read_text(encoding="utf-8"))
-        sheet = (out / "app/lamp/index.html").read_text(encoding="utf-8")
-        self.assertIn('author/friend/"', sheet)
-        self.assertIn('href="https://github.com/Guest"', sheet)
-        self.assertFalse((out / "author/guest").exists())
+        # Of a single homebrew, its sheet says it all: the name leads to the account.
+        self.assertFalse((out / "author/friend").exists())
+        self.assertIn('href="https://github.com/Friend"', whole.page(out, "app/lamp/"))
+        self.assertIn('href="../../author/example/"', whole.page(out, "app/lamp/"))
+        out = self.build(app(authors=[{"login": "Friend"}]), app("torch", authors=[{"login": "Friend"}]))
+        self.assertIn('id="shared"', whole.page(out, "author/friend/"))
         self.assertIn('author/example/"', (out / "authors/index.html").read_text(encoding="utf-8"))
+
+    def test_what_is_written_once_reads_as_each_language_would_write_it(self):
+        lamp = app("lamp", file(inside=self.INSIDE, notes_blocks=[{"kind": "text", "spans": [{"text": "50 % \x91of\x94 {n}"}]}]), file("switch2", "may-crash"), life=self.LIFE, authors=[{"login": "Friend"}],
+                   **{key: value for key, value in self.rated(risks=[self.RISK], read="abc", reach="storage", changes=[]).items() if key in ("quality", "risks", "reviewed", "touches")})
+        out = self.build(lamp, app("torch"))
+        shown = build_site.read(out.parent / "data")
+        catalogs = build_site.texts()
+        for language in build_site.CODES:
+            words, said = whole.read(out / build_site.folder(language) / "words.json"), whole.read(out / build_site.folder(language) / "texts.json")["said"]
+            for one in shown["apps"]:
+                there = build_site.sheet_page.rest(one, shown, language, catalogs[language], "HOME/" + build_site.folder(language))
+                every = build_site.sheet_page.rest(one, shown, once.EVERY, once.Words(catalogs["en-US"]), once.HOME)
+                for part, written in there.items():
+                    with self.subTest(language=language, app=one["id"], part=part):
+                        got = once.told(every[part], words, said, "HOME/" + build_site.folder(language), "HOME/")
+                        self.assertEqual(got, written)
+        self.assertNotIn("\x91", (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8"))
+
+    def test_a_list_has_its_first_rows_and_the_way_to_the_others(self):
+        many = [app(f"lamp-{at}") for at in range(build_site.FIRST + 2)]
+        out = self.build(*many)
+        page = (out / "fr" / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(page.count('<li class="app"'), build_site.FIRST)
+        self.assertIn(f'data-total="{len(many)}"', page)
+        self.assertIn('apps/switch/all/"', page)
+        self.assertEqual(len(re.findall(r'href="[^"]*app/lamp-\d+/"', (out / "fr" / "apps" / "switch" / "all" / "index.html").read_text(encoding="utf-8"))), len(many))
+        self.assertEqual(len(whole.read(out / "apps" / "switch" / "rows.json")["apps"]), len(many))
+        self.assertIn('<p class="more-of" hidden>', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
     def test_the_scale_has_its_page(self):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
@@ -252,7 +287,7 @@ class Site(Building):
 
     def test_two_modules_of_one_number_are_told_apart(self):
         out = self.build(app("lamp", links={"conflicts": [{"id": "torch", "same_module": True, "computed": True}]}), app("torch"))
-        page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        page = whole.page(out, "app/lamp/")
         self.assertRegex(page, r'Not together with</span></dt><dd><ul class="mates"><li><a class="mate" href="../../app/torch/">')
         self.assertIn("the console only keeps one", page)
 
@@ -260,7 +295,7 @@ class Site(Building):
         icon, shot = "pictures/lamp/icon.webp", {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630}
         lamp = app(pictures={"icon": {"file": icon, "source": None, "hue": 40}, "shots": [shot, {**shot, "file": "../secret.webp"}]})
         out = self.build(lamp, pictures=(icon, shot["file"], shot["small"]))
-        page = (out / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        page = whole.page(out, "app/lamp/", "fr")
         self.assertTrue((out / icon).is_file())
         self.assertIn('class="sky sky-own h-40"', page)
         self.assertIn('src="../../../pictures/lamp/icon.webp"', page)

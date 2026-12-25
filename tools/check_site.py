@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks the built site: its links, texts and policy (boreale-site's checks), its
 languages, that a sheet only sends to GitHub, and the files other programs read
-against their JSON Schemas.
+against their JSON Schemas; then its weight, against what GitHub Pages takes.
 
     tools/check_site.py <site-dir>
 
@@ -9,8 +9,11 @@ A summary with no translation is a warning, not an error: a sheet can be added i
 English, and its page says so to the browser (lang="en").
 """
 import json
+import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 import build_site  # noqa: I001  (it finds library/boreale-site)
 import boreale_site as boreale
@@ -19,8 +22,16 @@ import open_data
 import quality
 import sheets
 import source
+import whole
 
 BUDGET = 700 * 1024          # what a page may load at once
+SLIM = ("app/*", "*/app/*", "author/*", "*/author/*")   # pages frame.js completes: whole.py puts them together
+LIMIT = 1_000_000_000        # bytes: GitHub Pages takes no larger site
+WARNED, STOPPED = .6, .85    # parts of it: from there a warning, then an error
+AIM = 3000                   # the homebrews the site must have room for
+EACH = 235 * 1024            # what one homebrew may weigh, its pictures apart, in every language
+# What grows with their number: not a list's first page nor its feed, which stop at so many.
+GROWS = ("app", "apps", "author", "authors", "share", "badge", "api", "search")
 
 
 def untranslated() -> list:
@@ -29,24 +40,81 @@ def untranslated() -> list:
     return [(code, sorted(wanted - set(words))) for code, words in build_site.summaries().items() if code != "en-US" and wanted - set(words)]
 
 
+def together(out: Path, site) -> list:
+    """The slim pages as a browser completes them: every sheet in English; in each other language, one."""
+    errors, sheets_ = [], sorted(path.name for path in (out / "app").iterdir())
+    authors = sorted(path.name for path in (out / "author").iterdir()) if (out / "author").is_dir() else []
+    wanted = [("en-US", f"app/{name}/") for name in sheets_] + [(code, f"app/{sheets_[at % len(sheets_)]}/") for at, code in enumerate(build_site.CODES)]
+    wanted += [("en-US", f"author/{name}/") for name in authors if "http-equiv=\"refresh\"" not in (out / "author" / name / "index.html").read_text(encoding="utf-8")]
+    for language, path in wanted:
+        name, page = f"{boreale.folder(language)}{path}", check.Page(site)
+        page.feed(whole.page(out, path, language))
+        errors += [f"{name} (whole): {problem}" for problem in (*page.problems, *check.chrome_problems(page, site, True))]
+        for _, address in page.links:
+            url = urlparse(address)
+            if not url.scheme and url.path:
+                target = Path(os.path.normpath(out / name / unquote(url.path)))
+                if not target.exists() or target.is_dir() and not (target / "index.html").exists():
+                    errors.append(f"{name} (whole): {address} leads nowhere")
+            elif not url.scheme and url.fragment and unquote(url.fragment) not in page.ids:
+                errors.append(f"{name} (whole): #{url.fragment} is not on the page")
+    return errors
+
+
+def weight(out: Path) -> tuple:
+    """(errors, warnings, a line that says it): what the site weighs, each file as the archive sent to Pages holds it,
+    and what it would weigh with AIM homebrews like these."""
+    total, grows, pictures = 0, 0, 0
+    for folder, _, names in os.walk(out):
+        parts = Path(folder).relative_to(out).parts
+        inside = parts[1:] if parts and any(parts[0] + "/" == boreale.folder(code) for code in build_site.CODES) else parts
+        for name in names:
+            size = 512 + -(-os.path.getsize(os.path.join(folder, name)) // 512) * 512
+            total += size
+            if inside[:1] == ("pictures",):
+                pictures += size
+            elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json") or name.startswith("sitemap"):
+                grows += size
+    count = len(list((out / "app").iterdir()))
+    each, then = grows / count, total + (grows + pictures) / count * max(0, AIM - count)
+    line = f"{total / 1e6:.0f} MB for {count} homebrews, {each / 1024:.0f} KB each and {pictures / count / 1024:.0f} KB of pictures; with {AIM}, {then / 1e6:.0f} MB of the {LIMIT / 1e6:.0f} GitHub Pages takes"
+    errors, warnings = [], []
+    if total > LIMIT * STOPPED:
+        errors.append(f"weight: {line}: past {STOPPED:.0%} (site/README.md, Weight)")
+    elif total > LIMIT * WARNED:
+        warnings.append(f"weight: {line}: past {WARNED:.0%} (site/README.md, Weight)")
+    if count >= 50 and each > EACH:       # Fewer, and what does not grow counts too much.
+        errors.append(f"weight: {line}: a homebrew may weigh {EACH // 1024} KB")
+    if count >= 50 and then > LIMIT:
+        warnings.append(f"weight: {line}: too much (site/README.md, Weight)")
+    return errors, warnings, line
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     out = Path(sys.argv[1])
     site = build_site.site_of()
     errors = boreale.check_catalogs(build_site.SITE / "i18n")
-    found, pages = check.pages(out, site, chrome=True, budget=BUDGET)
-    errors += found + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
+    # The two long ones side by side: together they read every page twice.
+    with ProcessPoolExecutor(2) as side:
+        whole_ones = side.submit(together, out, site)
+        found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
+        found += whole_ones.result()
+    heavy, warnings, line = weight(out)
+    errors += found + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))
         errors += [f"summaries/{path.name}: “{english}” is empty" for english, own in words.items() if not str(own).strip()]
     for code, missing in untranslated():
         print(f"::warning::site/summaries: {code} misses {len(missing)}: {'; '.join(missing[:3])}")
+    for warning in warnings:
+        print(f"::warning::{warning}")
     for error in errors[:60]:
         print(f"check_site: {error}")
     if errors:
         sys.exit(f"check_site: {len(errors)} problems")
-    print(f"check_site: {pages} pages, nothing wrong")
+    print(f"check_site: {pages} pages, nothing wrong; {line}")
 
 
 if __name__ == "__main__":

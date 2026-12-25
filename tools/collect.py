@@ -40,7 +40,7 @@ import quality
 import relations
 import sheets
 import table
-from github import API, ask
+from github import API, ask, room
 
 SCHEMA = 1
 READER = 1                          # raised when more is read of a file: each is then opened again
@@ -49,6 +49,7 @@ RELEASES = 20                       # the last ones looked at, to find a file fo
 LARGEST = 400 * 1024 * 1024         # a release file larger than this is not downloaded
 VERSIONS = 5                        # the last ones named, for each console
 LIVES = 200                         # repositories whose life is asked for in one run (life.py)
+FRESH = 3                           # days before it is asked for again
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
@@ -118,7 +119,9 @@ def download(url: str) -> bytes:
 
 
 def attested(repository: str, digest: str) -> bool | None:
-    """Whether GitHub holds a build attestation for the file; None when it did not say."""
+    """Whether GitHub holds a build attestation for the file; None when it did not say, or was not asked."""
+    if not room():
+        return None
     try:
         return bool(ask(f"{API}/repos/{repository}/attestations/sha256:{digest}", tries=1).get("attestations"))
     except urllib.error.HTTPError as error:
@@ -128,7 +131,9 @@ def attested(repository: str, digest: str) -> bool | None:
 
 
 def by_workflow(repository: str, tag: str, name: str) -> bool | None:
-    """Whether GitHub's own machines sent the file, not a person; None when GitHub did not say."""
+    """Whether GitHub's own machines sent the file, not a person; None when GitHub did not say, or was not asked."""
+    if not room():
+        return None
     try:
         assets = ask(f"{API}/repos/{repository}/releases/tags/{quote(tag, safe='')}", tries=1)["assets"]
         return next((asset["uploader"]["login"] == "github-actions[bot]" for asset in assets if asset["name"] == name), None)
@@ -260,6 +265,8 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
     if name in lives:
         today = datetime.datetime.now(datetime.UTC).date()
         one["life"] = {"read": f"{today}", **life.life(lives[name], [entry["file"] for entry in sheet["files"]], today)}
+        if one["life"]["people"] is None:
+            one["life"]["people"] = old.get("life", {}).get("people")
     elif "life" in old:
         one["life"] = old["life"]
     if out:
@@ -287,10 +294,11 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
 
 
 def due(wanted: list[dict], last: dict[str, dict], today: datetime.date) -> list[str]:
-    """The repositories whose life is asked for in this run: those never read, then those read the longest ago. GitHub
-    gives a workflow a thousand requests an hour, and one life takes two or three."""
+    """The repositories whose life is asked for in this run: those never read, then those read the longest ago.
+    A life read less than FRESH days ago waits: each change to a sheet starts a run, and one life takes two or three of
+    the thousand requests an hour that the publication of the site needs too (github.RESERVE)."""
     read = {sheet["repository"]["name"]: last.get(sheet["id"], {}).get("life", {}).get("read", "") for sheet in wanted}
-    return sorted((name for name, date in read.items() if date < f"{today}"), key=lambda name: (read[name], name))[:LIVES]
+    return sorted((name for name, date in read.items() if date <= f"{today - datetime.timedelta(days=FRESH)}"), key=lambda name: (read[name], name))[:LIVES]
 
 
 def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None,
