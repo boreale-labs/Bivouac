@@ -31,6 +31,7 @@ import card_page  # noqa: E402
 import compare_page  # noqa: E402
 import open_data  # noqa: E402
 import own_source  # noqa: E402
+import quality  # noqa: E402
 import quality_page  # noqa: E402
 import relations_page  # noqa: E402
 import journal  # noqa: E402
@@ -295,7 +296,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
     own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"]},
-           "drawn": {"tent": art.alone(), **{f"peak-{at}": art.peak(at) for at in range(4)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
+           "drawn": {"tent": art.alone(), **{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 

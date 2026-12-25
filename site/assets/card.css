@@ -43,7 +43,7 @@
 .on-card h2 small { margin-left: 6px; color: var(--muted); font: 500 1.0625rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
 .tile.bare { background: oklch(var(--tile) var(--hue, 250)); }
 .mine-is { font-weight: 600; }
-.mine-is.late { color: var(--risk); } .mine-is:is(.same, .newer) { color: var(--accent); } .mine-is:is(.other, .unsure) { color: var(--text); }
+.mine-is.late { color: var(--text); } .mine-is:is(.same, .newer) { color: var(--accent); } .mine-is:is(.other, .unsure) { color: var(--text); }
 .camp-line { gap: 4px 20px; }
 .app .camp-why a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
 .app .camp-why a::after { content: none; }
@@ -55,6 +55,6 @@
 .strangers { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 48px; padding: 0; list-style: none; }
 .strangers li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-content: start; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .strangers strong { font: 600 1.0625rem/1.35 var(--display); overflow-wrap: anywhere; }
-.strangers span { color: var(--muted); } .strangers .danger { color: var(--risk); }
+.strangers span { color: var(--muted); } .strangers .state { color: var(--muted); }
 .strangers .path { grid-column: 1 / -1; justify-self: start; }
 @media (forced-colors: active) { .d-body { stroke: CanvasText; } .reader-done { border: 1px solid; } }

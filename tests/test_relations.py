@@ -41,8 +41,8 @@ class Upkeep(unittest.TestCase):
 class Links(unittest.TestCase):
     def test_similar_puts_the_scale_before_closeness(self):
         found = worked(app("lamp", ("light", "torch")), app("near", ("light", "torch")), app("best", level="summit"), app("crash", level="summit", status="may-crash"),
-                       app("risky", level="summit", risks=[{"kind": "brick"}]), app("else", ("sound",)), app("ps5", console="ps5"))
-        self.assertEqual(ids(found["lamp"]["links"]["similar"]), ["best", "risky", "near", "crash"])
+                       app("a-risky", level="summit", risks=[{"kind": "brick"}]), app("else", ("sound",)), app("ps5", console="ps5"))
+        self.assertEqual(ids(found["lamp"]["links"]["similar"]), ["a-risky", "best", "near", "crash"])
 
     def test_one_of_two_is_enough_and_both_know_it(self):
         found = worked(app("menu"), app("one", ()), app("two", ()), menu=[said("needs", ["one", "two"])])

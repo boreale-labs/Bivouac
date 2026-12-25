@@ -124,6 +124,22 @@
      ],
      "description": "valley, trail, ridge or summit. An open list: skip a value you do not know."
     },
+    "grade": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 5,
+     "description": "Out of five, from the level; 0 when not rated yet"
+    },
+    "deep": {
+     "type": "array",
+     "description": "Why it asks for care, worked out from what it does and the same for all: start, firmware, hardware or system. An open list: skip a value you do not know. Empty: no sign found, which promises nothing",
+     "items": {
+      "type": "string"
+     }
+    },
     "risks": {
      "type": "array",
      "description": "The kinds of its documented risks, the gravest first: brick, crash, security. An open list: skip a value you do not know.",
@@ -152,6 +168,8 @@
     "repository",
     "files",
     "level",
+    "grade",
+    "deep",
     "risks",
     "icon",
     "addresses"

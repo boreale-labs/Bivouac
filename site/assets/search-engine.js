@@ -51,8 +51,8 @@ const USE = 0, PART = 1;
 
 /** What the search needs of search/index.json and search/<language>.json. */
 export function prepare(facts, told) {
-  const apps = facts.apps.map(([id, name, author, category, icon, consoles, level, risks, reach, downloads, changes, uses, left], at) => ({
-    id, name, author, category, icon, consoles, level, risks, reach, downloads, changes, uses, left: Boolean(left),
+  const apps = facts.apps.map(([id, name, author, category, icon, consoles, grade, deep, reach, downloads, changes, uses, left], at) => ({
+    id, name, author, category, icon, consoles, grade, deep: Boolean(deep), reach, downloads, changes, uses, left: Boolean(left),
     summary: told.apps[at][0], features: told.apps[at][1], english: Boolean(told.apps[at][2]), plain: plain(name),
   }));
   // word: the homebrews it is in, each as place * 4 + its number of the kind above.
@@ -166,20 +166,17 @@ function used(ready, asked) {
   });
 }
 
-const grave = { brick: 3, crash: 2, security: 1 };
-/** How much a homebrew's risks weigh, on one console or on all of its own. */
-const weight = (app, console) => Math.max(0, ...app.risks.map((kind) => grave[kind] ?? 0), mayCrash(app, console) ? 2 : 0);
 /** A file built before system 21.0.0, on this console or on any. */
 export const mayCrash = (app, console) => (console ? app.consoles[console] === "risk" : Object.values(app.consoles).includes("risk"));
 
 /**
  * How much a homebrew is used, in powers of ten. Each of these takes one away,
- * as if ten times fewer people used it: nobody looks after it, its file may crash, it can brick, it answers beside its main use.
+ * as if ten times fewer people used it: nobody looks after it, its file may crash, it answers beside its main use.
  */
-const worth = (app, console, beside) => Math.log10(1 + app.downloads) - Number(app.left) - Number(mayCrash(app, console)) - Number(app.risks.includes("brick")) - Number(beside);
+const worth = (app, console, beside) => Math.log10(1 + app.downloads) - Number(app.left) - Number(mayCrash(app, console)) - Number(beside);
 
 /**
- * The homebrews that answer, the closest first, then the most used; then the highest level, the least risk.
+ * The homebrews that answer, the closest first, then the most used; then the best rated, then what changes the least. A risk its author documents counts for nothing.
  * `close`: none has every word, these have the most of them. `counts`: how many on each console, whichever is asked.
  */
 export function search(ready, query, console = "") {
@@ -221,7 +218,7 @@ export function search(ready, query, console = "") {
   for (const hit of all) if (parts(hit.app.name).join("") === said) hit.cost = -1;
   const counts = Object.fromEntries(ready.consoles.map((key) => [key, all.filter(({ app }) => key in app.consoles).length]));
   const apps = all.filter(({ app }) => !console || console in app.consoles)
-    .sort((a, b) => a.cost - b.cost || worth(b.app, console, b.beside) - worth(a.app, console, a.beside) || (b.app.level ?? 0) - (a.app.level ?? 0) || weight(a.app, console) - weight(b.app, console) || a.app.reach - b.app.reach
+    .sort((a, b) => a.cost - b.cost || worth(b.app, console, b.beside) - worth(a.app, console, a.beside) || (b.app.grade ?? 0) - (a.app.grade ?? 0) || a.app.reach - b.app.reach
       || (a.app.plain < b.app.plain ? -1 : 1))
     .map(({ app }) => app);
   return { apps, counts, total: all.length, close: Boolean(asked.length) && most < asked.length, words: new Set(found.flatMap((one) => [...one.words])) };

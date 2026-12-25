@@ -25,11 +25,13 @@ console.log(JSON.stringify({
 }));
 """
 
+LEVELS = ("valley", "trail", "ridge", "summit")
 
-def rated(name, level="trail", risks=(), reach=None, state="active", rules=(), files=None, **more) -> dict:
+
+def rated(name, level="trail", risks=(), reach=None, state="active", rules=(), files=None, grade=None, **more) -> dict:
     """A homebrew as api/1/ has it, all of it known unless said."""
     touches = {"touches": {"reach": reach, "changes": [{"what": "saves"}] if reach == "data" else []}} if reach else {}
-    return app(name, *(files or [file()]), quality={"level": level, "rules": list(rules)}, risks=[{"kind": kind, "what": "It breaks"} for kind in risks],
+    return app(name, *(files or [file()]), quality={"level": level, "grade": grade or LEVELS.index(level) + 2, "rules": list(rules)}, risks=[{"kind": kind, "what": "It breaks"} for kind in risks],
                upkeep={"state": state, "crashes": False}, **touches, **more)
 
 
@@ -49,14 +51,15 @@ class Facts(unittest.TestCase):
         self.assertEqual(found["back"], ["#switch=lamp,torch", "#ps5=torch,lamp,moth", "#switch=lamp", "", "", ""])
         self.assertEqual(found["asked"][3], {"console": "", "ids": []})
 
-    def test_the_order_is_the_risks_first(self):
+    def test_the_order_is_what_it_changes_first(self):
         found = self.look(rated("lamp", "ridge", reach="files", files=[file(size=100)]),
                           rated("torch", "valley", ["crash"], "data", "unmaintained", files=[file(status="may-crash", size=200)]))
-        self.assertEqual([key for key, *_ in found["apart"]], ["risk", "reach", "level", "upkeep", "system", "size"])
+        self.assertEqual([key for key, *_ in found["apart"]], ["reach", "level", "upkeep", "system", "size"])
         self.assertEqual({tuple(best) for _, best, _ in found["apart"]}, {("lamp",)})
 
-    def test_a_graver_risk_weighs_more_than_two_lighter(self):
-        self.assertEqual(self.apart(rated("lamp", risks=["brick"]), rated("torch", risks=["crash", "security"]))["risk"], (["torch"], []))
+    def test_a_documented_risk_sets_nobody_behind_and_what_goes_deep_does(self):
+        self.assertEqual(self.apart(rated("lamp", risks=["brick", "crash"]), rated("torch")), {})
+        self.assertEqual(self.apart(rated("lamp", reach="storage"), rated("torch", deep=["start"]))["reach"], (["lamp"], []))
 
     def test_what_is_the_same_sets_nothing_apart(self):
         self.assertEqual(self.apart(rated("lamp"), rated("torch")), {})
@@ -71,7 +74,7 @@ class Facts(unittest.TestCase):
         bare = app("bare")
         self.assertEqual(self.apart(bare, rated("torch", "summit", ["brick"])), {})
         (facts,) = self.look(bare)["facts"]
-        for key in ("risks", "gravity", "changes", "reach", "level", "state", "changed", "answers", "background", "unpacked", "features", "languages", "downloads"):
+        for key in ("risks", "changes", "reach", "level", "state", "changed", "answers", "background", "unpacked", "features", "languages", "downloads"):
             self.assertIsNone(facts[key], key)
         self.assertEqual(facts["guarded"], "unknown")
 

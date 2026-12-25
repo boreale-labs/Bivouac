@@ -18,7 +18,7 @@ An index. It describes homebrew and links to the file its author published. It h
 ## Refused
 
 - Programs whose source code is not public, however well known.
-- A published file that holds a commercial game or its code, keys, firmware, sigpatches or tickets. A port on a rebuilt engine that asks for the user's own files is accepted.
+- A published file or a repository that holds a commercial game or [what it is made of](#a-port-of-a-commercial-game), keys, firmware, sigpatches or tickets.
 - Tools made to fetch sigpatches, keys or copied games.
 - Shops of copied games: catalogues and download clients that list them, or come with the address of a site that offers them.
 - Malware, and programs that send data without saying so.
@@ -27,12 +27,24 @@ Everything else is accepted when its source code is public, with [a warning](#wh
 
 A tool accepted for its main use can stay when it can also do something refused: Awoo Installer offers to fetch sigpatches, Apollo saves other people share. Its sheet does not present that function, and Bivouac never links to the files.
 
+## A port of a commercial game
+
+A game rebuilt for another console, from its own code (decompiled, recompiled) or on an engine written anew, is accepted when the user brings their own copy of the game. The published file may hold the game's rebuilt code. The same rule holds for every console and every television:
+
+- **The source code of the port is public**, as for any homebrew. The files a tool draws from the user's copy need not be in it, when the project says how to make them.
+- **No game data**, in the repository or in the published file: no picture, sound, film, text file, level or ROM, extracted or converted, and no original program. An icon and a launch picture alone do not keep a port out, nor do the captures its page shows.
+- **The author asks for the user's own copy**, and neither gives nor links to another one. A port that downloads the game's files is refused.
+- **What is in it was read**: the repository's tree and the list of what the published file holds. When that leaves a doubt, the port stays out.
+
+Its sheet says `game`, and names the game in `needs`. That is not a risk, and it changes neither the level nor the grade.
+
 ## What a sheet warns of
 
 Some homebrew can fetch, read or hold what belongs to others. It gets in, and its sheet says so before the download, in every language. `warns` ([the format](format.md)) names what applies:
 
 | Kind | The homebrew |
 |---|---|
+| `game` | is a game that asks for the user's own copy of it |
 | `copies` | runs game files: the copies its user made |
 | `emulates` | emulates a console still on sale |
 | `fetches` | downloads files that are not its author's |
@@ -50,7 +62,7 @@ No app installs such a file from here: in [the open source](source.md) it has no
 
 Custom firmware, homebrew enablers, the kernel patches that come with them, exploits and their launchers, bootloaders, and what starts another system or works before the console's own does: they are accepted on every console, with three conditions.
 
-- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a notice stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#risks) is shown besides, with its proof.
+- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a line that opens stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#what-asks-for-care) is shown besides, with its proof.
 - **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
 - **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 
@@ -68,7 +80,7 @@ Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise
 - **3DS.** Nothing here runs on a console as it is sold: it needs custom firmware (Luma3DS), or at least the Homebrew Launcher. A sheet says what its file is (a title to install, a program for the launcher, a plugin of Luma3DS, or what starts before the system), and names in `needs` only what comes on top of that. When a release has the same program as a title and for the launcher, the sheet leads to the title.
 - **DS.** A program opens from a flashcard, or on a DSi or a 3DS from a menu such as TWiLight Menu++. One that only runs on a DSi says so.
 - A homebrew made for the DS is listed for the DS alone, though a 3DS can open it.
-- A program made from a commercial game's own code, by decompiling or recompiling the whole game, is refused even when it asks for the user's copy: the published file holds that code. An engine rebuilt to read the user's files is accepted, as everywhere.
+- A program made from a commercial game's own code follows [the same rule as elsewhere](#a-port-of-a-commercial-game).
 
 ## On a television
 
@@ -108,7 +120,7 @@ These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Pla
 
 ## Quality and risks
 
-Each homebrew has a level, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation.
+Each homebrew has a level and a grade out of five, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation: it lowers no grade and no place in a list, since an author who says nothing would gain by it. What asks for care is marked from what a homebrew does, by the same signs for all ([the list](quality.md#what-asks-for-care)).
 
 [Popularity](popularity.md) stands apart: it orders the lists, from GitHub's public counts, and says nothing of quality or safety.
 

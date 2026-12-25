@@ -237,6 +237,13 @@
     }
    }
   },
+  "deep": {
+   "type": "array",
+   "description": "Why it asks for care, worked out from what it does and the same for all: start, firmware, hardware or system. An open list: skip a value you do not know. Empty: no sign found, which promises nothing",
+   "items": {
+    "type": "string"
+   }
+  },
   "links": {
    "type": "object",
    "additionalProperties": {

@@ -122,7 +122,7 @@
   };
   if (page === "apps" && location.search) {
     const asked = new URLSearchParams(location.search);
-    if (["console", "category", "q", "state", "level", "risk", "sort"].some((name) => asked.has(name))) {
+    if (["console", "category", "q", "state", "level", "does", "sort"].some((name) => asked.has(name))) {
       if (!document.getElementById(asked.get("console"))) asked.delete("console");
       location.replace(listOf("", asked));
       return;
@@ -207,7 +207,7 @@
   let apps = null;
   let finds = null;
   const load = async (words) => {
-    apps ??= (await window.once.rows(filters.dataset.console)).map((app, index) => ({ downloads: 0, level: 0, risk: 0, rising: 0, ...app, index }));
+    apps ??= (await window.once.rows(filters.dataset.console)).map((app, index) => ({ downloads: 0, level: 0, grade: 0, depth: 0, rising: 0, ...app, index }));
     if (words) finds ??= await window.once.search();
   };
   const rowOf = (app) => {
@@ -218,12 +218,12 @@
 
   const read = () => ({
     q: filters.elements.q.value.trim(), state: filters.elements.state?.checked ? "up" : "",
-    level: filters.elements.level?.value ?? "", risk: filters.elements.risk?.value ?? "",
+    level: filters.elements.level?.value ?? "", does: filters.elements.does?.value ?? "",
     category: filters.elements.category.value, sort: filters.elements.sort.value,
   });
-  // A documented risk weighs 10 or more (site_parts.py, order).
-  const risky = { none: (app) => app.risk < 10, known: (app) => app.risk >= 10, files: (app) => app.risk < 10 && app.reach === "files" };
-  const fits = (app, now) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true);
+  // What goes deep weighs 10 or more (site_parts.py, order).
+  const does = { files: (app) => app.depth < 10 && app.reach === "files", deep: (app) => app.depth >= 10 };
+  const fits = (app, now) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (does[now.does]?.(app) ?? true);
 
   const more = document.querySelector(".more-of");
   const starts = all(".starts", filters);
@@ -259,7 +259,7 @@
     const matching = apps.filter((app) => fits(app, now) && (!place || place.has(app.id)));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
     const order = { name: (a, b) => a.name.localeCompare(b.name, lang), date: (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.index - b.index),
-      level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index, rising: (a, b) => b.rising - a.rising || a.index - b.index }[now.sort]
+      level: (a, b) => b.grade - a.grade || a.index - b.index, least: (a, b) => a.depth - b.depth || a.index - b.index, rising: (a, b) => b.rising - a.rising || a.index - b.index }[now.sort]
       ?? (place ? (a, b) => place.get(a.id) - place.get(b.id) : (a, b) => a.index - b.index);
     // The first ones, then all: several hundred rows are heavy for a phone.
     list.replaceChildren(...[...shown].sort(order).slice(0, most).map(rowOf));
@@ -278,7 +278,7 @@
     // Where to begin, until something is asked.
     for (const one of starts) one.hidden = Object.values(now).some(Boolean);
     // How many of these choices are made, on the button that hides them.
-    const chosen = [now.level, now.risk, now.sort, now.state].filter(Boolean).length;
+    const chosen = [now.level, now.does, now.sort, now.state].filter(Boolean).length;
     refine.querySelector("b").textContent = chosen || "";
     list.hidden = !shown.size;
     none.hidden = Boolean(shown.size);
@@ -291,13 +291,13 @@
     filters.elements.q.value = query.get("q") || "";
     if (filters.elements.state) filters.elements.state.checked = query.get("state") === "up";
     if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
-    for (const name of ["level", "risk", "sort"]) {
+    for (const name of ["level", "does", "sort"]) {
       const field = filters.elements[name];
       if (field) field.value = [...field.options].some((one) => one.value === query.get(name)) ? query.get(name) : "";
     }
   }
 
-  // On a phone, the level, the risk and the order wait behind a button: the list comes first.
+  // On a phone, the grade, what it changes and the order wait behind a button: the list comes first.
   const refine = filters.querySelector(".refine");
   refine.hidden = false;
   refine.addEventListener("click", () => refine.setAttribute("aria-expanded", String(filters.classList.toggle("open"))));

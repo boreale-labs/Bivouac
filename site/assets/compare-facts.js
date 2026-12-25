@@ -4,7 +4,7 @@
 
 export const MOST = 3;
 const ID = /^[a-z0-9-]{1,64}$/;
-const GRAVITY = { security: 1, crash: 2, brick: 3 };
+const KINDS = ["brick", "crash", "security"];
 const REACHES = ["files", "running", "data", "storage"];
 const LEVELS = ["valley", "trail", "ridge", "summit"];
 const LEFT = ["archived", "unmaintained"];
@@ -28,7 +28,7 @@ export const facts = (app, console, marked, downloads = null) => {
   const rules = Object.fromEntries((app.quality?.rules ?? []).map((one) => [one.id, one]));
   const status = (rule) => rules[rule]?.status ?? "unknown";
   const inside = file.inside ?? null;
-  const risks = app.risks ? app.risks.filter(({ kind }) => kind in GRAVITY) : null;
+  const risks = app.risks ? app.risks.filter(({ kind }) => KINDS.includes(kind)) : null;
   const level = LEVELS.indexOf(app.quality?.level);
   const state = app.upkeep?.state;
   // What stops it is an answer nobody has, never a rule it does not follow: its level could be higher.
@@ -37,10 +37,10 @@ export const facts = (app, console, marked, downloads = null) => {
   const given = rules.answers?.value?.split("/").map(Number);
   return {
     id: app.id, name: app.name, summary: app.summary, category: app.category, icon: app.pictures?.icon?.file ?? null,
-    risks, gravity: risks && Math.max(0, ...risks.map(({ kind }) => GRAVITY[kind])) * 10 + new Set(risks.map(({ kind }) => kind)).size,
+    risks, deep: Boolean(app.deep?.length),
     changes: app.touches?.changes ? [...new Set(app.touches.changes.map(({ what }) => what))] : null,
     reach: app.touches?.changes && REACHES.includes(app.touches.reach) ? REACHES.indexOf(app.touches.reach) : null,
-    level: level < 0 ? null : level, open: level >= 0 && open, status,
+    level: level < 0 ? null : level, grade: level < 0 ? null : app.quality.grade ?? 0, open: level >= 0 && open, status,
     state: state && state !== "unknown" ? state : null,
     version: file.version, date: file.date, early: Boolean(file.prerelease), changed: rules.tended?.value ?? null,
     // null: not known. Nobody asked anything: {asked: 0}.
@@ -58,13 +58,13 @@ export const facts = (app, console, marked, downloads = null) => {
   };
 };
 
-// ---- What sets them apart, in the order it matters: the risks, then what it changes, its level, its upkeep, its file.
+// ---- What sets them apart, in the order it matters: what it changes, its grade, its upkeep, its file.
+// A documented risk is told in the table and sets nobody behind: another author may only have said nothing.
 // The smallest value is the best. One that is unknown is named as such: it could be better or worse.
 const left = (one) => (one.state ? Number(LEFT.includes(one.state)) : null);
 const CRITERIA = {
-  risk: (one) => one.gravity,
-  reach: (one) => one.reach,
-  level: (one) => (one.level === null ? null : -one.level),
+  reach: (one) => (one.deep ? REACHES.length : one.reach),
+  level: (one) => (one.grade ? -one.grade : null),
   upkeep: left,
   system: (one) => (one.system ? Number(one.system === "risk") : null),
   size: (one) => one.size,
