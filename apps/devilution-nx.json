@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "devilution-nx",
+  "name": "Devilution NX",
+  "summary": "An early port of Diablo on a rebuilt engine",
+  "category": "games",
+  "repository": {
+    "id": 192742338,
+    "name": "lantus/devilution-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "diablo-nx_r*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "diablo-nx/"
+        ]
+      }
+    }
+  ],
+  "needs": "The file DIABDAT.MPQ of Diablo",
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "reviewed": "2026-12-25"
+}

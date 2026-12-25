@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nxusbx360con",
+  "name": "NxUsbX360Con",
+  "summary": "Turns the console into an Xbox 360 controller for a computer, over USB",
+  "category": "controllers",
+  "repository": {
+    "id": 1281267973,
+    "name": "masagrator/NxUsbX360Con"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NxUsbX360Con.nro"
+    }
+  ],
+  "needs": "A Windows computer with the project's program",
+  "reviewed": "2026-12-25"
+}

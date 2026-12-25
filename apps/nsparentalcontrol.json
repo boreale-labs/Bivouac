@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nsparentalcontrol",
+  "name": "NS Parental Control",
+  "summary": "Limits the time children play, without internet or a phone",
+  "category": "system",
+  "repository": {
+    "id": 1048447891,
+    "name": "TristanIsrael/NSParentalControl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NSParentalControl.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

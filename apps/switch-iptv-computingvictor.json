@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "switch-iptv-computingvictor",
+  "name": "SwitchIPTV (computingvictor)",
+  "summary": "Plays the TV channels of the user's own playlists",
+  "category": "media",
+  "repository": {
+    "id": 1424258980,
+    "name": "ComputingVictor/Switch_IPTV"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchIPTV-v*.zip"
+    }
+  ],
+  "know": "It comes with no channel.",
+  "reviewed": "2026-12-25"
+}

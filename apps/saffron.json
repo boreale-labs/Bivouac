@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "saffron",
+  "name": "Saffron",
+  "summary": "Client for a Plex media server",
+  "category": "media",
+  "repository": {
+    "id": 1125890151,
+    "name": "xlanor/saffron"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "saffron.nro"
+    }
+  ],
+  "needs": "A Plex server",
+  "know": "In its early stages, says its author.",
+  "reviewed": "2026-12-25"
+}

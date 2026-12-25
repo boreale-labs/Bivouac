@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "daemoon",
+  "name": "Daemoon",
+  "summary": "Shares saves between a Switch and a 3DS, through your own server",
+  "category": "saves",
+  "repository": {
+    "id": 1334879707,
+    "name": "mirusu400/DaeMoon"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "daemoon-switch-*.nro"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-25"
+}

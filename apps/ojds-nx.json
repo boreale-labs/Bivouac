@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ojds-nx",
+  "name": "OJDS-NX",
+  "summary": "Shows on a computer the buttons you press",
+  "category": "controllers",
+  "repository": {
+    "id": 512038374,
+    "name": "Istador/OJDS-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OJDS-NX-v*.zip"
+    }
+  ],
+  "needs": "A computer with Open Joystick Display",
+  "reviewed": "2026-12-25"
+}

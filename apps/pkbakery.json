@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "pkbakery",
+  "name": "pkBakery",
+  "summary": "Edits the donuts of a Pokémon Legends: Z-A save",
+  "category": "saves",
+  "repository": {
+    "id": 1158184652,
+    "name": "Insektaure/pkBakery"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pkBakery.zip"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "it may contain bugs that could corrupt or damage your save files.",
+      "source": "https://github.com/Insektaure/pkBakery/blob/d4c5ad0cfc70b2544e3e9db2db471f5acb164276/README.md?plain=1#L8",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

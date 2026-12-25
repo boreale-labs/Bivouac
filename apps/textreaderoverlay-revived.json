@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "textreaderoverlay-revived",
+  "name": "TextReaderOverlay-NX Revived",
+  "summary": "Reads text files over a game",
+  "category": "overlays",
+  "repository": {
+    "id": 1323648303,
+    "name": "chiya695/TextReaderOverlay-NX-Revived"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TextReaderOverlay-NX-*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

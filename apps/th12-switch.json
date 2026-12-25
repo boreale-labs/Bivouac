@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "th12-switch",
+  "name": "Touhou 12 for Switch",
+  "summary": "Undefined Fantastic Object, a shooter by ZUN, on rebuilt code",
+  "category": "games",
+  "repository": {
+    "id": 1432147964,
+    "name": "saekaze/th12-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "touhou12.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/touhou/touhou12/touhou12.nro"
+      }
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

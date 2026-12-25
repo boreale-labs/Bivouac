@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mono-nx",
+  "name": "mono-nx",
+  "summary": "Runs programs written in C# and .NET",
+  "category": "system",
+  "repository": {
+    "id": 985284590,
+    "name": "exelix11/mono-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mono-interpreter.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "config/",
+          "mono/",
+          "switch/"
+        ]
+      }
+    }
+  ],
+  "know": "Made for developers.",
+  "reviewed": "2026-12-25"
+}

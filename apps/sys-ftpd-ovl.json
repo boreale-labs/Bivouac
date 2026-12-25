@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sys-ftpd-ovl",
+  "name": "sys-ftpd overlay",
+  "summary": "Starts, stops and sets up sys-ftpd over a game",
+  "category": "overlays",
+  "repository": {
+    "id": 1221564365,
+    "name": "Alpacinator/sys-ftpd-ovl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FTPD.ovl"
+    }
+  ],
+  "needs": "sys-ftpd, and an overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Shows the console's address and the port",
+    "Sets the name and the password"
+  ],
+  "reviewed": "2026-12-25"
+}

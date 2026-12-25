@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ppsspp-switch-community",
+  "name": "PPSSPP Community Build",
+  "summary": "PSP emulator, a recent build of PPSSPP made by a player",
+  "category": "emulators",
+  "repository": {
+    "id": 1312956193,
+    "name": "SirSamael/ppsspp-switch-community-build"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PPSSPP_Switch_*.zip"
+    }
+  ],
+  "needs": "The files of your own games",
+  "reviewed": "2026-12-25"
+}

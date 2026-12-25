@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch2-language-nros",
+  "name": "Switch 2 language NROs",
+  "summary": "Changes the Switch 2's language, with one program for each",
+  "category": "system",
+  "repository": {
+    "id": 1463164176,
+    "name": "soniciso1/switch2-language-nros"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "switch2-languages-by-name.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/languages/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

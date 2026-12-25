@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nx-dns-manager",
+  "name": "NX DNS Manager",
+  "summary": "Turns the lines of Atmosphère's hosts files on and off",
+  "category": "network",
+  "repository": {
+    "id": 1136434777,
+    "name": "JP3402/NX-DNS-Manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX_DNS_Manager.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

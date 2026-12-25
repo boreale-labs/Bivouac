@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kinestop",
+  "name": "Kinestop",
+  "summary": "Dots that follow the vehicle's movement, against motion sickness",
+  "category": "overlays",
+  "repository": {
+    "id": 1343213977,
+    "name": "sertay1/kinestop"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kinestop_v*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

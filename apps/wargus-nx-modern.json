@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wargus-nx-modern",
+  "name": "Wargus NX",
+  "summary": "Warcraft II on the Stratagus engine",
+  "category": "games",
+  "repository": {
+    "id": 1362411585,
+    "name": "Thorhax/Wargus-NX-Modern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "wargus.nro"
+    }
+  ],
+  "needs": "The files of the game, extracted on a computer",
+  "reviewed": "2026-12-25"
+}

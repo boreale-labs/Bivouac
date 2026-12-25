@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gmrunner",
+  "name": "gmrunner",
+  "summary": "Runs games made with GameMaker",
+  "category": "games",
+  "repository": {
+    "id": 1431576674,
+    "name": "KliffDesaix/gmrunner"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gmrunner*.nro"
+    }
+  ],
+  "needs": "The files of your own games",
+  "reviewed": "2026-12-25"
+}

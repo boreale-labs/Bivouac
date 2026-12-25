@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pkse",
+  "name": "PKSE",
+  "summary": "Editor for Pokémon saves, from the first games to the Switch's",
+  "category": "saves",
+  "repository": {
+    "id": 1105238016,
+    "name": "kiasta/PKSE"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PKSE.nro"
+    }
+  ],
+  "features": [
+    "Backs up and restores saves",
+    "Moves Pokémon from one game to another"
+  ],
+  "reviewed": "2026-12-25"
+}

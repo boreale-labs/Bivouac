@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ytps5",
+  "name": "ytps5",
+  "summary": "YouTube client",
+  "category": "media",
+  "repository": {
+    "id": 1420030574,
+    "name": "animatian112/ytps5-sponsorblock"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98260.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "An ELF loader, and etaHEN or ShadowMountPlus",
+  "features": [
+    "Skips sponsored segments",
+    "Can update itself"
+  ],
+  "reviewed": "2026-12-25"
+}

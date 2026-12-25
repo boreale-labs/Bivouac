@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "cboy",
+  "name": "cboy",
+  "summary": "Game Boy emulator, written to learn",
+  "category": "emulators",
+  "repository": {
+    "id": 218880022,
+    "name": "0xf4b1/cboy"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxboy.nro"
+    }
+  ],
+  "know": "Experimental, says its author.",
+  "reviewed": "2026-12-25"
+}

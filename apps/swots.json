@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "swots",
+  "name": "SWOTS",
+  "summary": "Dots that follow the vehicle's movement, against motion sickness",
+  "category": "overlays",
+  "repository": {
+    "id": 1297903920,
+    "name": "Cameudis/SWOTS"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SWOTS-v*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "know": "Experimental, says its author.",
+  "reviewed": "2026-12-25"
+}

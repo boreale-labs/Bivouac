@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "custombootscreen",
+  "name": "CustomBootScreen",
+  "summary": "Changes the pictures shown when the console starts",
+  "category": "themes",
+  "repository": {
+    "id": 1235949764,
+    "name": "esteban-cz/CustomBootScreen"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CustomBootScreen.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

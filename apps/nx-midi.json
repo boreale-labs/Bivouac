@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nx-midi",
+  "name": "nx-midi",
+  "summary": "Plays a MIDI file",
+  "category": "media",
+  "repository": {
+    "id": 204739065,
+    "name": "whatdahopper-archive/nx-midi"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-midi.nro"
+    }
+  ],
+  "needs": "A MIDI file and a sound bank in SF2 format",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "war1gus-nx-modern",
+  "name": "War1gus NX",
+  "summary": "The first Warcraft on the Stratagus engine",
+  "category": "games",
+  "repository": {
+    "id": 1369848052,
+    "name": "Thorhax/War1gus-NX-Modern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "war1gus-switch-v*.zip"
+    }
+  ],
+  "needs": "The files of the game, extracted on a computer",
+  "reviewed": "2026-12-25"
+}

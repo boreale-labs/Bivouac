@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "lanhelper-tesla",
+  "name": "LAN Helper",
+  "summary": "Sets the console's address for playing with switch-lan-play or XLink Kai",
+  "category": "overlays",
+  "repository": {
+    "id": 833830043,
+    "name": "matteofo/LANHelper-Tesla"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "LANHelper.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

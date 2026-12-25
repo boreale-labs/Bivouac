@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "reboot-nx",
+  "name": "Reboot",
+  "summary": "Restarts to one of Hekate's profiles, or turns the console off",
+  "category": "system",
+  "repository": {
+    "id": 1458270371,
+    "name": "sthetix/Reboot"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Reboot-*.zip"
+    }
+  ],
+  "needs": "Hekate",
+  "reviewed": "2026-12-25"
+}

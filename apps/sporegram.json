@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sporegram",
+  "name": "Sporegram",
+  "summary": "Client for Telegram",
+  "category": "network",
+  "repository": {
+    "id": 1374460439,
+    "name": "fungalspores/sporegram"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sporegram.nro"
+    }
+  ],
+  "needs": "A Telegram account",
+  "features": [
+    "Messages, photos, voice messages and calls",
+    "Signs in with a QR code"
+  ],
+  "reviewed": "2026-12-25"
+}

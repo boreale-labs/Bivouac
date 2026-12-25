@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "mii-sharing",
+  "name": "Mii Sharing",
+  "summary": "Takes Miis out of Tomodachi Life: Living the Dream, and puts others in",
+  "category": "saves",
+  "repository": {
+    "id": 1224687561,
+    "name": "HowlingCoder/mii-sharing"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mii-sharing.nro"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "**Back up your save data before using this app.**",
+      "source": "https://github.com/HowlingCoder/mii-sharing/blob/2b2343e85988ed11791bf83085d954b041ec0624/README.md?plain=1#L8",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

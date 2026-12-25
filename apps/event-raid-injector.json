@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "event-raid-injector",
+  "name": "Event Raid Injector",
+  "summary": "Puts past event raids in a Pokémon Scarlet or Violet save",
+  "category": "saves",
+  "repository": {
+    "id": 1163336855,
+    "name": "Insektaure/Event-Raid-Injector"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "EventRaidInjector.zip"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "it may contain bugs that could corrupt or damage your save files.",
+      "source": "https://github.com/Insektaure/Event-Raid-Injector/blob/58165c668c115491c73425b8434b04b5deb359ca/README.md?plain=1#L8",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

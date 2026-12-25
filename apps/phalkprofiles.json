@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "phalkprofiles",
+  "name": "Phalk Profiles",
+  "summary": "Sends your play times to the site phalk.net",
+  "category": "network",
+  "repository": {
+    "id": 1294559141,
+    "name": "Phalk/PhalkProfiles-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PhalkProfiles.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "PhalkProfiles/"
+        ]
+      }
+    }
+  ],
+  "needs": "A phalk.net account",
+  "reviewed": "2026-12-25"
+}

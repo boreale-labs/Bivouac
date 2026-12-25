@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "blacklist-tool",
+  "name": "blacklist-tool",
+  "summary": "Shows and changes the list of games the Switch 2 blocks",
+  "category": "system",
+  "repository": {
+    "id": 1456094176,
+    "name": "s8n/blacklist-tool"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "blacklist-tool-switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "One of its functions can lead to a ban, says its author.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pkforge-switch2",
+  "name": "PKForge",
+  "summary": "Editor for Pokémon saves on the Switch 2",
+  "category": "saves",
+  "repository": {
+    "id": 1473093775,
+    "name": "silver115/PKForge-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "PKForge.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "No editor can promise that an account will never be banned, says its author.",
+  "features": [
+    "Opens the saves stored on the console",
+    "Works with touch or a controller"
+  ],
+  "reviewed": "2026-12-25"
+}

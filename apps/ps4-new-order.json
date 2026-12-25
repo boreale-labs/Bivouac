@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps4-new-order",
+  "name": "New Order",
+  "summary": "Puts the PS4's home screen in another order",
+  "category": "themes",
+  "repository": {
+    "id": 1365730057,
+    "name": "DdogezD/ps4_new_order"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "New_Order.bin",
+      "kind": "bin"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Made for firmware 9.00.",
+  "reviewed": "2026-12-25"
+}

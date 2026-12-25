@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "levelup-switch",
+  "name": "LevelUp NX",
+  "summary": "Client for LevelUp cloud gaming, in Chinese",
+  "category": "streaming",
+  "repository": {
+    "id": 1469649659,
+    "name": "John-L-CN/levelup-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "LevelUp-NX-v*.nro"
+    }
+  ],
+  "needs": "A LevelUp account",
+  "reviewed": "2026-12-25"
+}

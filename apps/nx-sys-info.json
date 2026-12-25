@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nx-sys-info",
+  "name": "SysInfo",
+  "summary": "Shows the details of the console",
+  "category": "system",
+  "repository": {
+    "id": 1280907248,
+    "name": "hdhw/nx-sys-info"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sysinfo.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

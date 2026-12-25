@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "pkhex-nx",
+  "name": "PKHeX-NX",
+  "summary": "Editor for Pokémon Scarlet and Violet saves",
+  "category": "saves",
+  "repository": {
+    "id": 1336175325,
+    "name": "cbreezy210/PKHeX-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PKHeX-NX-Beta-v*.zip"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A change can damage the save",
+      "protect": "Copy the save before you change it",
+      "quote": "Always keep backups of your save files. Modifying save data always carries a risk.",
+      "source": "https://github.com/cbreezy210/PKHeX-NX/blob/c39c7b92c26fdabe73c0729f4bfc8f525c1912b9/README.md?plain=1#L15",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

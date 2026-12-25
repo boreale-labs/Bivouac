@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "greeny",
+  "name": "Greeny",
+  "summary": "Achievements for the console's games",
+  "category": "system",
+  "repository": {
+    "id": 1465982321,
+    "name": "JhondyDario/Greeny"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "greeny-[0-9]*.zip"
+    }
+  ],
+  "features": [
+    "Works offline and online",
+    "A profile, and rankings with friends"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "hoc-toolkit",
+  "name": "HOC Toolkit",
+  "summary": "Sets up Horizon OC from the Ultrahand menu",
+  "category": "system",
+  "repository": {
+    "id": 1222287507,
+    "name": "ppkantorski/HOC-Toolkit"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hoc-toolkit.zip",
+      "install": {
+        "how": "archive",
+        "take": [
+          "config/",
+          "switch/"
+        ]
+      }
+    }
+  ],
+  "needs": "Horizon OC and Ultrahand",
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "A bad setting can crash the console or stop it from starting",
+      "protect": "Change one thing at a time, and make a backup slot first",
+      "quote": "This package exposes low-level hardware settings. Bad values can cause instability, crashes or boot failures.",
+      "source": "https://github.com/ppkantorski/HOC-Toolkit/blob/3564bfb13a460bb7023c73aa0db42b1f750845cf/README.md?plain=1#L13",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

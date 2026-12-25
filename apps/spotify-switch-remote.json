@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "spotify-switch-remote",
+  "name": "spotify-switch",
+  "summary": "Controls the Spotify that plays on another device",
+  "category": "media",
+  "repository": {
+    "id": 1283891920,
+    "name": "davidabejon/spotify-switch-remote"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "spotify-switch.nro"
+    }
+  ],
+  "needs": "A Spotify account",
+  "know": "It plays no music itself.",
+  "reviewed": "2026-12-25"
+}

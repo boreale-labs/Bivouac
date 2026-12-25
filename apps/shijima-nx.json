@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "shijima-nx",
+  "name": "Shijima-NX",
+  "summary": "Small characters who walk on the screen, over the game",
+  "category": "overlays",
+  "repository": {
+    "id": 965618200,
+    "name": "pixelomer/Shijima-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Shijima-NX-release.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

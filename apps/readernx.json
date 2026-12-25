@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "readernx",
+  "name": "ReaderNX",
+  "summary": "Reader for books and comics on the SD card",
+  "category": "media",
+  "repository": {
+    "id": 1132776888,
+    "name": "guyiicn/ReaderNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ebookViewerNX.nro"
+    }
+  ],
+  "features": [
+    "Reads PDF, EPUB, CBR and CBZ files",
+    "Receives books from a browser over Wi-Fi",
+    "Upright or on its side, one page or two"
+  ],
+  "reviewed": "2026-12-25"
+}

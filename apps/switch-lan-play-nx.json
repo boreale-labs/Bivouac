@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "switch-lan-play-nx",
+  "name": "switch-lan-play-nx",
+  "summary": "Carries local wireless play over the internet, without a computer",
+  "category": "network",
+  "repository": {
+    "id": 1348220552,
+    "name": "nx-mod/switch-lan-play-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-lan-play-nx-release.zip"
+    }
+  ],
+  "needs": "ldn_mitm",
+  "reviewed": "2026-12-25"
+}

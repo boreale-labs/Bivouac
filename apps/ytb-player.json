@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ytb-player",
+  "name": "YTB Player",
+  "summary": "Client for YouTube",
+  "category": "media",
+  "repository": {
+    "id": 1389540978,
+    "name": "murat303/ytb-player"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ytb-player.nro"
+    }
+  ],
+  "features": [
+    "Laid out like YouTube's app for tablets",
+    "Without a Google account"
+  ],
+  "reviewed": "2026-12-25"
+}

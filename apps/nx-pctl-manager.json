@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nx-pctl-manager",
+  "name": "NX-Pctl-Manager",
+  "summary": "Sets Nintendo's daily play time limit on the console itself",
+  "category": "system",
+  "repository": {
+    "id": 1237252250,
+    "name": "tailiang2008/NX-Pctl-Manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx_pctl_manager.nro"
+    }
+  ],
+  "features": [
+    "Changes or removes the PIN",
+    "Works without Nintendo's app or internet"
+  ],
+  "reviewed": "2026-12-25"
+}

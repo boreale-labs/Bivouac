@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "unityfuncdumper",
+  "name": "UnityFuncDumper",
+  "summary": "Finds a Unity game's functions in memory, for those who write patches",
+  "category": "system",
+  "repository": {
+    "id": 840636569,
+    "name": "masagrator/UnityFuncDumper"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "UnityFuncDumper.nro"
+    }
+  ],
+  "know": "Made for developers.",
+  "reviewed": "2026-12-25"
+}

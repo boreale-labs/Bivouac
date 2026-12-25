@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ultragb-overlay",
+  "name": "UltraGB Overlay",
+  "summary": "Game Boy and Game Boy Color emulator, over another game",
+  "category": "emulators",
+  "repository": {
+    "id": 1187786741,
+    "name": "ppkantorski/UltraGB-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ultragb.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

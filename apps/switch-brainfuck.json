@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "switch-brainfuck",
+  "name": "switch-brainfuck",
+  "summary": "Runs programs written in Brainfuck",
+  "category": "system",
+  "repository": {
+    "id": 130492309,
+    "name": "TheKgg/switch-brainfuck"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Brainfuck_Interpreter.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

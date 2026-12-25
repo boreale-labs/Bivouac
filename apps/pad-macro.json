@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "pad-macro",
+  "name": "pad-macro",
+  "summary": "Records a series of buttons and plays it again",
+  "category": "controllers",
+  "repository": {
+    "id": 1044347548,
+    "name": "FitzQ/pad-macro"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "padmacro.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}
