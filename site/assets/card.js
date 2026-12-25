@@ -90,20 +90,18 @@ const reasons = (found, { rows, facts }, there, whole) => {
   return said;
 };
 
+const crashes = () => { const mark = element("span", "state risk"); mark.append(element("i"), words.state_risk); return mark; };
 const BADGES = { late: "card_late", other: "card_other", unsure: "card_unsure", same: "card_last", newer: "card_newer" };
 const line = (found, page, why) => {
   const app = page.rows.get(found.key);
   const row = app.make("h3", drawn(page, app));
   // The list says it of the author's latest file. Here it is of the visitor's.
   const state = one(".app-state", row);
-  const latest = all(".state, .danger", state).filter((mark) => mark.matches(".state") || app.state === "risk").at(-1);
+  const latest = all(".state", state).at(-1);
   latest?.remove();
-  // A risk comes before the rest, as everywhere on the site.
   const mine = element("span", `mine-is ${found.state}`, words[BADGES[found.state]]);
-  const risk = all(".danger", state).at(-1);
-  if (risk) risk.after(mine);
-  else state.prepend(mine);
-  if (found.risk) state.prepend(element("span", "danger crash", words.state_risk));
+  state.prepend(mine);
+  if (found.risk) state.prepend(crashes());
   const said = element("div", "camp-line");
   said.append(...why);
   const have = element("p", "have");
@@ -129,13 +127,11 @@ const show = (result, page) => {
   const there = new Set([...homebrews.map((found) => found.id), ...either.flatMap((found) => found.ids)]);
   const boxes = { mind: [], late: [], unsure: [], last: [] };
   const sorted = [...homebrews].sort((a, b) => page.rows.get(a.key).name.localeCompare(page.rows.get(b.key).name));
-  // The gravest first (site_parts.py, order).
-  const grave = (found) => Math.floor((page.rows.get(found.key).risk ?? 0) / 10);
-  sorted.sort((a, b) => grave(b) - grave(a));
+  // A file that may crash first.
+  sorted.sort((a, b) => Number(b.risk) - Number(a.risk));
   for (const found of sorted) {
     const why = reasons(found, page, there, whole);
-    const app = page.rows.get(found.key);
-    const box = why.length || app.danger ? "mind" : { late: "late", other: "unsure", unsure: "unsure" }[found.state] ?? "last";
+    const box = why.length ? "mind" : { late: "late", other: "unsure", unsure: "unsure" }[found.state] ?? "last";
     boxes[box].push(line(found, page, why));
   }
   for (const [name, list] of Object.entries(boxes)) {
@@ -156,7 +152,7 @@ const show = (result, page) => {
   one("h2 small", strangers).textContent = others.length || "";
   one(".strangers", strangers).replaceChildren(...others.map((found) => {
     const item = element("li", "");
-    item.append(element("strong", "", found.name), element("span", "", found.version), path(found.path), ...(found.risk ? [element("span", "danger crash", words.state_risk)] : []));
+    item.append(element("strong", "", found.name), element("span", "", found.version), path(found.path), ...(found.risk ? [crashes()] : []));
     return item;
   }));
   const left = one(".skipped", strangers);

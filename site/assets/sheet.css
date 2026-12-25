@@ -31,7 +31,6 @@
 @keyframes land { from { opacity: 0; } }
 /* The camp needs a script: no button without one, and its place kept until camp.js is there. The same for what comes
    with the rest of the sheet at the top: nothing under it moves when it is there. */
-.js body:not([data-whole]) .sheet-what::after { content: ""; display: block; height: 44px; }
 .js body:not([data-whole]) .sheet-get .actions::after { content: ""; flex: 1 1 auto; width: 13rem; height: 48px; }
 .js body:not([data-whole]) .sheet-get::after { content: ""; display: block; height: 132px; }
 @media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 166px; } }
@@ -106,25 +105,27 @@
   .figures:has(> :nth-child(4)) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* A documented risk, before anything can be downloaded. */
-.risks { grid-column: 1 / -1; display: grid; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
-.risks > li { --c-risk: var(--risk); display: flex; gap: 18px; padding: 20px 24px; border: 2px solid var(--c-risk); border-radius: var(--round-card); background: color-mix(in srgb, var(--c-risk) 11%, var(--bg)); }
-.risks > .brick, .risks > .unlocks { --c-risk: var(--brick); }
-.risks .warning { width: 36px; height: 33px; margin-top: 1px; color: var(--c-risk); }
-.risks li > div { min-width: 0; }
-.risks h2 { max-width: none; color: var(--c-risk); font: 600 1.375rem/1.3 var(--display); letter-spacing: -0.02em; }
-.risks p { max-width: 72ch; margin-top: 6px; }
-.risks .risk-what { font-size: 1.125rem; }
-.risks .risk-what span { color: var(--muted); font-size: 1rem; }
-.risks summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--link); font-weight: 500; }
-.risks blockquote { margin: 0 0 6px; padding-left: 14px; border-left: 2px solid var(--c-risk); color: var(--muted); }
-@media (max-width: 37.5em) { .risks { margin-top: 18px; } .risks > li { gap: 12px; padding: 16px; } .risks .warning { width: 26px; height: 24px; } .risks h2 { font-size: 1.1875rem; } .risks .risk-what { font-size: 1.0625rem; } }
+/* What to know before the download: a few quiet lines, each opening on how to be safe. */
+.before { max-width: 60ch; padding: 4px 18px; border: 1px solid var(--line); border-radius: 18px; }
+.before h2 { margin: 12px 0 6px; color: var(--muted); font: 500 0.9375rem/1.4 var(--body); letter-spacing: 0; }
+.before ul { margin: 0; padding: 0; list-style: none; }
+.before li { border-top: 1px solid var(--line); }
+.before summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 48px; padding: 9px 0; cursor: pointer; font-size: 1rem; line-height: 1.4; list-style: none; }
+.before summary::-webkit-details-marker { display: none; }
+.before summary::after { content: ""; flex: none; width: 7px; height: 7px; margin-right: 4px; border: solid var(--muted); border-width: 0 1.6px 1.6px 0; rotate: 45deg; translate: 0 -2px; }
+.before [open] > summary::after { rotate: 225deg; translate: 0 2px; }
+.before summary small { color: var(--muted); font-size: 0.875rem; white-space: nowrap; } .before summary small::before { content: "· "; }
+.before details > div { display: grid; gap: 8px; padding: 0 0 14px; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+.before :is(p, blockquote) { margin: 0; } .before :is(strong, .said) { color: var(--text); font-weight: 500; }
+.before blockquote { padding-left: 12px; border-left: 2px solid var(--line); }
+@media (hover: hover) { .before summary:hover { text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 0.2em; } }
 
-/* ---- Its level, and one line for each area. */
+/* ---- Its grade, and one line for each area. */
 .own-level a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); text-decoration-color: var(--edge); text-underline-offset: 0.25em; font-size: 1.0625rem; }
-.own-level .peak { width: 32px; height: 24px; }
-.level-large { display: flex; align-items: start; gap: 18px; margin-top: 18px; }
-.level-large .peak { width: 76px; height: 57px; stroke-width: 1; }
+.own-level .crests { width: 56px; height: 20px; }
+.level-large { display: flex; align-items: center; gap: 18px; margin-top: 18px; }
+.level-large .crests { width: 100px; height: 36px; stroke-width: 1; }
+.lacks { margin-top: 22px; } .lacks h3 { font: 600 1.0625rem/1.35 var(--display); } .lacks .rules { margin-top: 6px; padding-left: 0; }
 .level-large p { margin: 0; color: var(--muted); }
 .level-large strong { display: block; color: var(--text); font: 600 1.375rem/1.2 var(--display); }
 .areas { align-self: start; border-bottom: 1px solid var(--line); }
@@ -324,7 +325,7 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
   .b-halo { animation: b-halo 5s ease-in-out infinite alternate; }
   @keyframes b-halo { from { opacity: 0.75; } to { opacity: 1; } }
 }
-@media (forced-colors: active) { .features li::before, .reached li::before, .peak { forced-color-adjust: none; } }
+@media (forced-colors: active) { .features li::before, .reached li::before, :is(.peak, .crests) { forced-color-adjust: none; } }
 @media print { .land, .shots, .copy, .touch .reach { display: none; } .trail { height: auto; } }
 
 /* ---- How it relates to others (tools/relations_page.py). */
@@ -339,7 +340,7 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .instead ul { display: grid; margin: 0; padding: 0; list-style: none; }
 .instead li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; padding: 8px 0; border-top: 1px solid var(--line); }
 .instead li:first-child { border-top: 0; }
-.instead .left-too { flex: 1 1 100%; margin: 0 0 6px; color: var(--risk); font-weight: 500; }
+.instead .left-too { flex: 1 1 100%; margin: 0 0 6px; color: var(--text); font-weight: 500; }
 .instead small { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; color: var(--muted); font-size: 0.9375rem; }
 .fork-of { color: var(--muted); }
 .fork-of strong { color: var(--text); font-weight: 600; }

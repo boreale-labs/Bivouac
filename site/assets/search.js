@@ -18,10 +18,11 @@
   };
   const LENS = 'viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>';
   const CLOSE = 'viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/>';
-  const WARNING = 'viewBox="0 0 24 22"><path class="w-sign" d="M10.3 1.9a2 2 0 0 1 3.4 0l9 15.6a2 2 0 0 1-1.7 3H3a2 2 0 0 1-1.7-3z"/><path class="w-mark" d="M12 7.2v6"/><path class="w-mark" d="M12 16.6v.1"/>';
+  const DEEP = 'viewBox="0 0 20 20"><rect x="4.5" y="4.5" width="11" height="11" rx="2.5"/><path d="M8 1.5v3M12 1.5v3M8 15.5v3M12 15.5v3M1.5 8h3M1.5 12h3M15.5 8h3M15.5 12h3"/>';
   const TENT = 'viewBox="0 0 40 30"><path class="b-tent" d="M1 30Q14 19 20 4Q26 19 39 30Z"/><path class="b-pole" d="M19.2 0h1.6v6h-1.6z"/>';
-  const SLOPES = ["M1 28L7 19.8L14 21.8L20 19.6L27 21.8L33.4 19.8L39 28Z", "M8.3 18L13 11.6L17 13.4L21 11.6L24.8 13.2L28 11L32.2 18L27 19.8L20 17.6L14 19.8Z", "M14.2 9.9L19.6 2L25 10.4L24.6 11.2L21 9.6L17 11.4Z"];
-  const peak = (level) => drawing(`viewBox="0 0 40 30">${SLOPES.map((slope, at) => `<path${at < level ? ' class="on"' : ""} d="${slope}"/>`).join("")}`, "peak");
+  // The same as crests() of tools/site_art.py.
+  const crest = (at) => `M${at * 10 + 1} 17l4-${at * 2 + 7} 4 ${at * 2 + 7}z`;
+  const crests = (grade) => drawing(`viewBox="0 0 50 18">${[0, 1, 2, 3, 4].map((at) => `<path${at < grade ? ' class="on"' : ""} d="${crest(at)}"/>`).join("")}`, "crests");
   // The horizon the field stands on: far mountains, then near ones with a tent.
   const LAND = 'viewBox="0 0 1200 60" preserveAspectRatio="xMidYMax slice"><path class="f-star" d="M92 6h2v2h-2zM300 3h2v2h-2zM408 12h1.500v1.500h-1.500zM566 5h2v2h-2zM742 9h1.500v1.500h-1.500zM905 4h2v2h-2zM1098 8h2v2h-2z"/>'
     + '<path class="f-far" d="M0 60V40L64 26L112 38L196 10L262 34L318 24L372 38L452 14L520 36L570 28L622 40L706 6L782 34L836 24L892 38L976 12L1046 36L1110 22L1200 40V60Z"/>'
@@ -110,7 +111,6 @@
 
   // ---- What it shows.
   const put = (into, text, words) => { for (const [piece, found] of engine.marked(text, words)) into.append(found ? element("mark", "", piece) : piece); return into; };
-  const danger = (kind, words) => { const one = element("span", `danger ${kind}`); one.append(drawing(WARNING, "warning"), words); return one; };
   const tile = (app) => {
     if (!app.icon) return drawing(`viewBox="0 0 56 56">${facts.categories[app.category]}`, `tile c-${app.category}`);
     const icon = Object.assign(element("img", "tile logo"), { alt: "", width: 48, height: 48, loading: "lazy", decoding: "async" });
@@ -128,14 +128,13 @@
     what.append(title, about);
     const why = engine.reason(app, words);
     if (why) { const more = put(element("p", "hit-why"), why, words); if (app.english) more.lang = "en"; what.append(more); }
-    // The risks first, then the level.
-    const may = engine.mayCrash(app, console) && !app.risks.includes("crash");
-    marks.append(...app.risks.map((kind) => danger(kind, told.risks[kind])), ...(may ? [danger("crash", told.risks.may)] : []));
-    if (app.level !== null) {
-      const level = element("span", "level");
-      level.append(peak(app.level), element("span", "sr", `${told.words.qual_word}: `), told.levels[app.level]);
+    if (engine.mayCrash(app, console)) { const state = element("span", "state risk"); state.append(element("i"), told.may); marks.append(state); }
+    if (app.grade !== null) {
+      const level = element("span", app.grade ? "level" : "level unrated");
+      level.append(crests(app.grade), element("span", "sr", `${told.words.qual_word}: `), told.grades[app.grade]);
       marks.append(level);
     }
+    if (app.deep) { const deep = element("span", "deep"); deep.append(drawing(DEEP, "deep-sign"), told.deep); marks.append(deep); }
     marks.append(element("small", "hit-consoles", Object.keys(app.consoles).map((key) => facts.consoles[key] ?? key).join(", ")));
     item.append(tile(app), what, marks);
     return item;

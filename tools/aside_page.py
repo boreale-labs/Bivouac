@@ -41,9 +41,9 @@ def card(one: dict, part: str, names: dict, language: str, catalog: dict, known:
     if one.get("docs"):
         actions.append(f'<a href="{link(one["docs"])}">{catalog["mates_docs"]}<span class="sr">: {text(one["name"])}</span></a>')
     does = listed(lines("features")) if one.get("features") else ""
-    warns = "".join(f'<p class="aside-know">{art.WARNING}<span><strong>{catalog[f"warns_{kind}_title"]}</strong><br>{catalog[f"warns_{kind}_text"]}</span></p>' for kind in one.get("warns", []) if kind in sheets.WARNS)
+    warns = "".join(f'<p class="aside-know">{art.NOTE}<span><strong>{catalog[f"warns_{kind}_title"]}</strong><br>{catalog[f"warns_{kind}_text"]}</span></p>' for kind in one.get("warns", []) if kind in sheets.WARNS)
     know = f'<p class="aside-know">{said(one, known, language, "know")}</p>' if one.get("know") else ""
-    left = f'<p class="aside-know">{art.WARNING}{catalog["rel_archived"]}</p>' if repository["archived"] else ""
+    left = f'<p class="aside-know">{art.NOTE}{catalog["rel_archived"]}</p>' if repository["archived"] else ""
     owner = catalog["by"].replace("{author}", text(repository["name"].split("/")[0]))
     return (f'<li class="aside" id="{attribute(one["id"])}"><h3>{text(one["name"])}</h3><p class="aside-by">{owner}</p><p>{said(one, known, language)}</p>{left}{warns}{know}{does}'
             f'<dl>{"".join(f"<div><dt>{name}</dt><dd>{what}</dd></div>" for name, what in facts)}</dl><p class="aside-to">{"".join(actions)}</p></li>')
@@ -56,7 +56,7 @@ def page(index: dict, part: str, language: str, catalog: dict, known: dict, home
     under = [(name, [one for one in found if one[field][0] == console]) for console, name in CONSOLES.items()]
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog[f"{key}_title"]}</h1>\n    <p class="lede">{catalog[f"{key}_lede"]}</p>\n  </section>',
-        "note": f'<p class="aside-note">{art.WARNING}<span>{catalog["lab_note"]}</span></p>' if part == "lab" else "",
+        "note": f'<p class="aside-note">{art.NOTE}<span>{catalog["lab_note"]}</span></p>' if part == "lab" else "",
         "all": "".join(f'<section class="section"><div class="section-head"><h2>{name}</h2></div><ul class="asides">'
                        f'{"".join(card(one, part, names, language, catalog, known, home) for one in those)}</ul></section>' for name, those in under if those),
     }

@@ -42,7 +42,7 @@ def light(app: dict, url: str) -> dict:
         "id": app["id"], "name": app["name"], "summary": app["summary"], "category": app["category"],
         "author": app["repository"]["name"].split("/")[0], "repository": app["repository"]["name"],
         "files": [{key: file.get(key) for key in ("console", "kind", "version", "date", "prerelease", "status", "url", "size", "sha256")} for file in app["files"]],
-        "level": (app.get("quality") or {}).get("level"), "risks": list(dict.fromkeys(risk["kind"] for risk in app.get("risks") or [])),
+        "level": (app.get("quality") or {}).get("level"), "grade": quality.grade(app), "deep": quality.deep(app), "risks": list(dict.fromkeys(risk["kind"] for risk in app.get("risks") or [])),
         "icon": f'{url}{icon["file"]}' if icon else None, "addresses": addresses(app, url),
     }
 

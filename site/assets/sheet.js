@@ -14,16 +14,15 @@
     const known = Object.fromEntries([...document.querySelectorAll(".others li")].map((one) => [one.querySelector("a").pathname.split("/").at(-2), one.querySelector("span").innerHTML]));
     for (const [id, texts] of Object.entries(sheet.said ?? {})) if (texts[lang]) known[id] = texts[lang];
     // What goes in the page's own half, each at its place; not twice in a page of before, still in the browser's cache.
-    const { trail, level: mark, keep, numbers, shots } = sheet.top ?? {};
+    const { trail, keep, numbers, shots } = sheet.top ?? {};
     const add = (there, html, put) => {
       if (!html || document.querySelector(there)) return;
       const part = made(told(html, words, known));
       document.dispatchEvent(new CustomEvent("rows", { detail: part }));
       put(part);
     };
-    const [what, actions] = [document.querySelector(".sheet-what"), document.querySelector(".sheet-get .actions")];
+    const actions = document.querySelector(".sheet-get .actions");
     add(".trail a", trail, (part) => document.querySelector(".trail").append(part));
-    add(".own-level", mark, (part) => what.insertBefore(part, what.querySelector(".instead")));
     add(".keep", keep, (part) => actions.append(part));
     add(".figures", numbers, (part) => actions.after(part));
     add("#shots", shots, (part) => document.querySelector("#summary").after(part));

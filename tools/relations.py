@@ -17,7 +17,6 @@ SIMILAR = 12                # named at most
 REPLACEMENTS = 4            # with the alternatives; those its author or a fork gives are all named
 ADDS = 100                  # characters: what a fork adds to its original
 CLOSE = 1 / 3               # the share of purposes in common that makes an alternative
-GRAVITY = {"brick": 3, "crash": 2, "security": 1}
 
 
 # ---- What is known of one homebrew.
@@ -58,9 +57,9 @@ def closeness(one: dict, other: dict) -> float:
 
 
 def merit(app: dict) -> tuple:
-    """The quality scale first, then its risks: the smallest is shown first."""
+    """The quality scale: the smallest is shown first. A risk its author explains counts for nothing here."""
     level = quality.LEVELS.index((app.get("quality") or {}).get("level", quality.LEVELS[0]))
-    return declining(app), -level, sum(GRAVITY.get(risk["kind"], 0) for risk in app.get("risks", []))
+    return declining(app), -level
 
 
 def similar(app: dict, apps: list[dict]) -> list[dict]:

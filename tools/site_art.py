@@ -62,7 +62,7 @@ def alone() -> str:
     return f'<svg class="tent" viewBox="0 0 40 30" aria-hidden="true">{SMALL}{SMALL_LIGHT}</svg>'
 
 
-# ---- A level: a mountain in three slopes, filled up to the one reached. A risk: a triangle, whatever its colour.
+# ---- A level: a mountain in three slopes, filled up to the one reached. A grade: five crests, filled up to it.
 
 def peak(level: int) -> str:
     """`level` 0 to 3: none filled is the valley."""
@@ -72,8 +72,17 @@ def peak(level: int) -> str:
     return f'<svg class="peak" viewBox="0 0 40 30" aria-hidden="true">{drawn}</svg>'
 
 
-WARNING = ('<svg class="warning" viewBox="0 0 24 22" aria-hidden="true"><path class="w-sign" d="M10.3 1.9a2 2 0 0 1 3.4 0l9 15.6a2 2 0 0 1-1.7 3H3a2 2 0 0 1-1.7-3z"/>'
-           '<path class="w-mark" d="M12 7.2v6"/><path class="w-mark" d="M12 16.6v.1"/></svg>')
+def crests(grade: int) -> str:
+    """`grade` 0 to 5: each crest is higher than the one before; the full ones differ from the empty ones without their colour."""
+    drawn = lambda at: f"M{at * 10 + 1} 17l4-{at * 2 + 7} 4 {at * 2 + 7}z"   # noqa: E731
+    full, empty = ("".join(drawn(at) for at in those) for those in (range(grade), range(grade, 5)))
+    return f'<svg class="crests" viewBox="0 0 50 18" aria-hidden="true">{f'<path class="on" d="{full}"/>' if full else ""}{f'<path d="{empty}"/>' if empty else ""}</svg>'
+
+
+# What asks for care: the board of a console, and what a page wants to be read. Neither is an alarm.
+DEEP = ('<svg class="deep-sign" viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="4.5" width="11" height="11" rx="2.5"/>'
+        '<path d="M8 1.5v3M12 1.5v3M8 15.5v3M12 15.5v3M1.5 8h3M1.5 12h3M15.5 8h3M15.5 12h3"/></svg>')
+NOTE = '<svg class="note-sign" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6v.1"/></svg>'
 
 
 # ---- The top of a sheet: the homebrew's own camp, in the colour of its icon.
@@ -136,7 +145,7 @@ def card() -> str:
     """The visitor's own card, standing in that night like a stone: its label holds a small camp, lit while it is read."""
     return ('<svg class="card-drawn" viewBox="0 0 200 236" aria-hidden="true">'
             '<path class="d-pine" d="M22 226v-14H6l12-18h-8l12-18 12 18h-8l12 18H26v14zM176 226v-10h-12l9-14h-6l10-15 10 15h-6l9 14h-10v10z"/>'
-            '<path class="d-body" d="M62 18h62a10 10 0 0 1 7.500 3.400l9 10.200a10 10 0 0 1 2.500 6.600V68l9 9v13l-9 8v130H48V32a14 14 0 0 1 14-14Z"/>'
+            '<path class="d-body" d="M62 18h62a10 10 0 0 1 7.5 3.400l9 10.200a10 10 0 0 1 2.5 6.600V68l9 9v13l-9 8v130H48V32a14 14 0 0 1 14-14Z"/>'
             '<path class="d-metal" d="M62 30h7v26h-7zM75 30h7v26h-7zM88 30h7v26h-7zM101 30h7v26h-7zM114 30h7v26h-7z"/>'
             '<clipPath id="d-label"><rect x="60" y="106" width="71" height="96" rx="10"/></clipPath><g clip-path="url(#d-label)">'
             '<path class="d-sky" d="M60 106h71v96H60z"/><g class="d-star"><circle cx="74" cy="120" r="1.200"/><circle cx="92" cy="128" r="1"/><circle cx="118" cy="118" r="1.300"/><circle cx="106" cy="137" r=".9"/></g>'
@@ -154,16 +163,16 @@ REACH = {
     "programs": f'<path {_THIN} d="M226 96h28v20h-28zM226 102h28M234 126h20v-14"/>',
     "accounts": f'<circle {_THIN} cx="298" cy="103" r="7"/><path {_THIN} d="M285 126c1-12 25-12 26 0"/>',
     "activity": f'<circle {_THIN} cx="182" cy="172" r="13"/><path {_THIN} d="M182 164v8l6 4"/>',
-    "capture": f'<path {_THIN} d="M225 163h7l4-5h9l4 5h7v21h-31z"/><circle {_THIN} cx="240.500" cy="173" r="5"/>',
+    "capture": f'<path {_THIN} d="M225 163h7l4-5h9l4 5h7v21h-31z"/><circle {_THIN} cx="240.5" cy="173" r="5"/>',
     "clocks": f'<path {_THIN} d="M285 181a14 14 0 1 1 26 0M298 175l6-8"/>',
     "brightness": f'<rect {_THIN} x="128" y="66" width="224" height="148" rx="9"/>',
-    "network": f'<path {_THIN} d="M210 26a42 42 0 0 1 60 0M222 37a26 26 0 0 1 36 0"/><circle cx="240" cy="46" r="3.500" fill="currentColor"/>',
+    "network": f'<path {_THIN} d="M210 26a42 42 0 0 1 60 0M222 37a26 26 0 0 1 36 0"/><circle cx="240" cy="46" r="3.5" fill="currentColor"/>',
     "nearby": f'<path {_THIN} d="M28 116a34 34 0 0 0 0 48M14 104a52 52 0 0 0 0 72"/>',
     "controllers": ('<path class="r-fill" fill="currentColor" d="M112 58H82a34 34 0 0 0-34 34v96a34 34 0 0 0 34 34h30zM368 58h30a34 34 0 0 1 34 34v96a34 34 0 0 1-34 34h-30z"/>'
                     f'<circle {_THIN} cx="81" cy="100" r="12"/><circle {_THIN} cx="399" cy="164" r="12"/>'
                     '<g fill="currentColor"><circle cx="81" cy="148" r="4"/><circle cx="81" cy="172" r="4"/><circle cx="69" cy="160" r="4"/><circle cx="93" cy="160" r="4"/>'
                     '<circle cx="399" cy="88" r="4"/><circle cx="399" cy="112" r="4"/><circle cx="387" cy="100" r="4"/><circle cx="411" cy="100" r="4"/></g>'),
-    "power": f'<path {_THIN} d="M140 46h26"/><path {_THIN} d="M147 23a8.500 8.500 0 1 0 12 0M153 17v10"/>',
+    "power": f'<path {_THIN} d="M140 46h26"/><path {_THIN} d="M147 23a8.5 8.5 0 1 0 12 0M153 17v10"/>',
     "nfc": f'<path {_THIN} d="M452 152a18 18 0 0 1 0 24M463 144a32 32 0 0 1 0 40"/>',
     "usb": f'<path {_THIN} d="M226 234h28M240 234v32M240 252l-10-7v-4M240 258l10-7v-4"/><circle cx="240" cy="268" r="4" fill="currentColor"/>',
     "card": f'<path {_THIN} d="M322 234v28a5 5 0 0 0 5 5h20a5 5 0 0 0 5-5v-28M329 243v7M337 243v7M345 243v7"/>',
@@ -183,19 +192,19 @@ def console(reached: set, label: str) -> str:
 _LINE = 'fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"'
 TILES = {
     "controllers": f'<path {_LINE} d="M19 19h18c6 0 9 7 9 14 0 7-6 7-9 2l-2-3H21l-2 3c-3 5-9 5-9-2 0-7 3-14 9-14Z"/><path {_LINE} d="M20 23.5v5M17.5 26h5M34.5 26h.1"/>',
-    "emulators": f'<path {_LINE} d="M17 9h22v38H17z"/><path {_LINE} d="M23 15h10v9H23zM23 34h6M26 31v6M34.500 34h.1"/>',
+    "emulators": f'<path {_LINE} d="M17 9h22v38H17z"/><path {_LINE} d="M23 15h10v9H23zM23 34h6M26 31v6M34.5 34h.1"/>',
     "files": f'<path {_LINE} d="M10 41V16h12l4 5h20v20Z"/><path {_LINE} d="M10 27h36"/>',
-    "games": f'<path {_LINE} d="M14 12h28v28H14z"/><path fill="currentColor" d="M24 19.500v13l11-6.500z"/><path {_LINE} d="M20 46h16"/>',
+    "games": f'<path {_LINE} d="M14 12h28v28H14z"/><path fill="currentColor" d="M24 19.5v13l11-6.5z"/><path {_LINE} d="M20 46h16"/>',
     "launchers": f'<path {_LINE} d="M12 12h12v12H12zM32 12h12v12H32zM12 32h12v12H12z"/><path {_LINE} d="M38 32v12M32 38h12"/>',
-    "media": f'<path {_LINE} d="M22 39V17l20-5v22"/><circle cx="17.500" cy="39" r="4.500" fill="currentColor"/><circle cx="37.500" cy="34" r="4.500" fill="currentColor"/>',
+    "media": f'<path {_LINE} d="M22 39V17l20-5v22"/><circle cx="17.5" cy="39" r="4.5" fill="currentColor"/><circle cx="37.5" cy="34" r="4.5" fill="currentColor"/>',
     "mods": f'<path {_LINE} d="M12 22h7c-3-9 9-9 6 0h9v8c9-3 9 9 0 6v8H12z"/>',
-    "network": f'<path {_LINE} d="M12 24a23 23 0 0 1 32 0M18 31a14 14 0 0 1 20 0"/><circle cx="28" cy="39" r="3.500" fill="currentColor"/>',
+    "network": f'<path {_LINE} d="M12 24a23 23 0 0 1 32 0M18 31a14 14 0 0 1 20 0"/><circle cx="28" cy="39" r="3.5" fill="currentColor"/>',
     "overlays": f'<path {_LINE} d="M10 36V12h28"/><path {_LINE} d="M18 20h28v24H18z"/><path {_LINE} d="M25 29h14M25 36h8"/>',
     "saves": f'<path {_LINE} d="M28 11v20m-9-8 9 9 9-9M13 43h30"/>',
     "stores": f'<path {_LINE} d="M12 24v20h32V24M10 23l4-11h28l4 11c0 5-9 5-9 0 0 5-9 5-9 0 0 5-9 5-9 0 0 5-9 5-9 0Z"/>',
-    "streaming": f'<path {_LINE} d="M10 13h36v24H10zM20 45h16"/><path fill="currentColor" d="M25 19.500v11l9-5.500z"/>',
+    "streaming": f'<path {_LINE} d="M10 13h36v24H10zM20 45h16"/><path fill="currentColor" d="M25 19.5v11l9-5.5z"/>',
     "system": f'<path {_LINE} d="M10 18h14M34 18h12M10 38h8M28 38h18"/><circle {_LINE} cx="29" cy="18" r="5"/><circle {_LINE} cx="23" cy="38" r="5"/>',
-    "themes": f'<path {_LINE} d="M28 10c-10 0-18 8-18 18s8 18 18 18c5 0 3-5 2-8 0-4 3-5 6-5 6 0 10-2 10-7 0-9-8-16-18-16Z"/><path {_LINE} d="M20 25h.1M27 18.500h.1M36 22h.1"/>',
+    "themes": f'<path {_LINE} d="M28 10c-10 0-18 8-18 18s8 18 18 18c5 0 3-5 2-8 0-4 3-5 6-5 6 0 10-2 10-7 0-9-8-16-18-16Z"/><path {_LINE} d="M20 25h.1M27 18.5h.1M36 22h.1"/>',
 }
 
 

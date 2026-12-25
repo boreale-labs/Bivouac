@@ -25,7 +25,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `all.html` | every name of a console, for who has no script and for search engines |
 | `assets/once.js`, `assets/sheet.js`, `assets/inflate.js` | what is written once, put in the page's language; the rest of a sheet or an author; what opens it in an old Safari |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
-| `news.html`, `camp.html`, `data.html` | what changed lately, the risks first, the visitor's own camp, the page for other programs |
+| `news.html`, `camp.html`, `data.html` | what changed lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
@@ -45,7 +45,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/news_page.py`](../tools/news_page.py) makes the news, from the releases and the journal ([`tools/journal.py`](../tools/journal.py)), [`tools/releases.py`](../tools/releases.py) the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/compare_page.py`](../tools/compare_page.py) the page that compares and the ways to it, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the grades, what asks for care and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/news_page.py`](../tools/news_page.py) makes the news, from the releases and the journal ([`tools/journal.py`](../tools/journal.py)), [`tools/releases.py`](../tools/releases.py) the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/compare_page.py`](../tools/compare_page.py) the page that compares and the ways to it, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -57,10 +57,10 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - A sheet's colour is its icon's hue, one of `sheet.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
 - "Skip to content" leads to a page's title, not to `<main>`: a sheet's risks are between the two.
-- A list, the camp and the card say when a homebrew is no longer maintained (`left()` in `tools/site_parts.py`). Among what deserves a look, the camp and the card put the gravest risk first.
+- A list, the camp and the card say when a homebrew is no longer maintained (`left()` in `tools/site_parts.py`). Among what deserves a look, the camp and the card put a file that may crash first; a documented risk moves nobody.
 - A text's size is in `rem`, never in pixels: at 200 % in the browser's settings, all of it grows and nothing leaves the screen.
 - A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
-- A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
+- What asks for care is told before the download, in calm lines that open, whatever the level (`before()` in `tools/quality_page.py`). A card has one neutral sign, for what the homebrew does and never for what its author documents ([why](../docs/quality.md#what-asks-for-care)). No grade and no sign is told by its colour alone.
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` (`FAMILIES`, which also names its folder in `apps/`) and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). The sheet of any other homebrew says what its file is and quotes its author on the system versions.
 - The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
@@ -73,18 +73,18 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - The news draw each category's tile once (`shared()` in `tools/site_art.py`): hundreds of homebrews can come in on one day, and the page has to stay under what `check_site.py` lets it load.
 - What a finger presses is 24 pixels high at least.
 - The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
-- It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
+- It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. What acts on the system is told in the results, after the grade. A slip of the finger is forgiven only when no word starts as it was typed.
 - `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
 - What is looked for is never sent: it is at most in the address, after the `#`.
-- Without script, a sheet has its name, its risks, its answer, its download, its source, what it does, its forks and what replaces it (in English, those like it too); an author has their homebrews, each with what it does; a list has its first rows and the page of every name; the search's button leads to the catalogue. The captures, the numbers, the level and its scale, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
+- Without script, a sheet has its name, its answer, its grade, what to know before the download, its download, its source, what it does, its forks and what replaces it (in English, those like it too); an author has their homebrews, each with what it does; a list has its first rows and the page of every name; the search's button leads to the catalogue. The captures, the numbers, the scale in detail, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
 
-- A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the level and the risk are the other orders.
+- A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the grade and what changes the device the least are the other orders.
 - What a file for another device is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
 
 ## Finding by need
 
-Nothing here is written for one homebrew: a new sheet is found and placed by its `purposes` ([the relations](../docs/relations.md)), its level, its risks and its downloads.
+Nothing here is written for one homebrew: a new sheet is found and placed by its `purposes` ([the relations](../docs/relations.md)), its level, what it does and its downloads.
 
 **The search.** The closest first:
 
@@ -92,15 +92,15 @@ Nothing here is written for one homebrew: a new sheet is found and placed by its
 2. those whose use is asked, or that have the word in their name. `purposes/<language>.json` holds the words each use is asked for with, several for each. The query has to say one whole: "saves" is the save managers', "save editor" the editors'. When a word is a use's, a name that only holds it (UpThemAll, for "theme") goes down;
 3. what it is for, in its own text or by its category; what else it does; the other words of its need.
 
-Among equals, the most downloaded. It counts as ten times less when nobody looks after it, when its file may crash, when it can brick, or when the use asked is not its first: `purposes` starts with the main one.
+Among equals, the most downloaded. It counts as ten times less when nobody looks after it, when its file may crash, or when the use asked is not its first: `purposes` starts with the main one.
 
 `purposes/` holds only general words, like `seek_<category>`: a brand, a format or a protocol is a fact about one homebrew, found in its own text. A use added to `PURPOSES` is a line in each file; the machines of the emulators are in English alone, and `fr-CA`, `es-419` and `pt-BR` take those of `fr`, `es` and `pt`.
 
 `tests/searches.json` holds what people look for most, in the fifteen languages, and who must be in the first three. The tests ask them over every sheet, with downloads read once: only a sheet or the ranking changes the answer. A witness that fails says that the order got worse, or that the sheet named there should give way to a better one.
 
-**Rising.** Under Where to begin, up to six homebrews that gain the most stars for their size (`risen()` in the same file), without what unlocks a console, can brick it or is left. [How it is worked out](../docs/popularity.md).
+**Rising.** Under Where to begin, up to six homebrews that gain the most stars for their size (`risen()` in the same file), without what unlocks a console, touches its system software or its hardware, or is left. [How it is worked out](../docs/popularity.md).
 
-**Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded a thousand times or more, and have no documented brick risk. Those with another documented risk come last, with that risk written there. The same rule for all, Boréale's apps included.
+**Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded a thousand times or more, and neither unlock the console nor touch its system software or its hardware (`gentle()`). One that changes the system's files has the sign there. The same rule for all, Boréale's apps included.
 
 ## The card
 
@@ -120,10 +120,10 @@ Among equals, the most downloaded. It counts as ten times less when nobody looks
 
 `compare/` puts two or three homebrews of one console side by side. A sheet leads there from those like it and from what can take its place, a list from its "Compare side by side" button.
 
-- **It names no winner.** It says what sets them apart, always in the same order: the documented risks, what each changes on the console, its level, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
-- **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A level stopped by an answer nobody has is said to be so. No documented risk does not mean no risk, and the page says it.
+- **It names no winner.** It says what sets them apart, always in the same order: what each changes on the console, its grade, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
+- **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A level stopped by an answer nobody has is said to be so. A documented risk is in the table and sets nobody behind; none does not mean no risk, and the page says it.
 - A line that is the same for all is folded away, behind a button that says how many. A documented risk, what is changed, the level, the upkeep, the system and the size never are.
-- Two sizes within a tenth of each other are the same. One grave risk weighs more than two lighter ones.
+- Two sizes within a tenth of each other are the same.
 - Two that cannot stay together, and one its author names as the successor of the other, are said before anything else.
 - The page holds the words only. The facts are those of `api/1/app/<id>.json`, the file other programs read, so comparing adds nothing to the site's weight for each homebrew.
 - What is compared is in the address, after the `#` ([its shape](../docs/interoperability.md#a-comparison)): the counter never gets it.
@@ -149,7 +149,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 | File | Holds |
 |---|---|
-| `app/<id>/sheet.json.gz` | the rest of a sheet: its captures, its numbers, its level, `rest.html`, and its mountains |
+| `app/<id>/sheet.json.gz` | the rest of a sheet: its captures, its numbers, `rest.html`, and its mountains |
 | `author/<name>/sheet.json.gz` | an author's homebrews, as cards |
 | `assets/slim.css` | the five style sheets of these pages, in one: one address to repeat, not five |
 | `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
@@ -158,7 +158,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
 | `<language>/risks.json` | the documented risks and how to be safe, for the camp |
 | `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
-| `<language>/frame.js` | the header, the footer, the scripts and the audience counter of the slim pages, the part of their `<head>` that no search engine nor link preview reads, and the drawings of the categories and the levels |
+| `<language>/frame.js` | the header, the footer, the scripts and the audience counter of the slim pages, the part of their `<head>` that no search engine nor link preview reads, and the drawings of the categories and the grades |
 
 [`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
 

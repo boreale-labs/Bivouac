@@ -92,7 +92,7 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
             continue
         how = f'<span>{catalog[f"rel_how_{one["how"]}"]}</span>{proof(one, catalog, names_of(one, apps))}'
         # What would be a reason not to take it is said here, not found out on its own sheet.
-        known = f'{marks(other, catalog, without_read=True)}{states(other, catalog) if one["how"] == "successor" else ""}{level_mark(other, catalog, drawn=False)}' if other else ""
+        known = f'{states(other, catalog) if one["how"] == "successor" else ""}{level_mark(other, catalog, drawn=False)}{marks(other, catalog)}' if other else ""
         too = f'<p class="left-too">{catalog["rel_too_archived" if other["upkeep"]["state"] == "archived" else "rel_too_quiet"]}</p>' if other and left(other) else ""
         lines.append(f'<li>{mate(one, apps, home, root)}<small>{how}{known}</small>{too}</li>')
     way = compare_page.way(app, [apps[one["id"]] for one in found if one.get("id") in apps])
@@ -121,7 +121,7 @@ def forks(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
     for one in links(app, "forks"):
         if not (other := apps.get(one["id"])):
             continue
-        facts = f'{marks(other, catalog, without_read=True)}{states(other, catalog)}{level_mark(other, catalog, drawn=False)}{proof(one, catalog, other["name"])}'
+        facts = f'{states(other, catalog)}{level_mark(other, catalog, drawn=False)}{marks(other, catalog)}{proof(one, catalog, other["name"])}'
         lines.append(f'<li>{mate(one, apps, home, root, text(login_of(other)))}<p>{said(one, known, language, "adds")}</p><small>{facts}</small></li>')
     if not lines:
         return ""
@@ -166,7 +166,7 @@ def needs(app: dict, index: dict, language: str, catalog: dict, home: str) -> st
     if same or others:
         clash = "".join(f'<li>{mate(one, apps, home, root)}{proof(one, catalog, names_of(one, apps))}</li>' for one in [*same, *others])
         why = f'<p class="section-text">{catalog["rel_same_module"]}</p>' if same else ""
-        rows.append((f'<span class="danger crash">{art.WARNING}{catalog["rel_conflicts"]}</span>', f'<ul class="mates">{clash}</ul>{why}'))
+        rows.append((f'<span class="noted">{art.NOTE}{catalog["rel_conflicts"]}</span>', f'<ul class="mates">{clash}</ul>{why}'))
     line("rel_port_of", "port_of")
     line("rel_ports", "ports", lambda one: where(apps[one["id"]]))
     if near := aside_page.beside(app, index, catalog, home):
