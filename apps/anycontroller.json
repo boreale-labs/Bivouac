@@ -4,6 +4,9 @@
   "name": "AnyController",
   "summary": "Connects Switch Pro and Xbox controllers over USB",
   "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
   "repository": {
     "id": 1432567060,
     "name": "BallerIsLeet/AnyController"

@@ -4,6 +4,9 @@
   "name": "PS5 Cooling & System Center",
   "summary": "Sets the fan's speed and watches the temperatures",
   "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
   "repository": {
     "id": 1407925018,
     "name": "strongt1me/ps5-cooling-system-center-pro"

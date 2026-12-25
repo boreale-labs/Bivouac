@@ -4,6 +4,9 @@
   "name": "garlic-worker",
   "summary": "Lends the console to garlicsaves.com, to process game saves",
   "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
   "repository": {
     "id": 1169459998,
     "name": "earthonion/garlic-worker"
