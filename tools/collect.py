@@ -46,6 +46,7 @@ import relations
 import sheets
 import table
 import television
+import threads
 from github import API, ask, room
 
 SCHEMA = 1
@@ -149,26 +150,31 @@ def by_workflow(repository: str, tag: str, name: str) -> bool | None:
 
 
 def unsaid(sheet: dict) -> list[str]:
-    """The risks, relations and co-authors whose sentence is no longer where it was read: a person looks again at whether they still stand."""
+    """The risks, relations, co-authors and threads no longer written where they were read: a person looks again at whether they still stand."""
     gone, pages = [], {}
+
+    def page(repository: str, path: str) -> str | None:
+        address = f"https://raw.githubusercontent.com/{repository}/HEAD/{path}"
+        if address not in pages:
+            try:
+                pages[address] = download(address).decode("utf-8", "replace")
+            except Problem as problem:
+                pages[address] = "" if "404" in str(problem) else None
+        return pages[address]
+
     written = [(f"the {risk['kind']} risk", risk) for risk in sheet.get("risks", [])]
     written += [(f"the relation `{one['kind']}`", one) for one in sheet.get("relations", [])] + [(f"the co-author {one['login']}", one) for one in sheet.get("authors", [])]
     for what, one in written:
         found = re.fullmatch(r"https://github\.com/([^/]+/[^/]+)/blob/[0-9a-f]{40}/([^?#]+)(\?plain=1)?(#.*)?", one["source"])
         if not found:
             continue
-        address = f"https://raw.githubusercontent.com/{found[1]}/HEAD/{found[2]}"
-        if address not in pages:
-            try:
-                pages[address] = download(address).decode("utf-8", "replace")
-            except Problem as problem:
-                pages[address] = "" if "404" in str(problem) else None
-        if pages[address] is None:                  # Not read today: nothing to conclude.
+        now = page(found[1], found[2])
+        if now is None:                             # Not read today: nothing to conclude.
             continue
         flat = lambda words: " ".join(re.sub(r"[*_`>]", "", words).split()).lower()   # noqa: E731
-        if flat(one["quote"]) not in flat(pages[address]) and what not in gone:
+        if flat(one["quote"]) not in flat(now) and what not in gone:
             gone.append(what)
-    return gone
+    return gone + threads.unnamed(sheet, page)
 
 
 def status(found: list[dict]) -> str:
@@ -304,7 +310,7 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
     # Once all the rest is known. What a person wrote is the sheet's of today, even when the last run's facts are kept.
     one.pop("touches", None)
     one |= {"touches": sheet["touches"]} if "touches" in sheet else {}
-    for field in ("purposes", "authors"):
+    for field in ("purposes", "authors", "threads"):
         one.pop(field, None)
         one |= {field: sheet[field]} if field in sheet else {}
     quality.add(one, sheet, datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d"))
@@ -403,6 +409,10 @@ def main() -> int:
         return 1
     now = datetime.datetime.now(datetime.UTC)
     today = now.strftime("%Y-%m-%d")
+    # Said after the count above: a thread nobody has opened for long is no fault of the source.
+    said = {problem["id"] for problem in wrong}
+    wrong += [{"id": sheet["id"], "problem": f"nobody has opened {' and '.join(old)} for {threads.AGAIN} days: is it still there, and still within the rules?", "shown": True}
+              for sheet in wanted if sheet["id"] not in said and (old := threads.old(sheet, now.date()))]
     relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
     atlas.add(found, before)
     options.out.mkdir(parents=True, exist_ok=True)
