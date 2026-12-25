@@ -214,6 +214,11 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
     if entry["console"] in playstation.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
+    if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
+        if not published:
+            raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
+        return {**facts, "sha256": published, "digest_published": True, "attested": attested(repository["nameWithOwner"], published),
+                "wanted": entry.get("programs"), "status": NOT_VERIFIABLE, "programs": [], "inside": None, "opened": False, "reader": READER}
     data = download(asset["downloadUrl"])
     digest = hashlib.sha256(data).hexdigest()
     if published and published != digest:

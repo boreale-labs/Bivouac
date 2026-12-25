@@ -13,7 +13,7 @@ import lists
 import site_art as art
 from boreale_site import attribute, landscape
 from content import TITLE
-from site_parts import MARKED, form, on
+from site_parts import MARKED, form, left, on
 
 try:
     from PIL import Image
@@ -26,7 +26,7 @@ DIGEST = 16                             # hexadecimal digits of a SHA-256 kept: 
 # What card.js says, besides what the page already holds.
 WORDS = ("card_reading", "card_found", "card_found_text", "card_none", "card_none_text", "card_empty", "card_refused", "card_refused_text", "card_failed",
          "card_have", "card_late", "card_last", "card_newer", "card_other", "card_unsure", "card_risk", "card_risk_fixed", "card_twice", "card_alone", "card_missing",
-         "card_either", "card_taken", "card_skipped", "card_broken", "camp_clash", "camp_after", "rel_camp", "state_risk")
+         "card_either", "card_taken", "card_skipped", "card_broken", "camp_clash", "camp_after", "rel_too_quiet", "rel_camp", "state_risk")
 
 
 def numbers(version: str) -> tuple:
@@ -64,9 +64,9 @@ def programs(app: dict, file: dict) -> list:
 
 def known(index: dict) -> list:
     """[{id, on, programs}] for each homebrew and console whose card can be read, and when there is something to say: `left`, its author no
-    longer looks after it; `after`, the one its author names in its place, or `instead`, those that can take it; `needs`, each a list of
+    longer looks after it; `after`, the one its author names in its place (`too`, when that one is left as well), or `instead`, those that can take it; `needs`, each a list of
     which one is enough."""
-    names, found = {app["id"] for app in index["apps"]}, []
+    names, found = {app["id"]: app for app in index["apps"]}, []
     for console in MARKED:
         for app in on(index["apps"], console):
             own = programs(app, next(file for file in app["files"] if file["console"] == console))
@@ -75,8 +75,9 @@ def known(index: dict) -> list:
             links = app.get("links") or {}
             others = [one for one in links.get("replacements", []) if one.get("id") in names]
             facts = {
-                "left": int((app.get("upkeep") or {}).get("state") in ("archived", "unmaintained")),
+                "left": int(left(app)),
                 "after": [one["id"] for one in others if one["how"] == "successor"][:1], "instead": [one["id"] for one in others if one["how"] != "successor"],
+                "too": int(any(one["how"] == "successor" and left(names[one["id"]]) for one in others)),
                 # One that is not in Bivouac cannot be looked for: nothing is said of that need.
                 "needs": [[one["id"] for one in need["any"]] for need in links.get("needs", []) if all(one.get("id") in names for one in need["any"])],
             }
