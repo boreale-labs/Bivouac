@@ -29,5 +29,16 @@
         "where": "SwitchCastConfig/source/ipc.c#L58"
       }
     ]
-  }
+  },
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sysdvr"
+      ],
+      "adds": "Sends the picture to a Chromecast, without a computer",
+      "quote": "SwitchCast adds the Google Cast transport, the dedicated Dock receiver, and a",
+      "source": "https://github.com/Butt-Fartington/SwitchCast/blob/b4cc6a48665bbb7676ede4e2417670c6084a311c/README.md?plain=1#L28"
+    }
+  ]
 }

@@ -11,10 +11,11 @@ import re
 
 import quality
 
-KINDS = ("needs", "works_with", "conflicts", "successor", "stands_in_for", "port_of", "same_project")
-LISTS = ("needs", "needed_by", "works_with", "conflicts", "replacements", "replaces", "similar", "versions", "port_of", "ports")
+KINDS = ("needs", "works_with", "conflicts", "successor", "stands_in_for", "fork_of", "port_of", "same_project")
+LISTS = ("needs", "needed_by", "works_with", "conflicts", "replacements", "replaces", "similar", "versions", "fork_of", "forks", "port_of", "ports")
 SIMILAR = 12                # named at most
 REPLACEMENTS = 4            # with the alternatives; those its author or a fork gives are all named
+ADDS = 100                  # characters: what a fork adds to its original
 CLOSE = 1 / 3               # the share of purposes in common that makes an alternative
 GRAVITY = {"brick": 3, "crash": 2, "security": 1}
 
@@ -133,11 +134,13 @@ def add(apps: list[dict], sheets: dict[str, dict], today: str) -> None:
                 put(links[target["id"]]["works_with"], {"id": name, **proof(one), **{key: target[key] for key in ("quote", "source") if key in target}})
     conflicts(web, links)
     family(web, links)
+    forks(web, links)
     for app in apps:
         # What it needs, and its own sheet for another console, are said elsewhere.
         apart = {one.get("id") for key in ("versions", "needed_by") for one in links[app["id"]][key]} | {one.get("id") for need in links[app["id"]]["needs"] for one in need["any"]}
         near = [other for other in similar(app, apps) if other["id"] not in apart]
-        links[app["id"]]["similar"] = [{"id": other["id"]} for other in near[:SIMILAR]]
+        kin = {one.get("id") for key in ("forks", "fork_of") for one in links[app["id"]][key]}
+        links[app["id"]]["similar"] = [{"id": other["id"]} for other in near if other["id"] not in kin][:SIMILAR]
         replacements(app, near, web, links)
     for app in apps:
         app["links"] = {key: found for key, found in links[app["id"]].items() if found}
@@ -178,6 +181,14 @@ def family(web: Web, links: dict) -> None:
                     put(links[name]["ports"], {"id": other})
 
 
+def forks(web: Web, links: dict) -> None:
+    """The forks that add something, on their original's sheet and on their own, with what each adds."""
+    for name, one, targets in sorted(web.of("fork_of"), key=lambda entry: (*merit(web.apps[entry[0]]), entry[0])):
+        put(links[name]["fork_of"], {**targets[0], "adds": one["adds"], **proof(one)})
+        if "id" in targets[0]:
+            put(links[targets[0]["id"]]["forks"], {"id": name, "adds": one["adds"], **proof(one)})
+
+
 def replacements(app: dict, near: list[dict], web: Web, links: dict) -> None:
     """What takes the place of a homebrew that a user had better replace, and by what right."""
     name, found = app["id"], links[app["id"]]["replacements"]
@@ -185,6 +196,9 @@ def replacements(app: dict, near: list[dict], web: Web, links: dict) -> None:
         put(found, {**targets[0], "how": "successor", **proof(one)})
     if not declining(app):
         return
+    for one in links[name]["forks"]:
+        if not declining(web.apps[one["id"]]):
+            put(found, {**one, "how": "fork"})
     for other in web.apps.values():
         origin = (other.get("life") or {}).get("origin") or {}
         if origin.get("name", "").lower() == app["repository"]["name"].lower() and other is not app and not declining(other):
@@ -207,11 +221,16 @@ def replacements(app: dict, near: list[dict], web: Web, links: dict) -> None:
 def written(value) -> bool:
     """A sentence, word for word, and the address on GitHub where it stands."""
     return (isinstance(value.get("quote"), str) and 0 < len(value["quote"]) <= 200 and "\n" not in value["quote"]
-            and bool(re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+/(blob/[0-9a-f]{40}|issues|pull|discussions|releases/tag)/\S+", str(value.get("source")))))
+            and bool(re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+/((blob/[0-9a-f]{40}|issues|pull|discussions|releases/tag)/\S+|commit/[0-9a-f]{40})", str(value.get("source")))))
 
 
 def relation(value, name: str) -> bool:
-    if not isinstance(value, dict) or set(value) != {"kind", "to", "quote", "source"} or value["kind"] not in KINDS or not written(value):
+    if not isinstance(value, dict) or value.get("kind") not in KINDS or not written(value):
+        return False
+    if set(value) != {"kind", "to", "quote", "source"} | ({"adds"} if value["kind"] == "fork_of" else set()):
+        return False
+    if value["kind"] == "fork_of" and not (isinstance(value["adds"], str) and 0 < len(value["adds"]) <= ADDS and value["adds"] == value["adds"].strip()
+                                           and "\n" not in value["adds"] and value["adds"][-1] != "."):
         return False
     to = value["to"]
     if isinstance(to, list):

@@ -37,5 +37,16 @@
         "where": "ps5/fan/main.c#L173"
       }
     ]
-  }
+  },
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ps5sd"
+      ],
+      "adds": "Can be run from a phone through Telegram",
+      "quote": "Generate images and inspect console telemetry remotely from your smartphone via Telegram while your console runs in the background.",
+      "source": "https://github.com/VenezuelanBiggie24/Machete-PS5SD-IMG-and-VID/blob/95e6b07b08339478be83af953138c328e8b0fffd/README.md?plain=1#L57"
+    }
+  ]
 }
