@@ -3,6 +3,7 @@ each console's homebrews once for every language, apps/<console>/rows.json, and 
 language their summaries (texts.json) and the other words a search finds them by (found.json).
 They are the site's own, not a format to read: other programs have api/1/.
 """
+import gzip
 import json
 
 import quality
@@ -17,6 +18,12 @@ SCHEMA = 1
 def write(path, document: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"schema": SCHEMA, **document}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def write_small(path, document: dict) -> None:
+    """The same, compressed (<name>.json.gz): GitHub Pages serves such a file as it is, and frame.js opens it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(gzip.compress(json.dumps({"schema": SCHEMA, **document}, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0))
 
 
 def rivals(apps: list, console: str) -> dict:

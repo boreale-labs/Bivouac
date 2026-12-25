@@ -5,7 +5,7 @@
 const NAME = "bivouac-camp";
 const SCHEMA = 1;
 // Besides what the camp's page names itself: what its scripts bring, and what a sheet has of its own.
-const MORE = ["assets/sheet.css", "assets/sheet.js", "assets/offline.js", "assets/qr.js", "assets/camp-link.js", "assets/carry.js"];
+const MORE = ["assets/slim.css", "assets/sheet.js", "assets/inflate.js", "assets/offline.js", "assets/qr.js", "assets/camp-link.js", "assets/carry.js"];
 
 const whole = (address) => new URL(address, location.href).href;
 const noteOf = (root) => whole(`${root}kept.json`);
@@ -89,11 +89,11 @@ export const keep = async ({ root, home, keys, link, again = false }) => {
 export const keepSheet = async (root, id) => {
   const camp = await read(root);
   if (!camp?.keys.some((key) => key.startsWith(`${id}@`))) return;
-  const [page, rest] = await Promise.all([location.pathname, `${root}app/${id}/sheet.json`].map((one) => ask(one, { cache: "force-cache" })));
+  const [page, rest] = await Promise.all([location.pathname, `${root}app/${id}/sheet.json.gz`].map((one) => ask(one, { cache: "force-cache" })));
   const [text, more] = [await page.text(), await rest.blob()];
   const cache = await caches.open(NAME);
   for (const { url } of await cache.keys()) if (url.includes(`/app/${id}/`)) await cache.delete(url);
-  await cache.put(whole(`${root}app/${id}/sheet.json`), written(more, "application/json"));
+  await cache.put(whole(`${root}app/${id}/sheet.json.gz`), written(more, "application/gzip"));
   await cache.put(location.origin + location.pathname, written(aged(text, camp.date), "text/html; charset=utf-8"));
 };
 

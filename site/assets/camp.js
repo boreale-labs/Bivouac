@@ -107,11 +107,15 @@
     // Those that come after the page: a list's other rows, the rest of a sheet (once.js).
     document.addEventListener("rows", ({ detail }) => {
       for (const row of detail.matches?.(".app[data-key]") ? [detail] : all(".app[data-key]", detail)) pitchable(row);
+      const own = all(".keep", detail);
+      for (const button of own) keeping(button);
+      if (own.length) signal(own);
     });
   }
 
   // A sheet's own button. With a file for several consoles, the console chosen last says which.
-  for (const button of usable ? all(".keep") : []) {
+  // It comes with the rest of the sheet (sheet.js).
+  function keeping(button) {
     let keys = button.dataset.keys.split(" ");
     let versions = JSON.parse(button.dataset.versions);
     let chosen = "";
@@ -158,12 +162,12 @@
     const late = at ? Object.keys(camp.apps).filter((key) => !camp.looked[key]) : [];
     if (late.length) change((_, looked) => { for (const key of late) looked[key] = at; });
   };
-  async function signal() {
+  async function signal(own = all(".keep")) {
     const empty = !Object.keys(read().apps).length;
     follow();
     const [now, told] = empty ? [{}, { at: "", of: new Map() }] : await Promise.all([latest(), changes()]);
     // Its sheet is read: what changed is seen, what to know is at the top.
-    const here = told.at && !kept ? all(".keep").flatMap((button) => button.dataset.keys.split(" ")).filter(has) : [];
+    const here = told.at && !kept ? own.flatMap((button) => button.dataset.keys.split(" ")).filter(has) : [];
     if (here.some((key) => read().looked[key] !== told.at)) change((_, looked) => { for (const key of here) looked[key] = told.at; });
     started(told);
     const { apps, looked } = read();
