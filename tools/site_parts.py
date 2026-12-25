@@ -171,20 +171,35 @@ def tile(app: dict, root: str, css: str = "") -> str:
     return f'<img class="tile logo{" " + css if css else ""}" src="{root}{text(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
 
 
-def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "") -> str:
-    """A homebrew in a list: in a console's own, only what is said of its file for that console."""
-    file = newest(app, console)
+def looked_for(app: dict, catalog: dict, known: dict) -> str:
+    """The words a search finds it by: its name, its author, what it does and the need it answers, in English and in the page's language."""
+    said_ = [app["summary"], *app.get("features", [])]
+    return " ".join([app["name"], app["repository"]["name"], *said_, *(known.get(one, "") for one in said_), app["category"],
+                     catalog.get(f"cat_{app['category']}", ""), catalog.get(f"need_{app['category']}", "")]).lower()
+
+
+def rivals(app: dict, apps: list, console: str) -> list:
+    """The homebrews of a console that cannot stay with this one: a background program of each has the same number."""
+    numbers = lambda one: {module["id"] for file in one["files"] if file["console"] == console and file.get("inside") for module in file["inside"]["modules"]}   # noqa: E731
+    mine = numbers(app)
+    return [one for one in apps if one["id"] != app["id"] and mine & numbers(one)]
+
+
+def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "", more: str = "", data: dict = None) -> str:
+    """A homebrew in a list: in a console's own, only what is said of its file for that console. `more` comes under it,
+    `data` with its attributes; camp.js keeps it by its `key`."""
+    file, extra = newest(app, console), data or {}
     under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     data = {"id": app["id"], "category": app["category"], "date": file["date"],
-            "words": " ".join([app["name"], app["repository"]["name"], app["summary"], known.get(app["summary"], "")]).lower(),
+            "words": looked_for(app, catalog, known), "key": f'{app["id"]}@{file["console"]}', "version": file["version"],
             "downloads": (app.get("life") or {}).get("downloads", 0), "state": STATES.get(file["status"], ""), "level": rank(app) or 0, "risk": order(app),
-            "reach": (app.get("touches") or {}).get("reach", "")}
+            "reach": (app.get("touches") or {}).get("reach", ""), **extra}
     attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
     return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}'
             f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
             f'<p>{said(app, known, language)}</p></div>'
             f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
-            f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small></li>')
+            f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small>{f'<div class="app-more">{more}</div>' if more else ""}</li>')
 
 
 def listing(apps: list, *arguments, css: str = "", level: int = 3, console: str = "") -> str:

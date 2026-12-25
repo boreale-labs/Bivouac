@@ -94,6 +94,13 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
     return f'<section class="instead" aria-labelledby="instead"><h2 id="instead">{title}</h2>{why}{body}</section>'
 
 
+def after(app: dict, names: dict) -> dict:
+    """What the camp says of one that is no longer kept up: its author's successor, or else what can take its place."""
+    found = [(one["how"], names.get(one.get("id"), one.get("name", ""))) for one in links(app, "replacements")]
+    named = [name for how, name in found if how == "successor" and name]
+    return {"after": named[0] if named else "", "instead": "" if named else ", ".join(name for _, name in found if name)}
+
+
 # ---- What it needs, and what goes with it.
 
 def needs(app: dict, index: dict, language: str, catalog: dict, home: str) -> str:

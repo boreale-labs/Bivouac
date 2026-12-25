@@ -31,7 +31,7 @@ def app(name="lamp", *files, **more) -> dict:
 
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
-class Site(unittest.TestCase):
+class Building(unittest.TestCase):
     def build(self, *apps, pictures=()) -> Path:
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
@@ -48,6 +48,9 @@ class Site(unittest.TestCase):
     def sheet(self, one: dict, language="") -> str:
         return (self.build(one) / language / "app" / one["id"] / "index.html").read_text(encoding="utf-8")
 
+
+@unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
+class Site(Building):
     def test_every_page_in_every_language(self):
         out = self.build(app(), app("torch"))
         self.assertEqual(len(list(out.rglob("app/*/index.html"))), 2 * len(build_site.CODES))
@@ -104,7 +107,7 @@ class Site(unittest.TestCase):
 
     def test_a_risk_comes_before_the_download_whatever_the_level(self):
         page = self.sheet(self.rated(level="summit", risks=[self.RISK]))
-        self.assertLess(page.index('<ul class="risks"'), page.index("releases/download/"))
+        self.assertLess(page.index('<ul class="risks"'), page.index('class="button primary" href="https://github.com/example/lamp/releases/download/'))
         for words in ("Security risk", "Its page has &lt;no&gt; password", "Use it at home", "There is no password", "2026-12-20"):
             self.assertIn(words, page)
         self.assertNotIn('<ul class="risks"', self.sheet(self.rated()))
@@ -207,7 +210,7 @@ class Site(unittest.TestCase):
         self.assertNotIn('name="state"', read("apps/ps4/index.html"))
         self.assertNotIn("Up to date", re.search(r'<ul class="apps">.*?</ul>', read("apps/ps4/index.html"), re.S)[0])
         self.assertEqual(re.findall(r'<h2><a href="../apps/(\w+)/"', read("apps/index.html")), ["switch", "ps4", "ps5"])
-        self.assertEqual(read("index.html").count('class="camp"'), 1)
+        self.assertEqual(read("how/index.html").count('class="camp"'), 1)
 
     INSIDE = {"said": None, "languages": ["en", "fr"], "access": ["network", "clocks"], "everything": False, "files": 3, "unpacked": 4096,
               "modules": [{"id": "4200000000000001", "path": "a.nsp", "kernel": None, "boot": True}],

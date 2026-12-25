@@ -27,8 +27,12 @@ jobs:
     with:
       ref: ${{ inputs.ref }}
       address: url
-      setup: git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/data"
-      build: python3 tools/build_site.py build "$RUNNER_TEMP/data"
+      # Pillow draws the picture of each sheet's shared link (tools/share.py).
+      setup: |
+        git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/data"
+        python3 -m venv "$RUNNER_TEMP/pillow"
+        "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
+      build: '"$RUNNER_TEMP/pillow/bin/python" tools/build_site.py build "$RUNNER_TEMP/data"'
       check: python3 tools/check_site.py build
       # The sheets are one page, drawn some sixty times: a few of them, one for
       # each answer, rather than all in fifteen languages.
