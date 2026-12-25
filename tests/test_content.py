@@ -37,6 +37,10 @@ def romfs(files: tuple[str, ...]) -> bytes:
 
 
 class Program(unittest.TestCase):
+    def test_what_tells_it_from_another(self):
+        self.assertEqual(content.named(program())["said"], {"name": "Lamp", "author": "Someone", "version": "1.2.0"})
+        self.assertIsNone(content.named(nsp())["said"])
+
     def test_what_an_nro_carries(self):
         data = program(icon=b"\xff\xd8icon", files=("fr.json", "pt-BR.json", "logo.png"))
         facts, icon = content.inside("lamp.nro", data, {"lamp.nro": data})
