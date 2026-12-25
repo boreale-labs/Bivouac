@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "switchident",
+  "name": "SwitchIdent",
+  "summary": "Shows the details of the console's hardware",
+  "category": "system",
+  "repository": {
+    "id": 133718475,
+    "name": "joel16/SwitchIdent"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchIdent.nro"
+    }
+  ],
+  "know": "It shows the serial number: hide it before you share a picture.",
+  "features": [
+    "Charge and wear of the battery",
+    "Temperatures, clocks and storage",
+    "System version, region and network"
+  ],
+  "reviewed": "2026-12-25"
+}

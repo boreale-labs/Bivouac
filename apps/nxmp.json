@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "nxmp",
+  "name": "NXMP",
+  "summary": "Video player for the SD card and the network",
+  "category": "media",
+  "repository": {
+    "id": 418600132,
+    "name": "proconsule/nxmp"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxmp-*.zip"
+    }
+  ],
+  "features": [
+    "Reads from HTTP, FTP, SFTP, Samba and NFS",
+    "Decodes H.264, HEVC, VP8 and VP9 in hardware, up to 4K",
+    "Works with Enigma2 receivers"
+  ],
+  "controls": [
+    {
+      "press": "−",
+      "does": "Quit"
+    },
+    {
+      "press": "Y",
+      "does": "Open the menu"
+    },
+    {
+      "press": "X",
+      "does": "Show the playback information"
+    }
+  ],
+  "touches": {
+    "read": "c43b7fe93a85874e2453d9742ac4e8e5748cba4e",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "source/SwitchSys.cpp#L94"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

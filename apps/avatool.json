@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "avatool",
+  "name": "Avatool",
+  "summary": "Replaces the pictures of the console's users",
+  "category": "system",
+  "repository": {
+    "id": 160767756,
+    "name": "J-D-K/Avatool"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Avatool.nro"
+    }
+  ],
+  "know": "Your pictures go in the avatars folder of the SD card: JPEG, 256 × 256 pixels.",
+  "controls": [
+    {
+      "press": "L / R",
+      "does": "Choose the user"
+    },
+    {
+      "press": "A",
+      "does": "Replace the picture"
+    }
+  ],
+  "touches": {
+    "read": "4913976b8a022a00fdc92e4c3251f9e00260b53f",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/states/editState.cpp#L12"
+      }
+    ]
+  },
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "It stops the console's account service, and the console crashes some time later",
+      "protect": "Restart the console as soon as the pictures are changed",
+      "quote": "This will result in a crash eventually.",
+      "source": "https://github.com/J-D-K/Avatool/blob/4913976b8a022a00fdc92e4c3251f9e00260b53f/README.MD#L5",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

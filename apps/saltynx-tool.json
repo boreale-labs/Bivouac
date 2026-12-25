@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "saltynx-tool",
+  "name": "SaltyNX-Tool",
+  "summary": "Changes the settings of SaltyNX",
+  "category": "system",
+  "repository": {
+    "id": 243605214,
+    "name": "masagrator/SaltyNX-Tool"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SaltyNX-Tool.nro"
+    }
+  ],
+  "needs": "SaltyNX 2.1.0 or newer",
+  "know": "To be opened from the album, not from a game.",
+  "touches": {
+    "read": "587caebea03e3fd174a807b5dfea84481cc96649",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

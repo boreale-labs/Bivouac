@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "status-monitor-deux",
+  "name": "Status Monitor Deux",
+  "summary": "Shows clocks, temperatures, load and frame rate over a game",
+  "category": "overlays",
+  "repository": {
+    "id": 1242922631,
+    "name": "masagrator/Status-Monitor-Deux"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Status-Monitor-Deux.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Each display is a script that you can change",
+    "Moves on the screen by touch"
+  ],
+  "reviewed": "2026-12-25"
+}

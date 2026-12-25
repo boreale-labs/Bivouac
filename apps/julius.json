@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "julius",
+  "name": "Julius",
+  "summary": "Caesar III on a rebuilt engine",
+  "category": "games",
+  "repository": {
+    "id": 100820555,
+    "name": "bvschaik/julius"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "julius-*-switch.zip"
+    }
+  ],
+  "needs": "The data files of Caesar III",
+  "features": [
+    "Plays in widescreen",
+    "Opens the saved games of the original"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "mastervolume",
+  "name": "MasterVolume",
+  "summary": "Changes the volume of the whole console during a game",
+  "category": "overlays",
+  "repository": {
+    "id": 640670540,
+    "name": "averne/MasterVolume"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MasterVolume-*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25"
+}

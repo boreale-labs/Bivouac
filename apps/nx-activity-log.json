@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nx-activity-log",
+  "name": "NX Activity Log",
+  "summary": "Shows play times in detail",
+  "category": "system",
+  "repository": {
+    "id": 212238987,
+    "name": "tallbl0nde/NX-Activity-Log"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Activity-Log.nro"
+    }
+  ],
+  "know": "With many games, it can run out of memory when opened from the album or the user page.",
+  "features": [
+    "Time, number of starts and each session of a game",
+    "Graphs by day, month or year",
+    "Can take the place of the user page"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ipswitch",
+  "name": "IPSwitch",
+  "summary": "Turns text files into patches for Atmosphère",
+  "category": "mods",
+  "repository": {
+    "id": 136395175,
+    "name": "3096/ipswitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ipswitch.nro"
+    }
+  ],
+  "touches": {
+    "read": "e8cf92caa1d15b898a97dce171f3829854b7ad56",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

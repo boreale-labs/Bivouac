@@ -15,9 +15,11 @@ on:
 permissions:
   contents: read
 
+# A run that began goes to its end, and only the latest of those that wait follows: a day of
+# merges, each closer to the next than a build is long, would otherwise publish nothing.
 concurrency:
   group: site-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:

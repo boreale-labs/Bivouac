@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "trogdor-reburninated",
+  "name": "Trogdor: Reburninated",
+  "summary": "A remake of the Flash game Trogdor",
+  "category": "games",
+  "repository": {
+    "id": 427574927,
+    "name": "Mode8fx/Trogdor-Reburninated"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Trogdor-Reburninated-*-switch.zip"
+    }
+  ],
+  "features": [
+    "Several levels of difficulty, and settings to change them",
+    "Saves the game under way and the best score",
+    "Starts from the level you choose"
+  ],
+  "shots": [
+    "screenshots/gameplay_v1.0_switch.png",
+    "screenshots/titlescreen_v2.21.png"
+  ],
+  "reviewed": "2026-12-25"
+}
