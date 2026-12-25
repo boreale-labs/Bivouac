@@ -1,6 +1,9 @@
   {{symbols}}
   <noscript><section class="section"><p class="section-text">{{camp_noscript}}</p></section></noscript>
   <section class="section" id="closed" hidden><p class="section-text" role="status">{{camp_closed}}</p></section>
+  <section class="section to-console" id="to-console" hidden>
+    <div class="to-in"><div><h2>{{camp_to_title}}</h2><p role="status"></p></div><a class="button primary" rel="noreferrer">{{camp_to_go}}</a></div>
+  </section>
   <section class="section" id="ground" data-words="{{words}}" hidden>
     <div class="campsite">{{clearing}}<p class="campsite-said" role="status"></p><ul class="pitched"></ul></div>
     <div class="actions shared-only" hidden><button class="button primary" type="button" data-do="take">{{camp_take}}</button><a class="button" href="{{home}}camp/" data-do="mine">{{camp_mine}}</a></div>
@@ -26,13 +29,15 @@
     <div class="section-head"><h2>{{camp_pick}}</h2><p>{{camp_pick_text}}</p></div>
     <p class="read-card"><a class="button" href="{{home}}card/">{{nav_card}}</a> <span>{{card_invite}}</span></p>
     <div class="picker">{{picker}}</div>
+    <form class="bring" novalidate><label for="bring">{{camp_bring}}</label><div class="finder-words"><input type="text" inputmode="url" id="bring" placeholder="{{camp_bring_text}}" aria-describedby="bring-said" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="button" type="submit">{{camp_bring_open}}</button></div><p id="bring-said" role="status"></p></form>
   </section>
 
-  <section class="section split" id="carry" hidden>
+  <section class="section split" id="carry" data-words="{{carry_words}}" hidden>
     <div class="section-head"><h2>{{camp_carry}}</h2><p>{{camp_carry_text}}</p></div>
     <dl class="rows">
-      <div><dt>{{camp_link}}</dt><dd><p>{{camp_link_text}}</p><p><button class="button" type="button" data-do="link">{{camp_link_copy}}</button></p></dd></div>
+      <div><dt>{{camp_link}}</dt><dd><p>{{camp_link_text}}</p><p><button class="button" type="button" data-do="link">{{camp_link_copy}}</button> <button class="button" type="button" id="qr-show" aria-expanded="false" aria-controls="qr">{{camp_qr}}</button></p><figure class="qr" id="qr" hidden><figcaption>{{camp_qr_text}}</figcaption></figure></dd></div>
+      <div><dt>{{camp_offline}}</dt><dd><p>{{camp_offline_text}}</p><p class="kept-said" role="status"></p><p class="install" hidden><button class="button" type="button">{{camp_install}}</button></p><p class="install-ios" hidden>{{camp_install_ios}}</p></dd></div>
       <div><dt>{{camp_opml}}</dt><dd><p>{{camp_opml_text}}</p><p><button class="button" type="button" data-do="opml">{{camp_opml_get}}</button></p></dd></div>
     </dl>
   </section>
-
+  <script type="module" src="{{root}}assets/carry.js"></script>

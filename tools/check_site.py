@@ -10,6 +10,7 @@ English, and its page says so to the browser (lang="en").
 """
 import json
 import os
+import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -61,6 +62,23 @@ def together(out: Path, site) -> list:
     return errors
 
 
+# What follows the # of the page that compares is what it compares, not a part of the page (docs/interoperability.md).
+COMPARES = re.compile(r"compare/#(?P<console>[a-z0-9]+)=(?P<ids>[a-z0-9,-]+): #\S+ is not on \S*compare/index\.html$")
+
+
+def misled(out: Path, errors: list) -> list:
+    """The errors, without those of a link to a comparison whose homebrews are all there, for that console."""
+    listed = {}
+
+    def right(found) -> bool:
+        console = found["console"]
+        if console not in listed:
+            rows = out / "apps" / console / "rows.json"
+            listed[console] = {app["id"] for app in json.loads(rows.read_text(encoding="utf-8"))["apps"]} if rows.is_file() else set()
+        return set(found["ids"].split(",")) <= listed[console]
+    return [error for error in errors if not ((found := COMPARES.search(error)) and right(found))]
+
+
 def weight(out: Path) -> tuple:
     """(errors, warnings, a line that says it): what the site weighs, each file as the archive sent to Pages holds it,
     and what it would weigh with AIM homebrews like these."""
@@ -73,7 +91,7 @@ def weight(out: Path) -> tuple:
             total += size
             if inside[:1] == ("pictures",):
                 pictures += size
-            elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json") or name.startswith("sitemap"):
+            elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json", "risks.json") or name.startswith("sitemap"):
                 grows += size
     count = len(list((out / "app").iterdir()))
     each, then = grows / count, total + (grows + pictures) / count * max(0, AIM - count)
@@ -101,7 +119,7 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found += whole_ones.result()
+        found = misled(out, found + whole_ones.result())
     heavy, warnings, line = weight(out)
     errors += found + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):

@@ -57,8 +57,9 @@ window.once = (() => {
   };
 
   // A console's homebrews: their facts, and `make`, which gives the row.
-  const rows = async (console) => {
-    const [list, words, texts] = await Promise.all([read(`${root}apps/${console}/rows.json`), read(`${home}words.json`), read(`${home}texts.json`)]);
+  // From `copy`, what the browser keeps of the camp (offline.js), when there is no internet.
+  const rows = async (console, copy = null) => {
+    const [list, words, texts] = await Promise.all([copy ? { apps: copy.lists[console] ?? [] } : read(`${root}apps/${console}/rows.json`), read(`${home}words.json`), copy ?? read(`${home}texts.json`)]);
     return list.apps.map((app) => {
       const key = `${app.id}@${console}`;
       const tell = (html) => told(html, words, texts.said);
@@ -79,5 +80,7 @@ window.once = (() => {
     return (app) => [app.words, texts.said[app.id], words.words[`cat_${app.category}`], words.words[`need_${app.category}`], more.words[app.id]].join(" ");
   };
   const said = () => read(`${home}texts.json`).then((texts) => texts.said);
-  return { told, made, rows, found, said };
+  // What a homebrew's documented risks are, and how to be safe: {id: [[what, protect]]}.
+  const risks = () => read(`${home}risks.json`).then((found) => found.risks);
+  return { told, made, rows, found, said, risks };
 })();

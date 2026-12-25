@@ -7,6 +7,7 @@
       <div class="filters-end">
         <p class="found" role="status">{{found_all}}</p>
         <button class="refine" type="button" aria-expanded="false" aria-controls="refine" hidden>{{refine}} <b></b></button>
+        <button class="choose-start" type="button" aria-pressed="false" hidden>{{cmp_do}}</button>
         <div class="picks" id="refine">{{only}}{{quality_filters}}<label class="sort"><span>{{sort_label}}</span><select name="sort"><option value="">{{sort_date}}</option><option value="name">{{sort_name}}</option><option value="downloads">{{s_sort}}</option>{{quality_sorts}}</select></label></div>
       </div>
     </form>
@@ -17,3 +18,9 @@
       <h2>{{none_title}}</h2><p>{{none_text}}</p><div class="actions"><button class="button" type="button">{{none_reset}}</button><button class="button" type="button" data-find>{{find_all}}</button></div>
     </div>
   </section>
+  <div class="chosen-bar" role="region" aria-label="{{cmp_title}}" data-count="{{cmp_chosen}}" data-first="{{cmp_touch}}" data-row="{{cmp_row}}" data-to="{{home}}compare/" hidden>
+    <p role="status"><span class="chosen-count"></span> <strong class="chosen-names"></strong></p>
+    <a class="button primary">{{cmp_do}}</a>
+    <button class="button" type="button">{{cmp_cancel}}</button>
+  </div>
+  <script src="{{root}}assets/choose.js" defer></script>

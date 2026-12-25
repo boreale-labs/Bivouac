@@ -4,7 +4,7 @@
 .top-find { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; color: var(--text); transition: background-color 0.15s; }
 .top-find svg, .find-icon { width: 22px; height: 22px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; }
 @media (hover: hover) { .top-find:hover { background: var(--hover); } }
-@media (max-width: 1200px) { .top-find { width: 44px; height: 44px; } }
+@media (max-width: 75em) { .top-find { width: 44px; height: 44px; } }
 
 :root { --find-sky: #0d1f42; --find-far: #1f3a66; --find-star: #cfe0fa; }
 @media (prefers-color-scheme: light) { :root { --find-sky: #cfe0f6; --find-far: #93aad0; --find-star: transparent; } }
@@ -41,7 +41,7 @@ html.finding { overflow: hidden; }
 .find[aria-busy] .find-body { min-height: 260px; }
 
 /* The narrowest phones have no room left beside the languages. */
-@media (max-width: 350px) { .top .top-end { gap: 0; } .top .lang-button { padding: 0 8px; } .top :is(.lang-button, .switch) .chevron { display: none; } }
+@media (max-width: 21.875em) { .top .top-end { gap: 0; } .top .lang-button { padding: 0 8px; } .top :is(.lang-button, .switch) .chevron { display: none; } }
 
 /* An answer: its icon, its name, what it does; then its risks and its level. */
 .hits, .find-needs { margin: 0; padding: 0; list-style: none; }
@@ -77,7 +77,7 @@ html.finding { overflow: hidden; }
 .find-keys kbd { display: inline-grid; place-items: center; min-width: 26px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); font: 500 0.875rem/1.35 var(--body); }
 @media (hover: none) { .find-keys { display: none; } }
 
-@media (max-width: 600px) {
+@media (max-width: 37.5em) {
   /* The height left by the phone's keyboard (search.js). */
   .find { --side: var(--gutter-l); width: 100%; height: var(--find-high, 100dvh); max-height: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
   .find-top { padding: calc(8px + env(safe-area-inset-top)) 12px 42px; }

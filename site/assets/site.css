@@ -14,10 +14,7 @@
 h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; hyphenate-limit-chars: 9 4 4; }
 /* A homebrew's name is not a word of the page's language. */
 .app :is(h2, h3, h4), .sheet h1, .author h1 { hyphens: manual; overflow-wrap: anywhere; }
-/* The size a visitor asks for is for every text: the shared look gives the body its own in pixels. */
-body { font-size: 1.0625rem; }
 :is(.danger, .left, .state, .refine, .camp-why) { overflow-wrap: anywhere; }
-#top:focus { outline: none; }
 .defs { position: absolute; }
 
 /* From one page to the next, a short fade; a homebrew's tile goes to its sheet (site.js names it). */
@@ -47,7 +44,7 @@ body { font-size: 1.0625rem; }
 .early { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-weight: 600; }
 .whole { white-space: nowrap; }
 
-@media (max-width: 480px) { .finder-words .button { padding-inline: 18px; } .finder-words input { padding: 0 4px 0 14px; font-size: 1rem; } }
+@media (max-width: 30em) { .finder-words .button { padding-inline: 18px; } .finder-words input { padding: 0 4px 0 14px; font-size: 1rem; } }
 
 /* An author's repository: the sheet it has, or the form. */
 .own[hidden], .own-known[hidden] { display: none; }
@@ -65,7 +62,7 @@ body { font-size: 1.0625rem; }
 .pick a[aria-current] { background: var(--action); color: var(--action-text); }
 @media (hover: hover) { .pick a:not([aria-current]):hover { background: var(--hover); } }
 .hero-inner .pick { margin-top: 20px; }
-@media (max-width: 480px) { .pick :is(span, a) { padding-inline: 14px; } }
+@media (max-width: 30em) { .pick :is(span, a) { padding-inline: 14px; } }
 :is(.pick, .chip, .only) input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .pick input:checked + span { background: var(--action); color: var(--action-text); }
 :is(.pick, .chip, .only) input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
@@ -122,7 +119,7 @@ body { font-size: 1.0625rem; }
 .left { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 500; }
 .left i { flex: none; width: 12px; height: 3px; border-radius: 2px; background: currentcolor; }
 /* One under the other, the marks have the same width: their words start on one line. */
-@media (min-width: 761px) {
+@media (min-width: 47.5625em) {
   .apps:not(.short) .app-state .state i { margin-inline: 6.5px; } .apps:not(.short) .app-state .state { gap: 8px; }
   .apps:not(.short) .app-state .warning { margin-inline: 2px; } .apps:not(.short) .app-state .left i { margin-inline: 6px; }
 }
@@ -130,7 +127,7 @@ body { font-size: 1.0625rem; }
 .consoles span + span::before { content: ", "; }
 .app-version { display: grid; justify-items: end; text-align: right; }
 .app-version b { max-width: 100%; overflow: hidden; color: var(--text); font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
-@media (max-width: 760px) {
+@media (max-width: 47.5em) {
   .app { grid-template-columns: 56px minmax(0, 1fr); align-items: start; gap: 10px 16px; padding: 18px 0; }
   .app-state, .app-version { grid-column: 2; }
   .app-state { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
@@ -173,7 +170,7 @@ body { font-size: 1.0625rem; }
 .place .tent { transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
 @media (hover: hover) { .place a:hover { background: rgb(232 238 247 / 0.06); } .place a:hover .tent { translate: 0 -3px; } }
 .place a:focus-visible { outline-color: #6fd0ff; outline-offset: -3px; }
-@media (max-width: 600px) {
+@media (max-width: 37.5em) {
   .camp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; padding: 12px 6px; }
   .place a { padding: 14px 12px 10px; }
   .tents { flex-wrap: wrap; align-content: end; height: auto; min-height: 40px; min-width: 0; margin-bottom: 10px; }
@@ -185,7 +182,7 @@ body { font-size: 1.0625rem; }
 /* ---- The three answers. */
 .answers .rows > div { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); }
 .answers .rows > div:first-child { border-top: 0; padding-top: 0; }
-@media (max-width: 600px) { .answers .rows > div { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 37.5em) { .answers .rows > div { grid-template-columns: minmax(0, 1fr); } }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px clamp(40px, 6vw, 88px); }
 .two.section > * { margin-top: 0; }
 .two h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
@@ -222,7 +219,7 @@ body { font-size: 1.0625rem; }
 .none .b-tent { fill: var(--line); } .none .b-pole { fill: var(--muted); }
 .none h2 { font-size: 1.6rem; }
 .none p { color: var(--muted); }
-@media (max-width: 600px) {
+@media (max-width: 37.5em) {
   .picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 10px 12px; }
   .picks .sort { display: grid; gap: 4px; }
   .picks .sort:last-child { grid-column: 1 / -1; }
@@ -247,7 +244,7 @@ body { font-size: 1.0625rem; }
 .icons { display: flex; gap: 6px; }
 .icons .tile { width: 40px; height: 40px; }
 @media (hover: hover) { .author-cards a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
-@media (max-width: 600px) {
+@media (max-width: 37.5em) {
   .author-cards { gap: 10px; } .author-cards a { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 14px 16px; border-radius: 22px; }
   .author-cards strong { margin: 0; } .author-cards .icons { grid-area: 1 / 2 / 3; gap: 4px; } .author-cards .tile { width: 32px; height: 32px; border-radius: 9px; }
   .author-cards .tile:nth-child(n + 4) { display: none; }
@@ -276,8 +273,8 @@ body { font-size: 1.0625rem; }
 .keep .tent { filter: none; } .keep:not(.in) .b-tent { fill: none; stroke: currentcolor; stroke-width: 2.4; stroke-linejoin: round; } .keep:not(.in) .b-light { fill: none; } .keep:not(.in) .b-pole { fill: currentcolor; }
 .keep.in { border-color: transparent; background: #14233f; color: #eef3fb; }
 .keep.in .b-tent { fill: #5474ac; } .keep.in .b-pole { fill: #8ea6d0; }
-.app-more { grid-column: 2 / -1; min-width: 0; }
-@media (max-width: 760px) {
+.app-more { grid-column: 2 / -1; min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 47.5em) {
   .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
   .app.with-pitch :is(.app-state, .app-version) { grid-column: 2 / -1; }
   .app.with-pitch .pitch { grid-area: 1 / 3; margin: -6px -8px 0 0; }
@@ -285,6 +282,7 @@ body { font-size: 1.0625rem; }
 .apps.short .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
 .apps.short .with-pitch .pitch { grid-area: 1 / 3; margin: -6px 0 0; }
 .nav-camp, .nav-button { position: relative; }
+.camp-dot.risk { background: var(--risk); }
 .camp-dot { position: absolute; top: 8px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
 
 .section.mine { padding-block: 24px 0; }
@@ -295,7 +293,7 @@ body { font-size: 1.0625rem; }
 .mine-tents .tent { width: 30px; height: 23px; }
 .mine-said { margin-left: auto; font-weight: 500; }
 .tent.fresh .b-pole { fill: #3fe0bd; }
-@media (max-width: 600px) { .mine-said { margin-left: 0; } }
+@media (max-width: 37.5em) { .mine-said { margin-left: 0; } }
 
 /* ---- The home page: what one may want to do. */
 .needs.needs { margin-top: 26px; }
@@ -306,20 +304,21 @@ body { font-size: 1.0625rem; }
 .needs small { color: var(--muted); font: 500 1rem var(--body); font-variant-numeric: tabular-nums; }
 .needs .tile { width: 48px; height: 48px; transition: scale 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
 @media (hover: hover) { .needs a:hover .tile { scale: 1.08; } .needs a:hover span { text-decoration: underline; text-underline-offset: 0.2em; } }
-@media (max-width: 600px) { .needs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; } .needs a { gap: 12px; min-height: 72px; font-size: 1rem; } .needs .tile { width: 40px; height: 40px; border-radius: 11px; } .needs small { display: none; } }
+@media (max-width: 37.5em) { .needs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; } .needs a { gap: 12px; min-height: 72px; font-size: 1rem; } .needs .tile { width: 40px; height: 40px; border-radius: 11px; } .needs small { display: none; } }
+@media (max-width: 20em) { .needs { grid-template-columns: minmax(0, 1fr); } }
 .needs a { height: 100%; }
 .more-of { display: flex; justify-content: center; margin-top: 28px; }
 .more-of[hidden] { display: none; }
-@media (max-width: 760px) { .console.other { display: none; } }
+@media (max-width: 47.5em) { .console.other { display: none; } }
 
 .read-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .read-card span { flex: 1 1 280px; max-width: 56ch; color: var(--muted); }
-@media (max-width: 600px) { .read-card span { flex-basis: 100%; order: -1; } :is(.read-card, .console) > .button { width: 100%; } }
+@media (max-width: 37.5em) { .read-card span { flex-basis: 100%; order: -1; } :is(.read-card, .console) > .button { width: 100%; } }
 
 /* ---- A phone's filters: what is less used, behind a button. */
 .refine { display: none; }
 .picks .only span { min-height: 44px; padding: 0 16px; }
-@media (max-width: 600px) {
+@media (max-width: 37.5em) {
   .refine { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--edge); border-radius: 22px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
   .refine[hidden] { display: none; }
   .refine b { min-width: 22px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 0.875rem; line-height: 22px; text-align: center; }
@@ -342,3 +341,9 @@ body { font-size: 1.0625rem; }
 .badge h3 { font-size: 1.1875rem; } .badge p { margin-top: 6px; color: var(--muted); }
 .badge img { width: 100%; max-width: 400px; height: auto; }
 #badges .rows img { display: block; max-width: 100%; height: auto; }
+
+/* ---- A page that comes from the copy this device keeps (camp.js): it says of which day, before anything else. */
+.section.kept { padding-block: 24px 20px; } .sheet .kept { grid-column: 1 / -1; margin-top: 24px; }
+.kept-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 22px; border: 1px solid var(--risk); border-radius: 22px; }
+.kept p { flex: 1 1 32ch; max-width: 72ch; } .kept strong { font-weight: 600; }
+.kept .button { min-height: 44px; padding: 0 18px; font-size: 1rem; }

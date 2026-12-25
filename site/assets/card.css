@@ -28,7 +28,7 @@
 .reader-done::-moz-progress-bar { border-radius: 999px; background: #ffc983; }
 .reader-note { margin-top: 20px; }
 .reader:not([data-state="start"]) ~ .reader-note { display: none; }
-@media (max-width: 700px) {
+@media (max-width: 43.75em) {
   .reader { min-height: 500px; }
   .reader .clearing { mask-image: linear-gradient(transparent 45%, #000 60%); }
   .reader[data-state="found"] { min-height: 0; }

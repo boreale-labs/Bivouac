@@ -1,22 +1,20 @@
-"""What came out lately, told twice: the page of the news and the feeds (Atom,
-RFC 4287) of the whole index, of each console and of each homebrew.
+"""The releases of a homebrew, and the feeds (Atom, RFC 4287) of the whole index, of each
+console and of each homebrew. The page of the news is news_page.py's.
 
-A release is dated by its author, a risk by its proof. An entry's id never
-changes (a tag: address, RFC 4151), so that the site can move and a reader does
+A release is dated by its author, a risk by the day we wrote it down, any other change
+(journal.py) by the run that saw it. An entry's id never changes (a tag: address, RFC 4151), so that the site can move and a reader does
 not show the same release again.
 """
-from datetime import date, timedelta
 from itertools import groupby
 from urllib.parse import quote
 
 import boreale_site as boreale
+import journal
 import quality
 from boreale_site import attribute, folder, html_lang
 from sheet_page import written
-from site_parts import CONSOLES, by_date, day as shown_day, kept, link, newest, row, said, text
+from site_parts import CONSOLES, link, on, said, text
 
-DAYS = 60                   # how far back the page goes
-SHOWN = 120                 # homebrews of the page at most: the feeds and the lists have the others
 KEPT = 60                   # entries of a feed
 TAG = "tag:boreale.dev,2026:bivouac"
 
@@ -67,9 +65,40 @@ def risk_entry(app: dict, risk: dict, address: str, language: str, catalog: dict
             address, risk["source"], "Bivouac", content, app["category"])
 
 
-def feed(site: boreale.Site, apps: list, language: str, catalog: dict, known: dict, path: str, page: str, title: str, console: str = "") -> str:
-    """The feed of some homebrews, for the page `page` of the site; `path` is its own address."""
-    entries = []
+def turned(one: dict, catalog: dict) -> str:
+    """A change of the journal, in a few words."""
+    if one["kind"] == journal.RISK:
+        return catalog[f"risk_{one['risk']}"]
+    if one["kind"] == journal.LEVEL:
+        return catalog["news_level"].replace("{from}", catalog[f"qual_{one['from']}"]).replace("{to}", catalog[f"qual_{one['to']}"])
+    if one["kind"] == journal.CLEARED:
+        return catalog["news_cleared"].replace("{risk}", catalog[f"risk_{one['risk']}"])
+    return catalog["rel_left" if one["kind"] == journal.LEFT else "news_back"]
+
+
+def change_entries(changes: list, apps: dict, console: str, site: boreale.Site, language: str, catalog: dict, alone: bool) -> list:
+    """The journal's, but the documented risks (risk_entry). What comes in numbers, the arrivals and the levels, is one entry a day:
+    a feed keeps the last KEPT, and a day of them would push the releases out. A homebrew's own feed tells its levels one by one."""
+    entries, many = [], (journal.ARRIVED, journal.LEVEL)
+    sheet = lambda app: site.address(language, f"app/{app['id']}/")   # noqa: E731
+    for one in changes:
+        if one["kind"] in (journal.LEFT, journal.BACK, journal.CLEARED) or one["kind"] == journal.RISK and one.get("read") or alone and one["kind"] == journal.LEVEL:
+            app = apps[one["id"]]
+            entries.append((one["at"], f'{TAG}/{app["id"]}/{one["kind"]}/{one["at"][:10]}{f"/{one["risk"]}" if "risk" in one else ""}', f'{app["name"]} · {turned(one, catalog)}',
+                            sheet(app), sheet(app), "Bivouac", f'<p>{turned(one, catalog)}</p><p><a href="{sheet(app)}">{catalog["own_see"]}</a></p>', app["category"]))
+    where = f"apps/{console}/" if console else "news/"
+    for (kind, day), those in groupby([] if alone else sorted((one for one in changes if one["kind"] in many), key=lambda one: (one["kind"], one["at"][:10])), key=lambda one: (one["kind"], one["at"][:10])):
+        those = sorted(those, key=lambda one: apps[one["id"]]["name"].lower())
+        lines = "".join(f'<li><a href="{sheet(apps[one["id"]])}">{text(apps[one["id"]]["name"])}</a>{f" · {turned(one, catalog)}" if kind == journal.LEVEL else ""}</li>' for one in those)
+        entries.append((max(one["at"] for one in those), f"{TAG}/{kind}/{console or 'all'}/{day}", catalog["news_arrived" if kind == journal.ARRIVED else "news_levels"].replace("{n}", str(len(those))),
+                        site.address(language, where), site.address(language, where), "Bivouac", f"<ul>{lines}</ul>", "index"))
+    return entries
+
+
+def feed(site: boreale.Site, apps: list, language: str, catalog: dict, known: dict, path: str, page: str, title: str, console: str = "", changes: list = ()) -> str:
+    """The feed of some homebrews, for the page `page` of the site; `path` is its own address, `changes` the journal's."""
+    names = {app["id"]: app for app in (on(apps, console) if console else apps)}
+    entries = change_entries([one for one in changes if one["id"] in names], names, console, site, language, catalog, alone=page.startswith("app/"))
     for app in apps:
         address = site.address(language, f"app/{app['id']}/")
         entries += [release_entry(app, one, address, language, catalog, known) for one in releases(app, console)]
@@ -95,53 +124,3 @@ def address(where: str, catalog: dict) -> str:
     """A feed's address, to copy: a phone shows the file itself as code."""
     return (f'<div class="hash feed"><code>{text(where)}</code><button class="copy" type="button" data-copy="{text(where)}" '
             f'data-done="{attribute(catalog["copied"])}" hidden>{catalog["copy"]}</button></div>')
-
-
-# ---- The page.
-
-def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    """A homebrew's latest release, its author's words folded, and the ones just before it."""
-    file, since = newest(app), str(date.fromisoformat(index["date"]) - timedelta(days=DAYS))
-    before = [one for one in releases(app)[1:] if one["date"] >= since]
-    names = ", ".join(f'<a href="{link(one["page"])}">{text(one["version"])}</a>' for one in before)
-    more = f'<p class="news-before">{catalog["news_before"].replace("{versions}", names)}</p>' if before else ""
-    if file.get("notes_blocks"):
-        more = (f'<details class="news-notes"><summary>{catalog["notes_title"].replace("{version}", text(file["version"]))}</summary>'
-                f'<blockquote class="notes" lang="und" translate="yes">{written(file["notes_blocks"])}</blockquote>{more}</details>')
-    consoles = " ".join(dict.fromkeys(one["console"] for one in app["files"]))
-    return row(app, language, catalog, known, home, level=3, more=more, data={"consoles": consoles})
-
-
-@kept
-def latest(index: dict) -> list:
-    """The homebrews of the page, the latest release first: whole days, no more than SHOWN homebrews."""
-    since = str(date.fromisoformat(index["date"]) - timedelta(days=DAYS))
-    recent = [app for app in by_date(index["apps"]) if newest(app)["date"] >= since]
-    if len(recent) > SHOWN:
-        cut = newest(recent[SHOWN])["date"]
-        recent = [app for app in recent if newest(app)["date"] > cut] or recent[:SHOWN]
-    return recent
-
-
-def days(index: dict) -> int:
-    """How far back the page goes, in days."""
-    recent = latest(index)
-    cut = len(recent) < sum(newest(app)["date"] >= str(date.fromisoformat(index["date"]) - timedelta(days=DAYS)) for app in index["apps"])
-    return max(1, (date.fromisoformat(index["date"]) - date.fromisoformat(newest(recent[-1])["date"])).days) if cut else DAYS
-
-
-def page(index: dict, language: str, catalog: dict, known: dict, home: str, site: boreale.Site) -> dict:
-    recent = latest(index)
-    told = "".join(f'<li class="day"><h2><time datetime="{day}">{shown_day(day, language)}</time></h2>'
-                   f'<ul class="apps">{"".join(entry(app, index, language, catalog, known, home) for app in inside)}</ul></li>'
-                   for day, inside in groupby(recent, key=lambda app: newest(app)["date"]))
-    there = [key for key in CONSOLES if any(file["console"] == key for app in index["apps"] for file in app["files"])]
-    picks = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if key else " checked"}><span>{name}</span></label>'
-                    for key, name in [("", catalog["flt_all"]), *((key, CONSOLES[key]) for key in there)])
-    feeds = "".join(f'<div><dt>{name}</dt><dd>{address(site.address(language, path), catalog)}</dd></div>'
-                    for name, path in [(catalog["flt_all"], "feed.xml"), *((CONSOLES[key], f"apps/{key}/feed.xml") for key in there)])
-    return {
-        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"].replace("{n}", str(days(index)))}</p>\n  </section>',
-        "news_picks": f'<fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{picks}</fieldset>',
-        "days": f'<ol class="days">{told}</ol>', "feeds": f'<dl class="rows feeds">{feeds}</dl>',
-    }

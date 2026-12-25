@@ -20,7 +20,7 @@ def folder(said: dict, programs: list[dict]) -> dict | None:
     """What a sheet says, with the real name of a `from` that changes with the version (`Lamp-*/`)."""
     if "*" not in said.get("from", ""):
         return said
-    tops = {program["path"].split("/")[0] + "/" for program in programs if "/" in program["path"]}
+    tops = {path.split("/")[0] + "/" for path in (program["path"].removeprefix("./") for program in programs) if "/" in path}
     found = [top for top in tops if fnmatch.fnmatchcase(top, said["from"])]
     return {**said, "from": found[0]} if len(found) == 1 else None
 
@@ -42,7 +42,7 @@ def install(file: dict) -> dict | None:
         return None
     starts = set()
     for program in file["programs"]:
-        parts = program["path"].split("/")
+        parts = program["path"].removeprefix("./").split("/")      # Some archives write every path from `./`.
         at = next((i for i, part in enumerate(parts[:-1][:3]) if part.lower() in ROOTS), None)
         starts.add(None if at is None else "".join(part + "/" for part in parts[:at]))
     if len(starts) != 1 or None in starts:
@@ -61,6 +61,13 @@ def sheet(app: dict) -> dict:
     out["owner"] = app.get("owner") or {"login": app["repository"]["name"].split("/")[0]}
     out["files"] = [{**file, "install": install(file)} for file in app["files"]]
     return out
+
+
+def wrong(app: dict) -> list[str]:
+    """What an app that reads the open format would refuse of a homebrew: it would stop the whole site."""
+    check = source.Check(".")
+    check.sheet(app["id"], app["id"], sheet(app))
+    return check.wrong
 
 
 def stats(index: dict) -> dict:

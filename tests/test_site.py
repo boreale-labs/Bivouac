@@ -169,10 +169,10 @@ class Site(Building):
 
     def test_the_way_to_the_content_passes_over_no_risk(self):
         page = self.sheet(self.rated(risks=[self.RISK]))
-        self.assertIn('class="skip" href="#top"', page)
-        self.assertLess(page.index('id="top"'), page.index('<ul class="risks"'))
-        self.assertIn('aria-labelledby="title"', page)
-        self.assertEqual(page.count('id="title"'), 1)
+        self.assertIn('class="skip" href="#opening"', page)
+        self.assertLess(page.index('id="opening"'), page.index('<ul class="risks"'))
+        self.assertIn('aria-labelledby="opening-title"', page)
+        self.assertEqual(page.count('id="opening-title"'), 1)
 
     def test_the_files_facts_are_all_there_to_open(self):
         block = self.sheet(app()).split('class="file-facts"')[1]

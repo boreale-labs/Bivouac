@@ -25,19 +25,23 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `all.html` | every name of a console, for who has no script and for search engines |
 | `assets/once.js`, `assets/sheet.js` | what is written once, put in the page's language; the rest of a sheet |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
-| `news.html`, `camp.html`, `data.html` | what came out lately, the visitor's own camp, the page for other programs |
+| `news.html`, `camp.html`, `data.html` | what changed lately, the risks first, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
-| `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what came out since, the page itself; the news' filters. The look is loaded on those two pages only |
+| `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
+| `assets/choose.js` | on a console's list, the choice of those to compare |
+| `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself; the news' filters. The look is loaded on those two pages only |
+| `sw.js`, `assets/offline.js` | the camp and its sheets when there is no internet ([Without internet](#without-internet)): what reads the copy, what keeps it |
+| `assets/carry.js`, `assets/camp-link.js`, `assets/qr.js` | the camp taken along: that part of its page, what a camp's link holds, the QR code drawn in the browser. The last two have nothing of the page, so that the tests run them |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/releases.py`](../tools/releases.py) makes the news and the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), the levels, the risks and their page by [`tools/quality_page.py`](../tools/quality_page.py), what homebrews are to each other and the authors by [`tools/relations_page.py`](../tools/relations_page.py), with what they all use in [`tools/site_parts.py`](../tools/site_parts.py). [`tools/news_page.py`](../tools/news_page.py) makes the news, from the releases and the journal ([`tools/journal.py`](../tools/journal.py)), [`tools/releases.py`](../tools/releases.py) the feeds, [`tools/camp_page.py`](../tools/camp_page.py) the camp, [`tools/compare_page.py`](../tools/compare_page.py) the page that compares and the ways to it, [`tools/open_data.py`](../tools/open_data.py) the files for other programs, the badges and the facts for search engines, [`tools/search_index.py`](../tools/search_index.py) what the search reads, [`tools/share.py`](../tools/share.py) the picture of a sheet's shared link (with Pillow; without it, the site's own picture). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -79,6 +83,33 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 
 `known.json` is made by [`tools/card_page.py`](../tools/card_page.py) from the index's `programs[]` ([the format](../docs/format.md)). It is the site's own, not a format to read.
 
+## Comparing
+
+`compare/` puts two or three homebrews of one console side by side. A sheet leads there from those like it and from what can take its place, a list from its "Compare side by side" button.
+
+- **It names no winner.** It says what sets them apart, always in the same order: the documented risks, what each changes on the console, its level, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
+- **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A level stopped by an answer nobody has is said to be so. No documented risk does not mean no risk, and the page says it.
+- A line that is the same for all is folded away, behind a button that says how many. A documented risk, what is changed, the level, the upkeep, the system and the size never are.
+- Two sizes within a tenth of each other are the same. One grave risk weighs more than two lighter ones.
+- Two that cannot stay together, and one its author names as the successor of the other, are said before anything else.
+- The page holds the words only. The facts are those of `api/1/app/<id>.json`, the file other programs read, so comparing adds nothing to the site's weight for each homebrew.
+- What is compared is in the address, after the `#` ([its shape](../docs/interoperability.md#a-comparison)): the counter never gets it.
+
+## Without internet
+
+A visitor's camp opens without internet, with the sheets they have opened: the console is often far from the Wi-Fi, and the answer needed there is what a homebrew is, its version and its risks.
+
+- **Only the camp is kept, never the site.** `assets/offline.js` puts in the browser's cache `bivouac-camp` the camp's page in the visitor's language, what that page needs, and `kept.json`: the lists, the risks and the changes, cut down to the camp. About half a megabyte, said on the page. An empty camp removes the copy and `sw.js`.
+- **The server never learns what a camp holds.** The lists are asked for whole. A sheet or an icon is kept only when the browser has just shown it, from its own cache.
+- **A page out of the copy says so, with the day of what it knows** (`data-kept` on its `<body>`): on a sheet, above the risks and the download. The risks are in the camp's rows and on the sheets, as with internet. Nothing it shows counts as seen.
+- With an answer from the site, the page is always the site's own. The copy is for no internet, an error of the server, or four seconds without an answer. Another page than those kept leads to the camp, which says that it needs the internet.
+- The copy follows the site's date, the camp and the language, from any page. With the browser set to save data, only from the camp's page.
+- `kept.json` has a `schema`: one written by a newer site is neither read nor written over.
+- Safari removes what a site keeps after seven days of use without a visit to it, except for one added to the home screen. That one starts empty: the camp's link is pasted into it.
+- `sw.js` stays at the root, or it would not see the pages. To turn it off everywhere, remove it from the build: a browser drops a worker whose address answers 404, and the camps stay.
+
+The QR code holds the camp's link and nothing else, and is drawn by the page: no service is asked for it. [A camp](../docs/interoperability.md#a-camp) says what an app can do with it, and how a camp reaches a console.
+
 ## Weight
 
 GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page repeats, so a sheet's page only holds what must be read there, in each language: by a visitor in a hurry, a search engine, a link's preview, or someone without a script. The rest is written once:
@@ -89,6 +120,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 | `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
 | `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
+| `<language>/risks.json` | the documented risks and how to be safe, for the camp |
 | `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
 | `<language>/frame.js` | the header, the footer and the scripts of the slim pages |
 
@@ -98,7 +130,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 ## When bivouac.boreale.dev is set
 
-The sooner the better: a browser keeps a camp for one address, so those pitched at the old one are not at the new one. Only a camp's own link carries it over.
+The sooner the better: a browser keeps a camp for one address, so those pitched at the old one are not at the new one. `sw.js` takes a camp along: once the old address redirects, the visitor's next page there leads to the new camp's page, which offers to add it. That works for who came back to the site with a camp since the camp works without internet, as long as the old address redirects `api/1/versions.json` to the new one. For the others, the camp's own link carries it over.
 
 1. Settings › Pages: the custom domain, then *Enforce HTTPS*. Run the `site` workflow: the new address is read from there.
 2. boreale-site names Bivouac (`sites.json`, `assets/marks/`, `i18n/`). With that commit in the submodule, remove here `ENTRY` and `groups()` of `tools/build_site.py`, `assets/marks/bivouac.svg` and the `sites_bivouac` texts.
