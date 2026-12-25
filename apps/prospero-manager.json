@@ -22,6 +22,9 @@
     "Temperatures and fan settings",
     "Installs the user's own packages"
   ],
+  "goes_with": [
+    "elfldr"
+  ],
   "touches": {
     "read": "231363b2439eab1b3561f276bacecce2b147d6b9",
     "changes": [

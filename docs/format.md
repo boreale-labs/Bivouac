@@ -25,7 +25,7 @@ The sheets people write (`apps/`, on `main`), the list of those withdrawn, and t
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
 | `files[].console` | `switch`, `switch2`, `ps4` or `ps5`, one entry each |
-| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
+| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |

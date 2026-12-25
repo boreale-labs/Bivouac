@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ps5-linux-loader",
+  "name": "PS5 Linux Loader",
+  "summary": "Starts Linux on the PS5",
+  "category": "system",
+  "repository": {
+    "id": 1220026502,
+    "name": "ps5-linux/ps5-linux-loader"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-linux-loader.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "3.00",
+        "max": "13.60",
+        "source": "PS5 Phat, Slim and Pro console running 3.00-13.60 firmwares"
+      }
+    }
+  ],
+  "needs": "An exploit, a USB drive of 64 GB or more, a USB keyboard and mouse",
+  "know": "The firmwares supported depend on the model: check its list first.",
+  "features": [
+    "4K video and sound over HDMI",
+    "Can use the M.2 drive",
+    "Bluetooth, Ethernet and the disc drive work"
+  ],
+  "touches": {
+    "read": "14276a7bdbd735c3b87dcd80a7deabbf351aa0b3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/hv_defeat_0304.c#L15"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

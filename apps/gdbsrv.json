@@ -22,6 +22,9 @@
   ],
   "needs": "An ELF loader",
   "know": "It listens on port 2159.",
+  "goes_with": [
+    "elfldr"
+  ],
   "touches": {
     "read": "7d364092822b6905f26e55a2593c3435bc33dbf6",
     "changes": [

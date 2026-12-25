@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "kraken-mount",
+  "name": "Kraken Mount",
+  "summary": "Puts the games and homebrew found on the drives on the home screen",
+  "category": "system",
+  "repository": {
+    "id": 1456290080,
+    "name": "quer3q/kraken-mount"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "kraken-mount.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and kstuff",
+  "features": [
+    "Reads folders, packages and disk images",
+    "Library with covers and search",
+    "Reads NTFS drives and shared folders",
+    "Fan settings for each game"
+  ],
+  "goes_with": [
+    "elfldr"
+  ],
+  "touches": {
+    "read": "1c8b045e4626c462750f9063f6c924a1bb586a61",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "ps5/installer.c#L190"
+      },
+      {
+        "what": "system",
+        "where": "src/register.rs#L708"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}
