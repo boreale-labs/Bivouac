@@ -18,6 +18,7 @@ from boreale_site import check
 import open_data
 import quality
 import sheets
+import source
 
 BUDGET = 700 * 1024          # what a page may load at once
 
@@ -35,7 +36,7 @@ def main() -> None:
     site = build_site.site_of()
     errors = boreale.check_catalogs(build_site.SITE / "i18n")
     found, pages = check.pages(out, site, chrome=True, budget=BUDGET)
-    errors += found + check.llms(out, site) + open_data.check(out)
+    errors += found + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))
         errors += [f"summaries/{path.name}: “{english}” is empty" for english, own in words.items() if not str(own).strip()]

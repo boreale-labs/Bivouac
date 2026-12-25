@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 import quality
+import source
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -146,12 +147,14 @@ def problems(name: str, sheet: dict) -> list[str]:
     if not isinstance(files, list) or not files:
         return wrong + ["`files` must name at least one release file"]
     for entry in files:
-        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware"}:
-            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs` and `firmware`")
+        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware", "install"}:
+            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs`, `firmware` and `install`")
         elif entry["console"] not in CONSOLES or not isinstance(entry["file"], str) or not isinstance(entry.get("programs", ""), str):
             wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
             wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
+        elif "install" in entry and (entry["console"] not in source.CARDS or source.install(entry["install"], entry["console"]) or entry["install"]["how"] not in source.WAYS):
+            wrong.append("a file's `install` is {how, to} or {how, from, to, take} (docs/source.md), for a Switch only, and as its author's manual says")
         elif entry.get("kind") not in KINDS.get(entry["console"], (None,)):
             kinds = KINDS.get(entry["console"])
             wrong.append(f"a file for {entry['console']} has a `kind`: {', '.join(kinds)}" if kinds else "a Switch file has no `kind`")

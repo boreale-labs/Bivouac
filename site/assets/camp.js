@@ -165,7 +165,7 @@
   const ground = document.querySelector("#ground");
   if (!ground) return;
   const words = JSON.parse(ground.dataset.words);
-  const rows = new Map(all(".app", document.querySelector("#every").content).map((row) => [row.dataset.key, row]));
+  const rows = new Map();
   const box = Object.fromEntries(["attention", "fresh", "rest", "pitch", "carry"].map((name) => [name, document.querySelector(`#${name}`)]));
 
   // A shared camp: #switch=jksv,sphaira&ps5=websrv. What the index does not have is left out.
@@ -213,6 +213,7 @@
 
   function draw() {
     const visit = shared();
+    document.querySelector("#closed").hidden = usable || visit.length > 0;
     const visiting = visit.length > 0;
     const { apps } = read();
     const keys = visiting ? visit : Object.keys(apps).filter((key) => rows.has(key));
@@ -258,42 +259,60 @@
   const title = document.querySelector("#camp-title").textContent;
   const lede = document.querySelector("#camp-lede").textContent;
 
-  // The tiles to press, a console at a time.
-  const consoles = all('[name="camp-console"]');
-  const find = document.querySelector("#pick-find");
-  const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  const shelf = () => {
-    const chosen = consoles.find((one) => one.checked)?.value;
-    const wanted = plain(find.value).split(/\s+/).filter(Boolean);
-    let left = 0;
-    for (const list of all(".pick-all")) {
-      list.hidden = list.dataset.console !== chosen;
-      for (const button of all(".pick-one", list)) {
-        const words = plain(rows.get(button.dataset.key).dataset.words ?? button.textContent);
-        button.parentElement.hidden = !wanted.every((word) => words.includes(word));
-        if (!list.hidden && !button.parentElement.hidden) left += 1;
-      }
-    }
-    document.querySelector(".pick-none").textContent = left ? "" : words.none_title;
-  };
-  find.addEventListener("input", shelf);
-  let last = "";
-  try { last = localStorage.getItem("bivouac-console") || ""; } catch { /* None kept. */ }
-  for (const one of consoles) {
-    if (one.value === last) one.checked = true;
-    one.addEventListener("change", shelf);
+  // Every homebrew, as a row and as a tile, comes apart: the page stays light however many there are.
+  async function start() {
+    const answer = await fetch("rows.json");
+    const every = answer.ok ? await answer.json() : {};
+    if (every.schema !== 1) throw new Error("rows.json is not of schema 1");
+    const inside = document.createElement("template");
+    inside.innerHTML = every.rows;
+    document.dispatchEvent(new CustomEvent("rows", { detail: inside.content }));
+    for (const row of all(".app", inside.content)) rows.set(row.dataset.key, row);
+    document.querySelector(".picker").innerHTML = every.picker;
+    choose();
+    addEventListener("hashchange", draw);
+    addEventListener("storage", (event) => { if (event.key === KEY) draw(); });
+    draw();
   }
-  shelf();
-  for (const button of all(".pick-one")) {
-    button.addEventListener("click", () => {
-      const { key } = button.dataset;
-      // The page grows above the tiles: the one pressed stays under the finger.
-      const before = button.getBoundingClientRect().top;
-      change((apps) => { if (key in apps) delete apps[key]; else apps[key] = rows.get(key).dataset.version; });
-      draw();
-      signal();
-      scrollBy({ top: button.getBoundingClientRect().top - before, behavior: "instant" });
-    });
+
+  // The tiles to press, a console at a time.
+  function choose() {
+    const consoles = all('[name="camp-console"]');
+    const find = document.querySelector("#pick-find");
+    const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+    const shelf = () => {
+      const chosen = consoles.find((one) => one.checked)?.value;
+      const wanted = plain(find.value).split(/\s+/).filter(Boolean);
+      let left = 0;
+      for (const list of all(".pick-all")) {
+        list.hidden = list.dataset.console !== chosen;
+        for (const button of all(".pick-one", list)) {
+          const words = plain(rows.get(button.dataset.key).dataset.words ?? button.textContent);
+          button.parentElement.hidden = !wanted.every((word) => words.includes(word));
+          if (!list.hidden && !button.parentElement.hidden) left += 1;
+        }
+      }
+      document.querySelector(".pick-none").textContent = left ? "" : words.none_title;
+    };
+    find.addEventListener("input", shelf);
+    let last = "";
+    try { last = localStorage.getItem("bivouac-console") || ""; } catch { /* None kept. */ }
+    for (const one of consoles) {
+      if (one.value === last) one.checked = true;
+      one.addEventListener("change", shelf);
+    }
+    shelf();
+    for (const button of all(".pick-one")) {
+      button.addEventListener("click", () => {
+        const { key } = button.dataset;
+        // The page grows above the tiles: the one pressed stays under the finger.
+        const before = button.getBoundingClientRect().top;
+        change((apps) => { if (key in apps) delete apps[key]; else apps[key] = rows.get(key).dataset.version; });
+        draw();
+        signal();
+        scrollBy({ top: button.getBoundingClientRect().top - before, behavior: "instant" });
+      });
+    }
   }
 
   const said = (button, text) => {
@@ -336,7 +355,6 @@
     },
   };
   for (const button of all("[data-do]")) button.addEventListener("click", doing[button.dataset.do]);
-  addEventListener("hashchange", draw);
-  addEventListener("storage", (event) => { if (event.key === KEY) draw(); });
-  draw();
+  const closed = () => { document.querySelector("#closed").hidden = false; };
+  start().catch(closed);
 })();

@@ -1,7 +1,7 @@
 """The visitor's own camp: the homebrews they keep, what came out since their last
 look and what deserves their attention. It lives in their browser (camp.js,
-docs/interoperability.md): the page holds every homebrew, folded in a <template>, and
-the script takes theirs. Nothing is sent, and there is no account.
+docs/interoperability.md): the script loads every homebrew from rows.json and takes
+theirs. Nothing is sent, and there is no account.
 """
 import json
 
@@ -46,5 +46,9 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str) -> d
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1 id="camp-title">{catalog["nav_camp"]}</h1>\n    <p class="lede" id="camp-lede">{catalog["camp_lede"]}</p>\n  </section>',
         "words": attribute(json.dumps(words, ensure_ascii=False)), "symbols": art.symbols(), "clearing": art.clearing(),
-        "every": every(index, language, catalog, known, home), "picker": picker(index, language, catalog, home),
     }
+
+
+def rows(index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    """What camp.js loads after the page, rows.json: every homebrew as a row and as a tile."""
+    return json.dumps({"schema": 1, "rows": every(index, language, catalog, known, home), "picker": picker(index, language, catalog, home)}, ensure_ascii=False, separators=(",", ":"))

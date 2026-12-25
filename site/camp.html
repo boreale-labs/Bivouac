@@ -1,5 +1,6 @@
   {{symbols}}
   <noscript><section class="section"><p class="section-text">{{camp_noscript}}</p></section></noscript>
+  <section class="section" id="closed" hidden><p class="section-text" role="status">{{camp_closed}}</p></section>
   <section class="section" id="ground" data-words="{{words}}" hidden>
     <div class="campsite">{{clearing}}<p class="campsite-said" role="status"></p><ul class="pitched"></ul></div>
     <div class="actions shared-only" hidden><button class="button primary" type="button" data-do="take">{{camp_take}}</button><a class="button" href="{{home}}camp/" data-do="mine">{{camp_mine}}</a></div>
@@ -23,7 +24,7 @@
 
   <section class="section" id="pitch" hidden>
     <div class="section-head"><h2>{{camp_pick}}</h2><p>{{camp_pick_text}}</p></div>
-    {{picker}}
+    <div class="picker"></div>
   </section>
 
   <section class="section split" id="carry" hidden>
@@ -34,4 +35,3 @@
     </dl>
   </section>
 
-  <template id="every">{{every}}</template>

@@ -26,6 +26,7 @@ jobs:
       - uses: ./.github/actions/seven
       - uses: ./.github/actions/pillow
       - run: python3 tools/check.py
+      - run: python3 tools/source.py check examples/source
       - run: python3 -m unittest discover -s tests -v
       - name: ruff
         env:
@@ -87,7 +88,7 @@ jobs:
           fetch-depth: 2
       - id: diff
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|colours|open_data|quality|quality_page|releases|sheet_page|share|site_art|site_parts)\.py$|\.github/workflows/site)'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|colours|open_data|own_source|quality|quality_page|releases|sheet_page|share|site_art|site_parts|source)\.py$|\.github/workflows/site)'; then
             echo "site=true" >> "$GITHUB_OUTPUT"
           fi
 

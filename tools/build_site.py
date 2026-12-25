@@ -23,6 +23,7 @@ sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
 import open_data  # noqa: E402
+import own_source  # noqa: E402
 import quality_page  # noqa: E402
 import releases  # noqa: E402
 import share  # noqa: E402
@@ -234,8 +235,8 @@ def data_page(index: dict, catalog: dict, site: boreale.Site, home: str, root: s
     url, api = site.url, site.url + open_data.API
     first = next((app for app in index["apps"] if (app.get("pictures") or {}).get("icon")), index["apps"][0])
     copy = lambda address: releases.address(address, catalog)   # noqa: E731
-    lines = [("open_whole", f"{open_data.RAW}index.json"), ("open_light", f"{api}apps.json"), ("open_one", f"{api}app/{first['id']}.json"),
-             ("open_versions", f"{api}versions.json"), ("open_schema", f"{api}app.schema.json"), ("open_feeds", site.address("en-US", "feed.xml"))]
+    lines = [("open_source", f"{api}source.json"), ("open_whole", f"{open_data.RAW}index.json"), ("open_light", f"{api}apps.json"), ("open_one", f"{api}app/{first['id']}.json"),
+             ("open_versions", f"{api}versions.json"), ("open_schema", f"{api}schema/apps.json"), ("open_feeds", site.address("en-US", "feed.xml"))]
     badges = [("badge_small", ""), ("badge_large", "-card")]
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["data_title"]}</h1>\n    <p class="lede">{catalog["open_lede"]}</p>\n  </section>',
@@ -306,7 +307,9 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
     pictures(out, index, data)
-    open_data.publish(out, index, site, SITE)
+    own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
+    shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
+    open_data.publish(out, index, site)
     shared = share.draw(out, index)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
     paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "news/", "camp/", "how/", "quality/", "data/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
@@ -343,6 +346,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
             write("list", path, lambda home: list_page(index, console, language, catalog, words, home), title, words_of("description_list"), extra=head(path) + found)
         write("news", "news/", lambda home: releases.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"].replace("{n}", str(releases.DAYS)), extra=news)
         write("camp", "camp/", lambda home: camp_page.page(index, language, catalog, words, home), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"])
+        (out / folder(language) / "camp" / "rows.json").write_text(camp_page.rows(index, language, catalog, words, "../" * (2 if folder(language) else 1) + folder(language)), encoding="utf-8")
         write("how", "how/", lambda home: how_page(index, catalog, home), catalog["title_how"], catalog["how_lede"])
         write("quality", "quality/", lambda home: quality_page.page(index, catalog, home), catalog["qual_page_title"], catalog["qual_lede"])
         write("data", "data/", lambda home: data_page(index, catalog, site, home, home.removesuffix(folder(language))), f'{catalog["data_title"]} · Bivouac', catalog["open_lede"],
@@ -362,6 +366,8 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     (out / "llms.txt").write_text(site.llms(
         catalogs["en-US"]["title_home"], catalogs["en-US"]["description_home"], {code: catalogs[code]["description_home"] for code in CODES},
         [("index.json", f"{open_data.RAW}index.json", "the whole index, made again every day"),
+         ("source.json", f"{site.url}api/1/source.json", "the same facts for an app: a list for each console, a file for each homebrew"),
+         ("The open format", f"{GITHUB}/blob/main/docs/source.md", "how to read source.json, and how to publish a source of one's own"),
          ("apps.json", f"{site.url}{open_data.API}apps.json", "a light list: names, versions, files, levels, risks"),
          ("versions.json", f"{site.url}{open_data.API}versions.json", "the latest version of each homebrew, by console"),
          ("feed.xml", f"{site.url}feed.xml", "the latest releases, an Atom feed"),

@@ -16,13 +16,17 @@
   // A recent day as people say it: "yesterday", "3 days ago"; the date stays in its title.
   const said = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
   const today = Date.parse(new Date().toISOString().slice(0, 10));
-  // The camp's rows wait in a <template>.
-  for (const time of [document, ...all("template").map((one) => one.content)].flatMap((inside) => all("time[datetime]", inside))) {
-    const days = Math.round((today - Date.parse(time.dateTime)) / 864e5);
-    if (days < 0 || days > 13) continue;
-    time.title = time.textContent;
-    time.textContent = said.format(-days, "day");
-  }
+  const recent = (inside) => {
+    for (const time of all("time[datetime]", inside)) {
+      const days = Math.round((today - Date.parse(time.dateTime)) / 864e5);
+      if (days < 0 || days > 13) continue;
+      time.title = time.textContent;
+      time.textContent = said.format(-days, "day");
+    }
+  };
+  recent(document);
+  // The camp's rows come after the page (camp.js).
+  document.addEventListener("rows", (event) => recent(event.detail));
 
   for (const button of all(".copy")) {
     if (!navigator.clipboard) break;

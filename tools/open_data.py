@@ -1,6 +1,7 @@
-"""What other programs read on the site (docs/interoperability.md): a light list, one
-file for each homebrew, the versions alone, their JSON Schemas, a badge to put in a
-README, the browsers' search, and the facts a search engine reads in a page.
+"""What other programs read on the site (docs/interoperability.md): a light list of
+every console and the versions alone, a badge to put in a README, the browsers'
+search, and the facts a search engine reads in a page. An app that installs reads
+the open format instead (own_source.py, docs/source.md).
 
 Addresses hold: api/<schema>/ stays as long as something reads that schema.
 """
@@ -40,17 +41,8 @@ def light(app: dict, url: str) -> dict:
         "author": app["repository"]["name"].split("/")[0], "repository": app["repository"]["name"],
         "files": [{key: file.get(key) for key in ("console", "kind", "version", "date", "prerelease", "status", "url", "size", "sha256")} for file in app["files"]],
         "level": (app.get("quality") or {}).get("level"), "risks": list(dict.fromkeys(risk["kind"] for risk in app.get("risks") or [])),
-        "icon": f'{url}{icon["file"]}' if icon else None, "links": addresses(app, url),
+        "icon": f'{url}{icon["file"]}' if icon else None, "addresses": addresses(app, url),
     }
-
-
-def whole(app: dict, url: str) -> dict:
-    """All that index.json says of one, its pictures at their full address. No day of its making: the file moves when the homebrew does."""
-    found = {"schema": SCHEMA, **{key: value for key, value in app.items() if key != "pictures"}, "links": addresses(app, url)}
-    if pictures := app.get("pictures"):
-        full = lambda one: {**one, **{key: f"{url}{one[key]}" for key in ("file", "small") if key in one}}   # noqa: E731
-        found["pictures"] = {"icon": full(pictures["icon"]) if pictures["icon"] else None, "shots": [full(shot) for shot in pictures["shots"]]}
-    return found
 
 
 def versions(index: dict) -> dict:
@@ -186,25 +178,20 @@ def dataset(index: dict, language: str, catalog: dict, site) -> str:
 
 
 def check(out) -> list:
-    """What each file of the built site's api/ has against its schema."""
-    found, folder = [], out / API
-    schemas = {name: json.loads((folder / f"{name}.schema.json").read_text(encoding="utf-8")) for name in ("app", "apps", "versions")}
-    for path, name in [(folder / "apps.json", "apps"), (folder / "versions.json", "versions"), *((path, "app") for path in sorted((folder / "app").glob("*.json")))]:
-        found += [f"{path.relative_to(out)}: {one}" for one in problems(json.loads(path.read_text(encoding="utf-8")), schemas[name])]
-    return found
+    """What each list of the built site's api/ has against its schema; source.py checks the other files."""
+    folder = out / API
+    return [f"{API}{name}.json: {one}" for name in ("apps", "versions")
+            for one in problems(json.loads((folder / f"{name}.json").read_text(encoding="utf-8")), json.loads((folder / "schema" / f"{name}.json").read_text(encoding="utf-8")))]
 
 
-def publish(out, index: dict, site, source) -> None:
-    """Every file above, in the built site; `source` is site/, whose api/ holds the schemas."""
+def publish(out, index: dict, site) -> None:
+    """The two lists and the badges, in the built site. The files of the open format beside them are own_source.py's."""
     url, head = site.url, {"schema": SCHEMA, "date": index["date"]}
     write(out / API / "apps.json", {**head, "apps": [light(app, url) for app in index["apps"]]})
     write(out / API / "versions.json", {**head, "versions": versions(index)})
-    for path in sorted((source / "api").glob("*.schema.json")):
-        write(out / API / path.name, {**json.loads(path.read_text(encoding="utf-8")), "$id": f"{url}{API}{path.name}"})
     (out / "badge").mkdir(exist_ok=True)
     for app in index["apps"]:
         said, colour = answer(app)
-        write(out / API / "app" / f"{app['id']}.json", whole(app, url))
         write(out / "badge" / f"{app['id']}.json", {"schemaVersion": 1, "label": "Bivouac", "message": said, "color": colour, "labelColor": "#14233f"})
         (out / "badge" / f"{app['id']}.svg").write_text(badge(app), encoding="utf-8")
         (out / "badge" / f"{app['id']}-card.svg").write_text(card(app), encoding="utf-8")
