@@ -63,10 +63,11 @@ window.once = (() => {
       const key = `${app.id}@${console}`;
       const tell = (html) => told(html, words, texts.said);
       return { ...app, key, console, picture: () => made(tell(app.tile)),
-        make: (level = "h2") => {
+        // `drawn`: a picture to use rather than its own, which the browser would ask the site for.
+        make: (level = "h2", drawn = null) => {
           const row = Object.assign(document.createElement("li"), { className: "app" });
           Object.assign(row.dataset, { id: app.id, key, version: app.version });
-          row.append(made(tell(app.tile + app.row).replaceAll("h2>", `${level}>`)));
+          row.append(drawn ?? made(tell(app.tile)), made(tell(app.row).replaceAll("h2>", `${level}>`)));
           document.dispatchEvent(new CustomEvent("rows", { detail: row }));
           return row;
         } };

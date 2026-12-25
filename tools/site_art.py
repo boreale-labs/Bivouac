@@ -132,6 +132,19 @@ def clearing() -> str:
             f'<path class="k-far" d="{path(far)}"/><path class="k-near" d="{path(near)}"/></svg>')
 
 
+def card() -> str:
+    """The visitor's own card, standing in that night like a stone: its label holds a small camp, lit while it is read."""
+    return ('<svg class="card-drawn" viewBox="0 0 200 236" aria-hidden="true">'
+            '<path class="d-pine" d="M22 226v-14H6l12-18h-8l12-18 12 18h-8l12 18H26v14zM176 226v-10h-12l9-14h-6l10-15 10 15h-6l9 14h-10v10z"/>'
+            '<path class="d-body" d="M62 18h62a10 10 0 0 1 7.500 3.400l9 10.200a10 10 0 0 1 2.500 6.600V68l9 9v13l-9 8v130H48V32a14 14 0 0 1 14-14Z"/>'
+            '<path class="d-metal" d="M62 30h7v26h-7zM75 30h7v26h-7zM88 30h7v26h-7zM101 30h7v26h-7zM114 30h7v26h-7z"/>'
+            '<clipPath id="d-label"><rect x="60" y="106" width="71" height="96" rx="10"/></clipPath><g clip-path="url(#d-label)">'
+            '<path class="d-sky" d="M60 106h71v96H60z"/><g class="d-star"><circle cx="74" cy="120" r="1.200"/><circle cx="92" cy="128" r="1"/><circle cx="118" cy="118" r="1.300"/><circle cx="106" cy="137" r=".9"/></g>'
+            '<path class="d-far" d="M60 168l18-24 13 15 15-21 25 30v34H60z"/><path class="d-near" d="M60 180l16-11 18 10 17-13 20 13v23H60z"/>'
+            '<circle class="d-halo" cx="95" cy="184" r="22"/><path class="d-tent" d="M75 192Q88 182 95 162Q102 182 115 192Z"/><path class="d-light" d="M90 192Q94 184 95 172Q96 184 100 192Z"/>'
+            '<path class="d-ground" d="M60 191h71v11H60z"/></g></svg>')
+
+
 # ---- What a homebrew can reach, drawn on a console.
 
 _THIN = 'fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'

@@ -1,0 +1,60 @@
+/* The page that reads a card (card.js), loaded there only, over camp.css. */
+
+[data-page="card"] main > #reader { padding-top: 8px; }
+/* ---- The night where the card stands; its label lights up when one is held over it, and while it is read. */
+.reader { min-height: clamp(380px, 38vw, 480px); }
+.reader-says { position: relative; display: grid; justify-items: start; max-width: 520px; }
+.reader .campsite-said { max-width: 20ch; font-size: clamp(1.625rem, 3vw, 2.375rem); line-height: 1.15; hyphens: none; outline: none; }
+.reader-hint { max-width: 44ch; margin-top: 12px; color: #c9d5e8; font-size: 1.0625rem; }
+.reader-hint:empty { display: none; }
+.reader .clearing { mask-image: radial-gradient(ellipse 660px 300px at 0 0, transparent 70%, #000); }
+.reader .button:not(.primary) { background: rgb(8 20 48 / 0.5); }
+.reader .actions { --edge: rgb(232 238 247 / 0.3); --text: #eef3fb; --action: #f3f7fc; --action-text: #0b1424; margin-top: 24px; }
+.reader .actions:not(:has(> :not([hidden]))), .reader [hidden] { display: none; }
+.reader:not(.touch) .with-finger, .reader.touch .with-mouse { display: none; }
+.card-drawn { position: absolute; z-index: -1; right: clamp(24px, 9vw, 130px); bottom: 58px; width: auto; height: min(74%, 330px); overflow: visible; transition: opacity 0.3s; }
+.d-pine { fill: #0a1730; } .d-body { fill: #33496f; } .d-metal { fill: #c79a56; }
+.d-sky { fill: #0c1a35; } .d-star { fill: #fff; opacity: 0.7; } .d-far { fill: #1d3a69; } .d-near { fill: #142a50; } .d-ground { fill: #0b1830; }
+.d-tent { fill: #4e6ca2; } .d-light { fill: #ffc983; } .d-halo { fill: #ffb45e; opacity: 0.22; }
+.d-light, .d-halo { transition: opacity 0.35s; }
+.reader[data-state="start"]:not(.over) :is(.d-light, .d-halo) { opacity: 0; }
+.reader.over { border-color: #ffc983; }
+.reader.over .card-drawn { translate: 0 -6px; }
+.reader .card-drawn { transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
+.reader[data-state="found"] .card-drawn { display: none; }
+.reader-done { width: min(100%, 340px); height: 6px; margin-top: 26px; border: 0; border-radius: 999px; overflow: hidden; background: rgb(232 238 247 / 0.16); color: #ffc983; accent-color: #ffc983; appearance: none; }
+.reader-done::-webkit-progress-bar { background: rgb(232 238 247 / 0.16); }
+.reader-done::-webkit-progress-value { border-radius: 999px; background: #ffc983; }
+.reader-done::-moz-progress-bar { border-radius: 999px; background: #ffc983; }
+.reader-note { margin-top: 20px; }
+.reader:not([data-state="start"]) ~ .reader-note { display: none; }
+@media (max-width: 700px) {
+  .reader { min-height: 500px; }
+  .reader .clearing { mask-image: linear-gradient(transparent 45%, #000 60%); }
+  .reader[data-state="found"] { min-height: 0; }
+  /* Under the buttons, however long the words above are. */
+  .card-drawn { position: relative; inset: auto; align-self: center; height: 200px; margin: 24px 0 32px; }
+  .reader-says { justify-self: stretch; }
+}
+
+/* ---- What was found. */
+[data-page="card"] main > .section.on-card:not([hidden]) ~ #promise { padding-top: var(--rhythm); }
+.on-card[hidden], #reader[hidden], .skipped[hidden] { display: none; }
+.on-card h2 small { margin-left: 6px; color: var(--muted); font: 500 1.0625rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.tile.bare { background: oklch(var(--tile) var(--hue, 250)); }
+.mine-is { font-weight: 600; }
+.mine-is.late { color: var(--risk); } .mine-is:is(.same, .newer) { color: var(--accent); } .mine-is:is(.other, .unsure) { color: var(--text); }
+.camp-line { gap: 4px 20px; }
+.app .camp-why a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
+.app .camp-why a::after { content: none; }
+.app .have { flex: 1 1 100%; margin: 0; }
+.path { color: var(--muted); font: 400 0.875rem/1.5 var(--mono); overflow-wrap: anywhere; }
+.either { display: grid; gap: 14px; padding: 0; list-style: none; }
+.either:empty, .strangers:empty { display: none; }
+#unsure .apps:empty { display: none; }
+.strangers { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 48px; padding: 0; list-style: none; }
+.strangers li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-content: start; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.strangers strong { font: 600 1.0625rem/1.35 var(--display); overflow-wrap: anywhere; }
+.strangers span { color: var(--muted); } .strangers .danger { color: var(--risk); }
+.strangers .path { grid-column: 1 / -1; justify-self: start; }
+@media (forced-colors: active) { .d-body { stroke: CanvasText; } .reader-done { border: 1px solid; } }
