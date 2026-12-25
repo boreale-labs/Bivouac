@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "umd-player",
+  "name": "UMD Player",
+  "summary": "Plays the films you copied from your own PSP discs",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1420539122,
+    "name": "xesf/umd-player"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "umdplayer-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

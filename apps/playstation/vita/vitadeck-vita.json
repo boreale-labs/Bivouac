@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitadeck-vita",
+  "name": "Vita Deck",
+  "summary": "Shortcuts for a Destiny 2 tool on a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1485221445,
+    "name": "FreakItOut/Vita-Deck"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDeck.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The Destiny 2 tool of the same author",
+  "reviewed": "2026-12-25"
+}

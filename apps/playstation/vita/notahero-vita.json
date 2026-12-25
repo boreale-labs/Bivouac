@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "notahero-vita",
+  "name": "Not a Hero",
+  "summary": "Runs the Android version of Not a Hero, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 777915341,
+    "name": "Rinnegatamante/not_a_hero-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "notahero.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

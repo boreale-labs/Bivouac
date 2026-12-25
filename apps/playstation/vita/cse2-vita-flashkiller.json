@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cse2-vita-flashkiller",
+  "name": "CSE2 for Vita, in three languages",
+  "summary": "Cave Story on a rebuilt engine, in English, Japanese or Korean",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1124571215,
+    "name": "flashkiller81/CSE2_for_PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CSE2EN_ver*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

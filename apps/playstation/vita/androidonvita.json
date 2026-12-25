@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "androidonvita",
+  "name": "AndroidOnVita",
+  "summary": "Starts Android 8.1 on the console",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1497537187,
+    "name": "devwithzachary/AndroidOnVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AndroidOnVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

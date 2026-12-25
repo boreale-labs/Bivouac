@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "destinia-vita",
+  "name": "Destinia",
+  "summary": "Runs the Android version of Destinia, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1335371060,
+    "name": "MetalSyntax/Destinia-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "destinia.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

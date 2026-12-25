@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hrm-vita",
+  "name": "Human Resource Machine",
+  "summary": "Runs the Android version of Human Resource Machine, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 613871631,
+    "name": "Rinnegatamante/hrm-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HRM.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

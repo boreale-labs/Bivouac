@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mog-vita",
+  "name": "Maze of Galious for Vita",
+  "summary": "A remake of the MSX game The Maze of Galious",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1268764813,
+    "name": "withLogic/mog-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mog.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

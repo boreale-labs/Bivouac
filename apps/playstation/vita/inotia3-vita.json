@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "inotia3-vita",
+  "name": "Inotia 3",
+  "summary": "Runs the Android version of Inotia 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1330275917,
+    "name": "MetalSyntax/Inotia3-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "inotia3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

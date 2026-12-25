@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "paper-rush-vita",
+  "name": "Paper Train: Rush",
+  "summary": "Runs the Android version of Paper Train: Rush, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1109463023,
+    "name": "Rinnegatamante/paper_rush-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "papertrainrush.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

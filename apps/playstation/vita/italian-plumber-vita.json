@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "italian-plumber-vita",
+  "name": "Italian Plumber Adventures for Vita",
+  "summary": "A small Mario fan game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 600430172,
+    "name": "MEGAgameBoy/Italian-Plumber-Adventures-PS-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ipa.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

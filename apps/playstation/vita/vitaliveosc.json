@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitaliveosc",
+  "name": "VitaLiveOSC",
+  "summary": "Controls Ableton Live by touch, over Wi-Fi",
+  "category": "media",
+  "purposes": [
+    "music-maker",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1260553169,
+    "name": "sharuru3501/VitaLiveOSC"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_live_osc.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Ableton Live with AbletonOSC",
+  "reviewed": "2026-12-25"
+}

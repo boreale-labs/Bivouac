@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tailtale-vita",
+  "name": "TailTale",
+  "summary": "Puzzle game that joins the tails of foxes",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 234975949,
+    "name": "dots-tb/tailtale-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TailTale.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "leosfortune-vita",
+  "name": "Leo's Fortune",
+  "summary": "Runs the Android version of Leo's Fortune, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1230398221,
+    "name": "stoicpingu/leos-fortune-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "leosfortune.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

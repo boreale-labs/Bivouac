@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "galaxyonfire-vita",
+  "name": "Galaxy on Fire 3D",
+  "summary": "Runs the iPhone version of Galaxy on Fire 3D, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1431002774,
+    "name": "Alberwood/gofvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Galaxy.on.Fire.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

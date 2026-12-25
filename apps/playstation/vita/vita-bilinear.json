@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-bilinear",
+  "name": "Vita Bilinear",
+  "summary": "Smooths the textures of games, instead of showing their pixels",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 391959825,
+    "name": "swosho/Vita-Bilinear"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaBilinear.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

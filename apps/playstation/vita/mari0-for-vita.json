@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mari0-for-vita",
+  "name": "Mari0 for Vita",
+  "summary": "Mario's levels with a portal gun, a fan game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 498639082,
+    "name": "isage/Mari0-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Mari0.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

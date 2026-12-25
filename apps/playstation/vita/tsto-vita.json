@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "tsto-vita",
+  "name": "The Simpsons: Tapped Out",
+  "summary": "Runs the Android version of The Simpsons: Tapped Out, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1509063859,
+    "name": "Thousandsum4452/tsto-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tsto-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

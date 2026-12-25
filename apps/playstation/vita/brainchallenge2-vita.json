@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "brainchallenge2-vita",
+  "name": "Brain Challenge 2",
+  "summary": "Runs the iPhone version of Brain Challenge 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1478157539,
+    "name": "MetalSyntax/Brain-Challenge-2-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "brainchallenge2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

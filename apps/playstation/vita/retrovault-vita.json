@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retrovault-vita",
+  "name": "RetroVault",
+  "summary": "Emulates nine old consoles, with a library of covers",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1480403266,
+    "name": "Humpelfunftel/RetroVault-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RetroVault.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

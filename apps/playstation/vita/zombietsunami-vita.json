@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "zombietsunami-vita",
+  "name": "Zombie Tsunami",
+  "summary": "Runs the Android version of Zombie Tsunami, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1299888235,
+    "name": "WolffsRoom/ZombieTsunami-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ZombieTsunami-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

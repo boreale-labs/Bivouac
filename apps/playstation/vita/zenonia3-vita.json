@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "zenonia3-vita",
+  "name": "Zenonia 3",
+  "summary": "Runs the Android version of Zenonia 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1297925936,
+    "name": "MetalSyntax/zenonia3-psvita-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "zenonia_3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

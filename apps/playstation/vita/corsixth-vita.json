@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "corsixth-vita",
+  "name": "CorsixTH for Vita",
+  "summary": "Theme Hospital on an open engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1493394279,
+    "name": "lsyymmilo/CorsixTH-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "corsixth.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Theme Hospital",
+  "reviewed": "2026-12-25"
+}

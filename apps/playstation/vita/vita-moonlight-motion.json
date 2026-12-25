@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-moonlight-motion",
+  "name": "Moonlight Motion for Vita",
+  "summary": "Plays a computer's games over the network, with finer touch controls",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 909215702,
+    "name": "AorsiniYT/vita-moonlight-motion"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "moonlight.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its repository is archived.",
+  "reviewed": "2026-12-25"
+}

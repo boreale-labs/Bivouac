@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "useragentspoofer-vita",
+  "name": "User Agent Spoofer",
+  "summary": "Makes the console's web pages pass for those of another browser",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 493426683,
+    "name": "GrapheneCt/UserAgentSpoofer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "UserAgentSpoofer.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

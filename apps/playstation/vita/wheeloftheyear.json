@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wheeloftheyear",
+  "name": "Wheel of the Year",
+  "summary": "Shows the seasonal festivals of the Celtic year",
+  "category": "system",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 281697837,
+    "name": "LiEnby/WheelOfTheYearGM"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "WOTY.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

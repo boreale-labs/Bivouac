@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "feanor-vita",
+  "name": "The Chronicles of Inotia: Legend of Feanor",
+  "summary": "Runs the iPhone version of The Chronicles of Inotia: Legend of Feanor, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1453487380,
+    "name": "MetalSyntax/Feanor-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "feanor.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

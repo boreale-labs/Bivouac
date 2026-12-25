@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "naught-vita",
+  "name": "Naught",
+  "summary": "Runs the Android version of Naught, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1119795639,
+    "name": "usineur/naught-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "naught.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

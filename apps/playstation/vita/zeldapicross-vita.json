@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "zeldapicross-vita",
+  "name": "Zelda Picross for Vita",
+  "summary": "Nonograms with pictures from Zelda, a fan game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 529424716,
+    "name": "hatoving/zeldapicross_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ZeldaPicross.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

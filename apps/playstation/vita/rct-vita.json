@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rct-vita",
+  "name": "RollerCoaster Tycoon Classic",
+  "summary": "Runs the Android version of RollerCoaster Tycoon Classic, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 753604256,
+    "name": "Rinnegatamante/rct-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rct.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

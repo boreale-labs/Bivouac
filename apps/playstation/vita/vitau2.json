@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vitau2",
+  "name": "Need for Speed: Underground 2",
+  "summary": "Plays Need for Speed: Underground 2 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1506302543,
+    "name": "badgerfromhell/VitaU2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaU2-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

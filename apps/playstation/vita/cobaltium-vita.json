@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cobaltium-vita",
+  "name": "Cobaltium",
+  "summary": "Web browser with tabs, on the engine of Chromium",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1504968121,
+    "name": "WolffsRoom/Cobaltium"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Cobaltium.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

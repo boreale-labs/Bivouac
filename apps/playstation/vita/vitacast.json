@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitacast",
+  "name": "VitaCast",
+  "summary": "Plays podcasts and music",
+  "category": "media",
+  "purposes": [
+    "internet-radio",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1083615689,
+    "name": "kkakele/VitaCast"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCast.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

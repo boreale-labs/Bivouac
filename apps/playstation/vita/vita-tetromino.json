@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-tetromino",
+  "name": "Tetromino",
+  "summary": "A Tetris clone in the original style, with a high score table",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 105398850,
+    "name": "svennd/vita-tetromino"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tetromino.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

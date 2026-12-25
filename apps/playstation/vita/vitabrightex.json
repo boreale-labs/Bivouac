@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vitabrightex",
+  "name": "VitaBrightEX",
+  "summary": "Changes the brightness and colours of the screen",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1337198307,
+    "name": "Zushikina-kun/VitaBrightEX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaBrightEX-LUT-Editor-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Corrects the red tint of OLED screens at low brightness",
+    "Has a screen filter for the night"
+  ],
+  "reviewed": "2026-12-25"
+}

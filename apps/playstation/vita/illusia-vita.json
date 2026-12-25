@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "illusia-vita",
+  "name": "Illusia",
+  "summary": "Runs the Android version of Illusia, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1351944387,
+    "name": "MetalSyntax/ILLUSIA-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "illusia.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

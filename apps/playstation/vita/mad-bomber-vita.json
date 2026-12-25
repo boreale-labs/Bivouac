@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mad-bomber-vita",
+  "name": "Mad Bomber for Vita",
+  "summary": "Catches the bombs before they touch the ground",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 233765120,
+    "name": "SonicMastr/Mad-Bomber-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Mad_Bomber_Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

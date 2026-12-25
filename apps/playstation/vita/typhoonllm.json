@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "typhoonllm",
+  "name": "TyphoonLLM",
+  "summary": "Chats with a language model that runs on the console, without a network",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1440149077,
+    "name": "daivarsi/TyphoonLLM"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TyphoonLLM-v*-runtime.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

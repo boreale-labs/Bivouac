@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yabause-vita",
+  "name": "Yabause for Vita",
+  "summary": "Saturn emulator, slow with many games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-saturn"
+  ],
+  "repository": {
+    "id": 1384196516,
+    "name": "shoui520/yabause-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "yabause-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

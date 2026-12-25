@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rescreeny",
+  "name": "reScreeny",
+  "summary": "Sorts screenshots into one folder for each game",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 223888780,
+    "name": "dots-tb/reScreeny"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reScreeny.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

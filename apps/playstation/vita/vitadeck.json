@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitadeck",
+  "name": "VitaDeck",
+  "summary": "Shows games and apps in the style of the Steam Deck",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1329228815,
+    "name": "josephinoo/vitaDeck"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_deck.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

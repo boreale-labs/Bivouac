@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uac-pstv-host",
+  "name": "UAC PSTV Host",
+  "summary": "Sends a PS TV's sound to a USB sound card or headphones",
+  "category": "system",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1324515345,
+    "name": "SJK132/uac-pstv-host"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "uac_pstv.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

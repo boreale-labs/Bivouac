@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ff3-vita",
+  "name": "Final Fantasy III",
+  "summary": "Runs the Android version of Final Fantasy III, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 394390074,
+    "name": "frangarcj/ff3_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FF3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

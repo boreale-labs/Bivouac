@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "livearea-nolimits",
+  "name": "LiveArea No Limits",
+  "summary": "Raises the limits of the home screen: more pages and icons",
+  "category": "system",
+  "purposes": [
+    "home-replacement",
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1350617342,
+    "name": "devnoname120/livearea_nolimits"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "livearea_nolimits.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

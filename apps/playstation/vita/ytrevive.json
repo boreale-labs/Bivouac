@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ytrevive",
+  "name": "YTRevive",
+  "summary": "Makes the official YouTube app work again",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1477173097,
+    "name": "HarommelRabbid/YTRevive"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ytrevive.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "The official YouTube app, version 2.30",
+  "reviewed": "2026-12-25"
+}

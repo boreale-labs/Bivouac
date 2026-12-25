@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "discroom-vita",
+  "name": "Disc Room",
+  "summary": "Plays Disc Room with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1508875983,
+    "name": "Botarguirix/DiskRoomVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DiscRoom.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

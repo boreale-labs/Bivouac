@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "psp2hfw",
+  "name": "psp2hfw",
+  "summary": "Mixes two firmware versions on one console, called a hybrid firmware",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 256145479,
+    "name": "SKGleba/psp2hfw"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HFWI.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author is updating it for a newer enso_ex.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-screen",
+  "name": "Vita Screen",
+  "summary": "Shows the console's picture and sound on a computer, over USB",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1495631312,
+    "name": "marcellomassardo-collab/vita-pc"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitastream.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

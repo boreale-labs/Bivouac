@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "enbornx-vita",
+  "name": "EnbornX",
+  "summary": "Runs the Android version of EnbornX, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 754885574,
+    "name": "Rinnegatamante/enbornx_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "enbornx.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

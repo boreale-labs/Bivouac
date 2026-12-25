@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "theimpossiblegame-vita",
+  "name": "The Impossible Game",
+  "summary": "Runs the Android version of The Impossible Game, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1372552587,
+    "name": "MetalSyntax/The-Impossible-Game-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "theimpossiblegame.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

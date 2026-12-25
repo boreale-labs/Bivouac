@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pstv-ds4-enabler",
+  "name": "PSTV DS4 Enabler",
+  "summary": "Gives games the PS4 controller's touchpad on a PS TV",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 348749317,
+    "name": "fwannmacher/pstv_ds4_enabler"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pstv_ds4_enabler.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

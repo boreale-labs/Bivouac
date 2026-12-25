@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gepatch-adrenaline",
+  "name": "GePatch Adrenaline",
+  "summary": "Shows PSP games in Adrenaline at twice their resolution",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1439824395,
+    "name": "Fevzy/GePatch-Adrenaline"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "adrenaline_user.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "Adrenaline",
+  "know": "An experiment. Its guide is in Russian.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bomberman-sdl2-vita",
+  "name": "Bomberman SDL2 for Vita",
+  "summary": "A clone of Bomberman",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 270267052,
+    "name": "Rufis01/bomberman-sdl2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bomberman.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

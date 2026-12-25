@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "jydge-vita",
+  "name": "JYDGE",
+  "summary": "Runs the Android version of JYDGE, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 629012552,
+    "name": "Rinnegatamante/jydge_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "JYDGE.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

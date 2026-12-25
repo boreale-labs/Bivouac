@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "clive-vita",
+  "name": "Gunman Clive",
+  "summary": "Runs the Android version of Gunman Clive, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1121391839,
+    "name": "usineur/clive-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "clive.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

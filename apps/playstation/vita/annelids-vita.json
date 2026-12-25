@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "annelids-vita",
+  "name": "Annelids: Online Battle",
+  "summary": "Runs the Android version of Annelids: Online Battle, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1482959754,
+    "name": "Sunvalley24/Annelids-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Annelids.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

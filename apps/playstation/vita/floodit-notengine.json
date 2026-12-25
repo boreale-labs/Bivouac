@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "floodit-notengine",
+  "name": "Flood It by NotEngine",
+  "summary": "Floods a grid with one colour, in as few moves as possible",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 39076058,
+    "name": "notnotme/NotEngine_PSV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "floodit.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

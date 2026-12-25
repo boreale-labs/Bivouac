@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitc",
+  "name": "Vitc",
+  "summary": "Shows the console's screen on a computer, over Wi-Fi",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 669089706,
+    "name": "MainSilent/Vitc"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitc.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

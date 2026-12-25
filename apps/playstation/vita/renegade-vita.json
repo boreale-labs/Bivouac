@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "renegade-vita",
+  "name": "Command & Conquer: Renegade for Vita",
+  "summary": "Plays Command & Conquer: Renegade on its own engine, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1336349050,
+    "name": "TheGh0stShip/RenegadeVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RenegadeVita-A*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

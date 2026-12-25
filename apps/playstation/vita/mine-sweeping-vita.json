@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mine-sweeping-vita",
+  "name": "Mine Sweeping",
+  "summary": "Minesweeper",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 450756525,
+    "name": "baiXfeng/vita-mine-sweeping"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-mine-sweeping.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

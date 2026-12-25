@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "bestpark-vita",
+  "name": "Regular Show: Best Park in the Universe",
+  "summary": "Runs the Android version of Regular Show: Best Park in the Universe, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1408881262,
+    "name": "jwfeniello/regular-show-best-park-in-the-universe-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "best_park_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "plus-vita",
+  "name": "Plus-Vita",
+  "summary": "Plays the games of PlayStation Plus from the cloud",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1335031762,
+    "name": "Calligula87/plus-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "plus-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A PlayStation Plus subscription with cloud games",
+  "reviewed": "2026-12-25"
+}

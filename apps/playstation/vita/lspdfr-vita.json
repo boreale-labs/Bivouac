@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lspdfr-vita",
+  "name": "LSPDFR: Vita Edition",
+  "summary": "Patrols an open city as a police officer",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1494465327,
+    "name": "erinthegato/LSPDFR-Vita-Edition"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LSPDFR-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

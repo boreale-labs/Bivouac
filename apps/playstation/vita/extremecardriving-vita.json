@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "extremecardriving-vita",
+  "name": "Extreme Car Driving Simulator",
+  "summary": "Runs the Android version of Extreme Car Driving Simulator, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1508665210,
+    "name": "franciscoclou/extremecardriving-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ECDS.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

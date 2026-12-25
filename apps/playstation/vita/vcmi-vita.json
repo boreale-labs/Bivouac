@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vcmi-vita",
+  "name": "VCMI for Vita",
+  "summary": "Plays Heroes of Might and Magic III on an open engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1441296808,
+    "name": "firmajp/VCMI-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vcmi_vita_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Heroes of Might and Magic III",
+  "reviewed": "2026-12-25"
+}

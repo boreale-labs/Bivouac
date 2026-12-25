@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tails-adventure-vita",
+  "name": "Tails Adventure for Vita",
+  "summary": "A rebuilt version of the Game Gear game Tails Adventure",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1189882300,
+    "name": "kennyheidi/tails-adventure-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TailsAdventureSDL.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

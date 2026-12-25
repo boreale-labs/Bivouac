@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zdoom-vita",
+  "name": "ZDoom for Vita",
+  "summary": "Doom and its mods, with a menu that starts them",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1414103230,
+    "name": "MrAzrael1/zdoom-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "zdoom-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

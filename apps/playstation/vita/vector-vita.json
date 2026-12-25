@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vector-vita",
+  "name": "Vector",
+  "summary": "Runs the Android version of Vector, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1503930129,
+    "name": "franciscoclou/vector-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vector.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

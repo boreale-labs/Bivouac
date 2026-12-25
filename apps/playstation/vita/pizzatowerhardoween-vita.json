@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pizzatowerhardoween-vita",
+  "name": "Pizza Tower: Noise's Hardoween for Vita",
+  "summary": "Runs the PC version of Noise's Hardoween, a demo of Pizza Tower",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1467906878,
+    "name": "WolffsRoom/PizzaTowerNoisesHardoween"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PizzaTowerHardoween-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

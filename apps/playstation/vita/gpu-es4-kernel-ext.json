@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpu-es4-kernel-ext",
+  "name": "GPU ES4 Kernel Ext",
+  "summary": "Removes a limit of the graphics chip that some ports hit",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 537874014,
+    "name": "GrapheneCt/gpu_es4_kernel_ext"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "libgpu_es4_kernel_ext.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

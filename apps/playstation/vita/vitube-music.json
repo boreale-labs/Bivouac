@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitube-music",
+  "name": "vitube-music",
+  "summary": "YouTube Music client that needs no computer",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1428954584,
+    "name": "PupueStudios/vitube-music"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitube-music.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

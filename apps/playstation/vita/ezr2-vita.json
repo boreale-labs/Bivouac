@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ezr2-vita",
+  "name": "Endless Zombie Rampage 2 for Vita",
+  "summary": "Survives waves of zombies",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1348779435,
+    "name": "livinlikemagikarp/EZR2-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EZR2-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

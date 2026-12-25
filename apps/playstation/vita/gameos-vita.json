@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gameos-vita",
+  "name": "GameOS",
+  "summary": "Restarts the console in a bare mode that leaves more memory to homebrew",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1491789928,
+    "name": "shoui520/PSP2-GameOS"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GameOS.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Ensō",
+  "reviewed": "2026-12-25"
+}

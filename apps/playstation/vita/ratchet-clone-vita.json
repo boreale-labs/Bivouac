@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ratchet-clone-vita",
+  "name": "Ratchet & Clank: Clone Home for Vita",
+  "summary": "Plays an unreleased phone game with an engine written for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1475967422,
+    "name": "LokiDSx/Ratchet-ClankCloneVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ratchet-clone-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

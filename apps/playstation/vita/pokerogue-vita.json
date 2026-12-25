@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pokerogue-vita",
+  "name": "PokéRogue for Vita",
+  "summary": "Plays PokéRogue, a Pokémon fan game, online or alone",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1418706879,
+    "name": "krappaU/pokerogue-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pokerogue-*-dev-run51801160963.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

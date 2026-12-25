@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quake-mdlviewer-vita",
+  "name": "Quake Model Viewer",
+  "summary": "Shows the 3D models of Quake",
+  "category": "system",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1268016104,
+    "name": "softwaregremlin2/Quake1ModelViewer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mdlviewer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

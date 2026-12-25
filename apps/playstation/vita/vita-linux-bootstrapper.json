@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vita-linux-bootstrapper",
+  "name": "Vita Linux Bootstrapper",
+  "summary": "Checks and downloads what it takes to start Linux on the console",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 648913472,
+    "name": "DvaMishkiLapa/vita_plugin_linux_loader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-linux-bootstrapper.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

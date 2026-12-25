@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "voidstranger-vita",
+  "name": "Void Stranger for Vita",
+  "summary": "Plays Void Stranger with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1345530086,
+    "name": "WolffsRoom/VoidStrangerVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VoidStranger-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

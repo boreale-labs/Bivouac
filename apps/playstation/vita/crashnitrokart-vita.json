@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crashnitrokart-vita",
+  "name": "Crash Nitro Kart 3D",
+  "summary": "Runs the iPhone version of Crash Nitro Kart 3D, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1460664056,
+    "name": "MetalSyntax/Crash-Nitro-Kart-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "crashnitro1.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

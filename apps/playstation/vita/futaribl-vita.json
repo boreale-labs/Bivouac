@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "futaribl-vita",
+  "name": "Mushihimesama Futari Black Label",
+  "summary": "Runs the iPhone version of Mushihimesama Futari Black Label, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1501587316,
+    "name": "nahucirujano/futaribl-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MushihimesamaFutariBL_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

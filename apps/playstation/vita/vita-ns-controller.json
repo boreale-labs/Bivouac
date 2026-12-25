@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vita-ns-controller",
+  "name": "Vita NS Controller",
+  "summary": "Turns the console into a Bluetooth controller for a Switch",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1336594508,
+    "name": "kyokuheishin/vita-ns-controller"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_ns_controller.vpk",
+      "kind": "vpk",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.60",
+        "source": "PS Vita system software 3.60 only. Do not load it on another firmware."
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

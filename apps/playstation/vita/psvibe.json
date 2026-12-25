@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psvibe",
+  "name": "PSVibe",
+  "summary": "Makes a controller vibrate",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 71614801,
+    "name": "NamelessGhoul0/PSVibe"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVibe.v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-restart",
+  "name": "vita-restart",
+  "summary": "Restarts the console in one press",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 68153269,
+    "name": "devnoname120/vita-restart"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-restart.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

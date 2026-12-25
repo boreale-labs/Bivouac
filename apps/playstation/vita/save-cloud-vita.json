@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "save-cloud-vita",
+  "name": "Save Cloud",
+  "summary": "Backs up Vita saves online",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 735913272,
+    "name": "save-cloud/save-cloud-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "save-cloud.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "des-vita",
+  "name": "Demon's Souls demo for Vita",
+  "summary": "Plays the first level of Demon's Souls on an engine written for the console",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1506636150,
+    "name": "irxd/des-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DeS_Demo.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of your copy of Demon's Souls, converted on a computer",
+  "reviewed": "2026-12-25"
+}

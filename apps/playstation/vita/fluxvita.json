@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fluxvita",
+  "name": "FluxVita",
+  "summary": "Reads and writes on Fluxer",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1476988809,
+    "name": "Mattyelele/FluxVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fluxvita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Fluxer account",
+  "reviewed": "2026-12-25"
+}

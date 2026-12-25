@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lstcs-vita",
+  "name": "LEGO Star Wars: The Complete Saga Portable",
+  "summary": "Runs the Android version of LEGO Star Wars: The Complete Saga, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1454382546,
+    "name": "Streety-1/LSTCS-P"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LSTCS-P.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

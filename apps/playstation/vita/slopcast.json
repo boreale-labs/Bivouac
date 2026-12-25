@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "slopcast",
+  "name": "Slopcast",
+  "summary": "Dreamcast emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast"
+  ],
+  "repository": {
+    "id": 1417557028,
+    "name": "pizzapista/slopcast"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "slopcast.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its repository is archived.",
+  "reviewed": "2026-12-25"
+}

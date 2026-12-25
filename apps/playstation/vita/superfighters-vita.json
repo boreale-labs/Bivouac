@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "superfighters-vita",
+  "name": "Super Fighters for Vita",
+  "summary": "Fights in small arenas with fists, guns and grenades",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1440155822,
+    "name": "lilGnida/superfighters-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "superfighters-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

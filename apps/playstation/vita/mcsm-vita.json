@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mcsm-vita",
+  "name": "Minecraft: Story Mode",
+  "summary": "Runs the Android version of Minecraft: Story Mode, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1307033809,
+    "name": "LeZergan/mcsm-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MCSM-1.11.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

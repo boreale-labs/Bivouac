@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tworld-vita",
+  "name": "Tile World for Vita",
+  "summary": "Plays levels made for Chip's Challenge",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 694396771,
+    "name": "koolaidxk1d/tworld-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tworld-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

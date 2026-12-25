@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "redeg-vita",
+  "name": "Resident Evil: Degeneration",
+  "summary": "Runs the iPhone version of Resident Evil: Degeneration, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1445132016,
+    "name": "lferrete/redeg-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "redeg.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

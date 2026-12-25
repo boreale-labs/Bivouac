@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "legend-of-lumina-vita",
+  "name": "The Legend of Lumina for Vita",
+  "summary": "Runs the PC version of The Legend of Lumina, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 988587681,
+    "name": "Rocroverss/The-legend-of-lumina-patch-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TLOL.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

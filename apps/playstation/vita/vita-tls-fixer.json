@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-tls-fixer",
+  "name": "TLS Fixer",
+  "summary": "Lets the console's browser and apps open today's secure sites, up to TLS 1.3",
+  "category": "network",
+  "purposes": [
+    "web-browser",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1415604207,
+    "name": "devnoname120/vita_tls_fixer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tls_fixer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

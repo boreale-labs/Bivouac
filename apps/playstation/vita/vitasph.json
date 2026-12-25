@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitasph",
+  "name": "VitaSPH",
+  "summary": "Moves a drawn liquid around the screen",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1042035583,
+    "name": "sjoerdev/fluid-simulation-vitagl"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaSPH.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-bootsound",
+  "name": "BootSound",
+  "summary": "Plays your own sound when the console starts",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 265540158,
+    "name": "teakhanirons/Vita-BootSound"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bootsound.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

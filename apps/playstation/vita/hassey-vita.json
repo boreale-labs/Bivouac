@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "hassey-vita",
+  "name": "Galcon 2 and Breakfinity",
+  "summary": "Runs the Android version of Galcon 2 and Breakfinity, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 562512477,
+    "name": "Rinnegatamante/hassey-collection"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "hassey.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

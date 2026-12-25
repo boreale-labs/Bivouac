@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dungeonrush-vita",
+  "name": "DungeonRush for Vita",
+  "summary": "Snake with heroes who fight the monsters of a dungeon",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 294965550,
+    "name": "xfangfang/DungeonRush-PSV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dungeonrush_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

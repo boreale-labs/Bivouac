@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "simsmedieval-vita",
+  "name": "The Sims Medieval",
+  "summary": "Runs the iPhone version of The Sims Medieval, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1463113851,
+    "name": "MetalSyntax/The-Sims-Medieval-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "simsmedieval.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

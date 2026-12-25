@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "eternallegacy-vita",
+  "name": "Eternal Legacy",
+  "summary": "Runs the Android version of Eternal Legacy, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1394311511,
+    "name": "MetalSyntax/Eternal-Legacy-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "eternallegacy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

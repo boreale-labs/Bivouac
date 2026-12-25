@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "asphaltaudirs3-vita",
+  "name": "Asphalt Audi RS 3",
+  "summary": "Runs the iPhone version of Asphalt Audi RS 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1470295736,
+    "name": "MetalSyntax/Asphalt-Audi-RS3-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AsphaltAudiRS3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

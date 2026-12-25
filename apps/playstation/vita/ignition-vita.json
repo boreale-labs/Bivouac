@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ignition-vita",
+  "name": "Ignition for Vita",
+  "summary": "Runs the PC version of Ignition, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1400068459,
+    "name": "Zeusthenen/Ignition-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "IgnitionVita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

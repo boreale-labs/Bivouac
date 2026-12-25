@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "red-viper-vita",
+  "name": "Red Viper for Vita",
+  "summary": "Virtual Boy emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 1458207524,
+    "name": "PupueStudios/red-viper-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "red_viper.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

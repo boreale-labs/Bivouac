@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitadoctor",
+  "name": "VitaDoctor",
+  "summary": "Tests the console's buttons, screens, sound and sensors",
+  "category": "system",
+  "purposes": [
+    "controller-tester",
+    "screen-test",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1318520789,
+    "name": "theheroGAC/VitaDoctor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDoctor.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

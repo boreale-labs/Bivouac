@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitassh-r3st1a",
+  "name": "vitassh by r3st1a",
+  "summary": "Terminal that connects to a computer over SSH, with the missing keys on screen",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1464063794,
+    "name": "r3st1a/vitassh"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitassh-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

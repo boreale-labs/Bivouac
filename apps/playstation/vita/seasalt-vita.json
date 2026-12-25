@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "seasalt-vita",
+  "name": "Sea Salt",
+  "summary": "Plays Sea Salt with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1487754052,
+    "name": "Botarguirix/SeaSaltVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SeaSalt_motor_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

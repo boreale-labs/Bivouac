@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "space-shooter-vita",
+  "name": "Space Shooter Vita",
+  "summary": "Space shooter in pixel art, with a campaign",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1412683150,
+    "name": "MetalSyntax/Space-Shooter-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ShooterSpace.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

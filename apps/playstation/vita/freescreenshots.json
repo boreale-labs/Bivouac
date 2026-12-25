@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "freescreenshots",
+  "name": "Freescreenshots",
+  "summary": "Allows screenshots where the system refuses them",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 89159010,
+    "name": "rereprep/Freescreenshots"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "freescreenshots.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

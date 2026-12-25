@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "digital-clock-vita",
+  "name": "Digital Clock Vita",
+  "summary": "Clock with an alarm and your own music",
+  "category": "system",
+  "purposes": [
+    "timer",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1319900482,
+    "name": "theheroGAC/Digital-Clock-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DigitalClockVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

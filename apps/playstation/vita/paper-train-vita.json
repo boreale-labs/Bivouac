@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "paper-train-vita",
+  "name": "Paper Train Reloaded",
+  "summary": "Runs the Android version of Paper Train Reloaded, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1035369860,
+    "name": "Rinnegatamante/paper-train-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "papertrain.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

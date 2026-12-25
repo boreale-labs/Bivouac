@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pes2010ios-vita",
+  "name": "PES 2010",
+  "summary": "Runs the iPhone version of PES 2010, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1481605621,
+    "name": "MetalSyntax/PES-2010-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pes2010ios.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

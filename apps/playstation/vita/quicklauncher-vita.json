@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "quicklauncher-vita",
+  "name": "QuickLauncher",
+  "summary": "Adds buttons that start your apps to the quick menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 446488031,
+    "name": "Ibrahim778/QuickLauncher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "QuickLauncher.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "QuickMenuReborn",
+  "reviewed": "2026-12-25"
+}

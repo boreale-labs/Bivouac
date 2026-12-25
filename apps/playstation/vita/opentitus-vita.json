@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "opentitus-vita",
+  "name": "OpenTitus for Vita",
+  "summary": "Titus the Fox and Moktar on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 108189114,
+    "name": "usineur/opentitus"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Moktar.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Titus the Fox or of Moktar",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "aoe2-vita",
+  "name": "Age of Empires II: The Conquerors for Vita",
+  "summary": "Runs the PC version of Age of Empires II: The Conquerors, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1508038874,
+    "name": "RasterKid/aoe2-conquerors-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "aoe2.conq.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

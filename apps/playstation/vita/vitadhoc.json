@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vitadhoc",
+  "name": "VitAdhoc",
+  "summary": "Emulates eleven old consoles, with online play by room code",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1424321443,
+    "name": "CBOC-Vita-Lab/vitadhoc"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitAdhoc.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

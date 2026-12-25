@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "princesslog",
+  "name": "PrincessLog",
+  "summary": "Sends the log of apps and plugins over the network, for developers",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 629924088,
+    "name": "isage/plog"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NetLoggingMgrSettings.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its repository is archived.",
+  "reviewed": "2026-12-25"
+}

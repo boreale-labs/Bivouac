@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "celeste-vita",
+  "name": "Celeste for Vita",
+  "summary": "Runs the PC version of Celeste, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1492093913,
+    "name": "bomberfish/celeste-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "celeste-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

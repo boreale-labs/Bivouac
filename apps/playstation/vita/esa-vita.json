@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "esa-vita",
+  "name": "Environmental Station Alpha",
+  "summary": "Plays Environmental Station Alpha with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1501568509,
+    "name": "Botarguirix/EnviromentalStationAlphaVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "esa_vita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

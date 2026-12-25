@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitadockplusplus",
+  "name": "VitaDock++",
+  "summary": "Shows the console on a TV, through a Raspberry Pi 5",
+  "category": "streaming",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1439947333,
+    "name": "Streety-1/VitaDockPlusPlus"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitadock_psfix.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A Raspberry Pi 5",
+  "reviewed": "2026-12-25"
+}

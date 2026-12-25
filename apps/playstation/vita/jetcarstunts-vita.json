@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "jetcarstunts-vita",
+  "name": "Jet Car Stunts 2",
+  "summary": "Runs the Android version of Jet Car Stunts 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 742626997,
+    "name": "Rinnegatamante/jetcarstunts_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "jetcarstunts.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

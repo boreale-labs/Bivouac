@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cordless-vita",
+  "name": "Cordless",
+  "summary": "Unofficial Discord client that needs no server",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1339391401,
+    "name": "Brendonm17/Cordless"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Cordless.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

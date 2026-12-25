@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pes2012ios-vita",
+  "name": "Pro Evolution Soccer 2012 for Vita",
+  "summary": "Runs the iPhone version of Pro Evolution Soccer 2012, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1456088080,
+    "name": "MetalSyntax/PES-2012-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pes2012ios.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

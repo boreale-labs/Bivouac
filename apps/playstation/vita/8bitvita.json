@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "8bitvita",
+  "name": "8BitVita",
+  "summary": "Uses 8BitDo controllers on the console",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 385528833,
+    "name": "Ibrahim778/8BitVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "8BitVitaCompanion.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

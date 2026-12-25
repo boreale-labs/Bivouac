@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "immortaldusk-vita",
+  "name": "Immortal Dusk",
+  "summary": "Runs the Android version of Immortal Dusk, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1335377119,
+    "name": "MetalSyntax/Inmortal-Dusk-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "immortal_dusk.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

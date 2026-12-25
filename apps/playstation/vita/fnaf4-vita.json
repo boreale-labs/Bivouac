@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fnaf4-vita",
+  "name": "Five Nights at Freddy's 4 for Vita",
+  "summary": "Plays Five Nights at Freddy's 4 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1494120170,
+    "name": "noxgp/fnaf4_ps_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fnaf4_Vita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

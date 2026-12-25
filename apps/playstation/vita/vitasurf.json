@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitasurf",
+  "name": "VitaSurf",
+  "summary": "Web browser that runs today's sites, from NetSurf",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1365080982,
+    "name": "Breezyslasher/VitaSurf"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaSurf.Alpha-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

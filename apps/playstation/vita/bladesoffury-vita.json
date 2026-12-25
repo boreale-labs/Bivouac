@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bladesoffury-vita",
+  "name": "Blades of Fury",
+  "summary": "Runs the iPhone version of Blades of Fury, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1426476504,
+    "name": "MetalSyntax/Blades-of-Fury-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bladesoffury.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

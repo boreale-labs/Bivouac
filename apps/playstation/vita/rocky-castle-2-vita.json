@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rocky-castle-2-vita",
+  "name": "Rocky Castle 2",
+  "summary": "Runs the Android version of Rocky Castle 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1038485945,
+    "name": "Rinnegatamante/rocky-castle-2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rocky2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

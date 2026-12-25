@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "poke-survivors",
+  "name": "Poke Survivors",
+  "summary": "A fan game in the style of Vampire Survivors, with Pokémon",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1468401381,
+    "name": "Eurycake/poke-survivors-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "poke-survivors.vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

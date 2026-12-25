@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "blockbreakerdeluxe2-vita",
+  "name": "Block Breaker Deluxe 2",
+  "summary": "Runs the iPhone version of Block Breaker Deluxe 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1478157019,
+    "name": "MetalSyntax/Block-Breaker-Deluxe-2-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bbdeluxe2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

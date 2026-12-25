@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "futari-vita",
+  "name": "Mushihimesama Futari",
+  "summary": "Runs the iPhone version of Mushihimesama Futari, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1486096543,
+    "name": "nahucirujano/futari-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MushihimesamaFutari_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

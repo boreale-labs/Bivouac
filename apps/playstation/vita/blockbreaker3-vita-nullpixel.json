@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "blockbreaker3-vita-nullpixel",
+  "name": "Block Breaker 3 Unlimited for Vita",
+  "summary": "Runs the iPhone version of Block Breaker 3 Unlimited, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1453359855,
+    "name": "nullpixel-dev/BrickBreaker3-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BlockBreaker3-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

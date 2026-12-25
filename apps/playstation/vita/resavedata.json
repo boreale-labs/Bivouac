@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "resavedata",
+  "name": "reSavedata",
+  "summary": "Keeps the saves of games in an open folder, without encryption",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 359693364,
+    "name": "Princess-of-Sleeping/reSavedata"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "resavedata.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

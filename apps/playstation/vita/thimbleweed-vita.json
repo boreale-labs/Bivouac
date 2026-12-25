@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "thimbleweed-vita",
+  "name": "Thimbleweed Park",
+  "summary": "Runs the Android version of Thimbleweed Park, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 617209394,
+    "name": "Rinnegatamante/thimbleweed-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "thimbleweed.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-consoleid",
+  "name": "ConsoleID",
+  "summary": "Shows the console's identifier and what each part means",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 251701336,
+    "name": "Freakler/vita-ConsoleID"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ConsoleID_v101.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

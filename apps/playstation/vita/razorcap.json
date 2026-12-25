@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "razorcap",
+  "name": "RazorCap",
+  "summary": "Captures what a game asks of the graphics chip, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 370709932,
+    "name": "Rinnegatamante/RazorCap"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RazorCap.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

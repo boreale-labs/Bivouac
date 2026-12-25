@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "deathsmiles-vita",
+  "name": "Deathsmiles",
+  "summary": "Runs the iPhone version of Deathsmiles, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1469647879,
+    "name": "nahucirujano/deathsmiles-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Deathsmiles_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

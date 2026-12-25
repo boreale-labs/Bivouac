@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitakeyboard",
+  "name": "VitaKeyboard",
+  "summary": "Turns the console into a USB keyboard for a computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 448701100,
+    "name": "mswlandi/vitakeyboard"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitakeyboard.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

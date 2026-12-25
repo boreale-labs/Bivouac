@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rof-vita",
+  "name": "The Rhythm of Fighters",
+  "summary": "Runs the Android version of The Rhythm of Fighters, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1440456443,
+    "name": "MDashK/rof-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rof.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

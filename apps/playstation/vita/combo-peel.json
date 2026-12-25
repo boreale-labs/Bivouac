@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "combo-peel",
+  "name": "Combo Peel",
+  "summary": "Opens the lock screen with a combination of buttons",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1459407204,
+    "name": "Retroaria/combo-peel-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ComboPeel.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

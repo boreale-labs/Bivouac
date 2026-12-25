@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ttr-vita",
+  "name": "Tap Tap Revenge",
+  "summary": "Plays Tap Tap Revenge with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1458361701,
+    "name": "nullpixel-dev/TapTapRevenge-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ttrvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

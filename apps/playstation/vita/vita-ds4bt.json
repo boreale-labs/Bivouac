@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vita-ds4bt",
+  "name": "Vita DS4BT",
+  "summary": "Turns the console into a Bluetooth controller for Windows",
+  "category": "controllers",
+  "purposes": [
+    "remote-control",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1475033139,
+    "name": "Phantom-StrangerX/PS-Vita-DS4BT"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ds4bt.vpk",
+      "kind": "vpk",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.60",
+        "source": "Turns a hacked PS Vita (firmware 3.60) into a Bluetooth controller that"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

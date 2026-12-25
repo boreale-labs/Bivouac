@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tweaks-reborn",
+  "name": "Tweaks Reborn",
+  "summary": "Gathers the settings of your plugins in one menu",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1451368669,
+    "name": "chazzarchibald-ops/vita-tweaks-reborn"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tweaks_installer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

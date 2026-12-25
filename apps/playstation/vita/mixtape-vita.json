@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mixtape-vita",
+  "name": "Mixtape",
+  "summary": "Music player driven by touch, with playlists and background play",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1482848685,
+    "name": "dadcapgamer/Mixtape"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Mixtape.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

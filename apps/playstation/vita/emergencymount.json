@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "emergencymount",
+  "name": "EmergencyMount",
+  "summary": "Opens the storage over USB when the console no longer starts well",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 256037135,
+    "name": "teakhanirons/EmergencyMount"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EmergencyMount.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

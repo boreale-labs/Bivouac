@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "better-qr-scanner-vita",
+  "name": "Better QR Scanner",
+  "summary": "Reads and makes QR codes",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1023143448,
+    "name": "HarommelRabbid/BetterQRScanner"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Better.QR.Scanner.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

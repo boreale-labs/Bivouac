@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "another-world-vita",
+  "name": "Another World for Vita",
+  "summary": "Another World on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 69336342,
+    "name": "enriquesomolinos/Another-World-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Another_world.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Another World",
+  "reviewed": "2026-12-25"
+}

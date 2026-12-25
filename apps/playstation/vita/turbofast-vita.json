@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "turbofast-vita",
+  "name": "Turbo FAST",
+  "summary": "Runs the Android version of Turbo FAST, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1352362840,
+    "name": "boazbee/Turbo-Fast-Vita-Port-Unofficial"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "turbo-vita-*.Beta.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

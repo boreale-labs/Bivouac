@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "heroofsparta2-vita",
+  "name": "Hero of Sparta II",
+  "summary": "Runs the iPhone version of Hero of Sparta II, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1445858854,
+    "name": "MetalSyntax/Hero-of-Sparta-II-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "heroofspartaii.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

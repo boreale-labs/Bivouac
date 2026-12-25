@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "darkmeadow-vita",
+  "name": "Dark Meadow: The Pact",
+  "summary": "Runs the Android version of Dark Meadow: The Pact, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1439205996,
+    "name": "DungEater66/darkmeadow-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DarkMeadow_r*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

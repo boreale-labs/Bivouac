@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "whg-vita",
+  "name": "World's Hardest Game",
+  "summary": "Crosses a field of moving balls without touching one",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 543300518,
+    "name": "Comet-Games/Worlds-Hardest-Game-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "WHGVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

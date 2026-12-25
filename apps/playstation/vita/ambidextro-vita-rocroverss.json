@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ambidextro-vita-rocroverss",
+  "name": "Ambidextro for Vita, by Rocroverss",
+  "summary": "Runs the PC version of Ambidextro, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1411841019,
+    "name": "Rocroverss/ambidextro-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ambidextro.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dqv-vita",
+  "name": "Dragon Quest V",
+  "summary": "Runs the Android version of Dragon Quest V, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1436275648,
+    "name": "frangarcj/dqv_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dqvn.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

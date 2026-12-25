@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "openclaw-vita",
+  "name": "OpenClaw for Vita",
+  "summary": "Captain Claw on an open engine",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1437051692,
+    "name": "Mezeskarika/openclaw-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OpenClaw-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Captain Claw",
+  "reviewed": "2026-12-25"
+}

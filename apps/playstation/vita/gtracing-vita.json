@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "gtracing-vita",
+  "name": "GT Racing: Motor Academy HD",
+  "summary": "Runs the Android version of GT Racing: Motor Academy HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1384534027,
+    "name": "MetalSyntax/GT-Racing-Motor-Academy-HD-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gtracingmotoracademyhd.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

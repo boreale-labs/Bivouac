@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "happywheels-vita",
+  "name": "Happy Wheels",
+  "summary": "Runs the Android version of Happy Wheels, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1409552599,
+    "name": "noonecaresbruho/happywheels-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "happywheels.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

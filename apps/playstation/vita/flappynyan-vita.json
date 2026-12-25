@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "flappynyan-vita",
+  "name": "Flappy Nyan",
+  "summary": "Runs the Android version of Flappy Nyan, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1034917653,
+    "name": "Rinnegatamante/flappy-nyan-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "flappy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

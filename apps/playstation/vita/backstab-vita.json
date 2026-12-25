@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "backstab-vita",
+  "name": "Backstab HD",
+  "summary": "Runs the Android version of Backstab HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 614127198,
+    "name": "v-atamanenko/backstab-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BackstabHD_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

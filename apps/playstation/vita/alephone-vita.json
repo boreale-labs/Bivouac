@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "alephone-vita",
+  "name": "Aleph One for Vita",
+  "summary": "Plays the three Marathon games on their rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1258235052,
+    "name": "DrDecki/alephone-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "alephone.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of a Marathon game, and libshacccg.suprx",
+  "reviewed": "2026-12-25"
+}

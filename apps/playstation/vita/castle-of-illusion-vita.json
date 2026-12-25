@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "castle-of-illusion-vita",
+  "name": "Castle of Illusion",
+  "summary": "Runs the Android version of Castle of Illusion, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1414499958,
+    "name": "jwfeniello/Castle-of-Illusion-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "castle_of_illusion_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

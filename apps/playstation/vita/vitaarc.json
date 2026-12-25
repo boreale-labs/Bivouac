@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vitaarc",
+  "name": "Arcaea for Vita",
+  "summary": "Runs the Android version of Arcaea, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 364406496,
+    "name": "TheSnowfield/VitaArc"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaArc.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

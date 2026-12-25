@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "super-mario-unimaker-for-vita",
+  "name": "Super Mario UniMaker for Vita",
+  "summary": "A fan game that builds and plays Mario levels",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 524768438,
+    "name": "MEGAgameBoy/Super-Mario-UniMaker-PS-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "unimaker.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

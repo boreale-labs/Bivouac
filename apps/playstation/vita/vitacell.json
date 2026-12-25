@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitacell",
+  "name": "VitaCell",
+  "summary": "Shows the health of the battery, and its history",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1466426935,
+    "name": "shadowmedicis/VitaCell"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCell-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

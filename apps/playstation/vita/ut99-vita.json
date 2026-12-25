@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ut99-vita",
+  "name": "Unreal Tournament for Vita",
+  "summary": "Runs the Android version of Unreal Tournament, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1252694869,
+    "name": "Rinnegatamante/UT99-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ut99.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-plugin-manager",
+  "name": "Vita Plugin Manager",
+  "summary": "Turns plugins on and off",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 93297122,
+    "name": "d3m3vilurr/vita-plugin-manager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "taiplgmgr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

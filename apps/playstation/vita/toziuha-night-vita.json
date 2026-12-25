@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "toziuha-night-vita",
+  "name": "Toziuha Night: Dracula's Revenge for Vita",
+  "summary": "Runs the PC version of Toziuha Night: Dracula's Revenge, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1157383952,
+    "name": "Rocroverss/Toziuha-Night-Dracula-s-Revenge-patch-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Toziuha.Night.-.Dracula.s.Revenge.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

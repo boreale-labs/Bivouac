@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "defender2-vita",
+  "name": "Defender II",
+  "summary": "Plays Defender II with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1197232229,
+    "name": "Rocroverss/Defender-II-PS-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "defender2_vita_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

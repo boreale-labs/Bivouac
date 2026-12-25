@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ddlcplus-vita",
+  "name": "Doki Doki Literature Club Plus!",
+  "summary": "Plays Doki Doki Literature Club Plus! with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1503307400,
+    "name": "cheeselord8/DDLCPlus-VitaPort"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DDLP00001.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

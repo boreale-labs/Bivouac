@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "darklands-vita",
+  "name": "Dark Lands",
+  "summary": "Runs the Android version of Dark Lands, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1280658897,
+    "name": "Rocroverss/Dark-Lands-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dla.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

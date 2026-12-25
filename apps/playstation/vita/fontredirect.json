@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fontredirect",
+  "name": "fontRedirect",
+  "summary": "Replaces the system's font with your own",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 104570756,
+    "name": "cxziaho/fontRedirect"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fontRedirect.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dreamware",
+  "name": "Dreamware",
+  "summary": "Plays your PS5 on the console, at home and away",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1494533753,
+    "name": "dreamware-app/dreamware"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dreamware-dwps.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

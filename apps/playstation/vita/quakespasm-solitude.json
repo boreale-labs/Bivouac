@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "quakespasm-solitude",
+  "name": "Quakespasm Solitude",
+  "summary": "A shooter in the style of Halo, on the Quake engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 474831974,
+    "name": "mattthw/QuakespasmSolitude"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "quakehalo.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

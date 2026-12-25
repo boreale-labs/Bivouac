@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp2-key-dumper",
+  "name": "PSP2 Key Dumper",
+  "summary": "Takes the console's keys out of an update file, for developers",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 360855217,
+    "name": "Princess-of-Sleeping/PSP2KeyDumper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSP2KeyDumperUser.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "omnibook-vita",
+  "name": "OmniBook",
+  "summary": "Reads books, and translates what you select",
+  "category": "media",
+  "purposes": [
+    "book-reader",
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1350272759,
+    "name": "ninuzzomagno/OmniBook"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OmniBook.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

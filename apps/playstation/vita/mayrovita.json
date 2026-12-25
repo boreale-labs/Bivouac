@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mayrovita",
+  "name": "Sypra Mayro Kratt",
+  "summary": "A small kart game, a parody of Mario Kart",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 400794025,
+    "name": "mrdivdiz/mayrovita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kratt.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

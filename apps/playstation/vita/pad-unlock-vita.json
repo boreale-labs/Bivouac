@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pad-unlock-vita",
+  "name": "Pad Unlock",
+  "summary": "Opens the lock screen with a button, without touching the screen",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1464882589,
+    "name": "irxd/pad-unlock"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "padunlock.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

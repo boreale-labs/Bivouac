@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glimmerdeep-vita",
+  "name": "Glimmerdeep for Vita",
+  "summary": "Fights through caves seen from above, together over the network",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1497163910,
+    "name": "faqro/glimmerdeep-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "glimmerdeep-psvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

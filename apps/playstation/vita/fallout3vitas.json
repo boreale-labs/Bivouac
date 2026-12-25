@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fallout3vitas",
+  "name": "Fallout 3",
+  "summary": "Plays Fallout 3 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1496095700,
+    "name": "Fuxkhead/Fallout3vitas"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Fallout3vitas.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

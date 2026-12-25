@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "enso-dex",
+  "name": "Ensō for development consoles",
+  "summary": "Starts HENkaku by itself on a DevKit or a TestKit with firmware 3.60",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "bootloader",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 222856520,
+    "name": "LiEnby/enso-dex"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "enso.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "enso-vita"
+      ],
+      "adds": "Works on DevKit and TestKit consoles",
+      "quote": "Modded version of enso to add support for 03.600.31 DevKit and TestKit firmwares.",
+      "source": "https://github.com/LiEnby/enso-dex/blob/ebc6257e73e1af67409a6b0bd745061c25d35677/README.md?plain=1#L1"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "A file changed by hand and flashed can stop the console for good",
+      "protect": "Use the release as it is, on the exact firmware it names",
+      "quote": "Again, even if you just change the logo, there's a good chance you will perma-brick your Vita. You have been warned.",
+      "source": "https://github.com/LiEnby/enso-dex/blob/ebc6257e73e1af67409a6b0bd745061c25d35677/README.md?plain=1#L15",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

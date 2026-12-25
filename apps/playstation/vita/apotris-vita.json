@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "apotris-vita",
+  "name": "Apotris for Vita",
+  "summary": "Block stacking game with many settings",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1383662564,
+    "name": "Rocroverss/apotris-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Apotris.v*-audio.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "reviewed": "2026-12-25"
+}

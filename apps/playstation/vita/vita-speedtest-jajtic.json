@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-speedtest-jajtic",
+  "name": "VitaSpeed",
+  "summary": "Measures the speed of the connection",
+  "category": "network",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1404739596,
+    "name": "jajtic/vita-speedtest"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitaspeed.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

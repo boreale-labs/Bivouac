@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "family-fisticuffs-vita",
+  "name": "Family Fisticuffs for Vita",
+  "summary": "A small fighting game",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 559152080,
+    "name": "alim395/FamilyFisticuffsVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FamilyFeud.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita2tv-usb-fix",
+  "name": "Vita2TV USB Fix",
+  "summary": "Repairs the freezes of the picture sent over USB",
+  "category": "streaming",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1389746536,
+    "name": "agourdon/vita2tv-usb-fix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita2tv_usb_fix.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

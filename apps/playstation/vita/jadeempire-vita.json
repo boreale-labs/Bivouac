@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "jadeempire-vita",
+  "name": "Jade Empire: Special Edition",
+  "summary": "Runs the Android version of Jade Empire: Special Edition, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1474877638,
+    "name": "Arterious/jade-empire-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "JadeEmpire-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

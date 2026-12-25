@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitamic",
+  "name": "VitaMic",
+  "summary": "Uses the console as a microphone for a computer",
+  "category": "system",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 410181604,
+    "name": "Ibrahim778/VitaMic"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaMic.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "areaplay",
+  "name": "Area Play",
+  "summary": "Shows Vita, PSP, PS1 and old games in one place, with their covers",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1452741205,
+    "name": "NexArea-Official/AreaPlay"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AreaPlay.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

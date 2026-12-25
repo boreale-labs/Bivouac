@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mcpixel-vita",
+  "name": "McPixel 3",
+  "summary": "Runs the Android version of McPixel 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 676735230,
+    "name": "Rinnegatamante/mcpixel-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mcpixel.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

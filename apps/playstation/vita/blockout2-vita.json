@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blockout2-vita",
+  "name": "BlockOut II for Vita",
+  "summary": "Stacks blocks in three dimensions",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 80151977,
+    "name": "bomblik/BlockOut_II_PSVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BlockOut_II.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

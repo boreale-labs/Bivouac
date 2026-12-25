@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "triggerremap",
+  "name": "TriggerRemap",
+  "summary": "Puts L2 and R2 where you like on the rear touchpad",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 280561608,
+    "name": "Emiougus/TriggerRemap"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TriggerRemap.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

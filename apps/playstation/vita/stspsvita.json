@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "stspsvita",
+  "name": "Slay the Spire for Vita",
+  "summary": "Runs the PC version of Slay the Spire, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1298705695,
+    "name": "mmrmagno/stspsvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "STSPSVITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of your PC copy, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

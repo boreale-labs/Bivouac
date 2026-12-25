@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitassh-rompelhd",
+  "name": "VitaSSH",
+  "summary": "Terminal that connects to a computer over SSH",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1079484077,
+    "name": "rompelhd/VitaSSH"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaSSH-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "reviewed": "2026-12-25"
+}

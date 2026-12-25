@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vitawow",
+  "name": "VitaWoW",
+  "summary": "Client for World of Warcraft 1.12.1, alone or on private servers",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1469119884,
+    "name": "drugpilled/VitaWoW"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaWoW.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tux-football-vita",
+  "name": "Tux Football for Vita",
+  "summary": "Football seen from above, with Linux's penguin",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 535160561,
+    "name": "island-games/Tux-Football-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TuxFootball.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

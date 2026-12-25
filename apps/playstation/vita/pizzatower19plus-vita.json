@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pizzatower19plus-vita",
+  "name": "Pizza Tower '19 Plus for Vita",
+  "summary": "A mod of the first demo of Pizza Tower",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1478683515,
+    "name": "WolffsRoom/PizzaTowerSage2019Mod2024Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PizzaTower19Plus-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

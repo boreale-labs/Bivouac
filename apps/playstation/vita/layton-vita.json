@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "layton-vita",
+  "name": "Professor Layton and the Curious Village HD",
+  "summary": "Runs the Android version of Professor Layton and the Curious Village HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 695203394,
+    "name": "Rinnegatamante/layton-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "layton.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

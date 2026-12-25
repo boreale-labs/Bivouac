@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5ita",
+  "name": "PS5ita",
+  "summary": "Launcher in the style of the PS5",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1490868741,
+    "name": "Fanatiikon/PS5ita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PS5ita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

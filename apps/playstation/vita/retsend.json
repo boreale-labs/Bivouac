@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retsend",
+  "name": "retsend",
+  "summary": "Sends files to a phone or a computer over Wi-Fi, with LocalSend",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1307768239,
+    "name": "mxmgorin/retsend"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "retsend-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

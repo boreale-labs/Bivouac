@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pvita",
+  "name": "PVITA",
+  "summary": "Home screen like that of a home console, with your games and a store",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1505572535,
+    "name": "nockkyJR/PVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PVITA_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

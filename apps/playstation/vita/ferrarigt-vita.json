@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ferrarigt-vita",
+  "name": "Ferrari GT: Evolution",
+  "summary": "Runs the iPhone version of Ferrari GT: Evolution, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1449072740,
+    "name": "MetalSyntax/Ferrari-GT-Evolution-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ferrarigt.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

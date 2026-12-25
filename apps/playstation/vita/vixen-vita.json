@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vixen-vita",
+  "name": "ViXEn",
+  "summary": "Connects wired and wireless Xbox and other USB controllers to a PS TV",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 590539813,
+    "name": "isage/vixen"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vixen.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "features": [
+    "Reads up to four wired controllers",
+    "Reads up to four wireless Xbox 360 controllers"
+  ],
+  "reviewed": "2026-12-25"
+}

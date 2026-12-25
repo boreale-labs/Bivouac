@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "superpixelrun",
+  "name": "SuperPixelRun",
+  "summary": "One-button running game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 183632728,
+    "name": "RetroGamer74/SuperPixelRun"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "buildspr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

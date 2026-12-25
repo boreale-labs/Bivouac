@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitacam",
+  "name": "VitaCam",
+  "summary": "Turns the console into a wireless webcam for a computer",
+  "category": "streaming",
+  "purposes": [
+    "live-broadcast"
+  ],
+  "repository": {
+    "id": 1252886484,
+    "name": "Gustavo3211/VitaCam"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCam.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

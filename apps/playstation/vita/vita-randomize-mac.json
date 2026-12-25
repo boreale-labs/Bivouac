@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-randomize-mac",
+  "name": "Vita Randomize MAC",
+  "summary": "Changes the network card's address at each start",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1390419410,
+    "name": "shoui520/vita-randomize-mac"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "randomize_mac.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

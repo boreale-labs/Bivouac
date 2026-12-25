@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "faps-coredump",
+  "name": "FAPS Coredump",
+  "summary": "Writes a full report when an app crashes, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 424124999,
+    "name": "Princess-of-Sleeping/faps-coredump"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "faps-coredump.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

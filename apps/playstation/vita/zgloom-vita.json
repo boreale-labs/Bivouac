@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zgloom-vita",
+  "name": "ZGloom for Vita",
+  "summary": "Gloom, an Amiga shooter, on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 397748655,
+    "name": "JetStreamSham/ZGloom-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ZGloomVita.*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

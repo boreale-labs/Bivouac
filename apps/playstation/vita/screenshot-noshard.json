@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "screenshot-noshard",
+  "name": "Screenshot No Shard",
+  "summary": "Keeps all screenshots in one folder",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1410858027,
+    "name": "devnoname120/screenshot-noshard"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "screenshot_noshard.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

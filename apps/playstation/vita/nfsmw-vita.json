@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nfsmw-vita",
+  "name": "Need for Speed: Most Wanted",
+  "summary": "Plays Need for Speed: Most Wanted with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1370078866,
+    "name": "karlmatvey/NFSMW-Vita-v0.01"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NFSMW-Vita-*-public.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "realracinghd-vita",
+  "name": "Real Racing HD",
+  "summary": "Runs the iPhone version of Real Racing HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1452879487,
+    "name": "MetalSyntax/Real-Racing-HD-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "realracinghd.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mvave-fm1-vita",
+  "name": "M-Vave FM-1",
+  "summary": "Synthesiser with a touch keyboard, from an open instrument",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1494823487,
+    "name": "jorgehontoriaj/m-vave-fm1-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fm1vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "unencrypted-crashdump",
+  "name": "Unencrypted Crashdump",
+  "summary": "Leaves crash reports readable, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 296972153,
+    "name": "chen-charles/unencrypted_crashdump"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "unencrypted_crashdump.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

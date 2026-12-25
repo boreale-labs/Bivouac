@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "noname-vita",
+  "name": "Noname for Vita",
+  "summary": "Card game of the Three Kingdoms, in Chinese",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1501795933,
+    "name": "KoWming/Noname-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Noname-PSVita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

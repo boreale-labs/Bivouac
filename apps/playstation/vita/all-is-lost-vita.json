@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "all-is-lost-vita",
+  "name": "All is Lost",
+  "summary": "Runs the Android version of All is Lost, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1454458802,
+    "name": "memory-hunter/all-is-lost-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ail.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

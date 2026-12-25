@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ffd-vita",
+  "name": "Final Fantasy Dimensions",
+  "summary": "Runs the Android version of Final Fantasy Dimensions, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 769649701,
+    "name": "Rinnegatamante/ffd-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ffd.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gyrovault",
+  "name": "Gyrovault",
+  "summary": "Tilts the console to roll a ball out of a maze",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1371565523,
+    "name": "stevenjc2009-byte/gyrovault"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gyrovault.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

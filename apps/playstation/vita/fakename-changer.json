@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fakename-changer",
+  "name": "FakeName Changer",
+  "summary": "Changes the names shown under the icons of the home screen",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1226088777,
+    "name": "Eywa186/FakeName-Changer-For-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FakeNameChanger_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

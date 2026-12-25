@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-bible-reader",
+  "name": "Vita Bible Reader",
+  "summary": "Reads the Bible, without a network",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1479797573,
+    "name": "Eurycake/Vita-Bible-Reader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaBibleReader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

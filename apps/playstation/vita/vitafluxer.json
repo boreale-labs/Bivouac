@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitafluxer",
+  "name": "VitaFluxer",
+  "summary": "Reads and writes on Fluxer, with voice",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1478101832,
+    "name": "joaopedr00000/VitaFlux"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaFluxer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Fluxer account",
+  "reviewed": "2026-12-25"
+}

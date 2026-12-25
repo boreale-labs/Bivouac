@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "catlady-vita",
+  "name": "The Cat Lady",
+  "summary": "Plays The Cat Lady with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1498708365,
+    "name": "Jack-Rothy/the-cat-lady-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TheCatLady.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

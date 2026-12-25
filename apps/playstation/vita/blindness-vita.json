@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blindness-vita",
+  "name": "Blindness",
+  "summary": "Quick memory game played with the stick",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 57596879,
+    "name": "Applelo/Blindness"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Blindness-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

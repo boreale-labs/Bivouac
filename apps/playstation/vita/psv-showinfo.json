@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psv-showinfo",
+  "name": "ShowInfo",
+  "summary": "Shows what the system knows of the running app, for developers",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 223566624,
+    "name": "Yoti/psv_showinfo"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ShowInfo.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
