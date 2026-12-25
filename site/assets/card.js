@@ -79,7 +79,7 @@ const reasons = (found, { rows, facts }, there, whole) => {
   const missing = whole ? (about.needs ?? []).filter((any) => !any.some((id) => there.has(id))).map((any) => any.flatMap(link_)).filter((any) => any.length) : [];
   for (const any of missing) said.push(told(words.card_missing, "{names}", any));
   const [after, instead] = [(about.after ?? []).flatMap(link_), (about.instead ?? []).flatMap(link_)];
-  if (after.length) said.push(told(words.camp_after, "{name}", after));
+  if (after.length) said.push(told(`${words.camp_after}${about.too ? ` ${words.rel_too_quiet}` : ""}`, "{name}", after));
   if (instead.length) said.push(told(words.rel_camp, "{names}", instead));
   if (about.left && !after.length && !instead.length) said.push(element("p", "camp-why", words.card_alone));
   if (found.twice.length) said.push(told(words.card_twice, "{paths}", found.twice.map(({ path: where, version }) => both(path(where), version && ` ${version}`))));
@@ -121,6 +121,9 @@ const show = (result, page) => {
   const there = new Set([...homebrews.map((found) => found.id), ...either.flatMap((found) => found.ids)]);
   const boxes = { mind: [], late: [], unsure: [], last: [] };
   const sorted = [...homebrews].sort((a, b) => page.rows.get(a.key).name.localeCompare(page.rows.get(b.key).name));
+  // The gravest first (site_parts.py, order).
+  const grave = (found) => Math.floor((page.rows.get(found.key).risk ?? 0) / 10);
+  sorted.sort((a, b) => grave(b) - grave(a));
   for (const found of sorted) {
     const why = reasons(found, page, there, whole);
     const app = page.rows.get(found.key);

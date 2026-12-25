@@ -155,6 +155,29 @@ class Site(Building):
         self.assertIn("Use &lt;Torch&gt;", block)
         self.assertEqual(block.count("<li>"), 1)
         self.assertNotIn('class="instead"', whole.page(out, "app/torch/"))
+        self.assertNotIn("left-too", block)
+
+    def test_what_takes_its_place_may_have_ended_too(self):
+        links = {"replacements": [{"id": "torch", "how": "successor", "source": "https://github.com/example/lamp"}]}
+        out = self.build(app("lamp", upkeep={"state": "archived", "crashes": False}, links=links), app("torch", upkeep={"state": "archived", "crashes": False}))
+        for language, words in (("en-US", "Its author has archived it too."), ("fr", "Son auteur l'a archivé lui aussi.")):
+            block = whole.page(out, "app/lamp/", language).split('class="instead"')[1].split("</section>")[0]
+            self.assertIn(words, block.replace("&#x27;", "'"))
+        rows = {one["id"]: one for one in whole.read(out / "apps" / "switch" / "rows.json")["apps"]}
+        self.assertEqual((rows["lamp"]["after"], rows["lamp"]["too"]), ("Torch", True))
+        self.assertIn('class="left"', rows["lamp"]["row"])
+
+    def test_the_way_to_the_content_passes_over_no_risk(self):
+        page = self.sheet(self.rated(risks=[self.RISK]))
+        self.assertIn('class="skip" href="#top"', page)
+        self.assertLess(page.index('id="top"'), page.index('<ul class="risks"'))
+        self.assertIn('aria-labelledby="title"', page)
+        self.assertEqual(page.count('id="title"'), 1)
+
+    def test_the_files_facts_are_all_there_to_open(self):
+        block = self.sheet(app()).split('class="file-facts"')[1]
+        self.assertIn("<details open><summary>", block)
+        self.assertIn("ab" * 32, block)
 
     def test_the_consoles_of_one_project_are_a_switch(self):
         out = self.build(app("four", file("ps4", None, kind="pkg"), links={"versions": [{"id": "five"}]}), app("five", file("ps5", None, kind="elf")))

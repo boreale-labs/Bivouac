@@ -48,17 +48,21 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - Notes are shown without their links, in the index's blocks ([`notes.py`](../tools/notes.py)): their text is escaped, and the only tags are the build's own.
 - A sheet's colour is its icon's hue, one of `sheet.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
+- "Skip to content" leads to a page's title, not to `<main>`: a sheet's risks are between the two.
+- A list, the camp and the card say when a homebrew is no longer maintained (`left()` in `tools/site_parts.py`). Among what deserves a look, the camp and the card put the gravest risk first.
+- A text's size is in `rem`, never in pixels: at 200 % in the browser's settings, all of it grows and nothing leaves the screen.
 - A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
+- The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
 - A list's page has its first forty rows; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
 - The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
 - It puts the closest first (the name, then what a homebrew is for, then what else it does, then the other words of its need), and among those the highest level, the least risk, the most downloaded. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
 - `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
 - What is looked for is never sent: it is at most in the address, after the `#`.
-- Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does.
+- Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
 
 ## The card
