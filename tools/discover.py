@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""The projects that may deserve a sheet, for a person to read: found on GitHub
+by topic and by words, and kept when a release has a file for one of the four
+consoles. Nothing it finds enters the index by itself.
+
+    tools/discover.py <out-dir> [--days <n>]
+
+Writes found.json (every one, the most downloaded first) and found.md, the
+first of them, for the issue tools/found.sh keeps. --days: only the projects
+that moved in that many days. What has a sheet, was withdrawn, or was read and
+left out (left-out.json) is not named again. Needs GITHUB_TOKEN (public access
+is enough).
+"""
+import argparse
+import datetime
+import json
+import re
+import sys
+import time
+import urllib.error
+from pathlib import Path
+from urllib.parse import urlencode
+
+import sheets
+from github import API, ask
+
+SCHEMA = 1
+REASONS = ("rules", "no-file", "not-homebrew", "duplicate", "unfinished")      # why one was left out (docs/format.md)
+PAGE, PAGES = 100, 10               # GitHub gives the first thousand answers to a search
+PAUSE = 2.1                         # seconds between two searches: GitHub takes thirty a minute
+BATCH = 25                          # repositories in one request
+SHOWN = 60                          # those named in the issue
+TOPICS = {
+    "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
+               "ultrahand", "ultrahand-overlay", "libtesla", "switchbrew", "horizon-os", "sysmodule", "devkita64", "nro"),
+    "switch2": ("nintendo-switch-2", "switch2-homebrew", "switch-2-homebrew"),
+    "ps4": ("ps4-homebrew", "ps4-payload", "ps4-jailbreak", "orbisdev", "openorbis", "goldhen"),
+    "ps5": ("ps5-homebrew", "ps5-payload", "ps5-jailbreak", "ps5-payload-sdk", "etahen"),
+}
+WORDS = {
+    "switch": ("nintendo switch homebrew", "switch homebrew", "libnx", "switch sysmodule", "tesla overlay switch", "ultrahand overlay", "nintendo switch port", "atmosphere sysmodule"),
+    "switch2": ("switch 2 homebrew", "ns2 homebrew"),
+    "ps4": ("ps4 homebrew", "ps4 payload", "ps4 port", "openorbis", "goldhen plugin"),
+    "ps5": ("ps5 homebrew", "ps5 payload", "ps5 port", "ps5 elf"),
+}
+# A release file of one of the consoles. An archive says nothing by its name: it counts, and a person looks.
+FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(zip|7z)$", re.IGNORECASE),
+         "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
+         "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
+         "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE)}
+QUERY = """r%d:repository(owner:%s,name:%s){licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
+nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}}"""
+
+
+def searches(since: datetime.date | None) -> list[tuple[str, str]]:
+    """What is asked of GitHub: the console, and the search."""
+    moved = f" pushed:>={since}" if since else ""
+    return [(console, f"topic:{topic}{moved}") for console, topics in TOPICS.items() for topic in topics] + [
+        (console, f"{words} in:name,description{moved}") for console, several in WORDS.items() for words in several]
+
+
+def search(text: str) -> list[dict]:
+    """GitHub's answers, the most starred first."""
+    found = []
+    for page in range(1, PAGES + 1):
+        answer = ask(f"{API}/search/repositories?{urlencode({'q': text, 'sort': 'stars', 'per_page': PAGE, 'page': page})}")
+        time.sleep(PAUSE)
+        found += answer["items"]
+        if page * PAGE >= answer["total_count"] or not answer["items"]:
+            break
+    return found
+
+
+def left_out(root: Path = sheets.ROOT) -> set[int]:
+    """The repositories a person read, and did not keep."""
+    data = json.loads((root / "left-out.json").read_text(encoding="utf-8"))
+    return {entry["repository"] for entry in data["left_out"]} if data.get("schema") == SCHEMA else set()
+
+
+def releases(names: list[str]) -> dict[str, dict]:
+    """The license and the last releases of each repository; one GitHub does not give is left out."""
+    found = {}
+    for start in range(0, len(names), BATCH):
+        batch = names[start:start + BATCH]
+        query = "{" + " ".join(QUERY % (i, *map(json.dumps, name.split("/"))) for i, name in enumerate(batch)) + "}"
+        try:
+            answer = ask(f"{API}/graphql", {"query": query}).get("data") or {}
+        except (OSError, ValueError):
+            continue
+        found |= {name: answer[f"r{i}"] for i, name in enumerate(batch) if answer.get(f"r{i}")}
+    return found
+
+
+def files(repository: dict, consoles: set[str]) -> list[dict]:
+    """The files for these consoles in the newest release that has one."""
+    for release in filter(None, repository["releases"]["nodes"]):
+        if release["isDraft"] or not release["publishedAt"]:
+            continue
+        kept = [{"name": asset["name"], "size": asset["size"], "downloads": asset["downloadCount"], "version": release["tagName"], "date": release["publishedAt"][:10]}
+                for asset in filter(None, release["releaseAssets"]["nodes"]) if any(FILES[console].search(asset["name"]) for console in consoles)]
+        if kept:
+            return kept
+    return []
+
+
+def downloads(repository: dict) -> int:
+    """Of everything in the last releases: a project that has just published is not judged on one day."""
+    return sum(asset["downloadCount"] for release in filter(None, repository["releases"]["nodes"]) for asset in filter(None, release["releaseAssets"]["nodes"]))
+
+
+def discover(known: set[int], since: datetime.date | None) -> list[dict]:
+    """Every project worth a look, the most downloaded first."""
+    met = {}
+    for console, text in searches(since):
+        try:
+            answers = search(text)
+        except urllib.error.HTTPError as error:
+            print(f"::warning title=discover::GitHub refused “{text}” ({error.code})")
+            continue
+        for one in answers:
+            if one["id"] not in known:
+                met.setdefault(one["id"], {**one, "consoles": set()})["consoles"].add(console)
+    facts, found = releases([one["full_name"] for one in met.values()]), []
+    for number, one in met.items():
+        about = facts.get(one["full_name"])
+        kept = files(about, one["consoles"]) if about else []
+        if kept:
+            found.append({"repository": {"id": number, "name": one["full_name"]}, "about": one["description"], "consoles": sorted(one["consoles"]),
+                          "stars": one["stargazers_count"], "pushed": one["pushed_at"][:10], "archived": one["archived"], "fork": one["fork"],
+                          "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": kept})
+    return sorted(found, key=lambda one: (-one["downloads"], one["repository"]["name"].lower()))
+
+
+def cell(text: str | None) -> str:
+    """Someone else's words in a table: no link, no mention, no markup."""
+    return re.sub(r"\s+", " ", re.sub(r"https?://\S+|[@|<>\[\]`*_#\\]", " ", text or "")).strip()[:120]
+
+
+def page(found: list[dict], today: str) -> str:
+    """The list a person reads."""
+    head = (f"Read on {today}: {len(found)} projects on GitHub have a file for one of the consoles and no sheet. The most downloaded come first.\n\n"
+            "Nothing here was checked or accepted: being named says nothing for or against a project. A person reads each one with "
+            "[the rules](docs/rules.md), then writes a sheet or adds it to `left-out.json`.\n\n")
+    rows = [f"| `{one['repository']['name']}` | {', '.join(one['consoles'])} | {one['downloads']} | {one['stars']} | {one['pushed']} | {cell(one['about'])} |" for one in found[:SHOWN]]
+    return head + "\n".join(["| Project | Looked for on | Downloads | Stars | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("out", type=Path)
+    parser.add_argument("--days", type=int)
+    options = parser.parse_args()
+    today = datetime.datetime.now(datetime.UTC).date()
+    known = {sheet["repository"]["id"] for sheet in sheets.load()} | sheets.withdrawn() | left_out()
+    found = discover(known, today - datetime.timedelta(days=options.days) if options.days else None)
+    options.out.mkdir(parents=True, exist_ok=True)
+    (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (options.out / "found.md").write_text(page(found, str(today)), encoding="utf-8")
+    print(f"{len(found)} projects to look at")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
