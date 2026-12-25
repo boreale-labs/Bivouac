@@ -4,6 +4,9 @@
   "name": "kstuff-ng",
   "summary": "Lets the PS5 start homebrew packages and programs",
   "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
   "repository": {
     "id": 1477246405,
     "name": "EchoStretch/kstuff-ng"
@@ -25,9 +28,6 @@
   "features": [
     "Works again after rest mode",
     "Tells when it is ready"
-  ],
-  "goes_with": [
-    "elfldr"
   ],
   "touches": {
     "read": "cd3d2f54afa023cd65a9279e352b482374a691b9",

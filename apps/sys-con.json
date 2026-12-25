@@ -4,6 +4,9 @@
   "name": "sys-con",
   "summary": "Supports third-party USB controllers",
   "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
   "repository": {
     "id": 218828789,
     "name": "cathery/sys-con"
@@ -22,9 +25,6 @@
     "Supports Xbox 360, Xbox One, DualShock 3 and DualShock 4 controllers",
     "Works docked, and in handheld mode with an adapter",
     "Changes the buttons and the dead zones in a file"
-  ],
-  "goes_with": [
-    "mission-control"
   ],
   "reviewed": "2026-12-25"
 }

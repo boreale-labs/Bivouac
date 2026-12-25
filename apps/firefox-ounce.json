@@ -4,6 +4,9 @@
   "name": "firefox-ounce",
   "summary": "The Firefox web browser, run through Linux as a library",
   "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
   "repository": {
     "id": 1467099366,
     "name": "shodowlo/firefox-ounce"

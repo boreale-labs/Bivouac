@@ -223,7 +223,8 @@
       const row = rows.get(key);
       const clash = row.dataset.rivals.split(" ").filter((other) => inside.has(other)).map((other) => rows.get(other).dataset.name);
       return [...(clash.length ? [words.camp_clash.replace("{names}", () => clash.join(", "))] : []),
-        ...(row.dataset.after ? [words.camp_after.replace("{name}", () => row.dataset.after)] : [])];
+        ...(row.dataset.after ? [words.camp_after.replace("{name}", () => row.dataset.after)] : []),
+        ...(row.dataset.instead ? [words.rel_camp.replace("{names}", () => row.dataset.instead)] : [])];
     };
     const attention = keys.filter((key) => reasons(key).length || rows.get(key).dataset.danger || rows.get(key).dataset.state === "risk");
     const fresh = visiting ? [] : keys.filter((key) => apps[key] !== rows.get(key).dataset.version && !attention.includes(key));

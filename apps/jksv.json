@@ -4,6 +4,9 @@
   "name": "JKSV",
   "summary": "Backs up and restores game saves",
   "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
   "repository": {
     "id": 136861675,
     "name": "J-D-K/JKSV"
@@ -18,10 +21,6 @@
     "Keeps several backups for each game",
     "Sends the backups to Google Drive or a WebDAV server",
     "Remembers the list of games, to open faster"
-  ],
-  "goes_with": [
-    "jksv-ns2",
-    "checkpoint"
   ],
   "touches": {
     "read": "d39fd80a208b7c802d12edb12f362506a0addb47",

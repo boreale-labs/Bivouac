@@ -4,6 +4,9 @@
   "name": "Status Monitor Overlay",
   "summary": "Shows clocks, temperatures, load and frame rate over a game",
   "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
   "repository": {
     "id": 241732567,
     "name": "masagrator/Status-Monitor-Overlay"
@@ -20,16 +23,48 @@
     "Shows temperatures, fan, battery and memory",
     "Shows the frame rate when SaltyNX is installed"
   ],
-  "goes_with": [
-    "tesla-menu",
-    "ultrahand-overlay",
-    "saltynx",
-    "sys-clk"
+  "relations": [
+    {
+      "kind": "successor",
+      "to": [
+        "status-monitor-deux"
+      ],
+      "quote": "Project discontinued, superseeded by https://github.com/masagrator/Status-Monitor-Deux",
+      "source": "https://github.com/masagrator/Status-Monitor-Overlay/blob/0434c0bac70f4fd2a82db85179f283fb9c504d77/README.md?plain=1#L2"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "You need to have installed Tesla environment to use it.",
+      "source": "https://github.com/masagrator/Status-Monitor-Overlay/blob/0434c0bac70f4fd2a82db85179f283fb9c504d77/README.md?plain=1#L7"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "saltynx"
+      ],
+      "quote": "PFPS, FPS, resolutions, game read speed (shows only if [my fork of SaltyNX](https://github.com/masagrator/SaltyNX/releases) is installed)",
+      "source": "https://github.com/masagrator/Status-Monitor-Overlay/blob/0434c0bac70f4fd2a82db85179f283fb9c504d77/README.md?plain=1#L26"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "sys-clk"
+      ],
+      "quote": "real frequencies + RAM Load if [sys-clk 2.0.0_rc4+](https://github.com/retronx-team/sys-clk/releases) or [Horizon OC 2.2.0+](https://github.com/Horizon-OC/Horizon-OC/releases) is installed",
+      "source": "https://github.com/masagrator/Status-Monitor-Overlay/blob/0434c0bac70f4fd2a82db85179f283fb9c504d77/README.md?plain=1#L17"
+    },
+    {
+      "kind": "works_with",
+      "to": [
+        "horizon-oc"
+      ],
+      "quote": "real frequencies + RAM Load if [sys-clk 2.0.0_rc4+](https://github.com/retronx-team/sys-clk/releases) or [Horizon OC 2.2.0+](https://github.com/Horizon-OC/Horizon-OC/releases) is installed",
+      "source": "https://github.com/masagrator/Status-Monitor-Overlay/blob/0434c0bac70f4fd2a82db85179f283fb9c504d77/README.md?plain=1#L17"
+    }
   ],
-  "replaced_by": {
-    "name": "Status Monitor Deux",
-    "url": "https://github.com/masagrator/Status-Monitor-Deux"
-  },
   "touches": {
     "read": "0434c0bac70f4fd2a82db85179f283fb9c504d77",
     "changes": [],

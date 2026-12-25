@@ -49,7 +49,7 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
 
 ### A list, `apps-<console>.json`
 
-`{schema, console, apps}`. Each line has `id`, `rev`, `name`, `summary`, `version` and `installs`, and, when known, `category`, `author`, `icon`, `level` ([the scale](quality.md)), `risk` (the gravest one's kind), `upkeep`, `replaced_by` (an id of the same source), `date`, `status`, `firmware` (`{min, max}`), `size` and `sha256` (of the file to download).
+`{schema, console, apps}`. Each line has `id`, `rev`, `name`, `summary`, `version` and `installs`, and, when known, `category`, `author`, `icon`, `level` ([the scale](quality.md)), `risk` (the gravest one's kind), `upkeep`, `replaced_by` (an id of the same source, never a mere alternative), `date`, `status`, `firmware` (`{min, max}`), `size` and `sha256` (of the file to download).
 
 - `rev`, the first 16 digits of the SHA-256 of the homebrew's own file, says whether that file is to be read again.
 - `sha256` says whether an installed homebrew has an update: compare it with the one kept at the install, never the versions, which authors write as they like.

@@ -37,7 +37,7 @@ jobs:
       # The sheets are one page, drawn some sixty times: a few of them, one for
       # each answer, rather than all in fifteen languages.
       skip: '["app"]'
-      extra: '["app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/"]'
+      extra: '["app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/"]'
       # Built for the site's own path (/Bivouac/), it loads unstyled from the check's root.
       skip_page: '["*404.html"]'
       wide: '["", "apps/"]'

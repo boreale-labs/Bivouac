@@ -4,6 +4,9 @@
   "name": "elfldr",
   "summary": "Waits for ELF programs on the network and starts them",
   "category": "launchers",
+  "purposes": [
+    "payload-loader"
+  ],
   "repository": {
     "id": 784444033,
     "name": "ps5-payload-dev/elfldr"

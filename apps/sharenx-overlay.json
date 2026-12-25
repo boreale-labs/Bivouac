@@ -4,6 +4,9 @@
   "name": "ShareNX Overlay",
   "summary": "Puts the last screenshot online during a game",
   "category": "overlays",
+  "purposes": [
+    "screenshot-sharing"
+  ],
   "repository": {
     "id": 238002055,
     "name": "HookedBehemoth/ShareNX-Overlay"
@@ -23,5 +26,15 @@
       "how": "no"
     }
   },
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "Put the .ovl from the release inside /switch/.overlays and start it from \"Tesla Menu\".",
+      "source": "https://github.com/HookedBehemoth/ShareNX-Overlay/blob/dd6f0593b069abb30e2c5617a04c5ce4f9c6a031/README.md?plain=1#L10"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

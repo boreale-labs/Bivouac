@@ -4,6 +4,10 @@
   "name": "DolphinPS4",
   "summary": "GameCube and Wii emulator, a port of Dolphin",
   "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
   "repository": {
     "id": 1404785797,
     "name": "iHaiDeeZ/DolphinPS4"
@@ -21,6 +25,17 @@
     "Save states and cheats from a menu in the game",
     "Up to four controllers",
     "Shows the memory cards' saves"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Dolphin",
+        "url": "https://github.com/dolphin-emu/dolphin"
+      },
+      "quote": "Dolphin for PS4 brings the [Dolphin](https://dolphin-emu.org) emulator to jailbroken PS4 consoles",
+      "source": "https://github.com/iHaiDeeZ/DolphinPS4/blob/a88bb252c492a69dfc1a6cbed3b4adf18213de38/README.md?plain=1#L28"
+    }
   ],
   "reviewed": "2026-12-25"
 }

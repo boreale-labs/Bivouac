@@ -4,6 +4,9 @@
   "name": "KaiPlayer",
   "summary": "Music player for the microSD card",
   "category": "media",
+  "purposes": [
+    "music-player"
+  ],
   "repository": {
     "id": 1459225980,
     "name": "mizuiroame/kaiplayer"
@@ -20,9 +23,6 @@
     "Also plays from a shared folder, a Navidrome server or the Internet Archive",
     "Audiobooks with chapters, speed and a sleep timer",
     "Scrolling lyrics, and a player drawn as a record, a CD or a cassette"
-  ],
-  "goes_with": [
-    "kaivideo"
   ],
   "shots": [
     "docs/screenshots/home.png",

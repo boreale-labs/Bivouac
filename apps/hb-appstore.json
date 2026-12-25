@@ -4,6 +4,9 @@
   "name": "Homebrew App Store",
   "summary": "Browses, installs and updates homebrew from the fortheusers.org catalogue",
   "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
   "repository": {
     "id": 123695736,
     "name": "fortheusers/hb-appstore"

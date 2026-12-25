@@ -91,8 +91,8 @@ class Unsaid(unittest.TestCase):
         self.download.assert_called_with("https://raw.githubusercontent.com/someone/lamp/HEAD/README.md")
 
     def test_a_warning_its_author_removed(self):
-        self.assertEqual(self.gone(return_value=b"All is well."), ["crash"])
-        self.assertEqual(self.gone(side_effect=collect.Problem("a file could not be downloaded (HTTP Error 404: Not Found)")), ["crash"])
+        self.assertEqual(self.gone(return_value=b"All is well."), ["the crash risk"])
+        self.assertEqual(self.gone(side_effect=collect.Problem("a file could not be downloaded (HTTP Error 404: Not Found)")), ["the crash risk"])
 
     def test_no_answer_concludes_nothing(self):
         self.assertEqual(self.gone(side_effect=collect.Problem("a file could not be downloaded (timed out)")), [])

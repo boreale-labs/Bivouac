@@ -4,6 +4,9 @@
   "name": "ARCropolis",
   "summary": "Loads mods and plugins for Super Smash Bros. Ultimate",
   "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
   "repository": {
     "id": 281490352,
     "name": "Raytwo/ARCropolis"
@@ -19,6 +22,17 @@
     "Manages the mods in a menu inside the game",
     "Handles the conflicts between mods",
     "Updates itself"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": {
+        "name": "Skyline",
+        "url": "https://github.com/skyline-dev/skyline"
+      },
+      "quote": "A modding framework for loading and managing community-made mods and plugins powered by [Skyline](https://github.com/skyline-dev/skyline)",
+      "source": "https://github.com/Raytwo/ARCropolis/blob/8988af14d87cb5acae75871fcbddf8fff8b005a7/README.md?plain=1#L3"
+    }
   ],
   "reviewed": "2026-12-25"
 }
