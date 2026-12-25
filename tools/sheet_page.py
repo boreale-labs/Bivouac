@@ -151,7 +151,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
     {quality_page.risks(app, language, catalog, known)}
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}</div>
-    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{"GitHub" if app.get("closed") else catalog["source"]}</a>{keep(app, catalog)}</div>
+    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a>{keep(app, catalog)}</div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
   </section>'''

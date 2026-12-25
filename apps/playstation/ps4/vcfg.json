@@ -24,9 +24,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- GoldHEN on the console, with plugins enabled",
       "source": "https://github.com/vcfg-labs/vcfg/blob/36de3f808bd3537f96a8a0b0f1af5796878a185b/README.md?plain=1#L72"
     }

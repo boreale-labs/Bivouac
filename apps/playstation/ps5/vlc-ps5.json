@@ -36,10 +36,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-ng",
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff"
+      },
       "quote": "You need a PS5 with **kstuff** running, plus **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**.",
       "source": "https://github.com/ZiZc3/VLC/blob/7f104abb5a88dd675b60261769dc86d5dfb0a0d4/README.md?plain=1#L39"
     },

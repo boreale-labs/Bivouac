@@ -30,18 +30,17 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "etahen"
-      ],
+      "to": {
+        "name": "etaHEN"
+      },
       "quote": "[etaHEN](https://github.com/etaHEN/etaHEN) and kstuff loaded.",
       "source": "https://github.com/SynoPiia/PSXS5/blob/5c17ea31aec5791c12451e915386fa98d670adb4/README.md?plain=1#L112"
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-ng",
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff"
+      },
       "quote": "[etaHEN](https://github.com/etaHEN/etaHEN) and kstuff loaded.",
       "source": "https://github.com/SynoPiia/PSXS5/blob/5c17ea31aec5791c12451e915386fa98d670adb4/README.md?plain=1#L112"
     },

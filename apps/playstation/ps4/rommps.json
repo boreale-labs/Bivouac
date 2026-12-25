@@ -33,25 +33,25 @@
   "relations": [
     {
       "kind": "works_with",
-      "to": [
-        "etahen"
-      ],
+      "to": {
+        "name": "etaHEN"
+      },
       "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
       "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
     },
     {
       "kind": "works_with",
-      "to": [
-        "onionhen"
-      ],
+      "to": {
+        "name": "OnionHEN"
+      },
       "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
       "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
     },
     {
       "kind": "works_with",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
       "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
     }

@@ -27,9 +27,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "Load [GoldHEN 2.3](https://github.com/GoldHEN/GoldHEN/releases/latest) or newer on your PS4.",
       "source": "https://github.com/GoldHEN/GoldHEN_Plugins_Repository/blob/998fe03fe0275b59310511187ba8550ed475a003/.github/README.md?plain=1#L18"
     }

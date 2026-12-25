@@ -27,9 +27,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "A PS4 with GoldHEN",
       "source": "https://github.com/LowganDev/PlaytubePS4/blob/0db347c1ecec029c863fa10ad1672ff084237889/README.md?plain=1#L75"
     }

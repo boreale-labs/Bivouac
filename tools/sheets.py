@@ -28,11 +28,11 @@ PURPOSES = ("account-activation", "achievements", "arcade-game", "archive-extrac
             "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-n64",
             "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
             "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-tamagotchi", "emulator-virtual-boy",
-            "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
+            "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "fan-control",
             "fighting-game", "file-manager", "file-server", "file-transfer", "for-children", "frame-rate", "ftp-server",
             "game-dumper", "game-engine", "game-hiding", "game-images", "game-language", "game-map", "game-mods", "game-mounter",
             "game-news", "game-patches", "game-picker", "game-plugins", "game-translation", "game-updates", "home-automation",
-            "home-replacement", "home-shortcuts", "home-themes", "homebrew-enabler", "homebrew-loader", "homebrew-menu",
+            "home-replacement", "home-shortcuts", "home-themes", "homebrew-loader", "homebrew-menu",
             "homebrew-store", "image-generator", "input-display", "internet-radio", "joy-con-camera", "kernel-patches",
             "language-model", "linux", "live-broadcast", "live-tv", "local-play", "media-requests", "media-server-client",
             "memory-editor", "message-blocker", "mii-editor", "module-manager", "motion-aiming", "motion-cues", "music-maker",
@@ -48,8 +48,8 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors")
-FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
-SHOWN = ("id", "name", "summary", "category", "needs", "ours", "closed", *MORE, "reviewed")      # What the index repeats.
+FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
@@ -204,8 +204,6 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append(f"`category` must be one of {', '.join(CATEGORIES)}")
     if sheet.get("ours", True) is not True:
         wrong.append("`ours` is true or absent")
-    if sheet.get("closed", True) is not True:
-        wrong.append("`closed` is true or absent")
     if not re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(sheet["reviewed"])):
         wrong.append("`reviewed` must be a day, YYYY-MM-DD")
     repository = sheet["repository"]

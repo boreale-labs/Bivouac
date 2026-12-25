@@ -70,9 +70,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff-lite"
+      },
       "quote": "Load **Kstuff Lite 1.11 Beta+**, **elfldr**, **websrv**, and **ShadowMountPlus beta11+**.",
       "source": "https://github.com/mihawk-99/PS5_MihawkOS/blob/d95a9e7a224e0ea1bd75070cecbcf6b751a56491/README.md?plain=1#L203"
     },

@@ -23,9 +23,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- [GoldHEN](https://github.com/GoldHEN/GoldHEN) with the plugin loader on",
       "source": "https://github.com/Jorditomasg/ps4-game-language/blob/e0aefc4595c9b87a09c85e7c021c55f9ca2af8bb/README.md?plain=1#L11"
     }

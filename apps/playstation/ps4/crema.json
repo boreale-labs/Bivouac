@@ -37,9 +37,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "**You need:** a jailbroken PS4 with **GoldHEN**",
       "source": "https://github.com/iHaiDeeZ/Crema/blob/475b8d5bd3498dbd5cfefe8175f98d017a017739/README.md?plain=1#L93"
     }

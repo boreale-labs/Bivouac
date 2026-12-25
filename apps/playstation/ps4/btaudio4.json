@@ -29,9 +29,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "Homebrew for a **jailbroken PS4** running GoldHEN.",
       "source": "https://github.com/alexutzusoft/btaudio4/blob/2c8d7f78e35bfacc474ed37a6fc03958ed810932/README.md?plain=1#L6"
     }

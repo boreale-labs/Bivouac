@@ -27,26 +27,24 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "etahen"
-      ],
+      "to": {
+        "name": "etaHEN"
+      },
+      "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
+      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
+    },
+    {
+      "kind": "needs",
+      "to": {
+        "name": "kstuff"
+      },
       "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
       "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
     },
     {
       "kind": "needs",
       "to": [
-        "kstuff-ng",
-        "kstuff-lite"
-      ],
-      "quote": "A jailbroken PS5 with fake PKG support (for example etaHEN with kstuff).",
-      "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L64"
-    },
-    {
-      "kind": "needs",
-      "to": [
-        "elfldr",
-        "etahen"
+        "elfldr"
       ],
       "quote": "An ELF loader listening on port **9021** to send the payload.",
       "source": "https://github.com/gasb07/ps4mount/blob/d6e444c50b0ebe72948644b8f2e7eaf80e96f3f3/README.md?plain=1#L70"

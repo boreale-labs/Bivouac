@@ -49,10 +49,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-ng",
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff"
+      },
       "quote": "**The PS5SX2 Helper payload**, from the releases, loaded together with kstuff.",
       "source": "https://github.com/Swordpdf/PS5SX2/blob/6c3a620f1b09f579990c219f815067faf5b7cd41/README.md?plain=1#L58"
     }
