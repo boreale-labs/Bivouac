@@ -66,4 +66,4 @@ Each key is `<id>@<console>`, each value the version last looked at. The site le
 
 ## Searching
 
-`<site>apps/<console>/?q=<words>` opens a console's list on those words; `category`, `state=up`, `level` and `sort` work the same way. `<site>opensearch.xml` lets a browser search Bivouac from its address bar. The pages carry [schema.org](https://schema.org) facts (`SoftwareApplication`, `Dataset`), without ratings, since nobody gives any.
+`<site>#find=<words>` opens the search over every console on those words, and `&on=<console>` on one of them; what follows the `#` is sent to no server. `<site>` can be a language's (`<site>fr/`). `<site>apps/<console>/?q=<words>` opens a console's list on those words; `category`, `state=up`, `level` and `sort` work the same way. `<site>opensearch.xml` lets a browser search Bivouac from its address bar. The pages carry [schema.org](https://schema.org) facts (`SoftwareApplication`, `Dataset`), without ratings, since nobody gives any.

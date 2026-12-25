@@ -33,6 +33,7 @@ import relations_page  # noqa: E402
 import lists  # noqa: E402
 import once  # noqa: E402
 import releases  # noqa: E402
+import search_index  # noqa: E402
 import share  # noqa: E402
 import site_art as art  # noqa: E402
 import site_parts  # noqa: E402
@@ -284,9 +285,9 @@ SLIM = ("sheet", "author")  # the pages there are thousands of: site/slim.html, 
 
 def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, root: str, home: str, path: str, page: str) -> tuple:
     """A page's header and footer."""
-    return landscape.header(site, language, catalog, root, path, latest=versions, github=GITHUB,
+    return search_index.into(landscape.header(site, language, catalog, root, path, latest=versions, github=GITHUB,
                             links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}news/"), ("nav_camp", f"{home}camp/", {"class": "nav-camp"}), ("nav_how", f"{home}how/")],
-                            cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "authors": "nav_apps", "news": "nav_new", "camp": "nav_camp", "how": "nav_how"}.get(page)), \
+                            cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "authors": "nav_apps", "news": "nav_new", "camp": "nav_camp", "how": "nav_how"}.get(page)), search_index.button(catalog, home)), \
         landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
             (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
@@ -297,7 +298,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
     own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"]},
-           "drawn": {"tent": art.alone(), **{f"peak-{at}": art.peak(at) for at in range(4)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "sheet.js"]}
+           "drawn": {"tent": art.alone(), **{f"peak-{at}": art.peak(at) for at in range(4)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
@@ -458,6 +459,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
     shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
     open_data.publish(out, index, site)
+    search_index.publish(out / "search", index, catalogs, known, NEEDS)
     # Many homebrews: one process for each processor, which starts with all of this in memory.
     side = ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) if len(index["apps"]) >= MANY else None
     run = side.map if side else map
