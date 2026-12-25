@@ -1,4 +1,4 @@
-"""The sheets (apps/<id>.json): one homebrew each, accepted by a person.
+"""The sheets (apps/<family>/<console>/<id>.json): one homebrew each, accepted by a person.
 Their format is in docs/format.md; tools/check.py says what is wrong with them.
 """
 import json
@@ -13,7 +13,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
-CONSOLES = ("switch", "switch2", "ps4", "ps5")
+# The folders of apps/: a family, then a console.
+FAMILIES = {"nintendo": ("switch", "switch2"), "playstation": ("ps4", "ps5")}
+CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
 # What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
 KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).
@@ -45,9 +47,22 @@ HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/asset
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
+def place(sheet: dict) -> str:
+    """Where a sheet goes: the folder of the first console of its `files`. A homebrew
+    for several consoles has one sheet, and a console added later does not move it."""
+    console = sheet["files"][0]["console"]
+    family = next(family for family, consoles in FAMILIES.items() if console in consoles)
+    return f"apps/{family}/{console}/{sheet['id']}.json"
+
+
+def paths(folder: Path = ROOT / "apps") -> list[Path]:
+    """Every sheet's file, by id, whatever its folder."""
+    return sorted(folder.rglob("*.json"), key=lambda path: path.name)
+
+
 def load(folder: Path = ROOT / "apps") -> list[dict]:
     """Every sheet, by id. One of a newer schema counts as absent."""
-    found = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(folder.glob("*.json"))]
+    found = [json.loads(path.read_text(encoding="utf-8")) for path in paths(folder)]
     return [sheet for sheet in found if sheet.get("schema") == SCHEMA]
 
 
