@@ -7,7 +7,7 @@ Served at `https://boreale-labs.github.io/Bivouac/` until `bivouac.boreale.dev` 
 ```sh
 git submodule update --init                # library/boreale-site, what Boréale's sites share
 git clone --depth 1 -b data https://github.com/boreale-labs/Bivouac data
-python3 tools/build_site.py build data     # 5 pages and a sheet for each homebrew, in 15 languages
+python3 tools/build_site.py build data     # the pages, a list for each console and a sheet for each homebrew, in 15 languages
 python3 tools/check_site.py build          # links, texts, policy; warns of a summary with no translation
 python3 -m http.server -d build
 python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/sphaira/   # phones to desktop (Playwright)
@@ -20,7 +20,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | Path | Content |
 |---|---|
 | `template.html` | every page's frame |
-| `home.html`, `apps.html`, `sheet.html`, `how.html`, `yours.html` | the home page, the catalogue, a homebrew's sheet, how we check, the page for authors |
+| `home.html`, `apps.html`, `list.html`, `sheet.html`, `how.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, how we check, the page for authors |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `i18n/<language>.json` | the texts, the same keys in each |
@@ -38,7 +38,9 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - Notes are shown without their links, in the index's blocks ([`notes.py`](../tools/notes.py)): their text is escaped, and the only tags are the build's own.
 - A sheet's colour is its icon's hue, one of `sheet.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
-- Without script, the catalogue is the whole list and each page reads whole.
+- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
+- “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
+- Without script, a catalogue is the whole list and each page reads whole.
 
 ## When bivouac.boreale.dev is set
 

@@ -32,6 +32,7 @@ import issues
 import life
 import notes
 import pictures
+import playstation
 import programs
 import sheets
 import table
@@ -129,12 +130,34 @@ def status(found: list[dict]) -> str:
     return UP_TO_DATE if marks == {programs.CURRENT} else NOT_VERIFIABLE
 
 
+def station(entry: dict, repository: dict, asset: dict, published: str | None, icons: list[bytes]) -> dict:
+    """What is read in a file for a PlayStation. The mark that tells a Switch homebrew that may crash has no
+    equal there: no status. A file too large to be downloaded has the SHA-256 GitHub gives, and is not opened."""
+    digest, opened = published, asset["size"] <= LARGEST
+    if opened:
+        data = download(asset["downloadUrl"])
+        digest = hashlib.sha256(data).hexdigest()
+        if published and published != digest:
+            raise Problem(f"`{asset['name']}` is not the file GitHub published (its SHA-256 differs)")
+        kind, icon = playstation.read(data)
+        if kind and kind != entry["kind"] and entry["kind"] != "bin":
+            raise Problem(f"`{asset['name']}` is not the kind of file the sheet says ({kind})")
+        if not kind and entry["kind"] != "bin":
+            raise Problem(f"`{asset['name']}` is not the kind of file the sheet says")
+        if icon:
+            icons.append(icon)
+    elif not published:
+        raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
+    return {"sha256": digest, "digest_published": bool(published), "attested": attested(repository["nameWithOwner"], digest),
+            "wanted": None, "status": None, "programs": [], "inside": None, "opened": opened, "reader": READER}
+
+
 def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes]) -> dict:
     """The facts of one release file. The icon it carries goes to `icons`, when it had to be opened."""
     release, asset = pick(repository["releases"]["nodes"], entry["file"])
     written = notes.blocks(release.get("description"))
     published = (asset["digest"] or "").removeprefix("sha256:") or None
-    facts = {"console": entry["console"], "firmware": entry.get("firmware"), "version": release["tagName"], "date": release["publishedAt"][:10],
+    facts = {"console": entry["console"], "kind": entry.get("kind"), "firmware": entry.get("firmware"), "version": release["tagName"], "date": release["publishedAt"][:10],
              "prerelease": release["isPrerelease"], "page": release["url"], "name": asset["name"],
              "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"],
              "notes": notes.plain(written), "notes_blocks": written,
@@ -142,6 +165,8 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     same = ("url", "size", "updated")
     if before and before.get("reader") == READER and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
         return {**before, **facts}
+    if entry["console"] in playstation.CONSOLES:
+        return {**facts, **station(entry, repository, asset, published, icons)}
     data = download(asset["downloadUrl"])
     digest = hashlib.sha256(data).hexdigest()
     if published and published != digest:
@@ -254,7 +279,7 @@ def main() -> int:
     found, wrong = collect(wanted, previous(options.last), made, options.last)
     for entry in found:
         for file in entry["files"]:
-            print(f"{entry['id']:24} {file['console']:8} {file['status']:15} {file['version']:16} {file['date']}  {file['name']}")
+            print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")
     for problem in wrong:
         print(f"::{'error' if options.only else 'warning'} title={problem['id']}::{problem['problem']}")
     if len(wanted) - len(wrong) < KEEP * len(wanted):

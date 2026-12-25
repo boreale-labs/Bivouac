@@ -93,6 +93,36 @@ class Site(unittest.TestCase):
         page = self.sheet(app("lamp", file(), file("switch2", url=file()["url"])))
         self.assertEqual(page.count('class="button primary" href="https://github.com/example/lamp/releases/download'), 1)
 
+    def station(self, console="ps5", kind="app", **more) -> dict:
+        return file(console, None, kind=kind, programs=[], opened=True, **more)
+
+    def test_a_playstation_sheet_says_what_the_file_is_and_never_that_it_may_crash(self):
+        page = self.sheet(app("lamp", self.station(firmware={"min": "4.03", "max": "12.00", "source": "Works <on> 4.03-12.00"})))
+        self.assertIn('<span class="kind">App folder (ZIP)</span>', page)
+        self.assertIn("from system 4.03 to 12.00", page)
+        self.assertIn('lang="en">“Works &lt;on&gt; 4.03-12.00”</blockquote>', page)
+        for words in ("Up to date", "May crash", "Not verifiable", "libnx", "SD card", "Built for the Switch"):
+            self.assertNotIn(words, page)
+        self.assertIn("Its author does not say which system versions", self.sheet(app("lamp", self.station())))
+
+    def test_a_file_that_was_not_opened_is_not_said_to_be_read(self):
+        page = self.sheet(app("lamp", self.station() | {"opened": False}))
+        self.assertNotIn("Read in the file itself", page)
+        self.assertIn("too large for us to open", page)
+        self.assertIn("Given by GitHub", page)
+
+    def test_each_console_has_its_own_list(self):
+        out = self.build(app("lamp", file(), self.station("ps4", "pkg")), app("torch", self.station()))
+        read = lambda path: (out / path).read_text(encoding="utf-8")   # noqa: E731
+        listed = lambda path: re.findall(r'data-id="(\w+)"', read(path))   # noqa: E731
+        self.assertEqual([listed(f"apps/{console}/index.html") for console in ("switch", "ps4", "ps5")], [["lamp"], ["lamp"], ["torch"]])
+        self.assertFalse((out / "apps" / "switch2").exists())
+        self.assertIn('name="state"', read("apps/switch/index.html"))
+        self.assertNotIn('name="state"', read("apps/ps4/index.html"))
+        self.assertNotIn("Up to date", re.search(r'<ul class="apps">.*?</ul>', read("apps/ps4/index.html"), re.S)[0])
+        self.assertEqual(re.findall(r'<h2><a href="../apps/(\w+)/"', read("apps/index.html")), ["switch", "ps4", "ps5"])
+        self.assertEqual(read("index.html").count('class="camp"'), 1)
+
     INSIDE = {"said": None, "languages": ["en", "fr"], "access": ["network", "clocks"], "everything": False, "files": 3, "unpacked": 4096,
               "modules": [{"id": "4200000000000001", "path": "a.nsp", "kernel": None, "boot": True}],
               "places": [{"path": "atmosphere/contents/4200000000000001/", "files": 2, "size": 3000}, {"path": "README.md", "files": 1, "size": 9}]}

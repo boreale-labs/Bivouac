@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "payload-guest",
+  "name": "Payload Guest",
+  "summary": "Menu that starts payloads from the console or a USB drive",
+  "category": "launchers",
+  "repository": {
+    "id": 439152827,
+    "name": "Al-Azif/ps4-payload-guest"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-AZIF00003_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "features": [
+    "Reads the payloads folder of the console and of USB drives",
+    "Names and pictures can be set in a file"
+  ],
+  "reviewed": "2026-12-25"
+}

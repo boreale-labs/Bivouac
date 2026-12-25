@@ -11,7 +11,9 @@ import site_art as art
 from boreale_site import folder
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
-CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02"}
+# The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
+CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "ps4": "PS4", "ps5": "PS5"}
+MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
 
 
@@ -46,18 +48,29 @@ def link(address: str) -> str:
     return text(address)
 
 
-def newest(app: dict) -> dict:
-    return max(app["files"], key=lambda file: file["date"])
+def newest(app: dict, console: str = "") -> dict:
+    """Its latest file, or the one for a console."""
+    return max((file for file in app["files"] if console in ("", file["console"])), key=lambda file: file["date"])
 
 
-def by_date(apps: list) -> list:
+def on(apps: list, console: str) -> list:
+    """The homebrews that have a file for a console."""
+    return [app for app in apps if any(file["console"] == console for file in app["files"])]
+
+
+def marked(app: dict) -> list:
+    """Its files that can be up to date or not: a PlayStation has nothing of the kind."""
+    return [file for file in app["files"] if file["console"] in MARKED]
+
+
+def by_date(apps: list, console: str = "") -> list:
     """The latest release first, then by name; Boréale's own like the others."""
-    return sorted(sorted(apps, key=lambda app: app["name"].lower()), key=lambda app: newest(app)["date"], reverse=True)
+    return sorted(sorted(apps, key=lambda app: app["name"].lower()), key=lambda app: newest(app, console)["date"], reverse=True)
 
 
-def lit(app: dict) -> bool:
-    """A tent is lit when all its files are up to date."""
-    return all(file["status"] == "up-to-date" for file in app["files"])
+def lit(app: dict, console: str = "") -> bool:
+    """A tent is lit when all its files are up to date, or have no such answer to give."""
+    return all(file["status"] == "up-to-date" for file in marked(app) if console in ("", file["console"]))
 
 
 def author(app: dict, catalog: dict) -> str:
@@ -77,11 +90,28 @@ def state(status: str, catalog: dict, before: str = "") -> str:
     return f'<span class="state {kind}"><i aria-hidden="true"></i>{before}{catalog[f"state_{kind}"]}</span>'
 
 
-def states(app: dict, catalog: dict) -> str:
-    """A homebrew's answer; one for each console when they differ."""
-    if len({file["status"] for file in app["files"]}) == 1:
-        return state(app["files"][0]["status"], catalog)
-    return "".join(state(file["status"], catalog, f"{CONSOLES[file['console']]}: ") for file in app["files"])
+def limits(file: dict, catalog: dict) -> str:
+    """The system versions its author gives, in two words."""
+    found = file.get("firmware") or {}
+    low, high = text(found.get("min", "")), text(found.get("max", ""))
+    if not low and not high:
+        return ""
+    return catalog["fw_short"].replace("{range}", f"{low} – {high}" if low and high else f"≥\u00a0{low}" if low else f"≤\u00a0{high}")
+
+
+def said_of(file: dict, catalog: dict, before: str = "") -> str:
+    """What a list says of one file: whether it is up to date, or on a PlayStation what it is."""
+    if file["console"] in MARKED:
+        return state(file["status"], catalog, before)
+    return f'<span class="kind">{before}{catalog[f"kind_{file["kind"]}"]}</span>'
+
+
+def states(app: dict, catalog: dict, console: str = "") -> str:
+    """A homebrew's answer on a console; without one, each console's when they differ."""
+    files = [file for file in app["files"] if console in ("", file["console"])]
+    if len({(file["status"], file.get("kind")) for file in files}) == 1:
+        return said_of(files[0], catalog)
+    return "".join(said_of(file, catalog, f"{CONSOLES[file['console']]}: ") for file in files)
 
 
 def site_root(home: str, language: str) -> str:
@@ -106,23 +136,23 @@ def tile(app: dict, root: str, css: str = "") -> str:
     return f'<img class="tile logo{" " + css if css else ""}" src="{root}{text(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
 
 
-def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3) -> str:
-    file = newest(app)
-    consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
+def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "") -> str:
+    """A homebrew in a list: in a console's own, only what is said of its file for that console."""
+    file = newest(app, console)
+    under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     data = {"id": app["id"], "category": app["category"], "date": file["date"],
             "words": " ".join([app["name"], app["repository"]["name"], app["summary"], known.get(app["summary"], "")]).lower(),
-            "downloads": (app.get("life") or {}).get("downloads", 0),
-            **{one["console"]: STATES.get(one["status"], "unknown") for one in app["files"]}}
+            "downloads": (app.get("life") or {}).get("downloads", 0), "state": STATES.get(file["status"], "")}
     attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
     return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}'
             f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
             f'<p>{said(app, known, language)}</p></div>'
-            f'<div class="app-state">{states(app, catalog)}<small class="consoles">{consoles}</small></div>'
+            f'<div class="app-state">{states(app, catalog, console)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
             f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small></li>')
 
 
-def listing(apps: list, *arguments, css: str = "", level: int = 3) -> str:
-    return f'<ul class="apps{css}">' + "\n".join(row(app, *arguments, level=level) for app in apps) + "</ul>"
+def listing(apps: list, *arguments, css: str = "", level: int = 3, console: str = "") -> str:
+    return f'<ul class="apps{css}">' + "\n".join(row(app, *arguments, level=level, console=console) for app in apps) + "</ul>"
 
 
 def form(template: str, **fields) -> str:

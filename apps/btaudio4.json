@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "btaudio4",
+  "name": "BTAudio4",
+  "summary": "Sends the console's sound to Bluetooth headphones and speakers",
+  "category": "system",
+  "repository": {
+    "id": 1457934523,
+    "name": "alexutzusoft/btaudio4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "BTAudio4-*.pkg",
+      "kind": "pkg",
+      "firmware": {
+        "source": "Tested on firmware v14.02, v14.00, v13.52, v12.50, v12.00, v11.00, and v9.00."
+      }
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Uses the console's own Bluetooth, without a dongle",
+    "Finds its place in the system without a list of firmwares"
+  ],
+  "reviewed": "2026-12-25"
+}

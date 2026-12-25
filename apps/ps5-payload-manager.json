@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps5-payload-manager",
+  "name": "PS5 Payload Manager",
+  "summary": "Stores payloads and starts them, from a web page",
+  "category": "launchers",
+  "repository": {
+    "id": 1215068800,
+    "name": "itsPLK/ps5-payload-manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pldmgr_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Starts a list of payloads by itself",
+    "Adds them from a USB drive or from a list online",
+    "Shows and stops running processes"
+  ],
+  "reviewed": "2026-12-25"
+}

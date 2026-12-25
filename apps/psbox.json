@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "psbox",
+  "name": "PSBox Cloud Gaming",
+  "summary": "Client for Xbox Cloud Gaming",
+  "category": "streaming",
+  "repository": {
+    "id": 1408196561,
+    "name": "RafaelNGP/psbox-cloud-gaming"
+  },
+  "logo": false,
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PSBoxCloudGaming.PS4.-v*.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "ps5",
+      "file": "PPSA99810.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A Microsoft account with a Game Pass plan that includes cloud gaming",
+  "features": [
+    "1080p at 60 fps or more",
+    "DualSense, DualShock 4, Xbox and 8BitDo controllers",
+    "A phone can stand in for a controller"
+  ],
+  "reviewed": "2026-12-25"
+}

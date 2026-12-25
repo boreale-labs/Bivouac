@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nanodns",
+  "name": "nanoDNS",
+  "summary": "DNS server on the console that answers for the domains you choose",
+  "category": "network",
+  "repository": {
+    "id": 1179134210,
+    "name": "drakmor/nanoDNS"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "nanodns-ps4.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "nanodns.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Sends the other requests to the servers you set",
+    "Keeps a log of requests and answers",
+    "Domains can be left out of the rules"
+  ],
+  "reviewed": "2026-12-25"
+}

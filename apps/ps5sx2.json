@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps5sx2",
+  "name": "PS5SX2",
+  "summary": "PlayStation 2 emulator, a port of PCSX2",
+  "category": "emulators",
+  "repository": {
+    "id": 1387284767,
+    "name": "Swordpdf/PS5SX2"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5SX2-vk-*.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "A jailbroken PS5, on any firmware."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and the PS5SX2 helper",
+  "know": "No games or Sony BIOS are included.",
+  "features": [
+    "Settings from a phone while you play",
+    "Save states and RetroAchievements",
+    "Widescreen and 60 fps patches",
+    "Up to four players"
+  ],
+  "reviewed": "2026-12-25"
+}

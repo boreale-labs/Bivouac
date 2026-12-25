@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "snes9x-ps5",
+  "name": "Snes9x for PS5",
+  "summary": "Super Nintendo emulator, a port of Snes9x",
+  "category": "emulators",
+  "repository": {
+    "id": 1403658157,
+    "name": "MisterTemaki/snes9xPS5"
+  },
+  "logo": false,
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Snes9xPS5-v*-PPSA99922.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The menu opens with L3 and R3.",
+  "features": [
+    "Shows the games on a shelf, with their covers",
+    "Save states, cheats and RetroAchievements"
+  ],
+  "reviewed": "2026-12-25"
+}

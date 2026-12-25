@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps4-cheats-manager",
+  "name": "PS4 Cheats Manager",
+  "summary": "Manages the cheat files GoldHEN uses",
+  "category": "mods",
+  "repository": {
+    "id": 455265957,
+    "name": "bucanero/PS4CheatsManager"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-CHTM00777_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Reads JSON, SHN, XML and MC4 cheat files",
+    "Runs on the console, without a computer"
+  ],
+  "reviewed": "2026-12-25"
+}

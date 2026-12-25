@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "liveshell",
+  "name": "LiveShell",
+  "summary": "Animated wallpapers for the home screen",
+  "category": "themes",
+  "repository": {
+    "id": 1421224817,
+    "name": "ZiZc3/LiveShell"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "liveshell.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A payload loader",
+  "features": [
+    "Wallpapers to download from the console",
+    "Playlists that change by themselves",
+    "A video for each game, still experimental"
+  ],
+  "reviewed": "2026-12-25"
+}

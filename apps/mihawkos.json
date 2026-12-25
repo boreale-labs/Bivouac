@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "mihawkos",
+  "name": "MihawkOS",
+  "summary": "Windows-style desktop that runs Windows games, with Wine",
+  "category": "system",
+  "repository": {
+    "id": 1424508985,
+    "name": "mihawk-99/PS5_MihawkOS"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5_MihawkOS-v*.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on a standard PS5 (firmware 13.60). PS5 Pro (10.01) verification remains pending."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff, elfldr and websrv",
+  "know": "An alpha: every release is still a test.",
+  "features": [
+    "Programs for 32-bit and 64-bit Windows",
+    "Steam, signed in with your own account"
+  ],
+  "reviewed": "2026-12-25"
+}

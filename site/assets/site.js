@@ -77,6 +77,26 @@
     }));
   }
 
+  // A console's list is the console chosen, from there too.
+  for (const link of all("nav.pick a")) link.addEventListener("click", () => kept.set(link.dataset.console));
+
+  // The address of a console's list, with only what was asked: from the search, or from an older link to the whole catalogue.
+  const listOf = (base, fields) => {
+    const asked = new Map(fields);
+    const chosen = asked.get("console") || kept.get() || "switch";
+    asked.delete("console");
+    const query = new URLSearchParams([...asked].filter(([, value]) => value.trim()));
+    return `${base}${chosen}/${query.size ? `?${query}` : ""}`;
+  };
+  if (page === "apps" && location.search) {
+    const asked = new URLSearchParams(location.search);
+    if (["console", "category", "q", "state", "sort"].some((name) => asked.has(name))) {
+      if (!document.getElementById(asked.get("console"))) asked.delete("console");
+      location.replace(listOf("", asked));
+      return;
+    }
+  }
+
   const choose = (form, name, value) => {
     const field = all(`input[name="${name}"]`, form).find((one) => one.value === value);
     if (field) field.checked = true;
@@ -90,9 +110,8 @@
     finder.addEventListener("change", () => kept.set(finder.elements.console.value));
     finder.addEventListener("submit", (event) => {
       event.preventDefault();
-      const query = new URLSearchParams([...new FormData(finder)].filter(([, value]) => value.trim()));
       kept.set(finder.elements.console.value);
-      location.href = finder.action + (query.size ? `?${query}` : "");
+      location.href = listOf(finder.action, new FormData(finder));
     });
   }
 
@@ -141,19 +160,15 @@
   const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   const apps = all(".app", list).map((item, index) => ({
     item, index, words: plain(item.dataset.words), name: item.querySelector("h2").textContent, downloads: Number(item.dataset.downloads), category: item.dataset.category,
-    states: { switch: item.dataset.switch, switch2: item.dataset.switch2 },
+    state: item.dataset.state,
   }));
   const chips = all(".chip", filters).map((chip) => ({ chip, value: chip.querySelector("input").value, count: chip.querySelector("small") }));
 
   const read = () => ({
-    q: filters.elements.q.value.trim(), console: filters.elements.console.value, state: filters.elements.state.checked ? "up" : "",
+    q: filters.elements.q.value.trim(), state: filters.elements.state?.checked ? "up" : "",
     category: filters.elements.category.value, sort: filters.elements.sort.value,
   });
-  // Up to date: on the console chosen, or on each one it is for.
-  const fits = (app, now, words) => {
-    const states = (now.console ? [app.states[now.console]] : Object.values(app.states)).filter(Boolean);
-    return states.length && (!now.state || states.every((state) => state === "up")) && words.every((word) => app.words.includes(word));
-  };
+  const fits = (app, now, words) => (!now.state || app.state === "up") && words.every((word) => app.words.includes(word));
 
   function show() {
     const now = read();
@@ -181,15 +196,13 @@
 
   function reset(query) {
     filters.elements.q.value = query.get("q") || "";
-    filters.elements.state.checked = query.get("state") === "up";
-    if (!choose(filters, "console", query.get("console") ?? "")) choose(filters, "console", "");
+    if (filters.elements.state) filters.elements.state.checked = query.get("state") === "up";
     if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
     filters.elements.sort.value = ["name", "downloads"].includes(query.get("sort")) ? query.get("sort") : "";
   }
 
-  const query = new URLSearchParams(location.search);
-  if (!query.has("console") && kept.get()) query.set("console", kept.get());
-  reset(query);
+  kept.set(filters.dataset.console);
+  reset(new URLSearchParams(location.search));
   filters.classList.add("ready");
   show();
   filters.querySelector(".chip input:checked").closest(".chip").scrollIntoView({ block: "nearest", inline: "center" });
@@ -197,12 +210,10 @@
   filters.addEventListener("input", (event) => { if (event.target.name === "q") show(); });
   filters.addEventListener("change", (event) => {
     if (event.target.name === "q") return;
-    if (event.target.name === "console") kept.set(event.target.value);
     // A choice: the list goes from one to the other. Not for each letter typed.
     if (document.startViewTransition && !still.matches) document.startViewTransition(show); else show();
   });
   none.querySelector("button").addEventListener("click", () => {
-    kept.set("");
     reset(new URLSearchParams());
     show();
     filters.elements.q.focus();

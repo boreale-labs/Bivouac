@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vlc-ps5",
+  "name": "VLC for PS5",
+  "summary": "Media player, a port of VLC",
+  "category": "media",
+  "repository": {
+    "id": 1410828894,
+    "name": "ZiZc3/VLC"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA85300.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "features": [
+    "Videos up to 4K, HDR included",
+    "Decodes H.264 and HEVC on the console's video chip",
+    "Can enlarge small videos to 4K"
+  ],
+  "reviewed": "2026-12-25"
+}

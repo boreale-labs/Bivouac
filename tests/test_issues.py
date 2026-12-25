@@ -118,6 +118,16 @@ class Issues(unittest.TestCase):
         self.releases = [release("lamp.nro", draft=True), release("early.nro", prerelease=True), release("notes.txt"), release("old.ovl")]
         self.assertEqual(self.sheet(self.proposed())["files"][0]["file"], "old.ovl")
 
+    def test_a_proposal_for_a_playstation(self):
+        self.releases = [release("lamp-1.2.nro", "lamp-1.2.pkg", "lamp-1.2.elf")]
+        sheet = self.sheet(self.proposed(CONSOLE="PlayStation 4"))
+        self.assertEqual(sheet["files"], [{"console": "ps4", "file": "lamp-*.pkg", "kind": "pkg"}])
+        self.assertEqual(sheets.problems("lamp", sheet), [])
+        self.releases = [release("lamp-1.2.elf", "lamp-1.2.zip")]
+        self.assertEqual(self.sheet(self.proposed(CONSOLE="PlayStation 5"))["files"], [{"console": "ps5", "file": "lamp-*.zip", "kind": "app"}])
+        self.releases = [release("lamp.nro")]
+        self.assertIn("`.pkg`", self.proposed(CONSOLE="PlayStation 4"))
+
     def test_a_proposal_that_goes_no_further(self):
         self.assertIn("already has", self.proposed([LAMP]))
         with mock.patch.object(sheets, "withdrawn", return_value={7}):

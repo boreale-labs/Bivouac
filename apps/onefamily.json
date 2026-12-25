@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "onefamily",
+  "name": "OneFamily",
+  "summary": "Connects other controllers, the DualSense included",
+  "category": "controllers",
+  "repository": {
+    "id": 1435760299,
+    "name": "ChiricoG/OneFamily"
+  },
+  "logo": false,
+  "files": [
+    {
+      "console": "ps4",
+      "file": "onefamily_companion.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "The Bluetooth part needs firmware 9.00 or later.",
+  "features": [
+    "Many USB controllers",
+    "Up to four DualSense controllers over Bluetooth",
+    "Can start with the console"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -9,7 +9,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
-CONSOLES = ("switch", "switch2")
+CONSOLES = ("switch", "switch2", "ps4", "ps5")
+# What a file is, on the consoles where its name does not say it (tools/playstation.py checks it).
+KINDS = {"ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app")}
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
@@ -43,8 +45,9 @@ def line(value, longest: int) -> bool:
 
 
 def firmware(value) -> bool:
-    return (isinstance(value, dict) and bool(value) and set(value) <= {"min", "max"}
-            and all(isinstance(one, str) and re.fullmatch(r"\d+\.\d+(\.\d+)?", one) for one in value.values()))
+    return (isinstance(value, dict) and bool(value) and set(value) <= {"min", "max", "source"}
+            and all(isinstance(one, str) and re.fullmatch(r"\d+\.\d+(\.\d+)?", one) for key, one in value.items() if key != "source")
+            and ("source" not in value or line(value["source"], KNOW)))
 
 
 def more(sheet: dict) -> list[str]:
@@ -114,12 +117,15 @@ def problems(name: str, sheet: dict) -> list[str]:
     if not isinstance(files, list) or not files:
         return wrong + ["`files` must name at least one release file"]
     for entry in files:
-        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "programs", "firmware"}:
-            wrong.append("each of `files` is {console, file} and maybe `programs` and `firmware`")
+        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware"}:
+            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs` and `firmware`")
         elif entry["console"] not in CONSOLES or not isinstance(entry["file"], str) or not isinstance(entry.get("programs", ""), str):
-            wrong.append(f"a file's `console` is {' or '.join(CONSOLES)}, its `file` and `programs` are patterns")
+            wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
-            wrong.append("a file's `firmware` is {min, max}, one or both, versions such as 9.0.0")
+            wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
+        elif entry.get("kind") not in KINDS.get(entry["console"], (None,)):
+            kinds = KINDS.get(entry["console"])
+            wrong.append(f"a file for {entry['console']} has a `kind`: {', '.join(kinds)}" if kinds else "a Switch file has no `kind`")
     consoles = [entry.get("console") for entry in files if isinstance(entry, dict)]
     if len(set(map(str, consoles))) != len(consoles):
         wrong.append("`files` has two entries for one console")

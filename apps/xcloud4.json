@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "xcloud4",
+  "name": "XCloud4",
+  "summary": "Client for Xbox Cloud Gaming",
+  "category": "streaming",
+  "repository": {
+    "id": 1426617838,
+    "name": "asp11edgr/XCloud4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "XCloud4-*-publico.pkg",
+      "kind": "pkg",
+      "firmware": {
+        "source": "Tested on: PS4 Fat, firmware 12.00, GoldHEN v2.4b18.7."
+      }
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Independent project, not affiliated with Microsoft.",
+  "features": [
+    "Can stay signed in",
+    "Downloads its own updates"
+  ],
+  "reviewed": "2026-12-25"
+}

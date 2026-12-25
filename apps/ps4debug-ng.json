@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps4debug-ng",
+  "name": "ps4debug-NG",
+  "summary": "Debugger for homebrew developers, driven from a computer",
+  "category": "system",
+  "repository": {
+    "id": 1377822422,
+    "name": "Pharaoh2k/ps4debug-NG"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4debug-ng_v*.bin",
+      "kind": "bin",
+      "firmware": {
+        "min": "5.05",
+        "max": "14.05",
+        "source": "41 firmware versions across the 5.05-14.05 range."
+      }
+    }
+  ],
+  "features": [
+    "Reads and changes running processes and the kernel",
+    "Works with the clients made for ps4debug"
+  ],
+  "reviewed": "2026-12-25"
+}

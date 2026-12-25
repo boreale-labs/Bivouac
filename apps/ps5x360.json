@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5x360",
+  "name": "PS5X360",
+  "summary": "Xbox 360 emulator, a port of Xenia Canary",
+  "category": "emulators",
+  "repository": {
+    "id": 1403705886,
+    "name": "BrinooTk/PS5X360"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA50011.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "The development setup uses PS5 firmware 13.60 with homebrew access, etaHEN, ShadowMountPlus and kstuff. Other setups have not been verified."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "know": "Under development: its author warns of crashes, visual errors and uneven speed.",
+  "features": [
+    "Games on several discs",
+    "Online play, still experimental"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -53,6 +53,11 @@ h1, h2, h3 { hyphens: auto; }
 .pick { display: inline-flex; min-width: 0; margin: 0; padding: 4px; border: 1px solid var(--edge); border-radius: 999px; background: color-mix(in srgb, var(--menu) 82%, transparent); }
 .pick label { position: relative; cursor: pointer; }
 .pick span { display: grid; place-items: center; min-height: 40px; padding: 0 20px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 1rem; white-space: nowrap; transition: background-color 0.18s, color 0.18s; }
+.pick a { display: grid; place-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 1rem; text-decoration: none; white-space: nowrap; }
+.pick a[aria-current] { background: var(--action); color: var(--action-text); }
+@media (hover: hover) { .pick a:not([aria-current]):hover { background: var(--hover); } }
+.hero-inner .pick { margin-top: 20px; }
+@media (max-width: 480px) { .pick :is(span, a) { padding-inline: 14px; } }
 :is(.pick, .chip, .only) input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .pick input:checked + span { background: var(--action); color: var(--action-text); }
 :is(.pick, .chip, .only) input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
@@ -100,6 +105,24 @@ h1, h2, h3 { hyphens: auto; }
   .app-version b { min-width: 0; }
   .app-version time { white-space: nowrap; }
 }
+
+.kind { color: var(--text); font-weight: 500; }
+
+/* ---- The consoles side by side, each with its latest releases. */
+.consoles-all { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 56px clamp(40px, 5vw, 80px); }
+.console { min-width: 0; }
+.console > :is(h2, h3) { margin-bottom: 14px; font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+.console > :is(h2, h3) a { color: inherit; text-decoration: none; }
+.console > :is(h2, h3) a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
+.console > :is(h2, h3) small { margin-left: 6px; color: var(--muted); font: 500 1.0625rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.console .button { margin-top: 18px; }
+.apps.short .app { grid-template-columns: 56px minmax(0, 1fr); align-items: start; gap: 8px 18px; padding: 16px 0; }
+.apps.short :is(.app-state, .app-version) { grid-column: 2; }
+.apps.short .app-state { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
+.apps.short .app-version { display: flex; gap: 8px; justify-content: start; margin-top: -6px; text-align: left; }
+
+.camp-name { margin-bottom: 12px; font-size: 1.25rem; }
+.camp + .camp-name { margin-top: 32px; }
 
 /* ---- The camp: a night of tents, one for each homebrew, at night in both themes. */
 .camp { display: flex; flex-wrap: wrap; overflow: hidden; margin-inline: 0; padding: clamp(20px, 3vw, 36px) clamp(8px, 2vw, 28px) clamp(20px, 3vw, 32px); border-radius: var(--round); background: linear-gradient(#0c1830, #0a1426 70%, #0b1a30); box-shadow: inset 0 0 0 1px rgb(232 238 247 / 0.1); list-style: none; color-scheme: dark; }
@@ -168,9 +191,6 @@ h1, h2, h3 { hyphens: auto; }
 @media (max-width: 600px) {
   .filters-top { gap: 10px; }
   .filters-words { flex-basis: 100%; }
-  .filters .pick { flex: 1 1 auto; }
-  .filters .pick label { flex: 1; }
-  .filters .pick span { padding: 0 12px; }
   .chips { flex-wrap: nowrap; margin-inline: calc(var(--gutter-l) * -1) calc(var(--gutter-r) * -1); padding: 3px var(--gutter-r) 3px var(--gutter-l); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
 }

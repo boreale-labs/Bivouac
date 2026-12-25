@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "porpoise",
+  "name": "Porpoise",
+  "summary": "GameCube and Wii emulator, built on Dolphin",
+  "category": "emulators",
+  "repository": {
+    "id": 1403848767,
+    "name": "elripalda/Porpoise"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Porpoise-*[0-9].zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "etaHEN and kstuff",
+  "know": "Wii support is experimental.",
+  "features": [
+    "Shows the games by their box art",
+    "Memory card manager",
+    "Settings for each game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xpsemu",
+  "name": "XPSemu",
+  "summary": "Emulator of the first Xbox",
+  "category": "emulators",
+  "repository": {
+    "id": 1399188224,
+    "name": "ZiZc3/XPSemu"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA97358.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "features": [
+    "Runs the game's code directly on the console's processor",
+    "Resolution up to 10 times the original"
+  ],
+  "reviewed": "2026-12-25"
+}

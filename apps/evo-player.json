@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "evo-player",
+  "name": "EVO Player",
+  "summary": "Video player for USB drives, shared folders and media servers",
+  "category": "media",
+  "repository": {
+    "id": 1328654186,
+    "name": "sainsaji/EVO-PLAYER-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "EVOPlayer-v*-PPSA99039.zip",
+      "kind": "app",
+      "firmware": {
+        "max": "13.60",
+        "source": "You need a jailbroken PS5 on firmware 13.60 or below with ShadowMountPlus."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "Close it before installing a new version.",
+  "features": [
+    "Videos up to 4K HDR",
+    "A phone can be the remote",
+    "Can update itself"
+  ],
+  "reviewed": "2026-12-25"
+}

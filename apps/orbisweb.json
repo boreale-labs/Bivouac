@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "orbisweb",
+  "name": "OrbisWeb",
+  "summary": "Web browser built on WebKit",
+  "category": "network",
+  "repository": {
+    "id": 1473443110,
+    "name": "iHaiDeeZ/OrbisWeb"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OrbisWeb-v*.pkg",
+      "kind": "pkg",
+      "firmware": {
+        "source": "OrbisWeb was tested on a PS4 Pro (firmware 14.00) and an original PS4 (firmware 13.52)."
+      }
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Tabs, bookmarks and browser extensions",
+    "WebAssembly, WebGL and WebGPU",
+    "Download manager, file manager and media player"
+  ],
+  "reviewed": "2026-12-25"
+}

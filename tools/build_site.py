@@ -24,13 +24,13 @@ import boreale_site as boreale  # noqa: E402
 import site_art as art  # noqa: E402
 import sheet_page  # noqa: E402
 from boreale_site import CODES, LANGUAGES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CONSOLES, GITHUB, STATES, by_date, form, listing, lit, state, text  # noqa: E402
+from site_parts import CONSOLES, GITHUB, MARKED, STATES, by_date, form, listing, lit, on, state, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
 ADDRESS = "https://bivouac.boreale.dev/"
 ENTRY = {"key": "bivouac", "name": "Bivouac", "url": ADDRESS, "utm": "bivouac", "repo": None, "status": "preview"}
-NEW = 8                     # homebrews in "Released recently"
+NEW = 3                     # homebrews of each console on the home page
 # A catalogue's summaries come from another language's when it has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
 
@@ -84,22 +84,38 @@ def categories(apps: list, catalog: dict) -> list:
     return sorted(found.items(), key=lambda one: catalog.get(f"cat_{one[0]}", one[0]).lower())
 
 
-def rows_of_tents(apps: list, catalog: dict, home: str) -> str:
-    """The camp: a place on the shore for each category, a tent for each homebrew."""
+def rows_of_tents(apps: list, console: str, catalog: dict, home: str) -> str:
+    """A console's camp: a place on the shore for each category, a tent for each homebrew."""
     places = []
     for category, inside in categories(apps, catalog):
-        tents = "".join(art.small(lit(app), sum(map(ord, app["id"])) % 3) for app in inside)
-        bright = catalog["camp_lit"].replace("{n}", str(sum(map(lit, inside))))
-        places.append(f'<li class="place n-{min(len(inside), 12)}"><a href="{home}apps/?category={category}"><span class="tents">{tents}</span>'
+        tents = "".join(art.small(lit(app, console), sum(map(ord, app["id"])) % 3) for app in inside)
+        bright = catalog["camp_lit"].replace("{n}", str(sum(lit(app, console) for app in inside)))
+        places.append(f'<li class="place n-{min(len(inside), 12)}"><a href="{home}apps/{console}/?category={category}"><span class="tents">{tents}</span>'
                       f'<strong>{catalog.get(f"cat_{category}", category)}</strong> <span class="count">{len(inside)}<span class="sr">, {bright}</span></span></a></li>')
-    return f'<ul class="camp">{"".join(places)}</ul>'
+    return f'<h3 class="camp-name">{CONSOLES[console]}</h3><ul class="camp">{"".join(places)}</ul>'
+
+
+def by_console(apps: list, language: str, catalog: dict, known: dict, home: str, level: int = 3) -> str:
+    """The consoles, each with its latest releases and the way to its own list."""
+    parts = []
+    for console, name in CONSOLES.items():
+        if inside := on(apps, console):
+            parts.append(f'<section class="console" id="{console}"><h{level}><a href="{home}apps/{console}/">{name}</a> <small>{len(inside)}</small></h{level}>'
+                         + listing(by_date(inside, console)[:NEW], language, catalog, known, home, css=" short", level=level + 1, console=console)
+                         + f'<p><a class="button" href="{home}apps/{console}/">{catalog["console_see"].replace("{console}", name)}</a></p></section>')
+    return f'<div class="consoles-all">{"".join(parts)}</div>'
 
 
 def console_field(catalog: dict) -> str:
-    """The choice of a console, a row of three; site.js keeps the last one."""
-    options = [("", catalog["console_all"]), *CONSOLES.items()]
-    inside = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if key else " checked"}><span>{name}</span></label>' for key, name in options)
+    """The choice of a console, before the words looked for; site.js keeps the last one."""
+    inside = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if at else " checked"}><span>{name}</span></label>' for at, (key, name) in enumerate(CONSOLES.items()))
     return f'<fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{inside}</fieldset>'
+
+
+def console_links(console: str, apps: list, catalog: dict, home: str) -> str:
+    """The same choice on a console's list: the others' lists."""
+    links = "".join(f'<a href="{home}apps/{key}/" data-console="{key}"{" aria-current=\"page\"" if key == console else ""}>{name}</a>' for key, name in CONSOLES.items() if on(apps, key))
+    return f'<nav class="pick" aria-label="{attribute(catalog["console_label"])}">{links}</nav>'
 
 
 def search_field(catalog: dict) -> str:
@@ -112,7 +128,8 @@ def search_field(catalog: dict) -> str:
 
 def home_page(index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     apps = index["apps"]
-    ready = sum(map(lit, apps))
+    camps = [(console, on(apps, console)) for console in MARKED if on(apps, console)]
+    tents = [lit(app, console) for console, inside in camps for app in inside]
     outside = {"ds": '<a href="https://db.universal-team.net">Universal-DB</a>', "wii": '<a href="https://oscwii.org">Open Shop Channel</a>'}
     return {
         "hero": f'<section class="hero">\n    <h1>{catalog["hero_title"]}</h1>\n    <p class="lede">{catalog["hero_lede"]}</p>\n'
@@ -121,9 +138,9 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
                 f'    <p class="hero-note"><a class="early" href="{home}how/">{catalog["sites_preview"]}</a> <span>{catalog["hero_note"].replace("{n}", str(len(apps)))}</span></p>\n  </section>\n  '
                 + landscape.scene(art.camp(), catalog["scene_label"]),
         "facts": landscape.facts((catalog[f"fact_{key}"], catalog[f"fact_{key}_text"]) for key in ("host", "account", "same")),
-        "new": listing(by_date(apps)[:NEW], language, catalog, known, home),
-        "camp_words": catalog["camp_text"].replace("{n}", f"<b>{ready}</b>").replace("{total}", str(len(apps))),
-        "camp": art.symbols() + rows_of_tents(apps, catalog, home),
+        "new": by_console(apps, language, catalog, known, home),
+        "camp_words": catalog["camp_text"].replace("{n}", f"<b>{sum(tents)}</b>").replace("{total}", str(len(tents))),
+        "camp": art.symbols() + "".join(rows_of_tents(inside, console, catalog, home) for console, inside in camps),
         "answers": answers(catalog),
         "other": fill(catalog["q_other_text"].replace("{ds}", "{{ds}}").replace("{wii}", "{{wii}}"), outside),
     }
@@ -135,17 +152,28 @@ def answers(catalog: dict) -> str:
 
 
 def apps_page(index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
-    apps = index["apps"]
+    """Every console, before any list."""
+    lede = catalog["apps_lede"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_apps"]}</h1>\n    <p class="lede">{lede}</p>\n  </section>',
+        "consoles": by_console(index["apps"], language, catalog, known, home, level=2),
+    }
+
+
+def list_page(index: dict, console: str, language: str, catalog: dict, known: dict, home: str) -> dict:
+    """A console's homebrews, and the filters that make sense there."""
+    apps = on(index["apps"], console)
     chips = [("", catalog["console_all"], len(apps))] + [(key, catalog.get(f"cat_{key}", key), len(inside)) for key, inside in categories(apps, catalog)]
     choice = "".join(f'<label class="chip"><input type="radio" name="category" value="{key}"{"" if key else " checked"}>'
                      f'<span>{name} <small>{number}</small></span></label>' for key, name, number in chips)
     lede = catalog["apps_lede"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
+    only = f'<label class="only"><input type="checkbox" name="state" value="up"><span>{catalog["filter_up"]}</span></label>' if console in MARKED else ""
     return {
-        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_apps"]}</h1>\n    <p class="lede">{lede}</p>\n  </section>',
-        "console_field": console_field(catalog), "search_field": search_field(catalog), "chips": choice,
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["apps_for"].replace("{console}", CONSOLES[console])}</h1>\n    <p class="lede">{lede}</p>\n    {console_links(console, index["apps"], catalog, home)}\n  </section>',
+        "console": console, "only": only, "search_field": search_field(catalog), "chips": choice,
         "found_all": catalog["found"].replace("{n}", f"<b>{len(apps)}</b>"),
         "found_words": attribute(catalog["found"]),
-        "list": listing(by_date(apps), language, catalog, known, home, level=2),
+        "list": listing(by_date(apps, console), language, catalog, known, home, level=2, console=console),
     }
 
 
@@ -204,7 +232,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "styles": f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "",
         "header": landscape.header(site, language, catalog, root, "" if lost else path, latest=versions, github=GITHUB,
                                    links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}#new"), ("nav_how", f"{home}how/")],
-                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "how": "nav_how"}.get(page)),
+                                   cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "how": "nav_how"}.get(page)),
         "footer": landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
             (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}#new"), (catalog["nav_how"], f"{home}how/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
@@ -238,7 +266,8 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
     pictures(out, index, data)
-    paths = ["", "apps/", "how/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
+    consoles = [console for console in CONSOLES if on(index["apps"], console)]
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "how/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
     for language, _, _, _ in LANGUAGES:
         catalog, words = catalogs[language], known[language]
 
@@ -251,6 +280,9 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
 
         write("home", "", lambda home: home_page(index, language, catalog, words, home), catalog["title_home"], catalog["description_home"])
         write("apps", "apps/", lambda home: apps_page(index, language, catalog, words, home), catalog["title_apps"], catalog["description_apps"])
+        for console in consoles:
+            words_of = lambda key: catalog[key].replace("{console}", CONSOLES[console])   # noqa: B023, E731
+            write("list", f"apps/{console}/", lambda home: list_page(index, console, language, catalog, words, home), f'{words_of("apps_for")} · Bivouac', words_of("description_list"))
         write("how", "how/", lambda home: how_page(catalog), catalog["title_how"], catalog["how_lede"])
         write("yours", "yours/", lambda home: yours_page(index, catalog, home), catalog["title_own"], catalog["own_lede"])
         write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "elfldr",
+  "name": "elfldr",
+  "summary": "Waits for ELF programs on the network and starts them",
+  "category": "launchers",
+  "repository": {
+    "id": 784444033,
+    "name": "ps5-payload-dev/elfldr"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "elfldr-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A console where a first ELF loader already runs",
+  "features": [
+    "Stays on while you play and after rest mode",
+    "Keeps running when a program crashes"
+  ],
+  "reviewed": "2026-12-25"
+}
