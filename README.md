@@ -49,7 +49,7 @@ Programs are read, never run. "Up to date" does not mean that a homebrew works, 
 
 - Only homebrew released on GitHub.
 - A system module that is not an `exefs.nsp` (a `.kip`, for instance) is not read.
-- Ports made of a commercial game's recompiled code, custom firmware and tools that serve piracy are not listed ([rules](docs/rules.md)).
+- Ports made of a commercial game's recompiled code, a Switch's custom firmware, and catalogues of copied games are not listed. The tools that unlock a PlayStation are ([rules](docs/rules.md#unlocking-a-playstation)).
 
 ## Run it
 
@@ -67,7 +67,8 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 |---|---|
 | [`apps/`](apps/) | the sheets, one per homebrew |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
-| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `table.py`, `build_site.py` and `check_site.py` (the site), `source.py` (makes and checks a source in the open format), `own_source.py` (Bivouac's own) |
+| [`left-out.json`](left-out.json) | the repositories a person read and did not keep |
+| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `discover.py` (finds projects to read), `table.py`, `build_site.py` and `check_site.py` (the site), `source.py` (makes and checks a source in the open format), `own_source.py` (Bivouac's own) |
 | [`site/`](site/) | the website: pages, look, texts and the summaries' translations |
 | [`library/boreale-site`](https://github.com/boreale-labs/boreale-site) | what Boréale's sites share, a submodule |
 | [`docs/`](docs/) | the rules and the formats |

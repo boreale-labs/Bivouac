@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "prosperostore",
+  "name": "ProsperoStore",
+  "summary": "Finds, installs and updates PS5 homebrew from prosperostore.net",
+  "category": "stores",
+  "repository": {
+    "id": 1402244691,
+    "name": "darkxex/ProsperoStore"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99000.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Installs, updates and uninstalls have run on firmware 6.02 and 12.70."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and an ELF loader",
+  "know": "An alpha. The apps come from their own authors.",
+  "features": [
+    "Checks each download against a signed list",
+    "Removes an app and keeps its data",
+    "Search and sorting"
+  ],
+  "goes_with": [
+    "shadowmountplus",
+    "elfldr"
+  ],
+  "reviewed": "2026-12-25"
+}

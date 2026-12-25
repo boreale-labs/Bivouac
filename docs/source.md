@@ -79,6 +79,7 @@ Every path is relative to the card's root, without `..`, a drive or a backslash.
 | `risks[]` | `kind` (`brick`, `security`, `crash`), `what` can happen, how to `protect` oneself, and the proof (`quote`, `source`, `date`). An empty list: somebody looked and found none. Absent: nobody looked |
 | `links` | other homebrew, an object of lists: `needs`, `works_with`, `conflicts`, `replacements`, `replaces`, `similar`, `versions` (the same project on another console)… Each link has the `id` of a homebrew of the same source, or a `name` and maybe a `url`. In `needs`, `{"any": […]}` means that one of them is enough |
 | `owner` | who publishes it: `login` |
+| `closed` | `true` when its source code is not public |
 | `repository` | `host` (`github.com` when absent), `id` (the host's own number), `name`, `url`. The pair (`host`, `id`) recognises a project across two sources |
 | `pictures` | `icon` and `shots[]`, with their `file` and, for a capture, a `small` one, `width` and `height` |
 | `category`, `needs`, `know`, `features`, `controls`, `quality`, `upkeep`… | as in Bivouac's index: [the formats](format.md) |

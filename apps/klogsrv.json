@@ -22,6 +22,9 @@
   ],
   "needs": "An ELF loader",
   "know": "It listens on port 3232.",
+  "goes_with": [
+    "elfldr"
+  ],
   "touches": {
     "read": "c1b64bd3d3b069a09b1a173a82858cba97a5656f",
     "changes": [],

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ps5-dump-forge",
+  "name": "PS5 Dump Forge",
+  "summary": "Converts, packs and edits the copies of the user's games",
+  "category": "files",
+  "repository": {
+    "id": 1407783237,
+    "name": "quer3q/ps5-dump-forge"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-dump-forge-*-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Converts between folders, disk images and packages",
+    "Checks and compares copies",
+    "Also runs on Windows, macOS and Linux"
+  ],
+  "goes_with": [
+    "elfldr"
+  ],
+  "touches": {
+    "read": "f75106cb8a36672e942904c05e586947765f27be",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "ps5/installer.c#L144"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}
