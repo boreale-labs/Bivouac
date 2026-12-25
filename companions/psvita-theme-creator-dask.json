@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psvita-theme-creator-dask",
+  "name": "PS Vita Theme Creator by Dask Gaming",
+  "summary": "Creates and edits themes for the Vita, with an icon editor",
+  "repository": {
+    "id": 1182108179,
+    "name": "DaskGaming/PSVitaThemeCreatorbyDaskGaming"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSVitaThemeCreatorbyDaskGaming.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

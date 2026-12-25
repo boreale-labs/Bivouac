@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "psvita-theme-builder",
+  "name": "PsVitaThemeBuilder",
+  "summary": "Creates themes for the Vita",
+  "repository": {
+    "id": 207515462,
+    "name": "trampitax/PsVitaThemeBuilder"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PsVitaThemeBuilder.jar"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PsVitaThemeBuilder.jar"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PsVitaThemeBuilder.jar"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

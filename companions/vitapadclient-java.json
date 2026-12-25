@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "vitapadclient-java",
+  "name": "VitaPadClient Java",
+  "summary": "Makes the Vita a controller for the computer, over Wi-Fi",
+  "repository": {
+    "id": 66207400,
+    "name": "UltiNaruto/VitaPadClient-java"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "VitaPadClient.jar"
+    },
+    {
+      "runs_on": "macos",
+      "file": "VitaPadClient.jar"
+    },
+    {
+      "runs_on": "linux",
+      "file": "VitaPadClient.jar"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "The VitaPad homebrew on the Vita"
+}

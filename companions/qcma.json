@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "qcma",
+  "name": "QCMA",
+  "summary": "Replaces Sony's Content Manager, to copy games, saves and media to a Vita",
+  "repository": {
+    "id": 12042961,
+    "name": "codestation/qcma"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Qcma_setup-*.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Qcma_*.dmg"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

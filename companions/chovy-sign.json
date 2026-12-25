@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "chovy-sign",
+  "name": "Chovy-Sign",
+  "summary": "Signs PSP and PS1 games, so that a Vita that is not modified runs them",
+  "repository": {
+    "id": 202898005,
+    "name": "LiEnby/chovy-sign"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ChovySign2-GUI-Windows-x86_64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ChovySign2-GUI-Mac-Universal2.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ChovySign2-GUI-Linux-x86_64.tar.gz"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "An official PSP or PS1 game, bought or free, on the console",
+  "warns": [
+    "copies",
+    "keys"
+  ]
+}

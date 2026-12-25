@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "auto-h-encore",
+  "name": "auto h-encore",
+  "summary": "Prepares the h-encore exploit on a computer, from start to finish",
+  "repository": {
+    "id": 139367830,
+    "name": "noahc3/auto-h-encore"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "auto.h-encore.*.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "know": "Its author has stopped working on it, and advises Final h-encore.",
+  "warns": [
+    "fetches"
+  ]
+}
