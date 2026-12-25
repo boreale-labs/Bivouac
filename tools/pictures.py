@@ -71,6 +71,9 @@ def icon(data: bytes, path: Path) -> int | None:
     image = opened(data)
     if box := image.getchannel("A").getbbox():
         image = image.crop(box)
+    # A wide picture with no hole in it is cut to its middle: small, its sides would only make it smaller.
+    if image.getchannel("A").getextrema()[0] == 255 and max(image.size) <= 2 * min(image.size):
+        image = ImageOps.fit(image, (min(image.size),) * 2)
     side = max(image.size)
     square = Image.new("RGBA", (side, side))
     square.paste(image, ((side - image.width) // 2, (side - image.height) // 2))

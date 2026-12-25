@@ -4,6 +4,8 @@ tile that stands for its category (docs of the look: boreale-site's design.md).
 Flat shapes, coloured by the classes of boreale-site's landscape.css and of
 site/assets/site.css, so that they follow the visitor's theme.
 """
+import random
+
 from boreale_site import landscape
 
 GROUND = landscape.HORIZON
@@ -55,19 +57,69 @@ def small(lit: bool, size: int = 1) -> str:
     return f'<svg class="tent {name} size-{size}" viewBox="0 0 40 30" aria-hidden="true"><use href="#tent-{name}"/></svg>'
 
 
-def answer(status: str) -> str:
-    """The drawing over a sheet's answer: one tent by the water, lit when its homebrew is up to date."""
-    lit = status == "up-to-date"
-    light = ('<circle class="b-halo" cx="200" cy="96" r="92" fill="url(#b-glow)"/>' if lit else "")
-    window = '<path class="s-window" d="M186 118Q197 92 200 66Q203 92 214 118Z"/>' if lit else ""
-    here = (f'<path class="s-build-2" d="M138 118Q184 84 200 40Q216 84 262 118Z"/><path class="s-build" d="M198.6 30h2.8v14h-2.8z"/>{window}')
-    return ('<svg class="b-answer" viewBox="0 0 400 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
-            '<defs><radialGradient id="b-glow"><stop class="s-glow-in"/><stop class="s-glow-out" offset="1"/></radialGradient></defs>'
-            '<path class="b-far" d="M-200 118V84L-120 60L-60 82L10 48L62 78L96 66L150 96L236 62L276 82L330 40L392 80L460 56L600 96V118Z"/>'
-            '<path class="b-near" d="M-200 118V100Q-60 78 60 102T300 98T600 92V118Z"/>'
-            f'{light}<path class="b-lake" d="M-200 118H600V160H-200Z"/>'
-            f'<g class="b-mirror" transform="matrix(1 0 0 -.5 0 180)">{here}</g>'
-            f'{here}<path class="s-land" d="M70 121Q110 114 150 116H260Q300 114 336 121Q200 128 70 121Z"/></svg>')
+# ---- The top of a sheet: the homebrew's own camp, in the colour of its icon.
+
+LAND = 306                  # where the tent stands, of 360
+
+
+def ridge(rolls: random.Random, step: int, low: int, high: int) -> str:
+    """A line of mountains over the whole drawing, its summits between `low` and `high`."""
+    points, x, up = [], -step, True
+    while x < 1440 + 2 * step:
+        height = rolls.randint(*((low + high) // 2, high) if up else (low, (low + high) // 2))
+        points.append(f"{x} {LAND - height}")
+        x, up = x + rolls.randint(step * 7 // 10, step * 13 // 10), not up
+    return f'M-200 360V{LAND - low}L{"L".join(points)}L1640 360Z'
+
+
+def land(name: str, bright: bool) -> str:
+    """The mountains of one homebrew, always the same for the same name, and its tent: lit when it is up to date."""
+    rolls = random.Random(name)
+    stars = "".join(f'<circle cx="{rolls.randint(0, 1440)}" cy="{rolls.randint(8, 190)}" r="{rolls.choice((.8, 1, 1.4))}"/>' for _ in range(46))
+    far, near = ridge(rolls, 112, 70, 178), ridge(rolls, 88, 18, 74)
+    pines = "".join(landscape.pine(x, height).replace("s-build-2", "l-tree").replace("s-build", "l-tree") for x, height in
+                    ((774 - rolls.randint(0, 14), rolls.randint(46, 62)), (798, rolls.randint(28, 38)), (972 + rolls.randint(0, 16), rolls.randint(38, 56))))
+    pines = f'<g transform="translate(0 {LAND - GROUND})">{pines}</g>'
+    light = (f'<circle class="b-halo" cx="884" cy="{LAND - 26}" r="96" fill="url(#l-glow)"/>', f'<path class="s-window" d="M871 {LAND}Q881 {LAND - 26} 884 {LAND - 50}Q887 {LAND - 26} 897 {LAND}Z"/>') if bright else ("", "")
+    return ('<svg class="land" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
+            '<defs><radialGradient id="l-glow"><stop class="s-glow-in"/><stop class="s-glow-out" offset="1"/></radialGradient></defs>'
+            f'<g class="l-stars">{stars}</g><path class="l-far" d="{far}"/><path class="l-near" d="{near}"/>{pines}{light[0]}'
+            f'<path class="l-tent" d="M832 {LAND + 4}Q868 {LAND - 28} 884 {LAND - 66}Q900 {LAND - 28} 936 {LAND + 4}Z"/>'
+            f'<path class="l-tree" d="M882.800 {LAND - 74}h2.400v11h-2.400z"/>{light[1]}'
+            f'<path class="l-ground" d="M-200 360V{LAND + 16}Q60 {LAND + 26} 330 {LAND + 14}T884 {LAND}T1640 {LAND + 22}V360Z"/></svg>')
+
+
+# ---- What a homebrew can reach, drawn on a console.
+
+_THIN = 'fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'
+# In the screen, two rows of three; round the console, where the thing is.
+REACH = {
+    "titles": f'<path {_THIN} d="M170 98h24v24h-24zM176 128h12"/>',
+    "programs": f'<path {_THIN} d="M226 96h28v20h-28zM226 102h28M234 126h20v-14"/>',
+    "accounts": f'<circle {_THIN} cx="298" cy="103" r="7"/><path {_THIN} d="M285 126c1-12 25-12 26 0"/>',
+    "activity": f'<circle {_THIN} cx="182" cy="172" r="13"/><path {_THIN} d="M182 164v8l6 4"/>',
+    "capture": f'<path {_THIN} d="M225 163h7l4-5h9l4 5h7v21h-31z"/><circle {_THIN} cx="240.500" cy="173" r="5"/>',
+    "clocks": f'<path {_THIN} d="M285 181a14 14 0 1 1 26 0M298 175l6-8"/>',
+    "brightness": f'<rect {_THIN} x="128" y="66" width="224" height="148" rx="9"/>',
+    "network": f'<path {_THIN} d="M210 26a42 42 0 0 1 60 0M222 37a26 26 0 0 1 36 0"/><circle cx="240" cy="46" r="3.500" fill="currentColor"/>',
+    "nearby": f'<path {_THIN} d="M28 116a34 34 0 0 0 0 48M14 104a52 52 0 0 0 0 72"/>',
+    "controllers": ('<path class="r-fill" fill="currentColor" d="M112 58H82a34 34 0 0 0-34 34v96a34 34 0 0 0 34 34h30zM368 58h30a34 34 0 0 1 34 34v96a34 34 0 0 1-34 34h-30z"/>'
+                    f'<circle {_THIN} cx="81" cy="100" r="12"/><circle {_THIN} cx="399" cy="164" r="12"/>'
+                    '<g fill="currentColor"><circle cx="81" cy="148" r="4"/><circle cx="81" cy="172" r="4"/><circle cx="69" cy="160" r="4"/><circle cx="93" cy="160" r="4"/>'
+                    '<circle cx="399" cy="88" r="4"/><circle cx="399" cy="112" r="4"/><circle cx="387" cy="100" r="4"/><circle cx="411" cy="100" r="4"/></g>'),
+    "power": f'<path {_THIN} d="M140 46h26"/><path {_THIN} d="M147 23a8.500 8.500 0 1 0 12 0M153 17v10"/>',
+    "nfc": f'<path {_THIN} d="M452 152a18 18 0 0 1 0 24M463 144a32 32 0 0 1 0 40"/>',
+    "usb": f'<path {_THIN} d="M226 234h28M240 234v32M240 252l-10-7v-4M240 258l10-7v-4"/><circle cx="240" cy="268" r="4" fill="currentColor"/>',
+    "card": f'<path {_THIN} d="M322 234v28a5 5 0 0 0 5 5h20a5 5 0 0 0 5-5v-28M329 243v7M337 243v7M345 243v7"/>',
+}
+
+
+def console(reached: set, label: str) -> str:
+    """A console whose lit parts are those of `reached`. Not any maker's: two grips, a screen."""
+    parts = "".join(f'<g class="r r-{key}{" on" if key in reached else ""}">{REACH[key]}</g>' for key in REACH)
+    return (f'<svg class="reach" viewBox="0 0 480 280" role="img" aria-label="{label}">'
+            '<path class="r-body" d="M82 54h316a38 38 0 0 1 38 38v96a38 38 0 0 1-38 38H82a38 38 0 0 1-38-38V92a38 38 0 0 1 38-38Z"/>'
+            f'<rect class="r-screen" x="128" y="66" width="224" height="148" rx="9"/>{parts}</svg>')
 
 
 # ---- The tiles: one drawing a category, ours, since a homebrew's icon is its author's.

@@ -1,0 +1,130 @@
+"""What the site's pages share (build_site.py, sheet_page.py): how a size, a day
+or a number is written, a homebrew's icon and answer, and the list of homebrews.
+"""
+import html
+import sys
+from datetime import date
+from urllib.parse import quote, urlparse
+
+import boreale_site as boreale
+import site_art as art
+from boreale_site import folder
+
+GITHUB = "https://github.com/boreale-labs/Bivouac"
+CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02"}
+STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
+
+
+def text(value) -> str:
+    return html.escape(str(value), quote=True)
+
+
+def size(number: int, language: str) -> str:
+    """A file's size as the language writes it."""
+    units = {"fr": ("Ko", "Mo"), "fr-CA": ("Ko", "Mo"), "ru": ("КБ", "МБ")}.get(language, ("KB", "MB"))
+    amount, unit = (number / 1024, units[0]) if number < 1024 * 1024 else (number / 1024 / 1024, units[1])
+    written = f"{amount:.0f}" if amount >= 100 or unit == units[0] else f"{amount:.1f}"
+    return (written if language in ("en-US", "es-419", "ja", "ko", "zh-Hans", "zh-Hant") else written.replace(".", ",")) + f"\u00a0{unit}"
+
+
+def number(value: int, language: str) -> str:
+    """A whole number, its thousands apart as the language does."""
+    mark = {"en-US": ",", "es-419": ",", "ja": ",", "ko": ",", "zh-Hans": ",", "zh-Hant": ",",
+            "fr": "\u202f", "fr-CA": "\u00a0", "ru": "\u00a0", "es": "\u00a0"}.get(language, ".")
+    return f"{value:,}".replace(",", mark)
+
+
+def when(day: str, language: str) -> str:
+    """A day, which site.js says from today where it is close."""
+    return f'<time datetime="{text(day)}">{boreale.day(date.fromisoformat(day), language)}</time>'
+
+
+def link(address: str) -> str:
+    """An address of the index, only if it is GitHub's: nothing else is ever linked from a sheet."""
+    if urlparse(address).scheme != "https" or urlparse(address).hostname != "github.com":
+        sys.exit(f"build_site: {address} is not GitHub's")
+    return text(address)
+
+
+def newest(app: dict) -> dict:
+    return max(app["files"], key=lambda file: file["date"])
+
+
+def by_date(apps: list) -> list:
+    """The latest release first, then by name; Boréale's own like the others."""
+    return sorted(sorted(apps, key=lambda app: app["name"].lower()), key=lambda app: newest(app)["date"], reverse=True)
+
+
+def lit(app: dict) -> bool:
+    """A tent is lit when all its files are up to date."""
+    return all(file["status"] == "up-to-date" for file in app["files"])
+
+
+def author(app: dict, catalog: dict) -> str:
+    return catalog["by_us"] if app.get("ours") else catalog["by"].replace("{author}", text(app["repository"]["name"].split("/")[0]))
+
+
+def said(app: dict, known: dict, language: str, field: str = "summary") -> str:
+    """What the sheet says, in the page's language, or in English and marked so."""
+    english = app[field]
+    if language == "en-US" or english in known:
+        return text(known.get(english, english))
+    return f'<span lang="en">{text(english)}</span>'
+
+
+def state(status: str, catalog: dict, before: str = "") -> str:
+    kind = STATES.get(status, "unknown")
+    return f'<span class="state {kind}"><i aria-hidden="true"></i>{before}{catalog[f"state_{kind}"]}</span>'
+
+
+def states(app: dict, catalog: dict) -> str:
+    """A homebrew's answer; one for each console when they differ."""
+    if len({file["status"] for file in app["files"]}) == 1:
+        return state(app["files"][0]["status"], catalog)
+    return "".join(state(file["status"], catalog, f"{CONSOLES[file['console']]}: ") for file in app["files"])
+
+
+def site_root(home: str, language: str) -> str:
+    """The way to the site's root, from the way to the language's own pages."""
+    return home.removesuffix(folder(language))
+
+
+def tint(app: dict) -> str:
+    """The class of a homebrew's colour: its icon's, or its category's."""
+    icon = (app.get("pictures") or {}).get("icon")
+    if not icon:
+        return f"c-{app['category']}"
+    return "h-grey" if icon["hue"] is None else f"h-{icon['hue']}"
+
+
+def tile(app: dict, root: str, css: str = "") -> str:
+    """A homebrew's icon, or its category's drawing when it has none to show."""
+    icon = (app.get("pictures") or {}).get("icon")
+    if not icon:
+        return art.tile(app["category"], css)
+    side, late = (128, "") if css else (56, ' loading="lazy"')
+    return f'<img class="tile logo{" " + css if css else ""}" src="{root}{text(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
+
+
+def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3) -> str:
+    file = newest(app)
+    consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
+    data = {"id": app["id"], "category": app["category"], "date": file["date"],
+            "words": " ".join([app["name"], app["repository"]["name"], app["summary"], known.get(app["summary"], "")]).lower(),
+            "downloads": (app.get("life") or {}).get("downloads", 0),
+            **{one["console"]: STATES.get(one["status"], "unknown") for one in app["files"]}}
+    attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
+    return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}'
+            f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
+            f'<p>{said(app, known, language)}</p></div>'
+            f'<div class="app-state">{states(app, catalog)}<small class="consoles">{consoles}</small></div>'
+            f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small></li>')
+
+
+def listing(apps: list, *arguments, css: str = "", level: int = 3) -> str:
+    return f'<ul class="apps{css}">' + "\n".join(row(app, *arguments, level=level) for app in apps) + "</ul>"
+
+
+def form(template: str, **fields) -> str:
+    """One of the repository's issue forms, already told which homebrew."""
+    return f"{GITHUB}/issues/new?template={template}.yml" + "".join(f"&amp;{key}={quote(value)}" for key, value in fields.items())

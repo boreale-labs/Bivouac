@@ -9,31 +9,28 @@ search engines, SITE_OFFLINE=1 asks nothing of GitHub about the menu's versions.
 
 Python's standard library and library/boreale-site only.
 """
-import html
 import json
 import os
 import re
 import shutil
 import sys
 from datetime import date
-from itertools import groupby
 from pathlib import Path
-from urllib.parse import quote, urlparse
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import boreale_site as boreale  # noqa: E402
 import site_art as art  # noqa: E402
+import sheet_page  # noqa: E402
 from boreale_site import CODES, LANGUAGES, attribute, fill, folder, html_lang, landscape  # noqa: E402
+from site_parts import CONSOLES, GITHUB, STATES, by_date, form, listing, lit, state, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
-GITHUB = "https://github.com/boreale-labs/Bivouac"
 ADDRESS = "https://bivouac.boreale.dev/"
 ENTRY = {"key": "bivouac", "name": "Bivouac", "url": ADDRESS, "utm": "bivouac", "repo": None, "status": "preview"}
-CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02"}
-STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
-NEW, ALSO = 8, 4            # homebrews in "Released recently", and beside a sheet
+NEW = 8                     # homebrews in "Released recently"
 # A catalogue's summaries come from another language's when it has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
 
@@ -77,89 +74,7 @@ def read(data: Path) -> dict:
     return index
 
 
-# ---- Small things.
-
-def text(value) -> str:
-    return html.escape(str(value), quote=True)
-
-
-def size(number: int, language: str) -> str:
-    """A file's size as the language writes it."""
-    units = {"fr": ("Ko", "Mo"), "fr-CA": ("Ko", "Mo"), "ru": ("КБ", "МБ")}.get(language, ("KB", "MB"))
-    amount, unit = (number / 1024, units[0]) if number < 1024 * 1024 else (number / 1024 / 1024, units[1])
-    written = f"{amount:.0f}" if amount >= 100 or unit == units[0] else f"{amount:.1f}"
-    return (written if language in ("en-US", "es-419", "ja", "ko", "zh-Hans", "zh-Hant") else written.replace(".", ",")) + f"\u00a0{unit}"
-
-
-def when(day: str, language: str) -> str:
-    """A day, which site.js says from today where it is close."""
-    return f'<time datetime="{text(day)}">{boreale.day(date.fromisoformat(day), language)}</time>'
-
-
-def link(address: str) -> str:
-    """An address of the index, only if it is GitHub's: nothing else is ever linked from a sheet."""
-    if urlparse(address).scheme != "https" or urlparse(address).hostname != "github.com":
-        sys.exit(f"build_site: {address} is not GitHub's")
-    return text(address)
-
-
-def newest(app: dict) -> dict:
-    return max(app["files"], key=lambda file: file["date"])
-
-
-def by_date(apps: list) -> list:
-    """The latest release first, then by name; Boréale's own like the others."""
-    return sorted(sorted(apps, key=lambda app: app["name"].lower()), key=lambda app: newest(app)["date"], reverse=True)
-
-
-def lit(app: dict) -> bool:
-    """A tent is lit when all its files are up to date."""
-    return all(file["status"] == "up-to-date" for file in app["files"])
-
-
-def author(app: dict, catalog: dict) -> str:
-    return catalog["by_us"] if app.get("ours") else catalog["by"].replace("{author}", text(app["repository"]["name"].split("/")[0]))
-
-
-def said(app: dict, known: dict, language: str, field: str = "summary") -> str:
-    """What the sheet says, in the page's language, or in English and marked so."""
-    english = app[field]
-    if language == "en-US" or english in known:
-        return text(known.get(english, english))
-    return f'<span lang="en">{text(english)}</span>'
-
-
-def state(status: str, catalog: dict, before: str = "") -> str:
-    kind = STATES.get(status, "unknown")
-    return f'<span class="state {kind}"><i aria-hidden="true"></i>{before}{catalog[f"state_{kind}"]}</span>'
-
-
-def states(app: dict, catalog: dict) -> str:
-    """A homebrew's answer; one for each console when they differ."""
-    if len({file["status"] for file in app["files"]}) == 1:
-        return state(app["files"][0]["status"], catalog)
-    return "".join(state(file["status"], catalog, f"{CONSOLES[file['console']]}: ") for file in app["files"])
-
-
 # ---- The lists.
-
-def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3) -> str:
-    file = newest(app)
-    consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
-    data = {"id": app["id"], "category": app["category"], "date": file["date"],
-            "words": " ".join([app["name"], app["repository"]["name"], app["summary"], known.get(app["summary"], "")]).lower(),
-            **{one["console"]: STATES.get(one["status"], "unknown") for one in app["files"]}}
-    attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
-    return (f'<li class="app"{attributes}>{art.tile(app["category"])}'
-            f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
-            f'<p>{said(app, known, language)}</p></div>'
-            f'<div class="app-state">{states(app, catalog)}<small class="consoles">{consoles}</small></div>'
-            f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small></li>')
-
-
-def listing(apps: list, *arguments, css: str = "", level: int = 3) -> str:
-    return f'<ul class="apps{css}">' + "\n".join(row(app, *arguments, level=level) for app in apps) + "</ul>"
-
 
 def categories(apps: list, catalog: dict) -> list:
     """[(category, its homebrews)] in the order of their names in the page's language."""
@@ -234,129 +149,6 @@ def apps_page(index: dict, language: str, catalog: dict, known: dict, home: str)
     }
 
 
-def downloads(app: dict, catalog: dict) -> str:
-    """The way to each file, at its author's: one button when both consoles have the same."""
-    if len({file["url"] for file in app["files"]}) == 1:
-        return f'<a class="button primary" href="{link(app["files"][0]["url"])}">{catalog["download"]}</a>'
-    return "".join(f'<a class="button primary" href="{link(file["url"])}">{catalog["download_for"].replace("{console}", CONSOLES[file["console"]])}</a>'
-                   for file in app["files"])
-
-
-def hash_row(file: dict, catalog: dict, name: str = "") -> str:
-    digest = text(file["sha256"])
-    return (f'<div class="hash">{f"<strong>{name}</strong>" if name else ""}<code>{digest}</code>'
-            f'<button class="copy" type="button" data-copy="{digest}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["copy"]}</button></div>')
-
-
-def facts_of(app: dict, language: str, catalog: dict) -> list:
-    """What the sheet says of the file, each with where it comes from."""
-    files, repository = app["files"], app["repository"]
-    different = {file["url"]: file for file in files}
-    name = lambda file: CONSOLES[file["console"]] if len(different) > 1 else ""   # noqa: E731
-    built = {file["status"]: catalog[f'built_{STATES.get(file["status"], "unknown")}'] for file in files}
-    found = [(catalog["built"], "".join(f"<p>{line}</p>" for line in built.values()) + programs(files, catalog)),
-             (catalog["console"], catalog["console_both" if len(files) > 1 else f'console_{files[0]["console"]}'])]
-    same = all(file["digest_published"] for file in files)
-    found.append((catalog["hash"].replace("SHA-256", '<span class="whole">SHA-256</span>'), "".join(hash_row(file, catalog, name(file)) for file in different.values())
-                  + f'<p>{catalog["hash_same" if same else "hash_own"]}</p>'))
-    if all(file.get("attested") for file in files):
-        found.append((catalog["attested"], catalog["attested_text"]))
-    licence = repository["license"]
-    found.append((catalog["licence"], text(licence) if licence and licence != "other" else catalog["licence_other" if licence else "licence_none"]))
-    upkeep = catalog["upkeep_text"].replace("{release}", when(newest(app)["date"], language)).replace("{code}", when(repository["pushed"], language))
-    found.append((catalog["upkeep"], f"<p>{upkeep}</p>" + (f'<p>{catalog["upkeep_archived"]}</p>' if repository["archived"] else "")))
-    return found
-
-
-def programs(files: list, catalog: dict) -> str:
-    """The programs read, when there are several: which one has the mark, which does not."""
-    marks = {"current": "up", "old": "risk"}
-    found = {program["path"]: marks.get(program["mark"], "unknown") for file in files for program in file["programs"]}
-    if len(found) < 2:
-        return ""
-    lines = "".join(f'<li><span class="state {kind}"><i aria-hidden="true"></i><span class="sr">{catalog[f"state_{kind}"]}</span></span><code>{text(path)}</code></li>'
-                    for path, kind in found.items())
-    return f'<details class="programs"><summary>{catalog["programs"].replace("{n}", str(len(found)))}</summary><ul>{lines}</ul></details>'
-
-
-def pieces(block: dict) -> str:
-    """A block's text: ours are the only tags in it, whatever the index holds."""
-    tags = {"strong": "strong", "code": "code"}
-    return "".join(f"<{tag}>{text(span['text'])}</{tag}>" if (tag := tags.get(span.get("style"))) else text(span["text"]) for span in block["spans"])
-
-
-def notes_of(file: dict, catalog: dict) -> str:
-    page = f'<p><a href="{link(file["page"])}">{catalog["notes_link"]}</a></p>'
-    if not file.get("notes_blocks"):
-        return f'<p class="section-text">{catalog["notes_none"]}</p>{page}'
-    parts = []
-    # The points that follow each other are one list, and so are the steps.
-    for kind, inside in groupby(file["notes_blocks"], key=lambda block: block["kind"]):
-        blocks = list(inside)
-        lines = [pieces(block) for block in blocks]
-        if kind == "point":
-            parts.append(f'<ul>{"".join(f"<li>{line}</li>" for line in lines)}</ul>')
-        elif kind == "step":
-            items = "".join(f'<li value="{int(block["number"])}">{line}</li>' for block, line in zip(blocks, lines))
-            parts.append(f"<ol>{items}</ol>")
-        else:
-            parts += [f'<p class="notes-title">{line}</p>' if kind == "title" else f"<p>{line}</p>" for line in lines]
-    # In whatever language its author wrote it.
-    return f'<blockquote class="notes" lang="und" translate="yes">{"".join(parts)}</blockquote>{page}'
-
-
-def versions_of(app: dict, language: str, catalog: dict) -> str:
-    found = {one["page"]: one for file in app["files"] for one in file.get("versions") or [file]}
-    lines = sorted(found.values(), key=lambda one: one["date"], reverse=True)[:5]
-    return '<ol class="versions">' + "".join(
-        f'<li><a href="{link(one["page"])}">{text(one["version"])}</a>{f" <em>{catalog["early"]}</em>" if one["prerelease"] else ""}'
-        f'{when(one["date"], language)}</li>' for one in lines) + "</ol>"
-
-
-def form(template: str, **fields) -> str:
-    """One of the repository's issue forms, already told which homebrew."""
-    return f"{GITHUB}/issues/new?template={template}.yml" + "".join(f"&amp;{key}={quote(value)}" for key, value in fields.items())
-
-
-def sheet_page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
-    file, files = newest(app), app["files"]
-    different = {one["url"]: one for one in files}
-    kinds = {one["status"] for one in files}
-    worst = next(status for status in ("may-crash", "not-verifiable", "up-to-date") if status in kinds)
-    consoles = ", ".join(CONSOLES[one["console"]] for one in files)
-    read_on = catalog["answer_read"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
-    needs = f'<p class="needs">{catalog["needs"].replace("{what}", said({**app, "needs": app["needs"]}, known, language, "needs"))}</p>' if app.get("needs") else ""
-    early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
-    # The one answer, or each console's.
-    if len(kinds) == 1:
-        words = f'<h2>{state(worst, catalog)}</h2><p class="on">{consoles}</p><p>{catalog[f"state_{STATES[worst]}_text"]}</p>'
-    else:
-        words = "".join(f'<h2>{state(one["status"], catalog, CONSOLES[one["console"]] + ": ")}</h2><p>{catalog[f"state_{STATES[one["status"]]}_text"]}</p>' for one in files)
-    also = [one for one in by_date(index["apps"]) if one["category"] == app["category"] and one["id"] != app["id"]][:ALSO]
-    category = catalog.get(f'cat_{app["category"]}', app["category"])
-    return {
-        "hero": f'''<section class="hero hero-inner sheet">
-    <div class="sheet-who">
-      <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/?category={app["category"]}">{category}</a></p>
-      <div class="who">{art.tile(app["category"], "large")}<div><h1>{text(app["name"])}</h1>
-        <p>{author(app, catalog)}, {catalog["version"].replace("{version}", text(file["version"]))}{early}</p></div></div>
-      <p class="lede">{said(app, known, language)}</p>
-      {needs}
-      <div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>
-      <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
-    </div>
-    <div class="answer {STATES[worst]}">{art.answer(worst)}<div class="answer-words">{words}<p class="read">{read_on}</p></div></div>
-  </section>''',
-        "file_facts": landscape.rows(facts_of(app, language, catalog)),
-        "notes_heading": catalog["notes_title"].replace("{version}", text(file["version"])),
-        "notes_lede": f'<p>{catalog["notes_text"]}</p>' if file.get("notes_blocks") else "",
-        "notes": notes_of(file, catalog), "versions": versions_of(app, language, catalog),
-        "also": f'<section class="section" id="also">\n    <div class="section-head"><h2>{catalog["also_title"]}</h2></div>\n    '
-                f'{listing(also, language, catalog, known, home)}\n  </section>' if also else "",
-        "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
-    }
-
-
 def how_page(catalog: dict) -> dict:
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_how"]}</h1>\n    <p class="lede">{catalog["how_lede"]}</p>\n  </section>',
@@ -408,7 +200,8 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": site.share_image(language, catalog["title_home"]),
         "indexing": site.indexing(language, path, hidden), "theme": landscape.theme(root if page == "home" else None),
-        "skip": site.skip(catalog), "sky": landscape.sky() if page == "home" else site.sky(), "audience": site.audience(root),
+        "skip": site.skip(catalog), "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root),
+        "styles": f'<link rel="stylesheet" href="{root}assets/sheet.css">' if page == "sheet" else "",
         "header": landscape.header(site, language, catalog, root, "" if lost else path, latest=versions, github=GITHUB,
                                    links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}#new"), ("nav_how", f"{home}how/")],
                                    cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "how": "nav_how"}.get(page)),
@@ -422,14 +215,29 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     return site.links_out(fill(template, everything))
 
 
-def build(out: Path, index: dict, url: str = None) -> list:
-    """The whole site in `out`; the paths of its pages, in each language."""
+def pictures(out: Path, index: dict, data: Path) -> None:
+    """The icons and captures the index names, from beside it; one that is not there is not shown."""
+    for app in index["apps"]:
+        found = app.get("pictures") or {}
+        there = lambda one: one and all(re.fullmatch(r"pictures/[\w-]+/[\w-]+\.webp", one[key]) and (data / one[key]).is_file()   # noqa: E731
+                                        for key in ("file", "small") if key in one)
+        kept = {"icon": found.get("icon") if there(found.get("icon")) else None, "shots": [shot for shot in found.get("shots") or [] if there(shot)]}
+        app["pictures"] = kept if kept["icon"] or kept["shots"] else None
+        for one in filter(None, [kept["icon"], *kept["shots"]]):
+            for path in {one["file"], one.get("small", one["file"])}:
+                (out / path).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(data / path, out / path)
+
+
+def build(out: Path, index: dict, data: Path, url: str = None) -> list:
+    """The whole site in `out`, from the index and the pictures of `data`; the paths of its pages, in each language."""
     site, catalogs, known = site_of(url), texts(), summaries()
     versions = boreale.latest_versions(sites=site.groups)
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
+    pictures(out, index, data)
     paths = ["", "apps/", "how/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
     for language, _, _, _ in LANGUAGES:
         catalog, words = catalogs[language], known[language]
@@ -448,7 +256,7 @@ def build(out: Path, index: dict, url: str = None) -> list:
         write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")
         for app in index["apps"]:
             summary = words.get(app["summary"], app["summary"])
-            write("sheet", f"app/{app['id']}/", lambda home: sheet_page(app, index, language, catalog, words, home),
+            write("sheet", f"app/{app['id']}/", lambda home: sheet_page.page(app, index, language, catalog, words, home),
                   f"{app['name']} · Bivouac", f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.")
     (out / "sitemap.xml").write_text(site.sitemap(paths), encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")
@@ -465,8 +273,9 @@ def build(out: Path, index: dict, url: str = None) -> list:
 def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    out, index = Path(sys.argv[1]), read(Path(sys.argv[2]))
-    paths = build(out, index)
+    out, data = map(Path, sys.argv[1:])
+    index = read(data)
+    paths = build(out, index, data)
     total = sum(path.stat().st_size for path in out.rglob("*") if path.is_file())
     print(f"build_site: {len(paths) * len(CODES)} pages, {len(index['apps'])} homebrews of {index['date']}, {total / 1e6:.1f} MB in {out}")
 
