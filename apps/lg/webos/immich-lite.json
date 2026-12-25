@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "immich-lite",
+  "name": "immich lite",
+  "summary": "Shows the photos and videos of your Immich server on LG TVs from 2016 to 2019",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1414743884,
+    "name": "cgbeaulieu/immich-lite"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cgbeaulieu.immichlite.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "an LG TV with webOS 3 or 4"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Made for the old web engine of these TVs",
+    "Sign-in from a phone, with a QR code"
+  ],
+  "shots_elsewhere": "https://github.com/cgbeaulieu/immich-lite#readme",
+  "reviewed": "2026-12-25"
+}

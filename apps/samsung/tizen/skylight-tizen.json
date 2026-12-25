@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "skylight-tizen",
+  "name": "Skylight",
+  "summary": "Home screen without ads, under a sky that follows the time of day",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1434589385,
+    "name": "SaudSatopay/skylight-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Skylight.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested on a TV of 2025, with Tizen 9.",
+  "features": [
+    "Comes back when an app closes",
+    "Opens with the Home button and when the TV starts"
+  ],
+  "shots_elsewhere": "https://github.com/SaudSatopay/skylight-tizen#readme",
+  "reviewed": "2026-12-25"
+}

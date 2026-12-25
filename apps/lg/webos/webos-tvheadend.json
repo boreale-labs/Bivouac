@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webos-tvheadend",
+  "name": "TVHeadend for webOS",
+  "summary": "Watches and records the TV channels of your TVHeadend server",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 328270216,
+    "name": "WillinuX-Code/webos-tvheadend"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.willinux.tvh.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Programme guide",
+    "Records a programme now or later"
+  ],
+  "shots_elsewhere": "https://github.com/WillinuX-Code/webos-tvheadend#readme",
+  "reviewed": "2026-12-25"
+}

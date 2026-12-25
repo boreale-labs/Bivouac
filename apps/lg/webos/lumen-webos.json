@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "lumen-webos",
+  "name": "Lumen",
+  "summary": "Home screen made to stay smooth on TVs with a weak graphics chip",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1413024268,
+    "name": "ammar027/lumen-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ammar027.lumen_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "(webOS 6 and later)"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Two rows of apps, and the recent ones",
+    "Quick settings panel"
+  ],
+  "shots_elsewhere": "https://github.com/ammar027/lumen-webos#screenshots",
+  "reviewed": "2026-12-25"
+}

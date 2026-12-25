@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "vetro",
+  "name": "Vetro",
+  "summary": "Changes what the Home button opens, remaps the remote and turns off tracking on Samsung TVs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "button-remapping",
+    "tv-privacy"
+  ],
+  "repository": {
+    "id": 1414522157,
+    "name": "andrearicci93/vetro"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "vetro-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Most of it needs root, which works only on some models and firmwares: check yours on the project's page first.",
+  "features": [
+    "Set up from a phone or a computer",
+    "Lists the TV's apps and says which ones track you",
+    "Can block firmware updates"
+  ],
+  "unlocks": true,
+  "shots_elsewhere": "https://github.com/andrearicci93/vetro#readme",
+  "reviewed": "2026-12-25"
+}

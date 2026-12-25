@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "hearth",
+  "name": "Hearth",
+  "summary": "Home screen without ads: your apps, your inputs, a clock and the weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1422984463,
+    "name": "rudra-avatar/Hearth"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tld.my.customlauncher_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3 to 26"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Favourites, hidden apps and themes",
+    "Your own wallpaper or a slideshow",
+    "On a rooted TV, opens with the Home button"
+  ],
+  "shots_elsewhere": "https://github.com/rudra-avatar/Hearth#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "pylon",
+  "name": "Pylon",
+  "summary": "Video player built on VLC's engine",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1471250222,
+    "name": "Native-Webos/vplayer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sostk.vplayer_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "USB drives and shared folders",
+    "DVD images with their menus",
+    "Speed, chapters and repeat"
+  ],
+  "shots": [
+    "app/packaging/screenshots/home.jpg"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "webos-fw-block",
+  "name": "FW Block",
+  "summary": "Blocks LG's firmware updates, so that the TV stays rooted",
+  "category": "system",
+  "purposes": [
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 1464823411,
+    "name": "ohmybahgosh/WEBOS-FW-BLOCK"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.ohmybahgosh.fwblock_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "The TV can still check once, right after a restart.",
+  "features": [
+    "Shows what is blocked, and by what",
+    "Stops a download that starts anyway"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "You need a rooted LG webOS TV with the",
+      "source": "https://github.com/ohmybahgosh/WEBOS-FW-BLOCK/blob/331892af53a211646efe01a7a809022053818827/README.md?plain=1#L89"
+    }
+  ],
+  "shots": [
+    "assets/screenshots/tv-blocked.png",
+    "assets/screenshots/tv-open.png"
+  ],
+  "reviewed": "2026-12-25"
+}

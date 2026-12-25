@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "immich-webos",
+  "name": "immich webOS",
+  "summary": "Shows the photos and videos of your Immich server",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1277742130,
+    "name": "aneeshtigga/immich-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.immich.webos.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "An LG TV running webOS 5.0 or above"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Full-screen slideshow",
+    "Sign-in from a phone, with a QR code"
+  ],
+  "shots_elsewhere": "https://github.com/aneeshtigga/immich-webos#screenshots",
+  "reviewed": "2026-12-25"
+}

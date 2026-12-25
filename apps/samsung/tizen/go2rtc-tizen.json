@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "go2rtc-tizen",
+  "name": "go2rtc for Tizen",
+  "summary": "Watches the cameras of your go2rtc or Frigate server",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1407622863,
+    "name": "Edsol/go2rtc-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "go2rtc-tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "All the cameras in a grid, or one in full screen",
+    "Reconnects when the server comes back"
+  ],
+  "shots": [
+    "docs/screenshots/grid.jpg",
+    "docs/screenshots/settings.jpg"
+  ],
+  "reviewed": "2026-12-25"
+}

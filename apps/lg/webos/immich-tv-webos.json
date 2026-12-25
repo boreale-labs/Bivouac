@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "immich-tv-webos",
+  "name": "Immich TV",
+  "summary": "Browses the photo and video library of your Immich server",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1124879393,
+    "name": "Seeky91/immich-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.seeky91.immichtv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Before webOS 10, your Immich server may need a setting: the project's page explains it.",
+  "features": [
+    "Library day by day, with albums, people and places",
+    "Slideshow of an album, a person or a search",
+    "Sign-in from a phone"
+  ],
+  "shots_elsewhere": "https://github.com/Seeky91/immich-tv-webos#readme",
+  "reviewed": "2026-12-25"
+}

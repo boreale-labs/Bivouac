@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "reolink-viewer",
+  "name": "Reolink Viewer",
+  "summary": "Shows the live picture of your Reolink cameras",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1415592486,
+    "name": "Apps2Samsung/ReolinkViewer"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "ReolinkViewer.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "4.0",
+        "source": "2018 and newer (Tizen 4.0+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For a TV from 2016 or 2017, the release has another file, ReolinkViewer-legacy.wgt.",
+  "features": [
+    "Up to four cameras side by side",
+    "Talks to the camera directly, without a cloud account"
+  ],
+  "reviewed": "2026-12-25"
+}

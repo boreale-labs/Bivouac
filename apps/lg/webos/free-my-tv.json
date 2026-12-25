@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "free-my-tv",
+  "name": "Free My TV",
+  "summary": "Home screen without ads, with your apps, the weather and what is popular",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1426080579,
+    "name": "simbasjungles/free-my-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "FreeMyTV-webos.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "You need an LG TV (webOS 3 or newer)"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "FreeMyTV-tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Suggestions only from the services you have",
+    "One button brings the TV's own home screen back"
+  ],
+  "shots_elsewhere": "https://github.com/simbasjungles/free-my-tv#readme",
+  "reviewed": "2026-12-25"
+}

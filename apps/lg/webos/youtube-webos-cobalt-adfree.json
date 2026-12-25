@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "youtube-webos-cobalt-adfree",
+  "name": "YouTube webOS Cobalt AdFree",
+  "summary": "YouTube without ads, on YouTube's own TV engine",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1292681719,
+    "name": "RF1705/youtube-webos-cobalt-adfree"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Turns the screen off and keeps the sound",
+    "Actions of your choice on the remote's buttons"
+  ],
+  "shots_elsewhere": "https://github.com/RF1705/youtube-webos-cobalt-adfree#readme",
+  "reviewed": "2026-12-25"
+}

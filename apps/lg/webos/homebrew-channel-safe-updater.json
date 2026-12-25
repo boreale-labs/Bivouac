@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "homebrew-channel-safe-updater",
+  "name": "Homebrew Channel Safe Updater",
+  "summary": "Repairs or updates a Homebrew Channel that has lost its root access",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 606593093,
+    "name": "webosbrew/homebrew-channel-safe-updater"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.safeupdate_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "One of its keys opens root access over Telnet without a password: restart the TV when you have finished.",
+  "features": [
+    "Gives Homebrew Channel its root access back",
+    "Installs its latest version"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "recovering broken or potentially-broken Homebrew Channel installations",
+      "source": "https://github.com/webosbrew/homebrew-channel-safe-updater/blob/076ba4cab670cc6491f74876b08596d7730967eb/README.md?plain=1#L4"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
