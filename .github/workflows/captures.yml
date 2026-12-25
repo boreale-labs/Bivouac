@@ -1,0 +1,94 @@
+# Bivouac's own captures (tools/capture.py, tools/captures/): the PC version of
+# a homebrew, built and photographed again when it has a new version. On the
+# `captures` branch, which the daily run reads.
+name: captures
+
+on:
+  workflow_run:
+    workflows: [daily]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: [ "tools/capture.py", "tools/captures/**" ]
+  pull_request:
+    paths: [ "tools/capture.py", "tools/captures/**", ".github/workflows/captures.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: captures-${{ github.event.pull_request.number || 'main' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # Builds and runs other people's code: no secret and no write access here.
+  capture:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-26.04
+    timeout-minutes: 90
+    outputs:
+      changed: ${{ steps.compare.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: ./.github/actions/pillow
+      - name: The index, and the last captures
+        run: |
+          mkdir data last
+          git fetch --quiet --depth 1 origin data
+          git show FETCH_HEAD:index.json > data/index.json
+          if git fetch --quiet --depth 1 origin captures; then
+            git archive FETCH_HEAD | tar -x -C last
+          fi
+      # A pull request makes those whose recipe it changes, or all of them with what they share.
+      - name: Which ones
+        run: |
+          options=(--data data)
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then
+            options+=(--last last)
+          elif git diff --quiet HEAD^1 HEAD -- tools/capture.py tools/captures/common.bash .github/workflows/captures.yml; then
+            mapfile -t ids < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- 'tools/captures/*.sh' | sed 's|^.*/||; s/\.sh$//')
+            [ ${#ids[@]} -eq 0 ] || options+=(--only "${ids[@]}")
+          fi
+          printf '%s\n' "${options[@]}" > options
+      - name: What they need
+        run: |
+          mapfile -t options < options
+          read -ra packages <<< "$(python3 tools/capture.py --packages "${options[@]}")"
+          [ ${#packages[@]} -gt 0 ] || exit 0
+          sudo apt-get update -qq
+          sudo apt-get install -qq --no-install-recommends "${packages[@]}" > /dev/null
+      - name: Take them
+        run: |
+          mapfile -t options < options
+          python3 tools/capture.py out "${options[@]}"
+      - id: compare
+        run: |
+          diff -rq last out || echo "changed=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: captures
+          path: out/
+          retention-days: 7
+
+  publish:
+    needs: capture
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.capture.outputs.changed == 'true'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write   # the captures branch
+      actions: write    # the daily run, that shows them
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: captures
+          path: out
+      - run: tools/publish.sh out "captures $(date -u +%Y-%m-%d)" captures
+      - run: gh workflow run daily.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -219,7 +219,17 @@ class Site(unittest.TestCase):
         self.assertIn('class="sky sky-own h-40"', page)
         self.assertIn('src="../../../pictures/lamp/icon.webp"', page)
         self.assertEqual(page.count('alt="Lamp, capture'), 1)                    # Not the one from elsewhere.
-        self.assertIn("appartiennent à leurs auteurs", page)
+        self.assertIn("retirées dès qu’il le demande", page)
+
+    def test_a_capture_says_who_made_it_and_of_which_version(self):
+        shot = {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630,
+                "page": "https://github.com/example/lamp/blob/HEAD/a.png", "by": "author", "version": "v1", "taken": "2026-05-02", "behind": True}
+        elsewhere = "https://github.com/example/lamp#readme"
+        lamp = app(pictures={"icon": None, "shots": [shot, {**shot, "by": "someone"}], "elsewhere": elsewhere})
+        page = (self.build(lamp, pictures=(shot["file"], shot["small"])) / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        for said in (shot["page"], elsewhere, "v1", 'datetime="2026-05-02"', 'class="late"'):
+            self.assertIn(said, page)
+        self.assertNotIn("someone", page)
 
     def test_a_picture_that_is_not_there_leaves_its_category_drawing(self):
         page = self.sheet(app(pictures={"icon": {"file": "pictures/lamp/icon.webp", "source": None, "hue": None}, "shots": []}))

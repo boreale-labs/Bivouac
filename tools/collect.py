@@ -3,13 +3,13 @@
 and its releases from GitHub, then each release file, downloaded and read
 (tools/programs.py), never run nor kept.
 
-    tools/collect.py <out-dir> [--last <data-dir>] [--only <id> ...]
+    tools/collect.py <out-dir> [--last <data-dir>] [--captures <dir>] [--only <id> ...]
 
 Writes index.json, report.json, history.json, README.md and pictures/
 (docs/format.md; the pictures need Pillow), and new.md: the
 problems the last run did not have, for tools/alert.sh. --last is the data
 branch: a file it already describes, unchanged on GitHub, is not downloaded
-again. Needs GITHUB_TOKEN (public access is enough).
+again. --captures is the captures branch (tools/capture.py). Needs GITHUB_TOKEN (public access is enough).
 
 Exits 1 when a sheet asked for with --only has a problem, or when so many
 sheets failed that the source, not they, is at fault: nothing is written then.
@@ -244,7 +244,8 @@ def app(sheet: dict, repository: dict | None, before: dict | None, icons: list[b
     }, "files": [look(entry, repository, last.get(entry["console"]), icons) for entry in sheet["files"]]}
 
 
-def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict | None, out: Path | None, last: Path | None) -> None:
+def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict | None, out: Path | None, last: Path | None,
+           shown: dict | None = None, own: dict | None = None) -> None:
     """The repository's life and the pictures. What could not be read today stays as the last run had it, or is left out."""
     name, old = sheet["repository"]["name"], before or {}
     if name in lives:
@@ -253,8 +254,10 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
         one["life"] = old["life"]
     if out:
         commit = ((lives.get(name, {}).get("defaultBranchRef") or {}).get("target") or {}).get("oid")
-        if made := pictures.make(sheet, one, icon, commit, out, last, old.get("pictures")):
+        if made := pictures.make(sheet, one, icon, commit, out, last, old.get("pictures"), shown, own):
             one["pictures"] = made
+        else:
+            one.pop("pictures", None)
     # Once all the rest is known. What a person wrote is the sheet's of today, even when the last run's facts are kept.
     one.pop("touches", None)
     one |= {"touches": sheet["touches"]} if "touches" in sheet else {}
@@ -270,7 +273,8 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
     return {entry["id"]: entry for entry in data[field]} if data.get("schema") == SCHEMA else {}
 
 
-def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None) -> tuple[list[dict], list[dict]]:
+def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None,
+            captures: Path | None = None) -> tuple[list[dict], list[dict]]:
     """The homebrews read, and the problems met. A file that could not be read
     today leaves the last run's facts; a repository gone or renamed hides the
     homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`."""
@@ -278,21 +282,23 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     names = [sheet["repository"]["name"] for sheet in wanted]
     facts = repositories(names)
     lives = life.read([name for name in names if facts.get(name)], datetime.datetime.now(datetime.UTC).date())
+    shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
     for sheet in wanted:
+        more = shown.get(sheet["id"]), own.get(sheet["id"], {"files": []} if own else None)
         name, before = sheet["repository"]["name"], last.get(sheet["id"])
         try:
             if name not in facts:
                 raise Problem("GitHub did not answer for its repository")
             icons = []
             one = app(sheet, facts[name], before, icons)
-            enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder)
+            enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder, *more)
             found.append(one)
             wrong += [{"id": sheet["id"], "problem": f"the {kind} risk is no longer written where it was read: does it still stand?", "shown": True} for kind in unsaid(sheet)]
         except Problem as problem:
             kept = before if before and not problem.gone else None
             wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept)})
             if kept:
-                enrich(sheet, kept, None, lives, kept, out, folder)
+                enrich(sheet, kept, None, lives, kept, out, folder, *more)
                 found.append(kept)
     return found, wrong
 
@@ -301,6 +307,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("out", type=Path)
     parser.add_argument("--last", type=Path)
+    parser.add_argument("--captures", type=Path)
     parser.add_argument("--only", nargs="+", metavar="ID")
     options = parser.parse_args()
     refused = sheets.withdrawn()
@@ -314,7 +321,7 @@ def main() -> int:
                 print(f"{sheet['id']:24} withdrawn by its author (#{asked[sheet['id']]})")
         wanted = [sheet for sheet in wanted if sheet["id"] not in asked]
     made = Path(tempfile.mkdtemp())
-    found, wrong = collect(wanted, previous(options.last), made, options.last)
+    found, wrong = collect(wanted, previous(options.last), made, options.last, options.captures)
     for entry in found:
         for file in entry["files"]:
             print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")

@@ -44,7 +44,8 @@ These are optional too. A person writes them from the project's own repository, 
 | `docs` | the address of its manual, an `https` one the repository gives |
 | `goes_with` | the ids of the sheets it needs or works with |
 | `replaced_by` | `{name, url}`: the project its author names as its successor |
-| `shots` | up to four captures, by their path in the repository ([the rules](rules.md#pictures)) |
+| `shots` | up to four captures ([the rules](rules.md#pictures)): each a path in the repository, or `{path, version}` when the picture shows its version. `{url, version}` for one the README shows from GitHub's attachments or Imgur; it is left out once the README no longer has that address |
+| `shots_elsewhere` | the address of a page of its repository where the author shows pictures, when Bivouac cannot take them |
 | `logo` | a picture's path in the repository, when the program carries no icon of its own; `false`: draw Bivouac's tile |
 | `touches` | what a person read in its source code, at the commit `read`: `changes[]`, each a `what` and `where` (`path#L12`), empty when nothing was found and absent when nobody has looked; `listens`, `how` it is reachable from the network (`no`, `guarded` by a password or a pairing, or `open`) and `where`. `what` is one of `system`, `titles`, `shortcut`, `accounts`, `saves`, `settings`, `home`, `modules`, `services`, `memory` and `clocks` ([the scale](quality.md#what-it-changes-on-the-console)) |
 | `risks[]` | a documented risk ([the scale](quality.md#risks)): its `kind` (`brick`, `crash` or `security`), `what` can happen and how to `protect` oneself (130 characters each at most, no full stop), the `quote` it rests on, word for word, its `source` and `date`, and the `system` versions concerned (`{min, max}`) when it is not all |
@@ -90,11 +91,22 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `quality` | the [quality scale](quality.md): its `level` (`valley`, `trail`, `ridge` or `summit`) and `rules[]`, in the order to show: `id`, the `level` that asks for it, `area` (`security`, `compatibility`, `upkeep` or `openness`), `status` (`met`, `missing`, `exempt` or `unknown`), and maybe a `value`, a `source` and a `date` |
 | `touches` | the sheet's, each change with the address of its proof (`source`), and `reach`: `storage`, `data`, `running` or `files`, the furthest it goes. Absent when nobody has looked |
 | `risks[]` | the sheet's, the gravest first, and the one read in a file that may crash (`read` is `true`). Show them before any download, whatever the level; empty when none is documented |
-| `pictures` | absent without any: `icon` (`file`, its `source` in the repository or `null` for the program's own, `hue` in degrees of OKLCH or `null` for a grey one) and `shots[]` (`file`, `small`, `source`, `width`, `height`). The files are in `pictures/`, on the same branch |
+| `pictures` | absent without any: `icon` (`file`, its `source` in the repository or `null` for the program's own, `hue` in degrees of OKLCH or `null` for a grey one), `shots[]` and maybe `elsewhere`, the page where the author shows others. The files are in `pictures/`, on the same branch, and their paths start from its root |
+| `pictures.shots[]` | four at most, those of the current version first |
+| `.file`, `.small` | the capture, WebP: 1120 pixels wide at most, and 640 for a phone or a console (40 KB at most) |
+| `.width`, `.height` | of `file`, to keep its place before it loads |
+| `.by` | `author`, or `bivouac` for one Bivouac made from the program's PC version. More may come: a reader ignores a value it does not know |
+| `.source`, `.page` | where it is in the author's repository, or its address in the README (`null` for Bivouac's own), and the page to credit |
+| `.version`, `.taken` | the version it shows and the day it was made or last changed; `null`: not known |
+| `.behind` | whether a stable version came since. By the version when it is known; failing that by the date, more than 30 days before the last stable release. `null`: not known |
 
 `history.json` is `{schema, weeks}`: one point a week, `{date, apps}`, each homebrew's `downloads` and `stars` that day. GitHub only gives today's.
 
 `report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index).
+
+## `captures.json`, on the `captures` branch
+
+Bivouac's own captures, before they are made small: `{schema, apps}`, each homebrew's `version`, day (`taken`), `files[]` and the fingerprint of its `recipe`. `tools/capture.py` writes it; the daily run reads it.
 
 ## `withdrawn.json`, on `main`
 

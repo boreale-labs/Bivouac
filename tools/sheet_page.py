@@ -89,10 +89,24 @@ def figures(app: dict, language: str, catalog: dict) -> str:
     return '<dl class="figures">' + "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in found) + "</dl>"
 
 
-def shots(app: dict, root: str, catalog: dict) -> str:
-    """The captures of its repository: a row, each opening whole (site.js), or its file without script."""
-    found = (app.get("pictures") or {}).get("shots") or []
-    if not found:
+def caption(shot: dict, language: str, catalog: dict) -> str:
+    """Who made a capture, when, and of which version; and that a newer one is out, when it is known. An index of
+    before these facts gives none; one with a maker this page does not know is not captioned."""
+    who = {"author": "s_by_author", "bivouac": "s_by_us"}.get(shot.get("by"))
+    if not who:
+        return ""
+    facts = [f'<a href="{link(shot["page"])}">{catalog[who]}</a>']
+    facts += [catalog["version"].replace("{version}", text(shot["version"]))] if shot.get("version") else []
+    facts += [when(shot["taken"], language)] if shot.get("taken") else []
+    late = f'<span class="late">{catalog["s_behind"]}</span>' if shot.get("behind") else ""
+    return f'<p>{" · ".join(facts)}{late}</p>'
+
+
+def shots(app: dict, root: str, language: str, catalog: dict) -> str:
+    """Its captures: a row, each opening whole (site.js), or its file without script; and where its author shows others."""
+    pictures = app.get("pictures") or {}
+    found, elsewhere = pictures.get("shots") or [], pictures.get("elsewhere")
+    if not found and not elsewhere:
         return ""
     lines = []
     for at, shot in enumerate(found, 1):
@@ -100,10 +114,12 @@ def shots(app: dict, root: str, catalog: dict) -> str:
         file, small = root + text(shot["file"]), root + text(shot["small"])
         # The first is on the phone's first screen; the others come as one swipes.
         late = "" if at == 1 else ' loading="lazy"'
-        lines.append(f'<li><a href="{file}"><img src="{small}" srcset="{small} {min(640, shot["width"])}w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" '
-                     f'width="{shot["width"]}" height="{shot["height"]}" alt="{attribute(label)}"{late} decoding="async"></a></li>')
-    return (f'<section class="section shots" id="shots" data-close="{attribute(catalog["s_close"])}">\n    <h2 class="sr">{catalog["s_shots"]}</h2>\n'
-            f'    <ul class="shots-{len(found)}">{"".join(lines)}</ul>\n  </section>')
+        lines.append(f'<li><a class="shot" href="{file}"><img src="{small}" srcset="{small} {min(640, shot["width"])}w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" '
+                     f'width="{shot["width"]}" height="{shot["height"]}" alt="{attribute(label)}"{late} decoding="async"></a>{caption(shot, language, catalog)}</li>')
+    row = f'    <ul class="shots-{len(found)}">{"".join(lines)}</ul>\n' if found else ""
+    more = f'    <p class="elsewhere"><a class="textlink" href="{link(elsewhere)}">{catalog["s_elsewhere"]}</a></p>\n' if elsewhere else ""
+    said = " ".join(f'data-{name}="{attribute(catalog[key])}"' for name, key in (("close", "s_close"), ("before", "s_before"), ("next", "s_next")))
+    return f'<section class="section shots" id="shots" {said}>\n    <h2 class="sr">{catalog["s_shots"]}</h2>\n{row}{more}  </section>'
 
 
 def own_level(app: dict, catalog: dict) -> str:
@@ -378,7 +394,7 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     found.append((catalog["licence"], text(licence) if licence and licence != "other" else catalog["licence_other" if licence else "licence_none"]))
     upkeep = catalog["upkeep_text"].replace("{release}", when(newest(app)["date"], language)).replace("{code}", when(repository["pushed"], language))
     found.append((catalog["upkeep"], f"<p>{upkeep}</p>" + (f'<p>{catalog["upkeep_archived"]}</p>' if repository["archived"] else "")))
-    if app.get("pictures"):
+    if any((app.get("pictures") or {}).get(kind) for kind in ("icon", "shots")):
         found.append((catalog["s_pictures"], catalog["s_credit"]))
     return found
 
@@ -394,7 +410,7 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     return {
         "sky": sky(app),
         "hero": hero(app, index, language, catalog, known, home),
-        "shots": shots(app, site_root(home, language), catalog),
+        "shots": shots(app, site_root(home, language), language, catalog),
         "does": does(app, known, language, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
         "changes": quality_page.changes(app, language, catalog),

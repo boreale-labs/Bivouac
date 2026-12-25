@@ -44,30 +44,51 @@
     });
   }
 
-  // A capture, whole, over the page: the arrows go to the next one, any press closes it.
+  // A capture, whole, over the page: the arrows, the keys or a finger go to the next one, a press beside it closes it.
   const shots = document.querySelector("#shots");
-  if (shots && window.HTMLDialogElement) {
-    const links = all("a", shots);
+  const links = shots ? all("a.shot", shots) : [];
+  if (links.length && window.HTMLDialogElement) {
     const viewer = document.createElement("dialog");
     const picture = document.createElement("img");
-    const close = document.createElement("button");
+    const said = document.createElement("div");
+    const button = (name, sign, press) => {
+      const one = document.createElement("button");
+      one.type = "button";
+      one.className = name;
+      one.textContent = sign;
+      one.setAttribute("aria-label", shots.dataset[name]);
+      one.addEventListener("click", press);
+      return one;
+    };
     let at = 0;
+    let from = null;
     const show = (index) => {
       at = (index + links.length) % links.length;
       const small = links[at].firstElementChild;
-      Object.assign(picture, { src: links[at].href, alt: small.alt, width: small.getAttribute("width"), height: small.getAttribute("height") });
+      const facts = links[at].nextElementSibling;
+      // The small one, already here, holds the place until the whole one is.
+      picture.style.backgroundImage = `url("${small.currentSrc || small.src}")`;
+      picture.removeAttribute("src");
+      Object.assign(picture, { alt: small.alt, width: small.getAttribute("width"), height: small.getAttribute("height"), src: links[at].href });
+      said.replaceChildren(...(facts ? [facts.cloneNode(true)] : []));
       viewer.setAttribute("aria-label", small.alt);
     };
     viewer.className = "viewer";
-    close.type = "button";
-    close.textContent = "×";
-    close.setAttribute("aria-label", shots.dataset.close);
-    viewer.append(picture, close);
+    viewer.append(picture, said, button("close", "×", () => viewer.close()));
+    if (links.length > 1) viewer.append(button("before", "‹", () => show(at - 1)), button("next", "›", () => show(at + 1)));
     document.body.append(viewer);
-    viewer.addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", (event) => {
+      if (event.target === viewer) viewer.close();
+    });
     viewer.addEventListener("keydown", (event) => {
       const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
       if (step) show(at + step);
+    });
+    viewer.addEventListener("touchstart", (event) => { from = event.touches.length === 1 ? event.touches[0].clientX : null; }, { passive: true });
+    viewer.addEventListener("touchend", (event) => {
+      const moved = from === null ? 0 : event.changedTouches[0].clientX - from;
+      from = null;
+      if (Math.abs(moved) > 48 && links.length > 1) show(at + (moved < 0 ? 1 : -1));
     });
     links.forEach((link, index) => link.addEventListener("click", (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;

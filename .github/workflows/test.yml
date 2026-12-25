@@ -117,7 +117,7 @@ jobs:
           echo "$SHA256  $RUNNER_TEMP/actionlint.tgz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/actionlint.tgz" -C "$RUNNER_TEMP" actionlint
           "$RUNNER_TEMP/actionlint" -color
-      - run: shellcheck tools/*.sh
+      - run: shellcheck tools/*.sh tools/captures/*
 
   ci-ok:
     if: always()

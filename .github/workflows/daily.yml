@@ -36,10 +36,17 @@ jobs:
           if git fetch --quiet --depth 1 origin data; then
             git archive FETCH_HEAD | tar -x -C last
           fi
+      # Bivouac's own captures (captures.yml). Without them, the last run's stay.
+      - name: Its captures
+        run: |
+          if git fetch --quiet --depth 1 origin captures; then
+            mkdir captures
+            git archive FETCH_HEAD | tar -x -C captures
+          fi
       - name: Read every homebrew
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 tools/collect.py out --last last
+        run: python3 tools/collect.py out --last last --captures captures
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: out
