@@ -71,6 +71,14 @@ class App(unittest.TestCase):
         sheet = {**SHEET, "files": [{"console": "switch2", "file": "lamp-*.nro"}]}
         self.assertEqual(self.look(nro(SWITCH2), sheet)["files"][0]["status"], "up-to-date")
 
+    def test_an_attestation_github_did_not_say_is_asked_again(self):
+        data = nro()
+        before = {"files": [{**self.look(data)["files"][0], "attested": None}]}
+        facts = repository(release("v1", asset("lamp-1.nro", data)))
+        with mock.patch.object(collect, "attested", return_value=True), mock.patch.object(collect, "download") as download:
+            self.assertTrue(collect.app(SHEET, facts, before)["files"][0]["attested"])
+        download.assert_not_called()
+
     def test_a_file_already_read_is_not_downloaded_again(self):
         first = self.look(nro())
         again = self.look(nro(), before=first, stargazerCount=9)
@@ -120,6 +128,15 @@ class Collect(unittest.TestCase):
         with mock.patch.object(collect, "repositories", return_value={"someone/lamp": None}):
             found, wrong = collect.collect([SHEET], last)
         self.assertEqual((found, wrong[0]["shown"]), ([], False))
+
+    def test_the_lives_read_the_longest_ago_come_first(self):
+        today = collect.datetime.date(2026, 12, 25)
+        wanted = [{"id": name, "repository": {"name": f"someone/{name}"}} for name in ("today", "old", "new", "older", "undated")]
+        last = {"today": {"life": {"read": "2026-12-25"}}, "old": {"life": {"read": "2026-12-24"}}, "older": {"life": {"read": "2026-12-20"}},
+                "undated": {"life": {}}}
+        self.assertEqual(collect.due(wanted, last, today), ["someone/new", "someone/undated", "someone/older", "someone/old"])
+        with mock.patch.object(collect, "LIVES", 3):
+            self.assertEqual(len(collect.due(wanted, last, today)), 3)
 
     def test_the_last_run_of_another_schema_counts_as_absent(self):
         with tempfile.TemporaryDirectory() as folder:
