@@ -200,17 +200,14 @@
   const list = document.querySelector(".apps");
   const none = document.querySelector(".none");
   const found = document.querySelector(".found");
-  const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   // The page has the first rows; the others, and what they are all sorted and searched by, come when something is asked of the list.
   const rows = new Map(all(".app", list).map((row) => [row.dataset.id, row]));
   const total = Number(filters.dataset.total);
   let apps = null;
-  let telling = null;
+  let finds = null;
   const load = async (words) => {
     apps ??= (await window.once.rows(filters.dataset.console)).map((app, index) => ({ downloads: 0, level: 0, risk: 0, ...app, index }));
-    if (!words || telling) return;
-    telling = await window.once.found();
-    for (const app of apps) app.said = plain(telling(app));
+    if (words) finds ??= await window.once.search();
   };
   const rowOf = (app) => {
     if (!rows.has(app.id)) rows.set(app.id, app.make());
@@ -225,9 +222,11 @@
   });
   // A documented risk weighs 10 or more (site_parts.py, order).
   const risky = { none: (app) => app.risk < 10, known: (app) => app.risk >= 10, files: (app) => app.risk < 10 && app.reach === "files" };
-  const fits = (app, now, words) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true) && words.every((word) => app.said.includes(word));
+  const fits = (app, now) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true);
 
   const more = document.querySelector(".more-of");
+  const starts = filters.querySelector(".starts");
+  const first = filters.elements.sort.options[0], used = first.textContent;
   const FIRST = 40;
   let most = FIRST;
   more.addEventListener("click", async (event) => {
@@ -250,12 +249,14 @@
 
   function show() {
     const now = read();
-    const words = plain(now.q).split(/\s+/).filter(Boolean);
-    const matching = apps.filter((app) => fits(app, now, words));
+    // The words are looked for as the search over every console does, and answered in its order.
+    const answer = now.q ? finds.engine.search(finds.ready, now.q, filters.dataset.console) : null;
+    const place = answer && new Map(answer.apps.map(({ id }, at) => [id, at]));
+    const matching = apps.filter((app) => fits(app, now) && (!place || place.has(app.id)));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
-    const order = { name: (a, b) => a.name.localeCompare(b.name, lang), downloads: (a, b) => b.downloads - a.downloads || a.index - b.index,
+    const order = { name: (a, b) => a.name.localeCompare(b.name, lang), date: (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.index - b.index),
       level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index }[now.sort]
-      ?? ((a, b) => a.index - b.index);
+      ?? (place ? (a, b) => place.get(a.id) - place.get(b.id) : (a, b) => a.index - b.index);
     // The first ones, then all: several hundred rows are heavy for a phone.
     list.replaceChildren(...[...shown].sort(order).slice(0, most).map(rowOf));
     more.hidden = shown.size <= most;
@@ -268,6 +269,10 @@
     const number = document.createElement("b");
     number.textContent = shown.size;
     found.replaceChildren(before, number, after);
+    if (answer?.close && shown.size) found.replaceChildren(finds.told.words.find_close);
+    first.textContent = place ? first.dataset.asked : used;
+    // Where to begin, until something is asked.
+    if (starts) starts.hidden = Object.values(now).some(Boolean);
     // How many of these choices are made, on the button that hides them.
     const chosen = [now.level, now.risk, now.sort, now.state].filter(Boolean).length;
     refine.querySelector("b").textContent = chosen || "";
@@ -295,12 +300,22 @@
 
   kept.set(filters.dataset.console);
   reset(new URLSearchParams(location.search));
+  // Never seen and then gone, for who comes with something asked.
+  if (starts) starts.hidden = Object.values(read()).some(Boolean);
   filters.classList.add("ready");
   more.hidden = total <= FIRST;
   if (Object.values(read()).some(Boolean)) update();
   filters.querySelector(".chip input:checked").closest(".chip").scrollIntoView({ block: "nearest", inline: "center" });
   filters.addEventListener("submit", (event) => { event.preventDefault(); document.activeElement.blur(); });
   filters.addEventListener("input", (event) => { if (event.target.name === "q") update(); });
+  // A need's title filters the list where it is.
+  starts?.addEventListener("click", (event) => {
+    const link = event.target.closest("h3 a");
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    choose(filters, "category", new URL(link.href).searchParams.get("category"));
+    update(true).then(() => filters.querySelector(".chip input:checked").focus());
+  });
   // The words to search are on their way before the first letter.
   filters.elements.q.addEventListener("focus", () => load(true).catch(() => {}), { once: true });
   filters.addEventListener("change", (event) => {

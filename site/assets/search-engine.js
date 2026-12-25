@@ -43,11 +43,13 @@ export function apart(a, b, most) {
 
 // Where a word is found, the best place first: the name; what it is for; what else it does; the other words its need is asked with.
 const NAME = 0, ABOUT = 1, MORE = 2, NEAR = 3;
+// A word of a use (site/purposes/) the query says whole, "save manager", is worth a name; one it says in part, "save editor", is not.
+const USE = 0, PART = 1;
 
 /** What the search needs of search/index.json and search/<language>.json. */
 export function prepare(facts, told) {
-  const apps = facts.apps.map(([id, name, author, category, icon, consoles, level, risks, reach, downloads, changes], at) => ({
-    id, name, author, category, icon, consoles, level, risks, reach, downloads, changes,
+  const apps = facts.apps.map(([id, name, author, category, icon, consoles, level, risks, reach, downloads, changes, uses, left], at) => ({
+    id, name, author, category, icon, consoles, level, risks, reach, downloads, changes, uses, left: Boolean(left),
     summary: told.apps[at][0], features: told.apps[at][1], english: Boolean(told.apps[at][2]), plain: plain(name),
   }));
   // word: the homebrews it is in, each as place * 4 + its number of the kind above.
@@ -71,7 +73,7 @@ export function prepare(facts, told) {
     inside.set(app.category, [...(inside.get(app.category) ?? []), at]);
   });
   // A category's words are its homebrews'.
-  const near = Object.entries(told.needs).filter(([key]) => inside.has(key)).map(([key, [need, name, also]]) => ({ key, need, name, about: plain(`${need} ${name}`), more: plain(also) }));
+  const near = Object.entries(told.needs).filter(([key]) => inside.has(key)).map(([key, [need, name, also]]) => ({ key, need, name, called: [plain(need), plain(name)], about: plain(`${need} ${name}`), more: plain(also) }));
   for (const { key, need, name, more } of near) {
     const about = new Set([...parts(need), ...parts(name)].filter((word) => !EMPTY.has(word)));
     const also = new Set(parts(more).filter((word) => !EMPTY.has(word) && !about.has(word)));
@@ -86,7 +88,9 @@ export function prepare(facts, told) {
     const need = near.find((one) => one.key === app.category);
     return [app.plain, `${plain(app.summary)} ${need?.about ?? ""}`, plain(app.features.join(" ")), `${need?.more ?? ""} ${app.changes.map((change) => plain(told.changes[change])).join(" ")}`];
   });
-  return { apps, vocabulary, whole, consoles: Object.keys(facts.consoles) };
+  // What each use is asked for with, cut in words; and the homebrews of each, with the place it has in their sheet.
+  const uses = (told.purposes ?? []).map((phrases) => phrases.map((phrase) => ({ plain: plain(phrase).replace(/\s+/g, ""), words: terms(phrase) })));
+  return { apps, vocabulary, whole, uses, near, consoles: Object.keys(facts.consoles) };
 }
 
 /** What is asked, in words. "PS 5" and "Switch 2" are one. */
@@ -137,6 +141,28 @@ function look(ready, term) {
   return { best, words };
 }
 
+/** Whether a word asked is one of a use's: itself, another ending of it, or its beginning, still being typed. */
+const same = (term, word) => term === word || (term.length > 2 && word.startsWith(term)) || (word.length > 3 && term.length - word.length < 3 && term.startsWith(word));
+
+/** For each word asked, the uses it is asked for with: {use: USE or PART}. */
+function used(ready, asked) {
+  return asked.map((term) => {
+    const found = new Map();
+    let longest = 0;
+    ready.uses.forEach((phrases, use) => {
+      for (const { plain: whole, words } of phrases) {
+        // Without spaces, one word asked may hold several: the longest use it says is the one meant.
+        const cjk = CJK.test(term) && CJK.test(whole), inside = cjk && (term === whole || (whole.length > 1 && term.includes(whole)));
+        if (cjk ? !(inside || (term.length > 1 && whole.includes(term))) : !words.some((word) => same(term, word))) continue;
+        if (inside && whole.length > longest) { longest = whole.length; for (const one of found.keys()) found.set(one, PART); }
+        const said = cjk ? inside && whole.length === longest : words.every((word) => asked.some((one) => same(one, word)));
+        found.set(use, Math.min(found.get(use) ?? PART, said ? USE : PART));
+      }
+    });
+    return found;
+  });
+}
+
 const grave = { brick: 3, crash: 2, security: 1 };
 /** How much a homebrew's risks weigh, on one console or on all of its own. */
 const weight = (app, console) => Math.max(0, ...app.risks.map((kind) => grave[kind] ?? 0), mayCrash(app, console) ? 2 : 0);
@@ -144,29 +170,56 @@ const weight = (app, console) => Math.max(0, ...app.risks.map((kind) => grave[ki
 export const mayCrash = (app, console) => (console ? app.consoles[console] === "risk" : Object.values(app.consoles).includes("risk"));
 
 /**
- * The homebrews that answer, the closest first, then the best rated: the highest level, the least risk, the most downloaded.
+ * How much a homebrew is used, in powers of ten. Each of these takes one away,
+ * as if ten times fewer people used it: nobody looks after it, its file may crash, it can brick, it answers beside its main use.
+ */
+const worth = (app, console, beside) => Math.log10(1 + app.downloads) - Number(app.left) - Number(mayCrash(app, console)) - Number(app.risks.includes("brick")) - Number(beside);
+
+/**
+ * The homebrews that answer, the closest first, then the most used; then the highest level, the least risk.
  * `close`: none has every word, these have the most of them. `counts`: how many on each console, whichever is asked.
  */
 export function search(ready, query, console = "") {
-  const asked = terms(query);
+  const asked = terms(query), beside = new Set(), useful = new Set();
   const found = asked.map((term) => look(ready, term));
+  used(ready, asked).forEach((uses, at) => {
+    if (!uses.size) return;
+    const { best } = found[at], needed = [...uses.values()].includes(USE);
+    ready.apps.forEach((app, place) => {
+      const cost = Math.min(...app.uses.map((use) => uses.get(use) ?? Infinity));
+      // "Theme" is a need: a name that holds the word, as UpThemAll does, says nothing of it.
+      if (needed && best.has(place)) best.set(place, Math.max(best.get(place), ABOUT));
+      if (cost < (best.get(place) ?? Infinity)) best.set(place, cost);
+      if (cost === USE) useful.add(place);
+      if (cost === USE && uses.get(app.uses[0]) !== USE) beside.add(place);
+    });
+  });
   const said = asked.join("");
   const hits = new Map();
   for (const { best } of found) {
     for (const [at, cost] of best) {
-      const hit = hits.get(at) ?? { app: ready.apps[at], has: 0, cost: 0 };
+      const hit = hits.get(at) ?? { app: ready.apps[at], has: 0, cost: 0, beside: beside.has(at), use: useful.has(at) };
       hit.has += 1;
       hit.cost = Math.max(hit.cost, cost);
       hits.set(at, hit);
     }
+  }
+  // A need or a category asked by its own name is all of it, after what answers it best.
+  const called = ready.near.find((one) => one.called.includes(plain(query).trim()));
+  if (called) {
+    // There too, a name that holds the word says nothing of it.
+    for (const hit of hits.values()) if (!hit.use) hit.cost = Math.max(hit.cost, ABOUT);
+    ready.apps.forEach((app, at) => {
+      if (app.category === called.key) hits.set(at, { app, has: asked.length, beside: beside.has(at), cost: Math.min(hits.get(at)?.cost ?? Infinity, 0.5) });
+    });
   }
   const most = Math.max(0, ...[...hits.values()].map((hit) => hit.has));
   const all = [...hits.values()].filter((hit) => hit.has === most);
   for (const hit of all) if (parts(hit.app.name).join("") === said) hit.cost = -1;
   const counts = Object.fromEntries(ready.consoles.map((key) => [key, all.filter(({ app }) => key in app.consoles).length]));
   const apps = all.filter(({ app }) => !console || console in app.consoles)
-    .sort((a, b) => a.cost - b.cost || (b.app.level ?? 0) - (a.app.level ?? 0) || weight(a.app, console) - weight(b.app, console)
-      || a.app.reach - b.app.reach || b.app.downloads - a.app.downloads || (a.app.plain < b.app.plain ? -1 : 1))
+    .sort((a, b) => a.cost - b.cost || worth(b.app, console, b.beside) - worth(a.app, console, a.beside) || (b.app.level ?? 0) - (a.app.level ?? 0) || weight(a.app, console) - weight(b.app, console) || a.app.reach - b.app.reach
+      || (a.app.plain < b.app.plain ? -1 : 1))
     .map(({ app }) => app);
   return { apps, counts, total: all.length, close: Boolean(asked.length) && most < asked.length, words: new Set(found.flatMap((one) => [...one.words])) };
 }

@@ -83,6 +83,24 @@ class Site(Building):
         self.assertIn('<p class="notes-title">New</p><p>Fixed &lt;b&gt;it&lt;/b&gt; <strong>&lt;i&gt;now&lt;/i&gt;</strong>x</p>'
                       '<ul><li>One</li><li><code>--a &lt;b&gt;</code></li></ul><ol><li value="2">Two</li></ol>', page)
 
+    def test_where_to_begin_keeps_risks_in_sight(self):
+        life = {"downloads": 5000, "releases": [], "created": "2025-01-01", "languages": [], "people": 1, "commits_year": 1, "forks": 0, "origin": None}
+        ridge = {"level": "ridge", "rules": []}
+        risk = lambda kind: [{**self.RISK, "kind": kind}]   # noqa: E731
+
+        def saver(name, *files, downloads=5000, **more):
+            return app(name, *files, **{"category": "saves", "purposes": ["save-manager"], "quality": ridge, "life": {**life, "downloads": downloads}, **more})
+        out = self.build(saver("calm"), saver("loved", downloads=9000), saver("risky", downloads=90000, risks=risk("security")),
+                         saver("brick", risks=risk("brick")), saver("old", file(status="may-crash")), saver("left", upkeep={"state": "unmaintained", "crashes": False}),
+                         saver("new", downloads=10), saver("low", quality={"level": "valley", "rules": []}), saver("editor", purposes=["save-editor"]))
+        page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
+        shelf = re.search(r'<section class="starts".*?</section>', page, re.S)[0]
+        self.assertEqual(re.findall(r'app/([a-z]+)/"', shelf), ["loved", "calm", "risky"])
+        self.assertIn("Its page has &lt;no&gt; password.", shelf)
+        self.assertIn('class="danger security"', shelf)
+        self.assertEqual(re.findall(r'<li class="app" data-id="([a-z]+)"', page)[:2], ["risky", "loved"])      # The list: the most downloaded first.
+        self.assertNotIn('class="starts"', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
+
     def test_authors_find_their_sheet_and_the_forms(self):
         out = self.build(app())
         page = (out / "yours" / "index.html").read_text(encoding="utf-8")
@@ -248,7 +266,7 @@ class Site(Building):
 
     def test_a_playstation_sheet_says_what_the_file_is_and_never_that_it_may_crash(self):
         page = self.sheet(app("lamp", self.station(firmware={"min": "4.03", "max": "12.00", "source": "Works <on> 4.03-12.00"})))
-        self.assertIn('<span class="kind">App folder (ZIP)</span>', page)
+        self.assertIn('<span class="kind">Folder to copy (ZIP)</span>', page)
         self.assertIn("from system 4.03 to 12.00", page)
         self.assertIn('lang="en">“Works &lt;on&gt; 4.03-12.00”</blockquote>', page)
         own = page[page.index("<section"):page.index("<footer")]        # The footer has a link to the page that reads a card.

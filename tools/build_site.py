@@ -42,8 +42,9 @@ import share  # noqa: E402
 import site_art as art  # noqa: E402
 import site_parts  # noqa: E402
 import sheet_page  # noqa: E402
+import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CONSOLES, GITHUB, MARKED, STATES, by_date, day, form, listing, lit, on, state, text  # noqa: E402
+from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, STATES, by_date, by_use, day, form, listing, lit, on, state, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
@@ -56,8 +57,6 @@ PATHS = 1500                # in one sitemap, each in every language
 NEW = 3                     # homebrews of each console on the home page
 # A need for each category, the plainest first (need_<category>).
 NEEDS = ("saves", "emulators", "streaming", "media", "themes", "controllers", "files", "games", "overlays", "launchers", "mods", "network", "stores", "system")
-# A catalogue's summaries come from another language's when it has none of its own.
-CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
 
 
 def groups() -> list:
@@ -133,13 +132,13 @@ def rows_of_tents(apps: list, console: str, catalog: dict, home: str) -> str:
     return f'<h3 class="camp-name">{CONSOLES[console]}</h3><ul class="camp">{"".join(places)}</ul>'
 
 
-def by_console(apps: list, language: str, catalog: dict, known: dict, home: str, level: int = 3) -> str:
-    """The consoles, each with its latest releases and the way to its own list."""
+def by_console(apps: list, language: str, catalog: dict, known: dict, home: str, level: int = 3, order=by_date) -> str:
+    """The consoles, each with its latest releases, or its first ones in another order, and the way to its own list."""
     parts = []
     for console, name in CONSOLES.items():
         if inside := on(apps, console):
             parts.append(f'<section class="console" id="{console}"><h{level}><a href="{home}apps/{console}/">{name}</a> <small>{len(inside)}</small></h{level}>'
-                         + listing(by_date(inside, console)[:NEW], language, catalog, known, home, css=" short", level=level + 1, console=console)
+                         + listing(order(inside, console)[:NEW], language, catalog, known, home, css=" short", level=level + 1, console=console)
                          + f'<p><a class="button" href="{home}apps/{console}/">{catalog["console_see"].replace("{console}", name)}</a></p></section>')
     return f'<div class="consoles-all">{"".join(parts)}</div>'
 
@@ -192,7 +191,7 @@ def apps_page(index: dict, language: str, catalog: dict, known: dict, home: str)
     lede = catalog["apps_lede"].replace("{date}", day(index["date"], language))
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_apps"]}</h1>\n    <p class="lede">{lede}</p>\n  </section>',
-        "consoles": by_console(index["apps"], language, catalog, known, home, level=2),
+        "consoles": by_console(index["apps"], language, catalog, known, home, level=2, order=lambda apps, _: by_use(apps)),
     }
 
 
@@ -210,7 +209,8 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
         "quality_filters": quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{len(apps)}</b>"),
         "found_words": attribute(catalog["found"]),
-        "list": listing(by_date(apps, console)[:FIRST], language, catalog, known, home, level=2, console=console),
+        "list": listing(by_use(apps)[:FIRST], language, catalog, known, home, level=2, console=console),
+        "starts": starting.shelf(index["apps"], console, language, catalog, known, home, site_parts.site_root(home, language)),
         "total": str(len(apps)),
         "more": f'<p class="more-of"{"" if len(apps) > FIRST else " hidden"}><a class="button" href="{home}apps/{console}/all/">{catalog["s_rest"]}</a></p>',
     }
