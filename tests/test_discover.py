@@ -15,8 +15,9 @@ def release(tag: str, *names: str, draft: bool = False) -> dict:
             "releaseAssets": {"nodes": [{"name": name, "size": 9, "downloadCount": 40} for name in names]}}
 
 
-def repository(*releases: dict) -> dict:
-    return {"licenseInfo": None, "releases": {"totalCount": len(releases), "nodes": list(releases)}}
+def repository(*releases: dict, number: int = 1, name: str = "a/lamp") -> dict:
+    return {"databaseId": number, "nameWithOwner": name, "description": None, "stargazerCount": 3, "pushedAt": "2026-02-03T00:00:00Z",
+            "isArchived": False, "isFork": False, "licenseInfo": None, "releases": {"totalCount": len(releases), "nodes": list(releases)}}
 
 
 def answer(number: int, name: str) -> dict:
@@ -33,7 +34,8 @@ class Files(unittest.TestCase):
 
 
 class Discover(unittest.TestCase):
-    FACTS = {"a/lamp": repository(release("v1", "lamp.nro")), "a/torch": repository(release("v1", "torch.nro", "torch-debug.nro")), "a/desk": repository(release("v1", "desk.exe"))}
+    FACTS = {"a/lamp": repository(release("v1", "lamp.nro")), "a/desk": repository(release("v1", "desk.exe"), number=3, name="a/desk"),
+             "a/torch": repository(release("v1", "torch.nro", "torch-debug.nro"), number=2, name="a/torch")}
 
     def test_only_what_is_new_and_has_a_file(self):
         answers = [answer(1, "a/lamp"), answer(2, "a/torch"), answer(3, "a/desk"), answer(4, "a/gone"), answer(5, "a/known")]
@@ -41,6 +43,15 @@ class Discover(unittest.TestCase):
             found = discover.discover({5}, None)
         self.assertEqual([one["repository"]["name"] for one in found], ["a/torch", "a/lamp"])
         self.assertNotIn("a/known", asked.call_args.args[0])
+
+    def test_the_repositories_a_person_names(self):
+        facts = {"b/old": repository(release("v2", "both.nro"), release("v1", "both.pkg"), number=7, name="b/New"),
+                 "a/known": repository(release("v1", "known.nro"), number=5, name="a/known"), "a/desk": self.FACTS["a/desk"]}
+        with mock.patch.object(discover, "releases", return_value=facts) as asked:
+            found = discover.named(["b/Old", "b/old", "a/known", "a/desk", "not a name"], {5})
+        self.assertEqual(asked.call_args.args[0], ["b/old", "a/known", "a/desk"])
+        self.assertEqual([(one["repository"]["name"], one["consoles"], [file["name"] for file in one["files"]]) for one in found],
+                         [("b/New", ["ps4", "switch", "switch2"], ["both.nro", "both.pkg"])])
 
     def test_a_search_can_ask_for_what_moved(self):
         self.assertTrue(all(text.endswith(" pushed:>=2026-12-17") for _, text in discover.searches(datetime.date(2026, 12, 17))))
