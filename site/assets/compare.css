@@ -1,0 +1,132 @@
+/* Two or three homebrews side by side (compare.js), and their choice on a list (choose.js). */
+
+/* ---- Each stands on a mountain as high as its level, at night in both themes. */
+[data-page="compare"] #compared { padding-top: 8px; }
+[data-page="compare"] :is(.section, .actions, .button, .pick, .like, .heights, .more-of)[hidden] { display: none; }
+.heights { position: relative; isolation: isolate; overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 62%); color: #eef3fb; color-scheme: dark; --risk: #ffbd66; --brick: #ff9a8a; --accent: #3fe0bd; --muted: #a9b8d0; --bg: #0e1d38; }
+.heights .clearing { bottom: auto; top: 0; height: 300px; }
+.heights ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0 clamp(6px, 2vw, 28px); list-style: none; }
+.heights .of-1 { grid-template-columns: minmax(0, 420px); justify-content: center; } .heights .of-2 { grid-template-columns: repeat(2, minmax(0, 420px)); justify-content: center; }
+.heights li { position: relative; display: grid; grid-template-rows: 300px 1fr; min-width: 0; }
+.heights li::before { content: ""; position: absolute; z-index: -1; inset: 300px -100vw 0; background: #0e1d38; }
+.stands { display: flex; flex-direction: column; align-items: center; justify-content: end; }
+.stands .tile { position: relative; z-index: 1; width: 84px; height: 84px; margin-bottom: -14px; border-radius: 20px; }
+.height { display: block; width: 100%; height: 34px; fill: #35538a; }
+.at-1 .height { height: 82px; } .at-2 .height { height: 130px; } .at-3 .height { height: 178px; }
+.at-3 .height { fill: #4e6ca2; } .at-0 .height { fill: #2a4474; }
+.who-is { display: grid; justify-items: center; align-content: start; gap: 6px; padding: 14px 8px 26px; text-align: center; }
+.who-is a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font: 600 clamp(1.125rem, 2vw, 1.5rem)/1.2 var(--display); letter-spacing: -0.02em; text-decoration-color: rgb(232 238 247 / 0.35); text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+.heights :focus-visible { outline-color: #6fd0ff; }
+.heights .out { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(8 20 48 / 0.55); color: #eef3fb; font: 500 1.375rem/1 var(--body); cursor: pointer; }
+@media (hover: hover) { .heights .out:hover { background: rgb(8 20 48 / 0.9); } }
+@media (prefers-reduced-motion: no-preference) { .stands .tile, .height { animation: rise 0.45s cubic-bezier(0.2, 0, 0.1, 1) backwards; } @keyframes rise { from { translate: 0 26px; opacity: 0; } } }
+@media (max-width: 37.5em) {
+  .heights li { grid-template-rows: 236px 1fr; } .heights li::before { inset-block-start: 236px; } .heights .clearing { height: 236px; }
+  .stands .tile { width: 60px; height: 60px; margin-bottom: -10px; border-radius: 15px; }
+  .at-1 .height { height: 62px; } .at-2 .height { height: 96px; } .at-3 .height { height: 130px; }
+  .heights .of-3 .out { top: 4px; right: 4px; }
+  .who-is { padding-inline: 4px; font-size: 0.9375rem; } .of-3 .who-is a { font-size: 1rem; }
+  .who-is .danger { flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
+}
+.compare-said { max-width: 62ch; color: var(--text); font-weight: 500; }
+.section > .compare-said:empty, .between:empty { display: none; }
+.between { display: grid; gap: 12px; padding: 0; list-style: none; }
+.between li { display: flex; gap: 14px; padding: 18px 22px; border-radius: var(--round-card); background: var(--surface); }
+.between .risky { border: 2px solid var(--risk); background: color-mix(in srgb, var(--risk) 10%, var(--bg)); }
+.between .warning { width: 26px; height: 24px; margin-top: 2px; color: var(--risk); }
+#compared > * + .actions { margin-top: 24px; }
+
+/* ---- What sets them apart. */
+#brief dt { padding-top: 6px; }
+.ahead { display: flex; flex-wrap: wrap; gap: 6px 26px; margin: 0; padding: 0; list-style: none; }
+.ahead li { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 40px; color: var(--text); }
+.ahead strong { font-weight: 600; } .ahead li > span:last-child:not(.tile) { color: var(--muted); }
+.ahead .tile, .versus thead .tile { width: 36px; height: 36px; border-radius: 10px; }
+.unsure { display: inline-flex; align-items: start; gap: 8px; color: var(--muted); }
+.unsure .sign { margin-top: 0.2em; }
+
+/* ---- The table: a column for each, their names in sight all the way down. */
+.versus { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.versus :is(th, td) { padding: 18px 0 18px 28px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; overflow-wrap: anywhere; }
+.versus :is(th, td):first-child { width: 28%; padding-left: 0; }
+.versus tbody th[scope="row"] { font-weight: 600; } .versus th small { display: block; margin-top: 4px; color: var(--muted); font-weight: 400; font-size: 0.9375rem; }
+.versus thead :is(th, td) { position: sticky; z-index: 2; top: 0; padding-block: 12px; border: 0; background: var(--bg); box-shadow: 0 1px 0 var(--line); vertical-align: middle; font: 600 1.0625rem/1.25 var(--display); }
+.versus thead th > * { vertical-align: middle; } .versus thead .tile { display: inline-block; margin-right: 12px; }
+.versus .group th { padding: 44px 0 14px; border: 0; font: 600 1.375rem/1.25 var(--display); letter-spacing: -0.02em; }
+.versus .group + tr > * { border-top-color: var(--edge); }
+.versus:not(.whole) .alike { display: none; }
+.versus ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.versus td :is(ul:not(.risk-list) li) { position: relative; padding-left: 16px; }
+.versus td ul:not(.risk-list) li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.versus p { margin: 0; } .versus p + p { margin-top: 4px; color: var(--muted); }
+.versus .risk-list p { margin-top: 4px; }
+.versus td small { color: var(--muted); font-size: 0.9375rem; }
+.versus em { padding: 2px 9px; border: 1px solid var(--edge); border-radius: 999px; font-style: normal; font-size: 0.875rem; font-weight: 400; white-space: nowrap; }
+.versus .answer-sign { font-weight: 500; } .versus .left { min-height: 0; line-height: inherit; vertical-align: top; }
+.versus td :is(.tile, .danger) { max-width: 100%; }
+.versus td a:not(.button) { color: var(--text); font-weight: 600; }
+.whose { display: none; }
+.versus .button { min-height: 44px; }
+
+/* On a phone the line's name is over the columns; three of them are too narrow for words, and go one under the other. */
+@media (max-width: 47.5em) {
+  .versus, .versus :is(tbody, tfoot) { display: block; }
+  .versus thead { position: sticky; z-index: 2; top: 0; display: block; margin-inline: calc(var(--gutter-l) * -1) calc(var(--gutter-r) * -1); padding-inline: var(--gutter-l) var(--gutter-r); background: var(--bg); box-shadow: 0 1px 0 var(--line); }
+  .versus tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .versus thead tr, .versus .group { padding-block: 10px; border: 0; } .versus .group { padding: 36px 0 10px; } .versus .group + tr { border-top-color: var(--edge); }
+  .versus :is(th, td), .versus :is(th, td):first-child, .versus .group th { width: auto; min-width: 0; padding: 0; border: 0; }
+  .versus thead :is(th, td) { position: static; padding: 0; box-shadow: none; }
+  .versus thead th { display: flex; align-items: center; gap: 10px; font-size: 1rem; } .versus thead .tile { flex: none; margin: 0; width: 32px; height: 32px; }
+  .versus :is(thead, tfoot) td:first-child { display: none; }
+  .versus tbody th { grid-column: 1 / -1; } .versus tbody th[scope="row"] { color: var(--muted); font-weight: 500; font-size: 1rem; }
+  .versus td { font-size: 1rem; line-height: 1.45; }
+  .versus .ways { border: 0; } .versus .ways .button { width: 100%; padding-inline: 10px; }
+  .versus.of-3 thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .versus.of-3 tr { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .versus.of-3 td { display: grid; grid-template-columns: minmax(5.75rem, 2fr) minmax(0, 5fr); gap: 4px 14px; }
+  .versus.of-3 .whose { display: block; font-weight: 600; } .versus.of-3 .ways td { align-items: center; }
+}
+@media (max-width: 23em) { .of-3 .who-is { padding-inline: 0; font-size: 0.8125rem; } .of-3 .who-is a { font-size: 0.875rem; } }
+/* Large letters on a small screen: the same, for two. */
+@media (max-width: 19em) {
+  .versus.of-2 thead { position: static; } .versus.of-2 tbody tr, .versus.of-2 .ways { grid-template-columns: minmax(0, 1fr); }
+  .versus.of-2 .whose { display: block; font-weight: 600; }
+  .heights ul[class] { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---- One more to compare: the camp's tiles. */
+[data-page="compare"] .like { margin-top: 28px; }
+[data-page="compare"] .like + .pick-all { margin-top: 14px; }
+.pick-top > .pick[hidden] { display: none; }
+.pick-none:empty { display: none; }
+#choose h2:focus { outline: none; }
+.pick-all .pick-one { padding-inline: 2px; }
+
+/* ---- On a list: a button, then each row is one to press, and a bar that leads on. */
+.choose-start { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--edge); border-radius: 22px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
+.choose-start[hidden], .chosen-bar[hidden] { display: none; }
+.choose-start[aria-pressed="true"] { border-color: transparent; background: var(--action); color: var(--action-text); }
+.take { position: static; display: none; }
+.choosing .take { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+.choosing .app { grid-template-columns: 56px minmax(0, 1fr) clamp(176px, 18vw, 216px) 150px 44px; }
+.choosing .take { grid-area: 1 / 5; }
+.choosing .pitch { display: none; }
+.take::before { content: ""; width: 26px; height: 26px; border: 2px solid var(--muted); border-radius: 50%; }
+.take::after { content: ""; position: absolute; inset: 0 -16px; border-radius: 18px; }
+.take[aria-pressed="true"]::before { border-color: var(--accent); background: radial-gradient(var(--accent) 48%, transparent 52%); }
+.take[aria-pressed="true"]::after { box-shadow: inset 0 0 0 2px var(--accent); }
+.take:disabled { cursor: default; } .take:disabled::before { opacity: 0.4; }
+.take:focus-visible { outline: none; } .take:focus-visible::after { outline: 2px solid var(--link); outline-offset: -2px; }
+.chosen-bar { position: sticky; z-index: 4; bottom: max(12px, env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; width: min(var(--content), 100% - var(--gutter-l) - var(--gutter-r)); margin: 24px auto 0; padding: 12px 14px 12px 24px; border: 1px solid var(--edge); border-radius: 28px; background: var(--menu); box-shadow: var(--card-shadow); }
+.chosen-bar p { flex: 1 1 220px; min-width: 0; color: var(--muted); overflow-wrap: anywhere; }
+.chosen-bar strong { color: var(--text); font-weight: 600; }
+.chosen-bar .button { min-height: 46px; }
+.chosen-bar .wait { opacity: 0.5; cursor: default; }
+@media (max-width: 47.5em) {
+  .choosing .app { grid-template-columns: 56px minmax(0, 1fr) 44px; } .choosing .app :is(.app-state, .app-version) { grid-column: 2 / -1; }
+  .choosing .take { grid-area: 1 / 3; margin: -6px -8px 0 0; }
+  .chosen-bar { padding: 14px 16px; border-radius: 24px; } .chosen-bar p { flex-basis: 100%; } .chosen-bar .button { flex: 1 1 auto; padding-inline: 14px; }
+}
+@media (max-width: 37.5em) { .filters-end:has(.choose-start:not([hidden])) { flex-wrap: wrap; } .filters-end .found { flex: 1 1 100%; } .filters-end :is(.refine, .choose-start) { flex: 1 1 auto; justify-content: center; } }
+@media (forced-colors: active) { .heights, .take::before { border-color: currentcolor; } }
+@media print { .chosen-bar, .choose-start, .heights .out { display: none; } }
