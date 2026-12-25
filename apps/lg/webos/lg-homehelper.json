@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "lg-homehelper",
+  "name": "Home Helper",
+  "summary": "Makes the remote's Home and app buttons open the app of your choice, without root",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1456366001,
+    "name": "TheoGal/lg-homehelper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.theogal.homehelper_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Install the second file of the release too: the settings, which start the helper.",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "hearth"
+      ],
+      "quote": "webOS 26 and [Hearth](https://github.com/rudra-avatar/Hearth)",
+      "source": "https://github.com/TheoGal/lg-homehelper/blob/7a9f93bed51e7761a290fb0910d73d4742192910/README.md?plain=1#L14"
+    }
+  ],
+  "shots": [
+    "docs/settings-app-chosen.png",
+    "docs/settings-app-buttons.png"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kodi-tizen",
+  "name": "Kodi for Tizen",
+  "summary": "The Kodi media centre, brought to Samsung TVs",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1417713355,
+    "name": "Ricrdsson1/kodi-tizen-wasm"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Kodi-Samsung.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

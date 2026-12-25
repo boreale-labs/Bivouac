@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "webos-iptv-native",
+  "name": "webos-iptv-native",
+  "summary": "Plays the TV channels of your own playlists, in a fast native app",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1426214762,
+    "name": "mac-lucky/webos-iptv-native"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.maclucky.webosiptv_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "features": [
+    "Programme guide and catch-up",
+    "Several playlists at once"
+  ],
+  "shots_elsewhere": "https://github.com/mac-lucky/webos-iptv-native#what-it-looks-like",
+  "reviewed": "2026-12-25"
+}

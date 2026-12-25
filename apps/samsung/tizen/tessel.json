@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "tessel",
+  "name": "Tessel",
+  "summary": "Plays the videos, music and pictures of a USB drive or your network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1230908370,
+    "name": "PatrickSt1991/tessel-tizen-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "tessel.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "4.0",
+        "source": "Tessel needs Tizen 4.0 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For a TV from 2015 to 2017, the release has a smaller app, tessel-lite.wgt.",
+  "features": [
+    "Shared folders, WebDAV and DLNA servers",
+    "Subtitles in separate files or inside the video",
+    "Music goes on while you browse"
+  ],
+  "shots": [
+    "docs/screenshots/share.png"
+  ],
+  "reviewed": "2026-12-25"
+}

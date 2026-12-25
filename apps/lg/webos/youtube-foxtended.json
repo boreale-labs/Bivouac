@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "youtube-foxtended",
+  "name": "YouTube Foxtended",
+  "summary": "YouTube without ads, on LG TVs from 2016 on",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1409381107,
+    "name": "foxi69/youtube-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.foxi69.foxtended_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "from webOS 3 (2016) on"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Translated subtitles in about 30 languages",
+    "Actions of your choice on the remote's buttons"
+  ],
+  "shots_elsewhere": "https://github.com/foxi69/youtube-webos#readme",
+  "reviewed": "2026-12-25"
+}

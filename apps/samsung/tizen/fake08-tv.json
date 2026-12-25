@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "fake08-tv",
+  "name": "FAKE-08 for Samsung TVs",
+  "summary": "Plays PICO-8 games on the TV",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pico-8"
+  ],
+  "repository": {
+    "id": 1388148182,
+    "name": "giobauermeister/fake08_tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "FAKE-08-TV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without games. A Bluetooth controller is needed.",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "FAKE-08",
+        "url": "https://github.com/jtothebell/fake-08"
+      },
+      "quote": "It is built on [FAKE-08](https://github.com/jtothebell/fake-08)",
+      "source": "https://github.com/giobauermeister/fake08_tv/blob/48b44036a34a1e5d4343593c471993c7d4b9745e/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "tube-tizen",
+  "name": "tube",
+  "summary": "YouTube without ads, on its own or as a TizenBrew module: a fork of TizenTube",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1451706297,
+    "name": "whoisjayd/TizenTube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenTubeCobalt.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Samsung 2021 and later (Tizen 6+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For a TV from 2017 to 2020, the release has another file, TizenTubeOld.wgt.",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Changes the look and the playback"
+  ],
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "tizenbrew"
+      ],
+      "quote": "TizenBrew module",
+      "source": "https://github.com/whoisjayd/TizenTube/blob/a1d9220e72374393ef1c4226183a49b5cabc3d42/README.md?plain=1#L13"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

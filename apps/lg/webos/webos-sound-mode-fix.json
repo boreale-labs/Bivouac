@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-sound-mode-fix",
+  "name": "Sound Mode Fix",
+  "summary": "Keeps the sound mode you chose, even when the TV goes into its game mode",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 842998765,
+    "name": "depau/webos-sound-mode-fix"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "eu.depau.webos.soundmodefix_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "shots_elsewhere": "https://github.com/depau/webos-sound-mode-fix#readme",
+  "reviewed": "2026-12-25"
+}

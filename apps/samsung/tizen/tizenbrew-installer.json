@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "tizenbrew-installer",
+  "name": "TizenBrew Installer",
+  "summary": "Installs TizenBrew and other apps, and signs them for TVs on Tizen 7 or newer",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1036867240,
+    "name": "reisxd/TizenBrewInstaller"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenBrewInstaller.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A first install goes through TizenBrew Installer Desktop, on a computer or an Android phone.",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "tizenbrew"
+      ],
+      "quote": "allows you to install TizenBrew and other Tizen apps easily",
+      "source": "https://github.com/reisxd/TizenBrewInstaller/blob/579e2d2a7826709a5f9bea93bdeacbcea21a607b/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

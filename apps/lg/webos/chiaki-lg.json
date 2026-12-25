@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chiaki-lg",
+  "name": "Chiaki-lg",
+  "summary": "Plays a PS5 or a PS4 on the TV, with PlayStation Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1176458107,
+    "name": "TacticalBill/chiaki-lg"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.homebrew.chiaki_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "LG webOS 4.x or 5+ TV"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Up to 1080p at 60 frames per second, with HDR",
+    "Can wake the console"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) installed and Developer Mode enabled.",
+      "source": "https://github.com/TacticalBill/chiaki-lg/blob/d3f216991036178cbba922692031cf68dcf7905f/README.md?plain=1#L44"
+    },
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "chiaki-ng",
+        "url": "https://github.com/streetpea/chiaki-ng"
+      },
+      "quote": "A native port of [chiaki-ng](https://github.com/streetpea/chiaki-ng)",
+      "source": "https://github.com/TacticalBill/chiaki-lg/blob/d3f216991036178cbba922692031cf68dcf7905f/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

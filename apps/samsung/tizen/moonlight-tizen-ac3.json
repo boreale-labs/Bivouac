@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "moonlight-tizen-ac3",
+  "name": "Moonlight Tizen with AC-3",
+  "summary": "Streams games from a PC to the TV, with Dolby Digital sound",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1416293922,
+    "name": "fidoboy/moonlight-tizen-ac3"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Moonlight.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "If the TV does not go into its game mode, the release has another file, Moonlight-ForceGM.wgt.",
+  "reviewed": "2026-12-25"
+}

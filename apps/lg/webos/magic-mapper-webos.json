@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "magic-mapper-webos",
+  "name": "Magic Mapper",
+  "summary": "Gives each button of the remote another use, by press, hold or double press",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1333634465,
+    "name": "afonsojramos/magic-mapper-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.afonsojramos.magicmapper_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 or newer"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Opens an app, controls the TV or starts a Home Assistant automation",
+    "Different actions from one app to another"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Homebrew Channel must run as root.",
+      "source": "https://github.com/afonsojramos/magic-mapper-webos/blob/adb4d006dee5b6ef34edf6461b3f10200cd74256/README.md?plain=1#L34"
+    }
+  ],
+  "shots": [
+    "assets/screenshots/gestures.png"
+  ],
+  "reviewed": "2026-12-25"
+}

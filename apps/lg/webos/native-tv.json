@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "native-tv",
+  "name": "Native Tv",
+  "summary": "Controls the TV from a web page, turns off its tracking and links it to Home Assistant",
+  "category": "system",
+  "purposes": [
+    "remote-control",
+    "tv-privacy",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1439075404,
+    "name": "ihtisham1211/native-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.ihtisham1211.nativetv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Gives the remote's buttons another use",
+    "Removes LG's apps and background services"
+  ],
+  "shots_elsewhere": "https://github.com/ihtisham1211/native-tv#readme",
+  "reviewed": "2026-12-25"
+}

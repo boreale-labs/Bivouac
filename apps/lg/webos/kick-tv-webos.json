@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "kick-tv-webos",
+  "name": "Kick TV",
+  "summary": "Watches the live streams and past videos of Kick, without an account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1309163826,
+    "name": "barisahmet/kick-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.barisahmet.kicktv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Your channels in a sidebar, live ones first",
+    "Chat over the picture",
+    "Goes on to the next live channel by itself"
+  ],
+  "shots_elsewhere": "https://github.com/barisahmet/kick-tv-webos#screenshots",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "opencream-tv",
+  "name": "opencream TV",
+  "summary": "Calm home screen with your apps, your consoles and your own IPTV service",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1442791466,
+    "name": "opencream-ai/opencream-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "opencream-tv.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "A Samsung TV from 2019 or newer (Tizen 5.0+)."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "shots_elsewhere": "https://github.com/opencream-ai/opencream-tv#readme",
+  "reviewed": "2026-12-25"
+}

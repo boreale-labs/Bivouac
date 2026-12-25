@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ember-webos",
+  "name": "Ember",
+  "summary": "Home screen with your apps and inputs, scenery and background music",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1413542820,
+    "name": "anned20/ember"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.ember.launcher_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "7.0",
+        "source": "webOS 22 or later"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Opens with the Home button and when the TV starts",
+    "Number keys open the first apps",
+    "Saves its settings to a USB drive"
+  ],
+  "shots_elsewhere": "https://github.com/anned20/ember#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "bigbookshelf",
+  "name": "Bigbookshelf",
+  "summary": "Plays the audiobooks and podcasts of your Audiobookshelf server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1264459795,
+    "name": "KTheMan/bigbookshelf"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "bigbookshelf-webos.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "LG Smart TV running webOS 3.0 or later"
+      }
+    },
+    {
+      "console": "tizen",
+      "file": "bigbookshelf-tizen.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "4.0",
+        "source": "Samsung Smart TV running Tizen 4.0 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Sleep timer, speed and bookmarks",
+    "Keeps your progress on the server"
+  ],
+  "reviewed": "2026-12-25"
+}

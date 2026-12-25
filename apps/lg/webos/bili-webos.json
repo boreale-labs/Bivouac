@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "bili-webos",
+  "name": "BiliTV",
+  "summary": "Watches the videos, series and live streams of Bilibili",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1195081214,
+    "name": "asdf17128/bili-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.biliwebos.app_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5.0 及更新版本"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Comments scrolling over the picture",
+    "Sign-in with a QR code",
+    "Interface in Chinese, English and Spanish"
+  ],
+  "shots_elsewhere": "https://github.com/asdf17128/bili-webos#readme",
+  "reviewed": "2026-12-25"
+}

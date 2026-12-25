@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "glasshouse",
+  "name": "Glasshouse",
+  "summary": "Controls the TV from a web page: remote, apps, privacy, panel care and home automation",
+  "category": "system",
+  "purposes": [
+    "remote-control",
+    "tv-privacy",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1360644822,
+    "name": "rorygallagher2024/glasshouse"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.rorygallagher2024.lg-webos-dashboard_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "2.2",
+        "source": "2.2 through 11 (LG's webOS 26) confirmed"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Runs on the TV, without an account or a server elsewhere",
+    "Blocks firmware updates that would remove root",
+    "Installs and removes apps"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Root the TV and install the",
+      "source": "https://github.com/rorygallagher2024/glasshouse/blob/dcd55421b6d3e469d2648f31d6639f33b95bd763/README.md?plain=1#L43"
+    }
+  ],
+  "shots": [
+    "docs/screenshots/dashboard.png"
+  ],
+  "reviewed": "2026-12-25"
+}

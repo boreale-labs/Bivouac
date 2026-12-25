@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "own-your-glass",
+  "name": "own-your-glass",
+  "summary": "Turns off the TV's microphones, screen capture, ads and tracking",
+  "category": "system",
+  "purposes": [
+    "tv-privacy"
+  ],
+  "repository": {
+    "id": 1369089831,
+    "name": "JulioFerrero/own-your-glass"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.ownyourglass.control-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Nobody has tried it on webOS 5 to 9.",
+  "features": [
+    "Removes the banners of LG's home screen",
+    "Each change can be undone"
+  ],
+  "shots": [
+    "docs/images/tv-control-panel.png"
+  ],
+  "reviewed": "2026-12-25"
+}

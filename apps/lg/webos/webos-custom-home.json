@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "webos-custom-home",
+  "name": "Custom webOS Home",
+  "summary": "Dark home screen with your apps, a clock and the weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1305225043,
+    "name": "zzeppieri/webos-custom-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tld.my.customhome_*.[0-9]_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has another file, for a receiver that loses the sound over eARC when the TV starts.",
+  "features": [
+    "Apps and inputs in four directions: games, streaming, media and tools",
+    "On a rooted TV, opens with the Home button and at start-up"
+  ],
+  "shots": [
+    "docs/main-page.png"
+  ],
+  "reviewed": "2026-12-25"
+}

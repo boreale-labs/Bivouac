@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-firefox",
+  "name": "Firefox for webOS TV",
+  "summary": "The Firefox browser, built for the TV",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1382055398,
+    "name": "gprot42/webos-firefox"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.gprot42.geckotv_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author makes it for a single TV, on webOS 25.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webos-webradio",
+  "name": "Webradio for webOS",
+  "summary": "Plays internet radio stations, by genre or by search",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1507630388,
+    "name": "page437/webos-webradio"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.page437.webradio_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in German.",
+  "features": [
+    "Favourites on the number keys",
+    "Can pick a station at random"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "wampage",
+  "name": "WAMpage",
+  "summary": "Gives root access on LG TVs with webOS 4, for researchers",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 441808910,
+    "name": "DavidBuchanan314/WAMpage"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "wampage_v*.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "max": "4.9",
+        "source": "Currently only supports WebOS 4.x on 32-bit SoCs."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author advises RootMyTV instead if you only want to root your TV.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

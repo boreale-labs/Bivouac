@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "robin-webos",
+  "name": "Robin",
+  "summary": "Web browser driven with the remote, good at video sites",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1467988479,
+    "name": "mihai2mn/robin-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.mihai2mn.robin_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Ad blocker with uBlock Origin's lists",
+    "Tabs, bookmarks and zoom per site",
+    "Videos decoded by the TV itself"
+  ],
+  "shots": [
+    "docs/screenshots/home.jpg"
+  ],
+  "reviewed": "2026-12-25"
+}

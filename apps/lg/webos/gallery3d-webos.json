@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "gallery3d-webos",
+  "name": "Gallery3D SDL",
+  "summary": "Browses your photos on a 3D wall, like the gallery of the first Android phones",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1366382332,
+    "name": "mariotaku/Gallery3D"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "me.mariotaku.gallery3d_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Reads USB drives",
+    "Albums as stacks of photos"
+  ],
+  "shots_elsewhere": "https://github.com/mariotaku/Gallery3D#screenshots",
+  "reviewed": "2026-12-25"
+}

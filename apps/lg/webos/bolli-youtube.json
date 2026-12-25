@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bolli-youtube",
+  "name": "Bolli YouTube",
+  "summary": "YouTube without ads, made to stay fast on old TVs",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1442384456,
+    "name": "aktiwers/bolli-youtube"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "bolli-youtube.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Same screens and keys as YouTube's own app"
+  ],
+  "shots_elsewhere": "https://github.com/aktiwers/bolli-youtube#readme",
+  "reviewed": "2026-12-25"
+}

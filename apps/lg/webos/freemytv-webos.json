@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "freemytv-webos",
+  "name": "Free My TV for webOS",
+  "summary": "Home screen without ads, with your apps, the weather and films to discover",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1426280410,
+    "name": "danielthejoker18/FreeMyTvWebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webos.freemytv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "All you need is an LG Smart TV (webOS 3.0+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "shots_elsewhere": "https://github.com/danielthejoker18/FreeMyTvWebOS#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "moonlight-webrtc-tizen",
+  "name": "Moonlight WebRTC",
+  "summary": "Streams games from a PC to the TV, up to 4K with HDR",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1334271589,
+    "name": "tsoas/moonlight-webrtc-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "MoonlightWebRTC.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A test version. The Windows PC needs Sunshine and this project's gateway.",
+  "shots_elsewhere": "https://github.com/tsoas/moonlight-webrtc-tizen#readme",
+  "reviewed": "2026-12-25"
+}

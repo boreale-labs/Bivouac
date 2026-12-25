@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "webos-terminal",
+  "name": "webOS Terminal",
+  "summary": "Opens a command line on the TV, typed with the remote",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1288714337,
+    "name": "gprot42/webos-terminal"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.gprot42.webosterminal_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.x or newer"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Several tabs",
+    "Runs full-screen programs such as vim or htop"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "This app only works on a rooted LG webOS TV with Homebrew Channel installed.",
+      "source": "https://github.com/gprot42/webos-terminal/blob/2eea16bab7b2c1c4faf1f6c467da0a2b81d9ac5a/README.md?plain=1#L9"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/gprot42/webos-terminal#readme",
+  "reviewed": "2026-12-25"
+}

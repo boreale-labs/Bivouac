@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webos-launch-home",
+  "name": "Launch Home",
+  "summary": "Home screen with your apps and inputs, and background music",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1289494337,
+    "name": "gprot42/webos-launch-home"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.lounge.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Number keys open the first apps",
+    "Saves its settings to a USB drive"
+  ],
+  "shots_elsewhere": "https://github.com/gprot42/webos-launch-home#readme",
+  "reviewed": "2026-12-25"
+}

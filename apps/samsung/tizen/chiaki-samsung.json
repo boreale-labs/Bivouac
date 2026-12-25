@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "chiaki-samsung",
+  "name": "Chiaki for Samsung TV",
+  "summary": "Plays a PS5 or a PS4 on a Samsung TV, with PlayStation Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1486107005,
+    "name": "wrongsounds/chiaki-for-samsung-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "ChiakiForSamsungTV-v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "features": [
+    "Interface in six languages",
+    "Works on TVs from 2016 on"
+  ],
+  "shots_elsewhere": "https://github.com/wrongsounds/chiaki-for-samsung-tv#readme",
+  "reviewed": "2026-12-25"
+}

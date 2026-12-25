@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nino-game-translator",
+  "name": "Nino Game Translator",
+  "summary": "Shows a console game's texts in Turkish or Arabic, over the game",
+  "category": "media",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1458186723,
+    "name": "yunusdemirbag/nino-game-translator"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Nino-TV.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Nino-TV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs its program on a computer or a phone, which reads the game's picture.",
+  "shots_elsewhere": "https://github.com/yunusdemirbag/nino-game-translator#readme",
+  "reviewed": "2026-12-25"
+}

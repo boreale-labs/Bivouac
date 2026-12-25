@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "octane-twitch",
+  "name": "Octane",
+  "summary": "Native Twitch client without ads, for live streams, past broadcasts and clips",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1475830600,
+    "name": "andreswhr/octane-twitch"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.andreswhr.octane.twitch_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Tested only on webOS 10.3.",
+  "features": [
+    "Keeps the stream in a corner while you browse",
+    "Resumes a video where you left it"
+  ],
+  "shots_elsewhere": "https://github.com/andreswhr/octane-twitch#readme",
+  "reviewed": "2026-12-25"
+}
