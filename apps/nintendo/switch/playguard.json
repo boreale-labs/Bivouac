@@ -32,16 +32,16 @@
         "nx-pctl-manager"
       ],
       "adds": "Adds breaks and a play time limit for the whole week",
-      "quote": "**Breaks, bedtime and weekly limit** — eye-care pauses, a bedtime alarm (the same every day, or per day of the week), and a budget of play time for the whole week.",
-      "source": "https://github.com/boreale-labs/PlayGuard/blob/ff85eec101839380dc4306c94be54010bc135722/README.md?plain=1#L33"
+      "quote": "weekly budget, extra time, *Stop for today*, *Block all games*. When the time is up, the console suspends the game or only warns. - **Bedtime and breaks**: one bedtime or one per day, periodic pauses",
+      "source": "https://github.com/boreale-labs/PlayGuard/blob/c0cb71aece6306af9ffca494301bd329a64c66b5/README.md?plain=1#L41-L42"
     },
     {
       "kind": "works_with",
       "to": [
         "switchu"
       ],
-      "quote": "[SwitchU](https://github.com/PoloNX/SwitchU) honours PlayGuard's limits from its version 1.4.2",
-      "source": "https://github.com/boreale-labs/PlayGuard/blob/ff85eec101839380dc4306c94be54010bc135722/README.md?plain=1#L86"
+      "quote": "A replacement HOME menu has to support the limits itself: [SwitchU](https://github.com/PoloNX/SwitchU) does from 1.4.2",
+      "source": "https://github.com/boreale-labs/PlayGuard/blob/c0cb71aece6306af9ffca494301bd329a64c66b5/README.md?plain=1#L96"
     }
   ],
   "touches": {
