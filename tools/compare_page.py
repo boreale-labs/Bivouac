@@ -1,0 +1,58 @@
+"""Two or three homebrews of a console, side by side, on facts alone. The page holds the words
+and the drawings; the facts are those of api/1/, which compare.js asks for: nothing is
+written once more for it (site/README.md, "Comparing").
+"""
+import json
+
+import quality
+import quality_page
+import site_art as art
+from boreale_site import attribute
+from site_parts import CONSOLES, MARKED, on
+
+MOST = 3                    # side by side: more would not fit a phone
+# The rules told as such; the other facts of the scale have a line of their own.
+RULES = ("fingerprint", "built", "guarded", "stable", "reports", "notes")
+KINDS = ("pkg", "elf", "bin", "prx", "app")
+WORDS = (
+    "cmp_brief", "cmp_least_risk", "cmp_least_reach", "cmp_smallest", "cmp_unsure", "cmp_nothing", "cmp_whole", "cmp_no_risk", "cmp_active", "cmp_finished", "cmp_unknown", "cmp_changed",
+    "cmp_answered", "cmp_none_asked", "cmp_system", "cmp_unsaid", "cmp_behind", "cmp_no", "cmp_download", "cmp_unpacked", "cmp_no_features", "cmp_missing", "card_failed", "cmp_risks", "cmp_file", "cmp_title", "cmp_open", "rel_conflicts",
+    "sort_level", "sort_date", "flt_none", "qual_risks_title", "qual_title", "qual_word", "chg_title", "chg_none", "chg_unread", "upkeep", "rel_left", "upkeep_archived", "area_upkeep", "area_compatibility",
+    "state_up", "state_risk", "state_unknown", "fw_title", "fw_short", "fw_none", "kind_title", "rel_needs", "rel_or", "s_boot", "s_background", "s_replaces", "s_does", "s_languages", "s_downloads",
+    "licence", "licence_other", "licence_none", "own_see", "camp_out", "camp_clash", "camp_after", "copied", "none_title", "rel_similar", "early",
+)
+
+
+def pair(console: str, app: dict, others: list) -> str:
+    """The end of the page's address for a homebrew and the first of `others` that console has; nothing when it has none."""
+    beside = [one["id"] for one in on(others, console)][:MOST - 1]
+    return f"compare/#{console}={','.join([app['id'], *beside])}" if beside else ""
+
+
+def way(app: dict, others: list) -> str:
+    """The same for the console of the homebrew that has the most of them, its first one when they are as many."""
+    found = [pair(file["console"], app, others) for file in app["files"]]
+    return max(found, key=lambda one: one.count(","), default="")
+
+
+def page(index: dict, language: str, catalog: dict) -> dict:
+    words = {key: catalog[key] for key in WORDS}
+    words |= {f"rule_q_{rule}": catalog[f"rule_q_{rule}"] for rule in RULES}
+    words |= {f"qual_{name}": catalog[f"qual_{name}"] for name in (*quality.LEVELS, *quality_page.SIGNS)}
+    words |= {f"chg_{what}": catalog[f"chg_{what}"] for what in quality.CHANGES}
+    words |= {f"risk_{kind}": catalog[f"risk_{kind}"] for kind in quality.RISKS}
+    words |= {f"kind_{kind}": catalog[f"kind_{kind}"] for kind in KINDS}
+    consoles = [(key, name) for key, name in CONSOLES.items() if on(index["apps"], key)]
+    choice = "".join(f'<label><input type="radio" name="compare-console" value="{key}"{"" if at else " checked"}><span>{name}</span></label>' for at, (key, name) in enumerate(consoles))
+    label = attribute(catalog["find_label"])
+    drawn = {**{f"peak-{at}": art.peak(at) for at in range(len(quality.LEVELS))}, "warning": art.WARNING, **{f"sign-{status}": quality_page.sign(status) for status in quality_page.SIGNS},
+             **{f"tile-{category}": art.tile(category) for category in sorted({app["category"] for app in index["apps"]})}}
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["cmp_title"]}</h1>\n    <p class="lede">{catalog["cmp_lede"]}</p>\n  </section>',
+        "words": attribute(json.dumps(words, ensure_ascii=False)), "consoles": attribute(json.dumps(dict(consoles), ensure_ascii=False)), "marked": " ".join(MARKED),
+        # The language of api/1/text/, which has none for English.
+        "texts": "" if language == "en-US" else language,
+        "clearing": art.clearing(), "drawn": "".join(f'<span data-drawn="{name}">{drawing}</span>' for name, drawing in drawn.items()),
+        "picker": f'<div class="pick-top"><fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{choice}</fieldset>'
+                  f'<div class="filters-words"><input type="search" id="compare-find" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" spellcheck="false"></div></div>',
+    }
