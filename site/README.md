@@ -75,7 +75,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 [`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
 
-`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, and stops at 85%, or when a homebrew weighs more than `EACH`. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
+`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
 ## When bivouac.boreale.dev is set
 
