@@ -30,11 +30,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen",
-        "nexhen",
-        "ps4-hen"
-      ],
+      "to": {
+        "name": "GoldHEN / nexHEN / PS4HEN"
+      },
       "quote": "One companion package and game plugin for GoldHEN, nexHEN and ps4HEN.",
       "source": "https://github.com/mitchshimy/PS4-Ambilight/blob/5bf76dddb0f77380c7c84d5793856ca689c99494/README.md?plain=1#L27"
     }

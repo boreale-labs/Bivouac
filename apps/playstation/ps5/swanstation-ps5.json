@@ -40,18 +40,17 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "etahen"
-      ],
+      "to": {
+        "name": "etaHEN"
+      },
       "quote": "[etaHEN](https://github.com/etaHEN/etaHEN) and kstuff loaded.",
       "source": "https://github.com/darkxex/SwanStationPS5/blob/a39259e56899f67dc7c74fe0ee421a857b4b6c29/README.md?plain=1#L230"
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-ng",
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff"
+      },
       "quote": "[etaHEN](https://github.com/etaHEN/etaHEN) and kstuff loaded.",
       "source": "https://github.com/darkxex/SwanStationPS5/blob/a39259e56899f67dc7c74fe0ee421a857b4b6c29/README.md?plain=1#L230"
     },

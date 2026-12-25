@@ -25,9 +25,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "Universal USB input plugin for jailbroken PS4 consoles using GoldHEN.",
       "source": "https://github.com/joojofc13-wq/ProCon/blob/1b23ab887ceb2c0a2f40ddd73f5ef9447cdcf097/README.md?plain=1#L3"
     }

@@ -24,9 +24,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- GoldHEN running with its FTP server enabled on the console.",
       "source": "https://github.com/Pauloxzak/atlas-trophy-tool/blob/9d54476711be00ea82a5a0654cc4d37f7a206aa5/README.md?plain=1#L10"
     }

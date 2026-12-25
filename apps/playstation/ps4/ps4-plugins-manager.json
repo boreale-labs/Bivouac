@@ -27,9 +27,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- Plugin configuration is managed through GoldHEN's `plugins.ini`.",
       "source": "https://github.com/aidam1980/ps4-plugins-manager/blob/8fdd17143ece2caa6a0e7a868995f699abbcc2c9/README.md?plain=1#L116"
     }

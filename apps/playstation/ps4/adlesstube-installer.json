@@ -23,9 +23,9 @@
   "relations": [
     {
       "kind": "works_with",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- Install/update the PRX and manage its GoldHEN & nexHEN `plugins.ini` entry.",
       "source": "https://github.com/FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer/blob/d76692c737dafe0c6b346bff026cc56d04b162f0/README.md?plain=1#L22"
     }

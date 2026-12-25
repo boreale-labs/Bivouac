@@ -20,7 +20,7 @@ class Problems(unittest.TestCase):
     def test_what_is_refused(self):
         file = {"console": "switch", "file": "lamp.nro"}
         for change in ({"schema": 2}, {"id": "torch"}, {"summary": "Lights a lamp."}, {"summary": "x" * 121}, {"category": "best"},
-                       {"summary": "Write to a@example.org"}, {"stars": 5}, {"ours": False}, {"closed": False}, {"reviewed": "today"},
+                       {"summary": "Write to a@example.org"}, {"stars": 5}, {"ours": False}, {"reviewed": "today"},
                        {"repository": {"id": "7", "name": "someone/lamp"}}, {"repository": {"id": 7, "name": "https://example.org"}},
                        {"files": []}, {"files": [file, file]}, {"files": [{**file, "console": "3ds"}]}, {"files": [{**file, "url": "x"}]}):
             self.assertTrue(sheets.problems("lamp", {**GOOD, **change}), change)

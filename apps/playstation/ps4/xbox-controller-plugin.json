@@ -24,9 +24,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- GoldHEN 2.3 or newer",
       "source": "https://github.com/crucifix86/xbox_controller_plugin/blob/dfc17b2dd39cf7e1019f1ccc07c9e0353dc089f3/README.md?plain=1#L38"
     }

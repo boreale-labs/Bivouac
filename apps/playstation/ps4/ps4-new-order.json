@@ -24,9 +24,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "* A **PS4 on 9.00** running **GoldHEN**",
       "source": "https://github.com/DdogezD/ps4_new_order/blob/6d4c5f6ad70d89f3539925c45ad7868f8ee19b43/README.md?plain=1#L57"
     }

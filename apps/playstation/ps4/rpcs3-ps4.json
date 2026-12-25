@@ -37,9 +37,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "A PS4 or PS4 Pro with **GoldHEN**",
       "source": "https://github.com/RoberixStudios/rpcs3-port-for-ps4/blob/e28cabf1499afbbf197da4507ac58879ae5d1f37/README.md?plain=1#L73"
     }

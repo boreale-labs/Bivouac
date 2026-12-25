@@ -44,9 +44,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "Needs a jailbroken PS4 with GoldHEN loaded",
       "source": "https://github.com/hiya1985/OrbisKit/blob/19e59033800cc6e1d77094ad49822baf0cca04f2/README.md?plain=1#L7"
     }

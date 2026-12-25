@@ -49,17 +49,17 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff-lite"
+      },
       "quote": "| [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | the kernel patches homebrew runs on | required |",
       "source": "https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md?plain=1#L111"
     },
     {
       "kind": "needs",
-      "to": [
-        "etahen"
-      ],
+      "to": {
+        "name": "etaHEN"
+      },
       "quote": "| [etaHEN](https://github.com/etaHEN/etaHEN) | homebrew support | required |",
       "source": "https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md?plain=1#L112"
     }

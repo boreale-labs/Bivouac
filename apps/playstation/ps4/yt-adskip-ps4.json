@@ -23,9 +23,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "A GoldHEN plugin that skips ads and sponsored segments on the PS4 YouTube Cobalt app.",
       "source": "https://github.com/earthonion/yt_adskip_ps4/blob/ca34ebf483f3f974c218c3e085f74d46e55087be/README.md?plain=1#L5"
     }

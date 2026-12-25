@@ -23,9 +23,9 @@
   "relations": [
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "Install the pkg with GoldHEN's Package Installer.",
       "source": "https://github.com/iHaiDeeZ/SRB2-PS4/blob/8ef10195b503a0faeaaf23ac1edcd3856ade51dd/README.md?plain=1#L70"
     }

@@ -32,9 +32,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "goldhen"
-      ],
+      "to": {
+        "name": "GoldHEN"
+      },
       "quote": "- A jailbroken PS4 with **GoldHEN** enabled.",
       "source": "https://github.com/Fraudware/PShare-PS4/blob/a39ae4dbfa3800c652f8e3612936452f4b16c6ba/README.md?plain=1#L11"
     }

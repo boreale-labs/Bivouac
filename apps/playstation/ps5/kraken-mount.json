@@ -36,10 +36,9 @@
     },
     {
       "kind": "needs",
-      "to": [
-        "kstuff-ng",
-        "kstuff-lite"
-      ],
+      "to": {
+        "name": "kstuff"
+      },
       "quote": "fake-signed games need kstuff to start",
       "source": "https://github.com/quer3q/kraken-mount/blob/1c8b045e4626c462750f9063f6c924a1bb586a61/README.md?plain=1#L35"
     },
