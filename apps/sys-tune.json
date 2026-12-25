@@ -14,5 +14,13 @@
       "file": "sys-tune-*.zip"
     }
   ],
+  "features": [
+    "Plays MP3, FLAC and WAV files from the SD card",
+    "Is controlled from an overlay, without leaving the game"
+  ],
+  "goes_with": [
+    "tesla-menu",
+    "ultrahand-overlay"
+  ],
   "reviewed": "2026-12-25"
 }

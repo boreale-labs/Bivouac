@@ -14,5 +14,27 @@
       "file": "sw2nes.nro"
     }
   ],
+  "know": "The project provides no games.",
+  "features": [
+    "Two emulators to choose from, one accurate and one light",
+    "Lists games with their covers, favourites and search",
+    "Reduces the delay between the button and the picture",
+    "Uses 120 Hz and variable refresh rate where the screen has them",
+    "Updates itself"
+  ],
+  "controls": [
+    {
+      "press": "ZL",
+      "does": "Hold to go back in time"
+    },
+    {
+      "press": "ZR",
+      "does": "Speed up"
+    },
+    {
+      "press": "L + R + stick",
+      "does": "Open the menu during a game"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

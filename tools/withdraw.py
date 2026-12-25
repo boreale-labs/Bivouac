@@ -24,7 +24,7 @@ def withdraw(name: str, issue: int, root: Path = sheets.ROOT) -> None:
     if repository not in {entry["repository"] for entry in listed["withdrawn"]}:
         listed["withdrawn"].append({"repository": repository, "issue": issue})
         write(root / "withdrawn.json", listed)
-    used = {sheet[field] for sheet in sheets.load(root / "apps") for field in ("summary", "needs") if field in sheet}
+    used = {text for sheet in sheets.load(root / "apps") for text in sheets.told(sheet)}
     for file in sorted((root / "site" / "summaries").glob("*.json")):
         words = json.loads(file.read_text(encoding="utf-8"))
         if set(words) - used:

@@ -14,5 +14,24 @@
       "file": "FAKE-08.nro"
     }
   ],
+  "know": "An independent player, without a link to PICO-8's publisher.",
+  "features": [
+    "Reads .p8 and .p8.png cartridges",
+    "Looks for them in the p8carts folder of the SD card"
+  ],
+  "controls": [
+    {
+      "press": "Left / Right",
+      "does": "Move from one cartridge to the next"
+    },
+    {
+      "press": "A",
+      "does": "Start the cartridge"
+    },
+    {
+      "press": "+",
+      "does": "Pause and quit"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

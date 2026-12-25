@@ -14,5 +14,16 @@
       "file": "sys-clk-*.zip"
     }
   ],
+  "features": [
+    "Changes with the game, the dock and the charger",
+    "Is set from an application or an overlay",
+    "Keeps the normal clocks when nothing is set",
+    "Can write a log of clocks and temperatures"
+  ],
+  "goes_with": [
+    "tesla-menu",
+    "ultrahand-overlay",
+    "status-monitor"
+  ],
   "reviewed": "2026-12-25"
 }

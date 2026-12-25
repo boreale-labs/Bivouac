@@ -32,6 +32,12 @@ def repository(*releases: dict, **changes) -> dict:
             "releases": {"nodes": list(releases)}, **changes}
 
 
+def setUpModule():
+    patch = mock.patch.object(collect.life, "read", return_value={})
+    patch.start()
+    unittest.addModuleCleanup(patch.stop)
+
+
 class App(unittest.TestCase):
     def look(self, data: bytes, sheet=SHEET, before=None, name="lamp-1.nro", **changes) -> dict:
         facts = repository(release("v1", asset(name, data)), **changes)

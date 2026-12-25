@@ -14,5 +14,13 @@
       "file": "nx-ovlloader.zip"
     }
   ],
+  "know": "The same system module as the Ultrahand fork: only one of the two can be installed.",
+  "features": [
+    "Starts with the console and opens Tesla Menu",
+    "Goes from one overlay to another on request"
+  ],
+  "goes_with": [
+    "tesla-menu"
+  ],
   "reviewed": "2026-12-25"
 }

@@ -1,0 +1,10 @@
+name: Pillow
+description: Puts a python3 that has Pillow first on the path (tools/pictures.py makes the sheets' pictures with it)
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        python3 -m venv "$RUNNER_TEMP/pillow"
+        "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
+        echo "$RUNNER_TEMP/pillow/bin" >> "$GITHUB_PATH"

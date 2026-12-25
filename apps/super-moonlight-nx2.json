@@ -14,5 +14,14 @@
       "file": "super-moonlight-nx2.nro"
     }
   ],
+  "features": [
+    "Up to 4K and 120 Hz, decoded by the console's hardware",
+    "Joins a Tailscale network without another program",
+    "Finds the computers of that network by itself",
+    "Signs in to Tailscale with a QR code"
+  ],
+  "goes_with": [
+    "moonlight-switch"
+  ],
   "reviewed": "2026-12-25"
 }

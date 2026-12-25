@@ -14,5 +14,13 @@
       "file": "Awoo-Installer.zip"
     }
   ],
+  "features": [
+    "Installs from the SD card, over USB or over the local network",
+    "Accepts packages cut into several files",
+    "Checks the signature of each content before installing it"
+  ],
+  "goes_with": [
+    "goldleaf"
+  ],
   "reviewed": "2026-12-25"
 }

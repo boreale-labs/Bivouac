@@ -14,5 +14,13 @@
       "file": "ovlmenu.zip"
     }
   ],
+  "know": "Needs an overlay loader, nx-ovlloader.",
+  "features": [
+    "Lists the overlays in the switch/.overlays folder",
+    "Opens and closes with a combination of buttons"
+  ],
+  "goes_with": [
+    "nx-ovlloader-werwolv"
+  ],
   "reviewed": "2026-12-25"
 }

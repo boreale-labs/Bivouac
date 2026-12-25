@@ -14,5 +14,17 @@
       "file": "themezer-nx.nro"
     }
   ],
+  "know": "Needs an internet connection.",
+  "features": [
+    "Searches, sorts and filters themes, or finds one by its number",
+    "Manages those already on the SD card",
+    "Hands them to NXThemes Installer"
+  ],
+  "goes_with": [
+    "nxthemes-installer"
+  ],
+  "shots": [
+    "docs/screenshots/4.0.0/themes-grid.jpg"
+  ],
   "reviewed": "2026-12-25"
 }

@@ -18,5 +18,24 @@
       "file": "LunaNX-Switch2.nro"
     }
   ],
+  "know": "An independent project. The games available depend on the country and the subscription.",
+  "features": [
+    "Plays without a computer, from an Amazon account with access to Luna",
+    "Up to four controllers in the games that allow it",
+    "Speaks several languages"
+  ],
+  "controls": [
+    {
+      "press": "Y",
+      "does": "Refresh the library"
+    },
+    {
+      "press": "+ and −",
+      "does": "Hold for five seconds to leave a game"
+    }
+  ],
+  "shots": [
+    "docs/screenshots/v3/languages.jpg"
+  ],
   "reviewed": "2026-12-25"
 }

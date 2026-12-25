@@ -14,5 +14,15 @@
       "file": "MissionControl-*.zip"
     }
   ],
+  "know": "Xbox Series controllers use another kind of Bluetooth and are not supported.",
+  "features": [
+    "Connects up to eight controllers from other consoles",
+    "Supports DualShock 3 and 4, DualSense, Xbox One, Wii and Wii U among others",
+    "Rumble and motion on the controllers that have them",
+    "Pairs from the console's own menu"
+  ],
+  "goes_with": [
+    "sys-con"
+  ],
   "reviewed": "2026-12-25"
 }

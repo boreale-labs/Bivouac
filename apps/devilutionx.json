@@ -15,5 +15,11 @@
     }
   ],
   "needs": "The data files of Diablo or of its shareware version",
+  "features": [
+    "Widescreen, and optional health and experience bars",
+    "Plays the Hellfire expansion with its data files",
+    "Plays the shareware part of the game with the file spawn.mpq"
+  ],
+  "docs": "https://github.com/diasurgical/devilutionX/wiki",
   "reviewed": "2026-12-25"
 }

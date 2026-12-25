@@ -14,5 +14,34 @@
       "file": "Goldleaf.nro"
     }
   ],
+  "features": [
+    "Browses the SD card, USB drives, the console's memory and a computer",
+    "Shows installed games, their updates and their size, and removes them",
+    "Installs the packages the user provides",
+    "Opens game saves, to read them",
+    "Can have its colours and pictures changed"
+  ],
+  "controls": [
+    {
+      "press": "ZL / ZR",
+      "does": "Turn off or restart the console"
+    },
+    {
+      "press": "−",
+      "does": "Show the controls"
+    },
+    {
+      "press": "+",
+      "does": "Quit"
+    }
+  ],
+  "goes_with": [
+    "awoo-installer"
+  ],
+  "shots": [
+    "screenshots/light1.jpg",
+    "screenshots/light2.jpg",
+    "screenshots/dark2.jpg"
+  ],
   "reviewed": "2026-12-25"
 }

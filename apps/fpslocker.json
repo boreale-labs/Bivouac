@@ -15,5 +15,16 @@
     }
   ],
   "needs": "SaltyNX",
+  "know": "Its author advises against using it together with a 60 frames per second cheat or mod.",
+  "features": [
+    "Sets the frame rate and the screen's refresh rate for each game",
+    "Downloads the settings that some games need to go above 30 frames per second",
+    "Speaks English, French, German, Russian, Portuguese and Chinese"
+  ],
+  "goes_with": [
+    "saltynx",
+    "ultrahand-overlay",
+    "sys-clk"
+  ],
   "reviewed": "2026-12-25"
 }

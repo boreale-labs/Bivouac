@@ -40,6 +40,16 @@ Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
 
+"What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
+
+## Pictures
+
+A sheet shows the icon its program carries, and captures its author published in the repository. Only when that repository has a license. They are made smaller, credited with a link to the project, and served by Bivouac, so that opening a sheet calls no other site. A capture showing a commercial game is not taken. An author who asks has them removed, like the sheet, without giving a reason. Without a picture, the sheet has a tile drawn by Bivouac.
+
+## Links
+
+A sheet links to its project on GitHub, and to the manual the project itself names. A person opens it first: a page that offers any of the files refused above gets no link.
+
 ## Correct, withdraw
 
 - **An author corrects** their sheet with a pull request or an issue.

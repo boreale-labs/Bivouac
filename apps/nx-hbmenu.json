@@ -14,5 +14,13 @@
       "file": "nx-hbmenu_v*.zip"
     }
   ],
+  "features": [
+    "Lists the .nro programs in the SD card's switch folder",
+    "Receives a program sent by a computer over the network",
+    "Has themes"
+  ],
+  "goes_with": [
+    "sphaira"
+  ],
   "reviewed": "2026-12-25"
 }

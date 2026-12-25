@@ -14,5 +14,13 @@
       "file": "Switch_90DNS_tester.nro"
     }
   ],
+  "know": "It only looks up addresses and changes nothing on the console.",
+  "features": [
+    "Shows, for each of Nintendo's servers, whether the console can still reach it",
+    "Works with 90DNS and with Atmosphère's DNS redirection"
+  ],
+  "shots": [
+    "screenshot.jpg"
+  ],
   "reviewed": "2026-12-25"
 }

@@ -14,5 +14,21 @@
       "file": "Status-Monitor-Overlay.zip"
     }
   ],
+  "know": "Its author has stopped this project and started another.",
+  "features": [
+    "Five displays, from a full page to one line",
+    "Shows temperatures, fan, battery and memory",
+    "Shows the frame rate when SaltyNX is installed"
+  ],
+  "goes_with": [
+    "tesla-menu",
+    "ultrahand-overlay",
+    "saltynx",
+    "sys-clk"
+  ],
+  "replaced_by": {
+    "name": "Status Monitor Deux",
+    "url": "https://github.com/masagrator/Status-Monitor-Deux"
+  },
   "reviewed": "2026-12-25"
 }

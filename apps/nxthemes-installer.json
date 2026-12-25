@@ -14,5 +14,14 @@
       "file": "NXThemesInstaller.nro"
     }
   ],
+  "know": "Remove the theme before you update the console: an old one can stop it from starting.",
+  "features": [
+    "Installs .nxtheme files from the themes folder of the SD card",
+    "Changes the background, colours and layout of the HOME menu",
+    "Removes a theme from the same screen"
+  ],
+  "goes_with": [
+    "themezer-nx"
+  ],
   "reviewed": "2026-12-25"
 }

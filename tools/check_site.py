@@ -21,7 +21,7 @@ BUDGET = 700 * 1024          # what a page may load at once
 
 def untranslated() -> list:
     """[(language, the English texts it has no words for)], and what is left of a sheet that changed or went."""
-    wanted = {sheet[field] for sheet in sheets.load() for field in ("summary", "needs") if field in sheet}
+    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)}
     return [(code, sorted(wanted - set(words))) for code, words in build_site.summaries().items() if code != "en-US" and wanted - set(words)]
 
 

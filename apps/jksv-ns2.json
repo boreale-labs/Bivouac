@@ -14,5 +14,23 @@
       "file": "JKSV-NS2-*.nro"
     }
   ],
+  "features": [
+    "Copies saves to the SD card, and puts them back",
+    "Sends the backups to a computer over FTP",
+    "Speaks the console's language, or another of its 16"
+  ],
+  "controls": [
+    {
+      "press": "L",
+      "does": "Hold at the start, if the picture is garbled"
+    },
+    {
+      "press": "B",
+      "does": "Leave the FTP page and stop the server"
+    }
+  ],
+  "goes_with": [
+    "jksv"
+  ],
   "reviewed": "2026-12-25"
 }
