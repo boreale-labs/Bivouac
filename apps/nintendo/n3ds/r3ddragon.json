@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "r3ddragon",
+  "name": "r3Ddragon",
+  "summary": "Plays Virtual Boy games in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 26780479,
+    "name": "mrdanielps/r3Ddragon"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "r3Ddragon.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

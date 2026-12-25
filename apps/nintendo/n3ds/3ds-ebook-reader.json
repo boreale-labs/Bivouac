@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-ebook-reader",
+  "name": "3DS eBook Reader",
+  "summary": "Reads EPUB books",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 57889406,
+    "name": "reworks-org/3DS_eBook_Reader"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSEbookReader.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

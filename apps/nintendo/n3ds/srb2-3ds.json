@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "srb2-3ds",
+  "name": "SRB2 3DS",
+  "summary": "Sonic Robo Blast 2, a 3D platform game made by fans",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 162906030,
+    "name": "derrekr/srb2_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "srb2_3dsv*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The data files of the game, which its page links to",
+  "reviewed": "2026-12-25"
+}

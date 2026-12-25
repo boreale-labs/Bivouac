@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "virtuanes-3ds",
+  "name": "VirtuaNES for 3DS",
+  "summary": "Plays NES games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 85956705,
+    "name": "bubble2k16/emus3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "virtuanes_3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

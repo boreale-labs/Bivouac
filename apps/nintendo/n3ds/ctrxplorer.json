@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ctrxplorer",
+  "name": "CTRXplorer",
+  "summary": "File manager for the SD card",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 37015877,
+    "name": "d0k3/CTRXplorer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CTRXplorer.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

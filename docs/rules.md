@@ -61,7 +61,7 @@ Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what i
 - **3DS.** Nothing here runs on a console as it is sold: it needs custom firmware (Luma3DS), or at least the Homebrew Launcher. A sheet says what its file is (a title to install, a program for the launcher, a plugin of Luma3DS, or what starts before the system), and names in `needs` only what comes on top of that. When a release has the same program as a title and for the launcher, the sheet leads to the title.
 - **DS.** A program opens from a flashcard, or on a DSi or a 3DS from a menu such as TWiLight Menu++. One that only runs on a DSi says so.
 - A homebrew made for the DS is listed for the DS alone, though a 3DS can open it.
-- What a commercial game becomes through a decompilation or a recompilation is judged like any port: accepted when the published file asks for the user's own copy, refused when it holds the game's code or data.
+- A program made from a commercial game's own code, by decompiling or recompiling the whole game, is refused even when it asks for the user's copy: the published file holds that code. An engine rebuilt to read the user's files is accepted, as everywhere.
 
 ## On a television
 

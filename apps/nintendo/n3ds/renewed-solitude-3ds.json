@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "renewed-solitude-3ds",
+  "name": "Renewed Solitude",
+  "summary": "Shooter in the style of Halo, on the engine of Quake",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 579178962,
+    "name": "ArcadeJumpers/RenewedSolitude3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RenewedSolitude.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

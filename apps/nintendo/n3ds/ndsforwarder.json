@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ndsforwarder",
+  "name": "ndsForwarder",
+  "summary": "Puts shortcuts to DS games on the 3DS HOME menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1238221476,
+    "name": "volkanturkut/ndsForwarder"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ndsForwarder.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

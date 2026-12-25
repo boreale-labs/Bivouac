@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "luma-locale-switcher",
+  "name": "LumaLocaleSwitcher",
+  "summary": "Sets a region and a language for each game",
+  "category": "system",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 58169889,
+    "name": "Possum/LumaLocaleSwitcher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LumaLocaleSwitcher-0.04.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

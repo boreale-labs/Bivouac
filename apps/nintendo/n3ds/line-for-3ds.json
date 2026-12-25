@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "line-for-3ds",
+  "name": "Line for 3DS",
+  "summary": "Sends and reads LINE messages, through a script of your own",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 189430077,
+    "name": "Core-2-Extreme/Line_for_3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Line_for_3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3ds-recovery-tool",
+  "name": "3DS Recovery Tool",
+  "summary": "Backs up and restores the files unique to the console",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 99705239,
+    "name": "joel16/3DS-Recovery-Tool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS_Recovery_Tool.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

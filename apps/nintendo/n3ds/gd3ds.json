@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "gd3ds",
+  "name": "Geometry Dash 3DS",
+  "summary": "Remake of Geometry Dash, with its levels and a practice mode",
+  "category": "games",
+  "purposes": [
+    "rhythm-game",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1152066347,
+    "name": "AleFunky/gd3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GeometryDash3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

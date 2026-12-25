@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cia-installer",
+  "name": "CIA Installer",
+  "summary": "Installs CIA files from the SD card, one or several",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 998034638,
+    "name": "Zachary-Rude/CIA-Installer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CIA-Installer.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

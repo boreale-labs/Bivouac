@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rehid",
+  "name": "Rehid",
+  "summary": "Changes what the buttons do, for all games or for one",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 310841876,
+    "name": "hax0kartik/rehid"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "rehidhelper.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-hbmenu",
+  "name": "Homebrew Launcher",
+  "summary": "Lists and starts homebrew from the SD card",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 93349197,
+    "name": "devkitPro/3ds-hbmenu"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-hbmenu-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

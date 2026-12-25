@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snes9x-3ds-matbo87",
+  "name": "Snes9x for 3DS (matbo87)",
+  "summary": "Plays Super Nintendo games, with menus made anew",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 165821205,
+    "name": "matbo87/snes9x_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-25"
+}

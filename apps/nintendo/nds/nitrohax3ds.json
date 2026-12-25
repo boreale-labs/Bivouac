@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nitrohax3ds",
+  "name": "NitroHax3DS",
+  "summary": "Applies cheats to DS cartridges on a DSi or a 3DS",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 215897369,
+    "name": "Epicpkmn11/NitroHax3DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NitroHax.dsi",
+      "kind": "nds"
+    }
+  ],
+  "know": "It works with original DS cartridges only.",
+  "reviewed": "2026-12-25"
+}

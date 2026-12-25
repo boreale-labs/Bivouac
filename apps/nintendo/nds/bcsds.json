@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bcsds",
+  "name": "BCSDS",
+  "summary": "Fan game based on Better Call Saul",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 520926543,
+    "name": "WiIIiam278/BCSDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "bcsds.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

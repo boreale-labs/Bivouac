@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snake2ds",
+  "name": "Snake2DS",
+  "summary": "Snake as on the first mobile phones",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 60352051,
+    "name": "Jacudibu/Snake2DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Snake2DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
