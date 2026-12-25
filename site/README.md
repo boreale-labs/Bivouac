@@ -33,6 +33,8 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/choose.js` | on a console's list, the choice of those to compare |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself; the news' filters. The look is loaded on those two pages only |
+| `sw.js`, `assets/offline.js` | the camp and its sheets when there is no internet ([Without internet](#without-internet)): what reads the copy, what keeps it |
+| `assets/carry.js`, `assets/camp-link.js`, `assets/qr.js` | the camp taken along: that part of its page, what a camp's link holds, the QR code drawn in the browser. The last two have nothing of the page, so that the tests run them |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
@@ -93,6 +95,21 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - The page holds the words only. The facts are those of `api/1/app/<id>.json`, the file other programs read, so comparing adds nothing to the site's weight for each homebrew.
 - What is compared is in the address, after the `#` ([its shape](../docs/interoperability.md#a-comparison)): the counter never gets it.
 
+## Without internet
+
+A visitor's camp opens without internet, with the sheets they have opened: the console is often far from the Wi-Fi, and the answer needed there is what a homebrew is, its version and its risks.
+
+- **Only the camp is kept, never the site.** `assets/offline.js` puts in the browser's cache `bivouac-camp` the camp's page in the visitor's language, what that page needs, and `kept.json`: the lists, the risks and the changes, cut down to the camp. About half a megabyte, said on the page. An empty camp removes the copy and `sw.js`.
+- **The server never learns what a camp holds.** The lists are asked for whole. A sheet or an icon is kept only when the browser has just shown it, from its own cache.
+- **A page out of the copy says so, with the day of what it knows** (`data-kept` on its `<body>`): on a sheet, above the risks and the download. The risks are in the camp's rows and on the sheets, as with internet. Nothing it shows counts as seen.
+- With an answer from the site, the page is always the site's own. The copy is for no internet, an error of the server, or four seconds without an answer. Another page than those kept leads to the camp, which says that it needs the internet.
+- The copy follows the site's date, the camp and the language, from any page. With the browser set to save data, only from the camp's page.
+- `kept.json` has a `schema`: one written by a newer site is neither read nor written over.
+- Safari removes what a site keeps after seven days of use without a visit to it, except for one added to the home screen. That one starts empty: the camp's link is pasted into it.
+- `sw.js` stays at the root, or it would not see the pages. To turn it off everywhere, remove it from the build: a browser drops a worker whose address answers 404, and the camps stay.
+
+The QR code holds the camp's link and nothing else, and is drawn by the page: no service is asked for it. [A camp](../docs/interoperability.md#a-camp) says what an app can do with it, and how a camp reaches a console.
+
 ## Weight
 
 GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page repeats, so a sheet's page only holds what must be read there, in each language: by a visitor in a hurry, a search engine, a link's preview, or someone without a script. The rest is written once:
@@ -103,6 +120,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 | `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
 | `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
+| `<language>/risks.json` | the documented risks and how to be safe, for the camp |
 | `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
 | `<language>/frame.js` | the header, the footer and the scripts of the slim pages |
 
@@ -112,7 +130,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 ## When bivouac.boreale.dev is set
 
-The sooner the better: a browser keeps a camp for one address, so those pitched at the old one are not at the new one. Only a camp's own link carries it over.
+The sooner the better: a browser keeps a camp for one address, so those pitched at the old one are not at the new one. `sw.js` takes a camp along: once the old address redirects, the visitor's next page there leads to the new camp's page, which offers to add it. That works for who came back to the site with a camp since the camp works without internet, as long as the old address redirects `api/1/versions.json` to the new one. For the others, the camp's own link carries it over.
 
 1. Settings › Pages: the custom domain, then *Enforce HTTPS*. Run the `site` workflow: the new address is read from there.
 2. boreale-site names Bivouac (`sites.json`, `assets/marks/`, `i18n/`). With that commit in the submodule, remove here `ENTRY` and `groups()` of `tools/build_site.py`, `assets/marks/bivouac.svg` and the `sites_bivouac` texts.

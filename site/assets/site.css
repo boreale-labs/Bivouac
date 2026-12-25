@@ -341,3 +341,9 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .badge h3 { font-size: 1.1875rem; } .badge p { margin-top: 6px; color: var(--muted); }
 .badge img { width: 100%; max-width: 400px; height: auto; }
 #badges .rows img { display: block; max-width: 100%; height: auto; }
+
+/* ---- A page that comes from the copy this device keeps (camp.js): it says of which day, before anything else. */
+.section.kept { padding-block: 24px 20px; } .sheet .kept { grid-column: 1 / -1; margin-top: 24px; }
+.kept-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 22px; border: 1px solid var(--risk); border-radius: 22px; }
+.kept p { flex: 1 1 32ch; max-width: 72ch; } .kept strong { font-weight: 600; }
+.kept .button { min-height: 44px; padding: 0 18px; font-size: 1rem; }
