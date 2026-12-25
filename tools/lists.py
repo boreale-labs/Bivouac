@@ -34,7 +34,7 @@ def english(app: dict) -> str:
 
 def rows(index: dict, console: str, catalog: Words) -> list:
     """Every homebrew of a console, the latest release first: its facts, then its row in two parts, its icon and the rest."""
-    apps, names = on(index["apps"], console), {app["id"]: app["name"] for app in index["apps"]}
+    apps, names = on(index["apps"], console), {app["id"]: app for app in index["apps"]}
     apart, lines = rivals(apps, console), []
     for app in by_date(apps, console):
         file = newest(app, console)

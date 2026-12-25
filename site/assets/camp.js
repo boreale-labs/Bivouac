@@ -30,6 +30,13 @@
   const count = (words, number) => words.replace("{n}", number);
   const element = (name, css, text) => Object.assign(document.createElement(name), { className: css, ...(text === undefined ? {} : { textContent: text }) });
 
+  // A name a narrow tile can cut between its words, as the sheets do: SimpleMod, then Manager.
+  const named = (name) => {
+    const span = element("span", "");
+    for (const [at, part] of name.split(/(?<=[a-z])(?=[A-Z])/).entries()) span.append(...(at ? [document.createElement("wbr")] : []), part);
+    return span;
+  };
+
   const TENT = "M1 30Q14 19 20 4Q26 19 39 30Z";
   const LIGHT = "M13.4 30Q18.4 21 20 11Q21.6 21 26.6 30Z";
   const tent = (css) => {
@@ -232,10 +239,12 @@
       const row = rows.get(key);
       const clash = (row.rivals ?? []).map((id) => `${id}@${row.console}`).filter((other) => inside.has(other)).map((other) => rows.get(other).name);
       return [...(clash.length ? [words.camp_clash.replace("{names}", () => clash.join(", "))] : []),
-        ...(row.after ? [words.camp_after.replace("{name}", () => row.after)] : []),
+        ...(row.after ? [`${words.camp_after.replace("{name}", () => row.after)}${row.too ? ` ${words.rel_too_quiet}` : ""}`] : []),
         ...(row.instead ? [words.rel_camp.replace("{names}", () => row.instead)] : [])];
     };
-    const attention = keys.filter((key) => reasons(key).length || rows.get(key).danger || rows.get(key).state === "risk");
+    // The gravest first (site_parts.py, order): a brick before a crash, a crash before a pair that does not go together.
+    const grave = (key) => Math.floor((rows.get(key).risk ?? 0) / 10);
+    const attention = keys.filter((key) => reasons(key).length || rows.get(key).danger || rows.get(key).state === "risk").sort((a, b) => grave(b) - grave(a));
     const fresh = visiting ? [] : keys.filter((key) => apps[key] !== rows.get(key).version && !attention.includes(key));
     const rest = keys.filter((key) => !attention.includes(key) && !fresh.includes(key));
     const why = (key) => [...(visiting || apps[key] === rows.get(key).version ? [] : [words.camp_new_for.replace("{version}", () => rows.get(key).version)]), ...reasons(key)];
@@ -297,6 +306,10 @@
     const consoles = all('[name="camp-console"]');
     const list = document.querySelector(".pick-all");
     const find = document.querySelector("#pick-find");
+    const more = list.parentElement.querySelector(".more-of");
+    // Before one looks for a name: the most downloaded, and those of the camp; then all the others.
+    const FIRST = matchMedia("(max-width: 600px)").matches ? 18 : 36;
+    let whole = false;
     const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
     let tiles = [];
     const press = (app) => {
@@ -305,7 +318,7 @@
       button.type = "button";
       button.dataset.key = app.key;
       button.setAttribute("aria-pressed", String(has(app.key)));
-      button.append(app.picture(), element("span", "", app.name));
+      button.append(app.picture(), named(app.name));
       button.addEventListener("click", () => {
         // The page grows above the tiles: the one pressed stays under the finger.
         const before = button.getBoundingClientRect().top;
@@ -322,23 +335,33 @@
       const wanted = plain(find.value).split(/\s+/).filter(Boolean);
       if (wanted.length) telling ??= await window.once.found();
       let left = 0;
-      for (const { app, item } of tiles) {
+      for (const [at, { app, item }] of tiles.entries()) {
         if (wanted.length) app.said ??= plain(telling(app));
-        item.hidden = !wanted.every((word) => app.said.includes(word));
+        item.hidden = wanted.length ? !wanted.every((word) => app.said.includes(word)) : !whole && at >= FIRST && !has(app.key);
         if (!item.hidden) left += 1;
       }
+      more.hidden = wanted.length > 0 || left === tiles.length;
       document.querySelector(".pick-none").textContent = left ? "" : words.none_title;
     };
     const open = async () => {
       const chosen = consoles.find((one) => one.checked).value;
       const apps = await load(chosen);
       if (chosen !== consoles.find((one) => one.checked).value) return;
-      tiles = [...apps].sort((a, b) => a.name.localeCompare(b.name)).map(press);
+      const byName = (a, b) => a.name.localeCompare(b.name);
+      const sorted = [...apps].sort((a, b) => (b.downloads ?? 0) - (a.downloads ?? 0) || byName(a, b));
+      tiles = [...sorted.slice(0, FIRST).sort(byName), ...sorted.slice(FIRST).sort(byName)].map(press);
+      whole = false;
       list.setAttribute("aria-label", consoles.find((one) => one.checked).parentElement.textContent);
       list.replaceChildren(...tiles.map(({ item }) => item));
       await shelf();
     };
     find.addEventListener("input", () => shelf().catch(closed));
+    more.querySelector("button").addEventListener("click", async () => {
+      const next = tiles.find(({ item }) => item.hidden);
+      whole = true;
+      await shelf();
+      next?.item.querySelector("button").focus();
+    });
     let last = "";
     try { last = localStorage.getItem("bivouac-console") || ""; } catch { /* None kept. */ }
     for (const one of consoles) {

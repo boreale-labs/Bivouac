@@ -143,7 +143,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     category = catalog.get(f'cat_{app["category"]}', app["category"])
     different = {one["url"]: one for one in app["files"]}
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
-    needs = f'<p class="needs">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
+    needs = f'<p class="wanted">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
     instead = relations_page.instead(app, index, language, catalog, home)
     return f'''<section class="hero hero-inner sheet">
     <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
@@ -394,6 +394,12 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     return found
 
 
+def file_facts(app: dict, language: str, catalog: dict) -> str:
+    """All of it on a wide screen. A phone has the first two, the rest is behind a button (sheet.js closes it)."""
+    found = facts_of(app, language, catalog)
+    return (f'<div class="file-facts">{landscape.rows(found[:2])}<details open><summary>{catalog["s_rest"]}</summary>{landscape.rows(found[2:])}</details></div>')
+
+
 def badge(app: dict, home: str, language: str, catalog: dict, url: str) -> str:
     """For its author's README: the picture, and the line of Markdown to paste."""
     line = f'[![{app["name"]} on Bivouac]({url}badge/{app["id"]}-card.svg)]({url}app/{app["id"]}/)'
@@ -466,7 +472,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(newest(app), catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
-        "file_facts": landscape.rows(facts_of(app, language, catalog)),
+        "file_facts": file_facts(app, language, catalog),
         "also": relations_page.similar(app, index, language, catalog, {}, home) or (
             section("also", catalog["also_title"], listing(found, language, catalog, {}, home, console=console), split=False) if found else ""),
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
