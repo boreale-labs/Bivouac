@@ -18,6 +18,18 @@
       "file": "sys-dock.zip"
     }
   ],
+  "touches": {
+    "read": "4b9a91015920ff5643cad11028d24a6524b2446b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sysmod/src/main.cpp#L296"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "risks": [
     {
       "kind": "brick",

@@ -23,5 +23,14 @@
     "Follows you from game to game",
     "Works next to a DualSense"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0b24afc3d266585c8d4c7f954628531b884cda4a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "payload/wireless_ds4.c#L469"
+      }
+    ]
+  }
 }

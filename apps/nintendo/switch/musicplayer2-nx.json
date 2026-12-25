@@ -26,5 +26,17 @@
     "Works with buttons and touch"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/Schweik7/MusicPlayer2-Switch#readme"
+  "shots_elsewhere": "https://github.com/Schweik7/MusicPlayer2-Switch#readme",
+  "touches": {
+    "read": "7e8ea079184a3ad49e054d72aa4a72747ac64a78",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/ScreenDimmer.cpp#L61"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -25,5 +25,14 @@
     "Adds its own tile to the console's Media section"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ItsBlurf/BFplayer#readme"
+  "shots_elsewhere": "https://github.com/ItsBlurf/BFplayer#readme",
+  "touches": {
+    "read": "ad3bdc9d7742606913701dac035f29e2ab49b080",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/launcher/standalone_launcher.c#L662"
+      }
+    ]
+  }
 }

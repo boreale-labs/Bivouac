@@ -24,5 +24,37 @@
     "Returns to the last version by itself if it fails to start"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ncarvalho99/omnilaunch#readme"
+  "shots_elsewhere": "https://github.com/ncarvalho99/omnilaunch#readme",
+  "touches": {
+    "read": "cef4ee14cad4efccd7f4459e02191432514940d7",
+    "changes": [
+      {
+        "what": "home",
+        "where": "projects/daemon/src/boot_guard_store.cpp#L80"
+      },
+      {
+        "what": "saves",
+        "where": "projects/daemon/src/app_manager.hpp#L317"
+      },
+      {
+        "what": "clocks",
+        "where": "projects/daemon/src/main.cpp#L792"
+      },
+      {
+        "what": "settings",
+        "where": "projects/daemon/src/main.cpp#L840"
+      },
+      {
+        "what": "modules",
+        "where": "projects/daemon/src/notifier_control.hpp#L61"
+      },
+      {
+        "what": "titles",
+        "where": "projects/menu/src/cards/CardsHomeSheets.cpp#L1541"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

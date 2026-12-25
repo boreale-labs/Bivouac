@@ -24,5 +24,18 @@
     "Temperatures of the last 24 hours"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/MiladRTX/Breeze#readme"
+  "shots_elsewhere": "https://github.com/MiladRTX/Breeze#readme",
+  "touches": {
+    "read": "fc21d06e809d13778ec6b0b2ce9794a57a88437b",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "source/tile.c#L104"
+      },
+      {
+        "what": "settings",
+        "where": "source/fan.c#L90"
+      }
+    ]
+  }
 }

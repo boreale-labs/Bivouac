@@ -24,5 +24,14 @@
     "Restores a save made on another console"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager#readme"
+  "shots_elsewhere": "https://github.com/VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager#readme",
+  "touches": {
+    "read": "d5f0a7d569ae33a69f164d830eeec44cd6ea508a",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/core/pfs_mount_manager.hpp#L655"
+      }
+    ]
+  }
 }

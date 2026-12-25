@@ -22,5 +22,14 @@
   "reviewed": "2026-12-25",
   "shots": [
     ".github/images/menu-settings.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "e28d7deea6a920f7382c534c14446a73d58a63e3",
+    "changes": [
+      {
+        "what": "system",
+        "where": "rpcs3/ps5/helper/disc_tile.c#L886"
+      }
+    ]
+  }
 }

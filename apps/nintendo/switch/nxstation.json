@@ -27,5 +27,17 @@
     "Starts RetroArch or another emulator",
     "Finds covers, videos and manuals on ScreenScraper"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d76cb49b395acbe80a0abd940c9f733fd82f0f57",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "source/forwarder/ForwarderInstaller.cpp#L140"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -22,5 +22,18 @@
     "Switch Pro controllers and DualShock 3, on a cable",
     "Two 8BitDo wireless adapters"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3fd0665c045a5631161d63150d7e8b29451222ca",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/pad_assign.c#L185"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L193"
+    }
+  }
 }

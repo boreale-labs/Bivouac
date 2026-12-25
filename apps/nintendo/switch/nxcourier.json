@@ -18,5 +18,30 @@
       "file": "NXC-NS-v*.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9d15372fc2d9d06bfd8c7650b9beb72959c374b7",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "device/platform/source/tools/tool_clk.cpp#L69"
+      },
+      {
+        "what": "memory",
+        "where": "device/platform/source/tools/tool_mem.cpp#L272"
+      },
+      {
+        "what": "saves",
+        "where": "device/platform/source/tools/tool_save.cpp#L826"
+      },
+      {
+        "what": "modules",
+        "where": "device/platform/source/tools/tool_title.cpp#L290"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "device/platform/source/core/protocol.cpp#L655"
+    }
+  }
 }

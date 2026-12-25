@@ -17,5 +17,17 @@
       "file": "luna.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d3d84ab315e71b8c4b1692e1c9715d32b1050554",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "util.cpp#L600"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

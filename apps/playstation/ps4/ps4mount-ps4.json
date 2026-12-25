@@ -30,5 +30,18 @@
       "source": "https://github.com/Vld439/PS4Mount-PS4/blob/a5eadb64e16dfbbd78ff46d8218660a68d30b9e8/README.md?plain=1#L11"
     }
   ],
-  "shots_elsewhere": "https://github.com/Vld439/PS4Mount-PS4#readme"
+  "shots_elsewhere": "https://github.com/Vld439/PS4Mount-PS4#readme",
+  "touches": {
+    "read": "a5eadb64e16dfbbd78ff46d8218660a68d30b9e8",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/main.c#L2117"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/main.c#L2087"
+      }
+    ]
+  }
 }

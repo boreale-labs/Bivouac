@@ -28,5 +28,14 @@
     "Can open the system's folders for writing",
     "Can decrypt programs as it copies them"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b1fc358fc0e8d36e38cee547aea49428e1ba60d2",
+    "changes": [
+      {
+        "what": "system",
+        "where": "cmd-orbis.c#L77"
+      }
+    ]
+  }
 }

@@ -18,5 +18,14 @@
     }
   ],
   "needs": "A computer with PresenceClient",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4d8e0a3f759e59756bc5699ab5b1cb0a0cd06dbd",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "Manager/source/states/MainMenu.cpp#L41"
+      }
+    ]
+  }
 }

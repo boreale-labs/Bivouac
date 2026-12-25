@@ -29,5 +29,17 @@
       "quote": "If Payload Manager is missing",
       "source": "https://github.com/KINGDKAK/RESTORE_PM/blob/76a1fe83e78366136df1524eae0d76d6e849126b/README.md?plain=1#L7"
     }
-  ]
+  ],
+  "touches": {
+    "read": "76a1fe83e78366136df1524eae0d76d6e849126b",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "recovery.c#L132"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

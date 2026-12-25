@@ -18,5 +18,18 @@
       "kind": "bin"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db2c2f74193bc88f80ea3bd162ffe00d5a183c82",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/ftp.c#L1704"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/ftp.c#L2044"
+    }
+  }
 }

@@ -20,5 +20,17 @@
   ],
   "needs": "A FreeSync monitor",
   "know": "It changes the memory only: a restart undoes it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "70565ebe407920dd071780767b1d0c53b500da05",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/lfc/lfcd.c#L97"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

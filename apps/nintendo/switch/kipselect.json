@@ -25,5 +25,17 @@
     "graphics/screenshot/screenshot-1.jpg",
     "graphics/screenshot/screenshot-2.jpg",
     "graphics/screenshot/screenshot-4.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "ef5033256f9673a38212eff539e106bad489ba57",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/cfw/kip.cpp#L73"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

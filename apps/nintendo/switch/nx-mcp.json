@@ -22,5 +22,30 @@
     "Sends programs, starts them and takes screenshots",
     "Reads crash reports"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "396f0501d7c0ca6f4a9342d8d2713ce7cc9c46ce",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "launcher/source/constants.hpp#L9"
+      },
+      {
+        "what": "titles",
+        "where": "server/services/nsp_install_service.cpp#L395"
+      },
+      {
+        "what": "memory",
+        "where": "server/tools/debug_tools.cpp#L1027"
+      },
+      {
+        "what": "saves",
+        "where": "server/tools/title_tools.cpp#L141"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "launcher/source/network.cpp#L151"
+    }
+  }
 }

@@ -41,5 +41,17 @@
       "quote": "overlay for controlling [sys-ftpd](https://github.com/cathery/sys-ftpd)",
       "source": "https://github.com/Alpacinator/sys-ftpd-ovl/blob/66352860b7b70822c348ff489cc5617b33736377/README.md?plain=1#L3"
     }
-  ]
+  ],
+  "touches": {
+    "read": "66352860b7b70822c348ff489cc5617b33736377",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.cpp#L144"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

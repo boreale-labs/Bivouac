@@ -29,5 +29,14 @@
       "source": "https://github.com/TristanIsrael/NSParentalControl/blob/bd56acf8f1dacce75038af1f6d5b176901a04bec/Readme.md?plain=1#L124"
     }
   ],
-  "shots_elsewhere": "https://github.com/TristanIsrael/NSParentalControl#readme"
+  "shots_elsewhere": "https://github.com/TristanIsrael/NSParentalControl#readme",
+  "touches": {
+    "read": "bd56acf8f1dacce75038af1f6d5b176901a04bec",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "sysmodule/source/helpers.cpp#L688"
+      }
+    ]
+  }
 }

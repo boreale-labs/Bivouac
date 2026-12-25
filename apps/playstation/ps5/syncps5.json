@@ -21,5 +21,14 @@
   "needs": "Syncthing on another device",
   "know": "Set a password on its page.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/heydemoura/syncps5#readme"
+  "shots_elsewhere": "https://github.com/heydemoura/syncps5#readme",
+  "touches": {
+    "read": "35b971562a68b83764ffd2a6d68b8cad1cfe1914",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "appicon/main.c#L120"
+      }
+    ]
+  }
 }

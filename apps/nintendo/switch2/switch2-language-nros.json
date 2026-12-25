@@ -21,5 +21,17 @@
       }
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f49daf5a6fbdbe3dcc91cbbc1430de901c051969",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "main.c#L69"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

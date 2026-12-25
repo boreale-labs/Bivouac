@@ -22,5 +22,17 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/esteban-cz/SpaceVue/tree/HEAD"
+  "shots_elsewhere": "https://github.com/esteban-cz/SpaceVue/tree/HEAD",
+  "touches": {
+    "read": "c3fa28dda2ee68de49f2d4af18e3a6f7d2f31409",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.cpp#L141"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -22,6 +22,18 @@
     "Health, stamina, items and horses",
     "Adds blueprints for the Autobuild ability"
   ],
+  "touches": {
+    "read": "eebc09d30a0132328a479d3731ae99d054df077b",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/platform/switch_save_mount.cpp#L167"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "risks": [
     {
       "kind": "crash",

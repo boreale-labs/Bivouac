@@ -23,6 +23,19 @@
     "Several connections at once",
     "Unpacks archives and installs packages"
   ],
+  "touches": {
+    "read": "1a76df0d61582134245f61c599672145740c2440",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/launcher.c#L71"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/launcher.c#L71"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

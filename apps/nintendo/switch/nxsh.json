@@ -22,6 +22,23 @@
     }
   ],
   "know": "Its author has stopped working on it.",
+  "touches": {
+    "read": "457cc49e46f46401a120edeee79a99e38a85698f",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/mount.c#L44"
+      },
+      {
+        "what": "saves",
+        "where": "source/mount.c#L57"
+      },
+      {
+        "what": "modules",
+        "where": "source/pm.c#L65"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

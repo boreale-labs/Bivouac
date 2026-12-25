@@ -27,5 +27,14 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/linux-flasher-2.0.0.png"
-  ]
+  ],
+  "touches": {
+    "read": "a18950a005005dbb57d0e5fe6d0988479f619163",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/tile.c#L84"
+      }
+    ]
+  }
 }

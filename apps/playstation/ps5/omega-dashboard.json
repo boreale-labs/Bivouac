@@ -29,5 +29,34 @@
     "docs/screenshots/community.png",
     "docs/screenshots/stats.png",
     "docs/screenshots/remote-music.png"
-  ]
+  ],
+  "touches": {
+    "read": "4a7ac767a25fa4a6e29962dccd5104cd9acc3869",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "client/source/install.c#L84"
+      },
+      {
+        "what": "shortcut",
+        "where": "client/source/install.c#L223"
+      },
+      {
+        "what": "saves",
+        "where": "client/source/savesync.c#L408"
+      },
+      {
+        "what": "settings",
+        "where": "client/source/system.c#L179"
+      },
+      {
+        "what": "system",
+        "where": "client/source/drives.c#L383"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "daemon/source/ctl.c#L948"
+    }
+  }
 }

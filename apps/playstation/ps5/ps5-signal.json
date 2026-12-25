@@ -19,5 +19,14 @@
     }
   ],
   "know": "Meant for people who write homebrew: it does nothing on its own.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "376d39990c5b32f61a133dd981a45c5713ffff68",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/http.c#L152"
+      }
+    ]
+  }
 }

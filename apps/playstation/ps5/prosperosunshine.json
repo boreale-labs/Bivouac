@@ -38,5 +38,13 @@
   "shots": [
     "docs/images/app-home.jpg",
     "docs/images/app-settings.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "f90277954bc52c85ef07fdc897f3fbfb870f7b39",
+    "changes": [],
+    "listens": {
+      "how": "guarded",
+      "where": "src/control/control_server.cpp#L742"
+    }
+  }
 }

@@ -25,5 +25,34 @@
     "Shows temperatures and takes screenshots"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/manos555555/PS5-Suite#readme"
+  "shots_elsewhere": "https://github.com/manos555555/PS5-Suite#readme",
+  "touches": {
+    "read": "cb505505d525d3421cc141ee6075f23b5a5b899d",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "payload/main.c#L686"
+      },
+      {
+        "what": "shortcut",
+        "where": "payload/main.c#L659"
+      },
+      {
+        "what": "system",
+        "where": "payload/main.c#L3535"
+      },
+      {
+        "what": "saves",
+        "where": "payload/main.c#L8201"
+      },
+      {
+        "what": "settings",
+        "where": "payload/main.c#L11514"
+      },
+      {
+        "what": "memory",
+        "where": "payload/main.c#L3955"
+      }
+    ]
+  }
 }

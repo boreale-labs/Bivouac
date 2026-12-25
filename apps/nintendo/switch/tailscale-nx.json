@@ -25,5 +25,18 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/connections.png"
-  ]
+  ],
+  "touches": {
+    "read": "85f01e559a26eb03319f1658a8cd930e047471e2",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "switch/overlay/source/main.cpp#L324"
+      },
+      {
+        "what": "services",
+        "where": "switch/sysmodule/source/bsd_mitm.cpp#L1147"
+      }
+    ]
+  }
 }

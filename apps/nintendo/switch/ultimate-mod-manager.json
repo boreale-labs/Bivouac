@@ -26,5 +26,12 @@
     "Keeps the original files, to put them back",
     "Receives mods over FTP"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "08999dbc5b1858207a636909a78f51933ad83cb9",
+    "listens": {
+      "how": "open",
+      "where": "source/ftp.c#L2035"
+    }
+  }
 }

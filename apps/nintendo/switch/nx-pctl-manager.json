@@ -21,5 +21,17 @@
     "Changes or removes the PIN",
     "Works without Nintendo's app or internet"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7cfbe45d7206ea26e6123cdf811a8cad643a42cf",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/clock_ops.c#L22"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -34,5 +34,18 @@
       "quote": "A rename needs **ShadowMountPlus 1.7 or later**, running",
       "source": "https://github.com/griches/PS5_ArtSwap/blob/326e1d82d4af49116c0bc6b4ff1f0acbefd835b3/README.md?plain=1#L194"
     }
-  ]
+  ],
+  "touches": {
+    "read": "326e1d82d4af49116c0bc6b4ff1f0acbefd835b3",
+    "changes": [
+      {
+        "what": "system",
+        "where": "helper/src/appdb.c#L509"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "helper/src/phone.c#L592"
+    }
+  }
 }

@@ -23,6 +23,18 @@
     "Backs up the save before each change",
     "Goes back to the last backup with one button"
   ],
+  "touches": {
+    "read": "731c2284195bf4a56699709fb053a2124cd8fba2",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/main.cpp#L511"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "risks": [
     {
       "kind": "security",

@@ -24,6 +24,19 @@
   ],
   "needs": "Atmosphère",
   "know": "Made for developers.",
+  "touches": {
+    "read": "6d55be19c5eb820c81b711e9a32f37d7a731050b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sys-botbaseplus/source/commands.cpp#L198"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sys-botbaseplus/source/util.cpp#L55"
+    }
+  },
   "risks": [
     {
       "kind": "security",

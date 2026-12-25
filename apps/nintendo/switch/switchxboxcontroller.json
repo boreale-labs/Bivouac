@@ -24,5 +24,17 @@
   ],
   "needs": "Its program and the Scp drivers on the computer",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/WerWolv/SwitchXBOXController#readme"
+  "shots_elsewhere": "https://github.com/WerWolv/SwitchXBOXController#readme",
+  "touches": {
+    "read": "12d74ca7d6d5ddc153f3e6f76c269a3a70195458",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "Switch_Client/source/main.c#L96"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

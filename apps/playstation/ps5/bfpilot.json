@@ -26,6 +26,19 @@
     "Uses little memory, and can stay open between two games",
     "Opens archives and searches files"
   ],
+  "touches": {
+    "read": "2c26ce19d55427e72bfff327dccd8a0fd3accc6a",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/appinst_direct.c#L345"
+      },
+      {
+        "what": "system",
+        "where": "src/appinst_direct.c#L42"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

@@ -23,5 +23,14 @@
     "Reads games from the SD card, USB drives and the network",
     "Adds shortcuts to the home menu"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4b4b591b4c74c0d8d8ade7f0bb2be402327104dc",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "yabause/src/nx/launcher/DolphinSwitch/Forwarder.cpp#L931"
+      }
+    ]
+  }
 }

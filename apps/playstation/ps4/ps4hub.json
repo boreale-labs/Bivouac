@@ -22,5 +22,26 @@
   "needs": "GoldHEN",
   "know": "Its author has not tried the rebuilding of the game list: it can damage it.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/laroping/ps4hub#readme"
+  "shots_elsewhere": "https://github.com/laroping/ps4hub#readme",
+  "touches": {
+    "read": "c39fdbad3d6ea79b0919b4b4bc7265126014859f",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "ps4hub/src/platform.cpp#L134"
+      },
+      {
+        "what": "settings",
+        "where": "ps4hub/src/net_profiles.cpp#L76"
+      },
+      {
+        "what": "system",
+        "where": "ps4hub/src/webkit_browser.cpp#L663"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "ps4hub/src/network_service.cpp#L249"
+    }
+  }
 }

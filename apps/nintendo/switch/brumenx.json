@@ -27,5 +27,26 @@
     "Finds your emulators and their games"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/KayJannOnGit/BrumeNX#readme"
+  "shots_elsewhere": "https://github.com/KayJannOnGit/BrumeNX#readme",
+  "touches": {
+    "read": "952fdde12003cc91e72df183721b2610e0e3e8c9",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "overlay/source/main.cpp#L446"
+      },
+      {
+        "what": "home",
+        "where": "src/Entry.cpp#L571"
+      },
+      {
+        "what": "titles",
+        "where": "src/Games.cpp#L1251"
+      },
+      {
+        "what": "modules",
+        "where": "src/Spotify.cpp#L108"
+      }
+    ]
+  }
 }

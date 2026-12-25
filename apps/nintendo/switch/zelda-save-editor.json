@@ -26,5 +26,17 @@
   "shots": [
     "docs/images/home-light.png",
     "docs/images/settings-oled.png"
-  ]
+  ],
+  "touches": {
+    "read": "6e76de1b5e3408cbe0931616d096f736bbf73c51",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/platform.cpp#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,13 @@
     }
   ],
   "needs": "The files of your own games",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e3dc4bd3d1de7d10570d36d53b0f300139b14b43",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/websrv.c#L253"
+    }
+  }
 }

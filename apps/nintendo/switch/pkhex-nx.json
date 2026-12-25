@@ -18,6 +18,18 @@
       "file": "PKHeX-NX-Beta-v*.zip"
     }
   ],
+  "touches": {
+    "read": "c39c7b92c26fdabe73c0729f4bfc8f525c1912b9",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/main.cpp#L1387"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "risks": [
     {
       "kind": "crash",

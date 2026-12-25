@@ -28,5 +28,17 @@
       "quote": "Edit your sys-clk configuration!",
       "source": "https://github.com/SunResearchInstitute/sys-clk-Editor/blob/4a4af3be865eee55e78f3b7f8c25914db1d6b5c9/README.md?plain=1#L3"
     }
-  ]
+  ],
+  "touches": {
+    "read": "4a4af3be865eee55e78f3b7f8c25914db1d6b5c9",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/States/MainMenu.cpp#L56"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

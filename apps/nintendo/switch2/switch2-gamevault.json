@@ -25,5 +25,18 @@
     "Restores what it has backed up"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/flex36ty/switch2-gamevault#readme"
+  "shots_elsewhere": "https://github.com/flex36ty/switch2-gamevault#readme",
+  "touches": {
+    "read": "419b0d58d2f2d9b59a435a863826ec962340408f",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "console/source/installer.c#L114"
+      },
+      {
+        "what": "saves",
+        "where": "console/source/saves.cpp#L125"
+      }
+    ]
+  }
 }

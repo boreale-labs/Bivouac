@@ -21,5 +21,12 @@
   "needs": "Atmosphère and sys-ticon or sys-tweak",
   "know": "The changes appear once the console restarts.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ImmortalEye3115/NX-Title-Editor#readme"
+  "shots_elsewhere": "https://github.com/ImmortalEye3115/NX-Title-Editor#readme",
+  "touches": {
+    "read": "273bb55d3e2dbec159a93a3b8e6f4cc33b2f200c",
+    "listens": {
+      "how": "open",
+      "where": "source/http.cpp#L140"
+    }
+  }
 }

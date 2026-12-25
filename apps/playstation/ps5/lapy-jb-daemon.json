@@ -18,5 +18,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dd334a08eff9f8ffe75e50b0aa43b7ae84a86440",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.cpp#L119"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

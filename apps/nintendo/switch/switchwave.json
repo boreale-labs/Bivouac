@@ -18,5 +18,21 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/averne/SwitchWave#readme"
+  "shots_elsewhere": "https://github.com/averne/SwitchWave#readme",
+  "touches": {
+    "read": "db8b4c3288c20a68e0e4fce0ceafc78066768fdc",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.cpp#L78"
+      },
+      {
+        "what": "settings",
+        "where": "src/ui/ui_player.cpp#L259"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

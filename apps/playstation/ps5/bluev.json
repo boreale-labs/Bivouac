@@ -23,6 +23,15 @@
     "With a USB adapter, or the console's own chip",
     "Remembers the devices it has met"
   ],
+  "touches": {
+    "read": "a61763bd24e0ca269610b46cd010bff07de6ea29",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/platform/ps5/ps5_system.cpp#L37"
+      }
+    ]
+  },
   "risks": [
     {
       "kind": "security",

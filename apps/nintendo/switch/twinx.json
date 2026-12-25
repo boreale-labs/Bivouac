@@ -27,5 +27,18 @@
     "Upright view, like on a phone"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/DomazinUS/twiNX/tree/HEAD/images"
+  "shots_elsewhere": "https://github.com/DomazinUS/twiNX/tree/HEAD/images",
+  "touches": {
+    "read": "2d4338b96f1e18978391c63e54cb1df8d22501dc",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/activity/hint_activity.cpp#L15"
+      },
+      {
+        "what": "clocks",
+        "where": "app/src/utils/overclock.cpp#L87"
+      }
+    ]
+  }
 }

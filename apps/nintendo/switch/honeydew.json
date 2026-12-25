@@ -29,5 +29,14 @@
       "quote": "Nintendo DS emulator for Switch, based on melonDS (GPL-3.0)",
       "source": "https://github.com/FrcJules/honeydew/blob/f0ca41f77fc32a76c9966ecacfe51cb2bf1bdc11/README.md?plain=1#L1"
     }
-  ]
+  ],
+  "touches": {
+    "read": "f0ca41f77fc32a76c9966ecacfe51cb2bf1bdc11",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "src/frontend/switch-sdl/main.cpp#L505"
+      }
+    ]
+  }
 }

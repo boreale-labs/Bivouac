@@ -18,5 +18,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "849a3a0d086291cae5a82d2fd5e6f3d44d438b5f",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/ps5/media_launcher.cpp#L86"
+      },
+      {
+        "what": "memory",
+        "where": "src/ps5/shellui_guard_write.cpp#L57"
+      }
+    ]
+  }
 }

@@ -23,6 +23,19 @@
     "Works without etaHEN or kstuff",
     "Set from a phone's or a computer's browser"
   ],
+  "touches": {
+    "read": "aa0a660f4718a605b07536499b0fa950107de6e8",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "web/backend/app_launcher.cpp#L403"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "web/backend/web_server.cpp#L1056"
+    }
+  },
   "risks": [
     {
       "kind": "security",

@@ -25,5 +25,17 @@
   "reviewed": "2026-12-25",
   "shots": [
     "screenshot.png"
-  ]
+  ],
+  "touches": {
+    "read": "2a911c144c97278abcff00c237766380908031de",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "libcross2d/source/platforms/switch/switch_sys.cpp#L71"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

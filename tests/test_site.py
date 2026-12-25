@@ -149,7 +149,7 @@ class Site(Building):
     def test_what_we_do_not_know_is_said_as_ours(self):
         page = self.sheet(self.rated())
         self.assertIn("Not known", page)
-        self.assertIn("Nobody has looked for this in its code yet", page)
+        self.assertIn("Not known yet. That is not a bad sign.", page)
 
     def test_a_backup_comes_first_when_it_goes_that_deep(self):
         change = {"what": "titles", "where": "a.c#L1", "source": "https://github.com/example/lamp/blob/abc/a.c#L1"}

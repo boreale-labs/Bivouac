@@ -22,5 +22,18 @@
     "Shows the speed and the time left",
     "Pauses and goes on"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9f98a1ba7030bda47de9b8cedae3124a6f55172e",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/appinst.c#L71"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/server.c#L1390"
+    }
+  }
 }

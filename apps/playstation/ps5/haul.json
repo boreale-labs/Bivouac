@@ -28,6 +28,23 @@
     "Moves games and makes backups of them",
     "Removes languages you do not need"
   ],
+  "touches": {
+    "read": "8c3dce82751ed1a795f3712b491a42a329f6a91e",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/install.c#L88"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/launcher.c#L68"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/http.c#L311"
+    }
+  },
   "risks": [
     {
       "kind": "security",

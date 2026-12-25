@@ -31,5 +31,14 @@
   "shots": [
     "docs/images/webui-pc-create.jpg",
     "docs/images/webui-phone-gallery.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "e504a2c6903e586f820c74578c5ab92f429e9811",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "ps5/fan/main.c#L162"
+      }
+    ]
+  }
 }

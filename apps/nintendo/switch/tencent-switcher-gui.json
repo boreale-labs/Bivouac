@@ -17,5 +17,17 @@
       "file": "tencent-switcher-gui.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "59ddade5b885c234a4f732f5f2f3aa4a9f635559",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.cpp#L117"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

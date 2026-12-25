@@ -26,5 +26,14 @@
   "shots": [
     "docs/screenshots/home.png",
     "docs/screenshots/folders.png"
-  ]
+  ],
+  "touches": {
+    "read": "9d991eb42e4b9867ce8932f37ae49eb0d2da9960",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/launcher.cpp#L60"
+      }
+    ]
+  }
 }

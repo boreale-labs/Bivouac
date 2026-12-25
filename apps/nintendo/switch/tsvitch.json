@@ -22,5 +22,17 @@
     "Reads your own lists, in M3U format"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/giovannimirulla/TsVitch#readme"
+  "shots_elsewhere": "https://github.com/giovannimirulla/TsVitch#readme",
+  "touches": {
+    "read": "8965bfd3adafdadb0d4ec9d689a7b860d158e787",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "tsvitch/source/activity/hint_activity.cpp#L18"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

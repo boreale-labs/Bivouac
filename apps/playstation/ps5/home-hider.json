@@ -25,5 +25,18 @@
     "Changes the picture, the name or the background of a tile",
     "Plays a video as wallpaper"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "25dc29fa8bb8e82ca59a03f440e8400a9f8ac787",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/arrange.c#L143"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/platform_ps5.c#L337"
+      }
+    ]
+  }
 }

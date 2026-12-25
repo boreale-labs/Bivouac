@@ -24,6 +24,23 @@
     "Up to 4K in the games of its list",
     "Set from a browser"
   ],
+  "touches": {
+    "read": "9fae84975e4a33f95290bc2d50abbc342fba5978",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/manager.c#L1862"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/manager.c#L132"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/manager.c#L1769"
+    }
+  },
   "risks": [
     {
       "kind": "security",

@@ -25,5 +25,17 @@
   "shots": [
     ".github/assets/installer-pairing.png",
     ".github/assets/installer-linked.png"
-  ]
+  ],
+  "touches": {
+    "read": "e84f7937da260783aa8e5675db1208c418076bec",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "installer/source/module_files.cpp#L158"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

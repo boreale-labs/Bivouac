@@ -24,5 +24,17 @@
     "Shows its state in an overlay"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/kanjieater/OmniSaveSwitch#readme"
+  "shots_elsewhere": "https://github.com/kanjieater/OmniSaveSwitch#readme",
+  "touches": {
+    "read": "80b8186b444981e6beb918b271b65017c0fbeff9",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "sysmodule/source/save_dump.cpp#L48"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

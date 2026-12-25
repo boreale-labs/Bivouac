@@ -62,7 +62,7 @@ One risk is read in the file itself: a Switch homebrew that [may crash](rules.md
 
 ## What it changes on the console
 
-`touches` says what a person found in the source code: what it changes beyond its own files, and whether it listens to the network, each with the file, the line and the commit. The furthest of the changes is its `reach`:
+`touches` says what was found in the source code: what it changes beyond its own files, and whether it listens to the network, each with the file, the line and the commit. The furthest of the changes is its `reach`:
 
 | Reach | Changes |
 |---|---|
@@ -73,7 +73,7 @@ One risk is read in the file itself: a Switch homebrew that [may crash](rules.md
 
 Before a homebrew that changes the system's files or installs titles, the sheet advises to back up the console's storage (NAND) on a Switch, and the saves on a PlayStation; before one that changes saves or accounts, the saves.
 
-This is a reading, not an audit. It does not count in the level, and a sheet that nobody has read says so. It is not a risk either: an installer has to install.
+This is a search for the calls that change the console, not an audit: a submodule or a file that is not in the repository is not covered. It does not count in the level, and a sheet where it has not been done, or where the answer is not sure, says that it is not known. It is not a risk either: an installer has to install.
 
 ## When the scale changes
 

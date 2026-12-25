@@ -23,5 +23,18 @@
     "docs/app-hold-en.png",
     "docs/app-details-en.png",
     "docs/panel-main-es.png"
-  ]
+  ],
+  "touches": {
+    "read": "227db2278fc89c86857a21eeac76d549b5c9019e",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/main.c#L6621"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/main.c#L3535"
+      }
+    ]
+  }
 }

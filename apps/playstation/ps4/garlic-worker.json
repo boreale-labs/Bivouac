@@ -28,5 +28,12 @@
     "Decrypts, encrypts and signs saves for an account or a region",
     "Works in the background while you play, on the PS5"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4bd56d3fa1d387a4255da00dd0648ad81ba94ff7",
+    "listens": {
+      "how": "open",
+      "where": "src/killswitch.c#L34"
+    }
+  }
 }

@@ -30,5 +30,17 @@
     "Can draw the games in a higher resolution",
     "Needs the DS system files only to open the DS menu"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4cb1439c330248b26cdf5f8dbcfa4e5ac53dcda0",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "src/ui/console/main_switch.cpp#L139"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

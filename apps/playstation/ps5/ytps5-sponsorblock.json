@@ -21,5 +21,12 @@
   "needs": "The YouTube app, on firmware 8.20 or 11.40",
   "know": "It changes the app in memory only. It is not made by YouTube.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/MasterShivnath007/ytps5-sponsorblock#readme"
+  "shots_elsewhere": "https://github.com/MasterShivnath007/ytps5-sponsorblock#readme",
+  "touches": {
+    "read": "3d41e6cde6ecd324cb6bb1c9168ec75956581fbb",
+    "listens": {
+      "how": "open",
+      "where": "injector/dump_server.c#L247"
+    }
+  }
 }

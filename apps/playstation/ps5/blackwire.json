@@ -26,5 +26,14 @@
     "Keeps on the console only the files needed to start",
     "Needs no program on the computer"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "193d9109f39c0a02fcc954ad886efdf04bf09981",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/blackwire/library/main.c#L484"
+      }
+    ]
+  }
 }

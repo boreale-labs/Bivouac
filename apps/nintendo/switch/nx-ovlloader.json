@@ -36,5 +36,17 @@
       "source": "https://github.com/ppkantorski/nx-ovlloader/blob/26dbbbc51826776b656ca37b76fac1ee56d68007/README.md?plain=1#L19"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "26dbbbc51826776b656ca37b76fac1ee56d68007",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.c#L183"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

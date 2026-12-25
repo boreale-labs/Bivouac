@@ -28,5 +28,14 @@
     "Goes straight on to the next episode"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/BeLikeBrett/SlopFin#readme"
+  "shots_elsewhere": "https://github.com/BeLikeBrett/SlopFin#readme",
+  "touches": {
+    "read": "0f6a9a9f8e2cfe1c8e19e430fc6174d6f054a6fc",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "payloads/pkg-updater/main.c#L423"
+      }
+    ]
+  }
 }

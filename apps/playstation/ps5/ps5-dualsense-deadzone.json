@@ -26,5 +26,18 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/web-ui.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "9492cdbf22acf78357c9f0c97bdcf4f3188e7698",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/patch.c#L98"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/listener.h#L13"
+    }
+  }
 }

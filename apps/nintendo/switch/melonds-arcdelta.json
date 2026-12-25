@@ -19,5 +19,14 @@
   ],
   "needs": "BIOS and firmware files copied from a Nintendo DS",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ArcDelta/melonDS#readme"
+  "shots_elsewhere": "https://github.com/ArcDelta/melonDS#readme",
+  "touches": {
+    "read": "831b7c7879af8dba221fe3b4f71c43cd3097fd8d",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "src/frontend/switch/main.cpp#L82"
+      }
+    ]
+  }
 }

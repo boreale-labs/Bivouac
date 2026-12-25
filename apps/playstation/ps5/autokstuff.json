@@ -19,5 +19,14 @@
     }
   ],
   "needs": "kstuff",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0a5143df066fcb65f6f547d227e198bfb3ae5434",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kstuff_toggle.c#L181"
+      }
+    ]
+  }
 }

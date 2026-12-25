@@ -23,5 +23,17 @@
     "Moves Pokémon from one game to another"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/kiasta/PKSE#readme"
+  "shots_elsewhere": "https://github.com/kiasta/PKSE#readme",
+  "touches": {
+    "read": "bc05a2774a59e7f45ce2a3e7fe46993d6d88c4c2",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/UI/SaveSelectScreen.cpp#L140"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

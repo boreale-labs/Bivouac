@@ -25,5 +25,22 @@
     "Backs up the original wallpapers and puts them back"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/hgr9519/ps5-wallpaper-modd#readme"
+  "shots_elsewhere": "https://github.com/hgr9519/ps5-wallpaper-modd#readme",
+  "touches": {
+    "read": "1a5a4f65a518f8b8b41ca294bad8e83115e63b50",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/ps5-wallpaper-modd.c#L156"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/ps5-wallpaper-modd.c#L490"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/ps5-wallpaper-modd.c#L1095"
+    }
+  }
 }

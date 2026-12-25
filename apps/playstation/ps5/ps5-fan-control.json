@@ -29,5 +29,17 @@
       "quote": "# Archived. It's been embedded in [`ShadowMountPlus`](https://github.com/drakmor/ShadowMountPlus) already.",
       "source": "https://github.com/owendswang/ps5-fan-control/blob/9879f4971897933f2097ea66ca083ff5db6377d6/README.md?plain=1#L1"
     }
-  ]
+  ],
+  "touches": {
+    "read": "9879f4971897933f2097ea66ca083ff5db6377d6",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "main.c#L570"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

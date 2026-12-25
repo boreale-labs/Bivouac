@@ -24,5 +24,14 @@
   "shots": [
     "docs/dashboard-receive-folder.png",
     "docs/ps5-dashboard.png"
-  ]
+  ],
+  "touches": {
+    "read": "c037a9cf485757ab77a2008ea9c3ef4bf6b3ac47",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/launcher.c#L50"
+      }
+    ]
+  }
 }

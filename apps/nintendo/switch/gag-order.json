@@ -22,5 +22,21 @@
     }
   ],
   "know": "It dates from 2019, and its author has stopped working on it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "22cc29eb2c6cef6f4012d3d981bc4ea59506ffd1",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/patching.c#L138"
+      },
+      {
+        "what": "modules",
+        "where": "source/patching.c#L18"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

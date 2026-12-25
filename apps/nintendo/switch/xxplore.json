@@ -27,5 +27,14 @@
   "shots": [
     "images/root.jpg",
     "images/remote_config.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "9f4dc7e431140f6c7ddddc26ae452a16e2dc3b2b",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/install/backend.cpp#L446"
+      }
+    ]
+  }
 }

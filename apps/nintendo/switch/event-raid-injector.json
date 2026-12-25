@@ -18,6 +18,18 @@
       "file": "EventRaidInjector.zip"
     }
   ],
+  "touches": {
+    "read": "58165c668c115491c73425b8434b04b5deb359ca",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/account.cpp#L119"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "risks": [
     {
       "kind": "crash",

@@ -23,5 +23,12 @@
     "Temperatures, fan, power and frame rate",
     "Comes with a Grafana dashboard"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0b0c5b0a43c3d7f20501a824c18b9b8a5fdf5368",
+    "listens": {
+      "how": "open",
+      "where": "src/http.c#L95"
+    }
+  }
 }

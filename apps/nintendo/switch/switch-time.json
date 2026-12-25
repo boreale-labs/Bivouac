@@ -22,5 +22,17 @@
     "By a day or an hour",
     "Sets the time back from a time server"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "11dff41ed3c36552bccd06571e2de011a4c3b9ef",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L53"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

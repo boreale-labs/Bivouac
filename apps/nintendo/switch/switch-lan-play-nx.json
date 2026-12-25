@@ -29,5 +29,14 @@
       "quote": "**Requires `ldn_mitm` installed alongside it**",
       "source": "https://github.com/nx-mod/switch-lan-play-nx/blob/a08bf5083960f8ffd227d38831acf1c8b18f9f03/README.md?plain=1#L13"
     }
-  ]
+  ],
+  "touches": {
+    "read": "a08bf5083960f8ffd227d38831acf1c8b18f9f03",
+    "changes": [
+      {
+        "what": "services",
+        "where": "source/main.cpp#L237"
+      }
+    ]
+  }
 }

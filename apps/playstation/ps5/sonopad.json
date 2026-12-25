@@ -27,5 +27,14 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/img/ui-home.png"
-  ]
+  ],
+  "touches": {
+    "read": "a275135c8bc2366421b2d2f784aedc79e4074dc4",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/platform/ps5/ps5_system.cpp#L37"
+      }
+    ]
+  }
 }

@@ -24,5 +24,14 @@
     "docs/screenshots/host_list.png",
     "docs/screenshots/add_host_ddns.png",
     "docs/screenshots/app_grid.png"
-  ]
+  ],
+  "touches": {
+    "read": "4ff3bc4c760e6f2c3c526ab8131dec86d3ac764c",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/moonlight/UpdateManager.cpp#L269"
+      }
+    ]
+  }
 }

@@ -44,5 +44,21 @@
     "Your own subtitle font"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/thcolin/gamepad-media-center-aggregator#readme"
+  "shots_elsewhere": "https://github.com/thcolin/gamepad-media-center-aggregator#readme",
+  "touches": {
+    "read": "12ef49db210b008fd53d5ad19ed2ddb263429c5f",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/activity/hint_activity.cpp#L27"
+      },
+      {
+        "what": "clocks",
+        "where": "app/src/utils/overclock.cpp#L102"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

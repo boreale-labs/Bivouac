@@ -24,5 +24,17 @@
     "screenshots/select.png",
     "screenshots/editor4.png",
     "screenshots/editor2.png"
-  ]
+  ],
+  "touches": {
+    "read": "7c703165f4ab51cf9e6aa5f715bd6a5eaf9cbd38",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/Save/Save.cpp#L86"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

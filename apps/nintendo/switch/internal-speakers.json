@@ -24,5 +24,17 @@
   ],
   "know": "The setting goes away when you undock the console.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/paulocode/switch_internal_speakers_nro#readme"
+  "shots_elsewhere": "https://github.com/paulocode/switch_internal_speakers_nro#readme",
+  "touches": {
+    "read": "4a797c7dbc424455dd3c0624bb701cc18d991c65",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L63"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

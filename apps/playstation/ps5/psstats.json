@@ -21,5 +21,18 @@
   ],
   "know": "It sends your play times and trophies to the project's website.",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/chongchonghaoman/psstats#readme"
+  "shots_elsewhere": "https://github.com/chongchonghaoman/psstats#readme",
+  "touches": {
+    "read": "9b691b9596cfc815497a61ba7af2ef696e263590",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "stage1/src/tile.c#L143"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "payload/src/httpd.c#L83"
+    }
+  }
 }

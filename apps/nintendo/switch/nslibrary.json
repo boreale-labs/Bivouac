@@ -23,5 +23,18 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/img/web-library.png"
-  ]
+  ],
+  "touches": {
+    "read": "683ab019934c34921675d5de19f0e98b504a03e8",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "switch/source/install/app_record.cpp#L275"
+      },
+      {
+        "what": "saves",
+        "where": "switch/source/saves/console.cpp#L102"
+      }
+    ]
+  }
 }

@@ -19,5 +19,14 @@
   ],
   "needs": "A GeForce NOW account",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/Blade-Punisher/SwitchNOW#readme"
+  "shots_elsewhere": "https://github.com/Blade-Punisher/SwitchNOW#readme",
+  "touches": {
+    "read": "8768296079fab1631b78d424d8dddab7538556a7",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/native_home_artwork.cpp#L114"
+      }
+    ]
+  }
 }

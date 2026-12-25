@@ -50,5 +50,14 @@
   "reviewed": "2026-12-25",
   "shots": [
     "docs/media/home.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "730198eb5542d90b46dcb36512b78dd84993a792",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "helper/main.cpp#L165"
+      }
+    ]
+  }
 }

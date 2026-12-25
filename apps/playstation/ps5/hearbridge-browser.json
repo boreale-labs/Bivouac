@@ -29,5 +29,13 @@
     "docs/screenshots/play.png",
     "docs/screenshots/sound.png",
     "docs/screenshots/record.png"
-  ]
+  ],
+  "touches": {
+    "read": "a9570a506ac8c7ac6e88ea9c204858418afab4cf",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "src/server.c#L622"
+    }
+  }
 }

@@ -37,5 +37,14 @@
   ],
   "shots": [
     "docs/screenshots/settings.png"
-  ]
+  ],
+  "touches": {
+    "read": "a1f023d5a7306ea84913d0f860fb8d823e9e98cd",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "tools/helper/helper.c#L227"
+      }
+    ]
+  }
 }

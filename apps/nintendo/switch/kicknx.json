@@ -23,5 +23,18 @@
     "Joy-Con, Pro Controller and touch screen"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/j2k-lab/kickNX#readme"
+  "shots_elsewhere": "https://github.com/j2k-lab/kickNX#readme",
+  "touches": {
+    "read": "8fd4c69d4234078b7a4a939c49c88550579e18d1",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/activity/hint_activity.cpp#L14"
+      },
+      {
+        "what": "clocks",
+        "where": "app/src/utils/overclock.cpp#L87"
+      }
+    ]
+  }
 }
