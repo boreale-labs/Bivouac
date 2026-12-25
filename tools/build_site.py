@@ -302,7 +302,7 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
 def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dict) -> str:
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
-    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"]},
+    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"]},
            "drawn": {"tent": art.alone(), **{f"peak-{at}": art.peak(at) for at in range(4)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
@@ -334,7 +334,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "indexing": indexing, "theme": landscape.theme(root if page == "home" else None),
         "skip": site.skip(catalog), "hero": values["hero"], "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root, exclude_hash="true"),
         "styles": "".join(f'<link rel="stylesheet" href="{root}assets/{name}.css">' for name in STYLES.get(page, ())),
-        "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]),
+        "extra": values.get("extra", ""), "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
     }
     if not slim:
         own["header"], own["footer"] = chrome(site, versions, language, catalog, root, home, "" if lost else path, page)
@@ -416,6 +416,8 @@ def in_language(language: str) -> None:
     lists.write(own / "words.json", once.words(language, catalog, used, site_parts))
     lists.write(own / "texts.json", {"said": lists.texts(index, language, words)})
     lists.write(own / "found.json", {"words": lists.found(index, language, words)})
+    lists.write(own / "risks.json", {"risks": lists.risks(index, language, words)})
+    (own / "camp.webmanifest").write_text(camp_page.manifest(language, catalog), encoding="utf-8")
     (own / "frame.js").write_text(frame_script(site, versions, language, catalog), encoding="utf-8")
     news = follow("feed.xml", "news/", f'{catalog["nav_new"]} · Bivouac', index["apps"])
     (own / "opensearch.xml").write_text(open_data.opensearch(site, language, catalog), encoding="utf-8")
@@ -431,7 +433,8 @@ def in_language(language: str) -> None:
     write("news", "news/", lambda home: news_page.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"].replace("{n}", str(news_page.days(index))), extra=news)
     write("card", "card/", lambda home: card_page.page(catalog, home), f'{catalog["nav_card"]} · Bivouac', catalog["card_lede"])
     write("compare", "compare/", lambda home: compare_page.page(index, language, catalog), f'{catalog["cmp_title"]} · Bivouac', catalog["cmp_lede"])
-    write("camp", "camp/", lambda home: camp_page.page(index, catalog), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"])
+    write("camp", "camp/", lambda home: camp_page.page(index, catalog), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"],
+          extra=f'<link rel="manifest" href="{up("camp/")}camp.webmanifest">')
     write("how", "how/", lambda home: how_page(index, catalog, home), catalog["title_how"], catalog["how_lede"])
     write("quality", "quality/", lambda home: quality_page.page(index, catalog, home), catalog["qual_page_title"], catalog["qual_lede"])
     write("data", "data/", lambda home: data_page(index, catalog, site, home, site_parts.site_root(home, language)), f'{catalog["data_title"]} · Bivouac', catalog["open_lede"],
@@ -466,6 +469,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
+    shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
     pictures(out, index, data)
     card_page.publish(out, index)
     own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)

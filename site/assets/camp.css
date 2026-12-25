@@ -102,3 +102,22 @@
 .app .news-before a::after { content: none; }
 @media (max-width: 56.25em) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h3 { padding-left: 0; } .day > h3::before { left: -28px; } }
 @media (max-width: 37.5em) { .day { padding-left: 22px; } .day > h3::before { left: -22px; } }
+
+/* ---- The camp taken along (carry.js): its code, always dark on white, whatever the theme; a link pasted; the console that waits. */
+.camp-risk { flex: 1 1 100%; max-width: 72ch; margin: 0; color: var(--muted); } .camp-risk strong { color: var(--text); font-weight: 600; }
+.app .camp-risk { color: var(--muted); }
+.qr { width: min(100%, 380px); margin: 18px 0 0; }
+.qr svg { display: block; width: 100%; height: auto; border-radius: 20px; background: #fff; fill: #000; }
+.qr figcaption { margin-top: 12px; font-size: 1rem; } .qr.none figcaption { display: none; }
+.qr[hidden], .install[hidden], .install-ios[hidden], .to-console[hidden], .to-console .button[hidden], .actions .button[hidden] { display: none; }
+.section.to-console { padding-top: 8px; padding-bottom: 28px; }
+.to-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; padding: clamp(20px, 3vw, 32px); border: 2px solid var(--accent); border-radius: var(--round); }
+.to-in > div { flex: 1 1 36ch; } .to-in h2 { max-width: none; font-size: clamp(1.5rem, 2.4vw, 1.9rem); letter-spacing: -0.03em; line-height: 1.2; }
+.to-in p { max-width: 60ch; margin-top: 10px; color: var(--muted); }
+.kept-said:empty { display: none; } .kept-said { color: var(--text); font-weight: 500; }
+.bring { display: grid; gap: 12px; max-width: 640px; }
+.bring label { font: 600 1.1875rem/1.35 var(--display); letter-spacing: -0.02em; }
+.bring p { min-height: 1.6em; color: var(--risk); font-weight: 500; }
+.apps span.tile:has(> .tent) { display: grid; place-items: center; } span.tile > .tent { width: 34px; height: 26px; }
+#carry dd p:has(> .button + .button) { display: flex; flex-wrap: wrap; gap: 10px; }
+.camp-tools { flex: 1 1 100%; }

@@ -5,8 +5,10 @@ They are the site's own, not a format to read: other programs have api/1/.
 """
 import json
 
+import quality
 import relations_page
 from once import EVERY, HOME, ROOT, Words
+from quality_page import stop
 from site_parts import STATES, by_date, facts_row, newest, on, order, rank, said, tile
 
 SCHEMA = 1
@@ -49,6 +51,14 @@ def rows(index: dict, console: str, catalog: Words) -> list:
 
 def texts(index: dict, language: str, known: dict) -> dict:
     return {app["id"]: said(app, known, language) for app in index["apps"]}
+
+
+def risks(index: dict, language: str, known: dict) -> dict:
+    """What can happen with each homebrew that has a documented risk, and how to be safe, for the camp's page. The one read
+    in a file is not there: it is the same for all, and the row says it."""
+    found = {app["id"]: [[f'{said(risk, known, language, field)}{stop(language)}' for field in ("what", "protect")]
+                         for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS and not risk.get("read")] for app in index["apps"]}
+    return {name: one for name, one in found.items() if one}
 
 
 def found(index: dict, language: str, known: dict) -> dict:
