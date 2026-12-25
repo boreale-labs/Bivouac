@@ -26,6 +26,10 @@ class Notes(unittest.TestCase):
         self.assertEqual(plain("- Faster lamp. ([#3](https://example.org/3), @someone)\n- Dimmer (thanks @other)\n- Off (#4)"),
                          "\u2022 Faster lamp.\n\u2022 Dimmer\n\u2022 Off")
 
+    def test_a_table_is_a_list_of_its_rows(self):
+        self.assertEqual(plain("| For | Download |\n|---|:--|\n| Windows | `a.exe` or `b|c` |\n| Mac | |\n\nEnd | of it"),
+                         "\u2022 Windows \u00b7 a.exe or b|c\n\u2022 Mac\nEnd | of it")
+
     def test_a_name_with_underscores_stays(self):
         self.assertEqual(plain("ldn_mitm and sys_clk, 2 * 3 * 4"), "ldn_mitm and sys_clk, 2 * 3 * 4")
 

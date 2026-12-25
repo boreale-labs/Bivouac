@@ -173,6 +173,11 @@ def marks(app: dict, catalog: dict, without_read: bool = False) -> str:
     return "".join(f'<span class="danger {kind}">{art.WARNING}{catalog[f"risk_{kind}"]}</span>' for kind in dict.fromkeys(kinds))
 
 
+def left(app: dict) -> bool:
+    """Nobody looks after it any more."""
+    return (app.get("upkeep") or {}).get("state") in ("archived", "unmaintained")
+
+
 def order(app: dict) -> int:
     """For the sort by risk, the least first: a documented one outweighs whatever the homebrew changes."""
     kinds = [risk["kind"] for risk in app.get("risks") or []]
@@ -212,7 +217,7 @@ def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, l
     under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     return (f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
             f'<p>{said(app, known, language)}</p></div>'
-            f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
+            f'<div class="app-state">{marks(app, catalog, without_read=True)}{states(app, catalog, console)}{f'<span class="left"><i aria-hidden="true"></i>{catalog["rel_left"]}</span>' if left(app) else ""}{level_mark(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'
             f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small>')
 
 
