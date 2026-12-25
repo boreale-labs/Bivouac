@@ -4,7 +4,7 @@
 /* ---- The night where the card stands; its label lights up when one is held over it, and while it is read. */
 .reader { min-height: clamp(380px, 38vw, 480px); }
 .reader-says { position: relative; display: grid; justify-items: start; max-width: 520px; }
-.reader .campsite-said { max-width: 20ch; font-size: clamp(1.625rem, 3vw, 2.375rem); line-height: 1.15; outline: none; }
+.reader .campsite-said { max-width: 20ch; font-size: clamp(1.625rem, 3vw, 2.375rem); line-height: 1.15; hyphens: none; outline: none; }
 .reader-hint { max-width: 44ch; margin-top: 12px; color: #c9d5e8; font-size: 1.0625rem; }
 .reader-hint:empty { display: none; }
 .reader .clearing { mask-image: radial-gradient(ellipse 660px 300px at 0 0, transparent 70%, #000); }
@@ -32,8 +32,8 @@
   .reader { min-height: 500px; }
   .reader .clearing { mask-image: linear-gradient(transparent 45%, #000 60%); }
   .reader[data-state="found"] { min-height: 0; }
-  .card-drawn { right: 50%; translate: 50% 0; height: 200px; bottom: 50px; }
-  .reader.over .card-drawn { translate: 50% -6px; }
+  /* Under the buttons, however long the words above are. */
+  .card-drawn { position: relative; inset: auto; align-self: center; height: 200px; margin: 24px 0 32px; }
   .reader-says { justify-self: stretch; }
 }
 

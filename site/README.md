@@ -29,6 +29,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
+| `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what came out since, the page itself; the news' filters. The look is loaded on those two pages only |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
@@ -59,6 +60,20 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - What is looked for is never sent: it is at most in the address, after the `#`.
 - Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does.
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
+
+## The card
+
+`card/` reads the SD card of a Switch or a Switch 2 in the visitor's browser and says which homebrews are on it, which are behind, which deserve a look and what can take their place. The camp can then be filled at once.
+
+- **Nothing of the card leaves the browser.** The page asks for all it needs when it opens, the same files for everyone: `card/known.json`, `card/icons.webp`, the consoles' `rows.json`, the versions. Nothing asked for later depends on the card. That is why the icons are one picture: one request for each homebrew found would tell the server which they are.
+- It only reads. The folder is asked for with `mode: "read"`, and no code there can write.
+- Only `switch/`, `atmosphere/contents/` and the card's own `.nro` files are looked at, a few kilobytes of each. A file is read whole only when its size is that of an author's latest: its SHA-256 then says whether it is that one.
+- A homebrew is recognised by that digest; then by the name and the author its program gives itself; a background program by its folder's number. A file's name alone is enough only when the program says no other.
+- What [the rules](../docs/rules.md) refuse, and a background program Bivouac does not know, are counted and never named.
+- The versions are the program's own. The same number on another file is "the latest" only when that author's programs follow their releases.
+- A browser gives a folder (Chrome, Edge), a folder's files (Firefox, Safari, iOS from 18.4) or files chosen one by one. The page offers what the browser can do. A card can also be dropped.
+
+`known.json` is made by [`tools/card_page.py`](../tools/card_page.py) from the index's `programs[]` ([the format](../docs/format.md)). It is the site's own, not a format to read.
 
 ## Weight
 

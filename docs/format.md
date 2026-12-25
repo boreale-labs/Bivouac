@@ -84,7 +84,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `.by_workflow` | whether GitHub Actions uploaded it to the release; `null`: not known |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |
 | `.status` | `up-to-date`, `may-crash` or `not-verifiable` ([the rules](rules.md#what-a-sheet-claims)); `null` on a PlayStation, where no such mark exists |
-| `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known) |
+| `.programs[]` | `path`; `format` (`nro`, overlays included, or `nsp`, a system module); `mark` (`current`, `old`, `unknown`); `switch2` (built for the Switch 2; `null`: not known); `size` and `sha256`, the program's own even inside an archive; `said`, the `name`, `author` and `version` it gives itself (`null`: none). The last three are missing from a file read before December 2026, until it is opened again |
 | `.wanted` | the sheet's `programs` |
 | `.reader` | the version of the reading: a file read by another one is opened again |
 | `.inside` | what the file holds, read for the Switch and the Switch 2: |
