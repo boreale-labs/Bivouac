@@ -31,7 +31,7 @@ One exception, for sigpatches only: a tool accepted for its main use can stay wh
 
 Nothing runs on a PS4 or a PS5 before it is unlocked, so the tools that do it are listed with the rest:
 
-- **What unlocks the console**: homebrew enablers, kstuff, the launchers of an exploit, and what starts Linux. Such a tool may be closed: its sheet says so under "what to know".
+- **What unlocks the console**: homebrew enablers, kstuff, the launchers of an exploit, and what starts Linux. Such a tool may be closed: its sheet says so (`"closed": true`).
 - **What works on the user's own games**: tools that copy them from the console, mount, compress, convert or patch them, or install packages the user has. They are judged by the sentence above: they do not say where to find copied games.
 - **What fetches a game's official updates** from Sony's servers, for a game already on the console.
 - **A tool accepted for its main use** that can also do something refused, such as Apollo, which can fetch saves other people share. Its sheet does not present that function.

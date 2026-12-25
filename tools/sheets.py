@@ -18,8 +18,8 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "goes_with", "replaced_by")
-FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", "touches", "risks", *MORE}
-SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
+FIELDS = REQUIRED | {"needs", "ours", "closed", "logo", "shots", "touches", "risks", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", "closed", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
@@ -136,6 +136,8 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append(f"`category` must be one of {', '.join(CATEGORIES)}")
     if sheet.get("ours", True) is not True:
         wrong.append("`ours` is true or absent")
+    if sheet.get("closed", True) is not True:
+        wrong.append("`closed` is true or absent")
     if not re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(sheet["reviewed"])):
         wrong.append("`reviewed` must be a day, YYYY-MM-DD")
     repository = sheet["repository"]
