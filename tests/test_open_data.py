@@ -101,6 +101,13 @@ class OpenData(test_site.Building):
         with mock.patch.object(check_site, "LIMIT", 10_000):
             self.assertEqual(len(check_site.weight(out)[0]), 1)
 
+    def test_a_homebrew_too_heavy_is_a_warning(self):
+        # An error here would keep the site from being published, with nothing wrong in it.
+        out = self.build(*(app(f"lamp-{at}") for at in range(50)))
+        with mock.patch.object(check_site, "EACH", 1), mock.patch.object(check_site, "AIM", 0):
+            errors, warnings, _ = check_site.weight(out)
+        self.assertEqual((errors, len(warnings)), ([], 1))
+
     def test_the_sitemaps_hold_every_page_in_every_language(self):
         out = self.build(app(), app("torch"))
         index = xml.parse(out / "sitemap.xml").getroot()

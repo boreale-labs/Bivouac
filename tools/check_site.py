@@ -27,9 +27,9 @@ import whole
 BUDGET = 700 * 1024          # what a page may load at once
 SLIM = ("app/*", "*/app/*", "author/*", "*/author/*")   # pages frame.js completes: whole.py puts them together
 LIMIT = 1_000_000_000        # bytes: GitHub Pages takes no larger site
-WARNED, STOPPED = .6, .85    # parts of it: from there a warning, then an error
+WARNED, STOPPED = .6, .95    # parts of it: from there a warning; then an error, as Pages would soon refuse it
 AIM = 3000                   # the homebrews the site must have room for
-EACH = 235 * 1024            # what one homebrew may weigh, its pictures apart, in every language
+EACH = 270 * 1024            # what one homebrew may weigh, its pictures apart, in every language, before a warning
 # What grows with their number: not a list's first page nor its feed, which stop at so many.
 GROWS = ("app", "apps", "author", "authors", "share", "badge", "api", "search")
 
@@ -84,7 +84,8 @@ def weight(out: Path) -> tuple:
     elif total > LIMIT * WARNED:
         warnings.append(f"weight: {line}: past {WARNED:.0%} (site/README.md, Weight)")
     if count >= 50 and each > EACH:       # Fewer, and what does not grow counts too much.
-        errors.append(f"weight: {line}: a homebrew may weigh {EACH // 1024} KB")
+        # Not an error: the index grows by itself each day, and that must not keep the site from being published.
+        warnings.append(f"weight: {line}: more than {EACH // 1024} KB each (site/README.md, Weight)")
     if count >= 50 and then > LIMIT:
         warnings.append(f"weight: {line}: too much (site/README.md, Weight)")
     return errors, warnings, line

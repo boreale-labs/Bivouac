@@ -4,7 +4,7 @@ The sheets people write (`apps/`, on `main`), the list of those withdrawn, and t
 
 An app that shows or installs homebrew reads the same facts cut in small files, in a format others can publish too: [the open format](source.md).
 
-## A sheet, `apps/<id>.json`
+## A sheet, `apps/<family>/<console>/<id>.json`
 
 ```json
 {
@@ -57,6 +57,17 @@ These are optional too. A person writes them from the project's own repository, 
 `summary`, `needs`, `know`, `features`, what each control does and a risk's `what` and `protect` are translated in `site/summaries/`.
 
 Versions, dates, licenses and what follows are not written by hand: the daily run reads them.
+
+### Its folder
+
+| Family | Folders |
+|---|---|
+| `nintendo` | `apps/nintendo/switch/`, `apps/nintendo/switch2/` |
+| `playstation` | `apps/playstation/ps4/`, `apps/playstation/ps5/` |
+
+A homebrew has one sheet, even for several consoles or two families: it goes in the folder of **the first console of its `files`**, and the site lists it under each of them. Adding a console after the first does not move it. An `id` is used once, whatever the folder: it makes the page's address, which does not depend on where the sheet is.
+
+`tools/check.py` refuses a sheet in another folder, and `tools/check.py --move` puts each one in its place. One more family is a line in `FAMILIES` of `tools/sheets.py`.
 
 ## `index.json`, on the `data` branch
 

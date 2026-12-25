@@ -53,7 +53,7 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - A text's size is in `rem`, never in pixels: at 200 % in the browser's settings, all of it grows and nothing leaves the screen.
 - A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
-- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
+- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` (`FAMILIES`, which also names its folder in `apps/`) and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
 - The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
@@ -94,7 +94,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 [`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
 
-`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, and stops at 85%, or when a homebrew weighs more than `EACH`. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
+`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
 ## When bivouac.boreale.dev is set
 
