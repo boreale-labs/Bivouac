@@ -25,11 +25,12 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
+      "kind": "fork_of",
       "to": [
         "tailscale-nx"
       ],
-      "quote": "Forked from [tailscale-nx](https://github.com/UnderwaterOverground/tailscale-nx), replacing the Tailscale integration with plain WireGuard.",
+      "adds": "Connects to your own WireGuard server, without Tailscale",
+      "quote": "replacing the Tailscale integration with plain WireGuard.",
       "source": "https://github.com/UnderwaterOverground/wireguard-nx/blob/b5afa2f30dbd628e78e93a3c82289e643dfbf211/README.md?plain=1#L184"
     }
   ],

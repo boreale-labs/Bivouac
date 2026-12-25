@@ -12,10 +12,11 @@ import compare_page
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, by_letter, day, kept, left, level_mark, link, listing, marks, on, site_root, states, text, tile
+from site_parts import CONSOLES, by_letter, day, kept, left, level_mark, link, listing, marks, on, site_root, said, states, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
+FORKS = 4                   # forks under a sheet; the rest opens
 SHOWN = 3                   # similar ones under a sheet; the rest opens
 CARD = 5                    # icons on an author's card
 MANY = 12                   # authors with a card; the letters have them all
@@ -98,6 +99,35 @@ def instead(app: dict, index: dict, language: str, catalog: dict, home: str) -> 
     title = catalog["rel_left"] if ended else catalog["rel_instead"]
     body = (f'<h3>{catalog["rel_instead"]}</h3>' if ended else "") + f'<ul>{"".join(lines)}</ul>{compare}' if lines else f'<p>{catalog["rel_nothing"]}</p>'
     return f'<section class="instead" aria-labelledby="instead"><h2 id="instead">{title}</h2>{why}{body}</section>'
+
+
+def fork_of(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    """On a fork's sheet, under what it does: what it was made from, and what it adds to it."""
+    apps, lines = by_id(index), []
+    for one in links(app, "fork_of"):
+        name = names_of(one, apps)
+        way = f"{home}app/{one['id']}/" if one.get("id") in apps else link(one["url"]) if one.get("url") else ""
+        if not name:                      # Its original's sheet left since.
+            continue
+        origin = f'<a href="{way}">{text(name)}</a>' if way else text(name)
+        lines.append(f'<p class="fork-of"><strong>{catalog["rel_fork_of"].replace("{name}", origin)}</strong> <span>{said(one, known, language, "adds")}</span> {proof(one, catalog, name)}</p>')
+    return "".join(lines)
+
+
+def forks(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    """On the original's sheet: its forks, each with who makes it, what it adds and its state. The index gives the order."""
+    apps, root, lines = by_id(index), site_root(home, language), []
+    for one in links(app, "forks"):
+        if not (other := apps.get(one["id"])):
+            continue
+        facts = f'{marks(other, catalog, without_read=True)}{states(other, catalog)}{level_mark(other, catalog)}{proof(one, catalog, other["name"])}'
+        lines.append(f'<li>{mate(one, apps, home, root, text(login_of(other)))}<p>{said(one, known, language, "adds")}</p><small>{facts}</small></li>')
+    if not lines:
+        return ""
+    shown, rest = lines[:FORKS], lines[FORKS:]
+    folded = f'<details class="more-apps"><summary>{catalog["s_more"].replace("{n}", str(len(rest)))}</summary><ul class="forks">{"".join(rest)}</ul></details>' if rest else ""
+    return (f'<section class="section split" id="forks">\n    <div class="section-head"><h2>{catalog["s_forks"]}</h2><p>{catalog["rel_forks_text"]}</p></div>\n    '
+            f'<div><ul class="forks">{"".join(shown)}</ul>{folded}</div>\n  </section>')
 
 
 def after(app: dict, names: dict) -> dict:
@@ -188,7 +218,7 @@ def authors(index: dict) -> dict:
     for app in index["apps"]:
         one = entry(login_of(app))
         one["kind"] = (app.get("owner") or {}).get("kind")
-        made_from = links(app, "port_of") or (app.get("life") or {}).get("origin")
+        made_from = links(app, "fork_of") or links(app, "port_of") or (app.get("life") or {}).get("origin")
         one["others" if made_from else "own"].append(app)
         for other in app.get("authors", []):
             if slug(other["login"]) != slug(login_of(app)):

@@ -24,5 +24,15 @@
   "touches": {
     "read": "419b934624bde37997cfc71192fae08bea935e2b",
     "changes": []
-  }
+  },
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "devilutionx"
+      ],
+      "quote": "Native PS5 application of [DevilutionX](https://github.com/diasurgical/devilutionx)",
+      "source": "https://github.com/darkxex/DevilutionXPS5/blob/419b934624bde37997cfc71192fae08bea935e2b/ps5port/README.md?plain=1#L3"
+    }
+  ]
 }

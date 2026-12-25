@@ -35,5 +35,16 @@
       "where": "ldn_mitm/source/lan_discovery.cpp#L292"
     }
   },
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ldn-mitm"
+      ],
+      "adds": "Supports system 23.6",
+      "quote": "support for fw 23.6.0 and ams 1.12.3",
+      "source": "https://github.com/DefenderOfHyrule/ldn_mitm/commit/fbe06dba9c9222f48e3ea62f21d30172d2a5b30d"
+    }
+  ]
 }

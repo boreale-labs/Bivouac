@@ -28,5 +28,16 @@
         "where": "src/app_installer.c#L129"
       }
     ]
-  }
+  },
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "bfpilot"
+      ],
+      "adds": "Backs up the files an extraction overwrites, and restores them",
+      "quote": "Creates hidden archive overwrite backups and restores them from the UI",
+      "source": "https://github.com/juma-sayeh/PS5-File-Explorer/blob/bfb417f34f6380d1e7abf095959fafd20c2116d5/README.md?plain=1#L46"
+    }
+  ]
 }

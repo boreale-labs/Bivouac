@@ -37,5 +37,16 @@
         "where": "cmd-orbis.c#L77"
       }
     ]
-  }
+  },
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ftpsrv"
+      ],
+      "adds": "Renames whole folders to lower or upper case, and lists what is running",
+      "quote": "SITE LOWER <path> - recursively rename a file or directory tree to lowercase.",
+      "source": "https://github.com/drakmor/ftpsrv/blob/b1fc358fc0e8d36e38cee547aea49428e1ba60d2/README.md?plain=1#L33"
+    }
+  ]
 }

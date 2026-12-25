@@ -21,6 +21,15 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
+      "kind": "fork_of",
+      "to": [
+        "switchxboxcontroller"
+      ],
+      "adds": "Uses ViGEmBus, a more recent Windows driver",
+      "quote": "this was migrated to yet another deprecated but much more recent driver ([ViGEmBus](https://github.com/nefarius/ViGEmBus))",
+      "source": "https://github.com/Vins98/NXInput/blob/d6f9ee574b460f508d921a38cc1f0072d9308fb4/README.md?plain=1#L8"
+    },
+    {
       "kind": "stands_in_for",
       "to": [
         "switchxboxcontroller"

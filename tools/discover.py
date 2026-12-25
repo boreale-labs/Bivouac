@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """The projects that may deserve a sheet, for a person to read: found on GitHub
 by topic and by words, and kept when a release has a file for one of the four
-consoles. Nothing it finds enters the index by itself.
+consoles; with the forks of the homebrews in Bivouac that publish such a file and
+have commits of their own. Nothing it finds enters the index by itself.
 
     tools/discover.py <out-dir> [--days <n>] [--names <owner/name>...]
 
@@ -19,6 +20,7 @@ import re
 import sys
 import time
 import urllib.error
+from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -31,6 +33,8 @@ PAGE, PAGES = 100, 10               # GitHub gives the first thousand answers to
 PAUSE = 2.1                         # seconds between two searches: GitHub takes thirty a minute
 BATCH = 25                          # repositories in one request
 SHOWN = 60                          # those named in the issue
+FORKS, FORKS_SHOWN = 20, 40         # of one homebrew, the last that moved; those named in the issue
+FORKED_BATCH = 10                   # homebrews in one request for their forks
 TOPICS = {
     "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
                "ultrahand", "ultrahand-overlay", "libtesla", "switchbrew", "horizon-os", "sysmodule", "devkita64", "nro"),
@@ -49,8 +53,11 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
          "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE)}
-QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
-nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}}"""
+FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
+nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}"""
+QUERY = "r%d:repository(owner:%s,name:%s){" + FACTS + "}"
+FORKED = "r%d:repository(owner:%s,name:%s){nameWithOwner forks(first:" + str(FORKS) + ",orderBy:{field:PUSHED_AT,direction:DESC}){nodes{" + FACTS + "}}}"
+AHEAD = "r%d:repository(owner:%s,name:%s){defaultBranchRef{compare(headRef:%s){aheadBy}}}"
 
 
 def searches(since: datetime.date | None) -> list[tuple[str, str]]:
@@ -78,27 +85,51 @@ def left_out(root: Path = sheets.ROOT) -> set[int]:
     return {entry["repository"] for entry in data["left_out"]} if data.get("schema") == SCHEMA else set()
 
 
-def releases(names: list[str]) -> dict[str, dict]:
-    """The license and the last releases of each repository; one GitHub does not give is left out."""
-    found = {}
-    for start in range(0, len(names), BATCH):
-        batch = names[start:start + BATCH]
-        query = "{" + " ".join(QUERY % (i, *map(json.dumps, name.split("/"))) for i, name in enumerate(batch)) + "}"
+def together(query: str, asked: list[tuple], size: int) -> list[tuple[tuple, dict]]:
+    """Each of `asked`, (owner/name, what else the query wants), with GitHub's answer; one it does not give is left out."""
+    found = []
+    for start in range(0, len(asked), size):
+        batch = asked[start:start + size]
+        words = "{" + " ".join(query % (i, *map(json.dumps, (*name.split("/"), *more))) for i, (name, *more) in enumerate(batch)) + "}"
         try:
-            answer = ask(f"{API}/graphql", {"query": query}).get("data") or {}
+            answer = ask(f"{API}/graphql", {"query": words}).get("data") or {}
         except (OSError, ValueError):
             continue
-        found |= {name: answer[f"r{i}"] for i, name in enumerate(batch) if answer.get(f"r{i}")}
+        found += [(one, answer[f"r{i}"]) for i, one in enumerate(batch) if answer.get(f"r{i}")]
     return found
 
 
-def files(repository: dict, consoles: set[str]) -> list[dict]:
-    """The files for these consoles in the newest release that has one."""
+def releases(names: list[str]) -> dict[str, dict]:
+    """The license and the last releases of each repository; one GitHub does not give is left out."""
+    return {name: about for (name,), about in together(QUERY, [(name,) for name in names], BATCH)}
+
+
+def forks(listed: list[dict], known: set[int], since: datetime.date | None) -> tuple[list[dict], set[int]]:
+    """The forks of the homebrews with a sheet (`listed`) that publish a file for a console, with their original and how many
+    commits of their own their release has; and the numbers of those with none: they add nothing. A person judges the rest."""
+    met, sheet_of = {}, {sheet["repository"]["name"]: sheet for sheet in listed}
+    for (name,), original in together(FORKED, [(name,) for name in sheet_of], FORKED_BATCH):
+        like = {entry["console"]: entry["file"] for entry in sheet_of[name]["files"]}
+        for about in filter(None, original["forks"]["nodes"]):
+            if since and about["pushedAt"][:10] < str(since):
+                continue
+            for one in ranked([told(about, {console}, like.get(console, "")) for console in FILES], known):
+                met[one["repository"]["id"]] = {**one, "fork_of": original["nameWithOwner"], "ahead": None}
+    asked = [(one["fork_of"], f"{one['repository']['name'].split('/')[0]}:refs/tags/{one['files'][0]['version']}") for one in met.values()]
+    ahead = {one: (answer["defaultBranchRef"] or {}).get("compare") for one, answer in together(AHEAD, asked, BATCH)}
+    for one, question in zip(met.values(), asked, strict=True):
+        if ahead.get(question):             # GitHub cannot always compare them: then nobody knows, and a person looks.
+            one["ahead"] = ahead[question]["aheadBy"]
+    return [one for one in met.values() if one["ahead"] != 0], {number for number, one in met.items() if one["ahead"] == 0}
+
+
+def files(repository: dict, consoles: set[str], like: str = "") -> list[dict]:
+    """The files for these consoles in the newest release that has one. `like`: the pattern of another file that is for them."""
     for release in filter(None, repository["releases"]["nodes"]):
         if release["isDraft"] or not release["publishedAt"]:
             continue
         kept = [{"name": asset["name"], "size": asset["size"], "downloads": asset["downloadCount"], "version": release["tagName"], "date": release["publishedAt"][:10]}
-                for asset in filter(None, release["releaseAssets"]["nodes"]) if any(FILES[console].search(asset["name"]) for console in consoles)]
+                for asset in filter(None, release["releaseAssets"]["nodes"]) if fnmatchcase(asset["name"], like) or any(FILES[console].search(asset["name"]) for console in consoles)]
         if kept:
             return kept
     return []
@@ -131,11 +162,11 @@ def named(names: list[str], known: set[int]) -> list[dict]:
     return ranked([told(about, {console}) for about in releases(asked).values() for console in FILES], known)
 
 
-def told(about: dict, consoles: set[str]) -> dict:
+def told(about: dict, consoles: set[str], like: str = "") -> dict:
     """What is said of one project, with its files for these consoles."""
     return {"repository": {"id": about["databaseId"], "name": about["nameWithOwner"]}, "about": about["description"], "consoles": sorted(consoles),
             "stars": about["stargazerCount"], "pushed": about["pushedAt"][:10], "archived": about["isArchived"], "fork": about["isFork"],
-            "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles)}
+            "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles, like)}
 
 
 def ranked(projects: list[dict], known: set[int]) -> list[dict]:
@@ -157,11 +188,18 @@ def cell(text: str | None) -> str:
 
 def page(found: list[dict], today: str) -> str:
     """The list a person reads."""
+    apart, found = [one for one in found if one.get("fork_of")], [one for one in found if not one.get("fork_of")]
     head = (f"Read on {today}: {len(found)} projects on GitHub have a file for one of the consoles and no sheet. The most downloaded come first.\n\n"
             "Nothing here was checked or accepted: being named says nothing for or against a project. A person reads each one with "
             "[the rules](docs/rules.md), then writes a sheet or adds it to `left-out.json`.\n\n")
     rows = [f"| `{one['repository']['name']}` | {', '.join(one['consoles'])} | {one['downloads']} | {one['stars']} | {one['pushed']} | {cell(one['about'])} |" for one in found[:SHOWN]]
-    return head + "\n".join(["| Project | Looked for on | Downloads | Stars | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
+    text = head + "\n".join(["| Project | Looked for on | Downloads | Stars | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
+    if not apart:
+        return text
+    rows = [f"| `{one['repository']['name']}` | `{one['fork_of']}` | {'?' if one['ahead'] is None else one['ahead']} | {one['downloads']} | {one['pushed']} | {cell(one['about'])} |" for one in apart[:FORKS_SHOWN]]
+    return text + (f"\n## Forks\n\n{len(apart)} forks of a homebrew in Bivouac publish a file of their own. One gets a sheet when it adds something, with its author's sentence or a commit "
+                   "that shows it ([`fork_of`](docs/relations.md)); the others go to `left-out.json` as `duplicate`.\n\n") + "\n".join(
+        ["| Fork | Of | Commits of its own | Downloads | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
 
 
 def main() -> int:
@@ -172,7 +210,12 @@ def main() -> int:
     options = parser.parse_args()
     today = datetime.datetime.now(datetime.UTC).date()
     known = {sheet["repository"]["id"] for sheet in sheets.load()} | sheets.withdrawn() | left_out()
-    found = named(options.names, known) if options.names else discover(known, today - datetime.timedelta(days=options.days) if options.days else None)
+    since = today - datetime.timedelta(days=options.days) if options.days else None
+    if options.names:
+        found = named(options.names, known)
+    else:
+        apart, empty = forks(sheets.load(), known, since)
+        found = ranked([*apart, *discover(known | empty, since)], known)
     options.out.mkdir(parents=True, exist_ok=True)
     (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (options.out / "found.md").write_text(page(found, str(today)), encoding="utf-8")

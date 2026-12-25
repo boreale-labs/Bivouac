@@ -44,6 +44,25 @@ class Discover(unittest.TestCase):
         self.assertEqual([one["repository"]["name"] for one in found], ["a/torch", "a/lamp"])
         self.assertNotIn("a/known", asked.call_args.args[0])
 
+    def test_a_fork_counts_when_its_release_has_commits_of_its_own(self):
+        listed = [{"repository": {"id": 1, "name": "a/lamp"}, "files": [{"console": "switch", "file": "lamp-*.zip"}]}]
+        names = ("same", "more", "unsure", "nofile", "known", "old")
+        made = {name: repository(release("v1", "lamp.exe" if name == "nofile" else "lamp-2.zip"), number=at, name=f"{name}/lamp") for at, name in enumerate(names, 10)}
+        made["more"]["pushedAt"], made["old"]["pushedAt"] = "2026-02-09T00:00:00Z", "2025-02-03T00:00:00Z"
+        ahead = {"same:refs/tags/v1": {"aheadBy": 0}, "more:refs/tags/v1": {"aheadBy": 3}, "unsure:refs/tags/v1": None}
+
+        def together(query, asked, size):
+            if query == discover.FORKED:
+                return [(("a/lamp",), {"nameWithOwner": "a/lamp", "forks": {"nodes": [*made.values(), None]}})]
+            return [(one, {"defaultBranchRef": {"compare": ahead[one[1]]}}) for one in asked]
+        with mock.patch.object(discover, "together", side_effect=together):
+            found, empty = discover.forks(listed, {14}, datetime.date(2026, 1, 1))
+        self.assertEqual([(one["repository"]["name"], one["fork_of"], one["ahead"]) for one in found], [("more/lamp", "a/lamp", 3), ("unsure/lamp", "a/lamp", None)])
+        self.assertEqual(empty, {10})
+        text = discover.page(found, "2026-02-10")
+        self.assertIn("| `more/lamp` | `a/lamp` | 3 | 40 | 2026-02-09 |", text)
+        self.assertIn("| `unsure/lamp` | `a/lamp` | ? |", text)
+
     def test_the_repositories_a_person_names(self):
         facts = {"b/old": repository(release("v2", "both.nro"), release("v1", "both.pkg"), number=7, name="b/New"),
                  "a/known": repository(release("v1", "known.nro"), number=5, name="a/known"), "a/desk": self.FACTS["a/desk"]}

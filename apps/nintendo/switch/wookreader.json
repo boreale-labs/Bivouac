@@ -24,12 +24,13 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
+      "kind": "fork_of",
       "to": [
         "ebook-reader-switch"
       ],
-      "quote": "Fork of eBookReaderSwitch with major improvements to performance, format support, and usability.",
-      "source": "https://github.com/exorevan/WookReader/blob/01f12c336febfd99a0fe7a8ddd61b4ff651da4d7/README.md?plain=1#L5"
+      "adds": "Opens CBR, CBT and CB7 comics too",
+      "quote": "**Format support:** PDF, EPUB, XPS, CBZ, CBR, CBT, CB7",
+      "source": "https://github.com/exorevan/WookReader/blob/01f12c336febfd99a0fe7a8ddd61b4ff651da4d7/README.md?plain=1#L9"
     }
   ],
   "shots": [

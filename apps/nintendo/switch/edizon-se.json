@@ -31,12 +31,13 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
+      "kind": "fork_of",
       "to": [
         "edizon"
       ],
-      "quote": "This fork is based on the foundation of EdiZon 3.1 nightly.",
-      "source": "https://github.com/tomvita/EdiZon-SE/blob/3e06cff1fb7c4de34126fd8f9eda2283e525e558/README.md?plain=1#L3"
+      "adds": "Searches pointer chains, and keeps the addresses found",
+      "quote": "In app pointer chain search for address on bookmark.",
+      "source": "https://github.com/tomvita/EdiZon-SE/blob/3e06cff1fb7c4de34126fd8f9eda2283e525e558/README.md?plain=1#L13"
     }
   ],
   "shots_elsewhere": "https://github.com/tomvita/EdiZon-SE/tree/HEAD/assets",

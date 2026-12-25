@@ -1,6 +1,6 @@
 # How homebrews relate
 
-A sheet shows what a homebrew needs, what works with it, what cannot be installed beside it, what takes its place, and what does the same. Each relation is either written by its author, with the sentence that says so, or worked out from facts every day by [`tools/relations.py`](../tools/relations.py). Bivouac supposes none.
+A sheet shows what a homebrew needs, what works with it, what cannot be installed beside it, what takes its place, which forks add something, and what does the same. Each relation is either written by its author, with the sentence that says so, or worked out from facts every day by [`tools/relations.py`](../tools/relations.py). Bivouac supposes none.
 
 ## Written in a sheet
 
@@ -23,12 +23,20 @@ A sheet shows what a homebrew needs, what works with it, what cannot be installe
 | `successor` | the one that ended | its author names what replaces it |
 | `stands_in_for` | the newer one | its author says that it takes the other's place, as it is |
 | `port_of` | the port | made from someone else's project, for another console or system |
+| `fork_of` | the fork | made from someone else's project for the same console, with something of its own: `adds` |
 | `same_project` | either | the same account makes it for another console, in another repository |
 
 - `to` is a list of ids, or `{name, url}` for a project with no sheet. `url` is on GitHub, or left out: a project without public source code is named, never linked ([the rules](rules.md)).
-- `quote` has 200 characters at most. `source` is an address on GitHub that does not move: a file at a commit, an issue, a release. The daily run looks for the sentence again, and reports one that is no longer there.
+- `quote` has 200 characters at most. `source` is an address on GitHub that does not move: a file at a commit, a commit, an issue, a release. The daily run looks for the sentence again, and reports one that is no longer there.
 - One direction is enough: the other is worked out.
-- A port by someone else is a homebrew of its own, with its own author. It is never presented as a version of the original.
+- A port or a fork by someone else is a homebrew of its own, with its own author. It is never presented as a version of the original.
+- `adds`, for a `fork_of` only, says in English what the fork has and its original has not: 100 characters at most, no full stop. It is translated in `site/summaries/`. `quote` proves it: the fork's author says it, or a commit shows it.
+
+### What a fork must add
+
+A function, a fix, a console or a system version its original does not have, or upkeep when the original has none. A fork that only compiles the same code again, changes a name or an icon, or is behind its original, has no sheet. Neither has one whose change went into the original since. Look at the original's own words before writing `adds`: it may have the function too.
+
+The fork's sheet says under its name what it is a fork of; the original's sheet lists its forks, whether it is maintained or not, those that hold up best first. Bivouac does not say which one to take.
 
 `authors[]`, `{login, quote, source}`, names those who made it with the owner of the repository. Someone who sent a fix is not an author: the project has to say so.
 
@@ -51,7 +59,7 @@ A sheet shows what a homebrew needs, what works with it, what cannot be installe
 Shown near the top of a sheet when it is `archived` or `unmaintained`, or when its file may crash on the current system. Each says by what right it is there, in this order:
 
 1. `successor`: its author names it;
-2. `fork`: a fork of its repository, in Bivouac, still maintained;
+2. `fork`: a fork of it, in Bivouac, still maintained;
 3. `stand_in`: the author of the other one says that it takes its place;
 4. `alternative`: a different project, with at least a third of their purposes in common, still maintained. Up to four in all.
 
@@ -61,7 +69,7 @@ When we know of none, the sheet says that too.
 
 ### Similar
 
-Those that share a purpose and a console. The order is the [quality scale](quality.md) first: one that is maintained and does not crash, then the highest level, then the lightest documented risks. How close their purposes are comes after. Twelve at most, without what it needs nor what needs it. From there, a button puts the homebrew [side by side](../site/README.md#comparing) with the first two.
+Those that share a purpose and a console. The order is the [quality scale](quality.md) first: one that is maintained and does not crash, then the highest level, then the lightest documented risks. How close their purposes are comes after. Twelve at most, without what it needs, what needs it, its forks nor its original. From there, a button puts the homebrew [side by side](../site/README.md#comparing) with the first two.
 
 ### Conflicts
 
@@ -81,6 +89,7 @@ Two background programs with the same number: the console keeps only one. It is 
 | `replaces` | `{id, how}`: the ones it replaces |
 | `similar`, `versions`, `ports` | `{id}` |
 | `port_of` | `{id, quote, source}` |
+| `fork_of`, `forks` | `{id, adds, quote, source}`: `adds` is what the fork has more, in both |
 
 `{name, url}` stands in place of `id` for a project with no sheet; `url` may be absent. An `id` is always in the same index. `computed` marks what no author wrote.
 

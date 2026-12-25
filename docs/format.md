@@ -46,7 +46,7 @@ These are optional too. A person writes them from the project's own repository, 
 | `controls` | up to eight `{press, does}`: the buttons its author documents |
 | `docs` | the address of its manual, an `https` one the repository gives |
 | `purposes` | one or more codes from the list in `tools/sheets.py` (`PURPOSES`): what one uses it for. Two homebrews with a purpose in common are [similar](relations.md#similar) |
-| `relations[]` | what its author says of another homebrew: `kind`, `to`, the `quote`, word for word, and its `source` ([the relations](relations.md)) |
+| `relations[]` | what its author says of another homebrew: `kind`, `to`, the `quote`, word for word, its `source`, and for a fork what it `adds` ([the relations](relations.md)) |
 | `authors[]` | `{login, quote, source}`: a GitHub account the project names as an author, beside the one that owns the repository |
 | `shots` | up to four captures ([the rules](rules.md#pictures)): each a path in the repository, or `{path, version}` when the picture shows its version. `{url, version}` for one the README shows from GitHub's attachments or Imgur; it is left out once the README no longer has that address |
 | `shots_elsewhere` | the address of a page of its repository where the author shows pictures, when Bivouac cannot take them |
@@ -54,7 +54,7 @@ These are optional too. A person writes them from the project's own repository, 
 | `touches` | what was looked for and found in its source code, at the commit `read`: `changes[]`, each a `what` and `where` (`path#L12`), empty when nothing was found and absent when it has not been looked for, or when what was found is not sure; `listens`, `how` it is reachable from the network (`no`, `guarded` by a password or a pairing, or `open`) and `where`. `what` is one of `system`, `titles`, `shortcut`, `accounts`, `saves`, `settings`, `home`, `modules`, `services`, `memory` and `clocks` ([the scale](quality.md#what-it-changes-on-the-console)) |
 | `risks[]` | a documented risk ([the scale](quality.md#risks)): its `kind` (`brick`, `crash` or `security`), `what` can happen and how to `protect` oneself (130 characters each at most, no full stop), the `quote` it rests on, word for word, its `source` and `date`, and the `system` versions concerned (`{min, max}`) when it is not all |
 
-`summary`, `needs`, `know`, `features`, what each control does and a risk's `what` and `protect` are translated in `site/summaries/`.
+`summary`, `needs`, `know`, `features`, what each control does, what a fork `adds` and a risk's `what` and `protect` are translated in `site/summaries/`.
 
 Versions, dates, licenses and what follows are not written by hand: the daily run reads them.
 
@@ -160,7 +160,7 @@ Bivouac's own captures, before they are made small: `{schema, apps}`, each homeb
 | `no-source` | does not publish its source code |
 | `no-file` | publishes no file for a console, or only one too large to be read and without a SHA-256 |
 | `not-homebrew` | runs elsewhere, or is a library, a theme or a list |
-| `duplicate` | copies another one that has a sheet, without a change of its own |
+| `duplicate` | copies another one that has a sheet, without a change of its own ([what a fork must add](relations.md#what-a-fork-must-add)) |
 | `unfinished` | is a test or a sketch |
 
-`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. Started by hand with `names`, it looks at those repositories only, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
+`discover` runs every day. It searches GitHub by topic and by words, and keeps the issue labelled `to-read` up to date with what has a release file and no sheet. It also looks at the forks of the homebrews listed here, and names apart those whose release has commits of their own. Started by hand with `names`, it looks at those repositories only, and leaves the issue as it is. It accepts nothing: a person reads, then writes a sheet or adds a line here. A line is not final: whoever finds the project changed removes it.
