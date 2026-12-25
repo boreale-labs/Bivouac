@@ -2,7 +2,7 @@
 // it is written, and does the same in told()): the rest of a sheet, the rows of a list.
 window.once = (() => {
   "use strict";
-  const { root, home } = document.body.dataset;
+  const { root, home, lang } = document.body.dataset;
   const [OPEN, OLD, NEW, CLOSE] = "\u0091\u0092\u0093\u0094";
   const INNER = new RegExp(`${OPEN}([^${OPEN}${CLOSE}]*)${CLOSE}`, "g");
   const ESCAPES = [["&", "&amp;"], ["<", "&lt;"], [">", "&gt;"]];
@@ -79,8 +79,27 @@ window.once = (() => {
     const [words, texts, more] = await Promise.all([read(`${home}words.json`), read(`${home}texts.json`), read(`${home}found.json`)]);
     return (app) => [app.words, texts.said[app.id], words.words[`cat_${app.category}`], words.words[`need_${app.category}`], more.words[app.id]].join(" ");
   };
+  // The search over every console (search-engine.js) and what it reads: for its window (search.js) and for a list's field (site.js).
+  const here = document.currentScript.src;
+  let searching = null;
+  const search = () => {
+    searching ??= (async () => {
+      const json = async (name, again) => {
+        const answer = await fetch(`${root}search/${name}.json`, { cache: again ? "reload" : "no-cache" });
+        if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
+        return answer.json();
+      };
+      const both = (again) => Promise.all([json("index", again), json(lang, again)]);
+      let [engine, [facts, told]] = await Promise.all([import(new URL("search-engine.js", here)), both(false)]);
+      // One of a day, the other of the day before, from the browser's cache.
+      if (facts.stamp !== told.stamp) [facts, told] = await both(true);
+      if (facts.schema !== 1 || told.schema !== 1 || facts.stamp !== told.stamp) throw new Error("not the same index");
+      return { engine, facts, told, ready: engine.prepare(facts, told) };
+    })().catch((error) => { searching = null; throw error; });
+    return searching;
+  };
   const said = () => read(`${home}texts.json`).then((texts) => texts.said);
   // What a homebrew's documented risks are, and how to be safe: {id: [[what, protect]]}.
   const risks = () => read(`${home}risks.json`).then((found) => found.risks);
-  return { told, made, rows, found, said, risks };
+  return { told, made, rows, found, said, risks, search };
 })();

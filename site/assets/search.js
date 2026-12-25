@@ -4,12 +4,11 @@
 // What is looked for stays in the browser: at most in the address, after the #.
 (() => {
   "use strict";
-  const { root, home, lang, page } = document.body.dataset;
+  const { root, home, page } = document.body.dataset;
   const trigger = document.querySelector(".top-find");
   if (!trigger || !window.HTMLDialogElement) return;
   const STEP = 30;
   const touch = matchMedia("(hover: none) and (pointer: coarse)");
-  const here = document.currentScript.src;
   const element = (name, css = "", text = undefined) => Object.assign(document.createElement(name), css ? { className: css } : {}, text === undefined ? {} : { textContent: text });
   const drawing = (code, css) => {
     const svg = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg" ${code}</svg>`, "image/svg+xml").documentElement;
@@ -30,23 +29,8 @@
     + '<path class="f-tent" d="M790 55Q804 45 810 30h1.600Q817 45 831 55Z"/><path class="f-light" d="M803.500 55Q809 47 810.800 38Q812.600 47 818 55Z"/>';
 
   // ---- What it reads, once.
-  let loading = null, ready = null, told = null, facts = null, engine = null;
-  const json = async (name, again) => {
-    const answer = await fetch(`${root}search/${name}.json`, { cache: again ? "reload" : "no-cache" });
-    if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
-    return answer.json();
-  };
-  const load = () => {
-    loading ??= (async () => {
-      const both = (again) => Promise.all([json("index", again), json(lang, again)]);
-      let [tools, [one, two]] = await Promise.all([import(new URL("search-engine.js", here)), both(false)]);
-      // One of a day, the other of the day before, from the browser's cache.
-      if (one.stamp !== two.stamp) [one, two] = await both(true);
-      if (one.schema !== 1 || two.schema !== 1 || one.stamp !== two.stamp) throw new Error("not the same index");
-      [engine, facts, told, ready] = [tools, one, two, tools.prepare(one, two)];
-    })().catch((error) => { loading = null; throw error; });
-    return loading;
-  };
+  let ready = null, told = null, facts = null, engine = null;
+  const load = async () => { ({ ready, told, facts, engine } = await window.once.search()); };
 
   // ---- Its window.
   let box = null, field = null, picks = null, status = null, body = null, shown = STEP;

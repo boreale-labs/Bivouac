@@ -38,6 +38,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
+| `purposes/<language>.json` | the words each use (`purposes`) is asked for with ([Finding by need](#finding-by-need)) |
 | `api/` | the JSON Schemas of [the open format](../docs/source.md), served under `api/1/schema/`; the rest of `api/1/` is made by [`tools/own_source.py`](../tools/own_source.py) |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
@@ -63,11 +64,32 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
 - A list's page has its first forty rows; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
 - The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.
-- It puts the closest first (the name, then what a homebrew is for, then what else it does, then the other words of its need), and among those the highest level, the least risk, the most downloaded. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
+- It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
 - `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
 - What is looked for is never sent: it is at most in the address, after the `#`.
 - Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
+
+- A list starts with the most downloaded; the latest release, the name, the level and the risk are the other orders.
+- What a PlayStation file is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
+
+## Finding by need
+
+Nothing here is written for one homebrew: a new sheet is found and placed by its `purposes` ([the relations](../docs/relations.md)), its level, its risks and its downloads.
+
+**The search.** The closest first:
+
+1. the homebrew that has the name asked;
+2. those whose use is asked, or that have the word in their name. `purposes/<language>.json` holds the words each use is asked for with, several for each. The query has to say one whole: "saves" is the save managers', "save editor" the editors'. When a word is a use's, a name that only holds it (UpThemAll, for "theme") goes down;
+3. what it is for, in its own text or by its category; what else it does; the other words of its need.
+
+Among equals, the most downloaded. It counts as ten times less when nobody looks after it, when its file may crash, when it can brick, or when the use asked is not its first: `purposes` starts with the main one.
+
+`purposes/` holds only general words, like `seek_<category>`: a brand, a format or a protocol is a fact about one homebrew, found in its own text. A use added to `PURPOSES` is a line in each file; the machines of the emulators are in English alone, and `fr-CA`, `es-419` and `pt-BR` take those of `fr`, `es` and `pt`.
+
+`tests/searches.json` holds what people look for most, in the fifteen languages, and who must be in the first three. The tests ask them over every sheet, with downloads read once: only a sheet or the ranking changes the answer. A witness that fails says that the order got worse, or that the sheet named there should give way to a better one.
+
+**Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded a thousand times or more, and have no documented brick risk. Those with another documented risk come last, with that risk written there. The same rule for all, Boréale's apps included.
 
 ## The card
 

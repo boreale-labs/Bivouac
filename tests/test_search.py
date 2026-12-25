@@ -9,6 +9,10 @@ from pathlib import Path
 
 from tests.test_site import LIBRARY, ROOT, Building, app, file
 
+if LIBRARY:
+    import search_index
+    from boreale_site import html_lang
+
 NODE = shutil.which("node")
 ENGINE = ROOT / "site" / "assets" / "search-engine.js"
 RUN = """
@@ -26,6 +30,19 @@ console.log(JSON.stringify(asked.map(([query, on]) => {
 
 def named(key: str, name: str, *files, **more) -> dict:
     return app(key, *files, **more) | {"name": name}
+
+
+def life(downloads: int) -> dict:
+    return {"downloads": downloads, "releases": [], "created": "2025-01-01", "languages": [], "people": 1, "commits_year": 1, "forks": 0, "origin": None}
+
+
+def ask(folder: Path, language: str, asked: list) -> list:
+    """What the engine answers to each (query, console)."""
+    done = subprocess.run([NODE, "--input-type=module", "-e", RUN], input=json.dumps({"engine": ENGINE.as_uri(), "folder": str(folder), "language": language, "asked": asked}),
+                          capture_output=True, text=True, timeout=60)
+    if done.returncode:
+        raise AssertionError(done.stderr)
+    return json.loads(done.stdout)
 
 
 def level(name: str) -> dict:
@@ -62,9 +79,11 @@ class Index(Building):
 @unittest.skipUnless(LIBRARY and NODE, "library/boreale-site or Node.js is missing")
 class Finding(Building):
     APPS = (
-        named("jksv", "JKSV", file("switch"), category="saves", summary="Backs up and restores game saves", quality=level("ridge")),
-        named("jksv-ns2", "JKSV-NS2", file("switch2"), category="saves", summary="Backs up and restores game saves; a port of JKSV", quality=level("ridge")),
-        named("old-saver", "Old Saver", file("switch", "may-crash"), category="saves", summary="Backs up and restores game saves", quality=level("ridge")),
+        named("jksv", "JKSV", file("switch"), category="saves", summary="Backs up and restores game saves", purposes=["save-manager"], life=life(2000), quality=level("ridge")),
+        named("jksv-ns2", "JKSV-NS2", file("switch2"), category="saves", summary="Backs up and restores game saves; a port of JKSV", purposes=["save-manager"], life=life(1500), quality=level("ridge")),
+        named("old-saver", "Old Saver", file("switch", "may-crash"), category="saves", summary="Backs up and restores game saves", purposes=["save-manager"], life=life(10000), quality=level("ridge")),
+        named("upthemall", "UpThemAll", file("switch"), category="games", summary="A shooter", purposes=["shooter-game"], life=life(90000), quality=level("summit")),
+        named("themer", "Themer", file("switch"), category="themes", summary="Installs looks for the HOME menu", purposes=["home-themes"], quality=level("valley")),
         named("ftpd", "ftpd", file("switch"), category="network", summary="FTP server for the SD card", quality=level("trail")),
         named("sphaira", "Sphaira", file("switch"), file("switch2"), category="launchers", summary="Homebrew menu with a file browser, themes and an installer",
             features=["Also an FTP server", "Starts homebrew"], quality=level("summit")),
@@ -84,10 +103,7 @@ class Finding(Building):
         one.doCleanups()
 
     def find(self, *asked, language="en") -> list:
-        sent = {"engine": ENGINE.as_uri(), "folder": f"{self.kept.name}/search", "language": language, "asked": [one if isinstance(one, tuple) else (one, "") for one in asked]}
-        done = subprocess.run([NODE, "--input-type=module", "-e", RUN], input=json.dumps(sent), capture_output=True, text=True, timeout=60)
-        self.assertEqual(done.returncode, 0, done.stderr)
-        return json.loads(done.stdout)
+        return ask(Path(self.kept.name) / "search", language, [one if isinstance(one, tuple) else (one, "") for one in asked])
 
     def test_a_name_however_it_is_typed(self):
         asked = ("sphaira", "SPHAIRA", "shpaira", "sphara", "sph", "mission control", "missioncontrol", "jskv", "sphäira")
@@ -106,6 +122,15 @@ class Finding(Building):
 
     def test_what_it_changes_is_a_need_too(self):
         self.assertEqual([one["ids"] for one in self.find("overclock", "surcadencer", language="fr")], [["sys-clk"]] * 2)
+
+    def test_a_use_goes_before_a_name_that_holds_its_word(self):
+        found, both = self.find("theme", "home themes")
+        self.assertEqual(found["ids"], ["themer", "upthemall", "sphaira"])
+        self.assertEqual(both["ids"][0], "themer")
+
+    def test_the_most_used_first_unless_it_is_left_or_may_crash(self):
+        # Ten times fewer: "Old Saver" is downloaded five times more than JKSV, but it may crash.
+        self.assertEqual(self.find("saves")[0]["ids"], ["jksv", "jksv-ns2", "old-saver"])
 
     def test_the_best_rated_first_and_the_least_risk(self):
         by_name, ftp = self.find("saves", "ftp")
@@ -126,6 +151,34 @@ class Finding(Building):
 
     def test_what_was_found_is_marked(self):
         self.assertEqual(self.find("ftp")[0]["lit"][0], ["ftpd", "FTP"])
+
+    def test_every_use_has_its_words_in_every_language(self):
+        """A purpose added to tools/sheets.py is a line in each file of site/purposes/."""
+        import sheets
+        read = lambda code: json.loads((ROOT / "site" / "purposes" / f"{code}.json").read_text(encoding="utf-8"))   # noqa: E731
+        self.assertEqual(set(read("en-US")), set(sheets.PURPOSES))
+        machines = {one for one in sheets.PURPOSES if one.startswith("emulator-")}         # Their names are the same everywhere.
+        for path in (ROOT / "site" / "purposes").glob("*.json"):
+            found = read(path.stem)
+            self.assertLessEqual(set(sheets.PURPOSES) - machines, set(found), path.name)
+            self.assertLessEqual(set(found), set(sheets.PURPOSES), path.name)
+            self.assertTrue(all(search_index.split(words) for words in found.values()), path.name)
+
+    def test_the_witness_searches_over_the_whole_catalogue(self):
+        """What people look for most, over every sheet of apps/: the homebrews of tests/searches.json are in the first three.
+        Their downloads there were read on 2026-12-25, so that nothing but a sheet or the way it is ranked changes the answer."""
+        import build_site
+        import sheets
+        kept = json.loads((ROOT / "tests" / "searches.json").read_text(encoding="utf-8"))
+        apps = [{**sheet, "files": [{**one, "status": "up-to-date"} for one in sheet["files"]], "life": {"downloads": kept["downloads"].get(sheet["id"], 0)}} for sheet in sheets.load()]
+        self.assertEqual(set(kept["searches"]), set(build_site.CODES))
+        with tempfile.TemporaryDirectory() as folder:
+            search_index.publish(Path(folder) / "search", {"apps": apps}, build_site.texts(), build_site.summaries(), build_site.NEEDS)
+            for language, asked in kept["searches"].items():
+                answers = ask(Path(folder) / "search", html_lang(language), [(query, "") for query in asked])
+                for (query, wanted), found in zip(asked.items(), answers, strict=True):
+                    with self.subTest(language=language, query=query):
+                        self.assertLessEqual(set(wanted) & {sheet["id"] for sheet in apps}, set(found["ids"][:3]))
 
 
 if __name__ == "__main__":
