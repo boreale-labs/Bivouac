@@ -94,7 +94,7 @@ Bivouac's files are its [`index.json`](format.md), cut in pieces, less what move
 
 ## Reading it cheaply
 
-1. Ask for `source.json`, with `If-None-Match` and the last `ETag`. Once a day is enough, and when a person asks.
+1. Ask for `source.json`, with `If-None-Match` and the last `ETag`. Once a day is enough, when a person asks, and when a file is not the one described: its author may have just replaced it, and Bivouac looks for new releases [several times an hour](interoperability.md).
 2. When the `sha256` of the console's list moved, load that list, and its texts in the person's language.
 3. Load `app/<id>.json` when its page is opened, and again only when its `rev` moved.
 
