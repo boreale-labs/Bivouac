@@ -255,11 +255,6 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 /* ---- What its file says. */
 #file .rows > div:first-child { border-top: 0; padding-top: 0; }
 .rows dd > * + * { margin-top: 8px; }
-.hash { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
-.hash strong { flex-basis: 100%; color: var(--text); }
-.hash code { flex: 1 1 260px; min-width: 0; color: var(--text); font: 400 0.875rem/1.55 var(--mono); overflow-wrap: anywhere; }
-.copy { min-height: 44px; padding: 0 18px; border: 1px solid var(--edge); border-radius: 999px; background: none; color: var(--text); font: 600 1rem var(--body); cursor: pointer; transition: color 0.15s, border-color 0.15s; }
-.copy.done { border-color: var(--accent); color: var(--accent); }
 .programs ul { display: grid; gap: 8px; padding: 6px 0 0 4px; list-style: none; }
 .programs li { display: flex; align-items: center; gap: 12px; }
 .programs code { min-width: 0; font: 400 0.875rem var(--mono); overflow-wrap: anywhere; }

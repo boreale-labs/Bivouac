@@ -87,7 +87,7 @@ jobs:
           fetch-depth: 2
       - id: diff
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(quality|quality_page|sheet_page|site_art|site_parts)\.py$|\.github/workflows/site)'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|colours|open_data|quality|quality_page|releases|sheet_page|share|site_art|site_parts)\.py$|\.github/workflows/site)'; then
             echo "site=true" >> "$GITHUB_OUTPUT"
           fi
 

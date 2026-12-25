@@ -1,0 +1,69 @@
+/* The camp and the news (site/README.md), loaded there only. */
+
+/* ---- The visitor's own camp: their tents at night, in both themes, over the page's own mountains. */
+.campsite { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: space-between; min-height: clamp(300px, 34vw, 420px); padding: clamp(18px, 2.4vw, 30px); overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 72%); color: #eef3fb; color-scheme: dark; }
+.campsite::after { content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: 74px; background: #0e1d38; }
+.clearing { position: absolute; z-index: -1; left: 0; bottom: 20px; width: 100%; height: 88%; }
+.k-stars { fill: #fff; opacity: 0.6; } .k-far { fill: #17305a; } .k-near { fill: #102345; }
+.campsite-said { max-width: 30ch; font: 600 clamp(1.25rem, 2.2vw, 1.625rem)/1.25 var(--display); letter-spacing: -0.02em; }
+.pitched { display: flex; flex-wrap: wrap; align-items: end; justify-content: center; gap: 6px clamp(6px, 1vw, 16px); margin: 24px 0 0; padding: 0; list-style: none; }
+.pitched li { flex: 0 1 auto; min-width: 0; }
+.pitched a { display: grid; justify-items: center; align-content: end; gap: 7px; width: 92px; padding: 6px 2px; border-radius: 14px; color: inherit; font-size: 0.875rem; line-height: 1.25; text-align: center; text-decoration: none; }
+.pitched span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pitched .tent { width: 60px; height: 45px; } .pitched .size-0 { width: 52px; height: 39px; } .pitched .size-2 { width: 70px; height: 53px; }
+.pitched .b-tent { fill: #4e6ca2; } .pitched .dark .b-tent { fill: #2f466f; } .pitched .b-pole { fill: #8ea6d0; } .pitched .dark .b-light { fill: none; }
+.pitched .fresh .b-pole { fill: #3fe0bd; stroke: #3fe0bd; stroke-width: 1.6; }
+.pitched .tent { transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
+@media (hover: hover) { .pitched a:hover .tent { translate: 0 -4px; } .pitched a:hover span { text-decoration: underline; } }
+.pitched a:focus-visible { outline-color: #6fd0ff; }
+@media (max-width: 600px) { .pitched { gap: 4px 0; } .pitched li { width: 25%; } .pitched a { width: auto; } .pitched .tent { width: 48px; height: 36px; } .pitched .size-0 { width: 42px; height: 32px; } .pitched .size-2 { width: 54px; height: 41px; } }
+[data-page="camp"] main > .section:first-of-type { padding-top: 8px; }
+[data-page="camp"] :is(.section, .section-head)[hidden], .shared-only[hidden] { display: none; }
+[data-page="camp"] .rows p + p { margin-top: 14px; }
+
+/* What is said of each, and its two buttons, above the link that covers the row. */
+.camp-line { grid-column: 2 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.app .camp-why { flex: 1 1 100%; margin: 0; color: var(--text); font-weight: 500; }
+.camp-tools { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+.button.small { min-height: 44px; padding: 0 18px; font-size: 1rem; }
+
+/* ---- Every homebrew as a tile to press. */
+.pick-all { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.pick-all[hidden], .pick-all li[hidden] { display: none; }
+.pick-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+.pick-one { position: relative; display: grid; justify-items: center; align-content: start; gap: 10px; width: 100%; height: 100%; min-height: 118px; padding: 14px 8px 12px; border: 2px solid transparent; border-radius: 20px; background: var(--surface); color: var(--text); font: 500 0.9375rem/1.25 var(--body); min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
+.pick-one > span:last-child { max-width: 100%; hyphens: auto; }
+.pick-one[aria-pressed="true"] { border-color: var(--accent); }
+.pick-one[aria-pressed="true"]::after { content: ""; position: absolute; top: 9px; right: 11px; width: 7px; height: 13px; border: solid var(--accent); border-width: 0 3px 3px 0; rotate: 42deg; }
+.pick-one:active { scale: 0.97; }
+@media (hover: hover) { .pick-one:hover { border-color: var(--edge); } .pick-one[aria-pressed="true"]:hover { border-color: var(--accent); } }
+@media (max-width: 480px) { .pick-all { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .pick-one { padding-inline: 4px; font-size: 0.875rem; } }
+
+/* ---- The news: a trail, a mark for each day. */
+.news-filters { display: none; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+.news-filters.ready { display: flex; }
+.news-filters .pick { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.news-filters .only[hidden] { display: none; }
+.days { display: grid; margin: 0; padding: 0; list-style: none; }
+.day { position: relative; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 40px; padding-bottom: 32px; }
+.day[hidden] { display: none; }
+.day::before { content: ""; position: absolute; left: 5px; top: 34px; bottom: -14px; border-left: 2px dashed var(--line); }
+.day:last-child::before { display: none; }
+.day > h2 { position: relative; margin: 0; padding: 14px 0 0 30px; font: 600 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
+.day > h2::before { content: ""; position: absolute; left: 0; top: 21px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 18%, transparent); }
+/* The day is said once, beside its releases. */
+.day time { display: inline-block; } .day > h2 time::first-letter { text-transform: uppercase; }
+.day .app-version time { display: none; }
+.day .app:first-child { border-top: 0; }
+.day .app:last-child { border-bottom: 0; }
+.news-notes { position: relative; }
+.news-notes summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; cursor: pointer; }
+.news-notes .notes { margin: 4px 0 10px; padding-left: 18px; border-left: 2px solid var(--line); color: var(--text); overflow-wrap: anywhere; }
+.news-notes .notes > * + * { margin-top: 10px; }
+.news-notes .notes :is(ul, ol) { padding-left: 1.2em; }
+.news-notes .notes p { color: inherit; } .news-notes .notes-title { font-weight: 600; }
+.news-before { font-size: 0.9375rem; }
+.app .news-before a { position: relative; color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
+.app .news-before a::after { content: none; }
+@media (max-width: 900px) { .day { grid-template-columns: minmax(0, 1fr); padding-left: 28px; } .day > h2 { padding-left: 0; } .day > h2::before { left: -28px; } }
+@media (max-width: 600px) { .day { padding-left: 22px; } .day > h2::before { left: -22px; } }

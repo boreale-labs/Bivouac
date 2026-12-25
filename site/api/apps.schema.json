@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bivouac, the light list",
+  "description": "What a list shows of each homebrew. docs/interoperability.md of boreale-labs/Bivouac says how long it holds.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1,
+      "description": "A reader that finds a newer one treats the file as absent."
+    },
+    "date": {
+      "type": "string",
+      "description": "When the index was made",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/app"
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "date",
+    "apps"
+  ],
+  "$defs": {
+    "app": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Never changes",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string",
+          "description": "In English"
+        },
+        "category": {
+          "type": "string",
+          "description": "An open list: skip a value you do not know."
+        },
+        "author": {
+          "type": "string",
+          "description": "Who owns its repository"
+        },
+        "repository": {
+          "type": "string",
+          "description": "owner/name, on GitHub"
+        },
+        "files": {
+          "type": "array",
+          "description": "One for each console",
+          "items": {
+            "type": "object",
+            "properties": {
+              "console": {
+                "type": "string",
+                "description": "switch, switch2, ps4, ps5. An open list: skip a value you do not know."
+              },
+              "kind": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "On a PlayStation: pkg, elf, bin, prx or app; null on a Switch"
+              },
+              "version": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "description": "Of the release",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "prerelease": {
+                "type": "boolean"
+              },
+              "status": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "up-to-date, may-crash or not-verifiable; null on a PlayStation, where a file carries no such mark"
+              },
+              "url": {
+                "type": "string",
+                "description": "The file, at its author's",
+                "pattern": "^https://"
+              },
+              "size": {
+                "type": "integer",
+                "description": "In bytes"
+              },
+              "sha256": {
+                "type": "string",
+                "description": "The file's SHA-256",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "console",
+              "kind",
+              "version",
+              "date",
+              "prerelease",
+              "status",
+              "url",
+              "size",
+              "sha256"
+            ]
+          }
+        },
+        "level": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "valley, trail, ridge or summit. An open list: skip a value you do not know."
+        },
+        "risks": {
+          "type": "array",
+          "description": "The kinds of its documented risks, the gravest first: brick, crash, security. An open list: skip a value you do not know.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "icon": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "A WebP",
+          "pattern": "^https://"
+        },
+        "links": {
+          "$ref": "#/$defs/links"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "summary",
+        "category",
+        "author",
+        "repository",
+        "files",
+        "level",
+        "risks",
+        "icon",
+        "links"
+      ]
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "sheet": {
+          "type": "string",
+          "description": "Its page",
+          "pattern": "^https://"
+        },
+        "json": {
+          "type": "string",
+          "description": "All that is known of it",
+          "pattern": "^https://"
+        },
+        "feed": {
+          "type": "string",
+          "description": "Its releases, in Atom",
+          "pattern": "^https://"
+        },
+        "badge": {
+          "type": "string",
+          "description": "A picture for a README",
+          "pattern": "^https://"
+        }
+      },
+      "required": [
+        "sheet",
+        "json",
+        "feed",
+        "badge"
+      ]
+    }
+  }
+}

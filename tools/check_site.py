@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Checks the built site: its links, texts and policy (boreale-site's checks), its
-languages, and that a sheet only sends to GitHub.
+languages, that a sheet only sends to GitHub, and the files other programs read
+against their JSON Schemas.
 
     tools/check_site.py <site-dir>
 
@@ -14,6 +15,7 @@ from pathlib import Path
 import build_site  # noqa: I001  (it finds library/boreale-site)
 import boreale_site as boreale
 from boreale_site import check
+import open_data
 import quality
 import sheets
 
@@ -33,7 +35,7 @@ def main() -> None:
     site = build_site.site_of()
     errors = boreale.check_catalogs(build_site.SITE / "i18n")
     found, pages = check.pages(out, site, chrome=True, budget=BUDGET)
-    errors += found + check.llms(out, site)
+    errors += found + check.llms(out, site) + open_data.check(out)
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))
         errors += [f"summaries/{path.name}: “{english}” is empty" for english, own in words.items() if not str(own).strip()]

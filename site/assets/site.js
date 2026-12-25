@@ -16,7 +16,8 @@
   // A recent day as people say it: "yesterday", "3 days ago"; the date stays in its title.
   const said = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
   const today = Date.parse(new Date().toISOString().slice(0, 10));
-  for (const time of all("time[datetime]")) {
+  // The camp's rows wait in a <template>.
+  for (const time of [document, ...all("template").map((one) => one.content)].flatMap((inside) => all("time[datetime]", inside))) {
     const days = Math.round((today - Date.parse(time.dateTime)) / 864e5);
     if (days < 0 || days > 13) continue;
     time.title = time.textContent;
@@ -106,8 +107,20 @@
   // The home page's search: the last console, and an address without what was not chosen.
   const finder = document.querySelector(".finder:not(.own)");
   if (finder) {
+    // The console chosen is the whole page's: the needs it can answer, and on a phone its news alone.
+    const follow = () => {
+      const console = finder.elements.console.value;
+      for (const need of all(".needs li")) {
+        const number = JSON.parse(need.dataset.counts)[console] ?? 0;
+        need.hidden = !number;
+        need.querySelector("small").textContent = number;
+        need.querySelector("a").href = `${finder.action}${console}/?category=${need.dataset.category}`;
+      }
+      for (const one of all(".consoles-all .console")) one.classList.toggle("other", one.id !== console);
+    };
     choose(finder, "console", kept.get());
-    finder.addEventListener("change", () => kept.set(finder.elements.console.value));
+    follow();
+    finder.addEventListener("change", () => { kept.set(finder.elements.console.value); follow(); });
     finder.addEventListener("submit", (event) => {
       event.preventDefault();
       kept.set(finder.elements.console.value);
@@ -173,6 +186,15 @@
   const risky = { none: (app) => app.risk < 10, known: (app) => app.risk >= 10, files: (app) => app.risk < 10 && app.reach === "files" };
   const fits = (app, now, words) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (risky[now.risk]?.(app) ?? true) && words.every((word) => app.words.includes(word));
 
+  const more = document.querySelector(".more-of");
+  let most = 40;
+  more.addEventListener("click", () => {
+    const next = most;
+    most = Infinity;
+    show();
+    all(".app:not([hidden])", list)[next]?.querySelector("a").focus();
+  });
+
   function show() {
     const now = read();
     const words = plain(now.q).split(/\s+/).filter(Boolean);
@@ -181,7 +203,10 @@
     const order = { name: (a, b) => a.name.localeCompare(b.name, lang), downloads: (a, b) => b.downloads - a.downloads || a.index - b.index,
       level: (a, b) => b.level - a.level || a.index - b.index, risk: (a, b) => a.risk - b.risk || a.index - b.index }[now.sort]
       ?? ((a, b) => a.index - b.index);
-    list.append(...[...apps].sort(order).map((app) => { app.item.hidden = !shown.has(app); return app.item; }));
+    // The first ones, then all: several hundred rows are heavy for a phone.
+    let place = 0;
+    list.append(...[...apps].sort(order).map((app) => { app.item.hidden = !shown.has(app) || ++place > most; return app.item; }));
+    more.hidden = shown.size <= most;
     for (const { chip, value, count } of chips) {
       const number = value ? matching.filter((app) => app.category === value).length : matching.length;
       count.textContent = number;
@@ -191,6 +216,9 @@
     const number = document.createElement("b");
     number.textContent = shown.size;
     found.replaceChildren(before, number, after);
+    // How many of these choices are made, on the button that hides them.
+    const chosen = [now.level, now.risk, now.sort, now.state].filter(Boolean).length;
+    refine.querySelector("b").textContent = chosen || "";
     list.hidden = !shown.size;
     none.hidden = Boolean(shown.size);
     // The address says what is shown, to share it or come back to it.
@@ -207,6 +235,11 @@
       if (field) field.value = [...field.options].some((one) => one.value === query.get(name)) ? query.get(name) : "";
     }
   }
+
+  // On a phone, the level, the risk and the order wait behind a button: the list comes first.
+  const refine = filters.querySelector(".refine");
+  refine.hidden = false;
+  refine.addEventListener("click", () => refine.setAttribute("aria-expanded", String(filters.classList.toggle("open"))));
 
   kept.set(filters.dataset.console);
   reset(new URLSearchParams(location.search));

@@ -1,0 +1,37 @@
+  {{symbols}}
+  <noscript><section class="section"><p class="section-text">{{camp_noscript}}</p></section></noscript>
+  <section class="section" id="ground" data-words="{{words}}" hidden>
+    <div class="campsite">{{clearing}}<p class="campsite-said" role="status"></p><ul class="pitched"></ul></div>
+    <div class="actions shared-only" hidden><button class="button primary" type="button" data-do="take">{{camp_take}}</button><a class="button" href="{{home}}camp/" data-do="mine">{{camp_mine}}</a></div>
+  </section>
+
+  <section class="section" id="attention" hidden>
+    <div class="section-head"><h2>{{camp_attention}}</h2><p>{{camp_attention_text}}</p></div>
+    <ul class="apps"></ul>
+  </section>
+
+  <section class="section" id="fresh" hidden>
+    <div class="section-head"><h2>{{camp_fresh}}</h2><p>{{camp_fresh_text}}</p></div>
+    <ul class="apps"></ul>
+    <div class="actions"><button class="button" type="button" data-do="seen-all">{{camp_seen_all}}</button></div>
+  </section>
+
+  <section class="section" id="rest" hidden>
+    <div class="section-head"><h2>{{camp_rest}}</h2></div>
+    <ul class="apps"></ul>
+  </section>
+
+  <section class="section" id="pitch" hidden>
+    <div class="section-head"><h2>{{camp_pick}}</h2><p>{{camp_pick_text}}</p></div>
+    {{picker}}
+  </section>
+
+  <section class="section split" id="carry" hidden>
+    <div class="section-head"><h2>{{camp_carry}}</h2><p>{{camp_carry_text}}</p></div>
+    <dl class="rows">
+      <div><dt>{{camp_link}}</dt><dd><p>{{camp_link_text}}</p><p><button class="button" type="button" data-do="link">{{camp_link_copy}}</button></p></dd></div>
+      <div><dt>{{camp_opml}}</dt><dd><p>{{camp_opml_text}}</p><p><button class="button" type="button" data-do="opml">{{camp_opml_get}}</button></p></dd></div>
+    </dl>
+  </section>
+
+  <template id="every">{{every}}</template>

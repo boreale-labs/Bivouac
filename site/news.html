@@ -1,0 +1,11 @@
+  <section class="section" id="news">
+    <form class="news-filters" aria-label="{{filters_label}}">{{news_picks}}<label class="only"><input type="checkbox" name="mine"><span>{{news_mine}}</span></label></form>
+    {{days}}
+    <p class="more-of" hidden><button class="button" type="button">{{s_rest}}</button></p>
+    <p class="news-none" hidden>{{news_none}}</p>
+  </section>
+
+  <section class="section split" id="follow">
+    <div class="section-head"><h2>{{follow_all}}</h2><p>{{follow_all_text}}</p></div>
+    {{feeds}}
+  </section>

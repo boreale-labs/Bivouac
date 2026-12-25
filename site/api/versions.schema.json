@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bivouac, the versions alone",
+  "description": "Enough to know that something came out.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1,
+      "description": "A reader that finds a newer one treats the file as absent."
+    },
+    "date": {
+      "type": "string",
+      "description": "When the index was made",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "versions": {
+      "type": "object",
+      "description": "By \"<id>@<console>\": the newest version",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "date",
+    "versions"
+  ]
+}

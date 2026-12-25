@@ -15,7 +15,7 @@ An index of homebrew for the Nintendo Switch, the Switch 2, the PS4 and the PS5:
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
 [![license: AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue.svg)](LICENSE)
 
-[Website](https://boreale-labs.github.io/Bivouac/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality scale](docs/quality.md) · [Formats](docs/format.md) · [Propose, correct or withdraw a homebrew](https://boreale-labs.github.io/Bivouac/yours/)
+[Website](https://boreale-labs.github.io/Bivouac/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality scale](docs/quality.md) · [Formats](docs/format.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://boreale-labs.github.io/Bivouac/yours/)
 
 > [!NOTE]
 > **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added. The site moves to `bivouac.boreale.dev` once its domain is set.
@@ -34,6 +34,8 @@ curl -s https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json \
 | `index.json` | every homebrew: repository, license, last releases and notes, file, SHA-256, programs, status |
 | `report.json` | the last run: its date, and the sheets that need a person |
 | `README.md` | the index as a table |
+
+The site also serves one file for each homebrew, a light list, Atom feeds, JSON Schemas, badges for a README, and links that open a list of homebrew: [every address, and what holds](docs/interoperability.md).
 
 ## What is read
 
@@ -68,7 +70,7 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 | [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `table.py`, `build_site.py` and `check_site.py` (the site) |
 | [`site/`](site/) | the website: pages, look, texts and the summaries' translations |
 | [`library/boreale-site`](https://github.com/boreale-labs/boreale-site) | what Boréale's sites share, a submodule |
-| [`docs/`](docs/) | the rules and the formats |
+| [`docs/`](docs/) | the rules, the formats, and what other programs can read |
 
 ## How it's made
 

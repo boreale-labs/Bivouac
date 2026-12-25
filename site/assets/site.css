@@ -220,3 +220,83 @@ h1, h2, h3 { hyphens: auto; }
 
 @media (forced-colors: active) { .state i, .only span::before { forced-color-adjust: none; } .tile { border: 1px solid; } }
 @media print { .filters, .finder { display: none; } }
+
+/* ---- The camp (camp.js): a tent beside each homebrew, pitched when the visitor keeps it. */
+.app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) minmax(150px, auto) 150px 44px; }
+.app.with-pitch .pitch { grid-area: 1 / 5; }
+.pitch { position: relative; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: 50%; background: none; cursor: pointer; }
+.pitch .tent, .keep .tent { width: 24px; height: 18px; }
+.pitch .b-tent { fill: none; stroke: var(--muted); stroke-width: 2.4; stroke-linejoin: round; }
+.pitch .b-pole { fill: var(--muted); } .pitch .b-light { fill: none; }
+.pitch[aria-pressed="true"] { background: #14233f; }
+.pitch[aria-pressed="true"] .b-tent { fill: #5474ac; stroke: none; } .pitch[aria-pressed="true"] .b-pole { fill: #8ea6d0; } .pitch[aria-pressed="true"] .b-light { fill: #ffc983; }
+@media (hover: hover) { .pitch:not([aria-pressed="true"]):hover { border-color: var(--edge); background: var(--surface); } .pitch:hover .b-tent { stroke: var(--text); } }
+.keep { gap: 10px; }
+.keep .tent { filter: none; } .keep:not(.in) .b-tent { fill: none; stroke: currentcolor; stroke-width: 2.4; stroke-linejoin: round; } .keep:not(.in) .b-light { fill: none; } .keep:not(.in) .b-pole { fill: currentcolor; }
+.keep.in { border-color: transparent; background: #14233f; color: #eef3fb; }
+.keep.in .b-tent { fill: #5474ac; } .keep.in .b-pole { fill: #8ea6d0; }
+.app-more { grid-column: 2 / -1; min-width: 0; }
+@media (max-width: 760px) {
+  .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
+  .app.with-pitch :is(.app-state, .app-version) { grid-column: 2 / -1; }
+  .app.with-pitch .pitch { grid-area: 1 / 3; margin: -6px -8px 0 0; }
+}
+.apps.short .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
+.apps.short .with-pitch .pitch { grid-area: 1 / 3; margin: -6px 0 0; }
+.nav-camp, .nav-button { position: relative; }
+.camp-dot { position: absolute; top: 8px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+
+.section.mine { padding-block: 24px 0; }
+.mine[hidden] { display: none; }
+.mine a { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; min-height: 64px; padding: 14px 22px; border-radius: 22px; background: linear-gradient(100deg, #0c1830, #14284c); box-shadow: inset 0 0 0 1px rgb(232 238 247 / 0.1); color: #eef3fb; text-decoration: none; }
+.mine strong { font: 600 1.125rem/1.3 var(--display); }
+.mine-tents { display: flex; align-items: end; gap: 3px; }
+.mine-tents .tent { width: 30px; height: 23px; }
+.mine-said { margin-left: auto; font-weight: 500; }
+.tent.fresh .b-pole { fill: #3fe0bd; }
+@media (max-width: 600px) { .mine-said { margin-left: 0; } }
+
+/* ---- The home page: what one may want to do. */
+.needs.needs { margin-top: 26px; }
+.needs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 0 40px; margin: 0; padding: 0; list-style: none; }
+.needs li[hidden] { display: none; }
+.needs a { display: flex; align-items: center; gap: 16px; min-height: 76px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--text); font: 600 1.125rem/1.3 var(--display); letter-spacing: -0.015em; text-decoration: none; }
+.needs span { flex: 1; min-width: 0; }
+.needs small { color: var(--muted); font: 500 1rem var(--body); font-variant-numeric: tabular-nums; }
+.needs .tile { width: 48px; height: 48px; transition: scale 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
+@media (hover: hover) { .needs a:hover .tile { scale: 1.08; } .needs a:hover span { text-decoration: underline; text-underline-offset: 0.2em; } }
+@media (max-width: 600px) { .needs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; } .needs a { gap: 12px; min-height: 72px; font-size: 1rem; hyphens: auto; } .needs .tile { width: 40px; height: 40px; border-radius: 11px; } .needs small { display: none; } }
+.needs a { height: 100%; }
+.more-of { display: flex; justify-content: center; margin-top: 28px; }
+.more-of[hidden] { display: none; }
+@media (max-width: 760px) { .console.other { display: none; } }
+
+/* ---- A phone's filters: what is less used, behind a button. */
+.refine { display: none; }
+.picks .only span { min-height: 44px; padding: 0 16px; }
+@media (max-width: 600px) {
+  .refine { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--edge); border-radius: 999px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
+  .refine[hidden] { display: none; }
+  .refine b { min-width: 22px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 0.875rem; line-height: 22px; text-align: center; }
+  .refine b:empty { display: none; }
+  .filters-end { flex-wrap: nowrap; } .filters.open .filters-end { flex-wrap: wrap; }
+  .filters:not(.open) .picks { display: none; }
+  .picks .only { grid-column: 1 / -1; }
+}
+
+/* ---- An address to copy; a badge. */
+.hash { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
+.hash strong { flex-basis: 100%; color: var(--text); }
+.hash code { flex: 1 1 260px; min-width: 0; color: var(--text); font: 400 0.875rem/1.55 var(--mono); overflow-wrap: anywhere; }
+.copy { min-height: 44px; padding: 0 18px; border: 1px solid var(--edge); border-radius: 999px; background: none; color: var(--text); font: 600 1rem var(--body); cursor: pointer; transition: color 0.15s, border-color 0.15s; }
+.copy.done { border-color: var(--accent); color: var(--accent); }
+.address, .hash.feed { max-width: 100%; }
+.hash.feed { flex-wrap: nowrap; }
+.hash.feed code { flex: 1 1 0; }
+.hash.feed .copy { flex: none; }
+.rows .hash.feed, .section-text + .hash.feed { margin-top: 14px; }
+.badge { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 40px; }
+.follow > * + * { margin-top: 12px; } .follow p { color: var(--muted); }
+.badge h3 { font-size: 1.1875rem; } .badge p { margin-top: 6px; color: var(--muted); }
+.badge img { width: 100%; max-width: 400px; height: auto; }
+#badges .rows img { display: block; max-width: 100%; height: auto; }
