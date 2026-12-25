@@ -1,0 +1,38 @@
+  <section class="section" id="known">
+    {{facts}}
+  </section>
+
+  <section class="section" id="new">
+    <div class="section-head"><h2>{{new_title}}</h2><p>{{new_text}}</p></div>
+    {{new}}
+    <div class="actions"><a class="button" href="{{home}}apps/">{{new_all}}</a></div>
+  </section>
+
+  <section class="section" id="camp">
+    <div class="section-head"><h2>{{camp_title}}</h2><p>{{camp_words}}</p></div>
+    {{camp}}
+  </section>
+
+  <section class="section split" id="answer">
+    <div class="section-head">
+      <h2>{{answer_title}}</h2>
+      <p>{{answer_text}}</p>
+      <div class="actions"><a class="button" href="{{home}}how/">{{answer_link}}</a></div>
+    </div>
+    <div class="answers">{{answers}}</div>
+  </section>
+
+  <section class="section split" id="questions">
+    <div class="section-head"><h2>{{questions_title}}</h2></div>
+    <div class="questions">
+      <details><summary>{{q_safe}}</summary><p>{{q_safe_text}}</p></details>
+      <details><summary>{{q_crash}}</summary><p>{{q_crash_text}}</p></details>
+      <details><summary>{{q_missing}}</summary><p>{{q_missing_text}} <a href="{{github}}/blob/main/docs/rules.md">{{rules_link}}</a></p></details>
+      <details><summary>{{q_other}}</summary><p>{{other}}</p></details>
+    </div>
+  </section>
+
+  <div class="ground"><section class="section">
+    <div class="section-head"><h2>{{closing_title}}</h2><p>{{closing_text}}</p></div>
+    <div class="actions"><a class="button primary" href="{{github}}/issues/new?template=propose.yml">{{nav_add}}</a></div>
+  </section></div>

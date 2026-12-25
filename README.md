@@ -9,16 +9,16 @@
 
 # Bivouac
 
-An index of Nintendo Switch and Switch 2 homebrew, as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the program and notes whether it was built for today's system. It hosts no program: every link goes to the author's own file.
+An index of Nintendo Switch and Switch 2 homebrew: a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the program and notes whether it was built for today's system. It hosts no program: every link goes to the author's own file.
 
-[![status: coming soon](https://img.shields.io/badge/status-coming%20soon-orange)](README.md)
+[![status: early preview](https://img.shields.io/badge/status-early%20preview-orange)](README.md)
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
 [![license: AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue.svg)](LICENSE)
 
-[The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Formats](docs/format.md) · [Propose, correct or withdraw a homebrew](https://github.com/boreale-labs/Bivouac/issues/new/choose)
+[Website](https://boreale-labs.github.io/Bivouac/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Formats](docs/format.md) · [Propose, correct or withdraw a homebrew](https://github.com/boreale-labs/Bivouac/issues/new/choose)
 
 > [!NOTE]
-> **Coming soon.** The data is public and updated every day; the site that will show it is not out. A field can still be added.
+> **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added. The site moves to `bivouac.boreale.dev` once its domain is set.
 
 ## Use the data
 
@@ -31,7 +31,7 @@ curl -s https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json \
 
 | File, on the `data` branch | Content |
 |---|---|
-| `index.json` | every homebrew: repository, license, last release, file, SHA-256, programs, status |
+| `index.json` | every homebrew: repository, license, last releases and notes, file, SHA-256, programs, status |
 | `report.json` | the last run: its date, and the sheets that need a person |
 | `README.md` | the index as a table |
 
@@ -49,7 +49,7 @@ Programs are read, never run. "Up to date" does not mean that a homebrew works, 
 
 ## Run it
 
-Python 3.12 or later, nothing to install; `7z` for the releases in that format.
+Python 3.12 or later, nothing to install; `7z` for the releases in that format. The site is built from the `data` branch ([`site/`](site/README.md)).
 
 ```sh
 python3 tools/check.py                                               # the sheets, offline
@@ -63,7 +63,9 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 |---|---|
 | [`apps/`](apps/) | the sheets, one per homebrew |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
-| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `programs.py` (what a program says), `table.py` |
+| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a program says), `table.py`, `build_site.py` and `check_site.py` (the site) |
+| [`site/`](site/) | the website: pages, look, texts and the summaries' translations |
+| [`library/boreale-site`](https://github.com/boreale-labs/boreale-site) | what Boréale's sites share, a submodule |
 | [`docs/`](docs/) | the rules and the formats |
 
 ## How it's made

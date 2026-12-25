@@ -1,0 +1,139 @@
+// Bivouac's own script: the console remembered, the catalogue's filters, dates
+// said from today, and a fingerprint copied. Every page reads whole without it.
+(() => {
+  "use strict";
+  const { page, lang } = document.body.dataset;
+  const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+
+  // The console, kept for the next visit; private windows may refuse.
+  const KEY = "bivouac-console";
+  const kept = {
+    get() { try { return localStorage.getItem(KEY) || ""; } catch { return ""; } },
+    set(value) { try { value ? localStorage.setItem(KEY, value) : localStorage.removeItem(KEY); } catch { /* Not kept. */ } },
+  };
+
+  // A recent day as people say it: "yesterday", "3 days ago"; the date stays in its title.
+  const said = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
+  const today = Date.parse(new Date().toISOString().slice(0, 10));
+  for (const time of all("time[datetime]")) {
+    const days = Math.round((today - Date.parse(time.dateTime)) / 864e5);
+    if (days < 0 || days > 13) continue;
+    time.title = time.textContent;
+    time.textContent = said.format(-days, "day");
+  }
+
+  for (const button of all(".copy")) {
+    if (!navigator.clipboard) break;
+    const label = button.textContent;
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(button.dataset.copy); } catch { return; }
+      button.textContent = button.dataset.done;
+      button.classList.add("done");
+      setTimeout(() => { button.textContent = label; button.classList.remove("done"); }, 1800);
+    });
+  }
+
+  // The tile of the homebrew opened goes to its sheet, and back.
+  for (const link of all(".app a")) {
+    link.addEventListener("click", () => {
+      if (page === "sheet") return;                 // Its own tile has the name already.
+      for (const tile of all(".app .tile")) tile.style.viewTransitionName = "";
+      link.closest(".app").querySelector(".tile").style.viewTransitionName = "tile";
+    });
+  }
+
+  const choose = (form, name, value) => {
+    const field = all(`input[name="${name}"]`, form).find((one) => one.value === value);
+    if (field) field.checked = true;
+    return Boolean(field);
+  };
+
+  // The home page's search: the last console, and an address without what was not chosen.
+  const finder = document.querySelector(".finder");
+  if (finder) {
+    choose(finder, "console", kept.get());
+    finder.addEventListener("change", () => kept.set(finder.elements.console.value));
+    finder.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const query = new URLSearchParams([...new FormData(finder)].filter(([, value]) => value.trim()));
+      kept.set(finder.elements.console.value);
+      location.href = finder.action + (query.size ? `?${query}` : "");
+    });
+  }
+
+  const filters = document.querySelector(".filters");
+  if (!filters) return;
+  const list = document.querySelector(".apps");
+  const none = document.querySelector(".none");
+  const found = document.querySelector(".found");
+  const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const apps = all(".app", list).map((item, index) => ({
+    item, index, words: plain(item.dataset.words), name: item.querySelector("h2").textContent, category: item.dataset.category,
+    states: { switch: item.dataset.switch, switch2: item.dataset.switch2 },
+  }));
+  const chips = all(".chip", filters).map((chip) => ({ chip, value: chip.querySelector("input").value, count: chip.querySelector("small") }));
+
+  const read = () => ({
+    q: filters.elements.q.value.trim(), console: filters.elements.console.value, state: filters.elements.state.checked ? "up" : "",
+    category: filters.elements.category.value, sort: filters.elements.sort.value,
+  });
+  // Up to date: on the console chosen, or on each one it is for.
+  const fits = (app, now, words) => {
+    const states = (now.console ? [app.states[now.console]] : Object.values(app.states)).filter(Boolean);
+    return states.length && (!now.state || states.every((state) => state === "up")) && words.every((word) => app.words.includes(word));
+  };
+
+  function show() {
+    const now = read();
+    const words = plain(now.q).split(/\s+/).filter(Boolean);
+    const matching = apps.filter((app) => fits(app, now, words));
+    const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
+    const order = now.sort === "name" ? (a, b) => a.name.localeCompare(b.name, lang) : (a, b) => a.index - b.index;
+    list.append(...[...apps].sort(order).map((app) => { app.item.hidden = !shown.has(app); return app.item; }));
+    for (const { chip, value, count } of chips) {
+      const number = value ? matching.filter((app) => app.category === value).length : matching.length;
+      count.textContent = number;
+      chip.classList.toggle("empty", !number);
+    }
+    const [before, after] = filters.dataset.found.split("{n}");
+    const number = document.createElement("b");
+    number.textContent = shown.size;
+    found.replaceChildren(before, number, after);
+    list.hidden = !shown.size;
+    none.hidden = Boolean(shown.size);
+    // The address says what is shown, to share it or come back to it.
+    const query = new URLSearchParams(Object.entries(now).filter(([, value]) => value));
+    history.replaceState(history.state, "", location.pathname + (query.size ? `?${query}` : "") + location.hash);
+  }
+
+  function reset(query) {
+    filters.elements.q.value = query.get("q") || "";
+    filters.elements.state.checked = query.get("state") === "up";
+    if (!choose(filters, "console", query.get("console") ?? "")) choose(filters, "console", "");
+    if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
+    filters.elements.sort.value = query.get("sort") === "name" ? "name" : "";
+  }
+
+  const query = new URLSearchParams(location.search);
+  if (!query.has("console") && kept.get()) query.set("console", kept.get());
+  reset(query);
+  filters.classList.add("ready");
+  show();
+  filters.querySelector(".chip input:checked").closest(".chip").scrollIntoView({ block: "nearest", inline: "center" });
+  filters.addEventListener("submit", (event) => { event.preventDefault(); document.activeElement.blur(); });
+  filters.addEventListener("input", (event) => { if (event.target.name === "q") show(); });
+  filters.addEventListener("change", (event) => {
+    if (event.target.name === "q") return;
+    if (event.target.name === "console") kept.set(event.target.value);
+    // A choice: the list goes from one to the other. Not for each letter typed.
+    if (document.startViewTransition && !still.matches) document.startViewTransition(show); else show();
+  });
+  none.querySelector("button").addEventListener("click", () => {
+    kept.set("");
+    reset(new URLSearchParams());
+    show();
+    filters.elements.q.focus();
+  });
+})();

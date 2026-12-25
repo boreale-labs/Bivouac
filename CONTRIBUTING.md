@@ -11,7 +11,7 @@ python3 -m unittest discover -s tests
 GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only <id>
 ```
 
-The last one reads your homebrew as the daily run does. CI runs all three.
+The last one reads your homebrew as the daily run does. CI runs all three. A new sheet is written in English; its summary's translations, in [`site/summaries/`](site/summaries/), are welcome but not required: the site shows the English one meanwhile.
 
 Titles are [conventional commits](https://www.conventionalcommits.org) with a scope: `feat(apps): add Lamp`, `fix(apps): …`, `fix(collect): …`. Pull requests are squashed.
 

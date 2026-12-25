@@ -25,6 +25,7 @@ import urllib.request
 from fnmatch import fnmatchcase
 from pathlib import Path
 
+import notes
 import programs
 import sheets
 import table
@@ -34,12 +35,13 @@ API = "https://api.github.com"
 BATCH = 15                          # repositories in one request
 RELEASES = 20                       # the last ones looked at, to find a file for each console
 LARGEST = 400 * 1024 * 1024         # a release file larger than this is not downloaded
+VERSIONS = 5                        # the last ones named, for each console
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
 QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner url isArchived pushedAt stargazerCount
 licenseInfo{spdxId} releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{tagName url publishedAt
-isPrerelease isDraft releaseAssets(first:60){nodes{name size downloadUrl digest updatedAt}}}}}"""
+isPrerelease isDraft description releaseAssets(first:60){nodes{name size downloadUrl digest updatedAt}}}}}"""
 
 
 class Problem(Exception):
@@ -98,6 +100,14 @@ def pick(releases: list[dict], pattern: str) -> tuple[dict, dict]:
     raise Problem(f"no release has a file `{pattern}`")
 
 
+def versions(releases: list[dict], pattern: str) -> list[dict]:
+    """The last releases that have a file of that name, newest first."""
+    found = [release for release in releases if not release["isDraft"]
+             and any(fnmatchcase(asset["name"], pattern) for asset in release["releaseAssets"]["nodes"])]
+    return [{"version": release["tagName"], "date": release["publishedAt"][:10], "prerelease": release["isPrerelease"],
+             "page": release["url"]} for release in found[:VERSIONS]]
+
+
 def download(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "bivouac"})
     for left in (1, 0):
@@ -138,7 +148,8 @@ def look(entry: dict, repository: dict, before: dict | None) -> dict:
     published = (asset["digest"] or "").removeprefix("sha256:") or None
     facts = {"console": entry["console"], "version": release["tagName"], "date": release["publishedAt"][:10],
              "prerelease": release["isPrerelease"], "page": release["url"], "name": asset["name"],
-             "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"]}
+             "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"],
+             "notes": notes.plain(release.get("description")), "versions": versions(repository["releases"]["nodes"], entry["file"])}
     same = ("url", "size", "updated")
     if before and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
         return {**before, **facts}

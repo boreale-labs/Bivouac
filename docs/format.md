@@ -43,6 +43,8 @@ Versions, dates, licenses and links are not written by hand: the daily run reads
 | `files[]` | one per console: |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
+| `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or code; `null` when there is nothing to show |
+| `.versions[]` | the last five releases that have the file, newest first: `version`, `date`, `prerelease`, `page` |
 | `.sha256` | computed on the file downloaded |
 | `.digest_published` | GitHub publishes the same SHA-256 for it (it does for files sent since mid-2025); a different one is an error, and the file is not shown |
 | `.attested` | GitHub holds a build attestation for that SHA-256; `null`: not known. Bivouac does not verify its content |

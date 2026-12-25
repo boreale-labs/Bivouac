@@ -1,0 +1,49 @@
+# Bivouac's website (site/README.md) on GitHub Pages, its source GitHub
+# Actions (Settings › Pages). Made again after each successful daily run (the
+# data changed), at each push to main touching the site, and on demand.
+name: site
+
+on:
+  push:
+    branches: [main]
+    paths: [ "site/**", "tools/build_site.py", "tools/site_art.py", "tools/check_site.py", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
+  workflow_run:
+    workflows: [daily]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # After a daily run, only one that succeeded on main.
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    permissions:
+      contents: read
+      pages: read
+    uses: ./.github/workflows/site-build.yml
+    with:
+      ref: ${{ github.event_name == 'workflow_run' && 'main' || '' }}
+      pages_artifact: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
