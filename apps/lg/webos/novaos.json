@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "novaos",
+  "name": "NovaOS",
+  "summary": "Fast home screen that also installs apps from an address or a USB drive",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1440647864,
+    "name": "d3nizkeller/novaos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.novaos.launcher_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-25"
+}

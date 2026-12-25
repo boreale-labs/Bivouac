@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "offpixel",
+  "name": "Offpixel",
+  "summary": "Fast native home screen, without ads",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1507394050,
+    "name": "nicolaswehmeyer/offpixel"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.offpixel_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

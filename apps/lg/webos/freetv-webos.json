@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "freetv-webos",
+  "name": "FreeTV",
+  "summary": "Home screen without ads, that the Home button opens without root",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1430946483,
+    "name": "PharmaJava/FreeTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "FreeTV-webos-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

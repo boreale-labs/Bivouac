@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webos-linux-desktop",
+  "name": "Linux Desktop",
+  "summary": "Runs a Linux desktop on the TV, with a terminal and a small app store",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1444580776,
+    "name": "patelthakkar/webos-linux-desktop"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.patelthakkar.linuxdesktop_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "10.0",
+        "source": "webOS 10.0 or newer"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "For webOS 10 and later, without sound.",
+  "reviewed": "2026-12-25"
+}

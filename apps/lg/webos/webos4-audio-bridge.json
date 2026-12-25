@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos4-audio-bridge",
+  "name": "webOS4 Audio Bridge",
+  "summary": "Plays the TV's sound on a USB sound card, speaker or headset",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1478224778,
+    "name": "HiSkyZen/webOS4-Audio-Bridge"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.hiskyzen.usbaudio_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "For webOS 4.",
+  "reviewed": "2026-12-25"
+}

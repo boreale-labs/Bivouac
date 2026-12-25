@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "init7-tv-webos",
+  "name": "Init7 TV7 for webOS",
+  "summary": "Watches the channels of Init7, a Swiss internet provider",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1428416500,
+    "name": "ArdaDaMarda/init7-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.ardadamarda.init7tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It works on an Init7 connection.",
+  "reviewed": "2026-12-25"
+}

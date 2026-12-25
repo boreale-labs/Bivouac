@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "megatron-tizen",
+  "name": "Megatron",
+  "summary": "Plays videos, music and photos from a USB drive or your network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1474546944,
+    "name": "Megatro-nn/megatron-tizen-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "megatron.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

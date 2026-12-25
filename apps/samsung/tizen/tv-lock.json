@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tv-lock",
+  "name": "TV-Lock",
+  "summary": "Locks apps, live TV and HDMI inputs behind a four-digit code",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1491798733,
+    "name": "KirshSaft/TV-Lock"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TV-Lock.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "karate-moonlight-tizen",
+  "name": "Karate Moonlight",
+  "summary": "Streams games from a PC to the TV",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1004761980,
+    "name": "mrkaratechamp/karate_moonlight_tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Moonlight.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen OS 5.5 or higher"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

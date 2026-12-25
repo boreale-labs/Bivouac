@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "stremio-origin-webos",
+  "name": "Stremio Origin",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1440799556,
+    "name": "stremio-origin/webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.stremioorigin.app_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "webOS 3 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any add-on.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

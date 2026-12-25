@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "luma-home-webos",
+  "name": "Luma Home",
+  "summary": "Home screen that shows your Home Assistant devices beside your apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1472012635,
+    "name": "vibribbonee/luma-home-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.spinoff.lumahome_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Install the second file of the release too: the overlay.",
+  "reviewed": "2026-12-25"
+}

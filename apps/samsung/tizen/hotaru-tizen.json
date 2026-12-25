@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hotaru-tizen",
+  "name": "Hotaru for Samsung",
+  "summary": "Client for your Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1456591356,
+    "name": "fyrebase/hotaru-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Hotaru.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ha-home-launcher",
+  "name": "LG TV HA Home Launcher",
+  "summary": "Home screen that shows your Home Assistant devices beside your apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1431333915,
+    "name": "mbsintegrations/LG-TV-HA-Home-Launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mbs.communityhome_*.0_SAMPLE_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

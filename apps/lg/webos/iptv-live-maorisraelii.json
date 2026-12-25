@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "iptv-live-maorisraelii",
+  "name": "IPTV Live",
+  "summary": "Plays the TV channels of your own playlists, with a guide in Hebrew",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1450909174,
+    "name": "maorisraelii/iptv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "IPTV-Live-webOS.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources",
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

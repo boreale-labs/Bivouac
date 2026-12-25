@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lumen-launcher-tizen",
+  "name": "Lumen Launcher for Tizen",
+  "summary": "Home screen without ads: your apps, your inputs, a clock and the weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1464987258,
+    "name": "emanueldonadon1/lumen-launcher"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "LumenLauncher.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

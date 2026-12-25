@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "clean-home-tizen",
+  "name": "Clean Home",
+  "summary": "Home screen with a photo, a clock and your favourite apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1438447749,
+    "name": "Dant5/clean-home-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "CleanHome-Tizen-*-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The Home button opens it only on one TV model for now. The file is not signed.",
+  "reviewed": "2026-12-25"
+}

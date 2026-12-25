@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cablegram",
+  "name": "Cablegram",
+  "summary": "Plays your own videos on the TV, with your phone as library and remote",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1396412055,
+    "name": "seep-labs/cablegram-apps"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.cablegram.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

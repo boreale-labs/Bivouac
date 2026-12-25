@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tvshield-cover",
+  "name": "TV Shield Cover",
+  "summary": "Cover screen without ads: a landscape, a large clock and YouTube",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1502720712,
+    "name": "radioactivesago96/tvshield-cover"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sago.tvshieldcover_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

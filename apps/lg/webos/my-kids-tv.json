@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "my-kids-tv",
+  "name": "My Kids TV",
+  "summary": "Home screen for children, with films and series chosen for their age and a parent's code",
+  "category": "launchers",
+  "purposes": [
+    "for-children",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1432839069,
+    "name": "suboss87/my-kids-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "MyKidsTV-webos.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "MyKidsTV-tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

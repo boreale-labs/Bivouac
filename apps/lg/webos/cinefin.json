@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cinefin",
+  "name": "Cinefin",
+  "summary": "Jellyfin client for home cinemas, which sends the original sound to the receiver",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1424314635,
+    "name": "Ashiroen/cinefin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cinefin.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

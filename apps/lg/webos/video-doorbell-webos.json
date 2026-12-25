@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "video-doorbell-webos",
+  "name": "Video Doorbell",
+  "summary": "Shows a Reolink doorbell's picture over what you are watching",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1316057211,
+    "name": "abd-orh/Video_Doorbell_WebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "ro.video.doorbell_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs Home Assistant and go2rtc.",
+  "reviewed": "2026-12-25"
+}

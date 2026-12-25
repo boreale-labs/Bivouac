@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "neto-il-tv",
+  "name": "Neto IL TV",
+  "summary": "Kodi set up for the live channels and programmes of Israeli television",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1438517528,
+    "name": "OrenDdp/Neto-IL-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Neto-IL-TV-lg-dock.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has two layouts, dock and tabs. Its interface is in Hebrew.",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

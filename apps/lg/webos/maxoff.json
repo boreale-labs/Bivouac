@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "maxoff",
+  "name": "MaxOff",
+  "summary": "Removes the ads of the TV's HBO Max app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1487825052,
+    "name": "Shantil-K/MaxOff"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.shantil-k.maxoff_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its author has not tested it on a TV yet.",
+  "reviewed": "2026-12-25"
+}

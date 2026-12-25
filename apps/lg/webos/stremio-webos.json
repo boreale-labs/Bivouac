@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "stremio-webos",
+  "name": "Stremio webOS",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 769716012,
+    "name": "kieranbrown/stremio-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.strem.tv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5.0 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author no longer maintains it: the service now has an official app.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

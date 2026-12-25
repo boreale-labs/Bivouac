@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "horizon-browser",
+  "name": "Horizon",
+  "summary": "Chromium web browser with a home page made for the remote",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1481046863,
+    "name": "Pavel-Karpov-2002/webOS-browser"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.horizon.chromium.browser_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

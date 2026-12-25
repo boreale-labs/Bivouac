@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "otto-iptv",
+  "name": "oTTo",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1477136530,
+    "name": "matef-hub/lg-webos-iptv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "otto-*-clean.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It is a light fork of Mimo IPTV, with an interface in Arabic too.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "mimo-iptv"
+      ],
+      "adds": "Interface in Arabic",
+      "quote": "The interface is Arabic (right-to-left) by default.",
+      "source": "https://github.com/matef-hub/lg-webos-iptv/blob/85112b13a6d726c72a1def38b4344f0b35cc9b94/README.md?plain=1#L15"
+    }
+  ]
+}

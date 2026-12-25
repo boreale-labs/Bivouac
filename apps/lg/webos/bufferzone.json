@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "bufferzone",
+  "name": "Bufferzone",
+  "summary": "Player for the Plex server a friend shares with you",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1433654292,
+    "name": "dkrb56/bufferzone"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.dkrb56.bufferzone_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS TV 5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

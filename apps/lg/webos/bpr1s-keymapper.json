@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bpr1s-keymapper",
+  "name": "BPR1S Plus Key Mapper",
+  "summary": "Makes every key of the Boxput BPR1S Plus remote work on the TV",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1457634957,
+    "name": "neoscaler/webos-bpr1s-keymapper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.neoscaler.bpr1s-keymapper_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "For webOS 5 and 6.",
+  "reviewed": "2026-12-25"
+}

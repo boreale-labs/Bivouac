@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gobnative",
+  "name": "gobnative",
+  "summary": "Plays the Goblins adventure trilogy, with the files of your own copy",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1418464032,
+    "name": "initcore0/gobnative"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.initcore0.gobnative_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

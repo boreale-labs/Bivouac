@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "whysignage-player",
+  "name": "WhySignage Player",
+  "summary": "Turns the TV into a display screen, driven by a WhySignage server",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1487112559,
+    "name": "whysignage/whysignage-web-player"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "whysignage-tizen.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

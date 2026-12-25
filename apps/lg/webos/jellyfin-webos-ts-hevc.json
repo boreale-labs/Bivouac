@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jellyfin-webos-ts-hevc",
+  "name": "Jellyfin webOS TS HEVC",
+  "summary": "Jellyfin for older LG TVs, which plays HEVC videos without converting them",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1435020108,
+    "name": "mad9home/jellyfin-webos-ts-hevc"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.weboscommunity.jellyfin.webos5_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

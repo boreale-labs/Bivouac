@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "iptv-aningako",
+  "name": "IPTV by aningako",
+  "summary": "Plays public channels in English, chosen for the Philippines",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1466595947,
+    "name": "aningako/iptv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homebrew.iptv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

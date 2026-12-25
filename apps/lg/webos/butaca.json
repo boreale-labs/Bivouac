@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "butaca",
+  "name": "Butaca",
+  "summary": "Native client for your Jellyfin server, drawn by the TV's graphics chip",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1357959005,
+    "name": "gnacho/butaca"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.butaca_*_arm.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

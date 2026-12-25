@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "go2rtc-viewer-webos",
+  "name": "go2rtc Viewer",
+  "summary": "Watches the cameras of your go2rtc server",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1433558885,
+    "name": "DriftEngineer/go2rtc-webos-viewer"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.home.go2rtcviewer_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "apl-tv",
+  "name": "APL TV",
+  "summary": "Plays your IPTV playlists, your media servers and your Stremio add-ons",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1448377326,
+    "name": "Knikt/APL-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "apl-tv-lg-webos.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "apl-tv.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel. The release has other files, for 4K LG TVs and Samsung TVs from 2018 to 2020.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

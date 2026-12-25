@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "cleantv",
+  "name": "cleanTV",
+  "summary": "Blocks updates, ads and tracking, and turns off LG's background services",
+  "category": "system",
+  "purposes": [
+    "tv-privacy",
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 1496786707,
+    "name": "leonardpitzu/cleantv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.leonardpitzu.cleantv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4 and later"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "native-tv"
+      ],
+      "adds": "Blocks LG's firmware updates",
+      "quote": "Blocks LG's firmware updates",
+      "source": "https://github.com/leonardpitzu/cleantv/blob/45ad789b43d1021d72a421189b5d315771396400/README.md?plain=1#L24"
+    }
+  ]
+}

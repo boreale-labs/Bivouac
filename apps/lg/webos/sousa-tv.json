@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sousa-tv",
+  "name": "Sousa TV",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1469321400,
+    "name": "maikluan/sousa-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sousatv.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Portuguese.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

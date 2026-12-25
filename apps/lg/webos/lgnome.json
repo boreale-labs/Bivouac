@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lgnome",
+  "name": "lgnome",
+  "summary": "Shows the desktop of Windows and Linux computers on the TV, several at once",
+  "category": "streaming",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1287800327,
+    "name": "truebest/lgnome"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.truebest.lgnome.native_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The computer must accept remote desktop connections (RDP).",
+  "reviewed": "2026-12-25"
+}

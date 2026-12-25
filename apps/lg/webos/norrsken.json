@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "norrsken",
+  "name": "Norrsken",
+  "summary": "Runs NordVPN for the whole TV",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1456604169,
+    "name": "Zucchiniii/norrsken"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.zucchiniii.norrsken_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 or newer"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs your own NordVPN subscription.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "prosper-lg-tv",
+  "name": "Prosper LG TV",
+  "summary": "Plays the TV channels of your own playlists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1420715746,
+    "name": "pustal/ProsperLGTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.pustal.prosperlgtv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

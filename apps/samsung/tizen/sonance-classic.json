@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sonance-classic",
+  "name": "Sonance (first version)",
+  "summary": "Plays the music of your Navidrome server, with nothing but the remote",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1217964457,
+    "name": "MrSimmo/sonance"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Sonance3.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author has replaced it with Sonance 3.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nuviotv-webos",
+  "name": "NuvioTV webOS",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1173628951,
+    "name": "oshaw8t-dev/NuvioTV-WebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.nuvio.lg_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "youtube-aura",
+  "name": "YouTube Aura",
+  "summary": "Fast YouTube without ads, made for one OLED TV from 2017",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1460249345,
+    "name": "whhiitee/youtube-aura-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all_oled55b7v.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for the LG B7 with webOS 3. Uninstall the official YouTube app first.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "youtube-webos"
+      ],
+      "adds": "Interface built around black, for one OLED TV",
+      "quote": "interface built around true black and a remote.",
+      "source": "https://github.com/whhiitee/youtube-aura-webos/blob/52e34df01b90c2f4ba0392f28d2c5f7b45964cd1/README.md?plain=1#L5"
+    }
+  ]
+}

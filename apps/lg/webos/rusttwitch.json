@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rusttwitch",
+  "name": "RustTwitch",
+  "summary": "Native Twitch client with the emotes of 7TV",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1506245552,
+    "name": "Dizhuen/rusttwitch"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.rusttwitch.app_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for webOS 3.5.",
+  "reviewed": "2026-12-25"
+}

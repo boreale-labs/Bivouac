@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "axotube",
+  "name": "AxoTube",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1111594306,
+    "name": "TizenDroid/axotube"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "AxoTube-webOS-*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "AxoTube-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "4.0",
+        "source": "Tizen 4+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

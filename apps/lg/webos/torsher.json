@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "torsher",
+  "name": "Torsher",
+  "summary": "Home cinema with its own library and server, in one place",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1425611369,
+    "name": "torsher-app/torsher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.torsher.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs its server, and comes without any source.",
+  "reviewed": "2026-12-25"
+}

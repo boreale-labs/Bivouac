@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "tizen-ambilight-zen",
+  "name": "TizenAmbilightZen",
+  "summary": "Makes WLED lights follow the picture, calmly, for streaming apps",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1505499321,
+    "name": "ninjaduck90/TizenAmbilightZen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenAmbilightZen-v*-default-cert.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Install the second file of the release too: the settings.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "tizen-ambilight"
+      ],
+      "adds": "Calm mode for streaming apps, without a flash when the scene changes",
+      "quote": "in streaming mode, and a softer glide on scene changes.",
+      "source": "https://github.com/ninjaduck90/TizenAmbilightZen/blob/bfb39e56652a2a0be5e3fcddf4149ba7644cc533/README.md?plain=1#L40"
+    }
+  ]
+}

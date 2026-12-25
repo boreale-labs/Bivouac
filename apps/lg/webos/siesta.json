@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "siesta",
+  "name": "Siesta",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1508822513,
+    "name": "frandevaux/siesta"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "siesta-lg.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "6.0",
+        "source": "webOS 6 or later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Experimental.",
+  "reviewed": "2026-12-25"
+}

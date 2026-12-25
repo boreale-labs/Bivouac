@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kanal-dr",
+  "name": "Kanal",
+  "summary": "Watches the live channels and programmes of DR, Denmark's public broadcaster",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1484655865,
+    "name": "jufa2401/kanal"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "dk.kanal.tv_*_arm-dist.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

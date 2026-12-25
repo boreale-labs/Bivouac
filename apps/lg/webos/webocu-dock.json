@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webocu-dock",
+  "name": "webocu Dock",
+  "summary": "Opens a small dock of your apps and inputs over what you are watching",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1456778897,
+    "name": "webocu/webocu-dock"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "webocu.dock_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

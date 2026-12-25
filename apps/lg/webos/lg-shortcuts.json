@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lg-shortcuts",
+  "name": "LG Shortcuts",
+  "summary": "Adds icons that open LG's own settings, search or TV guide from a home screen",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1462386111,
+    "name": "TheoGal/lg-shortcuts"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.theogal.lgquicksettings_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has seven small apps, one per function: install those you want.",
+  "reviewed": "2026-12-25"
+}

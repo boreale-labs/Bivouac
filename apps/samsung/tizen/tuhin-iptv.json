@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "tuhin-iptv",
+  "name": "TuHiN's IPTV",
+  "summary": "Watches the live channels of your IPTV subscription, and nothing else",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1247277043,
+    "name": "vibeeer/Samsung-Tizen-6-Custom-IPTV-APP"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TIPNETFLIX.TuHiNsIPTV-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "6.0",
+        "source": "Tizen 6.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

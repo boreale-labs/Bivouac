@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jellyfin-tizen-builds",
+  "name": "Jellyfin Tizen builds",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 475492841,
+    "name": "jeppevinkel/jellyfin-tizen-builds"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Jellyfin.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Built automatically from Jellyfin's own code. The release has other files: its author's page says which one to take.",
+  "reviewed": "2026-12-25"
+}

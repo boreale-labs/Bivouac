@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webzy",
+  "name": "Webzy",
+  "summary": "Native client for your Plex or Emby server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1477097471,
+    "name": "ComicoX/webzy"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "webzy-*-webos-arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a second file: a home screen for rooted TVs.",
+  "reviewed": "2026-12-25"
+}

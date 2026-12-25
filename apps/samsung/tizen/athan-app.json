@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "athan-app",
+  "name": "Live Athan",
+  "summary": "Shows the prayer times of your city",
+  "category": "media",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 1313010687,
+    "name": "bouaouinayoucef45-gif/Samsung-TV-Athan-App"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "AthanApp.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It asks an outside site for your city, from your internet address.",
+  "reviewed": "2026-12-25"
+}

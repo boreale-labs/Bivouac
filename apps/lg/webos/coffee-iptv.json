@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "coffee-iptv",
+  "name": "Coffee IPTV",
+  "summary": "Plays the TV channels of up to ten playlists at once",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1132203707,
+    "name": "arman1371/coffee-iptv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.arman.coffeeiptv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources",
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "still",
+  "name": "Still",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1439061985,
+    "name": "KVGT86/still"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.still.client_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For webOS 22 and later.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "amazoff",
+  "name": "AmazOff",
+  "summary": "Removes the ads of the TV's Prime Video app",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1423322104,
+    "name": "samoz83/AmazOff"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.amazoff.patcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "An early version.",
+  "reviewed": "2026-12-25"
+}

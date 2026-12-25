@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gamestreams-webos",
+  "name": "Gamestreams",
+  "summary": "Watches Twitch's live streams",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 251437988,
+    "name": "atum-martin/GamestreamsWebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.atum.gamestreams_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

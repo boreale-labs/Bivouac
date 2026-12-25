@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "market-wall-webos",
+  "name": "Market Wall",
+  "summary": "Shows cryptocurrency, gold, stock and exchange prices, live",
+  "category": "system",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1439118213,
+    "name": "dzienisz/market-wall-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.dzienisz.marketwall_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

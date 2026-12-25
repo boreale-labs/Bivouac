@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lumen-vetro",
+  "name": "Lumen for Vetro",
+  "summary": "Home screen with a large clock, the weather and Home Assistant values",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1490433259,
+    "name": "itsjustdeepred/lumen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Lumen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs a TV rooted with Vetro.",
+  "reviewed": "2026-12-25"
+}

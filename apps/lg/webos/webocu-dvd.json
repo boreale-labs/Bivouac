@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webocu-dvd",
+  "name": "webocu DVD",
+  "summary": "Reads the discs of a USB CD or DVD drive on the TV",
+  "category": "files",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1501183034,
+    "name": "webocu/webocu-dvd"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "webocu.dvd_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

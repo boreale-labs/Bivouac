@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-alexa",
+  "name": "Alexa Fauxmo",
+  "summary": "Lets Alexa control the TV, without a computer or a hub",
+  "category": "system",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1440895105,
+    "name": "amancini/webos-alexa-fauxmo"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.amancini.alexafauxmo_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

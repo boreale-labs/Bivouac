@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bt-unlock",
+  "name": "BT Unlock",
+  "summary": "Pairs Bluetooth accessories that LG's own settings do not show",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1427760730,
+    "name": "lucaasdias/bt-unlock"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.lucaasdias.btunlock_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "4.0",
+        "source": "webOS 4.0 or newer"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

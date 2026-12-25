@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tv-navigator",
+  "name": "TV Navigator",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1353509863,
+    "name": "saqlainraza14/IPTV-webOS-Player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tvnavigator.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

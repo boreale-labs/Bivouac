@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "clarity-webos",
+  "name": "Clarity",
+  "summary": "Home screen without ads, light enough for slow TVs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1485360223,
+    "name": "Guidatronics/clarity-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.guidatronics.clarity_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

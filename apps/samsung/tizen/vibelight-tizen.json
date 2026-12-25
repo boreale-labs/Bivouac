@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vibelight-tizen",
+  "name": "VibeLight-Tizen",
+  "summary": "Streams games from a PC to the TV, with an interface made for a controller",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1300749955,
+    "name": "samirmartins/vibelight-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "VibeLight-v*-samirmartins.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

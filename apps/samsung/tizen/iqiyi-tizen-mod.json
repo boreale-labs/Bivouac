@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "iqiyi-tizen-mod",
+  "name": "iQiyi TV Mod",
+  "summary": "Watches iQiyi, with ad settings, automatic quality and stream details",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1509753038,
+    "name": "arifstia/iqiyi-tizen-mod"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "aqiyi-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.0",
+        "source": "Tizen 5.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
+  "reviewed": "2026-12-25"
+}

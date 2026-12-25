@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webos-gamepad-manager",
+  "name": "Bluetooth Gamepad Manager",
+  "summary": "Pairs Bluetooth controllers with the TV and reconnects them",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1488923824,
+    "name": "lgeadriano-bot/webos-gamepad-manager"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webos.gamepadmanager_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "auger-tizen",
+  "name": "Auger",
+  "summary": "Plays the films and series of your Silo server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1423909878,
+    "name": "threadalus/Auger-Tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Auger.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Below Tizen 8, it is experimental.",
+  "reviewed": "2026-12-25"
+}

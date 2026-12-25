@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tvbench",
+  "name": "tvbench",
+  "summary": "Media centre without ads: your files, your servers, live TV and radio",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1485098772,
+    "name": "v0l/tvbench"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tvbench-v*-webos-armv7.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

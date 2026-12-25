@@ -1,6 +1,6 @@
 # The formats
 
-The sheets people write (`apps/`, on `main`), the list of those withdrawn, and the files the daily run writes (the `data` branch). Each carries an integer `schema`. A field can be added without changing it; a field that changes meaning raises it. A reader skips what it does not know, and treats a newer `schema` as absent.
+The sheets people write (`apps/`, on `main`), the list of those withdrawn, and the files the daily run and `watch` write (the `data` branch). Each carries an integer `schema`. A field can be added without changing it; a field that changes meaning raises it. A reader skips what it does not know, and treats a newer `schema` as absent.
 
 An app that shows or installs homebrew reads the same facts cut in small files, in a format others can publish too: [the open format](source.md).
 
@@ -58,7 +58,7 @@ These are optional too. A person writes them from the project's own repository, 
 
 `summary`, `needs`, `know`, `features`, what each control does, what a fork `adds` and a risk's `what` and `protect` are translated in `site/summaries/`.
 
-Versions, dates, licenses and what follows are not written by hand: the daily run reads them.
+Versions, dates, licenses and what follows are not written by hand: the daily run reads them, and `watch` a new release between two of them ([when](#between-two-daily-runs)).
 
 ### Its folder
 
@@ -91,7 +91,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `warns`, `know`, `features`, `controls`, `docs`, `purposes`, `authors`, `threads` and `reviewed`, and:
+`{schema, date, apps}`. `date` is the day every homebrew was last read; one with a release since then may be newer. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `warns`, `know`, `features`, `controls`, `docs`, `purposes`, `authors`, `threads` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
@@ -157,7 +157,18 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 The journal tells what happened to a homebrew, not to us: a level that moves because an answer was unknown, or because the scale changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.
 
-`report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index).
+`report.json` is `{schema, date, sheets, problems}`: how many sheets were asked for, and those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again.
+
+### Between two daily runs
+
+[`watch`](../.github/workflows/watch.yml) starts every fifteen minutes, or when GitHub gets to it: a schedule can be hours late. [`tools/watch.py`](../tools/watch.py) asks for the last three releases of each repository, without opening anything, and compares their files with the index.
+
+- **What it sees**: a new release, a file added to one or sent again, a release taken back. A pre-release only counts for a homebrew that has nothing else, as in the daily run.
+- **What it does**: those homebrews only are read, by the same code and the same checks as the daily run's, and the `data` branch is written again. The others keep their facts, and `index.json` its `date`.
+- **A file it cannot read**: for an hour, nothing is said, since its author may still be sending it. After that, it is a problem as in a daily run, said once.
+- **The site**: made again when the data has something new, thirty minutes at least after it last was. Releases close to each other go together.
+- **What waits for the daily run**: a repository renamed, gone or archived, notes rewritten, companions and the lab.
+- **What it costs**: two of the thousand points an hour GitHub gives the repository, for fifty homebrews. It stops when less than 400 are left, and does nothing while a daily run is on its way.
 
 ## `captures.json`, on the `captures` branch
 

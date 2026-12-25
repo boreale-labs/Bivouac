@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "film-merkezi",
+  "name": "Film Merkezi",
+  "summary": "Plays your playlists, and the video sites of the extensions you add",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1429567784,
+    "name": "enesk4yh4n-lab/TizenTV-Film-Merkezi"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Film-Merkezi-TV-*-public.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It comes without any site or extension. Its interface is in Turkish.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

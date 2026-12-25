@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "omarchytv",
+  "name": "OmarchyTV",
+  "summary": "Home screen in tiles, with 32 themes and an arcade played from a phone",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1434123082,
+    "name": "piermark/omarchytv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "omarchytv-webos-*-testing.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "OmarchyTV-tizen-*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "On LG TVs it is experimental. The Samsung file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lumend",
+  "name": "Lumend",
+  "summary": "Watches the TV channels of your Tvheadend server, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1294004323,
+    "name": "sternik/lumend"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Lumend-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

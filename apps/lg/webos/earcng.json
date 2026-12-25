@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "earcng",
+  "name": "eArcNG",
+  "summary": "Shows the real volume of the soundbar on the screen",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1442980811,
+    "name": "emoorpheus/eArcNG"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.github.emoorpheus.earcng_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-25"
+}

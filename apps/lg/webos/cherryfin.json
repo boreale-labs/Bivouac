@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "cherryfin",
+  "name": "CherryFin",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1459072557,
+    "name": "NiIZen/cherryfin"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.cherryfin.webos_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It does not play music, photos or live TV.",
+  "reviewed": "2026-12-25"
+}

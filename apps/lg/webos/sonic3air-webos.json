@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sonic3air-webos",
+  "name": "Sonic 3 A.I.R. for webOS",
+  "summary": "Fan remaster of Sonic 3 & Knuckles, for your own copy of the game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1455982365,
+    "name": "pustal/Sonic-3-A.I.R.-Knuckles-Web"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.pustal.sonic3airknucklesweb_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

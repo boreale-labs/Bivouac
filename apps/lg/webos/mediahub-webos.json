@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "mediahub-webos",
+  "name": "Media Hub",
+  "summary": "Plays your media servers, your playlists and your add-ons in one app",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1476780433,
+    "name": "allyourlulz-ops/mediahub-webos-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "mediahub-webos.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for webOS 4.5.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

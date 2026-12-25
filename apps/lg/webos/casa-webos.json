@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "casa-webos",
+  "name": "Casa",
+  "summary": "Clean home screen, with favourites and a control centre",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1431758518,
+    "name": "SmookeyDev/casa-webos-launcher"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.soar.tv.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An experimental version, in Portuguese.",
+  "reviewed": "2026-12-25"
+}

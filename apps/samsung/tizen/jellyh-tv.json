@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "jellyh-tv",
+  "name": "JellyH TV",
+  "summary": "Plays the films, series and music of your Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1490462883,
+    "name": "gringo1er-rgb/jellyh-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "JellyH-TV-*-unsigned.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "8.0",
+        "source": "Tizen 8.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For Tizen 8 and later. The file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-25"
+}

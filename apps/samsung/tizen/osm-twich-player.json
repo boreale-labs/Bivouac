@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "osm-twich-player",
+  "name": "OsmTwich",
+  "summary": "Twitch client with the emotes of 7TV, BTTV and FFZ",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1388732453,
+    "name": "josepvarela/OsmTwichPlayer"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "OsmTwich.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

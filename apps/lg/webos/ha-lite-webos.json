@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ha-lite-webos",
+  "name": "HA Lite",
+  "summary": "Light Home Assistant dashboard for LG TVs with webOS 3",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1459986320,
+    "name": "lazarh/ha-lite-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.halite.dashboard_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

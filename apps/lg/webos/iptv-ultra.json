@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "iptv-ultra",
+  "name": "IPTV Ultra",
+  "summary": "Plays the channels, films and series of your IPTV subscription",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1241401462,
+    "name": "outkst/IPTVUltra"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.outkst.iptvultra_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "splendid",
+  "name": "Splendid",
+  "summary": "Fast home screen with live wallpapers, Jellyfin, Plex and Home Assistant",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1483917894,
+    "name": "Scoty/Splendid"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "uk.scoty.splendid_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A test version. The release has a second file: a player for web pages.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "luma-webos-launcher"
+      ],
+      "adds": "Live video wallpapers",
+      "quote": "Live video wallpapers (Apple and Amazon aerials, played in hardware) or photos.",
+      "source": "https://github.com/Scoty/Splendid/blob/94c70e4cd8660176d5e7c175d90a2c713568f1f7/README.md?plain=1#L25"
+    }
+  ]
+}

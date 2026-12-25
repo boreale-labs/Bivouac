@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "plundarr",
+  "name": "Plundarr",
+  "summary": "Browses and drives your own Radarr, Sonarr and Jellyfin servers",
+  "category": "media",
+  "purposes": [
+    "media-requests",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1486359341,
+    "name": "modnite/plundarr"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "plundarr-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ring-tv-webos",
+  "name": "Ring for LG",
+  "summary": "Shows the live picture of your Ring cameras",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1508728173,
+    "name": "SpY-1337/LG-webOS-TV-Ring-app"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.family.ringtv_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5 and later"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The release has a second file: a bar shown over what you watch.",
+  "reviewed": "2026-12-25"
+}

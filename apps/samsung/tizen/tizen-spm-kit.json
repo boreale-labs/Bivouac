@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tizen-spm-kit",
+  "name": "Tizen SPM Kit",
+  "summary": "Shows the TV's details, manages USB drives and installs apps from a browser",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "file-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1509135522,
+    "name": "qwertykolea/Tizen-SPM-Kit"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenSpmKit_v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

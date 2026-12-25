@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "house-webos",
+  "name": "House",
+  "summary": "Shows and controls your Home Assistant devices",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1409216172,
+    "name": "HaydenGriffin/house-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.haydengriffin.house_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

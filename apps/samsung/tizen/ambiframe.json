@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ambiframe",
+  "name": "AmbiFrame",
+  "summary": "Shows a photo a day, the weather and the news when the TV is idle",
+  "category": "themes",
+  "purposes": [
+    "screensaver",
+    "weather"
+  ],
+  "repository": {
+    "id": 1426176404,
+    "name": "guconstantino/ambiframe"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "ambiframe-v*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "source": "Tizen 3.0+"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "velvet-music",
+  "name": "Velvet",
+  "summary": "Plays the music of your own Velvet server, which mixes it like a DJ",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1266163784,
+    "name": "aroundmyroom/Velvet"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "velvet-tv-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5 and newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs its own server at home.",
+  "reviewed": "2026-12-25"
+}
