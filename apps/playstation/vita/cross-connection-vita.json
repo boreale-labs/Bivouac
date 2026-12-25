@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cross-connection-vita",
+  "name": "Cross Connection",
+  "summary": "Moves files by FTP and by USB at the same time",
+  "category": "files",
+  "purposes": [
+    "ftp-server",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 117865113,
+    "name": "theheroGAC/Cross-Connection"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Cross.Connection.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

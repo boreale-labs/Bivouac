@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitapong",
+  "name": "vitapong",
+  "summary": "Pong for two",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 66350364,
+    "name": "nyorem/vitapong"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitapong.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

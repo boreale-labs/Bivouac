@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ninjago-tournament-vita",
+  "name": "LEGO Ninjago Tournament",
+  "summary": "Runs the Android version of LEGO Ninjago Tournament, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1443652745,
+    "name": "reallootfury/ninjago-tournament-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ninjago-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "realsoccer2010-vita",
+  "name": "Real Soccer 2010",
+  "summary": "Runs the iPhone version of Real Soccer 2010, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1449073300,
+    "name": "MetalSyntax/Real-Soccer-2010-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "realsoccer10.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

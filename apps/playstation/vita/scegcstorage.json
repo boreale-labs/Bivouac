@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "scegcstorage",
+  "name": "SceGcStorage",
+  "summary": "Uses a microSD card in the game card slot",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 385539567,
+    "name": "Princess-of-Sleeping/SceGcStorage"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gc_storage.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.60",
+        "source": "Currently only 3.60 is supported, but can easily add support for other versions as well."
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tony-hawks-underground-vita",
+  "name": "Tony Hawk's Underground",
+  "summary": "Runs the Xbox version of Tony Hawk's Underground, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1406027136,
+    "name": "iwannagooutside/thug-vita-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "thug_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Tony Hawk's Underground, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

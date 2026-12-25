@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfs3-vita",
+  "name": "NFS3",
+  "summary": "Runs the PC version of Need for Speed III: Hot Pursuit, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1481446650,
+    "name": "Buyukcaglar/NFS3"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NFS3-v*-PSVita-nodata.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed III: Hot Pursuit",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

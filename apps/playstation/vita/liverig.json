@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "liverig",
+  "name": "LiveRig",
+  "summary": "Moves a drawn character with your own face, through the camera",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 590223470,
+    "name": "GrapheneCt/LiveRig"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "app.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it a proof of concept.",
+  "reviewed": "2026-12-25"
+}

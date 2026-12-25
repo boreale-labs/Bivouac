@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tvikey",
+  "name": "tvikey",
+  "summary": "Uses a USB mouse and keyboard on a PS TV",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 649871251,
+    "name": "isage/tvikey"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tvikey.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

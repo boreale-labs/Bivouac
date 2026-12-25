@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "recklessracing2-vita",
+  "name": "Reckless Racing 2",
+  "summary": "Runs the Android version of Reckless Racing 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1477010494,
+    "name": "Giancaldo/Reckless-Racing-2---Android-Port-for-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reckless_racing_2-latest.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

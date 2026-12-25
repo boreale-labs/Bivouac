@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "twom-vita",
+  "name": "This War of Mine",
+  "summary": "Runs the Android version of This War of Mine, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 474314272,
+    "name": "TheOfficialFloW/twom_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TWOM.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

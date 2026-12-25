@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "untitled50-vita",
+  "name": "Untitled50 for Vita",
+  "summary": "Runs the Android version of Untitled50, a small free game",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1083357278,
+    "name": "Rocroverss/Untitled50-PSVita-android-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "UNTITLED50.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-homebrew-sorter",
+  "name": "Homebrew Sorter",
+  "summary": "Sorts the icons of the home screen, folders included",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 355767856,
+    "name": "joel16/VITA-Homebrew-Sorter"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VITA-Homebrew-Sorter.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

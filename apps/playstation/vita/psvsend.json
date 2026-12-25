@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psvsend",
+  "name": "PSVSend",
+  "summary": "Sends files to phones and computers over Wi-Fi, with LocalSend",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1353487573,
+    "name": "LinuxMint-User/PSVSend"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psvsend.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

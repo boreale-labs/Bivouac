@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "otakio",
+  "name": "Otakio",
+  "summary": "Reads manga, from files or from the sites you add",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1444796693,
+    "name": "Garryth69/otakio"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Otakio-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

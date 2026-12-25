@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitatweakbox",
+  "name": "VitaTweakBox",
+  "summary": "Toolbox: system settings, themes, plugins, saves and files",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "module-manager",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 115464550,
+    "name": "BMK-Studio/VitaTweakBox"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VTBX00001-0*0-VitaTweakBox.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

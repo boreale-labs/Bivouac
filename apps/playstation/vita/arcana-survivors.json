@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "arcana-survivors",
+  "name": "Arcana Survivors",
+  "summary": "Survives waves of monsters, alone or together",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1379727327,
+    "name": "MrPowerUp82/wizard-coop-ports"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "arcana-survivors-v*-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-homebrew-update",
+  "name": "Vita Homebrew Update",
+  "summary": "Tells you when homebrew has an update, on its start page",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1383862533,
+    "name": "zm2283145/VitaHomebrewUpdate"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-homebrew-update.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

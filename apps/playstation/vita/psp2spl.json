@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2spl",
+  "name": "psp2spl",
+  "summary": "Runs code on the console's security processor, for developers",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 264693127,
+    "name": "SKGleba/psp2spl"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psp2spl.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

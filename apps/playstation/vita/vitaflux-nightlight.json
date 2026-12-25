@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaflux-nightlight",
+  "name": "VitaFlux Night Light",
+  "summary": "Warms the screen's colours at night, from the quick menu",
+  "category": "overlays",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1482286632,
+    "name": "originalflava/vitaflux"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitaflux.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "QuickMenuReborn",
+  "reviewed": "2026-12-25"
+}

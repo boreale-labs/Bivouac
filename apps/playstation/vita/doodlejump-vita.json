@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "doodlejump-vita",
+  "name": "Doodle Jump",
+  "summary": "Runs the Android version of Doodle Jump, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1439954094,
+    "name": "RONIN0095/doodlejump-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "doodlejump.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

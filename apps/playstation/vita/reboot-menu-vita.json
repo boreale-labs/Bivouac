@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "reboot-menu-vita",
+  "name": "Reboot Menu",
+  "summary": "Adds a restart button to the power menu",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 1490569490,
+    "name": "greencalxtal/reboot-vita-plugin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reboot_menu.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

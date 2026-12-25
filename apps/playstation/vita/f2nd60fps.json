@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "f2nd60fps",
+  "name": "F2nd 60 fps",
+  "summary": "Runs Project DIVA F 2nd at 60 frames a second",
+  "category": "mods",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1470300704,
+    "name": "Pucas01/Project-Diva-F2nd-60FPS-patcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "f2nd60fps.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

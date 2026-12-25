@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "poochydex-vita",
+  "name": "Poochydex Vita",
+  "summary": "Pokédex to read without a network",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1507861246,
+    "name": "BastianSandovalUwU/poochydex-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "poochydex_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

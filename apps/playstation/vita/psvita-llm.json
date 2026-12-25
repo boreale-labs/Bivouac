@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psvita-llm",
+  "name": "psvita-llm",
+  "summary": "Writes short stories with a small language model that runs on the console",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 999974298,
+    "name": "callbacked/psvita-llm"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psvita-llm.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

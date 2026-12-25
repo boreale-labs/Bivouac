@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vitanuvio",
+  "name": "VitaNuvio",
+  "summary": "Plays videos from the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1484851753,
+    "name": "iSQlr/vitanuvio"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaNuvio.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

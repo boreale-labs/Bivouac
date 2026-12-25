@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dolphin-blue-vita",
+  "name": "Dolphin Blue",
+  "summary": "Runs the Dreamcast version of Dolphin Blue, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1438355898,
+    "name": "Tobic-99/dolphinblue-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dolphinblue.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Dolphin Blue",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

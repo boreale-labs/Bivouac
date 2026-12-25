@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vopentyrian",
+  "name": "vOpenTyrian",
+  "summary": "Tyrian, a vertical space shooter, on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 68271838,
+    "name": "Cpasjuste/vopentyrian"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vOpenTiryan-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

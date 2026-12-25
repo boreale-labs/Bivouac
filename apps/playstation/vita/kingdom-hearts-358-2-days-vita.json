@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kingdom-hearts-358-2-days-vita",
+  "name": "Kingdom Hearts 358/2 Days",
+  "summary": "Runs the DS version of Kingdom Hearts 358/2 Days, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1402401295,
+    "name": "ggdrn/KH-DAYS-VITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "khdays-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Kingdom Hearts 358/2 Days, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

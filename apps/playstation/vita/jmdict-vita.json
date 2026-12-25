@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jmdict-vita",
+  "name": "JMdict for Vita",
+  "summary": "Japanese to English dictionary, in the console's own style",
+  "category": "media",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1348256833,
+    "name": "shoui520/jmdict-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "jmdict_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

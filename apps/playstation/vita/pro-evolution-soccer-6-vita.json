@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pro-evolution-soccer-6-vita",
+  "name": "Pro Evolution Soccer 6",
+  "summary": "Runs the PSP version of Pro Evolution Soccer 6, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1463210042,
+    "name": "germanalvarez15/pes6-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pes6vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Pro Evolution Soccer 6",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

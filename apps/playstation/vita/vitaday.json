@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaday",
+  "name": "VitaDay",
+  "summary": "Shows the time, the weather and a calendar",
+  "category": "network",
+  "purposes": [
+    "weather",
+    "timer"
+  ],
+  "repository": {
+    "id": 1409773279,
+    "name": "s1zzle5486/VitaDay"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDay-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

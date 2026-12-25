@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "minerdigdeep-vita",
+  "name": "Miner Dig Deep",
+  "summary": "Plays Miner Dig Deep with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1475947844,
+    "name": "vitaslop/MinerDigDeep-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MinerDigDeepVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

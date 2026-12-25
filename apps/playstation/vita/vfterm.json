@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vfterm",
+  "name": "vfterm",
+  "summary": "Terminal for devices plugged in through a USB serial adapter",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 580340357,
+    "name": "isage/vfterm"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vfterm.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

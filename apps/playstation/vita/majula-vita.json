@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "majula-vita",
+  "name": "Majula for Vita",
+  "summary": "A quiet scene inspired by a place of Dark Souls II",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1469043177,
+    "name": "xRaynow1/majula-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Majula.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

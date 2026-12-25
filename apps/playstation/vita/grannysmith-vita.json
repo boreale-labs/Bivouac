@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "grannysmith-vita",
+  "name": "Granny Smith",
+  "summary": "Runs the Android version of Granny Smith, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1500913553,
+    "name": "PKpro4/granny-smith"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "granny_smith_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

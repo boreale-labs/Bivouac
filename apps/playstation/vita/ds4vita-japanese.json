@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ds4vita-japanese",
+  "name": "DS4Vita Japanese Layout",
+  "summary": "Uses a PS4 controller, with cross and circle swapped",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1353917043,
+    "name": "chrisspyris/ds4vita-Japanese-Layout-Edition"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ds4vita.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ds4vita"
+      ],
+      "adds": "Swaps cross and circle, as in Japan",
+      "quote": "Use a DualShock 4 wirelessly on your PS Vita — with ✕ and ◯ swapped, Japanese-style.",
+      "source": "https://github.com/chrisspyris/ds4vita-Japanese-Layout-Edition/blob/3154c192374cafd8837ee2984be4e07950e547fd/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

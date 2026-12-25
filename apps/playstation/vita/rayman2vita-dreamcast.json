@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rayman2vita-dreamcast",
+  "name": "Rayman2Vita",
+  "summary": "Plays the Dreamcast version of Rayman 2, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1461724397,
+    "name": "enslaved2die/Rayman2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Rayman2_Recomp.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

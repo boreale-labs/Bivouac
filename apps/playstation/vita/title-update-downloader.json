@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "title-update-downloader",
+  "name": "Title Update Downloader",
+  "summary": "Downloads the official updates of the games on the card",
+  "category": "files",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 132406107,
+    "name": "Princess-of-Sleeping/Title-Update-Downloader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Title-Update-Downloader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

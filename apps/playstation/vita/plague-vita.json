@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "plague-vita",
+  "name": "Plague Inc.",
+  "summary": "Runs the Android version of Plague Inc., from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1424983821,
+    "name": "danroxn/plague_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "plague-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

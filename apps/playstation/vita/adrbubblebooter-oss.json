@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "adrbubblebooter-oss",
+  "name": "AdrBubbleBooter OSS",
+  "summary": "Starts PSP and PS1 games from icons of the home screen",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1346435991,
+    "name": "shoui520/AdrBubbleBooter-oss"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "adrenaline_user.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "Adrenaline",
+  "reviewed": "2026-12-25"
+}

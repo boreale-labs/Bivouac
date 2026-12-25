@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "carnivores-iceage-vita",
+  "name": "Carnivores: Ice Age",
+  "summary": "Runs the Android version of Carnivores: Ice Age, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1398744568,
+    "name": "MetalSyntax/Carnivores-Ice-Age-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "carnivoresiceage.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

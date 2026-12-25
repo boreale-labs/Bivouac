@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "goldenidol-vita",
+  "name": "The Case of the Golden Idol for Vita",
+  "summary": "Runs the PC version of The Case of the Golden Idol, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1258834628,
+    "name": "WolffsRoom/GoldenIdol-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GoldenIdol-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

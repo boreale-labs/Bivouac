@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "catlog",
+  "name": "Cat-A-Log",
+  "summary": "Sends the console's log over the network, for developers",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 748292347,
+    "name": "isage/catlog"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "catlog.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdl2sand-vita",
+  "name": "SDL2Sand",
+  "summary": "Drops sand, water and fire, and watches them mix",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 450031252,
+    "name": "v-atamanenko/sdl2sand"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sdlsand.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita2mic",
+  "name": "Vita2Mic",
+  "summary": "Uses the console as a microphone for a computer, over Wi-Fi",
+  "category": "system",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1292734922,
+    "name": "elisalien/Vita2Mic"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vita2MIC.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

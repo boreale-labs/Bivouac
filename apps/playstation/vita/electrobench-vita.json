@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "electrobench-vita",
+  "name": "ElectroBench for Vita",
+  "summary": "Measures the power of the console with 3D scenes",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1435427712,
+    "name": "deadbeef7/ElectroBench-ports"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ElectroBench-vita.1.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

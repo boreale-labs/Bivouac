@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "undertale-yellow-vita",
+  "name": "Undertale Yellow for Vita",
+  "summary": "Runs the PC version of Undertale Yellow, a free fan game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1351006440,
+    "name": "WolffsRoom/UndertaleYellowVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "UndertaleYellowVita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of Undertale Yellow",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

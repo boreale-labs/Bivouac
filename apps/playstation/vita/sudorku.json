@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sudorku",
+  "name": "Sudorku",
+  "summary": "Sudoku with 201 grids, from easy to very hard",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 113631377,
+    "name": "dragaron/Sudorku"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Sudorku.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

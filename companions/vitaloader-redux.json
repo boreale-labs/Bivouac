@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vitaloader-redux",
+  "name": "VitaLoader Redux",
+  "summary": "Opens the Vita's programs in Ghidra, to study them",
+  "repository": {
+    "id": 664591811,
+    "name": "CreepNT/VitaLoaderRedux"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ghidra_*_VitaLoaderRedux.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ghidra_*_VitaLoaderRedux.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ghidra_*_VitaLoaderRedux.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

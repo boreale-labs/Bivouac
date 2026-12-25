@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "drl-vita",
+  "name": "DRL and Jupiter Hell Classic for Vita",
+  "summary": "Turn-based dungeon game inspired by Doom",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1480752001,
+    "name": "xob0t/drl-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "jhcvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

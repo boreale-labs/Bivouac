@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitadbg",
+  "name": "VitaDbg",
+  "summary": "Debugs apps line by line from a computer, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1510477995,
+    "name": "nas-t/VitaDbg"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitadbg-agent.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

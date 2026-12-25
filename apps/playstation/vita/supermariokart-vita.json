@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "supermariokart-vita",
+  "name": "Super Mario Kart PSVita",
+  "summary": "A fan game in the style of Super Mario Kart",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 569336873,
+    "name": "Comet-Games/SuperMarioKartPSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Build9.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

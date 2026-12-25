@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zgloom-vita2d",
+  "name": "ZGloom Vita2D",
+  "summary": "Gloom, an Amiga shooter, and three games made from it",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1090978157,
+    "name": "Andiweli/ZGloom-Vita-Vita2D"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ZGloomCollection.*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

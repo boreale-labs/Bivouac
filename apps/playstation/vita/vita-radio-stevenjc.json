@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-radio-stevenjc",
+  "name": "Vita Radio",
+  "summary": "Plays radio stations from the internet",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1372283095,
+    "name": "stevenjc2009-byte/vita-radio"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaRadio.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

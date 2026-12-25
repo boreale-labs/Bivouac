@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bounce-vita",
+  "name": "Bounce Vita",
+  "summary": "The bouncing ball game of old phones, on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1345388967,
+    "name": "M-Essa11/Bounce-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Bounce-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

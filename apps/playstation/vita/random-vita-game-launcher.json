@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "random-vita-game-launcher",
+  "name": "Random Vita Game Launcher",
+  "summary": "Starts a game chosen at random",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 737092666,
+    "name": "jimbob4000/Random-Vita-Game-Launcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Random_Vita_Game_Launcher_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

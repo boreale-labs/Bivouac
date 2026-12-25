@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kvdb",
+  "name": "kvdb",
+  "summary": "Debugs apps with GDB, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 178066515,
+    "name": "DaveeFTW/kvdb"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kvdb.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitavault-server",
+  "name": "Vita Vault",
+  "summary": "Moves saves between consoles, through your own server",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1250482059,
+    "name": "huceus/vitavault-vpk"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitavault.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Vita Vault server",
+  "reviewed": "2026-12-25"
+}

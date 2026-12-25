@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "honripper",
+  "name": "HonRipper",
+  "summary": "Takes out the pages of the console's own manga format",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 284326017,
+    "name": "GrapheneCt/HonRipper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HonRipper.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

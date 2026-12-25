@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "atomiks-vita",
+  "name": "Atomiks for Vita",
+  "summary": "Slides atoms to build molecules, a remake of Atomix",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1181370653,
+    "name": "withLogic/atomiks-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "atomiks.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

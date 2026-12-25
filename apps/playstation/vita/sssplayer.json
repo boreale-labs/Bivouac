@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sssplayer",
+  "name": "SSSPlayer",
+  "summary": "Plays music and videos from the console, a home server or YouTube",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "media-server-client",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1378155960,
+    "name": "SergioSSantiago/SSSPlayer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SSSPlayer-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

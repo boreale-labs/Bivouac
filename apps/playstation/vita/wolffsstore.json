@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wolffsstore",
+  "name": "WolffsStore",
+  "summary": "Browses and installs the homebrew, ports and translations of Wolff's Room",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1457798769,
+    "name": "WolffsRoom/WolffsStore"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "WolffsStore.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

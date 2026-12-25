@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "inotia4-vita",
+  "name": "Inotia 4",
+  "summary": "Runs the iPhone version of Inotia 4, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1457325286,
+    "name": "MetalSyntax/Inotia4-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "inotia4ios.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

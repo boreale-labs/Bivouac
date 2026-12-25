@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dvd-screensaver-vita",
+  "name": "DVD Screensaver",
+  "summary": "The logo that bounces from edge to edge",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 251133464,
+    "name": "Electric1447/Vita-DVD-Screensaver"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dvd_screensaver.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

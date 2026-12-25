@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "blockbreaker3-vita",
+  "name": "Block Breaker 3 Unlimited",
+  "summary": "Runs the iPhone version of Block Breaker 3 Unlimited, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1434959070,
+    "name": "MetalSyntax/Block-Breaker-3-Unlimited-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "blockbreaker3unlimited.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

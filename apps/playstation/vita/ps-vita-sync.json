@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps-vita-sync",
+  "name": "PS Vita Sync",
+  "summary": "Keeps saves on your own Google Drive",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 714657993,
+    "name": "add-le/ps-vita-sync"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ps_vita_sync.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

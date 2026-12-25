@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "unity-mgc",
+  "name": "Unity MGC",
+  "summary": "Leaves more memory to homebrew made with Unity, for developers",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1120160631,
+    "name": "Rinnegatamante/Unity-MGC"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Unity-MGC.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

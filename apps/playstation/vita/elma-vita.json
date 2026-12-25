@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "elma-vita",
+  "name": "Elasto Mania for Vita",
+  "summary": "Rides a bouncy motorbike, on the game's own engine",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1425826313,
+    "name": "bosshunter/elma-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "elma.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Elasto Mania",
+  "reviewed": "2026-12-25"
+}

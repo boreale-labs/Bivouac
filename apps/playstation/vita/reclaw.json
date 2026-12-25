@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "reclaw",
+  "name": "ReClaw",
+  "summary": "Captain Claw on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1459174678,
+    "name": "eHerbaciarz/reclaw-engine"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reclaw-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Captain Claw",
+  "reviewed": "2026-12-25"
+}

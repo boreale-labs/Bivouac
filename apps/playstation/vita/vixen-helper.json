@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vixen-helper",
+  "name": "ViXEn Helper",
+  "summary": "Notes what a new controller sends, so that ViXEn can learn it",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 618114097,
+    "name": "isage/vixen-helper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VXHelper.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "ViXEn",
+  "reviewed": "2026-12-25"
+}

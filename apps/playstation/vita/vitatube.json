@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitatube",
+  "name": "VitaTube",
+  "summary": "Unofficial YouTube client, up to 720p, with your account",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1454638217,
+    "name": "DIGP1/VitaTube"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaTube.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kirikiri-vita",
+  "name": "Kirikiri for Vita",
+  "summary": "Plays the visual novels made with Kirikiri, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1346494055,
+    "name": "shoui520/Kirikiri-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "krkrvita-yuri.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

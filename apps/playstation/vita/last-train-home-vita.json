@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "last-train-home-vita",
+  "name": "Last Train Home for Vita",
+  "summary": "Short horror adventure about being stuck on a train",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1359366261,
+    "name": "Rocroverss/Last-Train-Home"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "last_train_home.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "reviewed": "2026-12-25"
+}

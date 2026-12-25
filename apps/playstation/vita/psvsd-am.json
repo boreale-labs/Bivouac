@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psvsd-am",
+  "name": "PSVSD/AM",
+  "summary": "Uses a microSD card placed in the accessory port of the first PS Vita",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1441121721,
+    "name": "RT-Online/PSVSD-AM"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVSD_AM_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

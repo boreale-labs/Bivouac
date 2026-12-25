@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pocketvideo",
+  "name": "PocketVideo",
+  "summary": "Watches YouTube through an Invidious server",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1422446011,
+    "name": "git-effl/PocketVideo"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PocketVideo.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fire-pro-wrestling-d-vita",
+  "name": "Fire Pro Wrestling D",
+  "summary": "Runs the Dreamcast version of Fire Pro Wrestling D, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1508876488,
+    "name": "TheFeltedMan/world-pro-wrestling-d-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FirePro_D_Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Fire Pro Wrestling D, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

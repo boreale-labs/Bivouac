@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-qrdecoder",
+  "name": "QR Decoder",
+  "summary": "Reads QR codes with the camera",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 76975314,
+    "name": "linhtinh11/vita_qrdecoder"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "qrdecoder.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

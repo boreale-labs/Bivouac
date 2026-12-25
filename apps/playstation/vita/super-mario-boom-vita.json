@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "super-mario-boom-vita",
+  "name": "Super Mario Boom for Vita",
+  "summary": "A small Mario fan game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 622162763,
+    "name": "MEGAgameBoy/Super-Mario-Boom-PS-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "smb*.VPK",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

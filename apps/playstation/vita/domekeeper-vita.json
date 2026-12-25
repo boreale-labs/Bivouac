@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "domekeeper-vita",
+  "name": "Dome Keeper for Vita",
+  "summary": "Runs the PC version of Dome Keeper, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1261641089,
+    "name": "WolffsRoom/DomeKeeper-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DomeKeeper-Vita.v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "chovy-trans",
+  "name": "Chovy-Trans",
+  "summary": "Moves the digital games of your PSP to your Vita",
+  "repository": {
+    "id": 216764346,
+    "name": "LiEnby/chovy-trans"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Chovy-Trans.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

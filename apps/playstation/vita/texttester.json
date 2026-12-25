@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "texttester",
+  "name": "TextTester",
+  "summary": "Tests the buttons, as a small game",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 206302110,
+    "name": "grahamgamedev/TextTester"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TextTester.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-button-test-logger",
+  "name": "Button Test Logger",
+  "summary": "Tests the buttons, and keeps a log",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 68313733,
+    "name": "d3m3vilurr/vita-button-test-logger"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "btntester.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

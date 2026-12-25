@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "zenonia2-remaster-vita",
+  "name": "Zenonia 2 Remaster",
+  "summary": "Runs the Android version of Zenonia 2 Remaster, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1335116843,
+    "name": "withLogic/zenonia2-remaster-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "zenonia2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

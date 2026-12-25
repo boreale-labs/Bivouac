@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vgi",
+  "name": "VGi",
+  "summary": "Shows how a game draws: resolution, memory, textures",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 152749071,
+    "name": "Electry/VGi"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VGi.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

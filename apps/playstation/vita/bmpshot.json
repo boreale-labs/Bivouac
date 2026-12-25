@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "bmpshot",
+  "name": "bmpshot",
+  "summary": "Takes screenshots in BMP, in any app",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 234266668,
+    "name": "Princess-of-Sleeping/bmpshot"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bmpshot.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "pngshot"
+      ],
+      "adds": "Saves BMP pictures",
+      "quote": "Takes screenshots in bmp format",
+      "source": "https://github.com/Princess-of-Sleeping/bmpshot/blob/fdeebf50a899dfc6d31ea18d84cec5197194ccab/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

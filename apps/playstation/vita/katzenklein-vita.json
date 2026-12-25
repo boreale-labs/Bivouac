@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "katzenklein-vita",
+  "name": "KatzenKlein Redux",
+  "summary": "Runs the Android version of KatzenKlein Redux, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1037644080,
+    "name": "Rocroverss/katzenklein-redux-psvita-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kkr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

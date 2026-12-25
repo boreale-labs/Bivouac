@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ironcoast",
+  "name": "Iron Coast: Scrap Tide",
+  "summary": "Runs and shoots through six missions",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1360141552,
+    "name": "onurkuru/ironcoast"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Iron-Coast-PSVita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

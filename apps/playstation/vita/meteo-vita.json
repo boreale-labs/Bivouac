@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "meteo-vita",
+  "name": "Météo Vita",
+  "summary": "Shows the weather, for France and the world",
+  "category": "network",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1351882126,
+    "name": "yoyo1306/meteo-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Meteo_Vita__INSTALLER_MOI.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

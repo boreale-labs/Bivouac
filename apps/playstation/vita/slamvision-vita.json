@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "slamvision-vita",
+  "name": "SlamVision for Vita",
+  "summary": "Watches channels of old wrestling shows",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1491909021,
+    "name": "sycorange/SlamVision-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SlamVision.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

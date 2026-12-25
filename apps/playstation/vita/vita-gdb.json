@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-gdb",
+  "name": "vita-gdb",
+  "summary": "Debugs apps with GDB, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1381157030,
+    "name": "olebeck/psvita-gdb"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-gdb.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

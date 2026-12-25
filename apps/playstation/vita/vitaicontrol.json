@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaicontrol",
+  "name": "VitaIControl",
+  "summary": "Turns the console into a controller for a Mac, an iPad or an iPhone",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1478768724,
+    "name": "hide1983/vitaIcontrol"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaIControl.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An ESP32 board",
+  "reviewed": "2026-12-25"
+}

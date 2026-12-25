@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kingdom-hearts-re-coded-vita",
+  "name": "Kingdom Hearts Re:coded",
+  "summary": "Runs the DS version of Kingdom Hearts Re:coded, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1464490148,
+    "name": "ggdrn/kh-re-coded-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "recoded_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Kingdom Hearts Re:coded, kubridge, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

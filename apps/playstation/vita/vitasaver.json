@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitasaver",
+  "name": "vitasaver",
+  "summary": "Starts a screensaver on the home screen",
+  "category": "system",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1491632486,
+    "name": "Tobic-99/vitasaver"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitasaver.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

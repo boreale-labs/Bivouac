@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nolockscreen-vita",
+  "name": "NoLockScreen",
+  "summary": "Removes the lock screen, at start and after sleep",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1451668656,
+    "name": "devnoname120/NoLockScreen"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nolockscreen.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mikuar",
+  "name": "mikuar",
+  "summary": "Opens the concerts of Hatsune Miku AR Stage at any date",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 622717071,
+    "name": "Avellea/mikuar"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mikuar.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

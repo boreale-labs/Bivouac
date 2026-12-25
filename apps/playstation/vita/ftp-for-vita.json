@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftp-for-vita",
+  "name": "FTP for Vita",
+  "summary": "Adds an FTP server to the quick menu",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1378749137,
+    "name": "M-Essa11/FTP-for-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FTPForVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

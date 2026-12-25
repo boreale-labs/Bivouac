@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-moonlight-relay",
+  "name": "Moonlight Relay for Vita",
+  "summary": "Plays a computer's games over the network, and through a relay when it is closed",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1345598727,
+    "name": "dubleyu/vita-moonlight-relay"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Moonlight-Relay-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

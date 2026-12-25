@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "madn-vita",
+  "name": "MaDn",
+  "summary": "Board game: bring four pawns home before the others",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 268636350,
+    "name": "Dane64/MaDn"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MaDn.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

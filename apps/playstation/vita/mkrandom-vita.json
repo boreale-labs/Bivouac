@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mkrandom-vita",
+  "name": "Mkrandom",
+  "summary": "Draws the next Mario Kart races at random",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 352101472,
+    "name": "Tau5/mkrandom"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mkrandom.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

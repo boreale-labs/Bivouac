@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "renpy-vita-foxtrotte",
+  "name": "RenPy-Vita",
+  "summary": "Plays the visual novels made with Ren'Py 7 and 8, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1485940282,
+    "name": "FoxTrotte/RenPy-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RenPyVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it a work in progress.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

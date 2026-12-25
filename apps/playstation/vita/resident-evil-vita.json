@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "resident-evil-vita",
+  "name": "Resident Evil",
+  "summary": "Runs the PC version of Resident Evil, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1424449020,
+    "name": "KiddRwxSsj/biohazard-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "biohazard-vita.*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Resident Evil, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

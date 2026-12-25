@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "livevita",
+  "name": "LiveVita",
+  "summary": "Watches Twitch live, with the chat",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1468176217,
+    "name": "korochi0w0/livevita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LiveVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

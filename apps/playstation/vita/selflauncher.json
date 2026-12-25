@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "selflauncher",
+  "name": "SelfLauncher",
+  "summary": "Browses the console and starts program files directly",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 596527006,
+    "name": "Ibrahim778/SelfLauncher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SelfLauncher.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

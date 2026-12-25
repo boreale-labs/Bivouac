@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "iwrtu-vita",
+  "name": "I Wanna Reach The Unity for Vita",
+  "summary": "A very hard fan game, inspired by I Wanna Be The Guy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 606753326,
+    "name": "MEGAgameBoy/I-Wanna-Reach-The-Unity-PS-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "iwrtu.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

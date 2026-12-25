@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-save-sync",
+  "name": "Vita Save Sync",
+  "summary": "Copies saves from one console to another, without a computer",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1349530708,
+    "name": "shoui520/vita-save-sync"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_save_sync.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

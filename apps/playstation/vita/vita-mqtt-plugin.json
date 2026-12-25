@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-mqtt-plugin",
+  "name": "Vita MQTT Plugin",
+  "summary": "Tells Home Assistant the battery and the state of the console",
+  "category": "system",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1246819867,
+    "name": "hudsonbrendon/ps-vita-mqtt-plugin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ps-vita-mqtt.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "An MQTT server",
+  "reviewed": "2026-12-25"
+}

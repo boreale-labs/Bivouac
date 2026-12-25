@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "scekernelnidcompat",
+  "name": "SceKernelNIDCompat",
+  "summary": "Lets old plugins work on newer systems",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 648748130,
+    "name": "TeamFAPS/SceKernelNIDCompat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nid_compat.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

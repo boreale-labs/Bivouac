@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nakedclusters",
+  "name": "Naked Clusters",
+  "summary": "Measures the speed of the memory card",
+  "category": "system",
+  "purposes": [
+    "benchmark",
+    "storage-space"
+  ],
+  "repository": {
+    "id": 250679505,
+    "name": "Yoti/NakedClusters"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Naked_Clusters.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

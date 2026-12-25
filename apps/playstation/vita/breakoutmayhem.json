@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "breakoutmayhem",
+  "name": "Breakout Mayhem",
+  "summary": "Brick breaker with a bat that moves everywhere",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1450387961,
+    "name": "rsn8887/BreakoutMayhem"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BreakoutMayhem-*-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

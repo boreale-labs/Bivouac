@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lsdrevamped-vita",
+  "name": "LSD Revamped for Vita",
+  "summary": "Walks through dreams: a fan remake of LSD: Dream Emulator",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1424005296,
+    "name": "arielxflores/LSDRevamped-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LSDRevamped-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

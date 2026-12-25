@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-usb-audio-midi",
+  "name": "Vita USB Audio and MIDI",
+  "summary": "Makes the console a USB sound card and MIDI device for a computer",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1312365933,
+    "name": "intermynd-instruments/psvita-usb-audio-midi"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psvita_usb_audio_midi.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "reviewed": "2026-12-25"
+}

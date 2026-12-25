@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mouse-midi-vita",
+  "name": "MoUSE",
+  "summary": "Lets apps read a USB MIDI keyboard",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 918917782,
+    "name": "isage/MoUSE"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mouse.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

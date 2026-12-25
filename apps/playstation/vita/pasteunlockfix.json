@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "pasteunlockfix",
+  "name": "PasteUnlockFix",
+  "summary": "Turns on the console's hidden copy and paste, without Ensō",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1315670020,
+    "name": "alirezazd/PasteUnlockFix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PasteUnlockFix.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "pasteunlock-vita"
+      ],
+      "adds": "Works on consoles started with h-encore too",
+      "quote": "h-encore after every boot.",
+      "source": "https://github.com/alirezazd/PasteUnlockFix/blob/7d8db07615fd9c4821facdf020e8bd6f45942ed8/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

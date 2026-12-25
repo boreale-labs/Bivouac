@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-save-keeper",
+  "name": "Save Keeper",
+  "summary": "Backs up Vita and PSP saves, to your own Google Drive too",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1289569439,
+    "name": "falkenhawk/vita-save-keeper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "save-keeper.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

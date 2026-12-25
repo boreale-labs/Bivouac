@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "descent-vita",
+  "name": "Descent for Vita",
+  "summary": "Flies through the mines of Descent, on its own engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1413519935,
+    "name": "KiddRwxSsj/descent-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Descent*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Descent",
+  "reviewed": "2026-12-25"
+}

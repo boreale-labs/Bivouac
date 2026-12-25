@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bmax-vita",
+  "name": "BMAX",
+  "summary": "Menu with a few small apps and games",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 296150916,
+    "name": "Bunkai9448/BMAX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BMAX-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gsball-vita",
+  "name": "GSBall",
+  "summary": "Runs the N64 version of Pokémon Stadium 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1498681280,
+    "name": "AkikoKumagara/GSBall"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GSBall-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Pokémon Stadium 2, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

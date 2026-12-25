@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pizzatowersage2019-vita",
+  "name": "Pizza Tower SAGE 2019 Demo for Vita",
+  "summary": "Runs the PC version of the first demo of Pizza Tower",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1455959563,
+    "name": "WolffsRoom/PizzaTowerSage2019Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PizzaTowerSAGE-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

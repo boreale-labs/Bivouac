@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deadbabiesx-vita",
+  "name": "DeadBabiesX for Vita",
+  "summary": "A homebrew game of the first Xbox",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1441048008,
+    "name": "joesnose/DeadBabiesX-psvita-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DeadBabiesX-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

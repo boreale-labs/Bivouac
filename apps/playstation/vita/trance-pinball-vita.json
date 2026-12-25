@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "trance-pinball-vita",
+  "name": "Trance Pinball Collection",
+  "summary": "Plays the Trance Pinball phone games, from the user's own files",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1445106973,
+    "name": "MDashK/Trance-Pinball-Collection"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "trancepinball.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

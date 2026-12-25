@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "memorygame-jjh47e",
+  "name": "Memory Game",
+  "summary": "Finds the pairs of cards",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 286776113,
+    "name": "JJH47E/MemoryGame"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MemoryGame*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

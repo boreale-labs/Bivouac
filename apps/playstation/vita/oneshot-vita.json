@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "oneshot-vita",
+  "name": "OneShot",
+  "summary": "Plays OneShot with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1503023142,
+    "name": "Honigmann88/OneShot-PSVitaPort"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OneShot-PSVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

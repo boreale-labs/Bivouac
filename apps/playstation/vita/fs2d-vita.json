@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fs2d-vita",
+  "name": "FS2D",
+  "summary": "Flight simulator with the look of the first PlayStation",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1494563790,
+    "name": "erinthegato/fs2d"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fs2d.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

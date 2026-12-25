@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitabtfix",
+  "name": "VitaBtFix",
+  "summary": "Brings the sound back to recent AirPods and other Bluetooth headphones",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1335970189,
+    "name": "gabew100/VitaBtFix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitabtfix.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

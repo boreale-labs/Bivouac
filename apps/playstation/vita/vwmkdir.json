@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vwmkdir",
+  "name": "vwmkdir",
+  "summary": "Makes folders faster on a microSD card",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1478984001,
+    "name": "Buyukcaglar/vwmkdir"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vwmkdir.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.74",
+        "max": "3.74",
+        "source": "Until 2026-12-06 this README said 3.74. The test console runs 3.65 with HENkaku Ensō and HENkaku's"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

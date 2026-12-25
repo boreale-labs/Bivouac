@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "american-mcgees-alice-vita",
+  "name": "American McGee's Alice",
+  "summary": "Runs the PC version of American McGee's Alice, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1460490074,
+    "name": "Anezium/American-McGees-Alice-PSVita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AmericanMcGeesAlice.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of American McGee's Alice",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

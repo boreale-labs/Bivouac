@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "badapplevita",
+  "name": "Bad Apple Vita",
+  "summary": "Shows the Bad Apple video as a demo",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 163276060,
+    "name": "knight-ryu12/badapplevita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "badapple_VITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

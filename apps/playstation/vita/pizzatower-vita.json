@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pizzatower-vita",
+  "name": "Pizza Tower for Vita",
+  "summary": "Plays Pizza Tower with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1495447762,
+    "name": "Jailbored/PizzaTowerVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PizzaTower.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

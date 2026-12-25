@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "omega-strain-vita",
+  "name": "Omega Strain",
+  "summary": "Runs the PS2 version of Syphon Filter: The Omega Strain, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1431386292,
+    "name": "zm2283145/syphon-filter-omega-strain-playtest"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OmegaStrain-vita-GXM.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Syphon Filter: The Omega Strain, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

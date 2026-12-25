@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bbkemu-vita",
+  "name": "BBKEmu Vita",
+  "summary": "Emulates two Chinese electronic dictionaries",
+  "category": "emulators",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1486450999,
+    "name": "KoWming/BBKEmu-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BBKEmu-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

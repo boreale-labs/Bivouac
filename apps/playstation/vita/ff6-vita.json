@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ff6-vita",
+  "name": "Final Fantasy VI",
+  "summary": "Runs the Android version of Final Fantasy VI, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1433655500,
+    "name": "frangarcj/ff6_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FF6.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

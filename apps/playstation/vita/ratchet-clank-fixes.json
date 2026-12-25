@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ratchet-clank-fixes",
+  "name": "Ratchet & Clank Collection fixes",
+  "summary": "Repairs faults of the Ratchet & Clank Collection, such as its music",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1382237946,
+    "name": "zm2283145/ratchet-and-clank-vita-patchs"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rc_collection_fixes.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

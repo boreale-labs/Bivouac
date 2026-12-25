@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lua-pong-vita",
+  "name": "Lua Pong",
+  "summary": "Pong, written in Lua",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 208171773,
+    "name": "Keinta15/Lua-Pong"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Lua.Pong.*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

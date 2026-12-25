@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vivid-vita",
+  "name": "vivid",
+  "summary": "Turns the console into a DualShock 3 for a PS3, a PS TV or a computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 793266279,
+    "name": "isage/vivid"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vivid.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

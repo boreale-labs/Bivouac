@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fifa-street-vita",
+  "name": "FIFA Street",
+  "summary": "Runs the Xbox version of FIFA Street, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1509999077,
+    "name": "vitarchy/fifa-street-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fifa-street-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of FIFA Street, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

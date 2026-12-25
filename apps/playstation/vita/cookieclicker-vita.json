@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cookieclicker-vita",
+  "name": "Cookie Clicker for Vita",
+  "summary": "A clone of Cookie Clicker",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 110339095,
+    "name": "Creckeryop/CookieClicker-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Cookie.Clicker.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

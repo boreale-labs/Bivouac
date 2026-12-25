@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "scp087b-vita",
+  "name": "SCP-087-B Extended for Vita",
+  "summary": "Horror game: a dark staircase that never ends",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1480599897,
+    "name": "davilkus-dev/scp087b-stairway-to-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "scp087b-ee-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

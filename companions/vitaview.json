@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaview",
+  "name": "VitaView",
+  "summary": "Shows a Vita's screen on an Android phone",
+  "repository": {
+    "id": 79167231,
+    "name": "SonryP/VitaView"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "VitaView*.apk"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "The rinCheat plugin, with its network module",
+  "know": "Its author says that it still has many bugs."
+}

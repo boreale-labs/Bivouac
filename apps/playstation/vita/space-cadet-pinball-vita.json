@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "space-cadet-pinball-vita",
+  "name": "Space Cadet Pinball for Vita",
+  "summary": "Runs the PC version of 3D Pinball Space Cadet, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 408006561,
+    "name": "suicvne/SpaceCadetPinball_Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SpaceCadetPinballVita_VB2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of 3D Pinball Space Cadet",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

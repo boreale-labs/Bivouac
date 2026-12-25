@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaftpshell",
+  "name": "VitaFTPShell",
+  "summary": "File manager with an FTP client and server",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1451034797,
+    "name": "ghostmeson/vitaftpshell"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitaftpshell-*-b1000009.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sh2vita",
+  "name": "sh2vita",
+  "summary": "Runs the PC version of Silent Hill 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1452252356,
+    "name": "alejonaranjo94-dev/sh2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sh2vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Silent Hill 2, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-mp4-recorder",
+  "name": "Vita MP4 Recorder",
+  "summary": "Records videos of your games, as long as you like",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1221095707,
+    "name": "Rinnegatamante/Vita-MP4-Recorder"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kVitaMP4Recorder.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

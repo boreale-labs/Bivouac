@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "heman-vita",
+  "name": "He-Man: The Most Powerful Game in the Universe",
+  "summary": "Runs the Android version of He-Man: The Most Powerful Game in the Universe, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1454719197,
+    "name": "gmejia11/he-man_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "heman.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

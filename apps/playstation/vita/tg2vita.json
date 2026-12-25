@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tg2vita",
+  "name": "TG2Vita",
+  "summary": "Reads and writes on Telegram",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1408597793,
+    "name": "Roniakia/TG2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_tg.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Telegram account",
+  "reviewed": "2026-12-25"
+}

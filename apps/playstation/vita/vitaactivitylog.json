@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaactivitylog",
+  "name": "Vita Activity Log",
+  "summary": "Shows how long you played each game, like the 3DS",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1439666427,
+    "name": "Bioskopie/VitaActivityLog"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaActivityLog.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

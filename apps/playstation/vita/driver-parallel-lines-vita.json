@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "driver-parallel-lines-vita",
+  "name": "Driver: Parallel Lines",
+  "summary": "Runs the Xbox version of Driver: Parallel Lines, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1510961848,
+    "name": "chazzarchibald-ops/driver-pl-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "driver-pl-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Driver: Parallel Lines, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

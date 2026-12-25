@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "javitascript-snake",
+  "name": "Snake for Vita",
+  "summary": "The game of the snake that grows",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1318418991,
+    "name": "largepelotas/JaVitaScript-Snake"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "snake.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

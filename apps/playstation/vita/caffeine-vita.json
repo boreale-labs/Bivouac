@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "caffeine-vita",
+  "name": "Caffeine",
+  "summary": "Adds a switch to the quick menu that keeps the console awake",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1368520073,
+    "name": "M-Essa11/Caffeine-for-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CaffeineForVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

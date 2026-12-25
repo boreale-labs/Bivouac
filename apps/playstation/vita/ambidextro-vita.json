@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ambidextro-vita",
+  "name": "Ambidextro for Vita",
+  "summary": "Runs the PC version of Ambidextro, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1418411065,
+    "name": "WolffsRoom/Ambidextro-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AmbidextroVita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

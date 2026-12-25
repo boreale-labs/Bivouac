@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "vita-shellbat-codiak101",
+  "name": "shellbat remake",
+  "summary": "Shows the battery of the console and of controllers in the status bar",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 385740231,
+    "name": "Codiak101/vita-shellbat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "shellbat.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "vita-shellbat"
+      ],
+      "adds": "Adds the battery of the controllers",
+      "quote": "A remake of taiHEN plugin that shows battery percent in statusbar and controller battery indicators:",
+      "source": "https://github.com/Codiak101/vita-shellbat/blob/a3b1d528d36b9d7f6afc334b4d81b156dde2581d/README.md?plain=1#L2"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

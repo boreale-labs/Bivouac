@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dariusburst-vita",
+  "name": "Dariusburst SP",
+  "summary": "Runs the Android version of Dariusburst SP, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1269192445,
+    "name": "Rinnegatamante/dariusburst-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dariusburst.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

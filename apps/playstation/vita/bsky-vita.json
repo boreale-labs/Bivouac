@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bsky-vita",
+  "name": "bsky-vita",
+  "summary": "Reads and writes on Bluesky",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1253023716,
+    "name": "koalabuttz/bsky-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bsky-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Bluesky account",
+  "reviewed": "2026-12-25"
+}

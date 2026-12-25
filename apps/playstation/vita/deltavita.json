@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deltavita",
+  "name": "DeltaVita",
+  "summary": "Emulates several old consoles, with skins, held upright or sideways",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1472233608,
+    "name": "MetalSyntax/DeltaVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DeltaVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

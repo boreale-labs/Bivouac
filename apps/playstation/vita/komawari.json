@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "komawari",
+  "name": "Komawari",
+  "summary": "Reads comics one panel at a time",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1413378581,
+    "name": "kwap/komawari"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "komawari.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A computer to prepare the comics",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nest-vita",
+  "name": "Nest",
+  "summary": "Sorts your films, series and manga, and plays them",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1459632075,
+    "name": "CHROMEVOID/nest-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Nest.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

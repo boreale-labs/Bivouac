@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vflux-applelo",
+  "name": "vFlux",
+  "summary": "Puts a colour filter over the games you choose",
+  "category": "overlays",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 71213049,
+    "name": "Applelo/vFlux"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vFlux.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

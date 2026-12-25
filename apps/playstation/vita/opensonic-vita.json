@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "opensonic-vita",
+  "name": "OpenSonic for Vita",
+  "summary": "Free platform game inspired by Sonic",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1315579157,
+    "name": "KiddRwxSsj/opensonic-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "opensonic-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

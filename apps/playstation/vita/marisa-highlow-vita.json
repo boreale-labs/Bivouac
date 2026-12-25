@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "marisa-highlow-vita",
+  "name": "MARISA HighLow for Vita",
+  "summary": "Card game: is the next one higher or lower?",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 261314598,
+    "name": "GrapheneCt/MARISA-HighLow-PSV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MARISA-HighLow-PSV.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-save",
+  "name": "vita-save",
+  "summary": "Backs up and restores saves, on the card or on a WebDAV server",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1388362410,
+    "name": "jhq223/vita-save"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-save.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

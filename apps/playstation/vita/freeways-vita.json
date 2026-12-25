@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "freeways-vita",
+  "name": "Freeways",
+  "summary": "Runs the Android version of Freeways, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 756536609,
+    "name": "Rinnegatamante/freeways-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "freeways.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

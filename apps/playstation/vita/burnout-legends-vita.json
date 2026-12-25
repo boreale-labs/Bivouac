@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "burnout-legends-vita",
+  "name": "Burnout Legends",
+  "summary": "Runs the PSP version of Burnout Legends, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1450066984,
+    "name": "LAB0ULANGE/BurnoutLegends-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BurnoutLegends-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Burnout Legends, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

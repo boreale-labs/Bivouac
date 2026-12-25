@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitafft",
+  "name": "vitaFFT",
+  "summary": "Shows the frequencies the microphone hears",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 101936497,
+    "name": "pyroesp/vitaFFT"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaFFT.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

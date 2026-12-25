@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita3g-disable",
+  "name": "vita3g-disable",
+  "summary": "Makes a 3G console pass for a Wi-Fi one, which turns 3G off",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 359656947,
+    "name": "of-ravens-claw/vita3g-disable"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita3g-disable.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

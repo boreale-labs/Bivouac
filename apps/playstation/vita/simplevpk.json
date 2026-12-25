@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "simplevpk",
+  "name": "SimpleVPK",
+  "summary": "Downloads and installs homebrew, from a simple list",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 969283354,
+    "name": "NFSHubster/SimpleVPK"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "simplevpk.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

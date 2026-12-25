@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ninja-baseball-bat-man-vita",
+  "name": "Ninja Baseball Bat Man",
+  "summary": "Runs the arcade version of Ninja Baseball Bat Man, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1443160140,
+    "name": "Tobic-99/nbbatman-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nbbatman.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Ninja Baseball Bat Man, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ruffleloader-vita",
+  "name": "RuffleLoader",
+  "summary": "Chooses a Flash game and its buttons, then starts Ruffle",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1268542358,
+    "name": "KiddRwxSsj/ruffleloader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RuffleLoader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Ruffle for Vita",
+  "reviewed": "2026-12-25"
+}

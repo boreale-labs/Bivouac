@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "moon-whitelister",
+  "name": "Moon Whitelister",
+  "summary": "Lets a PS TV start the games it refuses",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 65094976,
+    "name": "gnmmarechal/moon-whitelister"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MoonWhitelisterv*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

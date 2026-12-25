@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "guitarrocktour2-vita",
+  "name": "Guitar Rock Tour 2",
+  "summary": "Runs the iPhone version of Guitar Rock Tour 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1478158015,
+    "name": "MetalSyntax/Guitar-Rock-Tour-2-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "guitarrocktour2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

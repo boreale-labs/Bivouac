@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gunforce-2-vita",
+  "name": "Gunforce 2",
+  "summary": "Runs the arcade version of Gunforce 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1443150105,
+    "name": "Tobic-99/gunforce2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gunforce2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Gunforce 2, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

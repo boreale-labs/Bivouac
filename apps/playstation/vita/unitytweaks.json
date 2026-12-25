@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "unitytweaks",
+  "name": "UnityTweaks",
+  "summary": "Makes games built with Unity use less memory, for developers",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1476631619,
+    "name": "Rinnegatamante/UnityTweaks"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "UnityTweaks.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

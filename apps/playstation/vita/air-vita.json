@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "air-vita",
+  "name": "AirVita",
+  "summary": "Shows a Mac's screen, with its sound, and controls its games",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1475495384,
+    "name": "hide1983/air-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AirVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

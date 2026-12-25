@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "uqm-vita",
+  "name": "UQM for Vita",
+  "summary": "The Ur-Quan Masters: explores space, talks and fights",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 453523034,
+    "name": "argarak/uqm-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "uqm.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "FdFix or rePatch",
+  "reviewed": "2026-12-25"
+}

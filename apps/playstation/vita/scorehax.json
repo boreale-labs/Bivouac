@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "scorehax",
+  "name": "ScoreHax",
+  "summary": "Sends any score you type to a game's leaderboards",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 268772536,
+    "name": "LiEnby/ScoreHax"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ScoreHax.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "Fake scores spoil the leaderboards of other players and can get an account banned.",
+  "reviewed": "2026-12-25"
+}

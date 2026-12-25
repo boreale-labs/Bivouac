@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "spellsword-vita",
+  "name": "Spell Sword",
+  "summary": "Plays Spell Sword with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1504133171,
+    "name": "EnzoBognar/SpellSword-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Spell-Sword-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

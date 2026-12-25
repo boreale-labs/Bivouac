@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "engram-vita",
+  "name": "Engram",
+  "summary": "Changes the look of the home screen, lock screen and quick menu",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1451382610,
+    "name": "chazzarchibald-ops/engram-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "engram_installer.vpk",
+      "kind": "vpk",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.65",
+        "source": "It runs on retail firmware 3.60 and 3.65 with taiHEN (HENkaku Ensō)."
+      }
+    }
+  ],
+  "features": [
+    "Animates the pages of the home screen",
+    "Changes the lock screen",
+    "Has its own page in the console's settings"
+  ],
+  "reviewed": "2026-12-25"
+}

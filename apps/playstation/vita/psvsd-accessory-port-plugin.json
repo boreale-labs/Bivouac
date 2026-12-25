@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psvsd-accessory-port-plugin",
+  "name": "PSVSD Accessory Port Plugin",
+  "summary": "Adds the microSD card of the accessory port to the console's settings",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1456779901,
+    "name": "RT-Online/PSVSD_Accessory-Port-Plugin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Accessory_Mount_Plugin_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

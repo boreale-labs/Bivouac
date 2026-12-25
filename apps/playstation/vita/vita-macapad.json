@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-macapad",
+  "name": "Macapad for Vita",
+  "summary": "Turns the console into a pad of shortcuts for a Mac",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1414635941,
+    "name": "AD-Archer/vita-macapad"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "macapad.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Macapad on the Mac",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "starfield-vita",
+  "name": "Starfield by gnmmarechal",
+  "summary": "A small game among the stars",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 75227688,
+    "name": "gnmmarechal/starfield-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Starfield-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

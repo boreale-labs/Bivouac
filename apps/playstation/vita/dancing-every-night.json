@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dancing-every-night",
+  "name": "Dancing Every Night",
+  "summary": "Rhythm game with songs made by its players",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1432662504,
+    "name": "m-a-fr/dancing-every-night"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DancingEveryNight-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Plays songs made with an editor in the browser",
+    "Has its own songs"
+  ],
+  "reviewed": "2026-12-25"
+}

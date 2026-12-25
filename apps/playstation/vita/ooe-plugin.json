@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ooe-plugin",
+  "name": "Out-of-English Plugin",
+  "summary": "Translates the game Mahouka Koukou no Rettousei: Out of Order into English",
+  "category": "mods",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 183458173,
+    "name": "master801/OoE-Plugin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OoE-Plugin.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

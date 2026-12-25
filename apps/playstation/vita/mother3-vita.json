@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mother3-vita",
+  "name": "Mother 3 for Vita",
+  "summary": "Plays Mother 3 with an emulator made for this game, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1499726683,
+    "name": "BabaHalwa/Mother3-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Mother-3-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

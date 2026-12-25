@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vita-turbo-vpn",
+  "name": "Turbo VPN",
+  "summary": "Sends the whole console's traffic through your own VPN server",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1438633591,
+    "name": "juanjsebgarcia/vita-turbo-vpn"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-turbo-vpn.vpk",
+      "kind": "vpk",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.74",
+        "source": "for HENkaku/Ensō on firmware 3.60 to 3.74."
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
