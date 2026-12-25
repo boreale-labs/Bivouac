@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-suite",
+  "name": "PS5 Suite",
+  "summary": "Manages the console from a computer or an Android phone",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1132887775,
+    "name": "manos555555/PS5-Suite"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5_suite_server.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader, and the project's program on another device",
+  "features": [
+    "Copies files at high speed",
+    "Backs up and restores the saves",
+    "Shows temperatures and takes screenshots"
+  ],
+  "reviewed": "2026-12-25"
+}

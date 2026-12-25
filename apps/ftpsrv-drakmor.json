@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ftpsrv-drakmor",
+  "name": "ftpsrv (drakmor)",
+  "summary": "FTP server for the console's files",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1130696640,
+    "name": "drakmor/ftpsrv"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ftpsrv-ps4.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "ftpsrv-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Can open the system's folders for writing",
+    "Can decrypt programs as it copies them"
+  ],
+  "reviewed": "2026-12-25"
+}

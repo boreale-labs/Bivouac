@@ -70,7 +70,7 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 | [`apps/`](apps/) | the sheets, one per homebrew |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
 | [`left-out.json`](left-out.json) | the repositories a person read and did not keep |
-| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `discover.py` (finds projects to read), `table.py`, `build_site.py` and `check_site.py` (the site), `source.py` (makes and checks a source in the open format), `own_source.py` (Bivouac's own) |
+| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `discover.py` (finds projects to read), `capture.py` (Bivouac's own captures), `table.py`, `build_site.py` and `check_site.py` (the site), `source.py` (makes and checks a source in the open format), `own_source.py` (Bivouac's own) |
 | [`site/`](site/) | the website: pages, look, texts and the summaries' translations |
 | [`library/boreale-site`](https://github.com/boreale-labs/boreale-site) | what Boréale's sites share, a submodule |
 | [`docs/`](docs/) | the rules, the formats, and what other programs can read |

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps4-p8",
+  "name": "PS4-P8",
+  "summary": "Plays PICO-8 cartridges",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pico-8"
+  ],
+  "repository": {
+    "id": 441846577,
+    "name": "voliva/ps4-p8"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4-p8.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "switch",
+      "file": "switch-p8.nro"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Unfinished: not all cartridges work, says its author.",
+  "features": [
+    "Reads the cartridges shared as PNG pictures",
+    "Saves the game at any moment"
+  ],
+  "reviewed": "2026-12-25"
+}

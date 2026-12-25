@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "puckbridge-ps5",
+  "name": "PuckbridgePS5",
+  "summary": "Connects the 2026 Steam Controller to the PS5",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1396932373,
+    "name": "ThisIsAkill/PuckbridgePS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ghost-control-ps5.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "Tested on firmware **13.60**."
+      }
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Its author advises a backup of your saves first.",
+  "features": [
+    "Rumble, aiming by motion and buttons to choose",
+    "Settings for each game"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "there isn't one. Anyone on your home network can open the portal.",
+      "source": "https://github.com/ThisIsAkill/PuckbridgePS5/blob/78460113ef7c48502c765a1f83ba34d53c977134/README.md?plain=1#L102",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

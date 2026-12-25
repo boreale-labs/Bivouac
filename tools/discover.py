@@ -3,11 +3,12 @@
 by topic and by words, and kept when a release has a file for one of the four
 consoles. Nothing it finds enters the index by itself.
 
-    tools/discover.py <out-dir> [--days <n>]
+    tools/discover.py <out-dir> [--days <n>] [--names <owner/name>...]
 
 Writes found.json (every one, the most downloaded first) and found.md, the
 first of them, for the issue tools/found.sh keeps. --days: only the projects
-that moved in that many days. What has a sheet, was withdrawn, or was read and
+that moved in that many days. --names: those, whatever they are about, in place
+of a search: an old project often has neither topic nor description. What has a sheet, was withdrawn, or was read and
 left out (left-out.json) is not named again. Needs GITHUB_TOKEN (public access
 is enough).
 """
@@ -48,7 +49,7 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
          "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE)}
-QUERY = """r%d:repository(owner:%s,name:%s){licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
+QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
 nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}}"""
 
 
@@ -120,15 +121,33 @@ def discover(known: set[int], since: datetime.date | None) -> list[dict]:
         for one in answers:
             if one["id"] not in known:
                 met.setdefault(one["id"], {**one, "consoles": set()})["consoles"].add(console)
-    facts, found = releases([one["full_name"] for one in met.values()]), []
-    for number, one in met.items():
-        about = facts.get(one["full_name"])
-        kept = files(about, one["consoles"]) if about else []
-        if kept:
-            found.append({"repository": {"id": number, "name": one["full_name"]}, "about": one["description"], "consoles": sorted(one["consoles"]),
-                          "stars": one["stargazers_count"], "pushed": one["pushed_at"][:10], "archived": one["archived"], "fork": one["fork"],
-                          "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": kept})
-    return sorted(found, key=lambda one: (-one["downloads"], one["repository"]["name"].lower()))
+    facts = releases([one["full_name"] for one in met.values()])
+    return ranked([told(facts[one["full_name"]], one["consoles"]) for one in met.values() if one["full_name"] in facts], known)
+
+
+def named(names: list[str], known: set[int]) -> list[dict]:
+    """The same, for repositories a person names. One that was renamed has its name of today."""
+    asked = [name for name in dict.fromkeys(name.lower() for name in names) if re.fullmatch(r"[\w.-]+/[\w.-]+", name)]
+    return ranked([told(about, {console}) for about in releases(asked).values() for console in FILES], known)
+
+
+def told(about: dict, consoles: set[str]) -> dict:
+    """What is said of one project, with its files for these consoles."""
+    return {"repository": {"id": about["databaseId"], "name": about["nameWithOwner"]}, "about": about["description"], "consoles": sorted(consoles),
+            "stars": about["stargazerCount"], "pushed": about["pushedAt"][:10], "archived": about["isArchived"], "fork": about["isFork"],
+            "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles)}
+
+
+def ranked(projects: list[dict], known: set[int]) -> list[dict]:
+    """Those with a file and no sheet, each once, the most downloaded first."""
+    found = {}
+    for one in projects:
+        number = one["repository"]["id"]
+        if one["files"] and number not in known:
+            before = found.setdefault(number, one)
+            before["consoles"] = sorted({*before["consoles"], *one["consoles"]})
+            before["files"] += [file for file in one["files"] if file not in before["files"]]
+    return sorted(found.values(), key=lambda one: (-one["downloads"], one["repository"]["name"].lower()))
 
 
 def cell(text: str | None) -> str:
@@ -149,10 +168,11 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("out", type=Path)
     parser.add_argument("--days", type=int)
+    parser.add_argument("--names", nargs="+", metavar="OWNER/NAME")
     options = parser.parse_args()
     today = datetime.datetime.now(datetime.UTC).date()
     known = {sheet["repository"]["id"] for sheet in sheets.load()} | sheets.withdrawn() | left_out()
-    found = discover(known, today - datetime.timedelta(days=options.days) if options.days else None)
+    found = named(options.names, known) if options.names else discover(known, today - datetime.timedelta(days=options.days) if options.days else None)
     options.out.mkdir(parents=True, exist_ok=True)
     (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (options.out / "found.md").write_text(page(found, str(today)), encoding="utf-8")

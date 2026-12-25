@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "orbiscast",
+  "name": "OrbisCast",
+  "summary": "Streams live from the console to Twitch or YouTube",
+  "category": "streaming",
+  "purposes": [
+    "live-broadcast"
+  ],
+  "repository": {
+    "id": 1499105330,
+    "name": "thedavidweng/orbiscast"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "orbiscast-ps4.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "ps5",
+      "file": "orbiscast-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "On the PS5 it is experimental, says its author.",
+  "features": [
+    "Started and stopped from a phone's browser",
+    "Opens a small menu over the game",
+    "Works without a computer or a capture card"
+  ],
+  "reviewed": "2026-12-25"
+}

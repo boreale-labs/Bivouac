@@ -340,8 +340,9 @@ def pictures(out: Path, index: dict, data: Path) -> None:
         found = app.get("pictures") or {}
         there = lambda one: one and all(re.fullmatch(r"pictures/[\w-]+/[\w-]+\.webp", one[key]) and (data / one[key]).is_file()   # noqa: E731
                                         for key in ("file", "small") if key in one)
-        kept = {"icon": found.get("icon") if there(found.get("icon")) else None, "shots": [shot for shot in found.get("shots") or [] if there(shot)]}
-        app["pictures"] = kept if kept["icon"] or kept["shots"] else None
+        kept = {"icon": found.get("icon") if there(found.get("icon")) else None, "shots": [shot for shot in found.get("shots") or [] if there(shot)],
+                "elsewhere": found.get("elsewhere")}
+        app["pictures"] = kept if any(kept.values()) else None
         for one in filter(None, [kept["icon"], *kept["shots"]]):
             for path in {one["file"], one.get("small", one["file"])}:
                 (out / path).parent.mkdir(parents=True, exist_ok=True)

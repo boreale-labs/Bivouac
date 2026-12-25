@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "anycontroller",
+  "name": "AnyController",
+  "summary": "Connects Switch Pro and Xbox controllers over USB",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1432567060,
+    "name": "BallerIsLeet/AnyController"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "anycontroller.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "Tested on PS5 firmware **13.60**."
+      }
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Works in the menus and in games",
+    "Up to four controllers"
+  ],
+  "reviewed": "2026-12-25"
+}

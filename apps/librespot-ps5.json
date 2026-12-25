@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "librespot-ps5",
+  "name": "librespot-ps5",
+  "summary": "Plays Spotify's music during a game",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1404379777,
+    "name": "stupiditytries/librespot-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "librespot-ps5.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "Tested on FW 13.20, other firmware untested."
+      }
+    }
+  ],
+  "needs": "An ELF loader and a Spotify Premium account",
+  "features": [
+    "Appears as a speaker in the Spotify app",
+    "Is controlled over the game too, with Kabuki"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -60,16 +61,30 @@ class Pictures(unittest.TestCase):
         pictures.Image.new("RGB", (2000, 1000), "#c03030").save(path)
         self.red = path.read_bytes()
 
-    def make(self, sheet: dict, carried=None, before=None, answer=None, license="MIT", out=None):
-        with mock.patch.object(pictures, "download", return_value=answer):
-            return pictures.make({"id": "lamp", **sheet}, {"repository": {"license": license, "name": "someone/lamp"}},
-                                 carried, "abc", out or self.out, self.last, before)
+    def make(self, sheet: dict, carried=None, before=None, answer=None, license="MIT", out=None, files=(), **more):
+        with mock.patch.object(pictures, "fetch", side_effect=answer if callable(answer) else lambda url: (answer, "2025-01-01")):
+            return pictures.make({"id": "lamp", **sheet}, {"repository": {"license": license, "name": "someone/lamp"}, "files": list(files)},
+                                 carried, "abc", out or self.out, self.last, before, **more)
+
+    def mine(self, version: str, count=1) -> dict:
+        """Captures of Bivouac's own, as captured() gives them."""
+        self.last.mkdir(exist_ok=True)
+        files = [f"{number}.png" for number in range(count)]
+        for name in files:
+            (self.last / name).write_bytes(self.red)
+        (self.last / "captures.json").write_text(json.dumps({"schema": 1, "apps": {"lamp": {"version": version, "taken": "2026-12-01", "files": files}}}))
+        return pictures.captured(self.last)["lamp"]
 
     def test_an_icon_and_a_capture(self):
         made = self.make({"shots": ["a.png"]}, self.red, answer=self.red)
         self.assertEqual((made["icon"]["source"], made["shots"][0]["width"], made["shots"][0]["height"]), (None, 1120, 560))
         self.assertIn(made["icon"]["hue"], (20, 30))
         self.assertEqual(len(list(self.out.rglob("*.webp"))), 3)
+
+    def test_a_small_capture_is_written_once(self):
+        pictures.Image.new("RGB", (600, 300), "#c03030").save(self.out.parent / "small.png")
+        shot = self.make({"shots": ["a.png"]}, answer=(self.out.parent / "small.png").read_bytes())["shots"][0]
+        self.assertEqual((shot["small"], shot["width"], len(list(self.out.rglob("*.webp")))), (shot["file"], 600, 1))
 
     def test_nothing_without_a_license_nor_from_what_is_no_picture(self):
         self.assertIsNone(self.make({}, self.red, license=None))
@@ -82,6 +97,49 @@ class Pictures(unittest.TestCase):
         self.assertEqual(len(list(self.out.rglob("*.webp"))), 3)
         # Another picture was chosen since: the old one goes.
         self.assertIsNone(self.make({"logo": "b.png"}, None, made))
+
+    def test_a_capture_says_where_when_and_which_version(self):
+        shot = self.make({"shots": [{"path": "a b.png", "version": "v1"}]}, answer=self.red, days={"a b.png": "2026-05-02"})["shots"][0]
+        self.assertEqual((shot["source"], shot["page"], shot["by"], shot["version"], shot["taken"]),
+                         ("a b.png", "https://github.com/someone/lamp/blob/HEAD/a%20b.png", "author", "v1", "2026-05-02"))
+
+    def test_a_picture_kept_elsewhere_must_be_in_the_readme(self):
+        url = "https://i.imgur.com/lamp.png"
+        for readme, count in ((f"![A lamp]({url})", 1), ("Nothing to see", 0)):
+            made = self.make({"shots": [{"url": url}]}, answer=lambda at, readme=readme: (self.red if at == url else readme.encode(), "2026-04-03"))
+            self.assertEqual(len(made["shots"]) if made else 0, count)
+        self.assertIsNone(made)
+
+    def test_a_newer_version_came_since(self):
+        def release(version, date, prerelease=False):
+            return {"version": version, "date": date, "prerelease": prerelease}
+
+        new = [release("v2", "2026-06-20"), release("v3-beta", "2026-12-01", True)]
+        for version, taken, files, answer in (("v1", None, new, True), ("2", None, new, False), ("v3-beta", None, new, False),
+                                              (None, "2026-06-01", new, False), (None, "2026-05-01", new, True), (None, None, new, None),
+                                              ("v1", None, new[1:], None)):
+            self.assertIs(pictures.behind({"version": version, "taken": taken}, {"files": files}), answer, (version, taken))
+
+    def test_bivouacs_own_after_its_authors_and_the_late_ones_last(self):
+        files = [{"version": "v2", "date": "2026-12-01", "prerelease": False}]
+        old, new = {"path": "a.png", "version": "v1"}, {"path": "b.png", "version": "v2"}
+        made = self.make({"shots": [old, new]}, answer=self.red, files=files, own=self.mine("v2", 3))
+        self.assertEqual([(one["by"], one["version"]) for one in made["shots"]], [("author", "v2"), ("bivouac", "v2"), ("bivouac", "v2"), ("bivouac", "v2")])
+        self.assertEqual(len(list(self.out.rglob("*.webp"))), 2 * pictures.MOST)      # The fifth is not published.
+
+    def test_where_its_author_shows_others(self):
+        page = {"shots_elsewhere": "https://github.com/someone/lamp#readme"}
+        for license in ("MIT", None):
+            self.assertEqual(self.make(page, license=license), {"icon": None, "shots": [], "elsewhere": page["shots_elsewhere"]})
+
+    def test_the_day_a_capture_last_changed(self):
+        answer = {"data": {"r0": {"object": {"p0": {"nodes": [{"committedDate": "2026-05-02T10:00:00Z"}]}, "p1": {"nodes": []}}}}}
+        lamp = {"id": "lamp", "repository": {"name": "someone/lamp"}, "shots": ["a.png", {"path": "b.png"}, {"url": "https://i.imgur.com/c.png"}]}
+        with mock.patch.object(pictures, "ask", return_value=answer) as ask:
+            self.assertEqual(pictures.dates([lamp, {"id": "torch"}]), {"lamp": {"a.png": "2026-05-02"}})
+        self.assertNotIn("imgur", ask.call_args.args[1]["query"])
+        with mock.patch.object(pictures, "ask", side_effect=OSError):
+            self.assertEqual(pictures.dates([lamp]), {})
 
 
 if __name__ == "__main__":
