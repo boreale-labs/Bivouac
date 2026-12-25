@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "id": "kefir-hub",
+  "name": "Kefir Hub",
+  "summary": "Homebrew menu with a file browser, themes and an installer",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-manager",
+    "package-installer",
+    "save-manager",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 995318436,
+    "name": "rashevskyv/kefir-hub"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kefir-hub.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "hub-switch2.nro"
+    }
+  ],
+  "warns": [
+    "fetches",
+    "firmware",
+    "keys"
+  ],
+  "know": "It holds Nintendo accounts that every copy shares, and its shop also offers closed-source apps.",
+  "features": [
+    "Browses files, on the SD card and on USB drives",
+    "Backs up and restores game saves",
+    "Installs the packages the user provides"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sphaira"
+      ],
+      "adds": "Adds a fan curve and a manager for background programs",
+      "quote": "Module Manager with RAM telemetry, fan curves with live preview, system interface translations.",
+      "source": "https://github.com/rashevskyv/kefir-hub/blob/9a9684ea6994faea76df4505fa12fd3e89cb99c5/README.md?plain=1#L77"
+    }
+  ],
+  "shots": [
+    "docs/site/en/img/homebrew-grid.png",
+    "docs/site/en/img/saves-list.png",
+    "docs/site/en/img/file-browser-list.png"
+  ],
+  "touches": {
+    "read": "9a9684ea6994faea76df4505fa12fd3e89cb99c5",
+    "changes": [
+      {
+        "what": "system",
+        "where": "sphaira/source/ui/menus/kefir/kefir_firmware_ops.cpp#L503"
+      },
+      {
+        "what": "titles",
+        "where": "sphaira/source/title_move.cpp#L305"
+      },
+      {
+        "what": "shortcut",
+        "where": "sphaira/source/owo.cpp#L232"
+      },
+      {
+        "what": "accounts",
+        "where": "sphaira/source/account/account_link.cpp#L149"
+      },
+      {
+        "what": "saves",
+        "where": "sphaira/source/haze/haze_save_proxy.cpp#L396"
+      },
+      {
+        "what": "settings",
+        "where": "sphaira/source/ntp.cpp#L304"
+      },
+      {
+        "what": "modules",
+        "where": "sphaira/source/ui/menus/uninstaller_ops.cpp#L291"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sphaira/include/app.hpp#L514"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Nintendo can ban a console linked to one of the accounts it holds",
+      "protect": "Do not use these accounts on a console that goes online with Nintendo",
+      "quote": "A donor link carries a ban risk;",
+      "source": "https://github.com/rashevskyv/kefir-hub/blob/9a9684ea6994faea76df4505fa12fd3e89cb99c5/docs/site/en/users.md?plain=1#L102",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
