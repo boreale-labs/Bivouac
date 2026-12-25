@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchnow",
+  "name": "SwitchNOW",
+  "summary": "GeForce NOW cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1307003099,
+    "name": "Blade-Punisher/SwitchNOW"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchNOW-?.?.?.nro"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "reviewed": "2026-12-25"
+}

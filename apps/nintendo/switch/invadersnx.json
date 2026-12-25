@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "invadersnx",
+  "name": "InvadersNX",
+  "summary": "Shoot the rows of invaders before they land",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 140225650,
+    "name": "MaesterRowen/InvadersNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "InvadersNX.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

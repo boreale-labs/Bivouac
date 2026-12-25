@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tamatool-nx",
+  "name": "TamaTool NX",
+  "summary": "Emulator of the first Tamagotchi",
+  "category": "emulators",
+  "purposes": [
+    "emulator-tamagotchi"
+  ],
+  "repository": {
+    "id": 827327342,
+    "name": "Avellea/tamatool-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tamatool-nx.zip"
+    }
+  ],
+  "needs": "The program of a Tamagotchi P1",
+  "reviewed": "2026-12-25"
+}

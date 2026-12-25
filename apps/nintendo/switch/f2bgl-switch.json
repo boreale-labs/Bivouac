@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "f2bgl-switch",
+  "name": "f2bgl",
+  "summary": "Fade to Black on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 121900016,
+    "name": "usineur/f2bgl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "f2bgl.nro"
+    }
+  ],
+  "needs": "The files of the PC version or of its demo",
+  "reviewed": "2026-12-25"
+}

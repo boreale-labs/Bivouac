@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mazenx",
+  "name": "MazeNX",
+  "summary": "Guide a dot through a maze without touching the walls",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 166240131,
+    "name": "simontime/MazeNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MazeNX.nro"
+    }
+  ],
+  "know": "A copy of Scary Maze Game, made to startle the player.",
+  "reviewed": "2026-12-25"
+}

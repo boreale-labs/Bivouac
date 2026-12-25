@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "switchcast",
+  "name": "SwitchCast",
+  "summary": "Shows your game on a TV with Google Cast, without a computer",
+  "category": "streaming",
+  "purposes": [
+    "live-broadcast",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1311457820,
+    "name": "Butt-Fartington/SwitchCast"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchCast-Standalone-v?.?.?.zip"
+    }
+  ],
+  "needs": "Atmosphère and a TV with Google Cast",
+  "know": "Games that forbid video capture need a patch.",
+  "reviewed": "2026-12-25"
+}

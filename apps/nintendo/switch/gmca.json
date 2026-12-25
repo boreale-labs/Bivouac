@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "gmca",
+  "name": "GMCA",
+  "summary": "Plays the films and series of your Plex, Jellyfin or Emby server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1264210043,
+    "name": "thcolin/gamepad-media-center-aggregator"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "GMCA.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/GMCA.nro"
+      }
+    },
+    {
+      "console": "switch2",
+      "file": "GMCA-switch2.nro.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "GMCA-switch2.nro"
+        ]
+      }
+    },
+    {
+      "console": "ps4",
+      "file": "IV0001-GMCA00000_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Plex, Jellyfin or Emby server",
+  "features": [
+    "The same interface on every console",
+    "Your own subtitle font"
+  ],
+  "reviewed": "2026-12-25"
+}

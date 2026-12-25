@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "milkytracker-nx",
+  "name": "MilkyTracker NX",
+  "summary": "Makes music in the MOD and XM formats",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 175500369,
+    "name": "retronx-team/MilkyTrackerNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "milkytracker_*.zip",
+      "install": {
+        "how": "archive",
+        "from": "milkytracker/",
+        "to": "switch/milkytracker/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

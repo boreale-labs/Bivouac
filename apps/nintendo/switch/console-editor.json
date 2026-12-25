@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "console-editor",
+  "name": "Console Editor",
+  "summary": "A simple text editor",
+  "category": "files",
+  "purposes": [
+    "text-editor"
+  ],
+  "repository": {
+    "id": 260628723,
+    "name": "jiangyibin/ConsoleEditor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ConsoleEditor.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

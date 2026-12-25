@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "love-nx",
+  "name": "LÖVE NX",
+  "summary": "Runs games made with the LÖVE engine",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 206883271,
+    "name": "retronx-team/love-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "love.nro"
+    }
+  ],
+  "needs": "A game made with LÖVE",
+  "reviewed": "2026-12-25"
+}

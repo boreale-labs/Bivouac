@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "megazeux",
+  "name": "MegaZeux",
+  "summary": "Plays games made with the creation tool MegaZeux",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 4363225,
+    "name": "MegaZeux/megazeux"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mzx*-switch.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "liero-nx",
+  "name": "Liero",
+  "summary": "Duel between two worms armed to the teeth, in real time",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 139214117,
+    "name": "bmollot/liero"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "openliero.nro"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Liero"
+      },
+      "quote": "This is a straight port of the orbmit edition to the Switch.",
+      "source": "https://github.com/bmollot/liero/blob/b91fec0a68a5eac6b4c227f3c8caaf9497b076a5/README.md?plain=1#L8"
+    }
+  ]
+}

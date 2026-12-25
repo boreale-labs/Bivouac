@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openbor-switch",
+  "name": "OpenBOR",
+  "summary": "Engine for side-scrolling fighting games made by fans",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 125334374,
+    "name": "Cpasjuste/openbor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenBOR-*_switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "OpenBOR/",
+        "to": "switch/OpenBOR/"
+      }
+    }
+  ],
+  "needs": "A game made for OpenBOR",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dc-ulaunch-updater",
+  "name": "DC uLaunch Updater",
+  "summary": "Installs, updates or removes the uLaunch menu",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 222175321,
+    "name": "Dcnigma/DC-uLaunch_Updater"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "DC-uLaunch_Updater.nro"
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "It has not moved since 2019.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sharenx",
+  "name": "ShareNX",
+  "summary": "Sends your screenshots and videos to a sharing site",
+  "category": "network",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 207168864,
+    "name": "HookedBehemoth/ShareNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ShareNX.nro"
+    }
+  ],
+  "know": "What you send can be seen by anyone who has its link.",
+  "reviewed": "2026-12-25"
+}

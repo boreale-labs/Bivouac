@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pinballnx",
+  "name": "PinballNX",
+  "summary": "Pinball, with the console held upright",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 166617592,
+    "name": "minkcv/pinballnx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pinballnx.zip",
+      "install": {
+        "how": "archive",
+        "from": "pinballnx/",
+        "to": "switch/pinballnx/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

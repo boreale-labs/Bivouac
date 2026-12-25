@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ebookviewernx",
+  "name": "EbookViewerNX",
+  "summary": "Reads the books kept on the SD card",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 216566139,
+    "name": "SegFault42/ebookViewerNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "EbookViewerNX.nro"
+    }
+  ],
+  "know": "A book's file name must not contain the sign =.",
+  "reviewed": "2026-12-25"
+}

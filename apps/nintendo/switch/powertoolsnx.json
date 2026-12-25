@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "powertoolsnx",
+  "name": "PowerToolsNX",
+  "summary": "Turns the console off or restarts it",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 154960119,
+    "name": "CVFireDragon/PowerToolsNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PowerToolsNX.7z"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "easypower",
+  "name": "EasyPower",
+  "summary": "Restarts the console as soon as you open it",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 145193609,
+    "name": "klockee/EasyPower"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "EasyPower.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

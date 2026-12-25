@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gzdoom-nx-fgsfdsfgs",
+  "name": "GZDoom NX",
+  "summary": "Doom and its mods on the GZDoom engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 181379753,
+    "name": "fgsfdsfgs/gzdoom"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gzdoom_nx_*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/"
+      }
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

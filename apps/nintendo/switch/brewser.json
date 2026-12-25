@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brewser",
+  "name": "Brewser",
+  "summary": "Runs web pages and games made with web tools as apps",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1251726214,
+    "name": "natureglass/Brewser"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "brewser.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

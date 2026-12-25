@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pong-nx",
+  "name": "Pong-NX",
+  "summary": "Pong for two on one console",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 645022864,
+    "name": "Zamacian/Pong-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Pong-NX.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

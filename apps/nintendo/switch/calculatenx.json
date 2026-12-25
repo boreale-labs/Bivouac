@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "calculatenx",
+  "name": "CalculateNX",
+  "summary": "A simple calculator for the touch screen",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 208813567,
+    "name": "CompSciOrBust/CalculateNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CalculateNX.nro"
+    }
+  ],
+  "know": "Handheld mode only.",
+  "reviewed": "2026-12-25"
+}

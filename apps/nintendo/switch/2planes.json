@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "2planes",
+  "name": "2Planes",
+  "summary": "Air duel between two planes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 145911170,
+    "name": "mactec0/2Planes_SWITCH"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "2PlanesSwitch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

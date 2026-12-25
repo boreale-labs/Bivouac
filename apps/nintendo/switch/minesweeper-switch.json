@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "minesweeper-switch",
+  "name": "Minesweeper",
+  "summary": "Minesweeper, played on the touch screen",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 138325667,
+    "name": "rincew1nd/Minesweeper-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Minesweeper-Switch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

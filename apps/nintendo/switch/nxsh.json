@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "nxsh",
+  "name": "nxsh",
+  "summary": "Command line for the console, reached from a computer",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 155839841,
+    "name": "Cesura/nxsh"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxsh.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/nxsh.nro"
+      }
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Telnet encrypts nothing: anyone on your network can read or use the session",
+      "protect": "Close it when you have finished, and use it on your own network only",
+      "quote": "BusyBox-like remote shell for the Nintendo Switch over telnet",
+      "source": "https://github.com/Cesura/nxsh/blob/457cc49e46f46401a120edeee79a99e38a85698f/README.md?plain=1#L2",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

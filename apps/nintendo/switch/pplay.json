@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "pplay",
+  "name": "pPlay",
+  "summary": "Video player for files, HTTP and FTP",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 162457864,
+    "name": "Cpasjuste/pplay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pplay-*_switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "pplay/",
+        "to": "switch/pplay/"
+      }
+    }
+  ],
+  "features": [
+    "Most video formats, with subtitles",
+    "Plays from a server on your network"
+  ],
+  "reviewed": "2026-12-25"
+}

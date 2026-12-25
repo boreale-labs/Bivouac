@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxquake2",
+  "name": "nxquake2",
+  "summary": "Quake II on the Yamagi engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 143531758,
+    "name": "fgsfdsfgs/nxquake2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxquake2_r*.zip"
+    }
+  ],
+  "needs": "The data files of Quake II",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "doom64ex-nx",
+  "name": "Doom64EX NX",
+  "summary": "Doom 64 on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 151971809,
+    "name": "fgsfdsfgs/Doom64EX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "doom64ex_nx_v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Doom 64, converted on a computer",
+  "reviewed": "2026-12-25"
+}

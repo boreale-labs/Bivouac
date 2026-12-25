@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "funkin-switch",
+  "name": "Friday Night Funkin'",
+  "summary": "Rhythm game: win the song duels",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1416284353,
+    "name": "leleletus/Funkin"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Funkin.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "Funkin-Switch2.nro"
+    }
+  ],
+  "know": "A port made by a fan, not by the game's team.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "sys-clk-editor",
+  "name": "sys-clk Editor",
+  "summary": "Changes the settings of sys-clk for each game",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 198738020,
+    "name": "SunResearchInstitute/sys-clk-Editor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-clk-Editor.nro"
+    }
+  ],
+  "needs": "sys-clk",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "sys-clk"
+      ],
+      "quote": "Edit your sys-clk configuration!",
+      "source": "https://github.com/SunResearchInstitute/sys-clk-Editor/blob/4a4af3be865eee55e78f3b7f8c25914db1d6b5c9/README.md?plain=1#L3"
+    }
+  ]
+}

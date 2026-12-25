@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "reminiscence-switch",
+  "name": "REminiscence",
+  "summary": "Flashback on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 126821171,
+    "name": "Cpasjuste/REminiscence"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "REminiscence-*_switch.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/REminiscence/"
+      }
+    }
+  ],
+  "needs": "The files of the PC or Amiga version",
+  "reviewed": "2026-12-25"
+}

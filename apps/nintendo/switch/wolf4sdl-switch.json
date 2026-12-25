@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wolf4sdl-switch",
+  "name": "Wolf4SDL",
+  "summary": "Wolfenstein 3D on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 138154909,
+    "name": "keeganatorr/Wolf4SDL-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Wolf4SDL-Switch.nro"
+    }
+  ],
+  "needs": "The data files of Wolfenstein 3D",
+  "know": "The sound crackles.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "eduke32-nx",
+  "name": "EDuke32 NX",
+  "summary": "Duke Nukem 3D on the EDuke32 engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 203067302,
+    "name": "fgsfdsfgs/eduke32"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "eduke32_nx_*.zip",
+      "install": {
+        "how": "archive",
+        "from": "eduke32/",
+        "to": "switch/eduke32/"
+      }
+    }
+  ],
+  "needs": "The data files of Duke Nukem 3D",
+  "reviewed": "2026-12-25"
+}

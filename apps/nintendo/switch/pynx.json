@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pynx",
+  "name": "PyNX",
+  "summary": "Runs programs written in Python",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 124803393,
+    "name": "nx-python/PyNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PyNX-*.zip",
+      "install": {
+        "how": "archive",
+        "from": "PyNX/",
+        "to": "switch/PyNX/"
+      }
+    }
+  ],
+  "know": "An early version that has not moved since 2018.",
+  "reviewed": "2026-12-25"
+}

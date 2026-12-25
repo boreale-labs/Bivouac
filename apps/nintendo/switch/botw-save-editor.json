@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "botw-save-editor",
+  "name": "BOTW Save Editor",
+  "summary": "Edits your Zelda: Breath of the Wild save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 138123890,
+    "name": "Jpe230/BOTW-Save-Editor-GUI"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BOTW-Save-Editor-GUI.nro"
+    }
+  ],
+  "needs": "Zelda: Breath of the Wild and its save",
+  "features": [
+    "Rupees and arrows",
+    "Durability and bonuses of the weapons"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "chip8-nx",
+  "name": "CHIP8-NX",
+  "summary": "CHIP-8 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 134630627,
+    "name": "Marice/CHIP8-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CHIP8-NX-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "SDL2_Chip8_Emulator",
+        "url": "https://github.com/floorislava/SDL2_Chip8_Emulator"
+      },
+      "quote": "Ported to the Switch from this source: https://github.com/floorislava/SDL2_Chip8_Emulator",
+      "source": "https://github.com/Marice/CHIP8-NX/blob/aa35de472e5d7e0c7c6af433880400f4acbf8053/README.md?plain=1#L7"
+    }
+  ]
+}

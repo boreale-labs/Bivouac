@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dungeonrush-nx",
+  "name": "DungeonRush",
+  "summary": "Lead a growing line of heroes, in the style of Snake",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 370029584,
+    "name": "abysphalt/nx-DungeonRush"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-DungeonRush.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

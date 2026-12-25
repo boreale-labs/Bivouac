@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "openfodder-switch",
+  "name": "Open Fodder",
+  "summary": "Cannon Fodder on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 139591623,
+    "name": "keeganatorr/openfodder-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "openfodder-switch.nro"
+    }
+  ],
+  "needs": "The files of the PC or Amiga version",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Open Fodder"
+      },
+      "quote": "Port of Open Fodder to Nintendo Switch.",
+      "source": "https://github.com/keeganatorr/openfodder-switch/blob/09d886736d23aadbd0544d9029fec11ae4d9c51f/README.md?plain=1#L3"
+    }
+  ]
+}

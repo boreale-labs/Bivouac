@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "jzintvimgui",
+  "name": "jzIntvImGui",
+  "summary": "Intellivision emulator, with a library for its games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-intellivision"
+  ],
+  "repository": {
+    "id": 424758965,
+    "name": "jenergy/jzIntvImGui"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "jzIntvImGui_*_Nintendo_Switch.zip",
+      "install": {
+        "how": "archive",
+        "from": "jzIntvImGui_*/",
+        "to": "switch/jzIntvImGui/"
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

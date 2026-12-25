@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kipselect",
+  "name": "Kip Select",
+  "summary": "Turns Atmosphère's kernel programs and game mods on or off",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 160273357,
+    "name": "Sciguy429/KipSelect"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Kip_Select.nro"
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

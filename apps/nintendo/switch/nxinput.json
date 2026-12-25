@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "nxinput",
+  "name": "NXInput",
+  "summary": "Makes the console a wireless controller for a Windows computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1123973941,
+    "name": "Vins98/NXInput"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXInput_Client.nro"
+    }
+  ],
+  "needs": "NXInput_Server and the ViGEmBus driver on the computer",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "stands_in_for",
+      "to": [
+        "switchxboxcontroller"
+      ],
+      "quote": "NXInput (formerly SwitchXBOXController)",
+      "source": "https://github.com/Vins98/NXInput/blob/d6f9ee574b460f508d921a38cc1f0072d9308fb4/README.md?plain=1#L1"
+    }
+  ]
+}

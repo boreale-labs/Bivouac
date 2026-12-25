@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "jctoolbox",
+  "name": "Joycon ToolBox",
+  "summary": "Changes the colours a Joy-Con declares to the console",
+  "category": "controllers",
+  "repository": {
+    "id": 213478404,
+    "name": "CompSciOrBust/JCToolBox"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "JCToolBox.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

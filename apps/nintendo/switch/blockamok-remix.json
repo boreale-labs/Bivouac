@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "blockamok-remix",
+  "name": "Blockamok Remix",
+  "summary": "Steer a ship that keeps gaining speed between the blocks",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 777472262,
+    "name": "Mode8fx/blockamok"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BlockamokRemix-*-switch.zip"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Blockamok",
+        "url": "https://github.com/carltheperson/blockamok"
+      },
+      "quote": "Blockamok Remix is a significant update to [Blockamok](https://github.com/carltheperson/blockamok)",
+      "source": "https://github.com/Mode8fx/blockamok/blob/cd8376e5f5f67bd899bacd9a1dcda0c777e5be88/README.md?plain=1#L12"
+    }
+  ]
+}

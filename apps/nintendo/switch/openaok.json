@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openaok",
+  "name": "OpenAoK",
+  "summary": "Age of Empires II: The Age of Kings on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1433752419,
+    "name": "Zaydme/openaok"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenAoK-switch-v*.zip"
+    }
+  ],
+  "needs": "The files of the original game's CD",
+  "reviewed": "2026-12-25"
+}

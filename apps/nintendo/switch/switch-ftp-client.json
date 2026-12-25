@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "switch-ftp-client",
+  "name": "Switch FTP Client",
+  "summary": "Copies files between the SD card and an FTP server",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 570833436,
+    "name": "cy33hc/switch-ftp-client"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-ftp-client.nro"
+    }
+  ],
+  "needs": "An FTP server",
+  "know": "Its author has replaced it with ezRemote Client.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "successor",
+      "to": [
+        "ezremote-client"
+      ],
+      "quote": "please refer to the superceded version. https://github.com/cy33hc/switch-ezremote-client",
+      "source": "https://github.com/cy33hc/switch-ftp-client/blob/709a9d436bf76202804fc3b1022d0a871f1cdbd9/README.md?plain=1#L1"
+    }
+  ]
+}

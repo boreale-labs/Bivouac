@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bean-controller-checker",
+  "name": "Bean Controller Checker",
+  "summary": "Names each button you press, to test a controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 384608639,
+    "name": "TransKat/bean-controller-checker"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bean-controller-checker.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

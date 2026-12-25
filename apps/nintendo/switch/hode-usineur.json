@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hode-usineur",
+  "name": "hode",
+  "summary": "Heart of Darkness on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 217492213,
+    "name": "usineur/hode"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hode.nro"
+    }
+  ],
+  "needs": "The data files of the game or of its demo",
+  "reviewed": "2026-12-25"
+}

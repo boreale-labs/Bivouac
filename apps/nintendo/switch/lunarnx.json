@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lunarnx",
+  "name": "LunarNX",
+  "summary": "Plays from your Xbox, your PS4 or PS5, or the Xbox cloud",
+  "category": "streaming",
+  "purposes": [
+    "remote-play",
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1291924431,
+    "name": "thinkzhou/LunarNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "LunarNX.nro"
+    }
+  ],
+  "needs": "An Xbox or PlayStation account",
+  "know": "An early version.",
+  "features": [
+    "Finds, pairs and wakes a PlayStation",
+    "Library, recent games and search"
+  ],
+  "reviewed": "2026-12-25"
+}
