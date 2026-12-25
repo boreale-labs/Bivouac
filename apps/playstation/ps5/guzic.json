@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "guzic",
+  "name": "GuZic",
+  "summary": "Music player that looks like the Zune",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1477261359,
+    "name": "MrRobotto512/GUZIC"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA84851.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "MP3 and FLAC, from the console or a USB drive",
+    "Lyrics and eleven visualisers"
+  ],
+  "reviewed": "2026-12-25"
+}

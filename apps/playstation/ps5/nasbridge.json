@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "nasbridge",
+  "name": "NASBridge",
+  "summary": "Copies your games from a network drive to the PS5",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1427412812,
+    "name": "J7mbo/nasbridge-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "NASBridge-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "ShadowMountPlus, and a network drive (NAS)",
+  "know": "A beta. It reads your own files: it offers no games.",
+  "features": [
+    "Goes on where it stopped after a restart",
+    "Also copies to an external drive"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "- ShadowMountPlus which puts games in `/data/homebrew` on the home screen.",
+      "source": "https://github.com/J7mbo/nasbridge-ps5/blob/a1f023d5a7306ea84913d0f860fb8d823e9e98cd/README.md?plain=1#L44"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nx-simple-downloader",
+  "name": "NX Simple Downloader",
+  "summary": "Downloads files from a list you have written",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1245976821,
+    "name": "Mayo0x0/NXSimpleDownloader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXSimpleDownloader.nro"
+    }
+  ],
+  "know": "It writes over a file that has the same name.",
+  "reviewed": "2026-12-25"
+}

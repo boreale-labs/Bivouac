@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "automatic-bars-patcher",
+  "name": "Automatic BARS patcher",
+  "summary": "Prepares a game's sound files for your own music",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 323114083,
+    "name": "ic-scm/automatic-bars-patcher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "auto-bars-patcher-*.nro"
+    }
+  ],
+  "know": "Ready for Animal Crossing: New Horizons; other games can be added by hand.",
+  "reviewed": "2026-12-25"
+}

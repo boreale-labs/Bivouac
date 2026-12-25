@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-volume-bridge",
+  "name": "PS5 Volume Bridge",
+  "summary": "Sets the volume of the TV or the amplifier with a DualSense",
+  "category": "controllers",
+  "purposes": [
+    "volume",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1498575247,
+    "name": "HulkHogan420/ps5-volbridge"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA91085.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A TV or an amplifier that can be controlled over the network",
+  "features": [
+    "Works with many brands of TV and amplifier",
+    "Also through Home Assistant"
+  ],
+  "reviewed": "2026-12-25"
+}

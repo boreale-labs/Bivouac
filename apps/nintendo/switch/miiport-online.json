@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "miiport-online",
+  "name": "MiiPort Online",
+  "summary": "Finds Miis on the internet and adds them to the console",
+  "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 1331538253,
+    "name": "KakarottoCake/MiiPort-Online"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MiiPort.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/MiiPort.nro"
+      }
+    }
+  ],
+  "know": "It has the same file name as MiiPort.",
+  "features": [
+    "Search by name, creator or description",
+    "Also imports and exports files"
+  ],
+  "reviewed": "2026-12-25"
+}

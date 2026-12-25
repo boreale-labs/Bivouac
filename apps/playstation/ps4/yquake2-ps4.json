@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yquake2-ps4",
+  "name": "Yamagi Quake II for PS4",
+  "summary": "Quake II on a rebuilt engine, with its demo",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1460543098,
+    "name": "ps4-homebrew-dev/yquake2"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-YQII00001_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

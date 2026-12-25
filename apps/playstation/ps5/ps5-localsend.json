@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-localsend",
+  "name": "ps5-localsend",
+  "summary": "Receives files from your devices, with LocalSend",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1416259469,
+    "name": "heydemoura/ps5-localsend"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-localsend.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "LocalSend on a phone or a computer",
+  "know": "It receives nothing until you have chosen a PIN.",
+  "reviewed": "2026-12-25"
+}

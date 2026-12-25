@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sonopad",
+  "name": "SonoPad",
+  "summary": "Bluetooth headphones and controllers on the PS5",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-audio",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1480341536,
+    "name": "diyforfun/Sono-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Sono.v*-pad.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Its page is in Chinese and in English.",
+  "features": [
+    "SBC, LDAC and LHDC sound",
+    "Up to four controllers"
+  ],
+  "reviewed": "2026-12-25"
+}

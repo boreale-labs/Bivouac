@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "nxstation",
+  "name": "NXStation",
+  "summary": "Library for your retro games, with covers and videos",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1321004699,
+    "name": "jiraiya78/NXStation"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXStation.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/NXStation/NXStation.nro"
+      }
+    }
+  ],
+  "needs": "RetroArch",
+  "know": "The project provides no games.",
+  "features": [
+    "Starts RetroArch or another emulator",
+    "Finds covers, videos and manuals on ScreenScraper"
+  ],
+  "reviewed": "2026-12-25"
+}

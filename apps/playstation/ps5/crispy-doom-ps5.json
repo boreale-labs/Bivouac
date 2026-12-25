@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "crispy-doom-ps5",
+  "name": "Crispy Doom for PS5",
+  "summary": "Doom, Heretic, Hexen and Strife, close to the originals",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1284497729,
+    "name": "alex-free/crispy-doom-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "crispy-doom-ps5-v*.zip",
+      "kind": "elf"
+    }
+  ],
+  "needs": "websrv",
+  "features": [
+    "Includes the free episodes of Doom, Heretic and Hexen",
+    "Accepts mods"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Crispy Doom",
+        "url": "https://github.com/fabiangreffrath/crispy-doom"
+      },
+      "quote": "This is a native PS5 port of [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) for the PS5.",
+      "source": "https://github.com/alex-free/crispy-doom-ps5/blob/892ea261d5bed476ccf6af6c1f8bd6d123b19269/readme.md?plain=1#L5"
+    }
+  ]
+}

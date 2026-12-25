@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "sw2ps2",
+  "name": "SW2PS2",
+  "summary": "PlayStation 2 emulator for the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps2"
+  ],
+  "repository": {
+    "id": 1464449436,
+    "name": "Rodpad/SW2PS2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2ps2.nro"
+    }
+  ],
+  "needs": "kaiHEN and the BIOS of your own PlayStation 2",
+  "know": "An early version. The project provides no games.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "OunceSX2",
+        "url": "https://github.com/nyathea/OunceSX2"
+      },
+      "quote": "[OunceSX2](https://github.com/nyathea/OunceSX2) core",
+      "source": "https://github.com/Rodpad/SW2PS2/blob/cf07d1ca2fd97a4d3e5e1e906d2894038ab03d09/README.md?plain=1#L9"
+    }
+  ]
+}

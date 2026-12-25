@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5nas",
+  "name": "PS5NAS",
+  "summary": "Turns the PS5 into a file server for several people",
+  "category": "files",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1490332687,
+    "name": "adriend1102/PS5NAS"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA27360.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "Keep another copy of your files and passwords.",
+  "features": [
+    "A password and folders for each person",
+    "Encrypted private folders",
+    "Password manager that works with the Bitwarden apps"
+  ],
+  "reviewed": "2026-12-25"
+}

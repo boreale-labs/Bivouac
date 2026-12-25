@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "zsshd",
+  "name": "zsshd",
+  "summary": "Command line for the console, reached from a computer",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1430269884,
+    "name": "jinxcase000/zsshd"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "zsshd-ps5-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "features": [
+    "Accepts a password or a key",
+    "Can be driven by scripts"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "It gives full control of the console over the network",
+      "protect": "Use it on your own network only",
+      "quote": "over the network is the default",
+      "source": "https://github.com/jinxcase000/zsshd/blob/95736cd211d6b72d1701d68c3e81c6642760fb71/README.md?plain=1#L9",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

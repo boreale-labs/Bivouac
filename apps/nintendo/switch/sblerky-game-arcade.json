@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sblerky-game-arcade",
+  "name": "Sblerky's Game Arcade",
+  "summary": "Two small games in the style of the Game & Watch",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 344768751,
+    "name": "Sblerky/GameArcade"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SblerkyArcade.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

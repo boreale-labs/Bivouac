@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchverifier",
+  "name": "SwitchVerifier",
+  "summary": "Makes a code that proves you own a Switch",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 925326159,
+    "name": "LotP1/SwitchVerifier"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchVerification.nro"
+    }
+  ],
+  "know": "The code is used by a few Discord servers. It is made from the console's own numbers.",
+  "reviewed": "2026-12-25"
+}

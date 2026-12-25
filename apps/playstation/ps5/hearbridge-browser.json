@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "hearbridge-browser",
+  "name": "HearBridge Browser",
+  "summary": "Plays the PS5's sound in the browser of a phone or a computer",
+  "category": "media",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1414646664,
+    "name": "X-F1REBALL-X/HearBridge-Browser"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "hearbridge-browser-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Everything stays on your local network.",
+  "features": [
+    "Volume boost and sound modes",
+    "Apps for Android and Windows too"
+  ],
+  "reviewed": "2026-12-25"
+}

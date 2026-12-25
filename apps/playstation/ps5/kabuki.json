@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kabuki",
+  "name": "Kabuki",
+  "summary": "Control centre that opens over the game",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1422239917,
+    "name": "stupiditytries/kabuki-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "kabuki-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Tested by its author on firmware 13.20.",
+  "features": [
+    "System readings and settings",
+    "Other homebrew can add its own tiles"
+  ],
+  "reviewed": "2026-12-25"
+}

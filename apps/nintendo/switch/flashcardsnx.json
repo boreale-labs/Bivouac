@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flashcardsnx",
+  "name": "FlashCardsNX",
+  "summary": "Flash cards to learn with, from your own text file",
+  "category": "system",
+  "repository": {
+    "id": 209190857,
+    "name": "CompSciOrBust/FlashCardsNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FlashCardsNX.nro"
+    }
+  ],
+  "know": "Put the text files in the config/cards folder of the microSD card.",
+  "reviewed": "2026-12-25"
+}

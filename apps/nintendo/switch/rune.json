@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rune",
+  "name": "RUNE",
+  "summary": "Save editor for Zelda: Breath of the Wild",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1367328019,
+    "name": "tderop/RUNE"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "RUNE.nro"
+    }
+  ],
+  "needs": "A save of the game",
+  "know": "A recent project: back up your saves first.",
+  "reviewed": "2026-12-25"
+}

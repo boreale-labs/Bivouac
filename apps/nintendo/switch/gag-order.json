@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gag-order",
+  "name": "Gag-Order",
+  "summary": "Removes the message that asks to update the console",
+  "category": "system",
+  "purposes": [
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 135413269,
+    "name": "Adubbz/Gag-Order"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gag-order.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/gag-order.nro"
+      }
+    }
+  ],
+  "know": "It dates from 2019, and its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

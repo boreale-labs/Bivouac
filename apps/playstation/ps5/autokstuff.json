@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "autokstuff",
+  "name": "autokstuff",
+  "summary": "Pauses kstuff by itself while a game runs",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1140761485,
+    "name": "sunnyqeen/autokstuff"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "autokstuff.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "kstuff",
+  "reviewed": "2026-12-25"
+}

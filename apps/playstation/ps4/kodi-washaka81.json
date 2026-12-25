@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "kodi-washaka81",
+  "name": "Kodi for PS4 (washaka81)",
+  "summary": "The media centre Kodi on the PS4",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1452772269,
+    "name": "washaka81/KODI-for-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "kodi-ps4-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "An alpha version.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Kodi",
+        "url": "https://github.com/xbmc/xbmc"
+      },
+      "quote": "A source-only port of **Kodi 22.0 RC2 Piers** to the PlayStation 4,",
+      "source": "https://github.com/washaka81/KODI-for-PS4/blob/dd3fc5db56a8864084ca2e8bb9d43d6b71a6d0ad/README.md?plain=1#L3"
+    }
+  ]
+}

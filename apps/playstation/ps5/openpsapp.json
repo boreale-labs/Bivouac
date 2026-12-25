@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "openpsapp",
+  "name": "OpenPSApp",
+  "summary": "Shows your trophies and play times",
+  "category": "system",
+  "purposes": [
+    "achievements",
+    "play-times"
+  ],
+  "repository": {
+    "id": 1453292138,
+    "name": "marcelorsdd/OpenPSApp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "openpsapp.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "The sync is optional and needs an account on its author's website.",
+  "features": [
+    "Works offline",
+    "Can sync with a website, to follow them on a phone"
+  ],
+  "reviewed": "2026-12-25"
+}

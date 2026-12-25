@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bouncy-brawl",
+  "name": "Bouncy Brawl",
+  "summary": "Two balls fight to throw each other off the stage",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1244967948,
+    "name": "TechMaster85/bouncy_brawl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bouncy_brawl.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

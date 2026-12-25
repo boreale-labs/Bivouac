@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "foldery",
+  "name": "Foldery",
+  "summary": "Makes the folder where a game's mods go",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1305943066,
+    "name": "Umm12many/foldery"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "foldery.nro"
+    }
+  ],
+  "needs": "Atmosphère",
+  "reviewed": "2026-12-25"
+}

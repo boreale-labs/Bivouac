@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5-medic",
+  "name": "PS5 Medic",
+  "summary": "Checks the console's homebrew and repairs what it can",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1460629254,
+    "name": "strongt1me/ps5-medic-ui-tool"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-Medic-UI.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "Tested by its author on firmware 12.00.",
+  "features": [
+    "Explains known faults in plain words",
+    "Makes a backup before each repair"
+  ],
+  "reviewed": "2026-12-25"
+}

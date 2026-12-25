@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "switch2-gamevault",
+  "name": "Game Vault",
+  "summary": "Backs up the games and the saves of a Switch 2",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1463491459,
+    "name": "flex36ty/switch2-gamevault"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "game-vault-v*.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "An early version: its author has not checked every kind of backup.",
+  "features": [
+    "To a computer, a shared folder or an FTP server",
+    "Restores what it has backed up"
+  ],
+  "reviewed": "2026-12-25"
+}

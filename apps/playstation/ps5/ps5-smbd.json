@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps5-smbd",
+  "name": "ps5-smbd",
+  "summary": "Opens the console's files on a computer, as a Windows share",
+  "category": "files",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1440083969,
+    "name": "Marice/ps5-smbd"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-smbd.elf",
+      "kind": "elf"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its login and password are known to all: anyone on your network can change or delete files",
+      "protect": "Use it on your own network only",
+      "quote": "who knows the login can change or delete anything",
+      "source": "https://github.com/Marice/ps5-smbd/blob/63f815888cdbbb2d471b37a6f26ef81e4ca19965/README.md?plain=1#L15",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

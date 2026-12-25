@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nxstream-burlone0",
+  "name": "NXStream",
+  "summary": "Shows the Switch's screen on a computer",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1453015375,
+    "name": "burlone0/NXStream"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXStream-*-switch.zip"
+    }
+  ],
+  "needs": "Atmosphère, and a computer with Windows or Linux",
+  "features": [
+    "Over the local network or a USB cable, with sound",
+    "Games, HOME menu and homebrew"
+  ],
+  "reviewed": "2026-12-25"
+}

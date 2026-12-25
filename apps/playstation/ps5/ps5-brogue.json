@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-brogue",
+  "name": "Brogue CE for PS5",
+  "summary": "Brogue, a dungeon that changes with each game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1451101460,
+    "name": "plutobox/ps5-BrogueCE"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA92043.zip",
+      "kind": "app"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

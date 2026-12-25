@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "solanum",
+  "name": "Solanum",
+  "summary": "Finds, installs and updates PS5 homebrew",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1438989328,
+    "name": "Oliv3rmoon/Solanum"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA76526.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "It hosts no game files: some ports need the user's own copy.",
+  "features": [
+    "Checks each file before installing it",
+    "Can go back to an older version"
+  ],
+  "reviewed": "2026-12-25"
+}

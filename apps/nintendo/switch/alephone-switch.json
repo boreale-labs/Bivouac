@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "alephone-switch",
+  "name": "Aleph One",
+  "summary": "The Marathon games, on their free engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1176437381,
+    "name": "dguenther/alephone-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "alephone-switch-v*.zip"
+    }
+  ],
+  "needs": "The files of a scenario, which are free",
+  "features": [
+    "Plays with computers on the local network",
+    "Accepts scenarios made by players"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Aleph One",
+        "url": "https://github.com/Aleph-One-Marathon/alephone"
+      },
+      "quote": "This fork is an *unofficial* port of Aleph One to the Switch.",
+      "source": "https://github.com/dguenther/alephone-switch/blob/4908b7a8a1d77821f71b691d40c1de7ee43a4f54/README.md?plain=1#L7"
+    }
+  ]
+}

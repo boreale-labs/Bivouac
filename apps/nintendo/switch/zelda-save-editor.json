@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "zelda-save-editor",
+  "name": "Zelda Save Editor",
+  "summary": "Save editor for the two Zelda games of the Switch",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1402111200,
+    "name": "amarkham23/Zelda-Save-Editor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Zelda_Save_Editor.nro"
+    }
+  ],
+  "know": "A test version: keep your own copy of your saves. Tears of the Kingdom is experimental.",
+  "features": [
+    "Checks the backups it makes",
+    "Several profiles"
+  ],
+  "reviewed": "2026-12-25"
+}

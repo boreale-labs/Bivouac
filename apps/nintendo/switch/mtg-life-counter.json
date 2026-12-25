@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mtg-life-counter",
+  "name": "mtg-life-counter",
+  "summary": "Life counter for Magic: The Gathering",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 1240154195,
+    "name": "enzo-beltrami/switch-mtg-life-counter"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-mtg-life-counter.nro"
+    }
+  ],
+  "know": "It uses the touch screen only.",
+  "features": [
+    "For two to six players",
+    "Counts commander damage apart"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "libnx-gol",
+  "name": "Game of Life",
+  "summary": "Conway's Game of Life",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 133961677,
+    "name": "Srynetix/libnx-gol"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gol.nro"
+    }
+  ],
+  "know": "It dates from 2018.",
+  "features": [
+    "Touch the screen to bring cells to life",
+    "Pause, and five times the speed"
+  ],
+  "reviewed": "2026-12-25"
+}

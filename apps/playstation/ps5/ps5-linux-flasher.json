@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-linux-flasher",
+  "name": "Linux Flasher for PS5",
+  "summary": "Puts Linux on a USB drive from the PS5, without a computer",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1460974316,
+    "name": "abrocoma/PS5-Linux-Flasher"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Linux_Flasher.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A USB drive",
+  "know": "It erases the drive you choose.",
+  "features": [
+    "Downloads and checks the image",
+    "Reads the drive back after writing"
+  ],
+  "reviewed": "2026-12-25"
+}

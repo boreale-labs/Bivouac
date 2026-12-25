@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switchdeck",
+  "name": "SwitchDeck",
+  "summary": "Turns the Switch into a control panel for a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1447247014,
+    "name": "sertay1/switchdeck"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchDeck_v*.zip"
+    }
+  ],
+  "needs": "A computer with Macro Deck 3",
+  "features": [
+    "Macros, music and volume",
+    "Album art, clocks and gauges"
+  ],
+  "reviewed": "2026-12-25"
+}

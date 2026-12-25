@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-al-quran",
+  "name": "The Noble Quran",
+  "summary": "Reader for the Quran, with recitation",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1494551623,
+    "name": "jet2230/ps5-al-quran"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99040.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "The recitation needs an internet connection.",
+  "features": [
+    "Translations in 44 languages",
+    "Bookmarks, and the last page read"
+  ],
+  "reviewed": "2026-12-25"
+}

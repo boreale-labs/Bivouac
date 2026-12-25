@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "noled",
+  "name": "noled",
+  "summary": "Turns off the screen while a task goes on",
+  "category": "overlays",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1180089404,
+    "name": "kemalsanli/noled"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "noled.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu",
+        "ultrahand-overlay"
+      ],
+      "quote": "(https://github.com/WerWolv/Tesla-Menu) installed with `nx-ovlloader`.",
+      "source": "https://github.com/kemalsanli/noled/blob/c6fcf725e79fe7bcc04af1373f05e0c4e21e29a7/README.md?plain=1#L18"
+    }
+  ]
+}
