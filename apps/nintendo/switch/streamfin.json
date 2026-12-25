@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "streamfin",
+  "name": "Streamfin",
+  "summary": "Plays the music of your Jellyfin server in the background",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1260838528,
+    "name": "dammitjeff/streamfin-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "streamfin-*.zip"
+    }
+  ],
+  "needs": "A Jellyfin server and Ultrahand Overlay",
+  "know": "It takes a lot of memory: with many overlays, playback may not start.",
+  "features": [
+    "Reads FLAC, WAV and MP3",
+    "Is controlled from an overlay, without leaving the game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-tune"
+      ],
+      "adds": "Plays the music from a Jellyfin server instead of the SD card",
+      "quote": "Streamfin replaces the SD audio card source with a streaming Jellyfin HTTP source.",
+      "source": "https://github.com/dammitjeff/streamfin-switch/blob/3a8ae3477b5e1136590cbd34d0101ac7d8b2aa60/README.md?plain=1#L6"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "**REQUIRES [ULTRAHAND OVERLAY](https://github.com/ppkantorski/Ultrahand-Overlay) TO BE INSTALLED!!**",
+      "source": "https://github.com/dammitjeff/streamfin-switch/blob/3a8ae3477b5e1136590cbd34d0101ac7d8b2aa60/README.md?plain=1#L8"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/dammitjeff/streamfin-switch#readme",
+  "reviewed": "2026-12-25"
+}

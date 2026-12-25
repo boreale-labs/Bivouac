@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "uberhand-overlay",
+  "name": "Uberhand Overlay",
+  "summary": "Overlay menu with packages of commands written by its users",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu"
+  ],
+  "repository": {
+    "id": 681055004,
+    "name": "efosamark/Uberhand-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ovlmenu.ovl",
+      "firmware": {
+        "min": "16.0.0",
+        "source": "Uberhand Overlay (HOS 16.0.0+)"
+      }
+    }
+  ],
+  "know": "Its file replaces the overlay menu already on the SD card.",
+  "features": [
+    "Copies, moves and deletes files on the SD card with a command",
+    "Edits settings files, and others byte by byte"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "adds": "Its packages can show and change overclocking settings",
+      "quote": "built-in support for various overclocking-related features for your packages",
+      "source": "https://github.com/efosamark/Uberhand-Overlay/blob/6b9e794872f02e6f644484ec7469738e1eccbc70/README.md?plain=1#L14"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/efosamark/Uberhand-Overlay#readme",
+  "touches": {
+    "read": "6b9e794872f02e6f644484ec7469738e1eccbc70",
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

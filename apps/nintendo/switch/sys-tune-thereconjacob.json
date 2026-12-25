@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "sys-tune-thereconjacob",
+  "name": "sys-tune (TheReconJacob)",
+  "summary": "Plays music in the background",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 969341673,
+    "name": "TheReconJacob/sys-tune"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-tune-*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Plays MP3, FLAC and WAV files from the SD card",
+    "Is controlled from an overlay, without leaving the game",
+    "Can play only in the games you choose"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-tune"
+      ],
+      "adds": "Keeps the playlist after a restart, and can play as the console starts",
+      "quote": "A new option appears in the menu, allowing your playlist to automatically start playing when you turn your switch on",
+      "source": "https://github.com/TheReconJacob/sys-tune/blob/272e4f3a68df7b34e701737b581ede19e70af330/README.md?plain=1#L7"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/TheReconJacob/sys-tune#readme",
+  "touches": {
+    "read": "272e4f3a68df7b34e701737b581ede19e70af330",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

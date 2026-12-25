@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "light-is-green",
+  "name": "Light is Green",
+  "summary": "Client for Xbox cloud gaming",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1315206640,
+    "name": "elzerdodata/LIGH_IS_GREEN"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Light_is_Green-v*.nro"
+    }
+  ],
+  "needs": "A Microsoft account with a Game Pass plan that includes cloud gaming",
+  "know": "To be opened from a game, holding R.",
+  "features": [
+    "Up to 1080p",
+    "Shows the speed and delays of the stream over the game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "green-nx"
+      ],
+      "adds": "Sets the contrast, colours and brightness of the picture during a game",
+      "quote": "picture controls (Contrast, Saturation, Gamma, Brightness, and Temperature)",
+      "source": "https://github.com/elzerdodata/LIGH_IS_GREEN/blob/6405f5cfbf48ca60edc4b0358d9a7c3528bf5ba9/README.md?plain=1#L34"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/elzerdodata/LIGH_IS_GREEN#readme",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "simple-mod-alchemist",
+  "name": "Simple Mod Alchemist",
+  "summary": "Turns game mods on and off",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 993611013,
+    "name": "gtiersma/Simple_Mod_Alchemist"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "simple-mod-alchemist_v*.zip"
+    }
+  ],
+  "know": "Keep a copy of your mods: their files are moved, not copied.",
+  "features": [
+    "Sorts mods by group and by what they replace",
+    "Can pick mods at random",
+    "Brings over the mods of SimpleModManager"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "simple-mod-manager"
+      ],
+      "adds": "Moves the mods' files instead of copying them, so that changing is almost instant",
+      "quote": "This makes switching between large files seemingly instant.",
+      "source": "https://github.com/gtiersma/Simple_Mod_Alchemist/blob/303165d95239f0127a42cd5b4d0bdd0987824079/README.md?plain=1#L16"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/gtiersma/Simple_Mod_Alchemist#readme",
+  "reviewed": "2026-12-25"
+}

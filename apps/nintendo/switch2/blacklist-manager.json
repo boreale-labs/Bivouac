@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "blacklist-manager",
+  "name": "Blacklist Manager",
+  "summary": "Shows and changes the list of games the Switch 2 blocks",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1497099090,
+    "name": "WolfThatMoos/blacklist-tool"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "blacklist-manager.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Unblocks one game and leaves the rest of the list",
+    "Goes back to the original list"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "blacklist-tool"
+      ],
+      "adds": "Has screens and buttons, and says why a game is blocked",
+      "quote": "It does everything blacklist-tool does, with",
+      "source": "https://github.com/WolfThatMoos/blacklist-tool/blob/d8085b6995dbc3bbfa4ad66f6d27ec1dbdd27973/README.md?plain=1#L8"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/WolfThatMoos/blacklist-tool#readme",
+  "reviewed": "2026-12-25"
+}

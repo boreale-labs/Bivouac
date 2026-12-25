@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "sys-ftpd-next",
+  "name": "sys-ftpd-next",
+  "summary": "FTP server that runs in the background",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1280095618,
+    "name": "nyanpasu64/sys-ftpd"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sys-ftpd-next-*.zip"
+    }
+  ],
+  "features": [
+    "Starts with the console and takes little memory",
+    "Asks for a name and a password, to be set in its file"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sys-ftpd"
+      ],
+      "adds": "Does not run out of memory when many files are sent",
+      "quote": "Fix out-of-memory errors when transferring many files and folders (shrink TCP buffers before closing sockets)",
+      "source": "https://github.com/nyanpasu64/sys-ftpd/releases/tag/1.0.6"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

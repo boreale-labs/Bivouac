@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "switchfin-switch2",
+  "name": "Switchfin (Switch 2)",
+  "summary": "Client for a Jellyfin media server",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1460827624,
+    "name": "Lucaspec72/switchfin"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SwitchfinNX2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Occasional bugs are to be expected, says its author.",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "switchfin"
+      ],
+      "quote": "> **Nintendo Switch 2 build — unofficial AI-generated port**",
+      "source": "https://github.com/Lucaspec72/switchfin/blob/13e9778ca5efdd63d6a873825aa27b71ae3b2241/README.md?plain=1#L9"
+    }
+  ],
+  "shots_elsewhere": "https://github.com/Lucaspec72/switchfin#readme",
+  "reviewed": "2026-12-25"
+}

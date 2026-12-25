@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "mgba-switch2",
+  "name": "mGBA (Switch 2)",
+  "summary": "Game Boy, Game Boy Color and Game Boy Advance emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1457260262,
+    "name": "wowilookgood/mgba"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "mgba.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "mgba"
+      ],
+      "quote": "This fork is an unofficial Switch 2 homebrew build of [mGBA](https://github.com/mgba-emu/mgba) 0.10.5",
+      "source": "https://github.com/wowilookgood/mgba/blob/81fa9f4205b5c4256fe7c069540d6f3d7f399814/README.md?plain=1#L4"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
