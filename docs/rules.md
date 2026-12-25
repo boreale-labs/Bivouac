@@ -19,6 +19,7 @@ An index. It describes homebrew and links to the file its author published. It h
 
 - Programs whose source code is not public, however well known.
 - A published file that holds a commercial game or its code, keys, firmware, sigpatches or tickets. A port on a rebuilt engine that asks for the user's own files is accepted.
+- Tools made to fetch sigpatches, keys or copied games.
 - Shops of copied games: catalogues and download clients that list them, or come with the address of a site that offers them.
 - Malware, and programs that send data without saying so.
 
