@@ -20,6 +20,10 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | Path | Content |
 |---|---|
 | `template.html` | every page's frame |
+| `slim.html`, `frame.js` | the frame of the pages there are thousands of (sheets, authors), and what completes it: the menus once for each language ([Weight](#weight)) |
+| `rest.html` | the part of a sheet written once for every language |
+| `all.html` | every name of a console, for who has no script and for search engines |
+| `assets/once.js`, `assets/sheet.js` | what is written once, put in the page's language; the rest of a sheet |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what came out lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
@@ -47,9 +51,25 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
-- A list shows its first forty rows and the news about fifteen, the rest behind a button: the index is made to hold several hundred homebrews.
-- The camp's page is light: every homebrew, as a row and as a tile, comes after it from `camp/rows.json`, in the page's language. It is the site's own, not a format to read: other programs have `api/1/`.
-- Without script, a catalogue is the whole list and each page reads whole; only the camp needs one.
+- A list's page has its first forty rows; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days.
+- Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name. The scale in detail, the life, the notes and the file's facts need one, as the camp does.
+- An author has a page from two homebrews up. With one, the name leads to the GitHub account.
+
+## Weight
+
+GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page repeats, so a sheet's page only holds what must be read there, in each language: by a visitor in a hurry, a search engine, a link's preview, or someone without a script. The rest is written once:
+
+| File | Holds |
+|---|---|
+| `app/<id>/sheet.json` | the rest of a sheet (`rest.html`) and its mountains |
+| `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
+| `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
+| `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
+| `<language>/frame.js` | the header, the footer and the scripts of the slim pages |
+
+[`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
+
+`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, and stops at 85%, or when a homebrew weighs more than `EACH`. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
 ## When bivouac.boreale.dev is set
 

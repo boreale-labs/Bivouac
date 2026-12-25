@@ -150,9 +150,9 @@ def program(app: dict, summary: str, language: str, catalog: dict, site) -> str:
     """A sheet's: the program and where the page stands. No rating and no price: nobody gave any."""
     where, file = site.address(language, f"app/{app['id']}/"), max(app["files"], key=lambda one: one["date"])
     icon, repository = (app.get("pictures") or {}).get("icon"), app["repository"]
-    about = {"@type": "SoftwareApplication", "@id": f"{where}#program", "name": app["name"], "description": summary, "url": where, "inLanguage": html_lang(language),
+    about = {"@type": "SoftwareApplication", "name": app["name"], "description": summary, "url": where,
              "operatingSystem": ", ".join(CONSOLES[one["console"]].replace("\u00a0", " ") for one in app["files"]), "applicationCategory": catalog.get(f"cat_{app['category']}", app["category"]),
-             "softwareVersion": file["version"], "dateModified": file["date"], "downloadUrl": file["url"], "releaseNotes": file["page"], "sameAs": repository["url"],
+             "softwareVersion": file["version"], "dateModified": file["date"], "sameAs": repository["url"],
              "author": {**({"@type": "Organization"} if app.get("ours") else {}), "name": repository["name"].split("/")[0], "url": f"https://github.com/{repository['name'].split('/')[0]}"}}
     if icon:
         about["image"] = f"{site.url}{icon['file']}"
