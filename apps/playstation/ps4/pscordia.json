@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pscordia",
+  "name": "PSCordia",
+  "summary": "Chats and talks on Discord from the PS4, during games too",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1498467834,
+    "name": "sedsujim/PSCordia"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PSCordia-DAVE.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

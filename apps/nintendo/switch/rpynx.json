@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rpynx",
+  "name": "rpynx",
+  "summary": "Plays visual novels made with the Ren'Py engine, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1424460757,
+    "name": "nixentric/rpynx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "renpy-loader.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

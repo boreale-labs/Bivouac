@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-fs-mcp",
+  "name": "ps5-fs-mcp",
+  "summary": "Lets a program on the home network read and write the PS5's files",
+  "category": "network",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1510259449,
+    "name": "renan-marcel/ps5-fs-mcp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-fsd.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

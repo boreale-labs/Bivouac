@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nx2-shield",
+  "name": "NX2 Shield",
+  "summary": "Cuts every connection of the Switch 2 to Nintendo",
+  "category": "network",
+  "purposes": [
+    "update-blocker",
+    "dns-server"
+  ],
+  "repository": {
+    "id": 1504528538,
+    "name": "Pyro1992/nx2-shield"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-shield-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2026-12-25"
+}

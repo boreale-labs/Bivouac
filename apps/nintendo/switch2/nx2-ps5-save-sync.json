@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nx2-ps5-save-sync",
+  "name": "NX2 PS5 Save Sync",
+  "summary": "Moves a game's saves between a Switch 2 and a PS5 at home",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1492779793,
+    "name": "xiangpenpendexiaoye/nx2-ps5-save-sync"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ps5savesync.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

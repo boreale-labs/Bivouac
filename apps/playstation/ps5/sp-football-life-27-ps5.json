@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sp-football-life-27-ps5",
+  "name": "SP Football Life 2027",
+  "summary": "Runs the PC version of SP Football Life 2027, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1492364968,
+    "name": "youss17x/SP-FL-27-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA27027-*.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

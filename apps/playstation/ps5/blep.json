@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "blep",
+  "name": "blep",
+  "summary": "Installs packages on the PS5 from a link",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1510016746,
+    "name": "kemalsanli/blep"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "blep_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

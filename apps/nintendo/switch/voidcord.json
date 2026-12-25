@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "voidcord",
+  "name": "Voidcord",
+  "summary": "Gathers your Discord accounts and bots in one app",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1439000457,
+    "name": "B-loom/Voidcord"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Voidcord.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

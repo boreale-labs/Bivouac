@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "testcd-usb",
+  "name": "TestCD-USB",
+  "summary": "Checks that the PS4 can read a USB CD or DVD drive",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1506736571,
+    "name": "PapaGeekLab/TestCD-USB"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "TestCD-USB-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

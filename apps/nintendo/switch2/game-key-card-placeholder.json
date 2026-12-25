@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-key-card-placeholder",
+  "name": "Game-Key Card Placeholder",
+  "summary": "Adds an entry for a game-key card, so that its update can be installed",
+  "category": "system",
+  "purposes": [
+    "title-manager",
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1481559201,
+    "name": "Kupie/game-key-card-placeholder-installer"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "game-key-card-placeholder-installer.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

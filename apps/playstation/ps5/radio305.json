@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "radio305",
+  "name": "Radio305",
+  "summary": "Plays your own music on the car radio of Grand Theft Auto VI",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1492474954,
+    "name": "ZackBeal/radio305-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "radio305.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

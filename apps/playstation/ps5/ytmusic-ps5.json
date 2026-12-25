@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ytmusic-ps5",
+  "name": "ytmusic",
+  "summary": "Plays YouTube Music on the PS5",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1511277266,
+    "name": "fynnnnnnn/homebrew"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ytmusic_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

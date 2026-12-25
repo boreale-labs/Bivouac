@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nincomx",
+  "name": "NinComX",
+  "summary": "Reads comics and manga kept on the SD card",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1498285979,
+    "name": "haizenc/NinComX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nincomx.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hq-cash-control",
+  "name": "HQ Cash Control",
+  "summary": "Sets amounts of cash faster in Grand Theft Auto VI",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1498427794,
+    "name": "Amirreza-HQ/hq-cash-control"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "hq-cash-control-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

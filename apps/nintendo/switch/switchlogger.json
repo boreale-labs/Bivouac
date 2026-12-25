@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switchlogger",
+  "name": "SwitchLogger",
+  "summary": "A diary of the hours played, by day and by game",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1501270402,
+    "name": "J0taEme/SwitchLogger"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switchlogger.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

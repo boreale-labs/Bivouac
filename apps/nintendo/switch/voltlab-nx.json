@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "voltlab-nx",
+  "name": "VoltLab-NX",
+  "summary": "Shows the battery's health and the charger's power, and can limit the charge",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1509159251,
+    "name": "feliphexp/VoltLab-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "VoltLab-NX-v*-SD.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-file-manager",
+  "name": "Switch File Manager",
+  "summary": "Manages files in two panels: SD card, Google Drive and FTP",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1444170104,
+    "name": "TemudjinBR/switch-file-manager"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchFileManager.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

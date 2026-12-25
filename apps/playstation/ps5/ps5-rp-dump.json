@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-rp-dump",
+  "name": "PS5 RP Dump",
+  "summary": "Copies the parts of Remote Play in memory, for those who study it",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1491549948,
+    "name": "abhi245y/ps5-rp-dump"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "rp-dump.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

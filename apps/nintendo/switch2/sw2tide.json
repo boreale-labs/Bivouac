@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sw2tide",
+  "name": "SW2Tide",
+  "summary": "Plays music from TIDAL, with your own subscription",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1493130492,
+    "name": "Rodpad/SW2Tide"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2tide.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

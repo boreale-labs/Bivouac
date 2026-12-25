@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-savecloud",
+  "name": "PS5 SaveCloud",
+  "summary": "Backs up game saves when you quit, on a drive or Google Drive",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1506154734,
+    "name": "filipebsa19/PS5-SaveCloud"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-SaveCloud-Instalar.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

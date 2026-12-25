@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "switchlauncher",
+  "name": "SwitchLauncher",
+  "summary": "Sorts games and homebrew in folders, and manages files",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "file-manager",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1505021733,
+    "name": "Zumoly/SwitchLauncher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchLauncher.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ghbrowser-nx",
+  "name": "GHBrowser",
+  "summary": "Searches GitHub for homebrew, shows its page and downloads its files",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1505785338,
+    "name": "Ebush1yKoz/ghbrowser-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ghbrowser.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

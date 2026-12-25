@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dlmgr-techsociology",
+  "name": "PS5 Download Manager",
+  "summary": "Downloads files straight to the PS5, with a queue, from a web page",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1452657409,
+    "name": "Techsociology/ps5_download_manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "dlmgr_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switchlink",
+  "name": "SwitchLink",
+  "summary": "Plays your computer's Steam games on the Switch, over the network",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1488759172,
+    "name": "Onizuk0/switchlink"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switchlink.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

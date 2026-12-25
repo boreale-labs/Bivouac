@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ai1-emu",
+  "name": "AI1 Emu",
+  "summary": "Plays games from many consoles, in one library with covers",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-game-boy",
+    "emulator-n64",
+    "emulator-gamecube"
+  ],
+  "repository": {
+    "id": 1470702963,
+    "name": "BigBubbaLewis/AI1-Emu"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AI1-Emu-v*-Switch-Package.zip"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

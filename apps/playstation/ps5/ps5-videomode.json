@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-videomode",
+  "name": "PS5 Video Mode",
+  "summary": "Sets the resolution and refresh rate of the picture, from a web page",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1494312349,
+    "name": "QuasyStellar/ps5-videomode"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "videomode.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

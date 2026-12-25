@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "preterna",
+  "name": "Preterna",
+  "summary": "Moves the console between Nintendo's servers and the Lanterna test server",
+  "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
+  "repository": {
+    "id": 1502150204,
+    "name": "lanterna-net/preterna"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "preterna.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

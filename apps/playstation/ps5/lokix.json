@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lokix",
+  "name": "LOKIX",
+  "summary": "Translates games: takes out their texts and puts the translation back",
+  "category": "mods",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1508324936,
+    "name": "tekinberkay53-pixel/LOK-X"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "LOKIX.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

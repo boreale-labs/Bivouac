@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dockview-go",
+  "name": "DockView Go",
+  "summary": "Shows the game you play on Discord, without a computer",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1509405654,
+    "name": "MelodiKnight/DockView-Go"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "dockview-go.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

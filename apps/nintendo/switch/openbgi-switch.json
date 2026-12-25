@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "openbgi-switch",
+  "name": "OpenBGI",
+  "summary": "Plays visual novels made with the BGI engine, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1456711178,
+    "name": "postskt/openbgi-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bgi.nro"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

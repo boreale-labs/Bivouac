@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "juicebox-ps4",
+  "name": "JuiceBox",
+  "summary": "Plays Juice WRLD's music, radio and lyrics, during games too",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1499874500,
+    "name": "kazunull/JuiceBox"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "JuiceBox-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

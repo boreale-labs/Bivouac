@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ps5darwin",
+  "name": "PS5Darwin",
+  "summary": "Tries to run the base of the iPhone's system on the PS5",
+  "repository": {
+    "id": 1503246685,
+    "name": "aarvsn/PS5Darwin"
+  },
+  "reviewed": "2026-12-25",
+  "consoles": [
+    "ps5"
+  ],
+  "missing": [
+    "Never tried on a real console"
+  ],
+  "quote": "Implemented but untested on console.",
+  "source": "https://github.com/aarvsn/PS5Darwin/blob/8b4d3168b8062c81ef020da3728c18a71a151332/README.md?plain=1"
+}

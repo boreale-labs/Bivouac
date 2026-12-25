@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "as5-launcher",
+  "name": "AS5 Launcher",
+  "summary": "Gives the PS4 a home screen in the style of the PS5",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1503760852,
+    "name": "kkaixzz/as5-launcher"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-NGLN00001_00-NGLAUNCHER000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

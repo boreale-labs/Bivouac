@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "spacerangershd-nx2",
+  "name": "Space Rangers HD",
+  "summary": "Plays Space Rangers HD: A War Apart with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1504693163,
+    "name": "byizmysh/NX2-SpaceRangersHD"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NX2-SpaceRangersHD-v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

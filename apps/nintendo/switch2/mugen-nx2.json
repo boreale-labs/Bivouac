@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mugen-nx2",
+  "name": "Mugen NX2",
+  "summary": "Runs fighting games made for the MUGEN engine",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1507590511,
+    "name": "MEGASLAVMAN/Mugen-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Mugen-NX2.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

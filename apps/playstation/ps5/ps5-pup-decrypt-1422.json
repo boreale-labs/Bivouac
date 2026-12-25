@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps5-pup-decrypt-1422",
+  "name": "PS5 PUP Decrypt 14.22",
+  "summary": "Opens the PS5's own 14.22 update file, for those who study the system",
+  "category": "system",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1510074628,
+    "name": "skydoy/ps5-1422-pup-decrypt-unpack"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pup1422_decrypt_unpack.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

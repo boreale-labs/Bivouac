@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wings",
+  "name": "Wings",
+  "summary": "Browses, downloads and installs from the sources you add",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1414746395,
+    "name": "LaRazaDelSol/wings-app"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99178-Alternative.zip",
+      "kind": "app"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

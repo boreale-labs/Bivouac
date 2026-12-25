@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lichess-ps4",
+  "name": "Lichess",
+  "summary": "Plays chess on Lichess: puzzles, online games and the computer",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1509518936,
+    "name": "KhageshVaidya/lichess-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Lichess-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-home",
+  "name": "PS5 Home",
+  "summary": "Gathers the console's web pages in one, with icons and favourites",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1485373633,
+    "name": "Eduruiz/ps5-home"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-home-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

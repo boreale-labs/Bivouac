@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tower-of-slop",
+  "name": "Tower of Slop",
+  "summary": "Plays Tower of Heaven with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1464891194,
+    "name": "oracleofseasons/tower-of-slop"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "tower-of-slop-switch2.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

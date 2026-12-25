@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "onionhen-mod",
+  "name": "OnionHEN Mod",
+  "summary": "OnionHEN with a fuller display of the console's figures over games",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "homebrew-enabler",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1481684537,
+    "name": "windystrife/onionhen-mod"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "onionhen-mod-*.elf",
+      "kind": "elf"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "OnionHEN",
+        "url": "https://github.com/aydencharles/onionHEN"
+      },
+      "adds": "A bar over games whose figures you choose, such as resolution and memory",
+      "quote": "This fork adds a field-driven in-game overlay to OnionHEN",
+      "source": "https://github.com/windystrife/onionhen-mod/blob/9bbe7270cfc7ac8acad6ba8af34fb91e62257ee0/README.md?plain=1#L64"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

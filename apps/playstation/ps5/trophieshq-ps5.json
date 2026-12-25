@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trophieshq-ps5",
+  "name": "TrophiesHQ",
+  "summary": "Sends the trophies you win to the TrophiesHQ site",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1501336703,
+    "name": "TrophiesHQ/trophieshq-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "instalar-conquistas.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

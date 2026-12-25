@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "fliperama-ps4",
+  "name": "Fliperama",
+  "summary": "Plays retro games in one menu, with profiles and a mode for children",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-game-boy",
+    "for-children"
+  ],
+  "repository": {
+    "id": 1492623916,
+    "name": "PapaGeekLab/Fliperama"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Fliperama-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

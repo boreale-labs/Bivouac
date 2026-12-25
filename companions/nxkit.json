@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "nxkit",
+  "name": "NXKit",
+  "summary": "Starts a Switch over USB, opens its backups and handles its packages",
+  "repository": {
+    "id": 813429424,
+    "name": "acheronfail/nxkit"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nxkit-*-windows-amd64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "NXKit-*-macos-arm64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "nxkit-*-linux-amd64.zip"
+    }
+  ],
+  "serves": [
+    "switch"
+  ],
+  "warns": [
+    "keys"
+  ]
+}

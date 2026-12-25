@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "leonida-enhanced-edition",
+  "name": "Leonida Enhanced Edition",
+  "summary": "Fixes and small comforts for Grand Theft Auto VI",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1499122314,
+    "name": "lowbit/leonida-enhanced-edition"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "leonida-ee.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

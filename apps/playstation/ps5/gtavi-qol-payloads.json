@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gtavi-qol-payloads",
+  "name": "GTA VI QoL Payloads",
+  "summary": "Changes a character's face and build in Grand Theft Auto VI while it runs",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1486440175,
+    "name": "bemfavivaEC807E52/gtavi-ps5-qol-payloads"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "mandy-face-only.elf",
+      "kind": "elf"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "optimenu-ps4",
+  "name": "OptiMenu",
+  "summary": "Adds a menu of cheats to Grand Theft Auto V, version 1.57",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1509042340,
+    "name": "OptiTronOffical/OptiMenu"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "OptiMenu-Classic.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

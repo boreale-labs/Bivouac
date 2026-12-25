@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bh2002-nx",
+  "name": "Beach Head 2002",
+  "summary": "Plays Beach Head 2002 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1509815997,
+    "name": "Bonanno1234/BH2002-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "BH2002-NX-v*-EN-GitHubRelease.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nss-golf-overlay",
+  "name": "NSS Golf Overlay",
+  "summary": "Picks the hole, layout and wind to practise golf in Nintendo Switch Sports",
+  "category": "overlays",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1506055108,
+    "name": "azalea-w/nss-golf-overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nss-golf-overlay.ovl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

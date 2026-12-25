@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "orpheus-player",
+  "name": "Orpheus",
+  "summary": "A music player with a click wheel, like an old iPod",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1469509128,
+    "name": "Leon-Ning-san/OrpheusPlayer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Orpheus-v*-Switch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

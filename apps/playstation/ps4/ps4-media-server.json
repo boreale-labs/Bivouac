@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps4-media-server",
+  "name": "PS4 Media Server",
+  "summary": "Shares videos kept on the PS4 with any device's browser",
+  "category": "media",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1510612012,
+    "name": "OptiTronOffical/ps4-mediaserver"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ps4-media-server.bin",
+      "kind": "bin"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switchess",
+  "name": "SwitChess",
+  "summary": "A chess game for the Switch",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1506534271,
+    "name": "lucarchives/SwitChess"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitChess-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

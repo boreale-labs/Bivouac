@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mcmods-ps4",
+  "name": "McMods",
+  "summary": "Installs add-ons, textures and mods for Minecraft on the PS4",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1509325696,
+    "name": "Mur3ed/McMods-Ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "McMods.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

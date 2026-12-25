@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tessel-ps4",
+  "name": "Tessel",
+  "summary": "Runs Minecraft Java Edition on the PS4, from your own copy",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1503839227,
+    "name": "MaCHeaMaRoBi/tessel"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-TESS00001_00-TESSEL0000000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

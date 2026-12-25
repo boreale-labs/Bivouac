@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "dcord-ps4",
+  "name": "Dcord for PS4",
+  "summary": "Discord on the PS4: messages, and voice during games",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1511397811,
+    "name": "Bib5/dcord-ps4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Dcord-PS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "dcord",
+        "url": "https://github.com/abhi245y/dcord"
+      },
+      "quote": "An unofficial PS4 port of",
+      "source": "https://github.com/Bib5/dcord-ps4/blob/726eeb9f786daeecbdf4653d6a67b3b0f49fd6a6/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
