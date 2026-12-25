@@ -151,6 +151,39 @@ class Pick(unittest.TestCase):
         self.assertEqual([one["prerelease"] for one in named][:2], [True, False])
 
 
+class Hidden(unittest.TestCase):
+    """GitHub answers null in place of a file whose downloads it does not say."""
+
+    def asked(self, again: dict, rest) -> dict:
+        whole, queries = {"data": {"r0": repository(None, release("v2", None), release("v1", asset("lamp-1.nro", nro())))}}, []
+
+        def ask(url, body=None, **_):
+            if "/graphql" not in url:
+                if isinstance(rest, Exception):
+                    raise rest
+                return rest
+            queries.append(body["query"])
+            return whole if "downloadCount" in body["query"] else json.loads(json.dumps(again))
+        with mock.patch.object(collect, "ask", side_effect=ask), mock.patch.object(collect, "room", return_value=True), mock.patch("builtins.print"):
+            found = collect.repositories(["someone/lamp"])["someone/lamp"]
+        self.assertEqual(len(queries), 2)
+        return found
+
+    def test_the_file_is_asked_without_them_and_they_come_from_the_other_api(self):
+        file = {key: value for key, value in asset("lamp-2.nro", nro()).items() if key != "downloadCount"}
+        again = {"data": {"r0": repository(release("v2", file))}}
+        found = self.asked(again, [{"assets": [{"browser_download_url": file["downloadUrl"], "download_count": 40}]}])
+        self.assertEqual(collect.pick(found["releases"]["nodes"], "lamp-*.nro")[1]["downloadCount"], 40)
+        found = self.asked(again, OSError())
+        self.assertIsNone(collect.pick(found["releases"]["nodes"], "lamp-*.nro")[1]["downloadCount"])
+        self.assertEqual(collect.popularity.assets(found), [])
+
+    def test_what_stays_hidden_is_left_out(self):
+        found = self.asked({"data": None}, [])
+        self.assertEqual([one["tagName"] for one in found["releases"]["nodes"]], ["v2", "v1"])
+        self.assertEqual(collect.pick(found["releases"]["nodes"], "lamp-*.nro")[0]["tagName"], "v1")
+
+
 class Collect(unittest.TestCase):
     def test_a_failure_keeps_the_last_facts_unless_the_repository_is_gone(self):
         last = {"lamp": {"id": "lamp", "files": []}}

@@ -25,9 +25,9 @@ BESIDE = re.compile(r"\.(sha\d+(sum)?|md5|asc|sig|minisig|blockmap|ya?ml|json|tx
 
 
 def assets(repository: dict) -> list[tuple[dict, dict]]:
-    """Each file of the releases GitHub gave, with its release. GitHub answers null for one it cannot show."""
+    """Each file of the releases GitHub gave, with its release, but those whose downloads it did not say."""
     return [(release, asset) for release in filter(None, repository["releases"]["nodes"]) if not release["isDraft"] and release["publishedAt"]
-            for asset in filter(None, release["releaseAssets"]["nodes"])]
+            for asset in filter(None, release["releaseAssets"]["nodes"]) if asset["downloadCount"] is not None]
 
 
 def share(repository: dict, patterns: list[str]) -> float:

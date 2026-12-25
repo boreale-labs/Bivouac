@@ -65,6 +65,7 @@ UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiab
 QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner owner{__typename login ... on User{databaseId} ... on Organization{databaseId}} url isArchived pushedAt stargazerCount
 licenseInfo{spdxId} releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{tagName url publishedAt
 isPrerelease isDraft description releaseAssets(first:60){nodes{name size downloadUrl digest updatedAt downloadCount}}}}}"""
+COUNT = " downloadCount"
 
 
 class Problem(Exception):
@@ -85,9 +86,44 @@ def repositories(names: list[str], what: str = QUERY, releases: int = RELEASES, 
         missing = {str(error.get("path", [""])[0]) for error in answer.get("errors", []) if error.get("type") == "NOT_FOUND"}
         for i, name in enumerate(batch):
             repository = (answer.get("data") or {}).get(f"r{i}")
+            if repository and holes(repository):
+                said = {error.get("message", "") for error in answer.get("errors", []) if str(error.get("path", [""])[0]) == f"r{i}"}
+                print(f"{name}: GitHub hid a release file ({'; '.join(sorted(said)) or 'no reason given'}), asked again")
+                repository = mend(name, repository, what, releases)
             if repository or f"r{i}" in missing:
                 found[name] = repository
     return found
+
+
+def holes(repository: dict) -> bool:
+    """Whether GitHub answered null in place of a release or of a file."""
+    nodes = repository["releases"]["nodes"]
+    return None in nodes or any(None in release["releaseAssets"]["nodes"] for release in nodes)
+
+
+def mend(name: str, repository: dict, what: str, releases: int) -> dict:
+    """The same repository with its files. For a few, GitHub's GraphQL hides a file whose downloads are asked for: it is asked
+    without them, and they come from its other API. What is still null is left out; a count not given is None."""
+    if COUNT in what:
+        try:
+            again = ask(f"{API}/graphql", {"query": "{" + what.replace(COUNT, "") % (0, *map(json.dumps, name.split("/")), releases) + "}"})
+            repository = (again.get("data") or {}).get("r0") or repository
+        except (OSError, ValueError):
+            pass
+    nodes = repository["releases"]["nodes"] = [release for release in repository["releases"]["nodes"] if release]
+    for release in nodes:
+        release["releaseAssets"]["nodes"] = [asset for asset in release["releaseAssets"]["nodes"] if asset]
+    counts = {}
+    if COUNT in what and room():
+        try:
+            counts = {asset["browser_download_url"]: asset["download_count"]
+                      for release in ask(f"{API}/repos/{name}/releases?per_page={releases}") for asset in release["assets"]}
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    for release in nodes:
+        for asset in release["releaseAssets"]["nodes"]:
+            asset.setdefault("downloadCount", counts.get(asset["downloadUrl"]))
+    return repository
 
 
 def pick(releases: list[dict], pattern: str) -> tuple[dict, dict]:
