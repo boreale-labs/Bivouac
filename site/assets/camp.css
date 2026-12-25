@@ -110,6 +110,7 @@
 .arrived { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 2px 20px; margin: 10px 0 0; padding: 0; list-style: none; }
 .tucked > .arrived { margin-top: 0; }
 .arrived a { display: flex; align-items: center; gap: 12px; min-height: 52px; color: var(--text); font-weight: 500; line-height: 1.25; text-decoration: none; }
+.arrived-lists { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 12px 0 0; padding: 0; list-style: none; } .arrived-lists [hidden] { display: none; }
 .arrived span { min-width: 0; overflow-wrap: anywhere; }
 :is(.arrived, .turns) .tile { width: 36px; height: 36px; padding: 3px; border-radius: 10px; } :is(.arrived, .turns) .tile.logo { padding: 0; }
 @media (hover: hover) { .arrived a:hover span, .turns a:hover { text-decoration: underline; text-underline-offset: 0.2em; } }
