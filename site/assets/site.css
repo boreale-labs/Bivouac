@@ -31,7 +31,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 @keyframes b-waking { 0%, 24% { opacity: 0; } 34%, 86% { opacity: 1; } 96%, 100% { opacity: 0; } }
 
 /* The search under the title: the console, then the words. */
-.finder { display: grid; justify-items: center; gap: 14px; width: min(100%, 660px); }
+.finder { display: grid; justify-items: center; gap: 14px; width: min(100%, 920px); }
 .finder-words { display: flex; align-items: center; gap: 8px; width: 100%; padding: 7px; border: 1px solid var(--edge); border-radius: 999px; background: var(--menu); box-shadow: var(--card-shadow); }
 .finder-words .button { flex: none; min-height: 46px; padding-inline: 24px; }
 .finder-words input, .filters-words input { flex: 1; width: 100%; min-width: 0; min-height: 46px; padding: 0 12px 0 20px; border: 0; border-radius: 999px; outline: none; background: none; color: var(--text); font: 500 1.0625rem var(--body); -webkit-appearance: none; appearance: none; }
@@ -63,6 +63,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .pick a[aria-current] { background: var(--action); color: var(--action-text); }
 @media (hover: hover) { .pick a:not([aria-current]):hover { background: var(--hover); } }
 .hero-inner .pick { margin-top: 20px; }
+.finder .pick { justify-content: center; }
 @media (max-width: 30em) { .pick :is(span, a) { padding-inline: 14px; } }
 :is(.pick, .chip, .only) input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .pick input:checked + span { background: var(--action); color: var(--action-text); }
