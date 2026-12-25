@@ -295,12 +295,19 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
     own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"]},
-           "drawn": {"tent": art.alone(), **{f"peak-{at}": art.peak(at) for at in range(4)}}, "scripts": ["boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
+           "drawn": {f"peak-{at}": art.peak(at) for at in range(4)}, "audience": site.audience("@root@"),
+           "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
+           # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
+           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
 # The looks a page has of its own, after the site's.
 STYLES = {"camp": ("camp",), "news": ("camp",), "card": ("camp", "card"), "compare": ("camp", "compare"), "list": ("compare",), "sheet": ("sheet",), "aside": ("aside",)}
+
+
+# What a slim page loads in one file, slim.css, in this order.
+SLIM_STYLES = ("boreale", "landscape", "site", "search", "sheet")
 
 
 @functools.lru_cache(maxsize=None)
@@ -319,14 +326,15 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     hidden = lost or os.environ.get("SITE_NOINDEX") == "1"
     # The other languages of a slim page are in the sitemap. In English they are in the page too: lang.js reads them there.
     indexing = site.indexing(language, path, hidden) if hidden or not slim or language == "en-US" else f'<link rel="canonical" href="{site.address(language, path)}">'
+    image = values.get("share_image") or (share.card(f"{site.url}assets/social/{language}.jpg") if slim else site.share_image(language, catalog["title_home"]))
     own = {
         **values, "lang": html_lang(language), "root": root, "home": home, "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
-        "og_locale": boreale.OG_LOCALES[language], "share_image": values.get("share_image") or site.share_image(language, catalog["title_home"]),
+        "og_locale": boreale.OG_LOCALES[language], "share_image": image,
         "indexing": indexing, "theme": landscape.theme(root if page == "home" else None),
         "skip": site.skip(catalog), "hero": values["hero"], "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root),
         "styles": "".join(f'<link rel="stylesheet" href="{root}assets/{name}.css">' for name in STYLES.get(page, ())),
-        "extra": values.get("extra", ""),
+        "extra": values.get("extra", ""), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
     }
@@ -335,7 +343,9 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     everything = ChainMap(own, catalog)
     body = template(f"{page}.html")
     own["body"] = fill(body, everything) if body else ""
-    return site.links_out(fill(template("slim.html" if slim else "template.html"), everything))
+    whole = site.links_out(fill(template("slim.html" if slim else "template.html"), everything))
+    # Thousands of pages: no indent and no empty line.
+    return re.sub(r"\s*\n\s*", "\n", whole) if slim else whole
 
 
 def pictures(out: Path, index: dict, data: Path) -> None:
@@ -364,9 +374,11 @@ def sitemaps(out: Path, site: boreale.Site, paths: list) -> None:
                                      + "".join(f"  <sitemap><loc>{site.url}{name}</loc></sitemap>\n" for name in names) + "</sitemapindex>\n", encoding="utf-8")
 
 
-def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict) -> set:
+def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict, known: dict) -> set:
     """What every language shares (once.py): the rest of each sheet, its feed and the rows of the lists; the keys of the texts they ask for."""
     words = once.Words(catalog)
+    # links_out() reads what comes before <main> as the menu.
+    linked = lambda html: site.links_out(f"<main>{html}").removeprefix("<main>")   # noqa: E731
     for app in index["apps"]:
         path = f"app/{app['id']}/"
         (out / path).mkdir(parents=True, exist_ok=True)
@@ -374,8 +386,9 @@ def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict) -> s
         (out / path / "feed.xml").write_text(releases.feed(site, [app], "en-US", catalog, {}, f"{path}feed.xml", path, f"{app['name']} · Bivouac", changes=index["journal"]["changes"]), encoding="utf-8")
         parts = sheet_page.rest(app, index, once.EVERY, words, once.HOME, site.url, releases.address(f"{site.url}{path}feed.xml", words))
         rest = fill(template("rest.html"), ChainMap({**parts, "home": once.HOME, "root": once.ROOT}, words))
-        # links_out() reads what comes before <main> as the menu.
-        lists.write(out / path / "sheet.json", {"land": art.land(app["id"], lit(app)), "rest": site.links_out(f"<main>{rest}").removeprefix("<main>")})
+        lists.write_small(out / path / "sheet.json.gz", {"land": art.land(app["id"], lit(app)), "top": {name: linked(parts[name]) for name in sheet_page.TOP if parts[name]}, "rest": linked(rest), "said": sheet_page.told(app, index, known)})
+    for name, one in relations_page.paged(index).items():
+        lists.write_small(out / "author" / name / "sheet.json.gz", {"rest": linked(relations_page.author_lists(one, once.EVERY, words, {}, once.HOME))})
     for console in CONSOLES:
         if on(index["apps"], console):
             lists.write(out / "apps" / console / "rows.json", {"apps": lists.rows(index, console, words)})
@@ -450,7 +463,8 @@ def in_language(language: str) -> None:
         path, summary, title = f"app/{app['id']}/", words.get(app["summary"], app["summary"]), f"{app['name']} · Bivouac"
         write("sheet", path, lambda home: sheet_page.page(app, index, language, catalog, words, home),
               title, f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.",
-              extra=releases.discover(up(path) + ("../" if folder(language) else ""), f"{path}feed.xml", title) + open_data.program(app, summary, language, catalog, site),
+              # Its feed and its facts for search engines are in English whatever the page: they are said once.
+              extra="" if folder(language) else releases.discover(up(path), f"{path}feed.xml", title) + open_data.program(app, summary, language, catalog, site),
               image=share.meta(site, app) if app["id"] in shared else "")
 
 
@@ -466,6 +480,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
+    (out / "assets" / "slim.css").write_text("\n".join((out / "assets" / f"{name}.css").read_text(encoding="utf-8") for name in SLIM_STYLES), encoding="utf-8")
     shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
     pictures(out, index, data)
     card_page.publish(out, index)
@@ -479,7 +494,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     shared = share.draw(out, index, run)
     if side:
         side.shutdown()
-    WORK.update(out=out, index=index, site=site, versions=versions, catalogs=catalogs, known=known, shared=shared, used=written_once(out, index, site, catalogs["en-US"]))
+    WORK.update(out=out, index=index, site=site, versions=versions, catalogs=catalogs, known=known, shared=shared, used=written_once(out, index, site, catalogs["en-US"], known))
     if side:
         with ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) as side:
             list(side.map(in_language, CODES))

@@ -50,15 +50,11 @@
     }
   };
 
-  const ready = (inside) => { recent(inside); copies(inside); tiles(inside); };
-  ready(document);
-  // What comes after the page: a row of a list, the rest of a sheet (once.js).
-  document.addEventListener("rows", (event) => ready(event.detail));
-
   // A capture, whole, over the page: the arrows, the keys or a finger go to the next one, a press beside it closes it.
-  const shots = document.querySelector("#shots");
-  const links = shots ? all("a.shot", shots) : [];
-  if (links.length && window.HTMLDialogElement) {
+  const captures = (inside) => {
+    const shots = inside.querySelector("#shots");
+    const links = shots ? all("a.shot", shots) : [];
+    if (!links.length || !window.HTMLDialogElement) return;
     const viewer = document.createElement("dialog");
     const picture = document.createElement("img");
     const said = document.createElement("div");
@@ -107,7 +103,12 @@
       show(index);
       viewer.showModal();
     }));
-  }
+  };
+
+  const ready = (inside) => { recent(inside); copies(inside); tiles(inside); captures(inside); };
+  ready(document);
+  // What comes after the page: a row of a list, the rest of a sheet (once.js).
+  document.addEventListener("rows", (event) => ready(event.detail));
 
   // A console's list is the console chosen, from there too.
   for (const link of all("nav.pick a")) link.addEventListener("click", () => kept.set(link.dataset.console));

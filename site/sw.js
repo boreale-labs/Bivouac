@@ -5,7 +5,7 @@
 const NAME = "bivouac-camp";
 const ROOT = new URL("./", location.href);
 const WAIT = 4000;          // ms without an answer before a page is taken from the copy, when there is one
-const PARTS = /\/(?:assets|pictures)\/|\/(?:frame\.js|words\.json|sheet\.json|camp\.webmanifest)$/;
+const PARTS = /\/(?:assets|pictures)\/|\/(?:frame\.js|words\.json|sheet\.json(?:\.gz)?|camp\.webmanifest)$/;
 
 const copyOf = (address) => caches.match(address, { cacheName: NAME }).catch(() => undefined);
 const kept = async () => {

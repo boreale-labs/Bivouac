@@ -10,9 +10,8 @@ from pathlib import Path
 
 import boreale_site as boreale
 import site_art as art
-from boreale_site import attribute
 from colours import GROUND, LIGHT, SOFT, TEXT, night
-from site_parts import CONSOLES, lit, text
+from site_parts import CONSOLES, lit
 
 try:
     from PIL import Image, ImageDraw, ImageFont
@@ -20,18 +19,19 @@ except ImportError:
     Image = None
 
 WIDE, HIGH = boreale.SHARE_SIZE
-SHOWN = (1024, 512)         # what is written, from what is drawn: a card is no wider on a phone or on a screen
-QUALITY = 68                # of the JPEG: flat colours stand it, and there is one for each homebrew
+SHOWN = (800, 400)          # what is written, from what is drawn: a large card asks for 600 pixels of width
+QUALITY = 52                # of the JPEG: flat colours stand it, and there is one for each homebrew
 LAND = 470                  # where the ground starts
 FONTS = Path(boreale.__file__).resolve().parent.parent / "assets" / "fonts"
 
 
 def meta(site: boreale.Site, app: dict) -> str:
-    """The <meta>s, like Site.share_image()'s."""
-    return "\n".join(f'<meta {kind}="{key}" content="{value}">' for kind, key, value in (
-        ("property", "og:image", f"{site.url}share/{app['id']}.jpg"),
-        ("property", "og:image:width", SHOWN[0]), ("property", "og:image:height", SHOWN[1]),
-        ("property", "og:image:alt", attribute(text(f"{app['name']} · {', '.join(CONSOLES[one['console']] for one in app['files'])}"))), ("name", "twitter:card", "summary_large_image")))
+    """The <meta>s, the two that a card needs: each is written fifteen times for each homebrew."""
+    return card(f"{site.url}share/{app['id']}.jpg")
+
+
+def card(address: str) -> str:
+    return f'<meta property="og:image" content="{address}">\n<meta name="twitter:card" content="summary_large_image">'
 
 
 @functools.lru_cache(maxsize=None)

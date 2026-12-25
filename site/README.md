@@ -23,7 +23,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `slim.html`, `frame.js` | the frame of the pages there are thousands of (sheets, authors), and what completes it: the menus once for each language ([Weight](#weight)) |
 | `rest.html` | the part of a sheet written once for every language |
 | `all.html` | every name of a console, for who has no script and for search engines |
-| `assets/once.js`, `assets/sheet.js` | what is written once, put in the page's language; the rest of a sheet |
+| `assets/once.js`, `assets/sheet.js`, `assets/inflate.js` | what is written once, put in the page's language; the rest of a sheet or an author; what opens it in an old Safari |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what changed lately, the risks first, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
@@ -76,7 +76,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. A risk is told in the results before the level. A slip of the finger is forgiven only when no word starts as it was typed.
 - `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
 - What is looked for is never sent: it is at most in the address, after the `#`.
-- Without script, a sheet has its name, its risks, its answer, its download, its captures, what it does and the way to those like it; a list has its first rows and the page of every name; the search's button leads to the catalogue. The scale in detail, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
+- Without script, a sheet has its name, its risks, its answer, its download, its source, what it does, its forks and what replaces it (in English, those like it too); an author has their homebrews, each with what it does; a list has its first rows and the page of every name; the search's button leads to the catalogue. The captures, the numbers, the level and its scale, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
 
 - A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the level and the risk are the other orders.
@@ -149,18 +149,22 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 | File | Holds |
 |---|---|
-| `app/<id>/sheet.json` | the rest of a sheet (`rest.html`) and its mountains |
+| `app/<id>/sheet.json.gz` | the rest of a sheet: its captures, its numbers, its level, `rest.html`, and its mountains |
+| `author/<name>/sheet.json.gz` | an author's homebrews, as cards |
+| `assets/slim.css` | the five style sheets of these pages, in one: one address to repeat, not five |
 | `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
 | `news/notes.json` | the authors' notes on the latest releases, as they wrote them |
 | `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
 | `<language>/risks.json` | the documented risks and how to be safe, for the camp |
 | `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
-| `<language>/frame.js` | the header, the footer and the scripts of the slim pages |
+| `<language>/frame.js` | the header, the footer, the scripts and the audience counter of the slim pages, and the part of their `<head>` that no search engine nor link preview reads |
 
 [`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
 
-`check_site.py` weighs the site as the archive sent to Pages holds it and says what 3,000 homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
+`sheet.json.gz` is compressed in the site itself: GitHub Pages compresses what it sends, not what it stores. The browser opens it (`DecompressionStream`), or `assets/inflate.js` does for Safari before 16.4. Until it is there, `sheet.css` keeps the room of what is to come at the top of a sheet, so that nothing moves under a finger.
+
+`check_site.py` adds up the site's files, as GitHub counts a published site, and says what `AIM` homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
 
 ## The first address
 
