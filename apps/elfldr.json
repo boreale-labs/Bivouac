@@ -20,5 +20,18 @@
     "Stays on while you play and after rest mode",
     "Keeps running when a program crashes"
   ],
+  "touches": {
+    "read": "569a642092ede64a5fc15f5f859d810bc20fe6e3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "elfldr.c#L220"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "socksrv.c#L329"
+    }
+  },
   "reviewed": "2026-12-25"
 }

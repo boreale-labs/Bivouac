@@ -21,6 +21,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import boreale_site as boreale  # noqa: E402
+import quality_page  # noqa: E402
 import site_art as art  # noqa: E402
 import sheet_page  # noqa: E402
 from boreale_site import CODES, LANGUAGES, attribute, fill, folder, html_lang, landscape  # noqa: E402
@@ -171,6 +172,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["apps_for"].replace("{console}", CONSOLES[console])}</h1>\n    <p class="lede">{lede}</p>\n    {console_links(console, index["apps"], catalog, home)}\n  </section>',
         "console": console, "only": only, "search_field": search_field(catalog), "chips": choice,
+        "quality_filters": quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{len(apps)}</b>"),
         "found_words": attribute(catalog["found"]),
         "list": listing(by_date(apps, console), language, catalog, known, home, level=2, console=console),
@@ -234,7 +236,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
                                    links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}#new"), ("nav_how", f"{home}how/")],
                                    cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "how": "nav_how"}.get(page)),
         "footer": landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}#new"), (catalog["nav_how"], f"{home}how/"), (catalog["nav_add"], f"{home}yours/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["nav_new"], f"{home}#new"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
                                          (catalog["footer_data"], f"{GITHUB}/blob/main/docs/format.md"), (catalog["footer_issue"], f"{GITHUB}/issues")])]),
     }
@@ -267,7 +269,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     boreale.copy_assets(out)
     pictures(out, index, data)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "how/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), "how/", "quality/", "yours/", *(f"app/{app['id']}/" for app in index["apps"])]
     for language, _, _, _ in LANGUAGES:
         catalog, words = catalogs[language], known[language]
 
@@ -284,6 +286,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
             words_of = lambda key: catalog[key].replace("{console}", CONSOLES[console])   # noqa: B023, E731
             write("list", f"apps/{console}/", lambda home: list_page(index, console, language, catalog, words, home), f'{words_of("apps_for")} · Bivouac', words_of("description_list"))
         write("how", "how/", lambda home: how_page(catalog), catalog["title_how"], catalog["how_lede"])
+        write("quality", "quality/", lambda home: quality_page.page(index, catalog, home), catalog["qual_page_title"], catalog["qual_lede"])
         write("yours", "yours/", lambda home: yours_page(index, catalog, home), catalog["title_own"], catalog["own_lede"])
         write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")
         for app in index["apps"]:
@@ -296,6 +299,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
         catalogs["en-US"]["title_home"], catalogs["en-US"]["description_home"], {code: catalogs[code]["description_home"] for code in CODES},
         [("index.json", "https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json", "the whole index, made again every day"),
          ("Its format", f"{GITHUB}/blob/main/docs/format.md", "the fields of index.json"),
+         ("The quality scale", f"{GITHUB}/blob/main/docs/quality.md", "the levels, their rules and the risks"),
          ("The rules", f"{GITHUB}/blob/main/docs/rules.md", "what is listed, what is not, and what a sheet claims")]), encoding="utf-8")
     shutil.copy(SITE / "assets" / "favicon.ico", out / "favicon.ico")      # asked for at the root by old browsers
     (out / ".nojekyll").write_text("", encoding="utf-8")

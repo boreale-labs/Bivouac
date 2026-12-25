@@ -21,10 +21,19 @@ REPOSITORY = {"nameWithOwner": "someone/lamp", "createdAt": "2024-01-02T00:00:00
 
 class Life(unittest.TestCase):
     def test_only_the_files_of_the_sheet_are_counted(self):
-        facts = life.life(REPOSITORY, ["lamp-*.nro"])
+        facts = life.life(REPOSITORY, ["lamp-*.nro"], collect.datetime.date(2026, 12, 25))
         self.assertEqual([(one["version"], one["downloads"]) for one in facts["releases"]], [("v1", 40), ("v2", None)])
         self.assertEqual((facts["downloads"], facts["commits_year"], facts["people"], facts["issues"]), (40, 12, 3, None))
         self.assertEqual(facts["languages"], [{"name": "C++", "share": .97}])
+
+    def test_a_report_counts_once_it_is_old_enough(self):
+        report = lambda day, by="NONE", state="OPEN", *said: {"createdAt": f"{day}T00:00:00Z", "state": state, "authorAssociation": by,   # noqa: E731
+                                                              "comments": {"nodes": [{"authorAssociation": one} for one in said]}}
+        asked = [report("2026-01-01"), report("2026-01-02", "NONE", "OPEN", "NONE", "OWNER"), report("2026-01-03", state="CLOSED"),
+                 report("2026-01-04", "OWNER"), report("2026-12-20"), None]
+        today = collect.datetime.date(2026, 12, 25)
+        self.assertEqual(life.answered({"hasIssuesEnabled": True, "asked": {"nodes": asked}}, today), {"asked": 3, "given": 2})
+        self.assertIsNone(life.answered({"hasIssuesEnabled": False}, today))
 
     def test_no_answer_leaves_it_out(self):
         with mock.patch.object(life, "ask", side_effect=OSError):

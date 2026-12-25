@@ -57,6 +57,20 @@ def small(lit: bool, size: int = 1) -> str:
     return f'<svg class="tent {name} size-{size}" viewBox="0 0 40 30" aria-hidden="true"><use href="#tent-{name}"/></svg>'
 
 
+# ---- A level: a mountain in three slopes, filled up to the one reached. A risk: a triangle, whatever its colour.
+
+def peak(level: int) -> str:
+    """`level` 0 to 3: none filled is the valley."""
+    slopes = ("M1 28L7 19.8L14 21.8L20 19.6L27 21.8L33.4 19.8L39 28Z", "M8.3 18L13 11.6L17 13.4L21 11.6L24.8 13.2L28 11L32.2 18L27 19.8L20 17.6L14 19.8Z",
+              "M14.2 9.9L19.6 2L25 10.4L24.6 11.2L21 9.6L17 11.4Z")
+    drawn = "".join(f'<path{" class=\"on\"" if at < level else ""} d="{slope}"/>' for at, slope in enumerate(slopes))
+    return f'<svg class="peak" viewBox="0 0 40 30" aria-hidden="true">{drawn}</svg>'
+
+
+WARNING = ('<svg class="warning" viewBox="0 0 24 22" aria-hidden="true"><path class="w-sign" d="M10.3 1.9a2 2 0 0 1 3.4 0l9 15.6a2 2 0 0 1-1.7 3H3a2 2 0 0 1-1.7-3z"/>'
+           '<path class="w-mark" d="M12 7.2v6"/><path class="w-mark" d="M12 16.6v.1"/></svg>')
+
+
 # ---- The top of a sheet: the homebrew's own camp, in the colour of its icon.
 
 LAND = 306                  # where the tent stands, of 360

@@ -24,5 +24,21 @@
   "shots": [
     "demos/uLaunch.gif"
   ],
+  "touches": {
+    "read": "6e0e1de633eec601fb527aadb602abe3bc817541",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "projects/uMenu/source/ul/menu/ui/ui_SettingsMenuLayout.cpp#L269"
+      },
+      {
+        "what": "home",
+        "where": "README.md#L5"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

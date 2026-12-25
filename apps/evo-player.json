@@ -26,5 +26,24 @@
     "A phone can be the remote",
     "Can update itself"
   ],
+  "touches": {
+    "read": "3d7804bf9cd7b08857f9b75057950193ef70df48",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "projects/evoplayer/helpers/evo_pkg_install.c#L351"
+      }
+    ]
+  },
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "Updating it while it runs, or starting it twice, can crash the console",
+      "protect": "Close it with QUIT EVO before you install a new version",
+      "quote": "Replacing the image under a running EVO, or launching it twice, can crash the console.",
+      "source": "https://github.com/sainsaji/EVO-PLAYER-PS5/blob/3d7804bf9cd7b08857f9b75057950193ef70df48/README.md?plain=1#L90",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

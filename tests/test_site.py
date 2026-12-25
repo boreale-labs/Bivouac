@@ -84,6 +84,53 @@ class Site(unittest.TestCase):
         self.assertIn("May crash", page)
         self.assertRegex(page, r"Read in the file itself on .*, not tried on a console\.")
 
+    def rated(self, name="lamp", level="ridge", risks=(), **touches) -> dict:
+        rules = [{"id": "license", "level": "trail", "area": "openness", "status": "met", "value": "MIT", "source": "https://github.com/example/lamp"},
+                 {"id": "guarded", "level": "summit", "area": "security", "status": "unknown"}]
+        return app(name, quality={"level": level, "rules": rules}, risks=list(risks), reviewed="2026-12-24", **({"touches": touches} if touches else {}))
+
+    RISK = {"kind": "security", "what": "Its page has <no> password", "protect": "Use it at home", "quote": "There is no password",
+            "source": "https://github.com/example/lamp#security", "date": "2026-12-20", "system": {"max": "21.0.0"}}
+
+    def test_a_risk_comes_before_the_download_whatever_the_level(self):
+        page = self.sheet(self.rated(level="summit", risks=[self.RISK]))
+        self.assertLess(page.index('<ul class="risks"'), page.index("releases/download/"))
+        for words in ("Security risk", "Its page has &lt;no&gt; password", "Use it at home", "There is no password", "2026-12-20"):
+            self.assertIn(words, page)
+        self.assertNotIn('<ul class="risks"', self.sheet(self.rated()))
+
+    def test_a_risk_is_told_in_words_on_each_card(self):
+        out = self.build(self.rated(risks=[self.RISK]), self.rated("moth", "valley"))
+        page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
+        lamp, moth = (next(row for row in page.split("<li") if f"app/{name}/" in row) for name in ("lamp", "moth"))
+        self.assertIn("Security risk", lamp)
+        self.assertIn('data-level="2"', lamp)
+        self.assertNotIn("risk", re.sub(r'data-risk="\d+"', "", moth))
+        self.assertIn('name="risk"', page)
+        self.assertIn('value="level"', page)
+
+    def test_what_we_do_not_know_is_said_as_ours(self):
+        page = self.sheet(self.rated())
+        self.assertIn("Not known", page)
+        self.assertIn("Nobody has looked for this in its code yet", page)
+
+    def test_a_backup_comes_first_when_it_goes_that_deep(self):
+        change = {"what": "titles", "where": "a.c#L1", "source": "https://github.com/example/lamp/blob/abc/a.c#L1"}
+        self.assertIn("(NAND)", self.sheet(self.rated(read="abc", changes=[change], reach="storage")))
+        self.assertNotIn('class="backup"', self.sheet(self.rated(read="abc", changes=[], reach="files")))
+
+    def test_an_index_older_than_the_scale_shows_nothing_of_it(self):
+        out = self.build(app())
+        page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn('id="quality"', page)
+        self.assertNotIn('id="changes"', page)
+        self.assertNotIn('name="level"', (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
+
+    def test_the_scale_has_its_page(self):
+        page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
+        for words in ("Valley", "Trail", "Ridge", "Summit", "Brick risk", "docs/quality.md"):
+            self.assertIn(words, page)
+
     def test_each_console_has_its_answer(self):
         page = self.sheet(app("lamp", file(), file("switch2", "may-crash")))
         self.assertRegex(page, r"Switch\u00a02: May crash")

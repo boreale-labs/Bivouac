@@ -14,6 +14,7 @@ from pathlib import Path
 import build_site  # noqa: I001  (it finds library/boreale-site)
 import boreale_site as boreale
 from boreale_site import check
+import quality
 import sheets
 
 BUDGET = 700 * 1024          # what a page may load at once
@@ -21,7 +22,7 @@ BUDGET = 700 * 1024          # what a page may load at once
 
 def untranslated() -> list:
     """[(language, the English texts it has no words for)], and what is left of a sheet that changed or went."""
-    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)}
+    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)} | set(quality.told())
     return [(code, sorted(wanted - set(words))) for code, words in build_site.summaries().items() if code != "en-US" and wanted - set(words)]
 
 

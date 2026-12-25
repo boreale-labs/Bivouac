@@ -36,5 +36,26 @@
     "assets/screenshots/file_browser.jpg",
     "assets/screenshots/web.jpg"
   ],
+  "touches": {
+    "read": "052511146110470d62b57fcbcd551bc68c9e42ba",
+    "changes": [
+      {
+        "what": "system",
+        "where": "sphaira/source/utils/devoptab_fatfs.cpp#L470"
+      },
+      {
+        "what": "titles",
+        "where": "sphaira/source/ui/menus/game_menu.cpp#L1689"
+      },
+      {
+        "what": "saves",
+        "where": "sphaira/source/ui/menus/game_menu.cpp#L310"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "sphaira/include/app.hpp#L325"
+    }
+  },
   "reviewed": "2026-12-25"
 }

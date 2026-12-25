@@ -43,5 +43,21 @@
     "screenshots/light2.jpg",
     "screenshots/dark2.jpg"
   ],
+  "touches": {
+    "read": "63c61a6eccb9a4bcffa2a99e3f3bb34a76fb4680",
+    "changes": [
+      {
+        "what": "system",
+        "where": "Goldleaf/source/fs/fs_FspExplorers.cpp#L135"
+      },
+      {
+        "what": "titles",
+        "where": "Goldleaf/source/nsp/nsp_Installer.cpp#L122"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

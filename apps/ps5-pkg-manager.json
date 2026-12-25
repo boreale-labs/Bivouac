@@ -21,5 +21,18 @@
     "Shows each package's title, icon and version",
     "Cleans up leftover files"
   ],
+  "touches": {
+    "read": "914311f945d14a555e1c09635346bb069c3368e8",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/leftovers.c#L671"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/ws_upload.c#L1123"
+    }
+  },
   "reviewed": "2026-12-25"
 }

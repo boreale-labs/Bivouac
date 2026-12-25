@@ -5,6 +5,8 @@ import json
 import re
 from pathlib import Path
 
+import quality
+
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
@@ -16,9 +18,9 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "goes_with", "replaced_by")
-FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", *MORE}
+FIELDS = REQUIRED | {"needs", "ours", "logo", "shots", "touches", "risks", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", *MORE, "reviewed")      # What the index repeats.
-KNOW, FEATURE, DOES = 200, 100, 70                    # characters
+KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
@@ -31,7 +33,8 @@ def load(folder: Path = ROOT / "apps") -> list[dict]:
 def told(sheet: dict) -> list[str]:
     """Every English text of a sheet that the site translates."""
     lines = [sheet["summary"], *(sheet[field] for field in ("needs", "know") if sheet.get(field)), *sheet.get("features", [])]
-    return lines + [control["does"] for control in sheet.get("controls", [])]
+    lines += [control["does"] for control in sheet.get("controls", [])]
+    return lines + [risk[field] for risk in sheet.get("risks", []) for field in ("what", "protect")]
 
 
 def withdrawn(root: Path = ROOT) -> set[int]:
@@ -73,7 +76,33 @@ def more(sheet: dict) -> list[str]:
     shots, logo = sheet.get("shots", []), sheet.get("logo", False)
     if not isinstance(shots, list) or len(shots) > 4 or not all(path(one) for one in shots) or not (logo is False or path(logo)):
         wrong.append("`shots` (four at most) and `logo` are pictures' paths in the repository; `logo` may be false")
+    if "touches" in sheet and not touches(sheet["touches"]):
+        wrong.append("`touches` is {read, changes, listens} (docs/format.md)")
+    if "risks" in sheet and not (isinstance(sheet["risks"], list) and sheet["risks"] and all(risk(one) for one in sheet["risks"])):
+        wrong.append("each of `risks` is {kind, what, protect, quote, source, date} and maybe `system` (docs/format.md)")
     return wrong
+
+
+def touches(value) -> bool:
+    """What a person read in the code, at one commit: each thing it changes on the console, and the line that does it."""
+    place = lambda one: isinstance(one, str) and bool(re.fullmatch(r"[\w. /()+-]+(#L\d+)?", one)) and ".." not in one and one[0] != "/"   # noqa: E731
+    if not isinstance(value, dict) or not {"read"} < set(value) <= {"read", "changes", "listens"} or not re.fullmatch(r"[0-9a-f]{40}", str(value["read"])):
+        return False
+    changes, listens = value.get("changes", []), value.get("listens", {"how": "no"})
+    if (not isinstance(changes, list) or not all(isinstance(one, dict) and set(one) == {"what", "where"} and one["what"] in quality.CHANGES and place(one["where"]) for one in changes)
+            or len({one["what"] for one in changes}) != len(changes)):
+        return False
+    return isinstance(listens, dict) and (listens == {"how": "no"} or (set(listens) == {"how", "where"} and listens["how"] in ("guarded", "open") and place(listens["where"])))
+
+
+def risk(value) -> bool:
+    """A documented risk: what can happen, how to protect oneself, and where its author or an advisory says so."""
+    needed = {"kind", "what", "protect", "quote", "source", "date"}
+    return (isinstance(value, dict) and needed <= set(value) <= needed | {"system"} and value["kind"] in quality.RISKS
+            and all(line(value[field], longest) and value[field][-1] != "." for field, longest in (("what", RISK), ("protect", RISK)))
+            and line(value["quote"], KNOW) and firmware(value.get("system", {"min": "1.0.0"})) and "source" not in value.get("system", {})
+            and bool(re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+/(blob|issues|security/advisories|releases/tag)/\S+", str(value["source"])))
+            and bool(re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(value["date"]))))
 
 
 def path(value) -> bool:

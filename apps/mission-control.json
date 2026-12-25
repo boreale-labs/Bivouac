@@ -24,5 +24,30 @@
   "goes_with": [
     "sys-con"
   ],
+  "touches": {
+    "read": "ae377e662e4801b4c363a3fd696f23f7958c8ff1",
+    "changes": [
+      {
+        "what": "services",
+        "where": "mc_mitm/source/btm_mitm/btmmitm_module.cpp#L67"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "With an Atmosphère older than 1.12.3, the console can crash or freeze as it starts",
+      "protect": "Update Atmosphère to 1.12.3 or later before you install it",
+      "quote": "Using an older Atmosphère version will cause Mission Control to crash or freeze the system on boot.",
+      "system": {
+        "min": "23.6.0"
+      },
+      "source": "https://github.com/ndeadly/MissionControl/blob/ae377e662e4801b4c363a3fd696f23f7958c8ff1/README.md?plain=1#L95",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

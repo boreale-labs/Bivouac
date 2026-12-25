@@ -37,5 +37,14 @@
   "shots": [
     "docs/screenshots/v3/languages.jpg"
   ],
+  "touches": {
+    "read": "e94ae50fa6dc94e67b8327699742397336622452",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/shortcuts/forwarder.cpp#L1002"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

@@ -22,5 +22,22 @@
     "Up to four controllers",
     "Games and settings managed from a web page"
   ],
+  "touches": {
+    "read": "d5e2fd2868e44c1dbfdc2eb0f2c05443e6850d6d",
+    "listens": {
+      "how": "open",
+      "where": "README.md#L105"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Its web page asks for no password: anyone on your network can use it while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "The WebUI is a local HTTP service without a login.",
+      "source": "https://github.com/mihawk-99/PS5_RetroArch/blob/d5e2fd2868e44c1dbfdc2eb0f2c05443e6850d6d/README.md?plain=1#L105",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

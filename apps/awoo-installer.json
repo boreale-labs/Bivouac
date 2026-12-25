@@ -22,5 +22,18 @@
   "goes_with": [
     "goldleaf"
   ],
+  "touches": {
+    "read": "28364422c35efbf0c0ddff196458a6f49b8dff44",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/nx/ncm.cpp#L50"
+      },
+      {
+        "what": "clocks",
+        "where": "source/util/util.cpp#L226"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

@@ -21,5 +21,17 @@
     "Frame rate: limit it, free it or record it",
     "Each plugin can be set for one game or for all"
   ],
+  "touches": {
+    "read": "998fe03fe0275b59310511187ba8550ed475a003",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin_src/game_patch/source/patch.cpp#L131"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

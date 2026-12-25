@@ -23,5 +23,14 @@
     "Moves files between a phone, a USB drive and the console",
     "Installs the user's own packages"
   ],
+  "touches": {
+    "read": "207c7055ae3aa06da27d5c1fc128bd93449e52a5",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/ps4/package_install.c#L123"
+      }
+    ]
+  },
   "reviewed": "2026-12-25"
 }

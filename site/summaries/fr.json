@@ -535,5 +535,20 @@
   "Downloads its own updates": "Télécharge ses propres mises à jour",
   "Emulator of the first Xbox": "Émulateur de la première Xbox",
   "Runs the game's code directly on the console's processor": "Exécute le code du jeu directement sur le processeur de la console",
-  "Resolution up to 10 times the original": "Résolution jusqu'à 10 fois celle d'origine"
+  "Resolution up to 10 times the original": "Résolution jusqu'à 10 fois celle d'origine",
+  "Its web page asks for no password: anyone on your network can use it while it runs": "Sa page web ne demande aucun mot de passe : toute personne sur votre réseau peut s'en servir tant qu'il tourne",
+  "Use it only on a network you trust, and never open its port to the internet": "Utilisez-le seulement sur un réseau de confiance, et n'ouvrez jamais son port sur internet",
+  "Updating it while it runs, or starting it twice, can crash the console": "Le mettre à jour pendant qu'il tourne, ou le lancer deux fois, peut planter la console",
+  "Close it with QUIT EVO before you install a new version": "Fermez-le avec QUIT EVO avant d'installer une nouvelle version",
+  "Overclocking the memory can corrupt the console's storage or the SD card": "Accélérer la mémoire peut corrompre le stockage de la console ou la carte SD",
+  "Back up the console's storage, its PRODINFO, the emuMMC and the SD card first": "Sauvegardez d'abord le stockage de la console, sa PRODINFO, l'emuMMC et la carte SD",
+  "With an Atmosphère older than 1.12.3, the console can crash or freeze as it starts": "Avec un Atmosphère plus ancien que 1.12.3, la console peut planter ou se figer au démarrage",
+  "Update Atmosphère to 1.12.3 or later before you install it": "Mettez Atmosphère à jour en 1.12.3 ou plus récent avant de l'installer",
+  "After a system update, or with a bad theme, the console can crash as it starts": "Après une mise à jour du système, ou avec un mauvais thème, la console peut planter au démarrage",
+  "Remove the theme before you update. If it is too late, delete atmosphere/contents/0100000000001000 from the SD card": "Retirez le thème avant de mettre à jour. S'il est trop tard, supprimez atmosphere/contents/0100000000001000 de la carte SD",
+  "Anyone on your network can read and change the console's memory while it runs": "Toute personne sur votre réseau peut lire et modifier la mémoire de la console tant qu'il tourne",
+  "Its password is off by default: anyone on your network can read, change or delete the SD card's files while it is open": "Son mot de passe est désactivé par défaut : toute personne sur votre réseau peut lire, modifier ou supprimer les fichiers de la carte SD tant qu'il est ouvert",
+  "Set a password in its settings before you use it": "Choisissez un mot de passe dans ses réglages avant de l'utiliser",
+  "Built before system 21.0.0 changed a rule homebrew relied on, it can crash since then; many like it still work": "Compilé avant que le système 21.0.0 ne change une règle dont dépendaient les homebrews, il peut planter depuis ; beaucoup de ses semblables marchent encore",
+  "If it crashes, remove it and look for a newer version": "S'il plante, retirez-le et cherchez une version plus récente"
 }

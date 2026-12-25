@@ -38,5 +38,21 @@
   "shots": [
     "images/ums.jpg"
   ],
+  "touches": {
+    "read": "30ad2bfc082065a40a2187b69cc1f8cb0adb71fd",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "app/src/utils/forwarder.cpp#L116"
+      },
+      {
+        "what": "clocks",
+        "where": "app/src/utils/overclock.cpp#L93"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

@@ -3,10 +3,11 @@
    before this file). Both themes follow the visitor's system. */
 
 :root {
-  --risk: #ffbd66;                       /* may crash: a warm light, not an alarm */
+  --risk: #ffbd66;                       /* a risk: a warm light */
+  --brick: #ff9a8a;                      /* the gravest one */
   --tile: 0.3 0.055; --tile-ink: 0.86 0.09;
 }
-@media (prefers-color-scheme: light) { :root { --risk: #8a4b00; --tile: 0.925 0.04; --tile-ink: 0.41 0.1; } }
+@media (prefers-color-scheme: light) { :root { --risk: #8a4b00; --brick: #b3261e; --tile: 0.925 0.04; --tile-ink: 0.41 0.1; } }
 
 /* A long word (German's, Russian's) cut where the browser can, else broken rather than wider than a phone. */
 h1, h2, h3 { hyphens: auto; }
@@ -78,6 +79,23 @@ h1, h2, h3 { hyphens: auto; }
 .state.up { color: var(--accent); } .state.up i { background: currentcolor; box-shadow: 0 0 0 4px color-mix(in srgb, currentcolor 20%, transparent); }
 .state.risk { color: var(--risk); } .state.risk i { border-radius: 2px; background: currentcolor; rotate: 45deg; scale: 0.9; }
 .state.unknown { color: var(--muted); } .state.unknown i { border: 2px solid currentcolor; }
+
+/* ---- The quality scale (tools/quality_page.py): a mountain filled up to its level, a triangle for a documented risk. */
+.level { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
+.peak { flex: none; width: 24px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linejoin: round; overflow: visible; }
+.peak .on { fill: var(--accent); stroke: var(--accent); }
+.danger { display: inline-flex; align-items: center; gap: 8px; color: var(--risk); font-weight: 600; }
+.danger.brick { color: var(--brick); }
+.warning { flex: none; width: 20px; height: 18px; }
+.w-sign { fill: currentcolor; } .w-mark { fill: none; stroke: var(--bg); stroke-width: 2.4; stroke-linecap: round; }
+.sign { flex: none; width: 20px; height: 20px; fill: none; stroke: currentcolor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.met .sign, .answer-sign.met { color: var(--accent); } .missing .sign, .answer-sign.missing { color: var(--risk); } :is(.exempt, .unknown) .sign { color: var(--muted); }
+.answer-sign { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+#levels .rows .level { font: 600 1.25rem/1.3 var(--display); }
+#levels .rows .peak { width: 44px; height: 33px; stroke-width: 1.2; }
+#levels .rows small { display: block; margin-top: 6px; color: var(--muted); font: 400 0.9375rem var(--body); }
+.asks { display: grid; gap: 6px; margin-top: 12px; padding-left: 1.1em; }
+.asks li::marker { color: var(--accent); }
 
 /* ---- The homebrews, one to a row. */
 .apps { padding: 0; list-style: none; }
@@ -179,6 +197,7 @@ h1, h2, h3 { hyphens: auto; }
 .filters-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
 .found { color: var(--muted); }
 .found b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.picks { display: flex; flex-wrap: wrap; gap: 8px 20px; min-width: 0; }
 .sort { display: inline-flex; flex-wrap: wrap; min-width: 0; align-items: center; gap: 10px; color: var(--muted); }
 .sort select { max-width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
 .filters:not(.ready) { display: none; }          /* Without script: the whole list, no filter that does nothing. */
@@ -189,6 +208,10 @@ h1, h2, h3 { hyphens: auto; }
 .none h2 { font-size: 1.6rem; }
 .none p { color: var(--muted); }
 @media (max-width: 600px) {
+  .picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 10px 12px; }
+  .picks .sort { display: grid; gap: 4px; }
+  .picks .sort:last-child { grid-column: 1 / -1; }
+  .picks .sort select { width: 100%; }
   .filters-top { gap: 10px; }
   .filters-words { flex-basis: 100%; }
   .chips { flex-wrap: nowrap; margin-inline: calc(var(--gutter-l) * -1) calc(var(--gutter-r) * -1); padding: 3px var(--gutter-r) 3px var(--gutter-l); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }

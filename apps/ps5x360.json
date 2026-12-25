@@ -24,5 +24,12 @@
     "Games on several discs",
     "Online play, still experimental"
   ],
+  "touches": {
+    "read": "0a178708ea2138413eea60eb7625496457455137",
+    "listens": {
+      "how": "open",
+      "where": "platform/ps5/web_settings.cpp#L508"
+    }
+  },
   "reviewed": "2026-12-25"
 }

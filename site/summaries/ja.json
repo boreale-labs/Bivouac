@@ -535,5 +535,20 @@
   "Downloads its own updates": "自身の更新をダウンロード",
   "Emulator of the first Xbox": "初代 Xbox のエミュレーター",
   "Runs the game's code directly on the console's processor": "ゲームのコードを本体のプロセッサーで直接実行",
-  "Resolution up to 10 times the original": "元の 10 倍までの解像度"
+  "Resolution up to 10 times the original": "元の 10 倍までの解像度",
+  "Its web page asks for no password: anyone on your network can use it while it runs": "ウェブページにパスワードがなく、動いている間は同じネットワークのだれでも使えます",
+  "Use it only on a network you trust, and never open its port to the internet": "信頼できるネットワークだけで使い、ポートをインターネットに開かないでください",
+  "Updating it while it runs, or starting it twice, can crash the console": "動かしたまま更新したり、二重に起動したりすると、本体がクラッシュすることがあります",
+  "Close it with QUIT EVO before you install a new version": "新しいバージョンを入れる前に、QUIT EVO で終了してください",
+  "Overclocking the memory can corrupt the console's storage or the SD card": "メモリーのオーバークロックは、本体の保存メモリーや SD カードを壊すことがあります",
+  "Back up the console's storage, its PRODINFO, the emuMMC and the SD card first": "先に、本体の保存メモリー、PRODINFO、emuMMC、SD カードをバックアップしてください",
+  "With an Atmosphère older than 1.12.3, the console can crash or freeze as it starts": "1.12.3 より古い Atmosphère では、本体が起動時にクラッシュしたり固まったりすることがあります",
+  "Update Atmosphère to 1.12.3 or later before you install it": "入れる前に、Atmosphère を 1.12.3 以降に更新してください",
+  "After a system update, or with a bad theme, the console can crash as it starts": "システムの更新後や、不具合のあるテーマでは、本体が起動時にクラッシュすることがあります",
+  "Remove the theme before you update. If it is too late, delete atmosphere/contents/0100000000001000 from the SD card": "更新の前にテーマを外してください。手遅れのときは、SD カードの atmosphere/contents/0100000000001000 を削除してください",
+  "Anyone on your network can read and change the console's memory while it runs": "動いている間は、同じネットワークのだれでも本体のメモリーを読んだり変えたりできます",
+  "Its password is off by default: anyone on your network can read, change or delete the SD card's files while it is open": "初期設定ではパスワードがなく、開いている間は同じネットワークのだれでも SD カードのファイルを読み、変え、消せます",
+  "Set a password in its settings before you use it": "使う前に、設定でパスワードを決めてください",
+  "Built before system 21.0.0 changed a rule homebrew relied on, it can crash since then; many like it still work": "自作ソフトが頼っていた決まりをシステム 21.0.0 が変える前に作られたため、停止することがあります。同じようなソフトの多くは今も動きます",
+  "If it crashes, remove it and look for a newer version": "停止するなら、削除して新しいバージョンを探してください"
 }

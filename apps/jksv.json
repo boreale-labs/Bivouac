@@ -23,5 +23,21 @@
     "jksv-ns2",
     "checkpoint"
   ],
+  "touches": {
+    "read": "d39fd80a208b7c802d12edb12f362506a0addb47",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/appstates/ExtrasMenuState.cpp#L118"
+      },
+      {
+        "what": "saves",
+        "where": "source/fs/save_data_functions.cpp#L46"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

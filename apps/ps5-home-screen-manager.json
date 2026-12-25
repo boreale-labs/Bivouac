@@ -24,5 +24,18 @@
     "Fonts, music and avatars",
     "Every change can be undone"
   ],
+  "touches": {
+    "read": "39e92fdb28aa75866b3d06ca6577e26bb990803c",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/hider.c#L222"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L4454"
+    }
+  },
   "reviewed": "2026-12-25"
 }

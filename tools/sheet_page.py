@@ -11,9 +11,10 @@ from datetime import date
 from itertools import groupby
 
 import boreale_site as boreale
+import quality_page
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, link, listing, lit, marked, newest, number, on, said, said_of, site_root, size,
+from site_parts import (CONSOLES, MARKED, STATES, author, by_date, form, level_mark, link, listing, lit, marked, newest, number, on, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, under a sheet
@@ -62,7 +63,7 @@ def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
     read_on = catalog["answer_read"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
     lines = [(state(files[0]["status"], catalog, f'{CONSOLES[files[0]["console"]]}: ' if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
         (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
-    words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" else "")
+    words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" and not (status == "may-crash" and app.get("risks")) else "")
                     for line, status in lines)
     # The same words once, when both consoles have them.
     same = len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog)) for file in stations}) == 1
@@ -100,6 +101,11 @@ def shots(app: dict, root: str, catalog: dict) -> str:
             f'    <ul class="shots-{len(found)}">{"".join(lines)}</ul>\n  </section>')
 
 
+def own_level(app: dict, catalog: dict) -> str:
+    found = level_mark(app, catalog)
+    return f'<p class="own-level"><a href="#quality">{found}</a></p>' if found else ""
+
+
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
     file, root, console = newest(app), site_root(home, language), app["files"][0]["console"]
     category = catalog.get(f'cat_{app["category"]}', app["category"])
@@ -112,7 +118,8 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{text(app["name"])}</h1>
       <p>{author(app, catalog)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p></div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{went}{answer(app, index, language, catalog)}</div>
+    {quality_page.risks(app, language, catalog, known)}
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{went}{answer(app, index, language, catalog)}{own_level(app, catalog)}</div>
     <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>
       <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
       {figures(app, language, catalog)}</div>
@@ -384,6 +391,8 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
         "hero": hero(app, index, language, catalog, known, home),
         "shots": shots(app, site_root(home, language), catalog),
         "does": does(app, known, language, catalog),
+        "quality": quality_page.scale(app, language, catalog, home),
+        "changes": quality_page.changes(app, language, catalog),
         "touches": touches(app, language, catalog),
         "life": lives(app, index, language, catalog),
         "notes": notes_of(newest(app), catalog),

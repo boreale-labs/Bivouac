@@ -21,5 +21,18 @@
     "Playlists that change by themselves",
     "A video for each game, still experimental"
   ],
+  "touches": {
+    "read": "0cf248ea5a4d92026ebbbdbe0963116473a67791",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/liveshell_tile.cpp#L146"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/liveshell_web.cpp#L921"
+    }
+  },
   "reviewed": "2026-12-25"
 }

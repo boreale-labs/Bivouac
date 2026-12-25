@@ -27,5 +27,17 @@
     "fpslocker",
     "reversenx-rt"
   ],
+  "touches": {
+    "read": "eb78f4b0d0e0a1eec243d82355052e74216c7bfa",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "saltysd_proc/source/loadelf.cpp#L45"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }

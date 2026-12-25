@@ -24,5 +24,28 @@
     "Reads and changes running processes and the kernel",
     "Works with the clients made for ps4debug"
   ],
+  "touches": {
+    "read": "d682186bad14e137a8d00fffb08f4f0ad3f6b1e8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "debugger/source/kdbg.c#L25"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "PROTOCOL.md#L121"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Anyone on your network can read and change the console's memory while it runs",
+      "protect": "Use it only on a network you trust, and never open its port to the internet",
+      "quote": "reads/writes/debug/kernel RW are unauthenticated",
+      "source": "https://github.com/Pharaoh2k/ps4debug-NG/blob/d682186bad14e137a8d00fffb08f4f0ad3f6b1e8/PROTOCOL.md?plain=1#L120",
+      "date": "2026-12-25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

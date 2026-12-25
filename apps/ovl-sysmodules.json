@@ -22,5 +22,17 @@
     "tesla-menu",
     "ultrahand-overlay"
   ],
+  "touches": {
+    "read": "9b114b3ceb1d2d343c66454c5734135d6dde2bc2",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/gui_main.cpp#L84"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
   "reviewed": "2026-12-25"
 }
