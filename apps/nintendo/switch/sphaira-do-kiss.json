@@ -36,5 +36,22 @@
     }
   ],
   "shots_elsewhere": "https://github.com/do-kiss/sphaira-Update#readme",
+  "touches": {
+    "read": "724bf43e300da67e6f81df49f3bdd5db20ae18f5",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "sphaira/source/ui/menus/game_menu.cpp#L688"
+      },
+      {
+        "what": "saves",
+        "where": "sphaira/source/ui/menus/save_menu.cpp#L993"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sphaira/include/app.hpp#L350"
+    }
+  },
   "reviewed": "2026-12-25"
 }

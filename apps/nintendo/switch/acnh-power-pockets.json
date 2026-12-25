@@ -36,5 +36,18 @@
     }
   ],
   "shots_elsewhere": "https://github.com/chatelp/ACNH-Power-Pockets#readme",
+  "touches": {
+    "read": "e610325a04bb231ae408245d572bb8736a7e5b08",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/main.cpp#L605"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "source/pp_receive.cpp#L208"
+    }
+  },
   "reviewed": "2026-12-25"
 }

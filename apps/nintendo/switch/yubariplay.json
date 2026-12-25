@@ -35,5 +35,18 @@
     }
   ],
   "shots_elsewhere": "https://github.com/marjoefinn-spec/YubariPlay#readme",
+  "touches": {
+    "read": "6c575f186aeedb8e9e80231fc720c07cb5cea6b9",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "source/SwitchSys.cpp#L94"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/streaminput/StreamInput.cpp#L173"
+    }
+  },
   "reviewed": "2026-12-25"
 }

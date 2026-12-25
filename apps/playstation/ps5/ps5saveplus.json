@@ -37,5 +37,18 @@
     }
   ],
   "shots_elsewhere": "https://github.com/jolissipo/PS5SavePlus#readme",
+  "touches": {
+    "read": "c4a11d3add0705cf8b3b541fbc3d86d647719a10",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "launcher_installer.c#L246"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "dashboard.h#L637"
+    }
+  },
   "reviewed": "2026-12-25"
 }
