@@ -1,6 +1,6 @@
 // The page that reads a visitor's SD card (site/README.md, "The card"). card-reader.js opens the files, here in the
 // browser; this shows what it found. Everything the page needs is asked for when it opens, the same for everyone:
-// from the moment a card is chosen, it asks the site for nothing, so no request can tell what is on it.
+// nothing asked for afterwards depends on the card, so no request can tell what is on it.
 import { fromEntry, fromFiles, fromHandle, look } from "./card-reader.js";
 
 const { root, home } = document.body.dataset;
@@ -46,6 +46,8 @@ const load = async () => {
 };
 let loading = load();
 loading.catch(() => {});
+window.camp?.ready();
+document.fonts.load('400 1rem "JetBrains Mono"').catch(() => {});
 
 const drawn = ({ known: { icons: { side, across } }, icons, at }, app) => {
   if (!app.tile.includes("<img")) return app.picture();
@@ -63,6 +65,7 @@ const told = (sentence, mark, parts) => {
   line.append(before, ...parts.flatMap((part, at) => (at ? [", ", part] : [part])), after);
   return line;
 };
+const both = (...parts) => { const group = document.createDocumentFragment(); group.append(...parts.filter(Boolean)); return group; };
 const path = (text) => element("code", "path", text);
 
 const reasons = (found, { rows, facts }, there, whole) => {
@@ -79,7 +82,7 @@ const reasons = (found, { rows, facts }, there, whole) => {
   if (after.length) said.push(told(words.camp_after, "{name}", after));
   if (instead.length) said.push(told(words.rel_camp, "{names}", instead));
   if (about.left && !after.length && !instead.length) said.push(element("p", "camp-why", words.card_alone));
-  if (found.twice.length) said.push(told(words.card_twice, "{paths}", found.twice.map(({ path: where, version }) => path(version ? `${where} (${version})` : where))));
+  if (found.twice.length) said.push(told(words.card_twice, "{paths}", found.twice.map(({ path: where, version }) => both(path(where), version && ` ${version}`))));
   return said;
 };
 
@@ -173,7 +176,7 @@ const show = (result, page) => {
   title.focus({ preventScroll: true });
 };
 
-const clear = () => { for (const box of all(".found")) box.hidden = true; one(".pitched", reader).hidden = true; };
+const clear = () => { for (const box of all(".on-card")) box.hidden = true; one(".pitched", reader).hidden = true; };
 let busy = false;
 const run = async (picked) => {
   if (busy) return;

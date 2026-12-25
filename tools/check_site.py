@@ -31,7 +31,7 @@ WARNED, STOPPED = .6, .85    # parts of it: from there a warning, then an error
 AIM = 3000                   # the homebrews the site must have room for
 EACH = 235 * 1024            # what one homebrew may weigh, its pictures apart, in every language
 # What grows with their number: not a list's first page nor its feed, which stop at so many.
-GROWS = ("app", "apps", "author", "authors", "share", "badge", "api")
+GROWS = ("app", "apps", "author", "authors", "share", "badge", "api", "search")
 
 
 def untranslated() -> list:

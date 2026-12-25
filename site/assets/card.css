@@ -1,11 +1,14 @@
 /* The page that reads a card (card.js), loaded there only, over camp.css. */
 
+[data-page="card"] main > #reader { padding-top: 8px; }
 /* ---- The night where the card stands; its label lights up when one is held over it, and while it is read. */
 .reader { min-height: clamp(380px, 38vw, 480px); }
 .reader-says { position: relative; display: grid; justify-items: start; max-width: 520px; }
 .reader .campsite-said { max-width: 20ch; font-size: clamp(1.625rem, 3vw, 2.375rem); line-height: 1.15; outline: none; }
 .reader-hint { max-width: 44ch; margin-top: 12px; color: #c9d5e8; font-size: 1.0625rem; }
 .reader-hint:empty { display: none; }
+.reader .clearing { mask-image: radial-gradient(ellipse 660px 300px at 0 0, transparent 70%, #000); }
+.reader .button:not(.primary) { background: rgb(8 20 48 / 0.5); }
 .reader .actions { --edge: rgb(232 238 247 / 0.3); --text: #eef3fb; --action: #f3f7fc; --action-text: #0b1424; margin-top: 24px; }
 .reader .actions:not(:has(> :not([hidden]))), .reader [hidden] { display: none; }
 .reader:not(.touch) .with-finger, .reader.touch .with-mouse { display: none; }
@@ -24,8 +27,10 @@
 .reader-done::-webkit-progress-value { border-radius: 999px; background: #ffc983; }
 .reader-done::-moz-progress-bar { border-radius: 999px; background: #ffc983; }
 .reader-note { margin-top: 20px; }
+.reader:not([data-state="start"]) ~ .reader-note { display: none; }
 @media (max-width: 700px) {
   .reader { min-height: 500px; }
+  .reader .clearing { mask-image: linear-gradient(transparent 45%, #000 60%); }
   .reader[data-state="found"] { min-height: 0; }
   .card-drawn { right: 50%; translate: 50% 0; height: 200px; bottom: 50px; }
   .reader.over .card-drawn { translate: 50% -6px; }
@@ -33,9 +38,9 @@
 }
 
 /* ---- What was found. */
-[data-page="card"] main > .section.found:not([hidden]) ~ #promise { padding-top: var(--rhythm); }
-.found[hidden], #reader[hidden], .skipped[hidden] { display: none; }
-.found h2 small { margin-left: 6px; color: var(--muted); font: 500 1.0625rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+[data-page="card"] main > .section.on-card:not([hidden]) ~ #promise { padding-top: var(--rhythm); }
+.on-card[hidden], #reader[hidden], .skipped[hidden] { display: none; }
+.on-card h2 small { margin-left: 6px; color: var(--muted); font: 500 1.0625rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
 .tile.bare { background: oklch(var(--tile) var(--hue, 250)); }
 .mine-is { font-weight: 600; }
 .mine-is.late { color: var(--risk); } .mine-is:is(.same, .newer) { color: var(--accent); } .mine-is:is(.other, .unsure) { color: var(--text); }
@@ -51,5 +56,5 @@
 .strangers li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-content: start; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .strangers strong { font: 600 1.0625rem/1.35 var(--display); overflow-wrap: anywhere; }
 .strangers span { color: var(--muted); } .strangers .danger { color: var(--risk); }
-.strangers .path { grid-column: 1 / -1; }
+.strangers .path { grid-column: 1 / -1; justify-self: start; }
 @media (forced-colors: active) { .d-body { stroke: CanvasText; } .reader-done { border: 1px solid; } }
