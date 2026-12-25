@@ -4,6 +4,9 @@
   "name": "War1gus NX",
   "summary": "The first Warcraft on the Stratagus engine",
   "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
   "repository": {
     "id": 1369848052,
     "name": "Thorhax/War1gus-NX-Modern"
@@ -15,5 +18,16 @@
     }
   ],
   "needs": "The files of the game, extracted on a computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "War1gus",
+        "url": "https://github.com/Wargus/war1gus"
+      },
+      "quote": "Modern Nintendo Switch homebrew port of **War1gus**",
+      "source": "https://github.com/Thorhax/War1gus-NX-Modern/blob/b22f8265bdec77e31a6addb2caec04cd80deb56b/README.md?plain=1#L6"
+    }
+  ]
 }

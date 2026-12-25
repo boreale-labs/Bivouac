@@ -4,6 +4,10 @@
   "name": "NxCourier",
   "summary": "Lets a computer read and control the console over the network, in Chinese",
   "category": "network",
+  "purposes": [
+    "debugger",
+    "remote-control"
+  ],
   "repository": {
     "id": 1408357350,
     "name": "granule256/nxcourier"

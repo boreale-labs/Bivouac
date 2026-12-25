@@ -4,6 +4,9 @@
   "name": "switch-lan-play-nx",
   "summary": "Carries local wireless play over the internet, without a computer",
   "category": "network",
+  "purposes": [
+    "local-play"
+  ],
   "repository": {
     "id": 1348220552,
     "name": "nx-mod/switch-lan-play-nx"
@@ -15,5 +18,16 @@
     }
   ],
   "needs": "ldn_mitm",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ldn-mitm",
+        "ldn-mitm-defenderofhyrule"
+      ],
+      "quote": "**Requires `ldn_mitm` installed alongside it**",
+      "source": "https://github.com/nx-mod/switch-lan-play-nx/blob/a08bf5083960f8ffd227d38831acf1c8b18f9f03/README.md?plain=1#L13"
+    }
+  ]
 }

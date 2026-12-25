@@ -4,6 +4,9 @@
   "name": "LAN Helper",
   "summary": "Sets the console's address for playing with switch-lan-play or XLink Kai",
   "category": "overlays",
+  "purposes": [
+    "local-play"
+  ],
   "repository": {
     "id": 833830043,
     "name": "matteofo/LANHelper-Tesla"

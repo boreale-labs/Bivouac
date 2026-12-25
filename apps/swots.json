@@ -4,6 +4,9 @@
   "name": "SWOTS",
   "summary": "Dots that follow the vehicle's movement, against motion sickness",
   "category": "overlays",
+  "purposes": [
+    "motion-cues"
+  ],
   "repository": {
     "id": 1297903920,
     "name": "Cameudis/SWOTS"
@@ -16,5 +19,24 @@
   ],
   "needs": "An overlay menu, Tesla or Ultrahand",
   "know": "Experimental, says its author.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "Atmosphère, Tesla Menu, and nx-ovlloader.",
+      "source": "https://github.com/Cameudis/SWOTS/blob/3d34c11a6132cc6eefb43804b8ef8d665c797cce/README.md?plain=1#L11"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader",
+        "nx-ovlloader-werwolv"
+      ],
+      "quote": "Atmosphère, Tesla Menu, and nx-ovlloader.",
+      "source": "https://github.com/Cameudis/SWOTS/blob/3d34c11a6132cc6eefb43804b8ef8d665c797cce/README.md?plain=1#L11"
+    }
+  ]
 }

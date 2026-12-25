@@ -4,6 +4,9 @@
   "name": "Wargus NX",
   "summary": "Warcraft II on the Stratagus engine",
   "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
   "repository": {
     "id": 1362411585,
     "name": "Thorhax/Wargus-NX-Modern"
@@ -15,5 +18,16 @@
     }
   ],
   "needs": "The files of the game, extracted on a computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Wargus",
+        "url": "https://github.com/Wargus/wargus"
+      },
+      "quote": "Modern Nintendo Switch port of **Wargus** (Warcraft II)",
+      "source": "https://github.com/Thorhax/Wargus-NX-Modern/blob/a06ed301d783e55faea8e19963a32fdc997cc119/README.md?plain=1#L6"
+    }
+  ]
 }

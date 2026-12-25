@@ -19,5 +19,15 @@
   ],
   "needs": "A Windows computer with the project's program",
   "know": "Its author has stopped working on it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "stands_in_for",
+      "to": [
+        "ojds-nx"
+      ],
+      "quote": "Nintendo switch input display meant as a replacement for OJDS-NX",
+      "source": "https://github.com/fruityloops1/HOS-InputDisplay/blob/b41e3a81a3e21ae8d7754447be9fb074294bce86/README.md?plain=1#L5"
+    }
+  ]
 }

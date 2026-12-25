@@ -4,6 +4,9 @@
   "name": "NX DNS Manager",
   "summary": "Turns the lines of Atmosphère's hosts files on and off",
   "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
   "repository": {
     "id": 1136434777,
     "name": "JP3402/NX-DNS-Manager"

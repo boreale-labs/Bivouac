@@ -4,6 +4,9 @@
   "name": "UnityFuncDumper",
   "summary": "Finds a Unity game's functions in memory, for those who write patches",
   "category": "system",
+  "purposes": [
+    "debugger"
+  ],
   "repository": {
     "id": 840636569,
     "name": "masagrator/UnityFuncDumper"

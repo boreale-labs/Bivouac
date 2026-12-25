@@ -4,6 +4,9 @@
   "name": "Sporegram",
   "summary": "Client for Telegram",
   "category": "network",
+  "purposes": [
+    "chat"
+  ],
   "repository": {
     "id": 1374460439,
     "name": "fungalspores/sporegram"
@@ -19,5 +22,16 @@
     "Messages, photos, voice messages and calls",
     "Signs in with a QR code"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "AAhead",
+        "url": "https://github.com/Memetrix/telegram-3ds"
+      },
+      "quote": "Sporegram is a **Nintendo Switch port of [AAhead](https://github.com/Memetrix/telegram-3ds)**",
+      "source": "https://github.com/fungalspores/sporegram/blob/8b2411752793a0e33468834fb9203d74e3e351b1/README.md?plain=1#L38"
+    }
+  ]
 }

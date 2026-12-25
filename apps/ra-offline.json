@@ -4,6 +4,9 @@
   "name": "ra-offline",
   "summary": "Keeps RetroArch's achievements while you play without internet",
   "category": "system",
+  "purposes": [
+    "achievements"
+  ],
   "repository": {
     "id": 1425122204,
     "name": "cheasan/switch-retro-offline"

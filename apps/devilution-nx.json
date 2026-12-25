@@ -4,6 +4,9 @@
   "name": "Devilution NX",
   "summary": "An early port of Diablo on a rebuilt engine",
   "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
   "repository": {
     "id": 192742338,
     "name": "lantus/devilution-nx"
@@ -23,5 +26,16 @@
   ],
   "needs": "The file DIABDAT.MPQ of Diablo",
   "know": "To be opened from a game, not from the album, to have all the memory.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "DevilutionX",
+        "url": "https://github.com/diasurgical/DevilutionX"
+      },
+      "quote": "# Nintendo Switch Port of DevilutionX (Diablo)",
+      "source": "https://github.com/lantus/devilution-nx/blob/02c215173cfd2c5ef9f3cb4e01b3ad73f36acaa2/README.md?plain=1#L1"
+    }
+  ]
 }

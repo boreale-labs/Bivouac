@@ -4,6 +4,11 @@
   "name": "Emby5",
   "summary": "Client for an Emby or Jellyfin media server",
   "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player",
+    "live-tv"
+  ],
   "repository": {
     "id": 1408386592,
     "name": "bornaradusin/Emby5"

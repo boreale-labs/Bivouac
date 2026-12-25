@@ -4,6 +4,9 @@
   "name": "New Order",
   "summary": "Puts the PS4's home screen in another order",
   "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
   "repository": {
     "id": 1365730057,
     "name": "DdogezD/ps4_new_order"
@@ -17,5 +20,15 @@
   ],
   "needs": "GoldHEN",
   "know": "Made for firmware 9.00.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "goldhen"
+      ],
+      "quote": "* A **PS4 on 9.00** running **GoldHEN**",
+      "source": "https://github.com/DdogezD/ps4_new_order/blob/6d4c5f6ad70d89f3539925c45ad7868f8ee19b43/README.md?plain=1#L57"
+    }
+  ]
 }

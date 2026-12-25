@@ -4,6 +4,9 @@
   "name": "blacklist-tool",
   "summary": "Shows and changes the list of games the Switch 2 blocks",
   "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
   "repository": {
     "id": 1456094176,
     "name": "s8n/blacklist-tool"

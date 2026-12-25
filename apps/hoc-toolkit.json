@@ -4,6 +4,9 @@
   "name": "HOC Toolkit",
   "summary": "Sets up Horizon OC from the Ultrahand menu",
   "category": "system",
+  "purposes": [
+    "clocks"
+  ],
   "repository": {
     "id": 1222287507,
     "name": "ppkantorski/HOC-Toolkit"
@@ -32,5 +35,23 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "**HOC Toolkit** is an [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay) package",
+      "source": "https://github.com/ppkantorski/HOC-Toolkit/blob/3564bfb13a460bb7023c73aa0db42b1f750845cf/README.md?plain=1#L11"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "horizon-oc"
+      ],
+      "quote": "package for configuring [Horizon OC](https://github.com/Horizon-OC/Horizon-OC) on the Nintendo Switch.",
+      "source": "https://github.com/ppkantorski/HOC-Toolkit/blob/3564bfb13a460bb7023c73aa0db42b1f750845cf/README.md?plain=1#L11"
+    }
+  ]
 }

@@ -4,6 +4,10 @@
   "name": "TextReaderOverlay-NX Revived",
   "summary": "Reads text files over a game",
   "category": "overlays",
+  "purposes": [
+    "book-reader",
+    "text-editor"
+  ],
   "repository": {
     "id": 1323648303,
     "name": "chiya695/TextReaderOverlay-NX-Revived"
@@ -15,5 +19,33 @@
     }
   ],
   "needs": "An overlay menu, Tesla or Ultrahand",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader-werwolv",
+        "nx-ovlloader"
+      ],
+      "quote": "1. Install or update [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader) on the SD card.",
+      "source": "https://github.com/chiya695/TextReaderOverlay-NX-Revived/blob/c300da95a8ed49be85d4fd2448e3f1bb407a6ec0/README.md?plain=1#L40"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu"
+      ],
+      "quote": "2. Install or update [Tesla Menu](https://github.com/WerWolv/Tesla-Menu) on the SD card.",
+      "source": "https://github.com/chiya695/TextReaderOverlay-NX-Revived/blob/c300da95a8ed49be85d4fd2448e3f1bb407a6ec0/README.md?plain=1#L41"
+    },
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "TextReaderOverlay-NX",
+        "url": "https://github.com/diwo/TextReaderOverlay-NX"
+      },
+      "quote": "A maintained compatibility fork of [diwo/TextReaderOverlay-NX](https://github.com/diwo/TextReaderOverlay-NX)",
+      "source": "https://github.com/chiya695/TextReaderOverlay-NX-Revived/blob/c300da95a8ed49be85d4fd2448e3f1bb407a6ec0/README.md?plain=1#L3"
+    }
+  ]
 }

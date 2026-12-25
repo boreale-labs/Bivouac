@@ -4,6 +4,9 @@
   "name": "ClanBomber 2",
   "summary": "Game of bombs for several players",
   "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
   "repository": {
     "id": 1233158005,
     "name": "Mayo0x0/Clanbomber2-Nintendo-Switch-Port"
@@ -14,5 +17,16 @@
       "file": "clanbomber.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "ClanBomber2",
+        "url": "https://github.com/viti95/ClanBomber2"
+      },
+      "quote": "A homebrew port of [**ClanBomber2**](https://github.com/viti95/ClanBomber2)",
+      "source": "https://github.com/Mayo0x0/Clanbomber2-Nintendo-Switch-Port/blob/1b1757ccce2aca62aa432e955f6cc3b0dc969fec/README.md?plain=1#L5"
+    }
+  ]
 }

@@ -4,6 +4,9 @@
   "name": "IR-Switch",
   "summary": "Shows what the right Joy-Con's infrared camera sees",
   "category": "media",
+  "purposes": [
+    "joy-con-camera"
+  ],
   "repository": {
     "id": 1102156565,
     "name": "tech-will/IR-Switch"

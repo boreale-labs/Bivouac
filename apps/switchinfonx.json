@@ -4,6 +4,10 @@
   "name": "SwitchInfoNX",
   "summary": "Shows the details of the console, and shares its files",
   "category": "system",
+  "purposes": [
+    "console-details",
+    "file-server"
+  ],
   "repository": {
     "id": 1263976625,
     "name": "dodosiiii/SwitchInfoNX"

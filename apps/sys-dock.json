@@ -4,6 +4,10 @@
   "name": "sys-dock",
   "summary": "Lets the dock send more frames per second to the screen",
   "category": "system",
+  "purposes": [
+    "frame-rate",
+    "docked-mode"
+  ],
   "repository": {
     "id": 1158040677,
     "name": "masagrator/sys-dock"

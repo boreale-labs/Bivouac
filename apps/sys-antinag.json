@@ -4,6 +4,9 @@
   "name": "Antinag",
   "summary": "Blocks the message that asks to turn airplane mode off",
   "category": "system",
+  "purposes": [
+    "message-blocker"
+  ],
   "repository": {
     "id": 1457733894,
     "name": "SciLor/sys-antinag"

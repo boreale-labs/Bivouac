@@ -4,6 +4,9 @@
   "name": "sys-ftpd overlay",
   "summary": "Starts, stops and sets up sys-ftpd over a game",
   "category": "overlays",
+  "purposes": [
+    "ftp-server"
+  ],
   "repository": {
     "id": 1221564365,
     "name": "Alpacinator/sys-ftpd-ovl"
@@ -19,5 +22,24 @@
     "Shows the console's address and the port",
     "Sets the name and the password"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tesla-menu",
+        "ultrahand-overlay"
+      ],
+      "quote": "[Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay) or [Tesla Menu](https://github.com/WerWolv/Tesla-Menu) with",
+      "source": "https://github.com/Alpacinator/sys-ftpd-ovl/blob/66352860b7b70822c348ff489cc5617b33736377/README.md?plain=1#L17"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "sys-ftpd"
+      ],
+      "quote": "overlay for controlling [sys-ftpd](https://github.com/cathery/sys-ftpd)",
+      "source": "https://github.com/Alpacinator/sys-ftpd-ovl/blob/66352860b7b70822c348ff489cc5617b33736377/README.md?plain=1#L3"
+    }
+  ]
 }

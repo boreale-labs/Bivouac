@@ -4,6 +4,9 @@
   "name": "LevelUp NX",
   "summary": "Client for LevelUp cloud gaming, in Chinese",
   "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
   "repository": {
     "id": 1469649659,
     "name": "John-L-CN/levelup-switch"
@@ -15,5 +18,16 @@
     }
   ],
   "needs": "A LevelUp account",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Moonlight-Switch",
+        "url": "https://github.com/XITRIX/Moonlight-Switch"
+      },
+      "quote": "forked from [`XITRIX/Moonlight-Switch`](https://github.com/XITRIX/Moonlight-Switch)",
+      "source": "https://github.com/John-L-CN/levelup-switch/blob/ba2a6adf425c6d179ac4913702c28dd38f68f7d8/README.md?plain=1#L5"
+    }
+  ]
 }

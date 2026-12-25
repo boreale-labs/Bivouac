@@ -4,6 +4,9 @@
   "name": "Reboot",
   "summary": "Restarts to one of Hekate's profiles, or turns the console off",
   "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
   "repository": {
     "id": 1458270371,
     "name": "sthetix/Reboot"

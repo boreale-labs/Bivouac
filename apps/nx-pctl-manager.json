@@ -4,6 +4,9 @@
   "name": "NX-Pctl-Manager",
   "summary": "Sets Nintendo's daily play time limit on the console itself",
   "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
   "repository": {
     "id": 1237252250,
     "name": "tailiang2008/NX-Pctl-Manager"

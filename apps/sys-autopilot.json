@@ -4,6 +4,10 @@
   "name": "sys-autopilot",
   "summary": "Controls the console over the network, for developers",
   "category": "network",
+  "purposes": [
+    "debugger",
+    "remote-control"
+  ],
   "repository": {
     "id": 1266712146,
     "name": "TooTallNate/sys-autopilot"
