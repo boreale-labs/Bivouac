@@ -32,7 +32,7 @@ A sheet shows what a homebrew needs, what works with it, what cannot be installe
 
 `authors[]`, `{login, quote, source}`, names those who made it with the owner of the repository. Someone who sent a fix is not an author: the project has to say so.
 
-`purposes[]` says what one uses it for, from a closed list (`PURPOSES` in [`tools/sheets.py`](../tools/sheets.py)). Take the narrowest that is true.
+`purposes[]` says what one uses it for, from a closed list (`PURPOSES` in [`tools/sheets.py`](../tools/sheets.py)). Take the narrowest that is true, the main one first: the site's search and "Where to begin" [read them](../site/README.md#finding-by-need). A new one needs its words in each file of `site/purposes/`.
 
 ## Worked out every day
 

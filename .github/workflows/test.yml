@@ -90,7 +90,7 @@ jobs:
           fetch-depth: 2
       - id: diff
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|card_page|colours|journal|lists|news_page|once|open_data|own_source|quality|quality_page|relations|relations_page|releases|sheet_page|share|site_art|site_parts|source|whole)\.py$|\.github/workflows/site)'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|tools/[a-z]+_site\.py$|tools/(camp_page|card_page|colours|journal|lists|news_page|once|open_data|own_source|quality|quality_page|relations|relations_page|releases|sheet_page|share|search_index|site_art|site_parts|source|starting|whole)\.py$|\.github/workflows/site)'; then
             echo "site=true" >> "$GITHUB_OUTPUT"
           fi
 

@@ -16,6 +16,8 @@ GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
 CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "ps4": "PS4", "ps5": "PS5"}
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
+# What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
+CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
 STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
 
 
@@ -86,6 +88,15 @@ def marked(app: dict) -> list:
 def by_date(apps: list, console: str = "") -> list:
     """The latest release first, then by name; Boréale's own like the others."""
     return sorted(sorted(apps, key=lambda app: app["name"].lower()), key=lambda app: newest(app, console)["date"], reverse=True)
+
+
+def downloads(app: dict) -> int:
+    return (app.get("life") or {}).get("downloads") or 0
+
+
+def by_use(apps: list) -> list:
+    """The most downloaded first, then by name; Boréale's own like the others."""
+    return sorted(apps, key=lambda app: (-downloads(app), app["name"].lower()))
 
 
 def lit(app: dict, console: str = "") -> bool:
