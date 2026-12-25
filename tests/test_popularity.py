@@ -72,6 +72,11 @@ class Asking(unittest.TestCase):
             self.assertEqual(popularity.read(["someone/lamp"], TODAY), {})
             ask.assert_not_called()
 
+    def test_a_slow_answer_does_not_hold_the_run(self):
+        with mock.patch.object(popularity, "ask", return_value=[]) as ask, mock.patch.object(popularity.time, "monotonic", side_effect=[0, 0, 200, 301]):
+            self.assertEqual(len(popularity.read(["someone/a", "someone/b", "someone/c"], TODAY)), 2)
+        self.assertEqual(ask.call_count, 2)
+
     def test_those_never_asked_come_first_and_the_smallest_never(self):
         sheets = [{"id": name, "repository": {"name": f"someone/{name}"}} for name in ("old", "today", "big", "mid", "tiny", "gone")]
         facts = {f"someone/{name}": {"stargazerCount": many} for name, many in (("old", 900), ("today", 900), ("big", 90), ("mid", 9), ("tiny", 4))} | {"someone/gone": None}
