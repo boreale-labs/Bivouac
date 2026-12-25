@@ -51,7 +51,7 @@ PURPOSES = ("account-activation", "achievements", "ambient-lighting", "android-g
 UNLOCKING = ("bootloader", "custom-firmware", "exploit-launcher", "homebrew-enabler")
 # What a sheet warns of before its download, in the site's own words (site/i18n/, `warns_*`): what it may fetch, read or
 # hold that belongs to others. No app installs the file of such a homebrew.
-WARNS = ("copies", "emulates", "fetches", "firmware", "keys", "borrowed", "others", "discs", "sources", "channels")
+WARNS = ("game", "copies", "emulates", "fetches", "firmware", "keys", "borrowed", "others", "discs", "sources", "channels")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.

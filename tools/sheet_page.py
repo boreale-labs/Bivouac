@@ -16,7 +16,7 @@ import quality_page
 import relations_page
 import site_art as art
 import threads
-from boreale_site import attribute, landscape
+from boreale_site import attribute, html_lang, landscape
 from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
@@ -66,7 +66,7 @@ def downloads(app: dict, catalog: dict) -> str:
 def keep(app: dict, catalog: dict) -> str:
     """The way into the visitor's own camp (camp.js); for each console, the version shown today."""
     keys = " ".join(f'{app["id"]}@{file["console"]}' for file in app["files"])
-    return (f'<button class="button keep" type="button" data-keys="{keys}" data-versions="{text(json.dumps([file["version"] for file in app["files"]]))}" data-in="{attribute(catalog["camp_in"])}" data-draw="tent" hidden>'
+    return (f'<button class="button keep" type="button" data-keys="{keys}" data-versions="{text(json.dumps([file["version"] for file in app["files"]]))}" data-in="{attribute(catalog["camp_in"])}" hidden>{art.alone()}'
             f'<span>{catalog["camp_add"]}</span></button>')
 
 
@@ -149,26 +149,35 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
 
 def own_level(app: dict, catalog: dict, home: str) -> str:
     """Its grade, to what the grades mean; once the rest of the sheet is there, to its rules (sheet.js).
-    Its crests are frame.js's to draw, like the tent of keep(): the same few on every sheet."""
+    Its crests are frame.js's to draw: the same few on every sheet."""
     found = level_mark(app, catalog, drawn=False)
     return f'<p class="own-level"><a href="{home}quality/">{found}</a></p>' if found else ""
 
 
-def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    file, root, console = newest(app), site_root(home, language), app["files"][0]["console"]
-    category = catalog.get(f'cat_{app["category"]}', app["category"])
+def trail(app: dict, catalog: dict, home: str) -> str:
+    """The way back to its list."""
+    console, category = app["files"][0]["console"], catalog.get(f'cat_{app["category"]}', app["category"])
+    return (f'<a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> '
+            f'<span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a>')
+
+
+def file_names(app: dict, language: str) -> str:
     different = {one["url"]: one for one in app["files"]}
+    return f'<ul class="files">{"".join(f"<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>" for one in different.values())}</ul>'
+
+
+def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    """The top, less what sheet.js puts in it: the trail (its place is there), the camp's button, the numbers."""
+    file, root = newest(app), site_root(home, language)
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
     needs = f'<p class="wanted">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
     instead = relations_page.instead(app, index, language, catalog, home)
     return f'''<section class="hero hero-inner sheet">
-    <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a></p>
+    <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}{quality_page.before(app, language, catalog, known)}</div>
-    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a>{keep(app, catalog)}</div>
-      <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
-      {figures(app, index, language, catalog)}</div>
+    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div></div>
   </section>'''
 
 
@@ -498,28 +507,39 @@ def talk(app: dict, language: str, catalog: dict) -> str:
 
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
+TOP = ("trail", "keep", "numbers", "shots")
+
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
-    """What a page holds in its own language, for site/sheet.html: what it is, what to know first, its file, what it does, and the
-    way to those like it. It reads without a script."""
-    names = "".join(f'<li data-said="{one["id"]}"><a href="{home}app/{one["id"]}/">{text(one["name"])}</a> <span>{said(one, known, language)}</span></li>'
+    """What a page holds in its own language, for site/sheet.html: what it is, its grade, what to know first, its file, what it does
+    and, in English, the way to those like it. It reads without a script."""
+    names = "".join(f'<li><a href="../{one["id"]}/">{text(one["name"])}</a> <span>{said(one, known, language)}</span></li>'
                     for one in also(app, index)[:relations_page.SHOWN])
     title = catalog["rel_similar" if relations_page.alike(app, index) else "also_title"]
     return {
         "sky": sky(app),
         "hero": hero(app, index, language, catalog, known, home),
-        "shots": shots(app, site_root(home, language), language, catalog),
         "does": does(app, known, language, catalog),
         "forks": relations_page.forks(app, index, language, catalog, known, home),
-        "rest": f'{site_root(home, language)}app/{app["id"]}/sheet.json',
-        "others": f'<section class="section others"><h2>{title}</h2><ul>{names}</ul></section>' if names else "",
+        # In English alone: the others get what these do from sheet.json (told()).
+        "others": f'<section class="section others"><h2>{title}</h2><ul>{names}</ul></section>' if names and language == "en-US" else "",
     }
 
 
+def told(app: dict, index: dict, known: dict) -> dict:
+    """What those like it do, in each language but English, for sheet.js: {id: {the page's lang: the text}}."""
+    return {one["id"]: {html_lang(code): said(one, words, code) for code, words in known.items() if code != "en-US"} for one in also(app, index)[:relations_page.SHOWN]}
+
+
 def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: str = "", follow: str = "") -> dict:
-    """What is written once for every language (once.py), for site/rest.html: the scale, what it changes and touches, its
-    life, its notes, its file. `url` is the site's address, `follow` its feed's."""
+    """What is written once for every language (once.py): TOP, the parts that sheet.js puts in the page's own half, then those
+    of site/rest.html: the scale, what it changes and touches, its life, its notes, its file. `url` is the site's address,
+    `follow` its feed's."""
     console, found = app["files"][0]["console"], also(app, index)
     parts = {
+        "trail": trail(app, catalog, home),
+        "keep": keep(app, catalog),
+        "numbers": file_names(app, language) + figures(app, index, language, catalog),
+        "shots": shots(app, site_root(home, language), language, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
         "changes": quality_page.changes(app, language, catalog),
         "touches": touches(app, language, catalog),

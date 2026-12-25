@@ -30,8 +30,8 @@ BUDGET = 700 * 1024          # what a page may load at once
 SLIM = ("app/*", "*/app/*", "author/*", "*/author/*")   # pages frame.js completes: whole.py puts them together
 LIMIT = 1_000_000_000        # bytes: GitHub Pages takes no larger site
 WARNED, STOPPED = .6, .95    # parts of it: from there a warning; then an error, as Pages would soon refuse it
-AIM = 3000                   # the homebrews the site must have room for
-EACH = 270 * 1024            # what one homebrew may weigh, its pictures apart, in every language, before a warning
+AIM = 7000                   # the homebrews the site must have room for
+EACH = 110 * 1024            # what one homebrew may weigh, its pictures apart, in every language, before a warning
 # What grows with their number: not a list's first page nor its feed, which stop at so many.
 GROWS = ("app", "apps", "author", "authors", "share", "badge", "api", "search")
 
@@ -51,7 +51,7 @@ def together(out: Path, site) -> list:
     for language, path in wanted:
         name, page = f"{boreale.folder(language)}{path}", check.Page(site)
         page.feed(whole.page(out, path, language))
-        errors += [f"{name} (whole): {problem}" for problem in (*page.problems, *check.chrome_problems(page, site, True))]
+        errors += [f"{name} (whole): {problem}" for problem in (*page.problems, *check.chrome_problems(page, site, True), *([] if page.tracker else ["no Umami tracker"]))]
         for _, address in page.links:
             url = urlparse(address)
             if not url.scheme and url.path:
@@ -80,23 +80,37 @@ def misled(out: Path, errors: list) -> list:
     return [error for error in errors if not ((found := COMPARES.search(error)) and right(found))]
 
 
+def counted(errors: list) -> list:
+    """The errors, without those of a slim page with no tracker in it: frame.js brings it, and together() looks for it."""
+    return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
+
+
+# The pages whose length follows the index, not what somebody wrote.
+LONGER = re.compile(r"^([\w-]+/)?(authors|news|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
+
+
+def longer(errors: list) -> tuple:
+    """(the errors, the warnings): a page too heavy because the index grew must not keep the site from being published."""
+    return [error for error in errors if not LONGER.match(error)], [error for error in errors if LONGER.match(error)]
+
+
 def weight(out: Path) -> tuple:
-    """(errors, warnings, a line that says it): what the site weighs, each file as the archive sent to Pages holds it,
-    and what it would weigh with AIM homebrews like these."""
-    total, grows, pictures = 0, 0, 0
+    """(errors, warnings, a line that says it): what the site's files weigh, and what they would with AIM homebrews like these.
+    The archive sent to Pages adds up to a kilobyte to each file and is compressed: neither is the published site."""
+    total, grows, pictures, files = 0, 0, 0, 0
     for folder, _, names in os.walk(out):
         parts = Path(folder).relative_to(out).parts
         inside = parts[1:] if parts and any(parts[0] + "/" == boreale.folder(code) for code in build_site.CODES) else parts
         for name in names:
-            size = 512 + -(-os.path.getsize(os.path.join(folder, name)) // 512) * 512
-            total += size
+            size = os.path.getsize(os.path.join(folder, name))
+            total, files = total + size, files + 1
             if inside[:1] == ("pictures",):
                 pictures += size
             elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json", "risks.json") or name.startswith("sitemap"):
                 grows += size
     count = len(list((out / "app").iterdir()))
     each, then = grows / count, total + (grows + pictures) / count * max(0, AIM - count)
-    line = f"{total / 1e6:.0f} MB for {count} homebrews, {each / 1024:.0f} KB each and {pictures / count / 1024:.0f} KB of pictures; with {AIM}, {then / 1e6:.0f} MB of the {LIMIT / 1e6:.0f} GitHub Pages takes"
+    line = f"{total / 1e6:.0f} MB in {files} files for {count} homebrews, {each / 1024:.0f} KB each and {pictures / count / 1024:.0f} KB of pictures; with {AIM}, {then / 1e6:.0f} MB of the {LIMIT / 1e6:.0f} GitHub Pages takes"
     errors, warnings = [], []
     if total > LIMIT * STOPPED:
         errors.append(f"weight: {line}: past {STOPPED:.0%} (site/README.md, Weight)")
@@ -120,8 +134,10 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found = misled(out, found + whole_ones.result())
+        found = misled(out, counted(found) + whole_ones.result())
     heavy, warnings, line = weight(out)
+    found, long = longer(found)
+    warnings += long
     errors += found + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))
