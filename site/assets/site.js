@@ -44,6 +44,39 @@
     });
   }
 
+  // A capture, whole, over the page: the arrows go to the next one, any press closes it.
+  const shots = document.querySelector("#shots");
+  if (shots && window.HTMLDialogElement) {
+    const links = all("a", shots);
+    const viewer = document.createElement("dialog");
+    const picture = document.createElement("img");
+    const close = document.createElement("button");
+    let at = 0;
+    const show = (index) => {
+      at = (index + links.length) % links.length;
+      const small = links[at].firstElementChild;
+      Object.assign(picture, { src: links[at].href, alt: small.alt, width: small.getAttribute("width"), height: small.getAttribute("height") });
+      viewer.setAttribute("aria-label", small.alt);
+    };
+    viewer.className = "viewer";
+    close.type = "button";
+    close.textContent = "×";
+    close.setAttribute("aria-label", shots.dataset.close);
+    viewer.append(picture, close);
+    document.body.append(viewer);
+    viewer.addEventListener("click", () => viewer.close());
+    viewer.addEventListener("keydown", (event) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (step) show(at + step);
+    });
+    links.forEach((link, index) => link.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      show(index);
+      viewer.showModal();
+    }));
+  }
+
   const choose = (form, name, value) => {
     const field = all(`input[name="${name}"]`, form).find((one) => one.value === value);
     if (field) field.checked = true;
@@ -107,7 +140,7 @@
   const found = document.querySelector(".found");
   const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   const apps = all(".app", list).map((item, index) => ({
-    item, index, words: plain(item.dataset.words), name: item.querySelector("h2").textContent, category: item.dataset.category,
+    item, index, words: plain(item.dataset.words), name: item.querySelector("h2").textContent, downloads: Number(item.dataset.downloads), category: item.dataset.category,
     states: { switch: item.dataset.switch, switch2: item.dataset.switch2 },
   }));
   const chips = all(".chip", filters).map((chip) => ({ chip, value: chip.querySelector("input").value, count: chip.querySelector("small") }));
@@ -127,7 +160,8 @@
     const words = plain(now.q).split(/\s+/).filter(Boolean);
     const matching = apps.filter((app) => fits(app, now, words));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
-    const order = now.sort === "name" ? (a, b) => a.name.localeCompare(b.name, lang) : (a, b) => a.index - b.index;
+    const order = { name: (a, b) => a.name.localeCompare(b.name, lang), downloads: (a, b) => b.downloads - a.downloads || a.index - b.index }[now.sort]
+      ?? ((a, b) => a.index - b.index);
     list.append(...[...apps].sort(order).map((app) => { app.item.hidden = !shown.has(app); return app.item; }));
     for (const { chip, value, count } of chips) {
       const number = value ? matching.filter((app) => app.category === value).length : matching.length;
@@ -150,7 +184,7 @@
     filters.elements.state.checked = query.get("state") === "up";
     if (!choose(filters, "console", query.get("console") ?? "")) choose(filters, "console", "");
     if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
-    filters.elements.sort.value = query.get("sort") === "name" ? "name" : "";
+    filters.elements.sort.value = ["name", "downloads"].includes(query.get("sort")) ? query.get("sort") : "";
   }
 
   const query = new URLSearchParams(location.search);

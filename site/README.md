@@ -21,12 +21,13 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 |---|---|
 | `template.html` | every page's frame |
 | `home.html`, `apps.html`, `sheet.html`, `how.html`, `yours.html` | the home page, the catalogue, a homebrew's sheet, how we check, the page for authors |
-| `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates |
+| `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
+| `assets/sheet.css` | a sheet's own look, loaded there only |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
 | `assets/social/` | the share images, made by boreale-site's `tools/share_images.py` |
 
-The drawings (the camp, the tents, the categories' tiles) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
+The pages are put together by [`tools/build_site.py`](../tools/build_site.py), the sheets by [`tools/sheet_page.py`](../tools/sheet_page.py), with what both use in [`tools/site_parts.py`](../tools/site_parts.py). The drawings (the camp, the tents, the categories' tiles, a sheet's mountains, the console) are in [`tools/site_art.py`](../tools/site_art.py). A homebrew's own icon and captures come with the data ([the rules](../docs/rules.md#pictures)).
 
 The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon.*`, `assets/icon-*.png`, `assets/apple-touch-icon.png`) come from [Boréale's brand kit](https://github.com/boreale-labs/boreale/tree/main/branding), copied by its `tools/sync_branding.py`: change them there.
 
@@ -35,6 +36,8 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - A page says what the file says, never more: "up to date", "may crash", "not verifiable" ([rules](../docs/rules.md)).
 - Every download goes to the author's file on GitHub. The build stops on any other address.
 - Notes are shown without their links, in the index's blocks ([`notes.py`](../tools/notes.py)): their text is escaped, and the only tags are the build's own.
+- A sheet's colour is its icon's hue, one of `sheet.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
+- What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
 - Without script, the catalogue is the whole list and each page reads whole.
 
 ## When bivouac.boreale.dev is set

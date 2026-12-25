@@ -30,14 +30,17 @@ def app(name="lamp", *files, **more) -> dict:
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
 class Site(unittest.TestCase):
-    def build(self, *apps) -> Path:
+    def build(self, *apps, pictures=()) -> Path:
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         data, out = Path(folder.name) / "data", Path(folder.name) / "out"
         data.mkdir()
         (data / "index.json").write_text(json.dumps({"schema": 1, "date": "2026-12-24", "apps": list(apps)}), encoding="utf-8")
+        for path in pictures:
+            (data / path).parent.mkdir(parents=True, exist_ok=True)
+            (data / path).write_bytes(b"webp")
         with mock.patch.dict(os.environ, {"SITE_OFFLINE": "1", "SITE_URL": "https://bivouac.example.org/"}):
-            build_site.build(out, build_site.read(data))
+            build_site.build(out, build_site.read(data), data)
         return out
 
     def sheet(self, one: dict, language="") -> str:
@@ -89,6 +92,67 @@ class Site(unittest.TestCase):
     def test_one_file_for_both_consoles_has_one_button(self):
         page = self.sheet(app("lamp", file(), file("switch2", url=file()["url"])))
         self.assertEqual(page.count('class="button primary" href="https://github.com/example/lamp/releases/download'), 1)
+
+    INSIDE = {"said": None, "languages": ["en", "fr"], "access": ["network", "clocks"], "everything": False, "files": 3, "unpacked": 4096,
+              "modules": [{"id": "4200000000000001", "path": "a.nsp", "kernel": None, "boot": True}],
+              "places": [{"path": "atmosphere/contents/4200000000000001/", "files": 2, "size": 3000}, {"path": "README.md", "files": 1, "size": 9}]}
+    LIFE = {"created": "2024-01-10", "forks": 3, "people": 2, "commits_year": 0, "issues": 1, "discussions": False, "downloads": 1234567,
+            "languages": [{"name": "C++", "share": .9}], "origin": None,
+            "releases": [{"version": "v1", "date": "2025-01-01", "prerelease": False, "downloads": 1230000},
+                         {"version": "v2", "date": "2026-12-01", "prerelease": False, "downloads": 4567}]}
+
+    def test_a_block_with_nothing_to_say_is_not_there(self):
+        page = self.sheet(app())
+        for name in ("shots", "does", "touch", "around"):
+            self.assertNotIn(f'id="{name}"', page)
+        self.assertNotIn("<dt>Downloads</dt>", page)
+
+    def test_what_it_touches_is_lit_on_the_console(self):
+        page = self.sheet(app("lamp", file(inside=self.INSIDE)))
+        self.assertIn('class="r r-network on"', page)
+        self.assertIn('class="r r-usb"', page)
+        self.assertIn("A console, lit where this homebrew can reach: The internet and your network, Clock speeds and fan, Your SD card.", page)
+        self.assertIn("It starts with the console", page)
+        self.assertIn("<code>atmosphere/contents/4200000000000001/</code>", page)
+        self.assertNotIn("<code>README.md</code>", page)
+        self.assertIn('<span lang="fr">Français</span>', page)
+
+    def test_an_archive_that_names_no_folder_of_the_card_says_nothing_of_it(self):
+        page = self.sheet(app("lamp", file(inside={**self.INSIDE, "places": [{"path": "lamp-1.0/", "files": 3, "size": 4096}]})))
+        self.assertNotIn("Your SD card", page)
+
+    def test_its_life(self):
+        page = self.sheet(app(life=self.LIFE))
+        self.assertIn("<dt>Downloads</dt><dd>1,234,567</dd>", page)
+        self.assertEqual(page.count('class="peak'), 2)
+        self.assertIn("<title>v2, Dec 1, 2026: 4,567</title>", page)
+        self.assertIn("<dt>Code changes in a year</dt><dd>0</dd>", page)
+
+    def test_two_modules_of_one_number_are_told_apart(self):
+        out = self.build(app("lamp", file(inside=self.INSIDE)), app("torch", file(inside=self.INSIDE)))
+        page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('Do not install it with <a href="../../app/torch/">Torch</a>', page)
+
+    def test_pictures_are_the_sites_own(self):
+        icon, shot = "pictures/lamp/icon.webp", {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630}
+        lamp = app(pictures={"icon": {"file": icon, "source": None, "hue": 40}, "shots": [shot, {**shot, "file": "../secret.webp"}]})
+        out = self.build(lamp, pictures=(icon, shot["file"], shot["small"]))
+        page = (out / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertTrue((out / icon).is_file())
+        self.assertIn('class="sky sky-own h-40"', page)
+        self.assertIn('src="../../../pictures/lamp/icon.webp"', page)
+        self.assertEqual(page.count('alt="Lamp, capture'), 1)                    # Not the one from elsewhere.
+        self.assertIn("appartiennent à leurs auteurs", page)
+
+    def test_a_picture_that_is_not_there_leaves_its_category_drawing(self):
+        page = self.sheet(app(pictures={"icon": {"file": "pictures/lamp/icon.webp", "source": None, "hue": None}, "shots": []}))
+        self.assertIn('class="sky sky-own c-system"', page)
+        self.assertNotIn("pictures/", page)
+
+    def test_buttons_are_said_in_the_pages_language(self):
+        page = self.sheet(app(controls=[{"press": "Hold A", "does": "Lights"}, {"press": "+ and −", "does": "Quit"}]), "fr")
+        self.assertIn("<dt>Maintenir <kbd>A</kbd></dt>", page)
+        self.assertIn("<kbd>+</kbd><span>+</span><kbd>−</kbd>", page)
 
     def test_another_address_stops_the_build(self):
         for url in ("https://example.org/lamp.nro", "http://github.com/lamp", "javascript:alert(1)", "https://github.com.example.org/x"):
