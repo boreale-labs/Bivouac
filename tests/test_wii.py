@@ -16,6 +16,7 @@ WAD = b"\0\0\0\x20Is\0\0" + bytes(64)
 class Read(unittest.TestCase):
     def test_a_program_for_the_wii(self):
         self.assertEqual([wii.read(data, "dol") for data in (dol(), elf())], [("dol", None)] * 2)
+        self.assertEqual(wii.read(dol(address=0x90010000), "dol"), ("dol", None))      # the second part of its memory
         for data in (dol(start=0x9000), dol(address=0x1000), bytes(0x200), elf(machine=40), b"DOL"):
             self.assertEqual(wii.read(data, "dol"), (None, None))
 
@@ -44,6 +45,12 @@ class Read(unittest.TestCase):
         both = archive({"wiiu/apps/lamp/lamp.rpx": elf(0xFE01), "wiiu/apps/lamp/icon.png": PICTURE, "apps/lamp/boot.dol": dol(), "readme.txt": b"x"})
         self.assertEqual([wii.read(both, kind) for kind in ("rpx", "dol", "wad")], [("rpx", PICTURE), ("dol", None), ("dol", None)])
         self.assertEqual(wii.read(archive({"readme.txt": b"x", "icon.png": PICTURE}), "dol"), (None, None))
+
+    def test_an_archive_in_an_archive_and_one_a_tool_could_have_cut(self):
+        inner = archive({"apps/lamp/boot.dol": dol(), "apps/lamp/icon.png": PICTURE})
+        self.assertEqual(wii.read(archive({"lamp_2.0.zip": inner, "readme.txt": b"x"}), "dol"), ("dol", PICTURE))
+        self.assertEqual(wii.read(b"PK00" + inner, "dol"), ("dol", PICTURE))
+        self.assertEqual(wii.read(archive({"a.zip": archive({"b.zip": inner})}), "dol"), (None, None))
 
     def test_a_damaged_file_is_read_without_a_crash(self):
         for whole in (wuhb(tga()), wuhb(tga(True)), elf(0xFE01, b".wups.meta", small=True), dol(), WAD, archive({"lamp.dol": dol()})):

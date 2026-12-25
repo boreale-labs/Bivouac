@@ -3,21 +3,18 @@
   "id": "vc64-240p",
   "name": "vc64_240p",
   "summary": "Shows the Virtual Console's Nintendo 64 games in 240p",
-  "category": "mods",
-  "purposes": [
-    "docked-mode"
-  ],
   "repository": {
     "id": 1334586337,
     "name": "kreycai/vc64_240p"
   },
+  "reviewed": "2026-12-25",
   "files": [
     {
-      "console": "wii",
-      "file": "vc64_240p-*.zip",
-      "kind": "dol"
+      "runs_on": "windows",
+      "file": "vc64_240p-*.zip"
     }
   ],
-  "needs": "The channel of the game, installed",
-  "reviewed": "2026-12-25"
+  "serves": [
+    "wii"
+  ]
 }

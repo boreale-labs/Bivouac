@@ -18,7 +18,7 @@ ZIP, SEVEN = b"PK\x03\x04", b"7z\xbc\xaf\x27\x1c"
 SMDH, SMDH_SIZE, SMDH_ICON = b"SMDH", 0x36C0, 0x24C0
 CIA_HEADER, CIA_META, CIA_META_ICON = 0x2020, 0x3AC0, 0x400
 NDS_HEADER, NDS_BANNER = 0x160, 0x240                    # bytes: a header up to its checksum; a banner up to its palette's end
-MOST, LARGEST = 40, 256 * 1024 * 1024                    # files looked at in one archive; bytes of one
+MOST, LARGEST = 40, 400 * 1024 * 1024                    # files looked at in one archive; bytes of one
 
 
 def png(side: int, pixels: list[tuple[int, int, int, int]], scale: int) -> bytes:

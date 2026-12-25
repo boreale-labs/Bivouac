@@ -14,10 +14,12 @@ import handheld
 CONSOLES = ("wiiu", "wii")
 ENDS = (".wuhb", ".rpx", ".wps", ".wms", ".elf", ".dol", ".wad", "title.tmd")
 ZIP, SEVEN = handheld.ZIP, handheld.SEVEN
+SPLIT = b"PK00"                                                    # some tools begin so an archive they could have cut
 PNG, GZIP, ELF = b"\x89PNG", b"\x1f\x8b", b"\x7fELF\x01\x02"         # an elf of 32 bits, the highest byte first
 POWERPC, PROGRAM, CAFE = 20, 2, 0xFE01                              # its machine; its type, a plain one or the Wii U's own
 DEFLATED, NAMES = 0x08000000, 1024 * 1024                           # a section kept small; the most its names may weigh
-DOL_HEADER, DOL_SECTIONS, MEMORY = 0x100, 18, range(0x80000000, 0x81800000)
+DOL_HEADER, DOL_SECTIONS = 0xE4, 18                                 # what its header says; most fill it up to 0x100
+MEMORY = (range(0x80000000, 0x81800000), range(0x90000000, 0x94000000))         # the two parts of a Wii's
 WUHB_HEADER, WUHB_ICON, ICON_SIDE = 0x50, b"iconTex.tga.gz", 128
 TGA_HEADER, LARGEST_ICON = 18, 4 * 1024 * 1024
 
@@ -75,13 +77,17 @@ def sections(data: bytes) -> bytes:
         return b""
 
 
+def in_memory(address: int) -> bool:
+    return any(address in part for part in MEMORY)
+
+
 def is_dol(data: bytes) -> bool:
     """A dol has no mark of its own: its header must describe parts that are in the file, and go to the console's memory."""
     if len(data) <= DOL_HEADER:
         return False
     words = struct.unpack_from(">57I", data)
     parts = [(words[i], words[i + DOL_SECTIONS]) for i in range(DOL_SECTIONS) if words[i + 2 * DOL_SECTIONS]]
-    return bool(parts) and words[56] in MEMORY and all(DOL_HEADER <= start < len(data) and address in MEMORY for start, address in parts)
+    return bool(parts) and in_memory(words[56]) and all(DOL_HEADER <= start < len(data) and in_memory(address) for start, address in parts)
 
 
 def one(data: bytes, kind: str) -> tuple[str | None, bytes | None]:
@@ -98,17 +104,21 @@ def one(data: bytes, kind: str) -> tuple[str | None, bytes | None]:
         return "wps" if b".wups." in names else "wms" if b".wums." in names else "rpx", None
     if data[:8] in (b"\0\0\0\x20Is\0\0", b"\0\0\0\x20ib\0\0"):
         return "wad", None
-    if len(data) > 0x1E4 and data.startswith(b"\0\1\0\4") and data[0x140:0x144] == b"Root" and data[0x18C:0x18E] == b"\0\5":
+    if len(data) > 0x1E4 and data.startswith(b"\0\1\0\4") and data[0x140:0x144] == b"Root" and data[0x18C:0x18E] in (b"\0\5", bytes(2)):      # a title of the console, or one without a number
         return "wup", None
     return ("dol", None) if is_dol(data) else (None, None)
 
 
-def read(data: bytes, kind: str) -> tuple[str | None, bytes | None]:
+def read(data: bytes, kind: str, deeper: bool = True) -> tuple[str | None, bytes | None]:
     """The kind of the file and its icon. In an archive, those of a program of the `kind` the sheet says, the one closest to
-    its root; failing that, of the first of another kind."""
+    its root; failing that, of the first of another kind; failing any, those of an archive inside it."""
+    data = data.removeprefix(SPLIT)
     if not data.startswith((ZIP, SEVEN)):
         return one(data, kind)
     files = handheld.held(data, lambda name: name.lower().endswith((*ENDS, "icon.png")))
+    if deeper and not files:
+        inside = handheld.held(data, lambda name: name.lower().endswith((".zip", ".7z")))
+        return next((found for found in (read(inside[name], kind, deeper=False) for name in sorted(inside)) if found[0]), (None, None))
     beside = {dirname(name): held for name, held in files.items() if name.lower().endswith("icon.png") and held.startswith(PNG)}
     known = []
     for name, program in sorted(files.items(), key=lambda file: (file[0].count("/"), file[0].lower())):
