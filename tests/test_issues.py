@@ -110,7 +110,7 @@ class Issues(unittest.TestCase):
         self.assertEqual(sheets.problems("lamp", sheet), [])
         self.assertEqual((sheet["summary"], sheet["category"], sheet["files"]), ("Lights a lamp", "media", [{"console": "switch", "file": "lamp-*.nro"}]))
         link = parse_qs(urlparse(text.split("as a new file](")[1].split(")")[0]).query)
-        self.assertEqual((link["filename"], json.loads(link["value"][0])), (["apps/lamp.json"], sheet))
+        self.assertEqual((link["filename"], json.loads(link["value"][0])), (["apps/nintendo/switch/lamp.json"], sheet))
 
     def test_a_proposal_s_file_and_consoles(self):
         sheet = self.sheet(self.proposed(FILE="lamp-1.2.zip", CONSOLE="Both"))
@@ -160,11 +160,11 @@ class Withdraw(unittest.TestCase):
     def test_the_sheet_goes_and_its_repository_is_kept_out(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            (root / "apps").mkdir()
             (root / "site" / "summaries").mkdir(parents=True)
             torch = {**LAMP, "id": "torch", "summary": "Lights a torch", "needs": "A torch"}
             for sheet in (LAMP, torch):
-                withdraw.write(root / "apps" / f"{sheet['id']}.json", sheet)
+                (root / sheets.place(sheet)).parent.mkdir(parents=True, exist_ok=True)
+                withdraw.write(root / sheets.place(sheet), sheet)
             withdraw.write(root / "withdrawn.json", {"schema": 1, "withdrawn": []})
             withdraw.write(root / "site" / "summaries" / "fr.json", {"Lights a lamp": "Allume", "Lights a torch": "Allume", "A torch": "Une torche"})
             withdraw.withdraw("lamp", 12, root)

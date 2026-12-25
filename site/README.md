@@ -44,7 +44,7 @@ The mark and the icons (`branding/`, `assets/marks/bivouac.svg`, `assets/favicon
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
 - A relation between two homebrews links to its proof, or says that it is an alternative ([the relations](../docs/relations.md)).
 - A documented risk is shown before the download and on every card, whatever the level ([the scale](../docs/quality.md)). Neither a level nor a risk is told by its colour alone.
-- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` and `tools/table.py`, and its name in the proposal form.
+- Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` (`FAMILIES`, which also names its folder in `apps/`) and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). A PlayStation sheet says what its file is and quotes its author on the system versions.
 - A camp stays in the visitor's browser: nothing of it is sent, and the audience counter is told to leave out what follows a `#`. One written by a newer site is neither shown nor written over.
 - A list shows its first forty rows and the news about fifteen, the rest behind a button: the index is made to hold several hundred homebrews.
