@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "enso-ex",
+  "name": "enso_ex",
+  "summary": "Starts the console with the modules you choose, on firmware 3.65",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "bootloader",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 151975350,
+    "name": "SKGleba/enso_ex"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "enso_ex.vpk",
+      "kind": "vpk",
+      "firmware": {
+        "min": "3.65",
+        "max": "3.65",
+        "source": "Untethered jailbreak and CFW loader for PlayStation Vita/TV units on firmware 3.65"
+      }
+    }
+  ],
+  "know": "A failed installation can stop the console for good: follow its guide.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "netcheck-bypass",
+  "name": "netcheck_bypass",
+  "summary": "Lets an app that asks for a PSN sign-in start without it",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 80554751,
+    "name": "yifanlu/netcheck_bypass"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "netcheck_bypass.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "What the app does online can still fail.",
+  "reviewed": "2026-12-25"
+}

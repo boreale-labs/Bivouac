@@ -60,10 +60,10 @@ const own = (app, english) => {
   return text;
 };
 const unsure = (text = words.cmp_unknown) => element("span", "unsure", drawing("sign-unknown"), element("span", "", text));
-const danger = (kind) => element("span", `danger ${kind}`, drawing("warning"), words[`risk_${kind}`]);
-const levelOf = (app) => (app.level === null ? unsure() : element("span", "level", drawing(`peak-${app.level}`), words[`qual_${["valley", "trail", "ridge", "summit"][app.level]}`]));
+const deep = () => element("span", "deep", drawing("deep"), words.deep_mark);
+const levelOf = (app) => (app.level === null ? unsure() : element("span", app.grade ? "level" : "level unrated", drawing(`crests-${app.grade}`), words[`grade_${app.grade}`]));
 const answer = (status) => element("span", `answer-sign ${status}`, drawing(`sign-${status}`), words[`qual_${status}`]);
-const system = (state) => (state === "risk" ? element("span", "danger crash", drawing("warning"), words.state_risk) : element("span", `state ${state}`, element("i"), words[`state_${state}`]));
+const system = (state) => element("span", `state ${state}`, element("i"), words[`state_${state}`]);
 const list = (items, css) => element("ul", css, ...items.map((item) => element("li", "", item)));
 const sheet = (id, name, css = "") => { const link = element("a", css, name); link.href = `${home}app/${id}/`; return link; };
 const stack = (...lines) => { const group = document.createDocumentFragment(); group.append(...lines.filter(Boolean).map((line) => element("p", "", line))); return group; };
@@ -86,13 +86,13 @@ const need = (any) => element("span", "", ...joined(any.map(({ id, name }) => (i
 const range = ({ min, max }) => words.fw_short.replace("{range}", () => (min && max ? `${min} – ${max}` : min ? `≥\u00a0${min}` : `≤\u00a0${max}`));
 const licence = (app) => (!app.licence ? words.licence_none : app.licence === "other" ? words.licence_other : app.licence);
 const lines = (own_) => [
-  [words.qual_risks_title, [
+  [words.questions_title, [
+    { name: words.chg_title, cell: (app) => { const said = !app.changes ? unsure(words.chg_unread) : app.changes.length ? list(app.changes.filter((what) => words[`chg_${what}`]).map((what) => words[`chg_${what}`])) : words.chg_none; return app.deep ? element("div", "", deep(), typeof said === "string" ? element("p", "", said) : said) : said; } },
     { name: words.cmp_risks, note: (apps) => apps.some((app) => app.risks && !app.risks.length) && words.cmp_no_risk,
-      cell: (app) => (!app.risks ? unsure() : app.risks.length ? list(app.risks.map((risk) => { const both = element("div", "", danger(risk.kind)); both.append(element("p", "", own(app, risk.what))); return both; }), "risk-list") : words.flt_none) },
-    { name: words.chg_title, cell: (app) => (!app.changes ? unsure(words.chg_unread) : app.changes.length ? list(app.changes.filter((what) => words[`chg_${what}`]).map((what) => words[`chg_${what}`])) : words.chg_none) },
+      cell: (app) => (!app.risks ? unsure() : app.risks.length ? list(app.risks.map((risk) => own(app, risk.what)), "risk-list") : words.flt_none) },
   ]],
   [words.qual_title, [
-    { name: words.qual_word, cell: (app) => stack(levelOf(app), app.open && element("small", "", words.cmp_open)) },
+    { name: words.qual_word, cell: (app) => stack(levelOf(app), app.grade && element("small", "", words.grade_of.replace("{n}", app.grade)), app.open && element("small", "", words.cmp_open)) },
     ...["fingerprint", "built", "guarded", "stable", "reports", "notes"].map((rule) => ({ name: words[`rule_q_${rule}`], same: (app) => app.status(rule), cell: (app) => answer(app.status(rule)) })),
   ]],
   [words.area_upkeep, [
@@ -131,21 +131,20 @@ const peak = () => {
   svg.append(path);
   return svg;
 };
-// Each stands at the height of its level, its risks before that level.
+// Each stands at the height of its level.
 const column = (app) => {
   const item = element("li", `at-${app.level ?? 0}`);
   const out = element("button", "out", "×");
   out.type = "button";
   out.setAttribute("aria-label", `${words.camp_out}: ${app.name}`);
   out.addEventListener("click", () => { set({ ...chosen, ids: chosen.ids.filter((id) => id !== app.id) }); (one(".heights .out") ?? one("h2", parts.choose)).focus(); });
-  const kinds = [...new Set((app.risks ?? []).map(({ kind }) => kind))];
-  item.append(element("div", "stands", tile(app), peak()), element("div", "who-is", sheet(app.id, app.name), ...kinds.map(danger), levelOf(app)), out);
+  item.append(element("div", "stands", tile(app), peak()), element("div", "who-is", sheet(app.id, app.name), levelOf(app), ...(app.deep ? [deep()] : [])), out);
   return item;
 };
 
 const brief = (apps) => {
   const found = apart(apps);
-  const names_ = { risk: words.cmp_least_risk, reach: words.cmp_least_reach, level: words.sort_level, upkeep: words.cmp_active, system: words.state_up, size: words.cmp_smallest };
+  const names_ = { reach: words.cmp_least_reach, level: words.sort_level, upkeep: words.cmp_active, system: words.state_up, size: words.cmp_smallest };
   const value = { level: levelOf, size: (app) => tell("%", app.size) };
   one(".rows", parts.brief).replaceChildren(...found.map(({ key, best, unknown }) => {
     const told = element("dd", "", element("ul", "ahead", ...best.map((app) => element("li", "", tile(app), element("strong", "", app.name), value[key] ? element("span", "", value[key](app)) : null))));
@@ -187,7 +186,7 @@ const table = (apps) => {
 const notes = (apps) => {
   const say = { clash: ({ one: a, other }) => [element("strong", "", a.name), ". ", words.camp_clash.replace("{names}", () => other.name)],
     apart: ({ one: a, other }) => [element("strong", "", a.name), ". ", `${words.rel_conflicts}: ${other.name}`], after: ({ one: a, other }) => [element("strong", "", a.name), ". ", words.camp_after.replace("{name}", () => other.name)] };
-  one(".between").replaceChildren(...between(apps).map((link) => element("li", link.kind === "after" ? "" : "risky", ...(link.kind === "after" ? [] : [drawing("warning")]), element("p", "", ...say[link.kind](link)))));
+  one(".between").replaceChildren(...between(apps).map((link) => element("li", link.kind === "after" ? "" : "risky", ...(link.kind === "after" ? [] : [drawing("note")]), element("p", "", ...say[link.kind](link)))));
 };
 
 let turn = 0;

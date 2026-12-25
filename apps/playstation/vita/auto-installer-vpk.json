@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "auto-installer-vpk",
+  "name": "Auto Installer VPK",
+  "summary": "Installs a few well-known homebrew in one go",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 144448934,
+    "name": "theheroGAC/Auto-Installer-vpk"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Auto.Vpk.Installer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

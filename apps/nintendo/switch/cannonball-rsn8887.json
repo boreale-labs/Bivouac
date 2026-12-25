@@ -20,6 +20,11 @@
         "from": "Cannonball_Switch/",
         "to": "switch/Cannonball_Switch/"
       }
+    },
+    {
+      "console": "vita",
+      "file": "Cannonball_*.vpk",
+      "kind": "vpk"
     }
   ],
   "needs": "The files of the arcade game, version B",

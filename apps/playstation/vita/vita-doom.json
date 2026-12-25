@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-doom",
+  "name": "Vita Doom",
+  "summary": "Doom",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 65648082,
+    "name": "aagallag/Vita_Doom"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vita_Doom.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

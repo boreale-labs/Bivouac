@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "multidownload-vita",
+  "name": "Multidownload",
+  "summary": "Downloads files from a web address, Mediafire or Google Drive",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 103540554,
+    "name": "DavisDev/Multidownload-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Multidownload-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

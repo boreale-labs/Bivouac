@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-manager",
+  "name": "Vita Manager",
+  "summary": "Gathers small tools: volume, battery, database and plugins",
+  "category": "system",
+  "purposes": [
+    "volume",
+    "battery",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 256756973,
+    "name": "inthecatsdreams/vita-manager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaMANAGER.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

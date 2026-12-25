@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "openhcl",
+  "id": "openhcl-for-vita",
   "name": "OpenHCL",
-  "summary": "Hydra Castle Labyrinth on a rebuilt engine",
+  "summary": "Hydra Castle Labyrinth, an action game, on a rebuilt engine",
   "category": "games",
   "purposes": [
     "platform-game"
@@ -13,10 +13,18 @@
   },
   "files": [
     {
+      "console": "vita",
+      "file": "OpenHCL_Vita.vpk",
+      "kind": "vpk"
+    },
+    {
       "console": "wii",
       "file": "OpenHCL_Wii.zip",
       "kind": "dol"
     }
+  ],
+  "warns": [
+    "borrowed"
   ],
   "reviewed": "2026-12-25"
 }

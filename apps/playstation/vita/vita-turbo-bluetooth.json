@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vita-turbo-bluetooth",
+  "name": "Bluetooth Turbo",
+  "summary": "Makes Bluetooth sound better, with today's earphones",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1466380778,
+    "name": "juanjsebgarcia/vita-turbo-bluetooth"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bluetoothturbo_kernel.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "features": [
+    "Works with earphones the system refuses",
+    "Shortens the delay",
+    "Shows the headset's battery",
+    "Has an equaliser"
+  ],
+  "reviewed": "2026-12-25"
+}

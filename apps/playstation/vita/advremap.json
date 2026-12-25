@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "advremap",
+  "name": "AdvRemap",
+  "summary": "Changes the buttons of a game, and the dead zones of its sticks",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 79840128,
+    "name": "shdwp/advremap"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "advremap.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

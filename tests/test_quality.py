@@ -73,9 +73,34 @@ class Scale(unittest.TestCase):
 
     def test_risks_never_touch_the_level(self):
         risk = {"kind": "brick", "what": "It can brick", "protect": "Back up", "quote": "-", "source": "-", "date": TODAY}
-        one = app()
+        one, silent = app(category="saves"), app(category="saves")
         quality.add(one, {"risks": [risk]}, TODAY)
+        quality.add(silent, {}, TODAY)
         self.assertEqual((one["quality"]["level"], one["risks"]), ("summit", [risk]))
+        self.assertEqual((quality.grade(one), quality.deep(one)), (quality.grade(silent), quality.deep(silent)))
+
+    def test_the_grade_goes_up_to_five(self):
+        def grade(one):
+            return quality.grade(one | {"quality": quality.quality(one, TODAY)})
+        bare = {"license": None}
+        self.assertEqual([grade(one) for one in (app(), app([{"by_workflow": False}]), app([{"digest_published": False}]), app(repository=bare), app([{"prerelease": True}], repository=bare))],
+                         [5, 4, 3, 2, 1])
+        self.assertIsNone(quality.grade(app()))
+
+    def test_no_grade_while_an_answer_could_change_it(self):
+        rules = [{"id": str(at), "level": "trail", "status": status} for at, status in enumerate(("met", "unknown", "missing"))]
+        grade = lambda *some: quality.grade({"quality": {"level": "valley", "rules": list(some)}})   # noqa: E731
+        self.assertEqual((grade(*rules), grade(*rules[:2]), grade(*rules, rules[2])), (0, 0, 1))
+
+    def test_what_goes_deep_is_read_in_what_it_does(self):
+        def does(category="tools", what=(), **more):
+            return quality.deep(app(category=category, **{"touches": {"read": READ, "changes": [{"what": one, "where": "a.c#L1"} for one in what]}, **more}))
+        self.assertEqual(does(), [])
+        self.assertEqual(does(touches=None), [])                    # Nobody read it: nothing is guessed.
+        self.assertEqual(does(what=["saves", "clocks"]), [])        # A player raises the clocks within the console's own.
+        self.assertEqual(does("system", ["clocks"]), ["hardware"])
+        self.assertEqual(does(purposes=["fan-control"]), ["hardware"])
+        self.assertEqual(does(what=["system"], unlocks=True, warns=["firmware"]), ["start", "firmware", "system"])
 
     def test_an_old_file_is_a_risk_until_it_is_built_again(self):
         old = app([{"status": "may-crash"}])

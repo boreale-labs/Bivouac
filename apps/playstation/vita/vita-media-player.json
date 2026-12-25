@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-media-player",
+  "name": "Vita Media Player",
+  "summary": "Plays MP4 videos up to 1080p, with subtitles",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 355080705,
+    "name": "SonicMastr/Vita-Media-Player"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaMediaPlayer-1080i.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

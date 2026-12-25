@@ -50,11 +50,18 @@ No app installs such a file from here: in [the open source](source.md) it has no
 
 Custom firmware, homebrew enablers, the kernel patches that come with them, exploits and their launchers, bootloaders, and what starts another system or works before the console's own does: they are accepted on every console, with three conditions.
 
-- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a notice stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#risks) is shown besides, with its proof.
+- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a line that opens stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#what-asks-for-care) is shown besides, with its proof.
 - **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
 - **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 
-Nothing runs on a PS4 or a PS5 before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
+Nothing runs on a PS4, a PS5 or a PS Vita before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
+
+## On a PS Vita
+
+Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise: both are one device here.
+
+- **An app or a plugin.** An app is installed. A plugin is added to the system by hand, and changes how it works: one that loads in the kernel (`skprx`) can stop the console from starting. The sheet says which of the two it is.
+- **A port that asks for a game's own files** is accepted like any other: it holds nothing of the game, and `needs` says whose files it wants.
 
 ## On a 3DS or a DS
 
@@ -108,7 +115,7 @@ These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii
 
 ## Quality and risks
 
-Each homebrew has a level, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation.
+Each homebrew has a level and a grade out of five, worked out from facts anyone can check, never from an opinion: [the quality scale](quality.md). A documented risk is shown before the download, whatever the level. Only with a proof (the author's warning, an official advisory, a confirmed bug), and never as an accusation: it lowers no grade and no place in a list, since an author who says nothing would gain by it. What asks for care is marked from what a homebrew does, by the same signs for all ([the list](quality.md#what-asks-for-care)).
 
 [Popularity](popularity.md) stands apart: it orders the lists, from GitHub's public counts, and says nothing of quality or safety.
 

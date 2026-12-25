@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-launcher-cy33hc",
+  "name": "Launcher for Vita",
+  "summary": "Starts games and apps from one place, for consoles with more than 500",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "game-picker",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 295280831,
+    "name": "cy33hc/vita-launcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AdrenalineLauncher.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

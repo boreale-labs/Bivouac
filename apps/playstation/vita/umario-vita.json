@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "umario-vita",
+  "name": "uMario",
+  "summary": "A widescreen fan remake of the first Super Mario",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 423755215,
+    "name": "WeegeeDEVELOPER/uMario-PSVita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "uMario.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

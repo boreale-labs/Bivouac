@@ -1,6 +1,6 @@
 # The quality scale
 
-What each level asks of a homebrew, how each answer is found, and how the documented risks are shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://bivouac.boreale.dev/quality/).
+What each level asks of a homebrew, how each answer is found, how the grade out of five follows, and how what asks for care is shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://bivouac.boreale.dev/quality/).
 
 ## Four answers
 
@@ -11,7 +11,7 @@ What each level asks of a homebrew, how each answer is found, and how the docume
 | `exempt` | the rule makes no sense for this homebrew; it holds nothing back |
 | `unknown` | it could not be read, or nobody has read it yet. The level stops there, and the sheet says that the author is not at fault |
 
-There are no points, no average and no opinion. Every answer has an address where anyone can check it, when there is one to give.
+There is no average and no opinion. Every answer has an address where anyone can check it, when there is one to give.
 
 ## Four levels
 
@@ -26,6 +26,21 @@ A level asks for all of its rules, and for all of those below it.
 
 A homebrew with a file for each of two consoles must follow a rule with both.
 
+## The grade out of five
+
+The levels keep their names; the grade says the same thing faster, with crests filled up to it and one word. It is worked out from the level (`grade()`), never set by hand.
+
+| Grade | Word | When |
+|---|---|---|
+| 5 | Excellent | Summit |
+| 4 | Very good | Ridge |
+| 3 | Good | Trail |
+| 2 | Fair | Valley, with one rule of the Trail missing |
+| 1 | Basic | Valley, with several missing |
+| `0` | Not rated yet | Valley, when an answer nobody has yet could change it |
+
+A sheet says why it has this grade and names what is missing for the next one, an unknown answer included. The grade is drawn the same way in the lists, on the sheets and where homebrews are compared, and reads without its colour.
+
 ## The rules
 
 | Rule | Met when | Otherwise |
@@ -34,7 +49,7 @@ A homebrew with a file for each of two consoles must follow a rule with both.
 | `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it | missing |
 | `guarded` | what it opens to the network asks for a password or a pairing (`touches.listens`) | missing when open; exempt when it opens nothing; unknown when nobody has read its code |
 | `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable; exempt on every other device |
-| `firmware` | its author gives the system versions it is for (PS4, PS5, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U or a Wii, whose system no longer changes |
+| `firmware` | its author gives the system versions it is for (PS4, PS5, PS Vita, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U or a Wii, whose system no longer changes |
 | `stable` | the release shown is not a pre-release | missing |
 | `reports` | the repository has open issues or discussions, and is not archived | missing |
 | `tended` | the code changed in the last 548 days, or at most 5 issues are open: a finished project is not an abandoned one | missing, and always when archived |
@@ -44,11 +59,26 @@ A homebrew with a file for each of two consoles must follow a rule with both.
 
 Performance is not rated. Bivouac runs no program, so any figure would be made up.
 
-## Risks
+## What asks for care
 
-A documented risk stands apart from the level: it is shown before the download, on every card and in every list, however high the level is.
+Two things are told before the download, and neither counts in the level or in the grade.
 
-| Kind | What can happen |
+**What it does.** The same signs for every homebrew, read in what it does and never in what its author admits (`deep()`):
+
+| `deep` | When |
+|---|---|
+| `start` | it unlocks the console, starts it another way or works before its system does (`unlocks`) |
+| `firmware` | it handles the console's own system software (`warns`) |
+| `hardware` | it drives the fan, or is a system tool that changes the clocks |
+| `system` | its code changes the system's files (`touches`) |
+
+A card has one small neutral sign for all four. The sheet says which one it is, in a line that opens on what can go wrong and how to be safe. When nobody has read the code, nothing is guessed: no sign is not a promise, and the sheet says that the code has not been read.
+
+A page open to the network without a password (`touches.listens`) is told in the same place, for everyone.
+
+**What is documented.** A risk with its proof, on the sheet, among the same lines. An author who explains a risk and how to avoid it helps the user, so it costs them nothing: it does not mark their card, does not move them down a list, does not keep them off a shelf and does not change their grade. Another tool of the same kind may only have said nothing.
+
+| `risks[].kind` | What can happen |
 |---|---|
 | `brick` | the console may not start again, or its storage may be damaged |
 | `crash` | the console or the homebrew may freeze or stop |
@@ -73,7 +103,7 @@ One risk is read in the file itself: a Switch homebrew that [may crash](rules.md
 
 Before a homebrew that changes the system's files or installs titles, the sheet advises to back up the console's storage (NAND) on a Switch, and the saves on a PlayStation; before one that changes saves or accounts, the saves.
 
-This is a search for the calls that change the console, not an audit: a submodule or a file that is not in the repository is not covered. It does not count in the level, and a sheet where it has not been done, or where the answer is not sure, says that it is not known. It is not a risk either: an installer has to install.
+This is a search for the calls that change the console, not an audit: a submodule or a file that is not in the repository is not covered. It does not count in the level, and a sheet where it has not been done, or where the answer is not sure, says that it is not known. It is not a risk either: an installer has to install. Only a change of the system's own files gives [the sign](#what-asks-for-care).
 
 ## When the scale changes
 

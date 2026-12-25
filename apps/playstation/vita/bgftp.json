@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bgftp",
+  "name": "BGFTP",
+  "summary": "FTP server that works behind a game, and while the console sleeps",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 242259306,
+    "name": "GrapheneCt/BGFTP"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BGFTP.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

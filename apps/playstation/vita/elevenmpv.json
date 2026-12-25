@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "elevenmpv",
+  "name": "ElevenMPV",
+  "summary": "Music player for many formats",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 178763701,
+    "name": "joel16/ElevenMPV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ElevenMPV.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

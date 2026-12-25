@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpvita",
+  "name": "FTPVita",
+  "summary": "FTP server, to move files over Wi-Fi",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 37992828,
+    "name": "xerpi/libftpvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FTPVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

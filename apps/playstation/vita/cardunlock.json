@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cardunlock",
+  "name": "CardUnlock",
+  "summary": "Lets a memory card move to a console with another firmware",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 90174432,
+    "name": "cnsldv/CardUnlock"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CardUnlock.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

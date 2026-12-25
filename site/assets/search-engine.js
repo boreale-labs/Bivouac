@@ -17,8 +17,8 @@ const LETTERS = { ß: "ss", œ: "oe", æ: "ae", ø: "o", ł: "l", đ: "d", ı: "
 /** A text without its accents, its capitals or its widths. */
 export const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[ßœæøłđı]/g, (letter) => LETTERS[letter]);
 const parts = (text) => plain(text).match(/[\p{L}\p{N}]+/gu) ?? [];
-/** The other words a device is asked for with: the name on its box, or its maker's, more known than its system's. */
-const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
+/** The other words a device is asked for with: the name on its box, or its maker's, more known than its system's; the PS TV is a PS Vita without a screen. */
+const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], vita: ["playstation", "psvita", "pstv"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
 
 /** A name's words, whole and as its capitals part them: MissionControl, PS5Upload, sys-clk. */
 const named = (name) => {
@@ -51,8 +51,8 @@ const USE = 0, PART = 1;
 
 /** What the search needs of search/index.json and search/<language>.json. */
 export function prepare(facts, told) {
-  const apps = facts.apps.map(([id, name, author, category, icon, consoles, level, risks, reach, downloads, changes, uses, left], at) => ({
-    id, name, author, category, icon, consoles, level, risks, reach, downloads, changes, uses, left: Boolean(left),
+  const apps = facts.apps.map(([id, name, author, category, icon, consoles, grade, deep, reach, downloads, changes, uses, left], at) => ({
+    id, name, author, category, icon, consoles, grade, deep: Boolean(deep), reach, downloads, changes, uses, left: Boolean(left),
     summary: told.apps[at][0], features: told.apps[at][1], english: Boolean(told.apps[at][2]), plain: plain(name),
   }));
   // word: the homebrews it is in, each as place * 4 + its number of the kind above.
@@ -98,7 +98,7 @@ export function prepare(facts, told) {
 
 /** What is asked, in words. "PS 5", "Switch 2", "3 DS" and "Wii U" are one. */
 export function terms(query) {
-  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds").replace(/\bwii\s+u\b/g, "wiiu");
+  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds").replace(/\bwii\s+u\b/g, "wiiu").replace(/\b(?:playstation|ps)\s*vita\b/g, "vita").replace(/\b(?:playstation|ps)\s*tv\b/g, "pstv");
   const found = (said.match(/[\p{L}\p{N}]+/gu) ?? []).flatMap((word) => word.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+|[^\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+/gu));
   const useful = found.filter((word) => !EMPTY.has(word));
   return [...new Set(useful.length ? useful : found)];
@@ -166,20 +166,17 @@ function used(ready, asked) {
   });
 }
 
-const grave = { brick: 3, crash: 2, security: 1 };
-/** How much a homebrew's risks weigh, on one console or on all of its own. */
-const weight = (app, console) => Math.max(0, ...app.risks.map((kind) => grave[kind] ?? 0), mayCrash(app, console) ? 2 : 0);
 /** A file built before system 21.0.0, on this console or on any. */
 export const mayCrash = (app, console) => (console ? app.consoles[console] === "risk" : Object.values(app.consoles).includes("risk"));
 
 /**
  * How much a homebrew is used, in powers of ten. Each of these takes one away,
- * as if ten times fewer people used it: nobody looks after it, its file may crash, it can brick, it answers beside its main use.
+ * as if ten times fewer people used it: nobody looks after it, its file may crash, it answers beside its main use.
  */
-const worth = (app, console, beside) => Math.log10(1 + app.downloads) - Number(app.left) - Number(mayCrash(app, console)) - Number(app.risks.includes("brick")) - Number(beside);
+const worth = (app, console, beside) => Math.log10(1 + app.downloads) - Number(app.left) - Number(mayCrash(app, console)) - Number(beside);
 
 /**
- * The homebrews that answer, the closest first, then the most used; then the highest level, the least risk.
+ * The homebrews that answer, the closest first, then the most used; then the best rated, then what changes the least. A risk its author documents counts for nothing.
  * `close`: none has every word, these have the most of them. `counts`: how many on each console, whichever is asked.
  */
 export function search(ready, query, console = "") {
@@ -221,7 +218,7 @@ export function search(ready, query, console = "") {
   for (const hit of all) if (parts(hit.app.name).join("") === said) hit.cost = -1;
   const counts = Object.fromEntries(ready.consoles.map((key) => [key, all.filter(({ app }) => key in app.consoles).length]));
   const apps = all.filter(({ app }) => !console || console in app.consoles)
-    .sort((a, b) => a.cost - b.cost || worth(b.app, console, b.beside) - worth(a.app, console, a.beside) || (b.app.level ?? 0) - (a.app.level ?? 0) || weight(a.app, console) - weight(b.app, console) || a.app.reach - b.app.reach
+    .sort((a, b) => a.cost - b.cost || worth(b.app, console, b.beside) - worth(a.app, console, a.beside) || (b.app.grade ?? 0) - (a.app.grade ?? 0) || a.app.reach - b.app.reach
       || (a.app.plain < b.app.plain ? -1 : 1))
     .map(({ app }) => app);
   return { apps, counts, total: all.length, close: Boolean(asked.length) && most < asked.length, words: new Set(found.flatMap((one) => [...one.words])) };

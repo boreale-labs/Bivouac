@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vitaforge",
+  "name": "VitaForge",
+  "summary": "Browses, installs and updates homebrew and plugins",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1320449015,
+    "name": "josephinoo/vitaForge"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitaforge.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Installs apps and plugins",
+    "Says when a game asks for other files",
+    "Keeps what is installed up to date"
+  ],
+  "reviewed": "2026-12-25"
+}

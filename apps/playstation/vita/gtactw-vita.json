@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gtactw-vita",
+  "name": "Grand Theft Auto: Chinatown Wars",
+  "summary": "Runs the Android version of Grand Theft Auto: Chinatown Wars, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 337154240,
+    "name": "TheOfficialFloW/gtactw_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GTACTW.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

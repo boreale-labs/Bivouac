@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "storagemgr",
+  "name": "StorageMgr",
+  "summary": "Chooses which storage device the console uses: memory card, SD2Vita or USB",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 124272746,
+    "name": "TeamFAPS/PSVita-StorageMgr"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "storagemgr.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

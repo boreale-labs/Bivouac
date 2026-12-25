@@ -3,13 +3,14 @@ api/1/ of the site: the same facts, cut so that a console loads little."""
 import fnmatch
 from pathlib import Path
 
+import quality
 import source
 from content import ROOTS
 
 ABOUT = {
     "id": "dev.boreale.bivouac",
     "name": "Bivouac",
-    "about": "Homebrew for the Switch, the Switch 2, the PS4, the PS5 and webOS and Tizen televisions, each accepted by a person and read again every day",
+    "about": "Homebrew for the Switch, the Switch 2, the PS4, the PS5, the PS Vita and webOS and Tizen televisions, each accepted by a person and read again every day",
 }
 # What moves every day without anything new to say: left to stats.json, so that a sheet's `rev` only
 # changes with something to show.
@@ -58,6 +59,9 @@ def sheet(app: dict) -> dict:
     """A homebrew as a source says it."""
     out = {key: value for key, value in app.items() if key not in ("life", "popularity")}
     out["repository"] = {key: value for key, value in app["repository"].items() if key not in MOVING}
+    if (grade := quality.grade(app)) is not None:
+        out["quality"] = {**app["quality"], "grade": grade}
+    out["deep"] = quality.deep(app)
     out["owner"] = app.get("owner") or {"login": app["repository"]["name"].split("/")[0]}
     # A wrong step with what unlocks a console can stop it from starting: its author's guide is to be read first.
     # What warns of what belongs to others is chosen by a person, on its sheet or its project's page.

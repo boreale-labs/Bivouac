@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fheroes2-vita",
+  "name": "fheroes2 for Vita",
+  "summary": "Heroes of Might and Magic II on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 294144151,
+    "name": "Northfear/fheroes2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fheroes2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Heroes of Might and Magic II",
+  "know": "The main fheroes2 project now publishes the Vita version too.",
+  "reviewed": "2026-12-25"
+}

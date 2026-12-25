@@ -16,7 +16,7 @@
   "console": {
    "type": "string",
    "pattern": "^[a-z][a-z0-9]{1,15}$",
-   "description": "switch, switch2, n3ds, nds, wiiu, wii, ps4, ps5, webos, tizen; another one may come"
+   "description": "switch, switch2, n3ds, nds, wiiu, wii, ps4, ps5, vita, webos, tizen; another one may come"
   },
   "apps": {
    "type": "array",
@@ -59,6 +59,19 @@
      },
      "level": {
       "type": "string"
+     },
+     "grade": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5,
+      "description": "Out of five, from the level; 0 when not rated yet"
+     },
+     "deep": {
+      "type": "array",
+      "description": "Why it asks for care, worked out from what it does and the same for all: start, firmware, hardware or system. An open list: skip a value you do not know. Empty: no sign found, which promises nothing",
+      "items": {
+       "type": "string"
+      }
      },
      "risk": {
       "type": "string",

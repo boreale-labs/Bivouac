@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fdfix",
+  "name": "FdFix",
+  "summary": "Keeps homebrew files open after the console sleeps",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 307824227,
+    "name": "TheOfficialFloW/FdFix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fd_fix.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Not to be used with rePatch, which does the same.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaki-fork",
+  "name": "Vitaki",
+  "summary": "Plays your PS4 or PS5 on the console, with Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 809258094,
+    "name": "ywnico/vitaki-fork"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vitaki.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "usbmc",
+  "name": "usbmc",
+  "summary": "Uses a USB drive in place of the memory card",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 94607532,
+    "name": "yifanlu/usbmc"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "usbmc_installer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Made for the PS TV, which has a USB port.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neopopvita",
+  "name": "NeopopVITA",
+  "summary": "Neo Geo Pocket Color emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 39847755,
+    "name": "frangarcj/NeopopVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NeopopVITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

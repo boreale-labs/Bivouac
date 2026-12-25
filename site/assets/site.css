@@ -3,18 +3,17 @@
    before this file). Both themes follow the visitor's system. */
 
 :root {
-  --risk: #ffbd66;                       /* a risk: a warm light */
-  --brick: #ff9a8a;                      /* the gravest one */
+  --risk: #ffbd66;                       /* what asks for a look: a warm light, on a small shape and never on words */
   --tile: 0.3 0.055; --tile-ink: 0.86 0.09;
 }
-@media (prefers-color-scheme: light) { :root { --risk: #8a4b00; --brick: #b3261e; --tile: 0.925 0.04; --tile-ink: 0.41 0.1; } }
+@media (prefers-color-scheme: light) { :root { --risk: #9c5a08; --tile: 0.925 0.04; --tile-ink: 0.41 0.1; } }
 
 /* A long word (German's, Russian's) cut where the browser can, else broken rather than wider than a phone. */
 .needs a { overflow-wrap: anywhere; }
 h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; hyphenate-limit-chars: 9 4 4; }
 /* A homebrew's name is not a word of the page's language. */
 .app :is(h2, h3, h4), .sheet h1, .author h1 { hyphens: manual; overflow-wrap: anywhere; }
-:is(.danger, .left, .state, .refine, .camp-why) { overflow-wrap: anywhere; }
+:is(.deep, .noted, .left, .state, .refine, .camp-why) { overflow-wrap: anywhere; }
 .defs { position: absolute; }
 
 /* From one page to the next, a short fade; a homebrew's tile goes to its sheet (site.js names it). */
@@ -83,21 +82,23 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .state { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; }
 .state i { flex: none; width: 11px; height: 11px; border-radius: 50%; }
 .state.up { color: var(--accent); } .state.up i { background: currentcolor; box-shadow: 0 0 0 4px color-mix(in srgb, currentcolor 20%, transparent); }
-.state.risk { color: var(--risk); } .state.risk i { border-radius: 2px; background: currentcolor; rotate: 45deg; scale: 0.9; }
+.state.risk { color: var(--muted); } .state.risk i { border-radius: 2px; background: var(--risk); rotate: 45deg; scale: 0.9; }
 .state.unknown { color: var(--muted); } .state.unknown i { border: 2px solid currentcolor; }
 
-/* ---- The quality scale (tools/quality_page.py): a mountain filled up to its level, a triangle for a documented risk. */
+/* ---- The quality scale (tools/quality_page.py): five crests filled up to its grade, a mountain for a level; and the quiet sign of what goes deep. */
 .level { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
 .peak { flex: none; width: 24px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linejoin: round; overflow: visible; }
 .peak .on { fill: var(--accent); stroke: var(--accent); }
-.danger { display: inline-flex; align-items: center; gap: 8px; color: var(--risk); font-weight: 600; }
-.danger.brick { color: var(--brick); }
-.warning { flex: none; width: 20px; height: 18px; }
-.w-sign { fill: currentcolor; } .w-mark { fill: none; stroke: var(--bg); stroke-width: 2.4; stroke-linecap: round; }
+.crests { flex: none; width: 45px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.3; stroke-linejoin: round; overflow: visible; }
+.crests .on { fill: var(--accent); stroke: var(--accent); }
+.unrated { color: var(--muted); font-weight: 400; } .unrated .crests { stroke-dasharray: 2 2.4; }
+.gives { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 8px; } .gives small { color: var(--muted); font-weight: 400; }
+:is(.deep, .noted) { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
+:is(.deep-sign, .note-sign) { flex: none; width: 17px; height: 17px; fill: none; stroke: currentcolor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .sign { flex: none; width: 20px; height: 20px; fill: none; stroke: currentcolor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .met .sign, .answer-sign.met { color: var(--accent); } .missing .sign, .answer-sign.missing { color: var(--risk); } :is(.exempt, .unknown) .sign { color: var(--muted); }
 .answer-sign { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
-#levels .rows .level { font: 600 1.25rem/1.3 var(--display); }
+#levels .rows dt .level, #levels .rows .level:has(.peak) { font: 600 1.25rem/1.3 var(--display); }
 #levels .rows .peak { width: 44px; height: 33px; stroke-width: 1.2; }
 #levels .rows small { display: block; margin-top: 6px; color: var(--muted); font: 400 0.9375rem var(--body); }
 .asks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin-top: 12px; padding-left: 1.1em; }
@@ -123,7 +124,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 /* One under the other, the marks have the same width: their words start on one line. */
 @media (min-width: 47.5625em) {
   .apps:not(.short) .app-state .state i { margin-inline: 6.5px; } .apps:not(.short) .app-state .state { gap: 8px; }
-  .apps:not(.short) .app-state .warning { margin-inline: 2px; } .apps:not(.short) .app-state .left i { margin-inline: 6px; }
+  .apps:not(.short) .app-state .deep-sign { margin-inline: 2px; } .apps:not(.short) .app-state .left i { margin-inline: 6px; }
 }
 .app small { color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
 .consoles span + span::before { content: ", "; }
@@ -237,7 +238,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .starts :is(h3 a, h4 a):focus-visible { outline: none; }
 .starts h3 a:focus-visible, .starts h4 a:focus-visible::after { border-radius: 14px; outline: 2px solid var(--link); outline-offset: -2px; }
 .starts li li p { margin-top: 2px; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
-.starts li li .start-risk { display: grid; gap: 2px; margin-top: 6px; color: var(--text); }
+.starts li li .start-deep { margin-top: 6px; }
 @media (hover: hover) { .starts :is(h3, h4) a:hover { text-decoration: underline; text-underline-offset: 0.18em; } }
 /* What rises: a homebrew to a card, not a need. */
 .rising { margin-top: 28px; }
@@ -326,7 +327,6 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .apps.short .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) 44px; }
 .apps.short .with-pitch .pitch { grid-area: 1 / 3; margin: -6px 0 0; }
 .nav-camp, .nav-button { position: relative; }
-.camp-dot.risk { background: var(--risk); }
 .camp-dot { position: absolute; top: 8px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
 
 .section.mine { padding-block: 24px 0; }

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "littlebigpatcher-vita",
+  "name": "LittleBigPatcher for Custom Servers",
+  "summary": "Connects the LittleBigPlanet games to servers run by players",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "local-play"
+  ],
+  "repository": {
+    "id": 948831169,
+    "name": "LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-Vita-Homebrew"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "LittleBigPatcher_for_Custom_Servers_Vita_Homebrew.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

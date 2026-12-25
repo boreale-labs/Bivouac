@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "x1vita",
+  "name": "X1Vita",
+  "summary": "Uses an Xbox One controller on the console",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 367863323,
+    "name": "Ibrahim778/X1Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "X1Vita.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

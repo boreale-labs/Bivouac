@@ -82,7 +82,7 @@
      "console": {
       "type": "string",
       "pattern": "^[a-z][a-z0-9]{1,15}$",
-      "description": "switch, switch2, n3ds, nds, wiiu, wii, ps4, ps5, webos, tizen; another one may come"
+      "description": "switch, switch2, n3ds, nds, wiiu, wii, ps4, ps5, vita, webos, tizen; another one may come"
      },
      "version": {
       "type": "string",
@@ -235,6 +235,13 @@
       "type": "string"
      }
     }
+   }
+  },
+  "deep": {
+   "type": "array",
+   "description": "Why it asks for care, worked out from what it does and the same for all: start, firmware, hardware or system. An open list: skip a value you do not know. Empty: no sign found, which promises nothing",
+   "items": {
+    "type": "string"
    }
   },
   "links": {

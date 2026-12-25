@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "easyvpk",
+  "name": "EasyVPK",
+  "summary": "Downloads and installs homebrew from VitaDB",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 271090344,
+    "name": "Electric1447/EasyVPK"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "easyvpk.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

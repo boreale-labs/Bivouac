@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psv-idpsdump",
+  "name": "PSV IDPS Dumper",
+  "summary": "Shows and saves the console's identifiers",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 72763301,
+    "name": "Yoti/psv_idpsdump"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSV_IDPS_Dumper_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

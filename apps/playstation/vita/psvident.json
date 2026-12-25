@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "psvident",
+  "name": "PSVident",
+  "summary": "Shows details of the console, its battery and storage",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "battery"
+  ],
+  "repository": {
+    "id": 592446535,
+    "name": "Freakler/vita-PSVident"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVident_v101.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Shows the console's details page by page",
+    "Saves a report to the memory card"
+  ],
+  "reviewed": "2026-12-25"
+}

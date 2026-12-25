@@ -13,11 +13,11 @@ from site_parts import CONSOLES, MARKED, on
 MOST = 3                    # side by side: more would not fit a phone
 # The rules told as such; the other facts of the scale have a line of their own.
 RULES = ("fingerprint", "built", "guarded", "stable", "reports", "notes")
-KINDS = ("cia", "3dsx", "3gx", "firm", "nds", "wuhb", "rpx", "hbl", "wps", "wms", "wup", "dol", "wad", "pkg", "elf", "bin", "prx", "app", "ipk", "wgt", "tpk")
+KINDS = ("cia", "3dsx", "3gx", "firm", "nds", "wuhb", "rpx", "hbl", "wps", "wms", "wup", "dol", "wad", "pkg", "elf", "bin", "prx", "app", "ipk", "wgt", "tpk", "vpk", "skprx", "suprx")
 WORDS = (
-    "cmp_brief", "cmp_least_risk", "cmp_least_reach", "cmp_smallest", "cmp_unsure", "cmp_nothing", "cmp_whole", "cmp_no_risk", "cmp_active", "cmp_finished", "cmp_unknown", "cmp_changed",
+    "cmp_brief", "cmp_least_reach", "cmp_smallest", "cmp_unsure", "cmp_nothing", "cmp_whole", "cmp_no_risk", "cmp_active", "cmp_finished", "cmp_unknown", "cmp_changed",
     "cmp_answered", "cmp_none_asked", "cmp_system", "cmp_unsaid", "cmp_behind", "cmp_no", "cmp_download", "cmp_unpacked", "cmp_no_features", "cmp_missing", "card_failed", "cmp_risks", "cmp_file", "cmp_title", "cmp_open", "rel_conflicts",
-    "sort_level", "sort_date", "flt_none", "qual_risks_title", "qual_title", "qual_word", "chg_title", "chg_none", "chg_unread", "upkeep", "rel_left", "upkeep_archived", "area_upkeep", "area_compatibility",
+    "sort_level", "sort_date", "flt_none", "questions_title", "deep_mark", "grade_of", "qual_title", "qual_word", "chg_title", "chg_none", "chg_unread", "upkeep", "rel_left", "upkeep_archived", "area_upkeep", "area_compatibility",
     "state_up", "state_risk", "state_unknown", "fw_title", "fw_short", "fw_none", "kind_title", "rel_needs", "rel_or", "s_boot", "s_background", "s_replaces", "s_does", "s_languages", "s_downloads",
     "licence", "licence_other", "licence_none", "own_see", "camp_out", "camp_clash", "camp_after", "copied", "none_title", "rel_similar", "early",
 )
@@ -38,14 +38,15 @@ def way(app: dict, others: list) -> str:
 def page(index: dict, language: str, catalog: dict) -> dict:
     words = {key: catalog[key] for key in WORDS}
     words |= {f"rule_q_{rule}": catalog[f"rule_q_{rule}"] for rule in RULES}
-    words |= {f"qual_{name}": catalog[f"qual_{name}"] for name in (*quality.LEVELS, *quality_page.SIGNS)}
+    words |= {f"qual_{name}": catalog[f"qual_{name}"] for name in quality_page.SIGNS}
     words |= {f"chg_{what}": catalog[f"chg_{what}"] for what in quality.CHANGES}
     words |= {f"risk_{kind}": catalog[f"risk_{kind}"] for kind in quality.RISKS}
+    words |= {f"grade_{at}": catalog[f"grade_{at}"] for at in range(quality.BEST + 1)}
     words |= {f"kind_{kind}": catalog[f"kind_{kind}"] for kind in KINDS}
     consoles = [(key, name) for key, name in CONSOLES.items() if on(index["apps"], key)]
     choice = "".join(f'<label><input type="radio" name="compare-console" value="{key}"{"" if at else " checked"}><span>{name}</span></label>' for at, (key, name) in enumerate(consoles))
     label = attribute(catalog["find_label"])
-    drawn = {**{f"peak-{at}": art.peak(at) for at in range(len(quality.LEVELS))}, "warning": art.WARNING, **{f"sign-{status}": quality_page.sign(status) for status in quality_page.SIGNS},
+    drawn = {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, "deep": art.DEEP, "note": art.NOTE, **{f"sign-{status}": quality_page.sign(status) for status in quality_page.SIGNS},
              **{f"tile-{category}": art.tile(category) for category in sorted({app["category"] for app in index["apps"]})}}
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["cmp_title"]}</h1>\n    <p class="lede">{catalog["cmp_lede"]}</p>\n  </section>',

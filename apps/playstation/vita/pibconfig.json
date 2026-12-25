@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pibconfig",
+  "name": "PIB Configuration Tool",
+  "summary": "Installs and sets up Pigs in a Blanket, which gives homebrew OpenGL ES",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 308511903,
+    "name": "SonicMastr/PIB-Configuration-Tool"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PIBConfig.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

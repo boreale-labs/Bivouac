@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "vitaos",
+  "name": "VitaOS",
+  "summary": "Home screen for games, films, music, photos and homebrew in one menu",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "video-player",
+    "music-player",
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1388370711,
+    "name": "hotdog-face/VitaOS"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaOS.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Starts games and apps from one menu",
+    "Plays films and music",
+    "Installs homebrew"
+  ],
+  "reviewed": "2026-12-25"
+}

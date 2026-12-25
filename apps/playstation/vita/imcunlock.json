@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "imcunlock",
+  "name": "IMCUnlock",
+  "summary": "Turns the console's unused storage into a small internal memory card",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 140555404,
+    "name": "SKGleba/IMCUnlock"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "imcunlock.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "It changes how the storage is divided: back it up first.",
+  "reviewed": "2026-12-25"
+}

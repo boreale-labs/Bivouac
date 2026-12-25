@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psv-npdrmfix",
+  "name": "PSM Manager",
+  "summary": "Lets PlayStation Mobile games run without a PSN account",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 113370279,
+    "name": "Yoti/psv_npdrmfix"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSM_Manager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

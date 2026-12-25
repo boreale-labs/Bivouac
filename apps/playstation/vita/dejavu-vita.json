@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dejavu-vita",
+  "name": "déjàvu",
+  "summary": "Saves a game's state at any moment, and brings it back",
+  "category": "mods",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 245275630,
+    "name": "TheOfficialFloW/dejavu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dejavu.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Tested by its author on one model only, with firmware 3.65.",
+  "reviewed": "2026-12-25"
+}

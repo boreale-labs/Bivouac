@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "onemenu-vita",
+  "name": "ONEMenu",
+  "summary": "Sorts games and apps into categories, with a file explorer",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-manager",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 110575963,
+    "name": "ONElua/ONEMenu-for-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ONEMenuVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Sorts games and apps by kind",
+    "Installs and removes apps",
+    "Copies, moves and deletes files"
+  ],
+  "reviewed": "2026-12-25"
+}

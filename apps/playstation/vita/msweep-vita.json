@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "msweep-vita",
+  "name": "MSweep",
+  "summary": "Minesweeper",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 174481770,
+    "name": "Creckeryop/MSweep"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MSweep.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

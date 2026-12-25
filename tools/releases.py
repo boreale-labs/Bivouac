@@ -60,7 +60,7 @@ def release_entry(app: dict, one: dict, address: str, language: str, catalog: di
 def risk_entry(app: dict, risk: dict, address: str, language: str, catalog: dict, known: dict) -> tuple:
     tell = lambda field: said(risk, known, language, field)   # noqa: E731
     content = (f'<p><strong>{tell("what")}</strong></p><p>{catalog["risk_protect"]} {tell("protect")}</p>'
-               f'<p><a href="{address}">{catalog["own_see"]}</a> · <a href="{link(risk["source"])}">{catalog["risk_source"]}</a></p>')
+               f'<p><a href="{address}">{catalog["own_see"]}</a> · <a href="{link(risk["source"])}">{catalog["qual_proof"]}</a></p>')
     return (moment(risk["date"]), f'{TAG}/{app["id"]}/risk/{risk["kind"]}/{risk["date"]}', f'{app["name"]} · {catalog[f"risk_{risk["kind"]}"]}',
             address, risk["source"], "Bivouac", content, app["category"])
 

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "registryeditor-vita",
+  "name": "Registry Editor",
+  "summary": "Reads and changes the system's hidden settings",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 66512453,
+    "name": "some1psv/RegistryEditor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RegistryEditor.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "A wrong value can stop the console from starting properly.",
+  "reviewed": "2026-12-25"
+}

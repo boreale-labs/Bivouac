@@ -62,14 +62,14 @@
       "properties": {
        "console": {
         "type": "string",
-        "description": "switch, switch2, n3ds, nds, wiiu, wii, ps4, ps5, webos, tizen. An open list: skip a value you do not know."
+        "description": "switch, switch2, n3ds, nds, wiiu, wii, ps4, ps5, vita, webos, tizen. An open list: skip a value you do not know."
        },
        "kind": {
         "type": [
          "string",
          "null"
         ],
-        "description": "On a 3DS: cia, 3dsx, 3gx or firm. On a DS: nds. On a Wii U: wuhb, rpx, hbl, wps, wms or wup. On a Wii: dol or wad. On a PlayStation: pkg, elf, bin, prx or app. On a television: ipk, wgt or tpk. Null on a Switch"
+        "description": "On a 3DS: cia, 3dsx, 3gx or firm. On a DS: nds. On a Wii U: wuhb, rpx, hbl, wps, wms or wup. On a Wii: dol or wad. On a PlayStation: pkg, elf, bin, prx or app; on a PS Vita, vpk, app, skprx or suprx. On a television: ipk, wgt or tpk. Null on a Switch"
        },
        "version": {
         "type": "string"
@@ -124,6 +124,22 @@
      ],
      "description": "valley, trail, ridge or summit. An open list: skip a value you do not know."
     },
+    "grade": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 5,
+     "description": "Out of five, from the level; 0 when not rated yet"
+    },
+    "deep": {
+     "type": "array",
+     "description": "Why it asks for care, worked out from what it does and the same for all: start, firmware, hardware or system. An open list: skip a value you do not know. Empty: no sign found, which promises nothing",
+     "items": {
+      "type": "string"
+     }
+    },
     "risks": {
      "type": "array",
      "description": "The kinds of its documented risks, the gravest first: brick, crash, security. An open list: skip a value you do not know.",
@@ -152,6 +168,8 @@
     "repository",
     "files",
     "level",
+    "grade",
+    "deep",
     "risks",
     "icon",
     "addresses"

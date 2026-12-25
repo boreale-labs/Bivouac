@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gdash-vita",
+  "name": "Geometry Dash",
+  "summary": "Runs the Android version of Geometry Dash, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 745098610,
+    "name": "hatoving/gdash-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gdash.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}
