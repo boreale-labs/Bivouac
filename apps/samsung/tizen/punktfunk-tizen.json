@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "punktfunk-tizen",
+  "name": "Punktfunk for Samsung TV",
+  "summary": "Streams games or the desktop of a computer to a Samsung TV, with Punktfunk",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1355776037,
+    "name": "punktfunk/client-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "punktfunk-tizen-*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "8.0",
+        "source": "Sets from 2024 on (Tizen 8.0, Chromium 108)."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "An early version. The computer needs the Punktfunk host.",
+  "reviewed": "2026-12-25"
+}

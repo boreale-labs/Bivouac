@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "aerial-tizen",
+  "name": "Aerial for Tizen",
+  "summary": "Plays the aerial videos of the Apple TV's screensaver, in 4K",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1152619799,
+    "name": "jeancarlos/aerial-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "aerial-v*.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Tizen 5.5 or newer"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The videos come from Apple's servers, so the TV needs internet.",
+  "reviewed": "2026-12-25"
+}

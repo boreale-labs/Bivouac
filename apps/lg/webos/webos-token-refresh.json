@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-token-refresh",
+  "name": "webOS Token Refresh",
+  "summary": "Renews LG's Developer Mode by itself, so that the apps you installed stay",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 902595574,
+    "name": "LucifersCircle/WebOS-Token-Refresh-App"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.pirate.refresh_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It sends your Developer Mode token to its author's server, which does the renewals.",
+  "reviewed": "2026-12-25"
+}

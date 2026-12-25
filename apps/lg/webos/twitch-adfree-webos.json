@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "twitch-adfree-webos",
+  "name": "Twitch AdFree",
+  "summary": "Twitch without ads, which also claims channel points",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 788679399,
+    "name": "adamff-dev/twitch-adfree-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "twitch.adamffdev.v1_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its author no longer maintains it, and asks to use Twitch Lite instead.",
+  "reviewed": "2026-12-25"
+}

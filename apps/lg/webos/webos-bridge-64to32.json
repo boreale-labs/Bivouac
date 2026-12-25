@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-bridge-64to32",
+  "name": "webOS 64-bit Bridge",
+  "summary": "Lets 64-bit apps run and draw on the TV",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1253537546,
+    "name": "webosbrew/webos-bridge-64to32"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.bridge-64to32_aarch64_v*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It does nothing by itself: install it when another app asks for it. Made for TVs from 2021 on.",
+  "reviewed": "2026-12-25"
+}

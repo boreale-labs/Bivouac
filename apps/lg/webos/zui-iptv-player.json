@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "zui-iptv-player",
+  "name": "ZUI IPTV Player",
+  "summary": "Plays the TV channels of your own playlists, with films and series",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1247455998,
+    "name": "ZUI-WebOS/ZUI-IPTV-Player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.zui.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It comes without any channel.",
+  "features": [
+    "Programme guide",
+    "Resumes films and series"
+  ],
+  "shots_elsewhere": "https://github.com/ZUI-WebOS/ZUI-IPTV-Player#screenshots",
+  "reviewed": "2026-12-25"
+}

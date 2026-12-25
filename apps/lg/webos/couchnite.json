@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "couchnite",
+  "name": "CouchNite",
+  "summary": "Browses your Playnite library on the TV and starts the games on your PC",
+  "category": "streaming",
+  "purposes": [
+    "game-picker",
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1481151418,
+    "name": "gfooky/couchnite-webOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.playnitewebos.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Switches the TV to the PC, over HDMI or Moonlight",
+    "Comes back when you quit the game"
+  ],
+  "shots_elsewhere": "https://github.com/gfooky/couchnite-webOS#screenshots",
+  "reviewed": "2026-12-25"
+}

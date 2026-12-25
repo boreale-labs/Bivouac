@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webos-ssh-doctor",
+  "name": "SSH Doctor",
+  "summary": "Finds out why SSH no longer works on a rooted TV, and repairs it",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1449917738,
+    "name": "ohmybahgosh/LG-WEBOS-SSH-DOCTOR"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.ohmybahgosh.sshdoctor_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Adds the key of a computer or phone with a short code",
+    "Changes the root password and the port"
+  ],
+  "shots_elsewhere": "https://github.com/ohmybahgosh/LG-WEBOS-SSH-DOCTOR#readme",
+  "reviewed": "2026-12-25"
+}

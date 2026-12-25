@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "youtube-webos-legacy",
+  "name": "YouTube AdFree Legacy",
+  "summary": "YouTube without ads, for the first LG TVs with webOS",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1373915614,
+    "name": "SiberianMishka/youtube-webos-legacy"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "1.0",
+        "max": "2.9",
+        "source": "webOS 1.x/2.x"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Can always ask for the best quality"
+  ],
+  "reviewed": "2026-12-25"
+}

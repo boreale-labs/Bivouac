@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "bolli-twitch",
+  "name": "Bolli Twitch",
+  "summary": "Twitch without ads, made to stay fast on old TVs",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1449483614,
+    "name": "aktiwers/bolli-twitch"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "bolli-twitch.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "3.0",
+        "source": "It needs webOS 3 or newer."
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "features": [
+    "Same screens and keys as Twitch's own app",
+    "Works without an account"
+  ],
+  "shots_elsewhere": "https://github.com/aktiwers/bolli-twitch#readme",
+  "reviewed": "2026-12-25"
+}

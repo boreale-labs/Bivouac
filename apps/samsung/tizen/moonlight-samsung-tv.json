@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "moonlight-samsung-tv",
+  "name": "Moonlight Samsung TV",
+  "summary": "Streams games from a PC to older Samsung TVs, driven with their remote",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1180464690,
+    "name": "brornski/moonlight-samsung-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "MoonlightNaCl.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "3.0",
+        "max": "6.0",
+        "source": "Tizen OS 3.0-6.0"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Same file name and app as Moonlight Tizen NaCl, which it changes: install one or the other.",
+  "reviewed": "2026-12-25"
+}

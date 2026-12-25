@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "lg-input-mapper",
+  "name": "LG Input Mapper",
+  "summary": "Gives the remote's buttons another use, or turns them off",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1382989811,
+    "name": "fivefold3/lginputmapper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.lginputmapper.app_*_all.ipk",
+      "kind": "ipk",
+      "firmware": {
+        "min": "5.0",
+        "source": "webOS 5+"
+      }
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Another action when a button is held",
+    "Also works for the buttons that turn the TV on"
+  ],
+  "reviewed": "2026-12-25"
+}

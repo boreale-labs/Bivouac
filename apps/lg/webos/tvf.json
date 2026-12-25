@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tvf",
+  "name": "TVF",
+  "summary": "Watches the TV channels of your Tvheadend server, with a very fast channel change",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1450430613,
+    "name": "hctlnet/tvfrontend"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.lsd.tvf_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "For HbbTV, install the second file of the release too. Tested on webOS 4.4, 25 and 26.",
+  "features": [
+    "Programme guide, recordings and pause of live TV",
+    "Radio and teletext"
+  ],
+  "reviewed": "2026-12-25"
+}

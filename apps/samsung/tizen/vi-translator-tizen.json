@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vi-translator-tizen",
+  "name": "VI Translator for Tizen",
+  "summary": "Shows live translations of a console game's subtitles over the game",
+  "category": "media",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1462205750,
+    "name": "vi-translator/vi-translator-tizen-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "vi-translator-tizen-tv-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs a capture card and the VI Translator program, on a computer or a phone.",
+  "reviewed": "2026-12-25"
+}

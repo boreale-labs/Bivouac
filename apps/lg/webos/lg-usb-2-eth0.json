@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lg-usb-2-eth0",
+  "name": "LG-USB-2-ETH0",
+  "summary": "Makes the TV use a USB network adapter, faster than its own network port",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 972362096,
+    "name": "ohmybahgosh/LG-USB-2-ETH0"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.ohmybahgosh.lgusb2eth0_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "features": [
+    "Stays after a restart",
+    "Can also block firmware updates"
+  ],
+  "shots_elsewhere": "https://github.com/ohmybahgosh/LG-USB-2-ETH0#readme",
+  "reviewed": "2026-12-25"
+}

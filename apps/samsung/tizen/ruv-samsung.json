@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ruv-samsung",
+  "name": "RÚV Sarpur",
+  "summary": "Watches the programmes of RÚV, Iceland's public broadcaster",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1325478168,
+    "name": "sverrirs/ruv-app-samsung"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "RUVVod.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The release has other files, for the children's, teenagers' and educational programmes and for the radio.",
+  "reviewed": "2026-12-25"
+}
