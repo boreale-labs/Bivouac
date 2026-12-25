@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pokedoku-nx",
+  "name": "PokeDoku-NX",
+  "summary": "Fill a grid with the Pokémon that fit its rows and columns",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1367171343,
+    "name": "Terremotixx/PokeDoku-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PokeDoku-NX.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/PokeDoku-NX/PokeDoku-NX.nro"
+      }
+    }
+  ],
+  "features": [
+    "Endless grids",
+    "Tic-tac-toe, for two or against the console"
+  ],
+  "reviewed": "2026-12-25"
+}

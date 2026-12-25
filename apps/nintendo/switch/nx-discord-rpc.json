@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx-discord-rpc",
+  "name": "NX Discord RPC",
+  "summary": "Shows your game on Discord, through a server of its author",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1459002990,
+    "name": "0xsharkboy/nx-discord-rpc"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-discord-rpc-*.zip"
+    }
+  ],
+  "needs": "Atmosphère and a Discord account",
+  "features": [
+    "You choose the games to hide",
+    "Set from an app or an overlay"
+  ],
+  "reviewed": "2026-12-25"
+}

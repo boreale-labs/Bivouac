@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ra2-engine",
+  "name": "RA2 Engine",
+  "summary": "Red Alert 2: Yuri's Revenge on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1438541705,
+    "name": "Thorhax/ra2-engine-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ra2engine-switch-v*[0-9].zip"
+    }
+  ],
+  "needs": "The files of Red Alert 2 and Yuri's Revenge",
+  "know": "A beta: some things differ from the original.",
+  "reviewed": "2026-12-25"
+}

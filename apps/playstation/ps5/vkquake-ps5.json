@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "vkquake-ps5",
+  "name": "vkQuake for PlayStation 5",
+  "summary": "Quake on its rebuilt engine vkQuake",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1381926912,
+    "name": "mihawk-99/PS5_vkQuake"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99010.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "I test on firmware 10.01"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and the data files of your copy of Quake",
+  "features": [
+    "Up to 120 frames per second in 4K, with kstuff paused",
+    "Played with the DualSense controller"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "vkQuake",
+        "url": "https://github.com/Novum/vkQuake"
+      },
+      "quote": "A native PS5 homebrew port of [vkQuake](https://github.com/Novum/vkQuake)",
+      "source": "https://github.com/mihawk-99/PS5_vkQuake/blob/19b90239a3e35dc721e783c3bc1dec94e1c85941/README.md?plain=1#L3"
+    }
+  ]
+}

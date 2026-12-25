@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "melonds-nx2",
+  "name": "melonDS NX2",
+  "summary": "Nintendo DS emulator for the Switch 2, built on melonDS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1474649735,
+    "name": "Clutch0011/melonDS-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "melonDS-NX2.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/melonDS-NX2.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "melonDS",
+        "url": "https://github.com/melonDS-emu/melonDS"
+      },
+      "quote": "A Nintendo Switch 2 homebrew port of the <a href=\"https://github.com/melonDS-emu/melonDS\">melonDS</a> Nintendo DS emulator",
+      "source": "https://github.com/Clutch0011/melonDS-NX2/blob/37bd0ae68bc8f6908ce45c48669f84b7a5a38766/README.md?plain=1#L3"
+    }
+  ]
+}

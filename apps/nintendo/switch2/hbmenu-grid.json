@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "hbmenu-grid",
+  "name": "hbmenu grid",
+  "summary": "Shows the Switch 2's homebrew menu as a grid",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1477536491,
+    "name": "theOcarinaGuy/hbmenu-grid"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "hbmenu.nro",
+      "install": {
+        "how": "file",
+        "to": "hbmenu.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "It replaces the homebrew menu: keep a copy of the old one.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "ounce-hbmenu",
+        "url": "https://github.com/ouncebrew/ounce-hbmenu"
+      },
+      "quote": "the same as the [ounce-hbmenu](https://github.com/ouncebrew/ounce-hbmenu) port it's based on.",
+      "source": "https://github.com/theOcarinaGuy/hbmenu-grid/blob/b57b1310ac2bad922375f0a03f55f0545183361b/README.md?plain=1#L51"
+    }
+  ]
+}

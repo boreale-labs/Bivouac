@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "plume-usb",
+  "name": "Plume USB",
+  "summary": "Types a text file on a device, as a USB keyboard would",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1429804909,
+    "name": "MichelSama/plume-usb"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "plume-usb-*.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/plume-usb/plume-usb.nro"
+      }
+    }
+  ],
+  "features": [
+    "English and French keyboards",
+    "Sets the delay between keys"
+  ],
+  "reviewed": "2026-12-25"
+}

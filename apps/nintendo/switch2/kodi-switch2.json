@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kodi-switch2",
+  "name": "Kodi for Switch 2",
+  "summary": "The media centre Kodi on the Switch 2",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1465956556,
+    "name": "ignotusbucius/kodi-ns2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kodi-ns2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Decodes video with the console's hardware",
+    "Reads USB drives",
+    "Add-ons and skins"
+  ],
+  "reviewed": "2026-12-25"
+}

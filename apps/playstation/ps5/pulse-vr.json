@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "pulse-vr",
+  "name": "Pulse",
+  "summary": "Rhythm game in virtual reality, played on your own music",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1423638314,
+    "name": "shwan-ps5/pulse"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Pulse-*.zip",
+      "kind": "app",
+      "firmware": {
+        "min": "5.50",
+        "max": "13.60",
+        "source": "The headset code has offsets for firmware 5.50 to 13.60"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, a PS VR2 and its Sense controllers",
+  "features": [
+    "Makes the notes from any MP3 file, on the console",
+    "Four levels of difficulty"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Needs a jailbroken PS5 running ShadowMountPlus (or another way to mount native app folders).",
+      "source": "https://github.com/shwan-ps5/pulse/blob/32cfa98072069b1492ada457d2537c9adc8254a5/README.md?plain=1#L51"
+    }
+  ]
+}

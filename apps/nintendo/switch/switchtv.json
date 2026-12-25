@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switchtv",
+  "name": "SwitchTV",
+  "summary": "Twitch client that uses the console's web browser",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 277928724,
+    "name": "peterrauscher/SwitchTV"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switchtv.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/switchtv.nro"
+      }
+    }
+  ],
+  "know": "Its author says it no longer works on current versions of Atmosphère.",
+  "reviewed": "2026-12-25"
+}

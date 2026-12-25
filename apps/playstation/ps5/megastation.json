@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "megastation",
+  "name": "MegaStation-PS5",
+  "summary": "Mega Drive, Mega-CD and 32X emulator, built on BlastEm",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1475684360,
+    "name": "JJBurtenshaw/MegaStation-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "MegaStation-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "features": [
+    "Shows your games on a shelf, with their boxes",
+    "Emulates the console cycle by cycle"
+  ],
+  "reviewed": "2026-12-25"
+}

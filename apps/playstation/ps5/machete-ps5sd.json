@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "machete-ps5sd",
+  "name": "Machete PS5SD",
+  "summary": "Makes pictures and videos with Stable Diffusion on the console",
+  "category": "system",
+  "purposes": [
+    "image-generator"
+  ],
+  "repository": {
+    "id": 1428106424,
+    "name": "VenezuelanBiggie24/Machete-PS5SD-IMG-and-VID"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99699.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "features": [
+    "Used from a phone's or a computer's browser",
+    "Makes a video from a text or from a picture",
+    "Warns when the console gets too hot"
+  ],
+  "reviewed": "2026-12-25"
+}

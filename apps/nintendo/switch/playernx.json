@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "playernx",
+  "name": "PlayerNX",
+  "summary": "Plays the videos kept on the SD card",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 147871664,
+    "name": "XorTroll/PlayerNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PlayerNX.nro"
+    }
+  ],
+  "know": "An early homebrew video player: some files do not play.",
+  "reviewed": "2026-12-25"
+}

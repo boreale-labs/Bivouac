@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "connect-4-dual-edition",
+  "name": "Connect Four Dual Edition",
+  "summary": "Connect Four for two, with an optional rule to remove pieces",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 155067882,
+    "name": "LiquidFenrir/Connect-4-Dual-Edition"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Connect-4-Dual-Edition.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

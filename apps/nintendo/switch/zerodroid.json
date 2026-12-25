@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "zerodroid",
+  "name": "ZERODROID",
+  "summary": "Boosteroid cloud gaming client",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1319551475,
+    "name": "elzerdodata/ZERODROID"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ZERODROID_v*.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/ZERODROID/ZERODROID.nro"
+      }
+    }
+  ],
+  "needs": "A Boosteroid account",
+  "features": [
+    "Library with search and favourites",
+    "Signs in with a QR code"
+  ],
+  "reviewed": "2026-12-25"
+}

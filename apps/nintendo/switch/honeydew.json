@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "honeydew",
+  "name": "Honeydew",
+  "summary": "Nintendo DS emulator, built on melonDS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1437665043,
+    "name": "FrcJules/honeydew"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "melonDS-Switch-*.zip"
+    }
+  ],
+  "know": "The project provides no games.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "melonDS",
+        "url": "https://github.com/melonDS-emu/melonDS"
+      },
+      "quote": "Nintendo DS emulator for Switch, based on melonDS (GPL-3.0)",
+      "source": "https://github.com/FrcJules/honeydew/blob/f0ca41f77fc32a76c9966ecacfe51cb2bf1bdc11/README.md?plain=1#L1"
+    }
+  ]
+}

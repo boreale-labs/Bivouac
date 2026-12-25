@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "splateditornx",
+  "name": "SplatEditorNX",
+  "summary": "Edits your Splatoon 2 save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 456142188,
+    "name": "CrustySean/SplatEditorNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "splatsave.nro"
+    }
+  ],
+  "needs": "Splatoon 2",
+  "know": "To be opened from a game, holding R.",
+  "risks": [
+    {
+      "kind": "security",
+      "what": "An edited save can get the console banned from online services",
+      "protect": "Use it offline, and keep a backup of the save",
+      "quote": "KEEP IN MIND THAT EDITING THE SAVE CAN LEAD YOU INTO A BAN",
+      "source": "https://github.com/CrustySean/SplatEditorNX/blob/1aed7962cc30eddc28ffb1d9c7c391bd7c905c45/README.md?plain=1#L57",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "effective-spoon",
+        "url": "https://github.com/3096/effective-spoon"
+      },
+      "quote": "built on top of the [effective-spoon](https://github.com/3096/effective-spoon) project",
+      "source": "https://github.com/CrustySean/SplatEditorNX/blob/1aed7962cc30eddc28ffb1d9c7c391bd7c905c45/README.md?plain=1#L3"
+    }
+  ]
+}

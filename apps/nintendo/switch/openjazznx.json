@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "openjazznx",
+  "name": "OpenJazzNX",
+  "summary": "Jazz Jackrabbit on the rebuilt engine OpenJazz",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 204324144,
+    "name": "KranKRival/OpenJazzNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenJazzNX.zip"
+    }
+  ],
+  "needs": "The files of Jazz Jackrabbit or of its shareware version",
+  "know": "The bonus levels are turned off, because they crashed the game.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "OpenJazz"
+      },
+      "quote": "# OpenJazzNX - Port of OpenJazz to the nintendo switch With SDL2 Support.",
+      "source": "https://github.com/KranKRival/OpenJazzNX/blob/aff2b76d60641d622fb6d0efdec514441b8e2d1b/README.md?plain=1#L1"
+    }
+  ]
+}

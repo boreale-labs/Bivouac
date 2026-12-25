@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchpresence-rewritten",
+  "name": "SwitchPresence-Rewritten",
+  "summary": "Shows on Discord the game you are playing",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 202656026,
+    "name": "SunResearchInstitute/SwitchPresence-Rewritten"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchPresence-Rewritten-Manager.nro"
+    }
+  ],
+  "needs": "A computer with PresenceClient",
+  "reviewed": "2026-12-25"
+}

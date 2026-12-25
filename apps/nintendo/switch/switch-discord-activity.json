@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "switch-discord-activity",
+  "name": "Switch Discord Activity",
+  "summary": "Shows on Discord the game you are playing, without a computer",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1428231050,
+    "name": "saekaze/switch-discord-activity"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-discord-activity-*.zip"
+    }
+  ],
+  "needs": "Atmosphère and a Discord account",
+  "features": [
+    "Name and icon of the game, and time played",
+    "Signs in with your phone"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "The access to your Discord status is kept on the SD card",
+      "protect": "Sign out in the app before you lend the card",
+      "quote": "Anyone with your SD card can set your Discord status",
+      "source": "https://github.com/saekaze/switch-discord-activity/blob/382bb23e3881b44af979ff240ee148c418b0e306/README.md?plain=1#L116",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "SwitchRPC",
+        "url": "https://github.com/llsc12/SwitchRPC"
+      },
+      "quote": "Based on [llsc12/SwitchRPC](https://github.com/llsc12/SwitchRPC).",
+      "source": "https://github.com/saekaze/switch-discord-activity/blob/382bb23e3881b44af979ff240ee148c418b0e306/README.md?plain=1#L7"
+    }
+  ]
+}

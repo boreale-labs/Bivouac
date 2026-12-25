@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "emummc-toggle",
+  "name": "emuMMC-Toggle",
+  "summary": "Chooses whether the console next starts on emuMMC or on its own memory",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 192810932,
+    "name": "noirscape/emummc-toggler"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "emuMMC-Toggle.nro"
+    }
+  ],
+  "needs": "Atmosphère and an emuMMC",
+  "reviewed": "2026-12-25"
+}

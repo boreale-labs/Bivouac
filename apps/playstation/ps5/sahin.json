@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "sahin",
+  "name": "Sahin",
+  "summary": "Runs your own PC copy of the racing game Blur",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1426669383,
+    "name": "7tg/sahin"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99404.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Developed for firmware 13.60 with kstuff-lite, ShadowMount+"
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and your own PC copy of Blur",
+  "know": "It runs your own copy of the game, which it does not provide.",
+  "features": [
+    "Installs the game without changing your copy",
+    "Downloads the mods the game uses"
+  ],
+  "reviewed": "2026-12-25"
+}

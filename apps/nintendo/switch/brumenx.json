@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "brumenx",
+  "name": "BrumeNX",
+  "summary": "Replaces the home menu with one inspired by the PlayStation 2",
+  "category": "themes",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1469360244,
+    "name": "KayJannOnGit/BrumeNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "brumenx-v*.zip",
+      "firmware": {
+        "source": "| Switch V1 (Erista) | 22.5.0 | 1.12.2 | Validated |"
+      }
+    }
+  ],
+  "needs": "Atmosphère on an emuMMC",
+  "know": "A first version, tested on one model of Switch only.",
+  "features": [
+    "Shows the games in 3D boxes",
+    "Finds your emulators and their games"
+  ],
+  "reviewed": "2026-12-25"
+}

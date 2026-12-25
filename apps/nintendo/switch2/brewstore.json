@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "brewstore",
+  "name": "brewstore",
+  "summary": "Homebrew store for the Switch 2",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1458969556,
+    "name": "HerXayah/brewstore"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "brewstore.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/brewstore.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Downloads and updates homebrew",
+    "Sorts by category"
+  ],
+  "reviewed": "2026-12-25"
+}

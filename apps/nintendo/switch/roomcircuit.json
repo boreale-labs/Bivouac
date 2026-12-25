@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "roomcircuit",
+  "name": "RoomCircuit",
+  "summary": "Plays local wireless games online",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1449884190,
+    "name": "SEc-123/Roomcircuit_lanywhere-selfhost"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-online-*-sd.zip"
+    }
+  ],
+  "needs": "Atmosphère",
+  "features": [
+    "Finds rooms on several servers",
+    "Plans a game in advance"
+  ],
+  "reviewed": "2026-12-25"
+}

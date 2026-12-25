@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "wireguard-nx",
+  "name": "wireguard-nx",
+  "summary": "Connects homebrew to your own WireGuard server",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1443197022,
+    "name": "UnderwaterOverground/wireguard-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "wireguard-nx-*.zip"
+    }
+  ],
+  "needs": "Atmosphère and a WireGuard server",
+  "features": [
+    "Starts with the console and connects again after sleep",
+    "Takes its settings from your phone, with a QR code"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "tailscale-nx"
+      ],
+      "quote": "Forked from [tailscale-nx](https://github.com/UnderwaterOverground/tailscale-nx), replacing the Tailscale integration with plain WireGuard.",
+      "source": "https://github.com/UnderwaterOverground/wireguard-nx/blob/b5afa2f30dbd628e78e93a3c82289e643dfbf211/README.md?plain=1#L184"
+    }
+  ]
+}

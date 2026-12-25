@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "heart-of-darkness-sdl",
+  "name": "HeartOfDarkness-SDL",
+  "summary": "Heart of Darkness on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 219320387,
+    "name": "MaximLopez/HeartOfDarkness-SDL"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HeartOfDarkness_SDL-Switch-*.zip"
+    }
+  ],
+  "needs": "The data files of the game or of its demo",
+  "know": "Its menus are missing.",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "hode"
+      },
+      "quote": "This is a fork of \"hode\" by Gregory Montoir",
+      "source": "https://github.com/MaximLopez/HeartOfDarkness-SDL/blob/77491589e50590d478bc746700e14a1e8d51a467/README.md?plain=1#L17"
+    }
+  ]
+}

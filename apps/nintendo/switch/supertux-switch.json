@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "supertux-switch",
+  "name": "SuperTux Milestone 1",
+  "summary": "The first version of the platform game SuperTux",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 467197966,
+    "name": "headshot2017/supertux-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "supertux-switch.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

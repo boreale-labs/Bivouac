@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "forever-launcher",
+  "name": "Forever Launcher",
+  "summary": "Runs Battle.net and World of Warcraft on the PS5",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1420116741,
+    "name": "bizkut/ps5-forever"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99030.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Tested on firmware 5.50."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and a Battle.net account",
+  "features": [
+    "Finds the versions of the game installed in Battle.net",
+    "Picture in 4K, with HDR"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "An online game can sanction an account used with unofficial software",
+      "protect": "Use an account you can afford to lose",
+      "quote": "Using unofficial software with an online game is at your own risk",
+      "source": "https://github.com/bizkut/ps5-forever/blob/0b6abf0bb924954a58ae937ab23f4397a0c44c5f/README.md?plain=1#L24",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

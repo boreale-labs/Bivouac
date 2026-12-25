@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "twinx",
+  "name": "twiNX",
+  "summary": "Twitch client with chat",
+  "category": "media",
+  "purposes": [
+    "video-sites",
+    "chat"
+  ],
+  "repository": {
+    "id": 1295921982,
+    "name": "DomazinUS/twiNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "twiNX.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/twiNX/twiNX.nro"
+      }
+    }
+  ],
+  "features": [
+    "Followed channels, categories and search",
+    "Upright view, like on a phone"
+  ],
+  "reviewed": "2026-12-25"
+}

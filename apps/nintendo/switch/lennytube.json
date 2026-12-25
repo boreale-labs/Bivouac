@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lennytube",
+  "name": "LennyTube",
+  "summary": "Opens YouTube in the console's own web browser",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 201785480,
+    "name": "noirscape/lennytube"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "lennytube.nro"
+    }
+  ],
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "reviewed": "2026-12-25"
+}

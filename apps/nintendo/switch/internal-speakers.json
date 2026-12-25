@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "internal-speakers",
+  "name": "Internal Speakers",
+  "summary": "Keeps the console's own speakers on when it is docked",
+  "category": "system",
+  "purposes": [
+    "docked-mode",
+    "volume"
+  ],
+  "repository": {
+    "id": 787748709,
+    "name": "paulocode/switch_internal_speakers_nro"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "internal-speaker.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/internal-speaker.nro"
+      }
+    }
+  ],
+  "know": "The setting goes away when you undock the console.",
+  "reviewed": "2026-12-25"
+}

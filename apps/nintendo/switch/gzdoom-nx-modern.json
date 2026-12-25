@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "gzdoom-nx-modern",
+  "name": "GZDoom NX Modern",
+  "summary": "Doom and its mods on the GZDoom engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1351288459,
+    "name": "Thorhax/GZDoom-NX-Modern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "GZDoomNX-Modern-*-Vulkan.zip"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "features": [
+    "Runs large mods, such as Brutal Doom",
+    "Vulkan or OpenGL display"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "GZDoom",
+        "url": "https://github.com/ZDoom/gzdoom"
+      },
+      "quote": "Based on GZDoom 4.14.2 with modern ZScript VM, DECORATE, and MAPINFO parser.",
+      "source": "https://github.com/Thorhax/GZDoom-NX-Modern/blob/f1bb9e239144203d3247ea0d475db7da0ecec4cc/README.md?plain=1#L8"
+    }
+  ]
+}

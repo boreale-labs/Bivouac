@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nslibrary",
+  "name": "NSLibrary",
+  "summary": "Installs your own games from your own server, and backs up saves",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1371742773,
+    "name": "tuckerwales/nslibrary"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nslibrary.nro"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "For copies of your own games: its authors offer no download source.",
+  "reviewed": "2026-12-25"
+}

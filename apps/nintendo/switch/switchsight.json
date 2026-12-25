@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "switchsight",
+  "name": "SwitchSight",
+  "summary": "Uses the infrared camera of the right Joy-Con",
+  "category": "system",
+  "purposes": [
+    "joy-con-camera"
+  ],
+  "repository": {
+    "id": 1476655226,
+    "name": "Farzin-Abdi/SwitchSight"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switchsight.nro"
+    }
+  ],
+  "needs": "A right Joy-Con",
+  "know": "Not a medical device.",
+  "features": [
+    "Sees in the dark and spots movement",
+    "Reads your pulse from your thumb"
+  ],
+  "reviewed": "2026-12-25"
+}

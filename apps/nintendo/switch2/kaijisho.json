@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "kaijisho",
+  "name": "KaiJisho",
+  "summary": "Japanese dictionary that works offline, for the Switch 2",
+  "category": "media",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1479730189,
+    "name": "mizuiroame/kaijisho"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiJisho.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/kaijisho/KaiJisho.nro"
+      }
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Searches in Japanese, in Latin letters or by meaning",
+    "Finds a kanji drawn with the finger"
+  ],
+  "reviewed": "2026-12-25"
+}

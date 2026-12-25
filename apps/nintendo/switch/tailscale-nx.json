@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tailscale-nx",
+  "name": "tailscale-nx",
+  "summary": "Joins the console to your Tailscale network",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1408941411,
+    "name": "UnderwaterOverground/tailscale-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tailscale-nx-*.zip"
+    }
+  ],
+  "needs": "Atmosphère and a Tailscale account",
+  "features": [
+    "Starts with the console and stays connected",
+    "Homebrew reaches your devices from anywhere"
+  ],
+  "reviewed": "2026-12-25"
+}

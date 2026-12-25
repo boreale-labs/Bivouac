@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "musicplayer2-nx",
+  "name": "MusicPlayer2",
+  "summary": "Music player that shows the lyrics and the covers",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1361646216,
+    "name": "Schweik7/MusicPlayer2-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MusicPlayer2.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/MusicPlayer2.nro"
+      }
+    }
+  ],
+  "features": [
+    "Downloads lyrics and covers",
+    "Works with buttons and touch"
+  ],
+  "reviewed": "2026-12-25"
+}

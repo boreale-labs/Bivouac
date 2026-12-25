@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxfixcheat",
+  "name": "NXFixCheat",
+  "summary": "Sets whether Atmosphère turns cheats on by itself",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 1026551644,
+    "name": "jiraiya78/nxfixcheat"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxfixcheat.nro"
+    }
+  ],
+  "needs": "Atmosphère",
+  "reviewed": "2026-12-25"
+}

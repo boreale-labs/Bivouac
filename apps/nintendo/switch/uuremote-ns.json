@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "uuremote-ns",
+  "name": "UU Remote NS",
+  "summary": "Controls a computer through the service UU Remote",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1423299830,
+    "name": "Antman2023/UURemote-ns"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "UURemote-ns.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/UURemote-ns/UURemote-ns.nro"
+      }
+    }
+  ],
+  "needs": "UU Remote on the computer and on a phone",
+  "know": "To be opened from a game, not from the album, to have all the memory.",
+  "features": [
+    "The Joy-Con act as a mouse and a keyboard",
+    "Signs in with a QR code"
+  ],
+  "reviewed": "2026-12-25"
+}

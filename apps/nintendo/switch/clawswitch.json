@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "clawswitch",
+  "name": "ClawSwitch",
+  "summary": "The platform game Captain Claw on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 166267236,
+    "name": "djmuted/ClawSwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ClawSwitch_beta*.zip"
+    }
+  ],
+  "needs": "The file CLAW.REZ of Captain Claw",
+  "reviewed": "2026-12-25"
+}
