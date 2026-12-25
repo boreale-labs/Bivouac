@@ -91,7 +91,7 @@ def weight(out: Path) -> tuple:
             total += size
             if inside[:1] == ("pictures",):
                 pictures += size
-            elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json") or name.startswith("sitemap"):
+            elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json", "risks.json") or name.startswith("sitemap"):
                 grows += size
     count = len(list((out / "app").iterdir()))
     each, then = grows / count, total + (grows + pictures) / count * max(0, AIM - count)

@@ -3,7 +3,7 @@
 // browser; a shared one is in the address after the #, which no server is sent.
 (() => {
   "use strict";
-  const { page, root, home, keep, dot, dotRisk } = document.body.dataset;
+  const { page, lang, root, home, keep, dot, dotRisk, aged, again, kept } = document.body.dataset;
   const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
   const KEY = "bivouac-camp";
   const SCHEMA = 1;
@@ -42,6 +42,24 @@
     for (const [at, part] of name.split(/(?<=[a-z])(?=[A-Z])/).entries()) span.append(...(at ? [document.createElement("wbr")] : []), part);
     return span;
   };
+
+  // ---- Without internet: the copy this device keeps of the camp (offline.js, sw.js). `kept`, the day of what it
+  // knows, is on a page that comes from it: such a page tells of that day only, and marks nothing as seen.
+  const offline = () => import("./offline.js");
+  const copied = kept ? offline().then((own) => own.read(root)).catch(() => null) : Promise.resolve(null);
+  const ageing = (date, more = "", retry = location.pathname) => {
+    document.querySelector(".kept")?.remove();
+    const said = element("p", "");
+    said.append(element("strong", "", aged.replace("{date}", new Intl.DateTimeFormat(lang, { dateStyle: "long", timeZone: "UTC" }).format(new Date(date)))));
+    if (more) said.append(` ${more}`);
+    // On a sheet, above its risks and its download: they are of that day.
+    const who = document.querySelector(".sheet .who");
+    const line = element(who ? "div" : "section", who ? "kept" : "section kept");
+    line.append(element("div", "kept-in"));
+    line.firstChild.append(said, Object.assign(element("a", "button small", again), { href: retry }));
+    if (who) who.after(line); else document.querySelector("main").prepend(line);
+  };
+  if (kept && page !== "camp") ageing(kept);
 
   const TENT = "M1 30Q14 19 20 4Q26 19 39 30Z";
   const LIGHT = "M13.4 30Q18.4 21 20 11Q21.6 21 26.6 30Z";
@@ -110,26 +128,27 @@
     });
     // Its sheet is read: its version is seen.
     const now = Object.fromEntries(keys.map((key, at) => [key, versions[at]]));
-    if (keys.some((key) => has(key) && read().apps[key] !== now[key])) change((apps) => { for (const key of keys) if (key in apps) apps[key] = now[key]; });
+    if (!kept && keys.some((key) => has(key) && read().apps[key] !== now[key])) change((apps) => { for (const key of keys) if (key in apps) apps[key] = now[key]; });
   }
 
   // ---- What came out since: a dot in the menu, a line on the home page.
   let versions = null;
   const latest = async () => {
-    versions ??= fetch(`${root}api/1/versions.json`).then((answer) => (answer.ok ? answer.json() : {})).then((found) => (found.schema === 1 ? found.versions : {})).catch(() => ({}));
+    versions ??= copied.then((copy) => copy ?? fetch(`${root}api/1/versions.json`).then((answer) => (answer.ok ? answer.json() : {})).then((found) => (found.schema === 1 ? found : {}))).then((found) => found.versions ?? {}).catch(() => ({}));
     return versions;
   };
   // And what else changed (tools/journal.py): {at, of}, the last run and each homebrew's changes, the latest first. A level
   // that moves, or one that came in, is for the page of the news.
   const TOLD = ["risk", "left", "cleared", "back"];
   let journal = null;
+  const sorted = (found) => {
+    const of = new Map();
+    for (const one of found.changes) if (TOLD.includes(one.kind)) of.set(one.id, [...(of.get(one.id) ?? []), one]);
+    return { at: found.at, of };
+  };
   const changes = async () => {
-    journal ??= fetch(`${root}api/1/changes.json`).then((answer) => (answer.ok ? answer.json() : {})).catch(() => ({})).then((found) => {
-      if (found.schema !== 1) return { at: "", of: new Map() };
-      const of = new Map();
-      for (const one of found.changes) if (TOLD.includes(one.kind)) of.set(one.id, [...(of.get(one.id) ?? []), one]);
-      return { at: found.at, of };
-    });
+    journal ??= copied.then((copy) => (copy ? { ...copy.changes, schema: 1 } : fetch(`${root}api/1/changes.json`).then((answer) => (answer.ok ? answer.json() : {}))))
+      .catch(() => ({})).then((found) => (found.schema === 1 ? sorted(found) : { at: "", of: new Map() }));
     return journal;
   };
   // What a visitor has not looked at yet. A homebrew just pitched starts from today: what it is already is on its sheet.
@@ -141,9 +160,10 @@
   };
   async function signal() {
     const empty = !Object.keys(read().apps).length;
+    follow();
     const [now, told] = empty ? [{}, { at: "", of: new Map() }] : await Promise.all([latest(), changes()]);
     // Its sheet is read: what changed is seen, its risks are at the top.
-    const here = told.at ? all(".keep").flatMap((button) => button.dataset.keys.split(" ")).filter(has) : [];
+    const here = told.at && !kept ? all(".keep").flatMap((button) => button.dataset.keys.split(" ")).filter(has) : [];
     if (here.some((key) => read().looked[key] !== told.at)) change((_, looked) => { for (const key of here) looked[key] = told.at; });
     started(told);
     const { apps, looked } = read();
@@ -167,6 +187,32 @@
     mine.querySelector(".mine-tents").replaceChildren(...known.slice(0, 7).map((key) => tent(fresh.has(key) ? "lit fresh" : "lit")));
     mine.querySelector(".mine-said").textContent = fresh.size ? words : count(mine.dataset.words, known.length);
   }
+  // For carry.js, which may come before or after: what the camp holds, and the day of the copy.
+  const tell = (name, detail) => { window.camp[name] = detail; document.dispatchEvent(new CustomEvent(name)); };
+  // The copy follows the camp: a moment after each change, and when the site knows more than it does.
+  let later = 0;
+  const follow = () => {
+    clearTimeout(later);
+    if (!usable || kept || !navigator.serviceWorker || !window.caches) return;
+    const keys = Object.keys(read().apps);
+    if (keys.length ? navigator.connection?.saveData && page !== "camp" : !navigator.serviceWorker.controller) return;
+    later = setTimeout(async () => {
+      let copy = null;
+      try {
+        const own = await offline();
+        copy = await own.keep({ root, home, keys, link: linkOf(keys), again: page === "camp" });
+        const sheet = page === "sheet" && document.querySelector(".keep")?.dataset.keys.split("@")[0];
+        if (copy && sheet) await own.keepSheet(root, sheet);
+        if (copy) await own.keepIcons(root);
+      } catch { copy = null; /* Not kept this time: the one before, if any, stays. */ }
+      tell("kept", copy?.date ?? "");
+    }, 900);
+  };
+  const linkOf = (keys) => {
+    const consoles = {};
+    for (const [name, console] of keys.map((key) => key.split("@"))) (consoles[console] ??= []).push(name);
+    return Object.entries(consoles).map(([console, names]) => `${console}=${names.join(",")}`).join("&");
+  };
   if (usable) signal();
   // For the page that reads a card (card.js): {key: version} to pitch at once, and the versions, asked for beforehand.
   window.camp = { usable, ready: latest, take: (found) => { const kept = change((apps) => Object.assign(apps, found)); refresh(); signal(); return kept; }, has };
@@ -227,27 +273,23 @@
   const box = Object.fromEntries(["attention", "fresh", "rest", "pitch", "carry"].map((name) => [name, document.querySelector(`#${name}`)]));
 
   // A shared camp: #switch=jksv,sphaira&ps5=websrv. What the index does not have is left out.
-  const shared = () => {
-    const keys = [];
-    for (const [console, names] of new URLSearchParams(location.hash.slice(1))) {
-      for (const name of names.split(",")) if (rows.has(`${name}@${console}`)) keys.push(`${name}@${console}`);
-    }
-    return keys;
-  };
+  const asked = () => [...new URLSearchParams(location.hash.slice(1))].filter(([console]) => there.includes(console))
+    .flatMap(([console, names]) => names.split(",").filter(Boolean).map((name) => `${name}@${console}`));
+  const shared = () => asked().filter((key) => rows.has(key));
+  // Without internet, those the copy does not have go along too: only the site can say that it no longer lists one.
   const address = () => {
-    const consoles = {};
-    for (const key of Object.keys(read().apps).filter((one) => rows.has(one))) {
-      const [name, console] = key.split("@");
-      (consoles[console] ??= []).push(name);
-    }
     const url = new URL(location.href);
-    url.hash = Object.entries(consoles).map(([console, names]) => `${console}=${names.join(",")}`).join("&");
+    url.hash = linkOf(Object.keys(read().apps).filter((one) => rows.has(one) || copy));
     url.search = "";
     return url.href;
   };
 
   // What changed since the visitor's last look, in words: a new risk before anything else.
   let told = { at: "", of: new Map() };
+  let risks = {};
+  // What the page shows, when it is not the site's own answer: the copy, and those of the camp or of the link it lacks.
+  let copy = null;
+  const lacking = () => (copy ? [...new Set([...Object.keys(read().apps), ...asked()])].filter((key) => !rows.has(key)).length : 0);
   const changed = (key) => unseen(told, read().looked, key);
   const since = (key) => {
     const said = { risk: ({ risk }) => words[`risk_${risk}`], left: () => words.rel_left, back: () => words.news_back, cleared: ({ risk }) => words.news_cleared.replace("{risk}", () => words[`risk_${risk}`] ?? risk) };
@@ -261,6 +303,12 @@
     const { apps } = read();
     const said = element("div", "camp-line");
     for (const one of why) said.append(element("p", one.risk ? `camp-why danger ${one.risk}` : "camp-why", one.said ?? one));
+    // What can happen, and what to do about it, on the page itself: it is there to be read without internet too.
+    for (const [what, protect] of risks[app.id] ?? []) {
+      const line = element("p", "camp-risk");
+      line.append(window.once.made(what), " ", element("strong", "", words.risk_protect), " ", window.once.made(protect));
+      said.append(line);
+    }
     if (!visiting) {
       const tools = element("div", "camp-tools");
       const { name, version } = app;
@@ -280,6 +328,8 @@
   };
 
   function draw() {
+    // A camp that came along from the old address, and is all here already: it has done its work.
+    if (new URLSearchParams(location.hash.slice(1)).has("moved") && shared().every(has)) history.replaceState(null, "", location.pathname);
     const visit = shared();
     document.querySelector("#closed").hidden = usable || visit.length > 0;
     const visiting = visit.length > 0;
@@ -320,12 +370,18 @@
     ground.querySelector(".campsite-said").textContent = words.camp_lit_of.replace("{n}", bright).replace("{total}", keys.length);
 
     box.rest.querySelector(".section-head").hidden = visiting;
-    box.pitch.hidden = visiting || !usable;
+    box.pitch.hidden = visiting || !usable || Boolean(copy);
     box.carry.hidden = visiting || !keys.length;
     ground.querySelector(".shared-only").hidden = !visiting;
-    ground.querySelector('[data-do="take"]').hidden = !usable;
-    document.querySelector("#camp-title").textContent = visiting ? words.camp_shared_title : title;
-    document.querySelector("#camp-lede").textContent = visiting ? words.camp_shared_text : lede;
+    ground.querySelector('[data-do="take"]').hidden = !usable || lacking() > 0;
+    const moved = visiting && new URLSearchParams(location.hash.slice(1)).has("moved");
+    document.querySelector("#camp-title").textContent = moved ? words.camp_moved_title : visiting ? words.camp_shared_title : title;
+    document.querySelector("#camp-lede").textContent = moved ? words.camp_moved_text : visiting ? words.camp_shared_text : lede;
+    if (copy) {
+      const away = elsewhere();
+      ageing(copy.date, [away && words.camp_away, lacking() && count(words.camp_kept_missing, lacking())].filter(Boolean).join(" "), away || location.href);
+    }
+    tell("camp", { address: address(), visiting });
     for (const button of all(".pick-one")) button.setAttribute("aria-pressed", String(Object.hasOwn(apps, button.dataset.key)));
   }
   const title = document.querySelector("#camp-title").textContent;
@@ -335,7 +391,7 @@
   const loaded = new Map();
   const load = (console) => {
     if (!loaded.has(console)) {
-      loaded.set(console, window.once.rows(console).then((apps) => { for (const app of apps) rows.set(app.key, app); return apps; }));
+      loaded.set(console, window.once.rows(console, copy).then((apps) => { for (const app of apps) rows.set(app.key, app); return apps; }));
       loaded.get(console).catch(() => loaded.delete(console));
     }
     return loaded.get(console);
@@ -345,14 +401,37 @@
     const wanted = new Set([...Object.keys(read().apps).map((key) => key.split("@")[1]), ...new URLSearchParams(location.hash.slice(1)).keys()]);
     return Promise.all(there.filter((name) => wanted.has(name)).map(load));
   };
+  // The page the visitor wanted when there was no internet (sw.js): one of this site's, or none.
+  const elsewhere = () => {
+    const path = new URLSearchParams(location.hash.slice(1)).get("away");
+    if (path === null) return "";
+    const base = new URL(root, location.href).href;
+    const to = new URL(`./${path}`, base).href;
+    return to.startsWith(base) ? to : "";
+  };
   async function start() {
+    if (!kept && elsewhere()) { location.replace(elsewhere()); return; }
     const again = () => needed().then(draw).catch(closed);
     addEventListener("hashchange", again);
     addEventListener("storage", (event) => { if (event.key === KEY) again(); });
-    [told] = await Promise.all([changes(), needed()]);
+    try {
+      copy = await copied;
+      if (kept && !copy) throw new Error("no copy");
+      [told, risks] = await Promise.all([changes(), copy ? copy.risks : window.once.risks().catch(() => ({})), needed()]);
+    } catch (error) {
+      // The page came, its lists did not: the copy, if there is one.
+      copy = await offline().then((own) => own.read(root)).catch(() => null);
+      if (!copy) throw error;
+      loaded.clear();
+      rows.clear();
+      [told, risks] = [sorted(copy.changes), copy.risks];
+      await needed();
+    }
+    // An icon the copy does not hold: a tent in its place.
+    if (copy) for (const list of all(".apps")) list.addEventListener("error", ({ target }) => { if (target.matches("img.tile")) { const place = element("span", "tile"); place.append(tent("lit")); target.replaceWith(place); } }, true);
     started(told);
     draw();
-    await choose();
+    if (!copy) await choose();
   }
 
   // The tiles to press, a console at a time.

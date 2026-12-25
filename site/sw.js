@@ -1,0 +1,72 @@
+// The camp without internet (site/README.md, "Without internet"). This only reads the copy that assets/offline.js
+// keeps: the visitor's camp and the sheets of it they have opened. With an answer from the site, the page is the
+// site's own; nothing else is ever kept, and nothing is asked for that the page did not ask for itself.
+"use strict";
+const NAME = "bivouac-camp";
+const ROOT = new URL("./", location.href);
+const WAIT = 4000;          // ms without an answer before a page is taken from the copy, when there is one
+const PARTS = /\/(?:assets|pictures)\/|\/(?:frame\.js|words\.json|sheet\.json|camp\.webmanifest)$/;
+
+const copyOf = (address) => caches.match(address, { cacheName: NAME }).catch(() => undefined);
+const kept = async () => {
+  const found = await copyOf(new URL("kept.json", ROOT).href);
+  const camp = found && await found.json();
+  return camp?.schema === 1 ? camp : null;
+};
+const old = new Set();      // the pages open that came from the copy: their parts come from it too
+
+// The site at another address: a camp stays behind in the browser, so it goes along in the link (docs/interoperability.md).
+const moved = async () => {
+  const path = "api/1/versions.json";
+  const answer = await fetch(new URL(path, ROOT), { cache: "no-store" });
+  const to = new URL(answer.url);
+  return answer.redirected && to.origin !== location.origin && to.protocol === location.protocol && to.pathname.endsWith(`/${path}`) ? to.href.slice(0, -path.length) : "";
+};
+const along = async (page, camp) => {
+  const main = `${camp.home}camp/`;
+  // Once from any page, then each time the old camp is asked for.
+  if (page !== main && camp.moved) return null;
+  const to = await moved();
+  if (!to || !camp.link) return null;
+  const cache = await caches.open(NAME);
+  await cache.put(new URL("kept.json", ROOT).href, new Response(JSON.stringify({ ...camp, moved: true }), { headers: { "Content-Type": "application/json" } }));
+  return Response.redirect(`${to}${main.slice(ROOT.href.length)}#${camp.link}&moved=1`);
+};
+
+async function page(event) {
+  const { origin, pathname } = new URL(event.request.url);
+  const address = origin + pathname;
+  const copy = await copyOf(address);
+  const fromCopy = () => { if (event.resultingClientId) old.add(event.resultingClientId); return copy; };
+  const asked = fetch(event.request);
+  try {
+    const answer = await (copy ? Promise.race([asked, new Promise((_, no) => { setTimeout(no, WAIT); })]) : asked);
+    if (answer.type === "opaqueredirect") {
+      const camp = await kept().catch(() => null);
+      return (camp && await along(address, camp).catch(() => null)) || answer;
+    }
+    return copy && answer.status >= 500 ? fromCopy() : answer;
+  } catch (error) {
+    asked.catch(() => {});
+    if (copy) return fromCopy();
+    const camp = await kept();
+    if (!camp) throw error;
+    // Another page: the camp says that it needs the internet. The camp in another language: the one there is.
+    return Response.redirect(`${camp.home}camp/${/\/camp\/(?:index\.html)?$/.test(pathname) ? "" : `#away=${encodeURIComponent(pathname.slice(ROOT.pathname.length))}`}`);
+  }
+}
+
+async function part(event) {
+  const copy = await copyOf(event.request.url);
+  if (copy && old.has(event.clientId)) return copy;
+  try { return await fetch(event.request); } catch (error) { if (copy) return copy; throw error; }
+}
+
+addEventListener("install", () => skipWaiting());
+addEventListener("activate", (event) => event.waitUntil(clients.claim()));
+addEventListener("fetch", (event) => {
+  const { method, mode, url } = event.request;
+  if (method !== "GET" || !url.startsWith(ROOT.href)) return;
+  if (mode === "navigate") event.respondWith(page(event));
+  else if (PARTS.test(new URL(url).pathname)) event.respondWith(part(event));
+});
