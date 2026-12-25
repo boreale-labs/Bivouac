@@ -43,12 +43,14 @@
     field = Object.assign(element("input"), { type: "search", placeholder: trigger.dataset.hint, autocomplete: "off", spellcheck: false, enterKeyHint: "search" });
     field.setAttribute("aria-label", trigger.getAttribute("aria-label"));
     field.setAttribute("autocapitalize", "off");
+    field.dataset.audience = "search";              // Counted once the search is over (boreale-site's umami.js).
     const close = Object.assign(element("button", "find-shut"), { type: "button" });
     close.setAttribute("aria-label", trigger.dataset.close);
     close.append(drawing(CLOSE, "find-icon"));
     line.append(drawing(LENS, "find-icon"), field, close);
     top.append(line, drawing(LAND, "find-land"));
     picks = element("fieldset", "find-consoles");
+    picks.dataset.audience = "filter";
     status = element("p", "find-said");
     status.setAttribute("role", "status");
     body = element("div", "find-body");
@@ -192,6 +194,7 @@
       return;
     }
     const console = chosen(), { apps, counts, total, close, words } = engine.search(ready, query, console);
+    field.dataset.audienceFound = apps.length;
     consoles(counts, total);
     const list = element("ul", "hits");
     list.append(...apps.slice(0, shown).map((app) => row(app, words, console)));

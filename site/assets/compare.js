@@ -251,6 +251,7 @@ async function offer(apps) {
         choosing = false;
         find.value = "";
         await set({ console, ids: [...chosen.ids, row.id].slice(0, MOST) });
+        if (chosen.ids.length > 1) window.borealeCount?.("compare", `${console}=${chosen.ids.join(",")}`);
         const to = chosen.ids.length > 1 ? box : one("h2", parts.choose);
         to.scrollIntoView({ block: "start" });
         (chosen.ids.length > 1 ? all(".heights .who-is a").at(-1) : to)?.focus({ preventScroll: true });
@@ -258,6 +259,7 @@ async function offer(apps) {
       return element("li", "", button);
     }));
     none.textContent = shown.length ? "" : words.none_title;
+    find.dataset.audienceFound = shown.length;
   } catch {
     if (mine === offered) none.textContent = words.card_failed;
   }
@@ -276,6 +278,7 @@ press.whole.addEventListener("click", () => {
 });
 press.share.addEventListener("click", async () => {
   const label = press.share.textContent;
+  window.borealeCount?.("share", "compare");
   try {
     if (navigator.share && matchMedia("(pointer: coarse)").matches) { await navigator.share({ title: document.title, url: location.href }); return; }
     await navigator.clipboard.writeText(location.href);
