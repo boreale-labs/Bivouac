@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "backpork",
+  "name": "BackPork",
+  "summary": "Lets a game use system libraries the user adds",
+  "category": "mods",
+  "repository": {
+    "id": 1137024514,
+    "name": "BestPig/BackPork"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-backpork.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The user prepares the libraries. Add as few as possible.",
+  "features": [
+    "Leaves the game's files as they are",
+    "Undone when the game closes"
+  ],
+  "goes_with": [
+    "elfldr"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prosperotv",
+  "name": "ProsperoTV",
+  "summary": "Plays the TV channels of the user's own playlists",
+  "category": "media",
+  "repository": {
+    "id": 1351488589,
+    "name": "ThatGuyKalvin/ProsperoTV"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99003.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A console that already runs homebrew",
+  "know": "It comes with no channel.",
+  "features": [
+    "Search, favorites and recent channels",
+    "Filters by country, language and quality",
+    "Can update itself"
+  ],
+  "reviewed": "2026-12-25"
+}

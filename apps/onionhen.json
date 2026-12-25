@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "onionhen",
+  "name": "OnionHEN",
+  "summary": "Toolbox and homebrew enabler for the PS5, in 28 languages",
+  "category": "system",
+  "repository": {
+    "id": 1306169582,
+    "name": "aydencharles/onionHEN"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OnionHEN.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and kstuff",
+  "closed": true,
+  "know": "Its source code is no longer public.",
+  "features": [
+    "Cheats and patches, game by game",
+    "Performance figures over the game",
+    "Controller shortcuts",
+    "120 Hz and variable refresh rate"
+  ],
+  "goes_with": [
+    "elfldr",
+    "kstuff-ng"
+  ],
+  "reviewed": "2026-12-25"
+}

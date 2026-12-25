@@ -22,6 +22,9 @@
     "Shows the console's files",
     "Reads shared folders on the network"
   ],
+  "goes_with": [
+    "elfldr"
+  ],
   "touches": {
     "read": "7748df9d2a43822a5ebfda149f43d4f2696d640b",
     "changes": [

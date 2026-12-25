@@ -25,11 +25,12 @@ The sheets people write (`apps/`, on `main`), the list of those withdrawn, and t
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
 | `files[].console` | `switch`, `switch2`, `ps4` or `ps5`, one entry each |
-| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
+| `files[].kind` | on a PlayStation, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). Never given for a Switch |
 | `files[].file` | the release file's name, `*` where the version goes |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
 | `ours` | optional, `true`: made by Boréale |
+| `closed` | optional, `true`: its source code is not public ([the rules](rules.md#unlocking-a-playstation)). The sheet then links to “GitHub”, not to “Source code” |
 | `reviewed` | the day a person last read it |
 
 These are optional too. A person writes them from the project's own repository, and leaves out what it does not say:
@@ -54,7 +55,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `know`, `features`, `controls`, `docs`, `goes_with`, `replaced_by` and `reviewed`, and:
+`{schema, date, apps}`. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `closed`, `know`, `features`, `controls`, `docs`, `goes_with`, `replaced_by` and `reviewed`, and:
 
 | Field | Content |
 |---|---|

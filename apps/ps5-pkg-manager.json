@@ -21,6 +21,9 @@
     "Shows each package's title, icon and version",
     "Cleans up leftover files"
   ],
+  "goes_with": [
+    "elfldr"
+  ],
   "touches": {
     "read": "914311f945d14a555e1c09635346bb069c3368e8",
     "changes": [

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "ps5-patchdl",
+  "name": "PatchDL",
+  "summary": "Installs Sony's own updates for the games already on the console",
+  "category": "system",
+  "repository": {
+    "id": 1277702124,
+    "name": "knutwurst/ps5-patchdl"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "patchdl_*.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "1.00",
+        "max": "13.60",
+        "source": "PatchDL should run on firmware 1.00 to 13.60; I've tested it on 11.60 and 13.60."
+      }
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "It downloads no games and leaves the system software alone.",
+  "features": [
+    "Finds the newest update that suits the firmware",
+    "Resumes a cut download",
+    "Updates every game in one go"
+  ],
+  "goes_with": [
+    "elfldr"
+  ],
+  "touches": {
+    "read": "3c0c86dcd6824fa227b2b44209c8287529bcd642",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/patchdl_install.c#L228"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/patchdl_websrv.c#L5581"
+    }
+  },
+  "reviewed": "2026-12-25"
+}

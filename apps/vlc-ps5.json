@@ -21,6 +21,10 @@
     "Decodes H.264 and HEVC on the console's video chip",
     "Can enlarge small videos to 4K"
   ],
+  "goes_with": [
+    "shadowmountplus",
+    "kstuff-lite"
+  ],
   "touches": {
     "read": "7f104abb5a88dd675b60261769dc86d5dfb0a0d4",
     "listens": {

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "ps5upload",
+  "name": "PS5Upload",
+  "summary": "Sends files, games and homebrew to the PS5 from a computer or a phone",
+  "category": "files",
+  "repository": {
+    "id": 1131512003,
+    "name": "phantomptr/ps5upload"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5upload-*.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "1.00",
+        "max": "14.22",
+        "source": "PS5 firmware: 1.00 through 14.22 on every model"
+      }
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The app for the computer or the phone is in the same release.",
+  "features": [
+    "Checks every file and resumes a cut transfer",
+    "Installs the user's own packages",
+    "Backs up saves",
+    "Shows the console's screen on a computer"
+  ],
+  "goes_with": [
+    "elfldr"
+  ],
+  "touches": {
+    "read": "d724908b9d90ca0543b0d7fb0b97ae480aa22fe6",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "payload/installer/sony.c#L61"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}

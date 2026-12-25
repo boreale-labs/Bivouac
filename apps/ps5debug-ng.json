@@ -20,6 +20,9 @@
     "Reads and changes running processes and the kernel",
     "Works with the clients made for ps5debug"
   ],
+  "goes_with": [
+    "elfldr"
+  ],
   "touches": {
     "read": "48631043209685aa9f761e262517990fbd4da848",
     "changes": [

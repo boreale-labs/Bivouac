@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "ps4-hen",
+  "name": "PS4HEN",
+  "summary": "Homebrew enabler for the PS4, with plugins built in",
+  "category": "system",
+  "repository": {
+    "id": 1007446216,
+    "name": "Scene-Collective/ps4-hen"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "hen.bin",
+      "kind": "bin",
+      "firmware": {
+        "min": "5.05",
+        "max": "12.02",
+        "source": "Current Supports 5.05 - 12.02"
+      }
+    }
+  ],
+  "needs": "An exploit that suits the console's firmware",
+  "features": [
+    "Installs the user's own packages",
+    "Works with rest mode",
+    "Support for external drives"
+  ],
+  "touches": {
+    "read": "d37f82ca3e6a518e8035082eaad21bc9f1003401",
+    "changes": [
+      {
+        "what": "system",
+        "where": "installer/source/common.c#L44"
+      },
+      {
+        "what": "memory",
+        "where": "installer/source/patch.c#L140"
+      }
+    ]
+  },
+  "reviewed": "2026-12-25"
+}
