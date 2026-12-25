@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ultragb-overlay",
+  "name": "UltraGB Overlay",
+  "summary": "Game Boy and Game Boy Color emulator, over another game",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1187786741,
+    "name": "ppkantorski/UltraGB-Overlay"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ultragb.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "- [Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) and [nx-ovlloader v2.0.0](https://github.com/ppkantorski/nx-ovlloader) installed",
+      "source": "https://github.com/ppkantorski/UltraGB-Overlay/blob/732ad65c4e84870cf350450a5beafdf3eb46647d/README.md?plain=1#L213"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader"
+      ],
+      "quote": "- [Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) and [nx-ovlloader v2.0.0](https://github.com/ppkantorski/nx-ovlloader) installed",
+      "source": "https://github.com/ppkantorski/UltraGB-Overlay/blob/732ad65c4e84870cf350450a5beafdf3eb46647d/README.md?plain=1#L213"
+    }
+  ]
+}

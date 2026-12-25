@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "axchip8",
+  "name": "AXChip8",
+  "summary": "Simple CHIP-8 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 245049752,
+    "name": "darkxex/AXChip8"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AXChip8.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

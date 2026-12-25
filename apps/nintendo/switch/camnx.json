@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "camnx",
+  "name": "CamNX",
+  "summary": "Takes photos and videos with the right Joy-Con's infrared camera",
+  "category": "media",
+  "purposes": [
+    "joy-con-camera"
+  ],
+  "repository": {
+    "id": 1266162627,
+    "name": "sertay1/CamNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CamNX.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

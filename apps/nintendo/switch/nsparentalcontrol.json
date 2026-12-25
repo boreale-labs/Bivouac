@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "nsparentalcontrol",
+  "name": "NS Parental Control",
+  "summary": "Limits the time children play, without internet or a phone",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1048447891,
+    "name": "TristanIsrael/NSParentalControl"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NSParentalControl.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "Since version 2.0 you have to install **[Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay)**.",
+      "source": "https://github.com/TristanIsrael/NSParentalControl/blob/bd56acf8f1dacce75038af1f6d5b176901a04bec/Readme.md?plain=1#L124"
+    }
+  ]
+}

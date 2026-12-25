@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "readernx",
+  "name": "ReaderNX",
+  "summary": "Reader for books and comics on the SD card",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1132776888,
+    "name": "guyiicn/ReaderNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ebookViewerNX.nro"
+    }
+  ],
+  "features": [
+    "Reads PDF, EPUB, CBR and CBZ files",
+    "Receives books from a browser over Wi-Fi",
+    "Upright or on its side, one page or two"
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "EbookViewerNX",
+        "url": "https://github.com/SegFault42/ebookViewerNX"
+      },
+      "quote": "Ebook reader for Nintendo Switch, forked from [EbookViewerNX](https://github.com/SegFault42/ebookViewerNX).",
+      "source": "https://github.com/guyiicn/ReaderNX/blob/e7b18c978b081c3533255859b1c4278666487205/README.md?plain=1#L3"
+    }
+  ]
+}

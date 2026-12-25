@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "youtube-maxd",
+  "name": "YouTube Max'd",
+  "summary": "YouTube client",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1424491473,
+    "name": "HandshakeHackin/youtube-maxd"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99991.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "reviewed": "2026-12-25"
+}

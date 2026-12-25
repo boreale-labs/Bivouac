@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "sysdvr-uvc-capture",
+  "name": "SysDVR-UVC",
+  "summary": "Shows the game on a computer as if the console were a webcam",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1266092476,
+    "name": "Insektaure/SysDVR-UVC-Capture"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SysDVR-UVC-Capture.zip"
+    }
+  ],
+  "features": [
+    "Works without a program on the computer",
+    "The picture only, without the sound"
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "The console crashes as it starts when SysDVR is installed too",
+      "protect": "Remove SysDVR before you install it",
+      "quote": "Running both crashes the console at boot.",
+      "source": "https://github.com/Insektaure/SysDVR-UVC-Capture/blob/a5207e8a3e2b13ca53a344128383b9504afa3602/README.md?plain=1#L26",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "conflicts",
+      "to": [
+        "sysdvr"
+      ],
+      "quote": "5. **Exclusive**: incompatible with the original SysDVR sysmodule and any",
+      "source": "https://github.com/Insektaure/SysDVR-UVC-Capture/blob/a5207e8a3e2b13ca53a344128383b9504afa3602/README.md?plain=1#L286"
+    }
+  ]
+}

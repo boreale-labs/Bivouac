@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "xxplore",
+  "name": "Xxplore",
+  "summary": "File manager, and installer of the user's own packages",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1207481144,
+    "name": "niuhuan/xxplore"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "xxplore-nightly-*.zip"
+    }
+  ],
+  "features": [
+    "Opens the SD card, USB drives and servers",
+    "Packs and unpacks archives",
+    "Receives packages from a computer's browser"
+  ],
+  "reviewed": "2026-12-25"
+}

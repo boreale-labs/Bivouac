@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "halyard",
+  "name": "Halyard",
+  "summary": "Client for the Shadow cloud PC",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1389063382,
+    "name": "Wasabules/Halyard"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "halyard.nro"
+    }
+  ],
+  "needs": "A Shadow account",
+  "know": "No rumble and no motion.",
+  "reviewed": "2026-12-25"
+}

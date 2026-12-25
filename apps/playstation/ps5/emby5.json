@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "emby5",
+  "name": "Emby5",
+  "summary": "Client for an Emby or Jellyfin media server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1408386592,
+    "name": "bornaradusin/Emby5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Emby5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "An Emby or Jellyfin server",
+  "features": [
+    "Films, series, music and live television",
+    "Asks for films and series on a Seerr server"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wolf4sdl-nx-modern",
+  "name": "Wolf4SDL for Switch",
+  "summary": "Wolfenstein 3D on the Wolf4SDL engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1361090608,
+    "name": "Thorhax/Wolf4SDL-NX-Modern"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "wolf4sdl_switch_release.zip"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-25"
+}

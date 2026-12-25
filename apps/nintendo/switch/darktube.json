@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "darktube",
+  "name": "DarkTube",
+  "summary": "Client for YouTube",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1168764870,
+    "name": "Ibnuard/DarkTube"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "DarkTube.nro"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5mg",
+  "name": "PS5MG",
+  "summary": "Turns a picture into a 3D model on the console",
+  "category": "system",
+  "purposes": [
+    "image-generator"
+  ],
+  "repository": {
+    "id": 1429325851,
+    "name": "nikay99/PS5MG"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99577.zip",
+      "kind": "app"
+    }
+  ],
+  "know": "No model is included.",
+  "reviewed": "2026-12-25"
+}

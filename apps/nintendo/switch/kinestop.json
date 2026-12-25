@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "kinestop",
+  "name": "Kinestop",
+  "summary": "Dots that follow the vehicle's movement, against motion sickness",
+  "category": "overlays",
+  "purposes": [
+    "motion-cues"
+  ],
+  "repository": {
+    "id": 1343213977,
+    "name": "sertay1/kinestop"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kinestop_v*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader"
+      ],
+      "quote": "You MUST have [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) and [Ultrahand-Overlay]",
+      "source": "https://github.com/sertay1/kinestop/blob/14fc1fa5c696e27850fb5132911e85f2b62fbbe5/README.md?plain=1#L44"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "[Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) installed on your system!",
+      "source": "https://github.com/sertay1/kinestop/blob/14fc1fa5c696e27850fb5132911e85f2b62fbbe5/README.md?plain=1#L44"
+    }
+  ]
+}

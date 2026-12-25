@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "supermariowar-nx",
+  "name": "Super Mario War",
+  "summary": "Fights for several players in the style of Super Mario Bros., made by fans",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 208514993,
+    "name": "retronx-team/supermariowar-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "smw-*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "smw/"
+        ]
+      }
+    }
+  ],
+  "know": "Playing over the network is experimental, says its author.",
+  "reviewed": "2026-12-25"
+}

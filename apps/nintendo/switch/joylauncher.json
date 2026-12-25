@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "joylauncher",
+  "name": "Joy Launcher",
+  "summary": "Shows your old games by console, and starts the right emulator",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1424040215,
+    "name": "JyJyLab/JoyLauncher"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "joylauncher.nro"
+    }
+  ],
+  "needs": "Emulators, such as RetroArch",
+  "features": [
+    "Reads collections made for Pegasus",
+    "Themes, and categories of your own"
+  ],
+  "reviewed": "2026-12-25"
+}

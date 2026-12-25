@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "hekatebrew",
+  "name": "HekateBrew",
+  "summary": "Restarts to one of Hekate's profiles or to a payload",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 211463086,
+    "name": "bemardev/HekateBrew"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "HekateBrew_*.zip",
+      "install": {
+        "how": "archive",
+        "to": "switch/",
+        "take": [
+          "HekateBrew/"
+        ]
+      }
+    }
+  ],
+  "needs": "Hekate",
+  "reviewed": "2026-12-25"
+}

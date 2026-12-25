@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-shot",
+  "name": "switch-shot",
+  "summary": "Puzzle game: remove groups of the same colour",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 268175600,
+    "name": "TricksterGuy/switch-shot"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-shot.nro"
+    }
+  ],
+  "know": "Unfinished, says its author.",
+  "reviewed": "2026-12-25"
+}

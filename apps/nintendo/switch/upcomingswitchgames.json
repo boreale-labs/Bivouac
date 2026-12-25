@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "upcomingswitchgames",
+  "name": "Upcoming Switch Games",
+  "summary": "Shows the Switch games to come",
+  "category": "network",
+  "purposes": [
+    "game-news"
+  ],
+  "repository": {
+    "id": 737575621,
+    "name": "PoloNX/UpcomingSwitchGames"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "UpcomingSwitchGames.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "burialnx",
+  "name": "BurialNX",
+  "summary": "Runs games made with RPG Maker MV",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1424360484,
+    "name": "ETCHDEV/BurialNX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "burialnx.nro"
+    }
+  ],
+  "needs": "The files of your own games",
+  "features": [
+    "Shows the games by their covers",
+    "Tested by its author on one game only"
+  ],
+  "reviewed": "2026-12-25"
+}
