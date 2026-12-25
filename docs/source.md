@@ -77,7 +77,7 @@ Every path is relative to the card's root, without `..`, a drive or a backslash.
 | Other fields | Content |
 |---|---|
 | `risks[]` | `kind` (`brick`, `security`, `crash`), `what` can happen, how to `protect` oneself, and the proof (`quote`, `source`, `date`). An empty list: somebody looked and found none. Absent: nobody looked |
-| `links` | other homebrew, an object of lists: `needs`, `works_with`, `conflicts`, `replacements`, `replaces`, `similar`, `versions` (the same project on another console)… Each link has the `id` of a homebrew of the same source, or a `name` and maybe a `url`. In `needs`, `{"any": […]}` means that one of them is enough |
+| `links` | other homebrew, an object of lists: `needs`, `works_with`, `conflicts`, `replacements`, `replaces`, `similar`, `versions` (the same project on another console), `forks` and `fork_of` (with what the fork `adds`)… Each link has the `id` of a homebrew of the same source, or a `name` and maybe a `url`. In `needs`, `{"any": […]}` means that one of them is enough |
 | `owner` | who publishes it: `login` |
 | `closed` | `true` when its source code is not public |
 | `unlocks` | `true` when it unlocks the console, starts it another way or works before its system does. Say so before the download: a mistake can stop the console from starting, and its maker can ban it. Bivouac gives these files no `install` |

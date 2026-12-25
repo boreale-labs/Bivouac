@@ -22,6 +22,16 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
+      "kind": "fork_of",
+      "to": {
+        "name": "TextReaderOverlay-NX",
+        "url": "https://github.com/diwo/TextReaderOverlay-NX"
+      },
+      "adds": "Works with current versions of Atmosphère",
+      "quote": "updating the code for current Atmosphere/libnx/libtesla toolchains",
+      "source": "https://github.com/chiya695/TextReaderOverlay-NX-Revived/blob/c300da95a8ed49be85d4fd2448e3f1bb407a6ec0/README.md?plain=1#L5"
+    },
+    {
       "kind": "needs",
       "to": [
         "nx-ovlloader-werwolv",
@@ -37,15 +47,6 @@
       ],
       "quote": "2. Install or update [Tesla Menu](https://github.com/WerWolv/Tesla-Menu) on the SD card.",
       "source": "https://github.com/chiya695/TextReaderOverlay-NX-Revived/blob/c300da95a8ed49be85d4fd2448e3f1bb407a6ec0/README.md?plain=1#L41"
-    },
-    {
-      "kind": "port_of",
-      "to": {
-        "name": "TextReaderOverlay-NX",
-        "url": "https://github.com/diwo/TextReaderOverlay-NX"
-      },
-      "quote": "A maintained compatibility fork of [diwo/TextReaderOverlay-NX](https://github.com/diwo/TextReaderOverlay-NX)",
-      "source": "https://github.com/chiya695/TextReaderOverlay-NX-Revived/blob/c300da95a8ed49be85d4fd2448e3f1bb407a6ec0/README.md?plain=1#L3"
     }
   ],
   "shots_elsewhere": "https://github.com/chiya695/TextReaderOverlay-NX-Revived#readme",

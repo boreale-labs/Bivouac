@@ -331,6 +331,14 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .instead li:first-child { border-top: 0; }
 .instead .left-too { flex: 1 1 100%; margin: 0 0 6px; color: var(--risk); font-weight: 500; }
 .instead small { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; color: var(--muted); font-size: 0.9375rem; }
+.fork-of { color: var(--muted); }
+.fork-of strong { color: var(--text); font-weight: 600; }
+.fork-of strong::after { content: " ·"; color: var(--muted); font-weight: 400; }
+.forks { display: grid; margin: 0; padding: 0; list-style: none; }
+.forks li { display: grid; gap: 2px; padding: 14px 0; border-top: 1px solid var(--line); }
+.forks li:first-child { border-top: 0; padding-top: 0; }
+.forks p { max-width: 62ch; }
+.forks small { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; color: var(--muted); font-size: 0.9375rem; }
 .mate { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; color: var(--text); font-weight: 600; text-decoration-color: var(--edge); text-underline-offset: 0.2em; }
 .mate .tile { width: 36px; height: 36px; padding: 3px; border-radius: 10px; }
 .mate .tile.logo { padding: 0; }

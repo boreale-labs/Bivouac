@@ -35,5 +35,16 @@
     "listens": {
       "how": "no"
     }
-  }
+  },
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "miiport"
+      ],
+      "adds": "Finds and downloads Miis from InfiniMii on the console",
+      "quote": "MiiPort Online adds an InfiniMii browser to [MiiPort](https://github.com/Genwald/MiiPort).",
+      "source": "https://github.com/KakarottoCake/MiiPort-Online/blob/b1a4873d12ddad3ff38ffe51c2ab616246681a7e/README.md?plain=1#L7"
+    }
+  ]
 }

@@ -25,13 +25,13 @@
   "reviewed": "2026-12-25",
   "relations": [
     {
-      "kind": "port_of",
-      "to": {
-        "name": "EbookViewerNX",
-        "url": "https://github.com/SegFault42/ebookViewerNX"
-      },
-      "quote": "Ebook reader for Nintendo Switch, forked from [EbookViewerNX](https://github.com/SegFault42/ebookViewerNX).",
-      "source": "https://github.com/guyiicn/ReaderNX/blob/e7b18c978b081c3533255859b1c4278666487205/README.md?plain=1#L3"
+      "kind": "fork_of",
+      "to": [
+        "ebookviewernx"
+      ],
+      "adds": "Takes books from a browser over Wi-Fi",
+      "quote": "Upload ebooks from your browser via Wi-Fi",
+      "source": "https://github.com/guyiicn/ReaderNX/blob/e7b18c978b081c3533255859b1c4278666487205/README.md?plain=1#L13"
     }
   ],
   "touches": {

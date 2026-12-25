@@ -61,6 +61,21 @@ class Links(unittest.TestCase):
         self.assertEqual([(one.get("id", one.get("name")), one["how"]) for one in found["old"]["links"]["replacements"]],
                          [("New", "successor"), ("fork", "fork"), ("other", "alternative")])
 
+    def test_a_fork_says_what_it_adds_on_both_sheets(self):
+        adds = said("fork_of", ["lamp"]) | {"adds": "Keeps its settings"}
+        found = worked(app("lamp"), app("plain", level="valley"), app("bright", level="summit"), app("other"), plain=[adds], bright=[adds])
+        self.assertEqual(found["lamp"]["links"]["forks"], [{"id": name, "adds": "Keeps its settings", **SAID} for name in ("bright", "plain")])
+        self.assertEqual(found["plain"]["links"]["fork_of"], [{"id": "lamp", "adds": "Keeps its settings", **SAID}])
+        self.assertEqual(ids(found["lamp"]["links"]["similar"]), ["other"])
+        self.assertNotIn("replacements", found["lamp"]["links"])
+
+    def test_a_fork_of_one_that_ended_takes_its_place(self):
+        adds = said("fork_of", ["lamp"]) | {"adds": "Keeps its settings"}
+        found = worked(app("lamp", archived=True), app("bright"), app("left", archived=True), bright=[adds], left=[adds])
+        self.assertEqual(found["lamp"]["links"]["replacements"], [{"id": "bright", "how": "fork", "adds": "Keeps its settings", **SAID}])
+        self.assertEqual(ids(found["lamp"]["links"]["forks"]), ["bright", "left"])
+        self.assertEqual([(one["id"], one["how"]) for one in found["left"]["links"]["replacements"]], [("bright", "alternative")])
+
     def test_two_modules_of_one_number_conflict(self):
         found = worked(app("a", modules=[{"id": "42"}]), app("b", modules=[{"id": "42"}]), app("c", console="switch2", modules=[{"id": "42"}]))
         self.assertEqual(ids(found["a"]["links"]["conflicts"]), ["b"])
@@ -82,6 +97,14 @@ class Links(unittest.TestCase):
 
 
 class Written(unittest.TestCase):
+    def test_a_fork_says_what_it_adds(self):
+        good = said("fork_of", ["torch"]) | {"adds": "Keeps its settings"}
+        self.assertTrue(relations.relation(good, "lamp"))
+        self.assertTrue(relations.relation(good | {"source": f"https://github.com/example/lamp/commit/{'a' * 40}"}, "lamp"))
+        for wrong in ({"adds": ""}, {"adds": "It ends with a stop."}, {"adds": "a" * 101}, {"kind": "port_of"}, {"source": "https://github.com/example/lamp/commit/abc"}):
+            self.assertFalse(relations.relation(good | wrong, "lamp"), wrong)
+        self.assertFalse(relations.relation(said("fork_of", ["torch"]), "lamp"))
+
     def test_a_relation_has_its_proof(self):
         good = said("needs", ["torch"])
         self.assertTrue(relations.relation(good, "lamp"))

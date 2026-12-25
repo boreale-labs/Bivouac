@@ -110,6 +110,7 @@ def told(sheet: dict) -> list[str]:
     """Every English text of a sheet that can be translated."""
     lines = [sheet["summary"], *(sheet[field] for field in ("needs", "know") if isinstance(sheet.get(field), str)), *(sheet.get("features") or [])]
     lines += [control["does"] for control in sheet.get("controls") or []]
+    lines += [one["adds"] for kind in ("fork_of", "forks") for one in (sheet.get("links") or {}).get(kind) or [] if one.get("adds")]
     lines += [risk[field] for risk in sheet.get("risks") or [] for field in ("what", "protect") if risk.get(field)]
     return list(dict.fromkeys(lines))
 
