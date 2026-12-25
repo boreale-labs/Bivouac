@@ -21,7 +21,13 @@
   "know": "To be started again after each restart. A second file puts the browser back as it was.",
   "reviewed": "2026-12-25",
   "touches": {
-    "read": "371a5dfa4ca427ae6187e3138e0e0eba04625362",
+    "read": "95c67b008bd8efa2ea8a55f45127a6fb0222a134",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L243"
+      }
+    ],
     "listens": {
       "how": "no"
     }

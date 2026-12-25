@@ -20,5 +20,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fee50b7235b2f959ec8638c56fb9374e1d6f563d",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/home_placement.c#L485"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

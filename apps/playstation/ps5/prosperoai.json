@@ -31,5 +31,12 @@
     "docs/images/native-workspace.png",
     "docs/images/native-models.png",
     "docs/images/native-daylight.png"
-  ]
+  ],
+  "touches": {
+    "read": "3d6c1224243f193cddaafe99065a64d62e75345c",
+    "listens": {
+      "how": "open",
+      "where": "vulkan/http_server.cpp#L4905"
+    }
+  }
 }

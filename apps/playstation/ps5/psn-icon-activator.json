@@ -18,5 +18,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9181ed19baf4ea37365f6ede70759a41b98d6144",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/db.c#L118"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

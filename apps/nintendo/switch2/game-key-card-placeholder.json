@@ -18,5 +18,17 @@
       "file": "game-key-card-placeholder-installer.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e90492465abc9c3c8b6e82df910ee4892dbfe035",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/main.c#L302"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

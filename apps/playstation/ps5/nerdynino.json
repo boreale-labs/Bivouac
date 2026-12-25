@@ -19,5 +19,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8d9c0a32ec120d2d5c6796e1b78050d0484a01af",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/installer/common/app_installer.c#L92"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/installer/src/main.c#L118"
+    }
+  }
 }

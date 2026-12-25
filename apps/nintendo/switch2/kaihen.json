@@ -20,5 +20,25 @@
     }
   ],
   "know": "Still in progress. A malicious homebrew could make the console unusable, and fake copies circulate: take it here only.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "94ad64a5ee27e68bcd3e2f5610e97c1947a8873f",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "bootstrap/source/pm_launch.hpp#L48"
+      },
+      {
+        "what": "services",
+        "where": "ro/source/main.cpp#L62"
+      },
+      {
+        "what": "memory",
+        "where": "ro/source/session.cpp#L309"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

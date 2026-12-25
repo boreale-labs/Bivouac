@@ -38,6 +38,12 @@
   "shots_elsewhere": "https://github.com/aoihera/ChargeCap#readme",
   "touches": {
     "read": "ce1fba4f7436ee12a2aedf8b686a9d84930c1041",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "sysmodule/src/battery.c#L110"
+      }
+    ],
     "listens": {
       "how": "no"
     }

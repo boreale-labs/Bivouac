@@ -32,5 +32,34 @@
       "source": "https://github.com/windystrife/onionhen-mod/blob/9bbe7270cfc7ac8acad6ba8af34fb91e62257ee0/README.md?plain=1#L64"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9bbe7270cfc7ac8acad6ba8af34fb91e62257ee0",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/bootstrapper/source/bootstrap_filesystem.c#L53"
+      },
+      {
+        "what": "titles",
+        "where": "source/shellui/src/pkg_installer.cpp#L201"
+      },
+      {
+        "what": "accounts",
+        "where": "source/shellui/src/account_activator.cpp#L122"
+      },
+      {
+        "what": "settings",
+        "where": "source/daemon/source/daemon_fan.cpp#L43"
+      },
+      {
+        "what": "memory",
+        "where": "source/daemon/source/target_memory_backends.cpp#L159"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/daemon/source/msg.cpp#L135"
+    }
+  }
 }

@@ -53,5 +53,17 @@
       "quote": "package for configuring [Horizon OC](https://github.com/Horizon-OC/Horizon-OC) on the Nintendo Switch.",
       "source": "https://github.com/ppkantorski/HOC-Toolkit/blob/3564bfb13a460bb7023c73aa0db42b1f750845cf/README.md?plain=1#L11"
     }
-  ]
+  ],
+  "touches": {
+    "read": "3564bfb13a460bb7023c73aa0db42b1f750845cf",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "HOC Toolkit/package.ini#L29"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

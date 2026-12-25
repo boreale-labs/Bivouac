@@ -18,5 +18,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7bce620f743f80d67bdd2501f9acd210674d3cdb",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/platform.c#L147"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/gdbstub.c#L2003"
+    }
+  }
 }

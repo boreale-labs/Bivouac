@@ -61,6 +61,12 @@
   ],
   "touches": {
     "read": "f52241b35181157247d9b2dd622ab75551dc56f9",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "third_party/ps5-webkit-remote-loader/installer/common/app_installer.c#L92"
+      }
+    ],
     "listens": {
       "how": "open",
       "where": "src/main.c#L115"
