@@ -15,10 +15,11 @@ SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 # The folders of apps/: a family, then a console.
-FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii"), "playstation": ("ps4", "ps5", "vita"), "lg": ("webos",), "samsung": ("tizen",)}
+FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
-# What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/vita.py, tools/television.py and tools/wii.py check it).
+# What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py and tools/wii.py check it).
 KINDS = {"n3ds": ("cia", "3dsx", "3gx", "firm"), "nds": ("nds",), "wiiu": ("wuhb", "rpx", "hbl", "wps", "wms", "wup"), "wii": ("dol", "wad"),
+         "ps3": ("pkg", "self", "sprx", "app", "bin"), "psp": ("pbp", "prx"),
          "ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"), "vita": ("vpk", "app", "skprx", "suprx"),
          "webos": ("ipk",), "tizen": ("wgt", "tpk")}
 # What people use it for, finer than its category: two sheets with one in common are similar (docs/relations.md).

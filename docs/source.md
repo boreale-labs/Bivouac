@@ -41,7 +41,7 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
 | `name`, `about`, `home` | what the app shows when the source is added |
 | `rules`, `contact` | optional addresses: what gets in, and where to write |
 | `updated` | the day it was last made |
-| `lists[]` | a list for each `console` (`switch`, `switch2`, `n3ds`, `nds`, `wiiu`, `wii`, `ps4`, `ps5`, `vita`, `webos`, `tizen`, others later), with its number of homebrew, its size and its SHA-256 |
+| `lists[]` | a list for each `console` (`switch`, `switch2`, `n3ds`, `nds`, `wiiu`, `wii`, `ps3`, `ps4`, `ps5`, `psp`, `vita`, `webos`, `tizen`, others later), with its number of homebrew, its size and its SHA-256 |
 | `sheets` | the path of a homebrew, `{id}` replaced |
 | `languages`, `texts` | optional: the translations there are, and their path; `{file}` is the path of the file translated |
 | `pictures` | optional: where the pictures' paths start, from this file; its own folder when absent |
