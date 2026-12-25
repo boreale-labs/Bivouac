@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "prosperolight",
+  "name": "ProsperoLight",
+  "summary": "Streams a computer's games to the console, with Moonlight",
+  "category": "streaming",
+  "repository": {
+    "id": 1350039488,
+    "name": "BlackBearRevived/ProsperoLight"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99002.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A computer with Sunshine or a compatible server",
+  "features": [
+    "HDR and gyro aiming",
+    "Search, favorites and sorting",
+    "Can update itself"
+  ],
+  "reviewed": "2026-12-25"
+}

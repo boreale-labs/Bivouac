@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps4-bt-audio",
+  "name": "PS4 Bluetooth Audio",
+  "summary": "Sends the console's sound to Bluetooth headphones",
+  "category": "system",
+  "repository": {
+    "id": 1428822915,
+    "name": "XB-01/ps4-bt-audio"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Bluetooth-Audio-*.pkg",
+      "kind": "pkg",
+      "firmware": {
+        "min": "13.52",
+        "max": "13.52",
+        "source": "Homebrew for a jailbroken PS4 on firmware 13.520.001."
+      }
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "Experimental: one firmware only, and no microphone.",
+  "features": [
+    "Uses the console's own Bluetooth",
+    "The TV's sound can be muted or kept"
+  ],
+  "reviewed": "2026-12-25"
+}

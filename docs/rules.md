@@ -18,8 +18,9 @@ An index. It describes homebrew and links to the file its author published. It h
 - Firmware, keys, sigpatches, tickets, game files, other people's saves, and tools that fetch them.
 - Links to shops of copied games, and programs that come with the address of one.
 - Tools whose main use is to extract keys or get around a protection: custom firmware, bootloaders and exploits, and loaders that run copies of games, are not listed either.
-- Switch and Switch 2 emulators.
+- Emulators of the consoles listed here: Switch, Switch 2, PS4 and PS5.
 - Ports that come with a commercial game's files, or with its code recompiled. A port on a rebuilt engine that asks for the user's own files is accepted.
+- On a PlayStation too: tools that dump, mount, compress or patch copied games, that install copied packages or fetch a game's updates, that unlock trophies, and clients that point to sites of copied games.
 - Malware, and programs that send data without saying so.
 
 A tool that installs or reads files **the user provides** is accepted if it does not say where to find copied games. Goldleaf, Sphaira, Awoo Installer and Boréale's own Pulka are judged by that same sentence.
@@ -39,6 +40,8 @@ Same checks, same order in every list, and "by Boréale" on their sheet. Never p
 Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
+
+These words are for the Switch and the Switch 2. A PlayStation homebrew carries no such mark, so its sheet has no answer of that kind. It says what the file is (a package, an ELF program, a payload, plugins or an app's folder), which is checked in the file, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named and never linked to a download: Bivouac explains no way to open a console.
 
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 

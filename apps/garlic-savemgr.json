@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "garlic-savemgr",
+  "name": "Garlic Save Manager",
+  "summary": "Opens and changes the console's saves from a web page",
+  "category": "saves",
+  "repository": {
+    "id": 1170153116,
+    "name": "earthonion/garlic-savemgr"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "garlic-savemgr.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The page is on port 8082.",
+  "features": [
+    "Adds and replaces files by dropping them on the page",
+    "Backs up saves online"
+  ],
+  "reviewed": "2026-12-25"
+}

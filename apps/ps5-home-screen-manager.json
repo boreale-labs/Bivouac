@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps5-home-screen-manager",
+  "name": "PS5 Home Screen Manager",
+  "summary": "Folders, tile order, icons and wallpapers for the home screen",
+  "category": "themes",
+  "repository": {
+    "id": 1453545748,
+    "name": "lazyboy6791/PS5HomeScreenManager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "HomeScreenManager.elf",
+      "kind": "elf",
+      "firmware": {
+        "source": "A jailbroken PS5 (tested on firmware 13.60)"
+      }
+    }
+  ],
+  "know": "The changes stay after a restart.",
+  "features": [
+    "Renames, moves and hides tiles",
+    "Fonts, music and avatars",
+    "Every change can be undone"
+  ],
+  "reviewed": "2026-12-25"
+}

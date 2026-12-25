@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "shsrv",
+  "name": "shsrv",
+  "summary": "Command line reached over the network",
+  "category": "system",
+  "repository": {
+    "id": 784444595,
+    "name": "ps5-payload-dev/shsrv"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "shsrv-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Basic commands on files and folders",
+    "Starts payloads stored on the console"
+  ],
+  "reviewed": "2026-12-25"
+}

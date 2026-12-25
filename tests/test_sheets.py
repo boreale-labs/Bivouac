@@ -24,6 +24,15 @@ class Problems(unittest.TestCase):
         for field in sheets.REQUIRED:
             self.assertTrue(sheets.problems("lamp", {k: v for k, v in GOOD.items() if k != field}), field)
 
+    def test_a_playstation_file_says_its_kind(self):
+        file = {"console": "ps4", "file": "lamp.pkg", "kind": "pkg"}
+        for good in (file, {**file, "console": "ps5", "kind": "app"}, {**file, "firmware": {"min": "5.05", "max": "11.00"}},
+                     {**file, "firmware": {"source": "Tested on 9.00."}}):
+            self.assertEqual(sheets.problems("lamp", {**GOOD, "files": [good]}), [], good)
+        for wrong in ({"console": "ps4", "file": "lamp.pkg"}, {**file, "kind": "app"}, {**file, "kind": "nro"}, {**file, "console": "switch"},
+                      {**file, "firmware": {}}, {**file, "firmware": {"source": ""}}, {**file, "firmware": {"min": "any"}}):
+            self.assertTrue(sheets.problems("lamp", {**GOOD, "files": [wrong]}), wrong)
+
     def test_the_sheets_of_the_repository(self):
         for path in (sheets.ROOT / "apps").glob("*.json"):
             self.assertEqual(sheets.problems(path.stem, json.loads(path.read_text(encoding="utf-8"))), [], path.name)

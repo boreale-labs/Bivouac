@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "goldhen-plugins",
+  "name": "GoldHEN Plugins",
+  "summary": "Set of plugins that change how games run",
+  "category": "mods",
+  "repository": {
+    "id": 556485794,
+    "name": "GoldHEN/GoldHEN_Plugins_Repository"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "GoldPlugins-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "GoldHEN 2.3 or newer",
+  "features": [
+    "Replaces a game's files without touching the game",
+    "Frame rate: limit it, free it or record it",
+    "Each plugin can be set for one game or for all"
+  ],
+  "reviewed": "2026-12-25"
+}

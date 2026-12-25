@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "resonance",
+  "name": "Resonance",
+  "summary": "Dreamcast, Naomi and Atomiswave emulator, a port of Flycast",
+  "category": "emulators",
+  "repository": {
+    "id": 1415137063,
+    "name": "iHaiDeeZ/Resonance"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Resonance-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Save states, cheats and disc change from a menu in the game",
+    "Finds and installs its own updates"
+  ],
+  "reviewed": "2026-12-25"
+}

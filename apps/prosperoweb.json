@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "prosperoweb",
+  "name": "ProsperoWeb",
+  "summary": "Web browser built on WebKit",
+  "category": "network",
+  "repository": {
+    "id": 1440639890,
+    "name": "kvaps/ProsperoWeb"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PRWB00001.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Only firmware 13.42 is tested; other versions are untested."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN or kstuff, and an ELF loader",
+  "know": "Its author calls it early software.",
+  "features": [
+    "Tabs, bookmarks and history",
+    "Plays videos"
+  ],
+  "reviewed": "2026-12-25"
+}

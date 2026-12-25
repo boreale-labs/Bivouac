@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prospero-win",
+  "name": "prospero-win",
+  "summary": "Runs Windows games, with Wine",
+  "category": "system",
+  "repository": {
+    "id": 1370457406,
+    "name": "mpereiraesaa/prospero-win"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "prospero-win-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A console that already runs homebrew",
+  "know": "It does not bypass DRM or anti-cheat.",
+  "features": [
+    "Programs for 32-bit and 64-bit Windows",
+    "Direct3D 8 to 11 and OpenGL",
+    "DualSense, keyboard and mouse"
+  ],
+  "reviewed": "2026-12-25"
+}

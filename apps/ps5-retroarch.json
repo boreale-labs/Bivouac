@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-retroarch",
+  "name": "PS5 RetroArch",
+  "summary": "RetroArch and EmulationStation, with their cores",
+  "category": "emulators",
+  "repository": {
+    "id": 1376032408,
+    "name": "mihawk-99/PS5_RetroArch"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5_RetroArch-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus 1.7beta4 or later",
+  "know": "No games or BIOS files are included.",
+  "features": [
+    "Vulkan graphics",
+    "Up to four controllers",
+    "Games and settings managed from a web page"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -50,3 +50,16 @@ def archive(files: dict[str, bytes]) -> bytes:
         for name, data in files.items():
             z.writestr(name, data)
     return out.getvalue()
+
+
+PNG = b"\x89PNG\r\n\x1a\n"
+
+
+def package(icon: bytes | None = PNG) -> bytes:
+    """A PS4 package: its header, and a table that names its icon."""
+    entries = [(0x1000, b"params")] + ([(0x1200, icon)] if icon else [])
+    table, body = b"", b""
+    for name, data in entries:
+        table += struct.pack(">I12xII8x", name, 0x40 + 32 * len(entries) + len(body), len(data))
+        body += data
+    return b"\x7fCNT" + bytes(12) + struct.pack(">I4xI", len(entries), 0x40) + bytes(0x24) + table + body

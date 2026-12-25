@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "playtube",
+  "name": "Playtube",
+  "summary": "YouTube client",
+  "category": "media",
+  "repository": {
+    "id": 1457910413,
+    "name": "LowganDev/PlaytubePS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0001-PLTB00000_00-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Up to 1080p, live streams, chapters and subtitles",
+    "Skips sponsored segments",
+    "Answers the TV's remote"
+  ],
+  "reviewed": "2026-12-25"
+}

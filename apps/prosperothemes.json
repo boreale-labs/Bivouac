@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "prosperothemes",
+  "name": "ProsperoThemes",
+  "summary": "Theme manager for the home screen",
+  "category": "themes",
+  "repository": {
+    "id": 1423388157,
+    "name": "Darkatek7/ProsperoThemes"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA90210.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "A PS5 with a running jailbreak chain, tested on firmware 13.00."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus and an ELF loader",
+  "features": [
+    "Previews a theme before applying it",
+    "Restores the original look at any time",
+    "Mixes parts of several themes"
+  ],
+  "reviewed": "2026-12-25"
+}

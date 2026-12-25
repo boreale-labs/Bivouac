@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "websrv",
+  "name": "websrv",
+  "summary": "Web server that starts homebrew from a browser",
+  "category": "launchers",
+  "repository": {
+    "id": 802626442,
+    "name": "ps5-payload-dev/websrv"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "websrv-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "It listens on port 8080.",
+  "features": [
+    "Starts homebrew from the console, a computer or a phone",
+    "Shows the console's files",
+    "Reads shared folders on the network"
+  ],
+  "reviewed": "2026-12-25"
+}

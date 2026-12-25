@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mupen64plus-ps5",
+  "name": "Mupen64Plus for PS5",
+  "summary": "Nintendo 64 emulator, a port of Mupen64Plus",
+  "category": "emulators",
+  "repository": {
+    "id": 1408158211,
+    "name": "TheRealRetro/mupen64plus-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Mupen64PlusPS5.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and an ELF loader",
+  "know": "No games are included.",
+  "features": [
+    "Up to 8 times the original resolution",
+    "Save states and rumble",
+    "Shows the games by their box art"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cheatrunner",
+  "name": "CheatRunner",
+  "summary": "Turns cheats on in games, from a web page",
+  "category": "mods",
+  "repository": {
+    "id": 1247350262,
+    "name": "notmaj0r/CheatRunner"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "CheatRunner.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "The page is on port 9999.",
+  "features": [
+    "Shows the installed games and starts them",
+    "Works from a computer, a tablet or a phone"
+  ],
+  "reviewed": "2026-12-25"
+}

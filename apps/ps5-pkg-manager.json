@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps5-pkg-manager",
+  "name": "PKG Manager",
+  "summary": "Installs the user's own packages from a USB drive or the network",
+  "category": "files",
+  "repository": {
+    "id": 1374451836,
+    "name": "itsPLK/ps5-pkg-manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pkg-manager_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "Reads USB drives and shared folders",
+    "Shows each package's title, icon and version",
+    "Cleans up leftover files"
+  ],
+  "reviewed": "2026-12-25"
+}

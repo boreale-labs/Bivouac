@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "swanstation-ps5",
+  "name": "SwanStationPS5",
+  "summary": "PlayStation emulator, based on SwanStation",
+  "category": "emulators",
+  "repository": {
+    "id": 1409353352,
+    "name": "darkxex/SwanStationPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98510.zip",
+      "kind": "app",
+      "firmware": {
+        "source": "Development happens on firmware 13.60."
+      }
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "know": "Works without a BIOS; one from your own console gives better results.",
+  "features": [
+    "Up to 16 times the original resolution",
+    "Copies your own discs from a USB CD drive",
+    "Save states, cheats and RetroAchievements"
+  ],
+  "reviewed": "2026-12-25"
+}

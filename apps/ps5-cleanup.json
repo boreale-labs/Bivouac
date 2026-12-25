@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps5-cleanup",
+  "name": "PS5 Cleanup",
+  "summary": "Removes apps and leftover data without a reset",
+  "category": "system",
+  "repository": {
+    "id": 1431049879,
+    "name": "xXBneutzerNameXx/PS5-Cleanup"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5cleanup_v*.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "4.03",
+        "max": "13.60",
+        "source": "Runs on PS5, PS5 Slim and PS5 Pro with firmware 4.03 to 13.60"
+      }
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Backing up and restoring is new: keep a second copy of important saves.",
+  "features": [
+    "Shows what each item is before it is removed",
+    "Backs up and restores saves, trophies and pictures"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "ps5lm",
+  "name": "PS5LM",
+  "summary": "Runs a language model on the console, for the whole local network",
+  "category": "system",
+  "repository": {
+    "id": 1400723317,
+    "name": "cobanov/PS5LM"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5lm-app-v*.zip",
+      "kind": "app",
+      "firmware": {
+        "min": "7.00",
+        "max": "13.60",
+        "source": "You need a PS5 on firmware 7.00 to 13.60"
+      }
+    }
+  ],
+  "needs": "etaHEN and kstuff-lite",
+  "know": "No model is included.",
+  "features": [
+    "Reads GGUF models, with llama.cpp",
+    "Runs on the graphics chip",
+    "Answers other devices over an API"
+  ],
+  "reviewed": "2026-12-25"
+}

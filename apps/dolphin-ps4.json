@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dolphin-ps4",
+  "name": "DolphinPS4",
+  "summary": "GameCube and Wii emulator, a port of Dolphin",
+  "category": "emulators",
+  "repository": {
+    "id": 1404785797,
+    "name": "iHaiDeeZ/DolphinPS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "DolphinPS4-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "No games, BIOS or keys are included.",
+  "features": [
+    "Settings for all games or for one",
+    "Save states and cheats from a menu in the game",
+    "Up to four controllers",
+    "Shows the memory cards' saves"
+  ],
+  "reviewed": "2026-12-25"
+}

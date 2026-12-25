@@ -33,6 +33,8 @@ HOMEBREW, WHO, REPOSITORY = "Which homebrew", "You are", "Its repository on GitH
 CONSOLE, CATEGORY, SUMMARY, FILE = "Console", "Category", "What it does, in one line", "Which release file to read"
 RIGHTS = "A rights holder"
 READ = (".nro", ".ovl", ".nsp", ".zip", ".7z")          # the files tools/programs.py opens, the plainest first
+ASKED = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"], "PlayStation 4": ["ps4"], "PlayStation 5": ["ps5"]}
+OPENED = {"ps4": (".pkg", ".elf", ".bin", ".zip"), "ps5": (".zip", ".elf", ".pkg", ".bin")}      # and tools/playstation.py's
 ADDRESS = re.compile(r"(?:https?://)?(?:www\.)?(?:github\.com/)?([A-Za-z0-9-]+)/([A-Za-z0-9._-]+?)(?:\.git)?/?(?:[/?#]\S*)?")
 
 
@@ -167,16 +169,25 @@ def pattern(name: str, tag: str) -> str:
     return re.sub(r"[\[\]?]", "?", name.replace(version, "*") if version else name)
 
 
-def readable(releases: list[dict], wanted: str) -> tuple[dict, dict] | None:
+def readable(releases: list[dict], wanted: str, ends: tuple = READ) -> tuple[dict, dict] | None:
     """The newest release with a file we can open, and that file: the one asked for, else the plainest."""
     for early in (False, True):
         for release in releases:
-            files = [asset for asset in release["assets"] if asset["name"].lower().endswith(READ)]
+            files = [asset for asset in release["assets"] if asset["name"].lower().endswith(ends)]
             if release["draft"] or release["prerelease"] != early or not files:
                 continue
             return release, min(files, key=lambda asset: (asset["name"].lower() not in wanted.lower(),
-                                                          next(i for i, end in enumerate(READ) if asset["name"].lower().endswith(end))))
+                                                          next(i for i, end in enumerate(ends) if asset["name"].lower().endswith(end))))
     return None
+
+
+def said_kind(console: str, name: str) -> dict:
+    """What a PlayStation file is, by its name's end; the check opens it and says if it is something else."""
+    kinds = sheets.KINDS.get(console)
+    if not kinds:
+        return {}
+    end = name.lower().rsplit(".", 1)[-1]
+    return {"kind": end if end in kinds else "app" if "app" in kinds else "prx"}
 
 
 def draft(said: dict, repository: dict, release: dict, asset: dict, known: list[dict]) -> dict:
@@ -186,12 +197,12 @@ def draft(said: dict, repository: dict, release: dict, asset: dict, known: list[
     if slug in {sheet["id"] for sheet in known}:
         slug += "-" + repository["owner"]["login"].lower().strip("-")
     summary = " ".join(sheets.ADDRESS.sub("", said.get(SUMMARY, "")).split()).rstrip(".")[:sheets.SUMMARY].strip()
-    consoles = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"]}.get(said.get(CONSOLE), list(sheets.CONSOLES))
+    consoles = ASKED.get(said.get(CONSOLE), ["switch", "switch2"])
     category = said.get(CATEGORY, "").lower()
     return {"schema": sheets.SCHEMA, "id": slug, "name": name, "summary": summary or "What it does",
             "category": category if category in sheets.CATEGORIES else "system",
             "repository": {"id": repository["id"], "name": repository["full_name"]},
-            "files": [{"console": console, "file": pattern(asset["name"], release["tag_name"])} for console in consoles],
+            "files": [{"console": console, "file": pattern(asset["name"], release["tag_name"]), **said_kind(console, asset["name"])} for console in consoles],
             "reviewed": datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")}
 
 
@@ -210,9 +221,10 @@ def proposal(issue: dict, said: dict, known: list[dict]) -> str:
     if repository["id"] in sheets.withdrawn():
         return (f"The author of `{repository['full_name']}` asked for it to be left out, so it is not added again"
                 + (f". You are that author ({known_by}): a person puts it back if you say here that you want it." if known_by else "."))
-    found = readable(ask(f"{API}/repos/{repository['full_name']}/releases?per_page=20"), said.get(FILE, ""))
+    ends = OPENED.get(ASKED.get(said.get(CONSOLE), ["switch"])[0], READ)
+    found = readable(ask(f"{API}/repos/{repository['full_name']}/releases?per_page=20"), said.get(FILE, ""), ends)
     if not found:
-        return (f"None of the last releases of `{repository['full_name']}` has a file we can open ({', '.join(f'`{end}`' for end in READ)}). "
+        return (f"None of the last releases of `{repository['full_name']}` has a file we can open ({', '.join(f'`{end}`' for end in ends)}). "
                 "A homebrew is listed from the file its author publishes in a GitHub release. Leave a comment here once there is one.")
     release, asset = found
     licence = (repository["license"] or {}).get("spdx_id")

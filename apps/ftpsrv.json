@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ftpsrv",
+  "name": "ftpsrv",
+  "summary": "FTP server",
+  "category": "network",
+  "repository": {
+    "id": 784444824,
+    "name": "ps5-payload-dev/ftpsrv"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "ftpsrv-ps4.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "ftpsrv-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "It listens on port 2121.",
+  "features": [
+    "Tested with FileZilla, gFTP, curl and Thunar",
+    "Has its own commands for the PS4 and the PS5"
+  ],
+  "reviewed": "2026-12-25"
+}

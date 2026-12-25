@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset=".github/readme/banner-light.webp">
-  <img src=".github/readme/banner-dark.webp" alt="Bivouac: An index of Nintendo Switch and Switch 2 homebrew" width="760">
+  <img src=".github/readme/banner-dark.webp" alt="Bivouac: an index of console homebrew" width="760">
 </picture>
 
 </div>
 
 # Bivouac
 
-An index of Nintendo Switch and Switch 2 homebrew: a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the program and notes whether it was built for today's system. It hosts no program: every link goes to the author's own file.
+An index of homebrew for the Nintendo Switch, the Switch 2, the PS4 and the PS5: a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for a PlayStation, what kind of file it is. It hosts no program: every link goes to the author's own file.
 
 [![status: early preview](https://img.shields.io/badge/status-early%20preview-orange)](README.md)
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
@@ -39,6 +39,8 @@ curl -s https://cdn.jsdelivr.net/gh/boreale-labs/Bivouac@data/index.json \
 
 System 21.0.0 changed a rule homebrew relied on: a program not rebuilt with libnx 4.10 or later may crash. libnx leaves a mark, `LNY2`, in what it builds since. Bivouac looks for it in every `.nro`, `.ovl` and system module of the release file, and says **up to date**, **may crash** or **not verifiable** ([exact conditions](docs/rules.md#what-a-sheet-claims)). It also reads `OUN0`, the block that says a program is built for the Switch 2.
 
+For the PS4 and the PS5 there is no such mark. Bivouac checks that the file is of the kind its sheet says (a package, an ELF program, a payload, plugins or an app's folder) and quotes the system versions its author gives.
+
 Programs are read, never run. "Up to date" does not mean that a homebrew works, nor that it is safe.
 
 ## Known limits
@@ -63,7 +65,7 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 |---|---|
 | [`apps/`](apps/) | the sheets, one per homebrew |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
-| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a program says), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `table.py`, `build_site.py` and `check_site.py` (the site) |
+| [`tools/`](tools/) | `check.py` (the sheets), `collect.py` (the daily run), `notes.py` (a release's notes), `programs.py` (what a Switch program says), `playstation.py` (what a PlayStation file is), `issues.py` (answers the forms), `withdraw.py` (takes a sheet out), `table.py`, `build_site.py` and `check_site.py` (the site) |
 | [`site/`](site/) | the website: pages, look, texts and the summaries' translations |
 | [`library/boreale-site`](https://github.com/boreale-labs/boreale-site) | what Boréale's sites share, a submodule |
 | [`docs/`](docs/) | the rules and the formats |
@@ -87,4 +89,4 @@ Nothing in the app calls an AI service. More on [boreale.dev](https://boreale.de
 
 AGPL-3.0-only, see [`LICENSE`](LICENSE), for the code (`tools/`, `tests/`, the workflows). The facts of the index are free to reuse. Each homebrew, its name and its files belong to their authors, under the license its sheet shows. Maintained by [JigSawFr](https://github.com/JigSawFr), part of [Boréale](https://boreale.dev/?utm_source=github&utm_medium=readme).
 
-Bivouac is not affiliated with or endorsed by Nintendo. Nintendo Switch is a trademark of Nintendo.
+Bivouac is not affiliated with or endorsed by Nintendo or Sony Interactive Entertainment. Nintendo Switch is a trademark of Nintendo; PlayStation, PS4 and PS5 are trademarks of Sony Interactive Entertainment.

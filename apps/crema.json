@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crema",
+  "name": "Crema",
+  "summary": "Wii U emulator, a port of Cemu",
+  "category": "emulators",
+  "repository": {
+    "id": 1415076049,
+    "name": "iHaiDeeZ/Crema"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Crema-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "No games, firmware or keys are included.",
+  "features": [
+    "The touchpad stands in for the GamePad's screen",
+    "Uses the controller's motion sensors",
+    "Shows the games by their covers"
+  ],
+  "reviewed": "2026-12-25"
+}

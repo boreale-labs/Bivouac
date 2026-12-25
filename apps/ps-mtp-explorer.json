@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps-mtp-explorer",
+  "name": "PS MTP Explorer",
+  "summary": "File manager that also reads an Android phone over USB",
+  "category": "files",
+  "repository": {
+    "id": 1430051056,
+    "name": "nueex/ps-mtp-explorer"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PS-MTP-Explorer-?.*.pkg",
+      "kind": "pkg",
+      "firmware": {
+        "source": "Tested on PS4 firmware 9.00, 10.01 and 11.00 with GoldHEN active."
+      }
+    }
+  ],
+  "needs": "GoldHEN",
+  "features": [
+    "Moves files between a phone, a USB drive and the console",
+    "Installs the user's own packages"
+  ],
+  "reviewed": "2026-12-25"
+}

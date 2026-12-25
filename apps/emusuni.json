@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "emusuni",
+  "name": "EmuSuNi",
+  "summary": "Twenty-five classic consoles and arcade boards in one app",
+  "category": "emulators",
+  "repository": {
+    "id": 1420958706,
+    "name": "arturofuentes1988/EmuSuNi"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "EmuSuNi-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "No games, BIOS files, firmware or keys are included.",
+  "features": [
+    "Shows the games by their box art",
+    "Online play and save states",
+    "RetroAchievements"
+  ],
+  "reviewed": "2026-12-25"
+}

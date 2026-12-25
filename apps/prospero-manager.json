@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prospero-manager",
+  "name": "Prospero Manager",
+  "summary": "Manages the console's files, apps and payloads from a web page",
+  "category": "files",
+  "repository": {
+    "id": 1337568989,
+    "name": "notmaj0r/ProsperoMgr"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ProsperoMgr.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "features": [
+    "File transfers, ZIP and RAR archives",
+    "Backs up and restores saves",
+    "Temperatures and fan settings",
+    "Installs the user's own packages"
+  ],
+  "reviewed": "2026-12-25"
+}

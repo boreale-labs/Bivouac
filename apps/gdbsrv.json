@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gdbsrv",
+  "name": "gdbsrv",
+  "summary": "GDB server, for homebrew developers",
+  "category": "system",
+  "repository": {
+    "id": 812087527,
+    "name": "ps5-payload-dev/gdbsrv"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "gdbsrv-ps4.elf",
+      "kind": "elf"
+    },
+    {
+      "console": "ps5",
+      "file": "gdbsrv-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "It listens on port 2159.",
+  "reviewed": "2026-12-25"
+}
