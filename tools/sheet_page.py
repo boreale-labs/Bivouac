@@ -1,0 +1,363 @@
+"""A homebrew's sheet (site/sheet.html): its camp and what it does, then what it
+touches on the console, its life, and what its file says. Everything comes from
+the index (docs/format.md), and a block with nothing to say is not there.
+
+The page's policy allows no style of its own (style-src 'self'): what depends on
+the data is drawn in SVG, and a colour is one of sheet.css's classes.
+"""
+import re
+import zlib
+from datetime import date
+from itertools import groupby
+
+import boreale_site as boreale
+import site_art as art
+from boreale_site import attribute, landscape
+from site_parts import (CONSOLES, STATES, author, by_date, form, link, listing, newest, number, said, site_root, size, state, text, tile, tint,
+                        when)
+
+ALSO = 4                    # other homebrews of its category, under a sheet
+NOTES = 8                   # blocks of an author's notes shown at once
+PEAKS = 80                  # versions drawn, the most downloaded ones
+HIGH, BASE = 150, 196       # the tallest peak and the ground, in pixels of a drawing 232 high
+SYSTEM = 0x0100000000002000
+TIGHT = 30                  # days: a life shorter than that is not drawn
+# An archive with none of these folders does not say where on the card its files go.
+ROOTS = ("atmosphere/", "switch/", "config/", "bootloader/", "saltysd/")
+# What it can reach, the most telling first (tools/content.py, ACCESS).
+REACH = ("network", "nearby", "titles", "programs", "accounts", "activity", "capture", "controllers", "usb", "nfc", "clocks", "brightness", "power")
+OWN = {"ar": "العربية", "bg": "Български", "ca": "Català", "cs": "Čeština", "da": "Dansk", "de": "Deutsch", "el": "Ελληνικά", "en": "English", "es": "Español",
+       "et": "Eesti", "eu": "Euskara", "fa": "فارسی", "fi": "Suomi", "fr": "Français", "gl": "Galego", "he": "עברית", "hi": "हिन्दी", "hr": "Hrvatski",
+       "hu": "Magyar", "id": "Bahasa Indonesia", "it": "Italiano", "ja": "日本語", "ko": "한국어", "lt": "Lietuvių", "lv": "Latviešu", "ms": "Bahasa Melayu",
+       "nb": "Norsk", "nl": "Nederlands", "no": "Norsk", "pl": "Polski", "pt": "Português", "pt-BR": "Português (Brasil)", "ro": "Română", "ru": "Русский",
+       "sk": "Slovenčina", "sl": "Slovenščina", "sr": "Српски", "sv": "Svenska", "th": "ไทย", "tr": "Türkçe", "uk": "Українська", "vi": "Tiếng Việt",
+       "zh-Hans": "简体中文", "zh-Hant": "繁體中文"}
+
+
+def section(name: str, title: str, body: str, lede: str = "", split: bool = True) -> str:
+    return (f'<section class="section{" split" if split else ""}" id="{name}">\n    <div class="section-head"><h2>{title}</h2>{lede}</div>\n    '
+            f'{body}\n  </section>')
+
+
+# ---- The top: who it is, its answer, its file, three numbers.
+
+def sky(app: dict) -> str:
+    """The opening of the page's sky: this homebrew's own camp, lit when it is up to date."""
+    bright = all(file["status"] == "up-to-date" for file in app["files"])
+    return f'<div class="sky sky-own {tint(app)}">\n  {art.land(app["id"], bright)}'
+
+
+def downloads(app: dict, catalog: dict) -> str:
+    """The way to each file, at its author's: one button when both consoles have the same."""
+    if len({file["url"] for file in app["files"]}) == 1:
+        return f'<a class="button primary" href="{link(app["files"][0]["url"])}">{catalog["download"]}</a>'
+    return "".join(f'<a class="button primary" href="{link(file["url"])}">{catalog["download_for"].replace("{console}", CONSOLES[file["console"]])}</a>'
+                   for file in app["files"])
+
+
+def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
+    """The one answer, or each console's; what it means when it is not good news."""
+    files, kinds = app["files"], {file["status"] for file in app["files"]}
+    read_on = catalog["answer_read"].replace("{date}", boreale.day(date.fromisoformat(index["date"]), language))
+    lines = [(state(files[0]["status"], catalog), files[0]["status"])] if len(kinds) == 1 else [
+        (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
+    words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" else "")
+                    for line, status in lines)
+    return f'<div class="answer">{words}<p class="read">{read_on}</p></div>'
+
+
+def figures(app: dict, language: str, catalog: dict) -> str:
+    """Its three numbers, under the buttons."""
+    file, life = newest(app), app.get("life") or {}
+    found = [(catalog["s_downloads"], number(life["downloads"], language))] if life.get("downloads") else []
+    if app["repository"].get("stars") is not None:
+        found.append((catalog["s_stars"], number(app["repository"]["stars"], language)))
+    found += [(catalog["version"].replace("{version}", text(file["version"])), when(file["date"], language))]
+    return '<dl class="figures">' + "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in found) + "</dl>"
+
+
+def shots(app: dict, root: str, catalog: dict) -> str:
+    """The captures of its repository: a row, each opening whole (site.js), or its file without script."""
+    found = (app.get("pictures") or {}).get("shots") or []
+    if not found:
+        return ""
+    lines = []
+    for at, shot in enumerate(found, 1):
+        label = catalog["s_shot"].replace("{name}", text(app["name"])).replace("{n}", str(at))
+        file, small = root + text(shot["file"]), root + text(shot["small"])
+        # The first is on the phone's first screen; the others come as one swipes.
+        late = "" if at == 1 else ' loading="lazy"'
+        lines.append(f'<li><a href="{file}"><img src="{small}" srcset="{small} {min(640, shot["width"])}w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" '
+                     f'width="{shot["width"]}" height="{shot["height"]}" alt="{attribute(label)}"{late} decoding="async"></a></li>')
+    return (f'<section class="section shots" id="shots" data-close="{attribute(catalog["s_close"])}">\n    <h2 class="sr">{catalog["s_shots"]}</h2>\n'
+            f'    <ul class="shots-{len(found)}">{"".join(lines)}</ul>\n  </section>')
+
+
+def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    file, root = newest(app), site_root(home, language)
+    category = catalog.get(f'cat_{app["category"]}', app["category"])
+    different = {one["url"]: one for one in app["files"]}
+    early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
+    needs = f'<p class="needs">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
+    after = app.get("replaced_by")
+    went = (f'<p class="needs">{catalog["s_after"].replace("{name}", f"""<a href="{link(after["url"])}">{text(after["name"])}</a>""")}</p>' if after else "")
+    return f'''<section class="hero hero-inner sheet">
+    <p class="trail"><a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/?category={app["category"]}">{category}</a></p>
+    <div class="who">{tile(app, root, "large")}<div><h1>{text(app["name"])}</h1>
+      <p>{author(app, catalog)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p></div></div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{needs}{went}{answer(app, index, language, catalog)}</div>
+    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>
+      <ul class="files">{"".join(f'<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>' for one in different.values())}</ul>
+      {figures(app, language, catalog)}</div>
+  </section>'''
+
+
+# ---- What it does.
+
+def key_caps(press: str, catalog: dict) -> str:
+    """`+ and −`, `ZL / ZR`, `Hold A`: the buttons as buttons, the words in the page's language."""
+    hold = press.startswith("Hold ")
+    names = {"Left stick": catalog["s_stick_left"], "stick": catalog["s_stick"], "Left": "←", "Right": "→", "Up": "↑", "Down": "↓"}
+    parts = re.split(r"( and | / | \+ )", press.removeprefix("Hold "))
+    caps = "".join(f"<kbd>{text(names.get(part, part))}</kbd>" if at % 2 == 0 else f'<span>{"/" if part == " / " else "+"}</span>' for at, part in enumerate(parts))
+    return catalog["s_hold"].replace("{key}", caps) if hold else caps
+
+
+def does(app: dict, known: dict, language: str, catalog: dict) -> str:
+    """Its features, what to know first, its buttons and its manual."""
+    tell = lambda line: said({"line": line}, known, language, "line")   # noqa: E731
+    parts = []
+    if app.get("features"):
+        parts.append(f'<ul class="features">{"".join(f"<li>{tell(line)}</li>" for line in app["features"])}</ul>')
+    if app.get("know"):
+        parts.append(f'<div class="know"><h3>{catalog["questions_title"]}</h3><p>{tell(app["know"])}</p></div>')
+    if app.get("controls"):
+        keys = "".join(f'<div><dt>{key_caps(one["press"], catalog)}</dt><dd>{tell(one["does"])}</dd></div>' for one in app["controls"])
+        parts.append(f'<div><h3>{catalog["s_controls"]}</h3><dl class="keys">{keys}</dl></div>')
+    if app.get("docs"):
+        parts.append(f'<p><a class="button" href="{link(app["docs"])}">{catalog["s_manual"]}</a></p>')
+    return section("does", catalog["s_does"], f'<div class="does">{"".join(parts)}</div>') if parts else ""
+
+
+# ---- What it touches on the console.
+
+def insides(app: dict) -> list:
+    """What was read in each different file."""
+    return list({file["url"]: file["inside"] for file in app["files"] if file.get("inside")}.values())
+
+
+def touches(app: dict, language: str, catalog: dict) -> str:
+    read = insides(app)
+    if not read:
+        return ""
+    found = {group for one in read for group in one["access"]}
+    modules = [module for one in read for module in one["modules"]]
+    lines = [f'<li class="on-{group}">{catalog[f"s_reach_{group}"]}</li>' for group in REACH if group in found]
+    parts = [f'<ul class="reached">{"".join(lines)}</ul>' if lines else f'<p>{catalog["s_reach_none"]}</p>']
+    if any(one["everything"] for one in read):
+        parts.append(f'<p class="reach-note">{catalog["s_reach_all"]}</p>')
+    if modules:
+        # The console's own programs have the first numbers: one of them is replaced, not joined.
+        kind = "boot" if any(module["boot"] for module in modules) else "replaces" if any(int(module["id"], 16) < SYSTEM for module in modules) else "background"
+        parts.append(f'<p class="reach-note">{catalog[f"s_{kind}"]}</p>')
+    # The archive of the console asked for first; the other one goes to the same places.
+    first = next((one for one in read if any(place["path"].lower().startswith(ROOTS) for place in one["places"])), None)
+    card = ""
+    if first:
+        total = catalog["s_card_files"].replace("{n}", number(first["files"], language)).replace("{size}", size(first["unpacked"], language))
+        rows = [f'<li><code>{text(place["path"])}</code> <span>{size(place["size"], language)}</span></li>' for place in first["places"] if not re.fullmatch(r"[^/]+\.(md|txt)", place["path"], re.IGNORECASE)]
+        shown, rest = rows[:6], rows[6:]
+        more = f'<details><summary>{catalog["s_more"].replace("{n}", str(len(rest)))}</summary><ul>{"".join(rest)}</ul></details>' if rest else ""
+        card = f'<div class="card-files"><h3>{catalog["s_card"]}</h3><p>{total}</p><ul>{"".join(shown)}</ul>{more}</div>'
+    names = [catalog[f"s_reach_{group}"] for group in REACH if group in found] + ([catalog["s_card"]] if first else [])
+    drawing = art.console(found | ({"card"} if first else set()), attribute(f'{catalog["s_drawing"]} {", ".join(names)}.'))
+    return section("touch", catalog["s_touch"], f'<div class="touch">{drawing}<div class="touch-words">{"".join(parts)}</div>{card}</div>',
+                   f'<p>{catalog["s_touch_text"]}</p>', split=False)
+
+
+# ---- Its life.
+
+def chart(points: list, start: date, end: date, catalog: dict, language: str) -> str:
+    """Its versions as mountains: when each came out, and how often its files were downloaded. The words keep
+    their size on any screen: places are in parts of the width, heights in pixels."""
+    span = (end - start).days or 1
+    place = lambda day: 3 + 94 * (day - start).days / span   # noqa: E731
+    most = max(points, key=lambda point: point["downloads"] or 0)
+    top = most["downloads"] or 1
+    drawn = sorted(sorted(points, key=lambda point: point["downloads"] or 0)[-PEAKS:], key=lambda point: -(point["downloads"] or 0))
+    peaks = []
+    for point in drawn:
+        high = max(5, round(HIGH * ((point["downloads"] or 0) / top) ** .5))
+        half = round(7 + high * .3)
+        css = " top" if point is most and point["downloads"] else " last" if point is points[-1] else ""
+        counted = f': {number(point["downloads"], language)}' if point["downloads"] else ""
+        peaks.append(f'<svg x="{place(date.fromisoformat(point["date"])):.1f}%" y="{BASE}"><path class="peak{css}" d="M-{half} 0L0-{high}L{half} 0z">'
+                     f'<title>{text(point["version"])}, {boreale.day(date.fromisoformat(point["date"]), language)}{counted}</title></path></svg>')
+    years = [date(year, 1, 1) for year in range(start.year + 1, end.year + 1)]
+    years = years[::max(1, -(-len(years) // 5))]
+    ticks = "".join(f'<svg x="{place(day):.1f}%" y="{BASE}"><path class="tick" d="M0 1v7"/><text y="27" text-anchor="{"end" if place(day) > 93 else "start" if place(day) < 7 else "middle"}">{day.year}</text></svg>' for day in years)
+    label = ""
+    if most["downloads"]:
+        x = place(date.fromisoformat(most["date"]))
+        side, shift = ("start", 0) if x < 30 else ("end", 0) if x > 70 else ("middle", 0)
+        label = (f'<svg x="{x:.1f}%" y="{BASE - HIGH}"><text class="most" x="{shift}" y="-14" text-anchor="{side}">{text(most["version"])[:24]}'
+                 f'<tspan> {number(most["downloads"], language)}</tspan></text></svg>')
+    return (f'<svg class="life-line" width="100%" height="232" role="img" aria-label="{attribute(catalog["s_life_text"])}">{"".join(peaks)}'
+            f'<line class="tick" x2="100%" y1="{BASE}" y2="{BASE}"/>{ticks}{label}</svg>')
+
+
+def versions_of(app: dict, language: str, catalog: dict) -> str:
+    found = {one["page"]: one for file in app["files"] for one in file.get("versions") or [file]}
+    counted = {point["version"]: point["downloads"] for point in (app.get("life") or {}).get("releases", [])}
+    lines = sorted(found.values(), key=lambda one: one["date"], reverse=True)[:5]
+    many = lambda one: f'<span>{catalog["s_counted"].replace("{n}", number(counted[one["version"]], language))}</span>' if counted.get(one["version"]) else ""   # noqa: E731
+    return '<ol class="versions">' + "".join(
+        f'<li><a href="{link(one["page"])}">{text(one["version"])}</a>{f" <em>{catalog["early"]}</em>" if one["prerelease"] else ""}'
+        f'{many(one)}{when(one["date"], language)}</li>' for one in lines) + "</ol>"
+
+
+def lives(app: dict, index: dict, language: str, catalog: dict) -> str:
+    life, versions = app.get("life"), versions_of(app, language, catalog)
+    if not life:
+        return section("life", catalog["versions_title"], versions)
+    points, end = life["releases"], date.fromisoformat(index["date"])
+    start = min(date.fromisoformat(day) for day in [life["created"], *(point["date"] for point in points)])
+    drawn = len(points) > 1 and (end - start).days >= TIGHT
+    shares = ", ".join(f'{text(one["name"])} {round(one["share"] * 100)}{chr(0xA0) if language in ("fr", "de", "es", "ru", "fr-CA") else ""}%' for one in life["languages"])
+    facts = [(catalog["s_born"], when(life["created"], language)), (catalog["s_versions"], number(len(points), language) if points else ""),
+             (catalog["s_people"], number(life["people"], language) if life["people"] else ""),
+             (catalog["s_commits"], number(life["commits_year"], language) if life["commits_year"] is not None else ""),
+             (catalog["s_forks"], number(life["forks"], language)), (catalog["s_code"], shares),
+             (catalog["s_origin"], f'<a href="{link(life["origin"]["url"])}">{text(life["origin"]["name"])}</a>' if life["origin"] else "")]
+    told = "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in facts if value)
+    return section("life", catalog["s_life"], (f'<div class="life">{chart(points, start, end, catalog, language)}</div>' if drawn else "")
+                   + f'<dl class="life-facts">{told}</dl><h3>{catalog["versions_title"]}</h3>{versions}',
+                   f'<p>{catalog["s_life_text"]}</p>' if drawn else "", split=False)
+
+
+# ---- Its last version's notes.
+
+def pieces(block: dict) -> str:
+    """A block's text: ours are the only tags in it, whatever the index holds."""
+    tags = {"strong": "strong", "code": "code"}
+    return "".join(f"<{tag}>{text(span['text'])}</{tag}>" if (tag := tags.get(span.get("style"))) else text(span["text"]) for span in block["spans"])
+
+
+def written(blocks: list) -> str:
+    parts = []
+    # The points that follow each other are one list, and so are the steps.
+    for kind, inside in groupby(blocks, key=lambda block: block["kind"]):
+        same = list(inside)
+        lines = [pieces(block) for block in same]
+        if kind == "point":
+            parts.append(f'<ul>{"".join(f"<li>{line}</li>" for line in lines)}</ul>')
+        elif kind == "step":
+            items = "".join(f'<li value="{int(block["number"])}">{line}</li>' for block, line in zip(same, lines))
+            parts.append(f"<ol>{items}</ol>")
+        else:
+            parts += [f'<p class="notes-title">{line}</p>' if kind == "title" else f"<p>{line}</p>" for line in lines]
+    return "".join(parts)
+
+
+def notes_of(file: dict, catalog: dict) -> str:
+    page, blocks = f'<p><a href="{link(file["page"])}">{catalog["notes_link"]}</a></p>', file.get("notes_blocks")
+    title = catalog["notes_title"].replace("{version}", text(file["version"]))
+    if not blocks:
+        return section("notes", title, f'<div><p class="section-text">{catalog["notes_none"]}</p>{page}</div>')
+    # A long one opens on its first lines; never for a line or two more.
+    cut = NOTES if len(blocks) > NOTES + 3 else len(blocks)
+    rest = f'<details><summary>{catalog["s_rest"]}</summary><div class="notes">{written(blocks[cut:])}</div></details>' if blocks[cut:] else ""
+    # In whatever language its author wrote it.
+    return section("notes", title, f'<div><blockquote class="notes" lang="und" translate="yes">{written(blocks[:cut])}{rest}</blockquote>{page}</div>',
+                   f'<p>{catalog["notes_text"]}</p>')
+
+
+# ---- What goes with it, and what cannot.
+
+def around(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    apps = {one["id"]: one for one in index["apps"]}
+    mates = [apps[name] for name in app.get("goes_with", []) if name in apps]
+    numbers = lambda one: {module["id"] for inside in insides(one) for module in inside["modules"]}   # noqa: E731
+    mine = numbers(app)
+    rivals = [one for one in by_date(index["apps"]) if one["id"] != app["id"] and mine & numbers(one)]
+    if not mates and not rivals:
+        return ""
+    names = ", ".join(f'<a href="{home}app/{one["id"]}/">{text(one["name"])}</a>' for one in rivals)
+    clash = f'<p class="clash">{catalog["s_clash"].replace("{names}", names)}</p>' if rivals else ""
+    return section("around", catalog["s_with"], (listing(mates, language, catalog, known, home) if mates else "") + clash, split=False)
+
+
+# ---- What its file says.
+
+def hash_row(file: dict, catalog: dict, name: str = "") -> str:
+    digest = text(file["sha256"])
+    return (f'<div class="hash">{f"<strong>{name}</strong>" if name else ""}<code>{digest}</code>'
+            f'<button class="copy" type="button" data-copy="{digest}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["copy"]}</button></div>')
+
+
+def firmware(files: list, catalog: dict) -> str:
+    """The system versions its author gives, for each console that has any."""
+    lines = []
+    for file in files:
+        if limits := file.get("firmware"):
+            key = "s_from" if "max" not in limits else "s_until" if "min" not in limits else "s_between"
+            line = catalog[key].replace("{min}", text(limits.get("min", ""))).replace("{max}", text(limits.get("max", "")))
+            lines.append(f'<p>{f"{CONSOLES[file["console"]]}: " if len(files) > 1 else ""}{line}</p>')
+    return "".join(lines)
+
+
+def programs(files: list, catalog: dict) -> str:
+    """The programs read, when there are several: which one has the mark, which does not."""
+    marks = {"current": "up", "old": "risk"}
+    found = {program["path"]: marks.get(program["mark"], "unknown") for file in files for program in file["programs"]}
+    if len(found) < 2:
+        return ""
+    lines = "".join(f'<li><span class="state {kind}"><i aria-hidden="true"></i><span class="sr">{catalog[f"state_{kind}"]}</span></span><code>{text(path)}</code></li>'
+                    for path, kind in found.items())
+    return f'<details class="programs"><summary>{catalog["programs"].replace("{n}", str(len(found)))}</summary><ul>{lines}</ul></details>'
+
+
+def facts_of(app: dict, language: str, catalog: dict) -> list:
+    """What the sheet says of the file, each with where it comes from."""
+    files, repository = app["files"], app["repository"]
+    different = {file["url"]: file for file in files}
+    name = lambda file: CONSOLES[file["console"]] if len(different) > 1 else ""   # noqa: E731
+    built = {file["status"]: catalog[f'built_{STATES.get(file["status"], "unknown")}'] for file in files}
+    found = [(catalog["built"], "".join(f"<p>{line}</p>" for line in built.values()) + programs(files, catalog)),
+             (catalog["console"], f'<p>{catalog["console_both" if len(files) > 1 else f"""console_{files[0]["console"]}"""]}</p>' + firmware(files, catalog))]
+    spoken = sorted({code for one in insides(app) for code in one["languages"]}, key=lambda code: OWN.get(code, code).lower())
+    if spoken:
+        found.append((catalog["s_languages"], ", ".join(f'<span lang="{code}">{OWN.get(code, code)}</span>' for code in spoken)))
+    same = all(file["digest_published"] for file in files)
+    found.append((catalog["hash"].replace("SHA-256", '<span class="whole">SHA-256</span>'), "".join(hash_row(file, catalog, name(file)) for file in different.values())
+                  + f'<p>{catalog["hash_same" if same else "hash_own"]}</p>'))
+    if all(file.get("attested") for file in files):
+        found.append((catalog["attested"], catalog["attested_text"]))
+    licence = repository["license"]
+    found.append((catalog["licence"], text(licence) if licence and licence != "other" else catalog["licence_other" if licence else "licence_none"]))
+    upkeep = catalog["upkeep_text"].replace("{release}", when(newest(app)["date"], language)).replace("{code}", when(repository["pushed"], language))
+    found.append((catalog["upkeep"], f"<p>{upkeep}</p>" + (f'<p>{catalog["upkeep_archived"]}</p>' if repository["archived"] else "")))
+    if app.get("pictures"):
+        found.append((catalog["s_pictures"], catalog["s_credit"]))
+    return found
+
+
+def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
+    """The parts of a sheet, for site/sheet.html."""
+    also = [one for one in by_date(index["apps"]) if one["category"] == app["category"] and one["id"] != app["id"] and one["id"] not in app.get("goes_with", [])]
+    # Not always the same ones on every sheet of a category: they start from this homebrew's own place.
+    turn = zlib.crc32(app["id"].encode()) % len(also) if also else 0
+    also = by_date((also[turn:] + also[:turn])[:ALSO])
+    return {
+        "sky": sky(app),
+        "hero": hero(app, index, language, catalog, known, home),
+        "shots": shots(app, site_root(home, language), catalog),
+        "does": does(app, known, language, catalog),
+        "touches": touches(app, language, catalog),
+        "life": lives(app, index, language, catalog),
+        "notes": notes_of(newest(app), catalog),
+        "around": around(app, index, language, catalog, known, home),
+        "file_facts": landscape.rows(facts_of(app, language, catalog)),
+        "also": section("also", catalog["also_title"], listing(also, language, catalog, known, home), split=False) if also else "",
+        "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
+    }
