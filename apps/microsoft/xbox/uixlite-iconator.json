@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "uixlite-iconator",
+  "name": "UIX Lite Iconator",
+  "summary": "Puts the pictures of the games in the UIX Lite home screen",
+  "category": "themes",
+  "purposes": [
+    "game-images"
+  ],
+  "repository": {
+    "id": 954706815,
+    "name": "tuxuser/uixlite-iconator-nxdk"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "uixlite-iconator-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The UIX Lite home screen",
+  "reviewed": "2026-12-26"
+}

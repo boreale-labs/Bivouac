@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pekka-kana-2-uwp",
+  "name": "Pekka Kana 2 for Xbox",
+  "summary": "Port of the free game where a rooster looks for his hens",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1251605243,
+    "name": "caorthann-celt/pk2_greta_uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "PekkaKana2UWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

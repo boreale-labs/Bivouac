@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "doom64-splitscreen-xbox",
+  "name": "Doom 64 Splitscreen for Xbox",
+  "summary": "Prepares Doom 64 for up to four players on the first Xbox",
+  "category": "games",
+  "repository": {
+    "id": 1477541547,
+    "name": "AgitationSkeleton/doom64-splitscreen-xbox"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "doom64-xbox-builder-*.zip"
+    }
+  ],
+  "needs": "The Nintendo 64 game Doom 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

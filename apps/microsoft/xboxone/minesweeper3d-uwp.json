@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "minesweeper3d-uwp",
+  "name": "Mine Sweeper 3D",
+  "summary": "Minesweeper around a shape in three dimensions",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 908793963,
+    "name": "YTReviveMe/Mine-Sweeper-3D"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "MineSweeper3D_*_x64*.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

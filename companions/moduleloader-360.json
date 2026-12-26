@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "moduleloader-360",
+  "name": "ModuleLoader",
+  "summary": "Loads and removes plugins without restarting the console",
+  "category": "system",
+  "repository": {
+    "id": 533064354,
+    "name": "ClementDreptin/ModuleLoader"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ModuleLoader.exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

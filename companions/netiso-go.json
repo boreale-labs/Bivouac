@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "netiso-go",
+  "name": "NetISO Go",
+  "summary": "Lets the Xbox 360 start the user's disc images kept on a computer",
+  "category": "network",
+  "repository": {
+    "id": 957335080,
+    "name": "bderb/netiso-go"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "netiso.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "netiso-linux-amd64"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

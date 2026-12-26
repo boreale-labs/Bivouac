@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xash3d-xbox-packager",
+  "name": "Xash3D FWGS XBOX",
+  "summary": "Prepares Half-Life for the first Xbox, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1451544254,
+    "name": "mathiasdbo/Xash3D-FWGS-XBOX"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xash3D-FWGS-XBOX-Packager-v*-windows.zip"
+    }
+  ],
+  "needs": "The computer version of Half-Life",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

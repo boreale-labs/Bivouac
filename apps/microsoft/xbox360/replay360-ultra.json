@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "replay360-ultra",
+  "name": "Replay 360 Ultra",
+  "summary": "YouTube and music app based on Tube360, with more styles and animations",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1483650921,
+    "name": "samueljoseramosgomez/tube360-ultra"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Replay360-Ultra-Ver-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

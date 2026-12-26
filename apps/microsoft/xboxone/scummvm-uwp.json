@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "scummvm-uwp",
+  "name": "ScummVM UWP",
+  "summary": "Plays the classic point-and-click adventures",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1328001866,
+    "name": "marcelofrau/scummvm-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "scummvm-uwp_*_x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of a game that ScummVM supports",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

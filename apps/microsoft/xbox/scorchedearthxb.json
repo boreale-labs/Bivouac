@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "scorchedearthxb",
+  "name": "ScorchedEarthXB",
+  "summary": "Port of the artillery game Scorched Earth 2000",
+  "category": "games",
+  "purposes": [
+    "strategy-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1247284339,
+    "name": "Darkone83/ScorcheEarthXB"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "ScorchedEarthXB.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "360ai",
+  "name": "360AI",
+  "summary": "Talks with small language models that run on the console itself",
+  "category": "media",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1443340850,
+    "name": "zuhagames/360AI"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "360AI-*-USB.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

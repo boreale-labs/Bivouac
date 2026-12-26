@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swanstation-xenon",
+  "name": "SwanStation for Xbox 360",
+  "summary": "Fast PlayStation emulator with a game list",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1432843927,
+    "name": "xenosworks/swanstation-xenon"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "SwanStation-Xbox360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

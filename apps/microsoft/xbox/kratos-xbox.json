@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kratos-xbox",
+  "name": "Kratos Settings",
+  "summary": "Sets Kratos, a front panel with a screen for the first Xbox",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1125610712,
+    "name": "Team-Resurgent/Kratos-XboxOG"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "KratosSettings.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "A Kratos front panel",
+  "reviewed": "2026-12-26"
+}

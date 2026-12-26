@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "iso2raw",
+  "name": "iso2raw",
+  "summary": "Extracts the files of Xbox and Xbox 360 disc images",
+  "category": "files",
+  "repository": {
+    "id": 1478722669,
+    "name": "XboxChef/iso2raw"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "iso2raw_v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

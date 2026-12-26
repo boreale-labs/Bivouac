@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "badbuilder",
+  "name": "BadBuilder",
+  "summary": "Prepares the USB drive of the Bad Update and Bad Avatar exploits",
+  "category": "system",
+  "repository": {
+    "id": 948835839,
+    "name": "Pdawg-bytes/BadBuilder"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BadBuilder-AMD64.exe"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

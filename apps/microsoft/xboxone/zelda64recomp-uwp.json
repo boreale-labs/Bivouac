@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "zelda64recomp-uwp",
+  "name": "Zelda 64: Recompiled for Xbox",
+  "summary": "Port of Zelda: Majora's Mask, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 977750413,
+    "name": "YTReviveMe/Zelda64Recomp-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "recomp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game The Legend of Zelda: Majora's Mask",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

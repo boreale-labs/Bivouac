@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "dustyxbcloner",
+  "name": "DustyXBCloner",
+  "summary": "Backs up and restores the console's hard drive, from a web page",
+  "category": "system",
+  "repository": {
+    "id": 1499810227,
+    "name": "dust08-create/DustyXBCloner"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "DustyXBCloner.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

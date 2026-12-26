@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "360-payloader",
+  "name": "Payloader",
+  "summary": "Starts one payload or another depending on the button held",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1350928234,
+    "name": "saturnsega/360-payloader"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "payloader.pkg.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Bad Update exploit",
+  "know": "Beta: its author expects bugs.",
+  "reviewed": "2026-12-26"
+}

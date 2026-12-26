@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nzp-uwp",
+  "name": "Nazi Zombies: Portable UWP",
+  "summary": "Holds out against waves of zombies",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1234650688,
+    "name": "caorthann-celt/nzp-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "nzportable.uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "iw4-xenon-codjumper",
+  "name": "IW4 CodJumper",
+  "summary": "Training for jumps in Call of Duty: Modern Warfare 2, with saved positions",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 920145748,
+    "name": "michaeloliverx/iw4-xenon-codjumper"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "iw4-xenon-codjumper-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "Call of Duty: Modern Warfare 2, with its title update 6",
+  "reviewed": "2026-12-26"
+}

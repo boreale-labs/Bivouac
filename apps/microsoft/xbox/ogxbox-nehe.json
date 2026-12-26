@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ogxbox-nehe",
+  "name": "NeHe demos",
+  "summary": "The classic NeHe 3D lessons, each as a small program",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1241663051,
+    "name": "PaulMDemers/ogxbox-nehe"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "ogxbox-nehe-v*-xbes.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

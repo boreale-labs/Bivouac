@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "yeetshot",
+  "name": "YeetShot",
+  "summary": "Early port of the Switch 2's Zelda: Ocarina of Time, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1458774143,
+    "name": "Yeetbot159/Yeetshot"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Longshot.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the Switch 2 game, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

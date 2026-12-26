@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "simpliplay",
+  "name": "SimpliPlay",
+  "summary": "Plays videos and music, from files or from an address",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1031515572,
+    "name": "A-Star100/simpliplay-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SimpliPlay.UWP_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "know": "Its author hardly updates this version any more.",
+  "reviewed": "2026-12-26"
+}

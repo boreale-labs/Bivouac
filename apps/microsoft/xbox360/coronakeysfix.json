@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "coronakeysfix",
+  "name": "CoronaKeysFix",
+  "summary": "Repairs the sound and endless loading of Rock Band and Dance Central",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 701495031,
+    "name": "InvoxiPlayGames/CoronaKeysFixPlugin"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "CoronaKeysFix.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "An Xbox 360 with a Corona board and the system 17559",
+  "reviewed": "2026-12-26"
+}

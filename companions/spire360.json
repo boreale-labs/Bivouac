@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "spire360",
+  "name": "Spire360",
+  "summary": "Prepares Slay the Spire 2 for the Xbox 360, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1408087119,
+    "name": "dougieprishpreed/spire360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "spire360convert.zip"
+    }
+  ],
+  "needs": "The computer version of Slay the Spire 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

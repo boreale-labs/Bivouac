@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdk-pgraph-tests",
+  "name": "nxdk pgraph tests",
+  "summary": "Tests the graphics chip, to compare the console with emulators",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 426436152,
+    "name": "abaire/nxdk_pgraph_tests"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "nxdk_pgraph_tests_xiso.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

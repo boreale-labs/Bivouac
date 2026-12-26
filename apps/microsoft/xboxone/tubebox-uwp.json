@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tubebox-uwp",
+  "name": "TubeBox",
+  "summary": "YouTube's television view, without the ads",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1422514119,
+    "name": "sharktie/tubebox-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "TubeBox-x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

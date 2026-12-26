@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "achernar",
+  "name": "Achernar",
+  "summary": "Sends files to an Xbox One or Series in Developer Mode",
+  "category": "files",
+  "repository": {
+    "id": 1312951722,
+    "name": "loursbourg/achernar"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "achernar-*-windows-amd64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "achernar-*-macos-universal.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

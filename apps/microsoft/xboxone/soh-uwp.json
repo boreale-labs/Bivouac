@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "soh-uwp",
+  "name": "Ship of Harkinian for Xbox",
+  "summary": "Port of Zelda: Ocarina of Time, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 781042622,
+    "name": "worleydl/shipdev"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "soh-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game The Legend of Zelda: Ocarina of Time",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

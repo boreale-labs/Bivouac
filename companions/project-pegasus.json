@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "project-pegasus",
+  "name": "Project Pegasus",
+  "summary": "Finds homebrew for the Xbox One and downloads it to a computer",
+  "category": "stores",
+  "repository": {
+    "id": 91403771,
+    "name": "wiired24/ProjectPegasus"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ProjectPegasusSetup.exe"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

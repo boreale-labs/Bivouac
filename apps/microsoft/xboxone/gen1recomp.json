@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gen1recomp",
+  "name": "Gen1Recomp",
+  "summary": "The first three generations of Pokémon games on a new engine, from the user's own copies",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1304486109,
+    "name": "bryanthaboi/gen1recomp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "gen1recomp-*-xbox-uwp.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "One of the Pokémon games it supports, for Game Boy or Game Boy Advance",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

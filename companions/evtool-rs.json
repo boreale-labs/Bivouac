@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "evtool-rs",
+  "name": "evtool-rs",
+  "summary": "Takes apart, patches and packs the Evox system files of the first Xbox",
+  "category": "system",
+  "repository": {
+    "id": 1434890758,
+    "name": "billyohgren/evtool-rs"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "evtool-rs-*-windows-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "evtool-rs-*-linux-x64.tar.gz"
+    },
+    {
+      "runs_on": "macos",
+      "file": "evtool-rs-*-macos-arm64.tar.gz"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

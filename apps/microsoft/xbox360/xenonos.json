@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "xenonos",
+  "name": "XenonOS",
+  "summary": "Independent system with games, films, music and six emulators, started from a USB drive",
+  "category": "system",
+  "purposes": [
+    "home-replacement",
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive",
+    "emulator-game-boy",
+    "emulator-playstation",
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1477092919,
+    "name": "ulrikadam/XenonOS"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XenonOS-v*-USB.zip",
+      "kind": "xenon"
+    }
+  ],
+  "needs": "The XeLL bootloader",
+  "reviewed": "2026-12-26"
+}

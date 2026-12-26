@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-planestate",
+  "name": "Planestate for XBMC4Xbox",
+  "summary": "Planestate screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976850220,
+    "name": "xbmc4xbox/screensaver.planestate"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.planestate-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

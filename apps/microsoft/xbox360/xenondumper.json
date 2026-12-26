@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xenondumper",
+  "name": "XenonDumper",
+  "summary": "Copies from the console the files that the Xenon emulator asks for",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1043858725,
+    "name": "Byrom90/XenonDumper"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XenonDumper.zip",
+      "kind": "xex"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

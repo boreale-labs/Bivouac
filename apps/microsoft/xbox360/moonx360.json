@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonx360",
+  "name": "MoonX360",
+  "summary": "Plays the games of a computer, with their covers and settings for each",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1439244501,
+    "name": "fransley2/MoonX360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "MoonX360-v0.2.7.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A computer with Sunshine or Apollo",
+  "reviewed": "2026-12-26"
+}

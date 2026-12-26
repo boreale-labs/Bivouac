@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbmc-virtual-controller",
+  "name": "XBMC Virtual Controller",
+  "summary": "Remote control on a computer for the XBMC media center",
+  "category": "controllers",
+  "repository": {
+    "id": 1359564808,
+    "name": "Team-Resurgent/XBMCVirtualController"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XBMCVirtualController-*-win-x64.zip"
+    }
+  ],
+  "needs": "A media center of the XBMC family",
+  "reviewed": "2026-12-26"
+}

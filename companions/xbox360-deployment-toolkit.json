@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox360-deployment-toolkit",
+  "name": "Xbox360 Deployment Toolkit",
+  "summary": "Helps to prepare a drive and send files to a modified console",
+  "category": "files",
+  "repository": {
+    "id": 1321410833,
+    "name": "Balhoo/Xbox360-Deployment-Toolkit"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox360-Deployment-Toolkit-win-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

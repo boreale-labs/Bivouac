@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "weazel-audio-injector-360",
+  "name": "Weazel Audio Injector 360",
+  "summary": "Puts the user's own music in the GTA games of the first Xbox",
+  "category": "mods",
+  "repository": {
+    "id": 1486548602,
+    "name": "VEXN0IR/Weazel-Audio-Injector-360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WAI360_*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "srb2-360",
+  "name": "Sonic Robo Blast 2 for Xbox 360",
+  "summary": "Port of the free 3D Sonic game made by fans",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1420007613,
+    "name": "friendly-neighbor-92/SRB2-Xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "SRB2-360-latest.zip",
+      "kind": "xex"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

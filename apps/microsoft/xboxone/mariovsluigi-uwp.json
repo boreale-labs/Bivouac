@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mariovsluigi-uwp",
+  "name": "Mario vs. Luigi for Xbox",
+  "summary": "Fan version of the duel of New Super Mario Bros., for 2 to 10 players online",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 915142111,
+    "name": "YTReviveMe/NSMB-MarioVsLuigi-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "NSMB-MarioVsLuigi_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

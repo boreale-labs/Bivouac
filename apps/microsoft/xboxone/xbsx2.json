@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbsx2",
+  "name": "XBSX2",
+  "summary": "PlayStation 2 emulator, based on PCSX2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps2"
+  ],
+  "repository": {
+    "id": 1079774068,
+    "name": "XboxEmulationHub/XBSX2"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "XBSX2_*_AVX2.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S is recommended, and the PlayStation 2's system file",
+  "reviewed": "2026-12-26"
+}

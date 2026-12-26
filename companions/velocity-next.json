@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "velocity-next",
+  "name": "Velocity Next",
+  "summary": "Opens and changes the packages, saves and drives of the Xbox 360",
+  "category": "files",
+  "repository": {
+    "id": 1086757081,
+    "name": "Mordaur/Velocity-Next"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Velocity-Next-Windows.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Velocity-Next-Linux.tar.gz"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Velocity-Next.dmg"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

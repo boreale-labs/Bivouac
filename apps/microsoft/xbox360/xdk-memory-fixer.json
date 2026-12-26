@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xdk-memory-fixer",
+  "name": "XDK Memory Fixer",
+  "summary": "Frees memory on a development kit by switching off system features",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 793745767,
+    "name": "Byrom90/XDKMemoryFixerGUI"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XDKMemoryFixerGUI_Rel_*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "An Xbox 360 development kit",
+  "reviewed": "2026-12-26"
+}

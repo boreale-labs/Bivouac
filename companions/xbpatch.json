@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "xbpatch",
+  "name": "XBPatch",
+  "summary": "Changes the files of a disc image of the first Xbox",
+  "category": "mods",
+  "repository": {
+    "id": 1041862183,
+    "name": "luboise/xbpatch"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xbpatch-windows-*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "xbpatch-linux-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

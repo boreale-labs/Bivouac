@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hayzen",
+  "name": "Hayzen",
+  "summary": "Mod menu for Call of Duty 4, World at War, Modern Warfare 2 and 3",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 352678776,
+    "name": "ClementDreptin/Hayzen"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Hayzen.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "One of the Call of Duty games it supports",
+  "reviewed": "2026-12-26"
+}

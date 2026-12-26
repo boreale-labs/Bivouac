@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "screen-mirror-server",
+  "name": "Screen Mirror Server",
+  "summary": "Shows an iPhone or an iPad on the television, with AirPlay",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "music-player",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1423437348,
+    "name": "vproHacks/screen-mirror-xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "ScreenMirrorServer_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An iPhone, an iPad or a Mac",
+  "reviewed": "2026-12-26"
+}

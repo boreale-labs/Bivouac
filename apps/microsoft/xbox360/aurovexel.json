@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aurovexel",
+  "name": "Aurovexel",
+  "summary": "Changes and installs the themes of the Aurora home screen, on the console",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1422288611,
+    "name": "niuanli/Aurovexel"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Aurovexel-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

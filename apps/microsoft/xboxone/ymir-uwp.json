@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ymir-uwp",
+  "name": "Ymir UWP",
+  "summary": "Sega Saturn emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-saturn"
+  ],
+  "repository": {
+    "id": 1329152524,
+    "name": "marcelofrau/Ymir"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "ymir-uwp_*_x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the Saturn's system file",
+  "reviewed": "2026-12-26"
+}

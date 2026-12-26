@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mombo-quest-360",
+  "name": "Mombo Quest for Xbox 360",
+  "summary": "Port of the open-source platform game Mombo Quest",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1482150886,
+    "name": "gitubkkaa-lab/Super-Mombo-Quest-360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "MomboQuest.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "jazz2-resurrection",
+  "name": "Jazz² Resurrection",
+  "summary": "New engine for Jazz Jackrabbit 2, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 96129603,
+    "name": "deathkiller/jazz2"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Jazz2_*_UWP.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Jazz Jackrabbit 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

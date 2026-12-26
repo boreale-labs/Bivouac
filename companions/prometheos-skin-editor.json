@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "prometheos-skin-editor",
+  "name": "PrometheOS Skin Editor",
+  "summary": "Changes the look of the PrometheOS modchip menu",
+  "category": "themes",
+  "repository": {
+    "id": 747567428,
+    "name": "Team-Resurgent/PrometheOSSkinEditor"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PrometheOSSkinEditor-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PrometheOSSkinEditor-linux-x64.tar"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

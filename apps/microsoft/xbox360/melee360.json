@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "melee360",
+  "name": "MELEE360",
+  "summary": "Early port of Super Smash Bros. Melee, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1373653235,
+    "name": "codepdbh/melee360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "MELEE360-v*-xbox360.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The GameCube game Super Smash Bros. Melee",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cusbenet",
+  "name": "CUsbEnet",
+  "summary": "Connects the console to the network through a USB adapter",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1336517492,
+    "name": "proferabg/CUsbEnet"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "CUsbEnet_v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "A USB network adapter",
+  "reviewed": "2026-12-26"
+}

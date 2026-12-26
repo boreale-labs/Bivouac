@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "x-shard",
+  "name": "X-Shard",
+  "summary": "Converts, checks and explores Xbox and Xbox 360 disc images",
+  "category": "files",
+  "repository": {
+    "id": 1445898133,
+    "name": "complicatiion/X-Shard"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "X-Shard_*_portable.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

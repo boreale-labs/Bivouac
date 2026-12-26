@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xbmc4xbox",
+  "name": "XBMC4Xbox",
+  "summary": "Media center and home screen of the first Xbox, still kept up",
+  "category": "media",
+  "purposes": [
+    "home-replacement",
+    "video-player",
+    "music-player",
+    "picture-viewer",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 643311729,
+    "name": "antonic901/xbmc4xbox-redux"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "XBMC4Xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

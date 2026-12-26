@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "supertuxkart-xbox",
+  "name": "SuperTuxKart for Xbox",
+  "summary": "Free kart races with Tux and his friends",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1490477684,
+    "name": "ChrisGPlugs/SuperTuxKart-XODK"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SuperTuxKart-Xbox-v*.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

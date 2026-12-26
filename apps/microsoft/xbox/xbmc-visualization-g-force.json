@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-visualization-g-force",
+  "name": "G-Force for XBMC4Xbox",
+  "summary": "G-Force pictures that move with the music, for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 977321935,
+    "name": "xbmc4xbox/visualization.g-force"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "visualization.g-force-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

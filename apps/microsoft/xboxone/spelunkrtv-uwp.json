@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spelunkrtv-uwp",
+  "name": "SpelunkrTV for Xbox",
+  "summary": "Opens the Spelunkr site in its television view, with the controller",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1482893406,
+    "name": "YTReviveMe/spelunkrtv-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SpelunkrTV.UWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

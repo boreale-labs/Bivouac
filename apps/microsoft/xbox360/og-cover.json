@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "og-cover",
+  "name": "og_cover",
+  "summary": "Shows a cover for every game in the console's own menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes",
+    "game-images"
+  ],
+  "repository": {
+    "id": 1425078813,
+    "name": "fuwamocoanon/xbox360-nxe-boxart"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "og_cover.xex",
+      "kind": "plugin"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

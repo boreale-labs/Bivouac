@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "retroachievements-uwp",
+  "name": "RetroAchievements UWP",
+  "summary": "Shows the achievements and games of a RetroAchievements account",
+  "category": "games",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1227644137,
+    "name": "deathbygin/retroachievements-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "RetroAchievements-UWP_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "A RetroAchievements account",
+  "reviewed": "2026-12-26"
+}

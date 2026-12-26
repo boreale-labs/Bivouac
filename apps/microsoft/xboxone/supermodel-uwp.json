@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "supermodel-uwp",
+  "name": "Supermodel UWP",
+  "summary": "Emulator of the Sega Model 3 arcade machines",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1426116572,
+    "name": "danprice142/Supermodel-uwp-gl"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SuperModelUWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

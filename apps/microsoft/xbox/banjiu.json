@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "banjiu",
+  "name": "Banjiu",
+  "summary": "Port of the Dreamcast game Ikaruga, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1497022652,
+    "name": "liujiny/banjiu"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Japanese Dreamcast disc of Ikaruga",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

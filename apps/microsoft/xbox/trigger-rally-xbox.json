@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trigger-rally-xbox",
+  "name": "Trigger Rally for Xbox",
+  "summary": "Free rally game against the clock",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1494174769,
+    "name": "ChrisGPlugs/trigger-rally-xodk"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "TriggerRally-Xbox-v*.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

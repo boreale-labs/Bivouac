@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "bandit-launcher",
+  "name": "Bandit Launcher",
+  "summary": "Runs Minecraft: Java Edition with its mods",
+  "category": "games",
+  "purposes": [
+    "sandbox-game",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1215551521,
+    "name": "veroxsity/JavaUWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "BanditLauncherNative-nightly.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and an account that owns Minecraft: Java Edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

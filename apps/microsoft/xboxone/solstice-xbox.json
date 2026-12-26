@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "solstice-xbox",
+  "name": "Solstice",
+  "summary": "Starts a program on an Xbox One or Series through the Collateral Damage exploit",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 819636896,
+    "name": "exploits-forsale/solstice"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Solstice.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "A console on a system version open to Collateral Damage, and the program Game Script",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

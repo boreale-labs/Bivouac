@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "swrots-coop-mod",
+  "name": "Revenge of the Sith Co-op",
+  "summary": "Adds a second player to the story of Star Wars: Revenge of the Sith",
+  "category": "mods",
+  "repository": {
+    "id": 1442370800,
+    "name": "CouchCoOpRedux/swrots-coop-mod"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "swrots-coop-mod_v*.zip"
+    }
+  ],
+  "needs": "The user's own copy of the American version of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

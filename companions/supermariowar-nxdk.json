@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "supermariowar-nxdk",
+  "name": "Super Mario War for Xbox",
+  "summary": "Builds Super Mario War 2.0 for the first Xbox",
+  "category": "games",
+  "repository": {
+    "id": 1428467065,
+    "name": "ZacharyLeahan/supermariowar-nxdk"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SuperMarioWar-Xbox-Builder-v*.zip"
+    }
+  ],
+  "warns": [
+    "borrowed",
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ioquake360",
+  "name": "ioQuake360",
+  "summary": "Port of Quake III Arena, which also plays the free OpenArena",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1445570235,
+    "name": "Mayo1970/ioQuake360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "ioquake360.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The files of Quake III Arena",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

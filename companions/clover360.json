@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "clover360",
+  "name": "Clover360",
+  "summary": "Prepares CloverPit for the Xbox 360, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1436359497,
+    "name": "dougieprishpreed/clover360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "clover360convert.zip"
+    }
+  ],
+  "needs": "The Steam version of CloverPit",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

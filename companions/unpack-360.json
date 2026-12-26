@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "unpack-360",
+  "name": "Unpack",
+  "summary": "Sorts the user's games, mods and homebrew and sends them to the console",
+  "category": "files",
+  "repository": {
+    "id": 1430616100,
+    "name": "Qeezyxz/Unpack"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Unpack-portable.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

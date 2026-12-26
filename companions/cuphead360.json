@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cuphead360",
+  "name": "Cuphead360",
+  "summary": "Prepares Cuphead for the Xbox 360, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1436357955,
+    "name": "dougieprishpreed/cuphead360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "cuphead360convert.zip"
+    }
+  ],
+  "needs": "The computer version of Cuphead",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

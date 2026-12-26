@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vader360",
+  "name": "Vader360",
+  "summary": "Accepts the receiver of the Flydigi Vader 3 controller",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1458244550,
+    "name": "MattBalla/Vader360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Vader360-v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "XeUnshackle and a Flydigi Vader 3 controller",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pso-quest-installer",
+  "name": "PSO Quest Installer",
+  "summary": "Installs the added quests of Phantasy Star Online",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 523147622,
+    "name": "feudalnate/PSO-Quest-DLC-Tools"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "PSOQuestInstaller.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "Phantasy Star Online Episode I & II",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lightshow-360",
+  "name": "Lightshow",
+  "summary": "Tests the lights around the power button and makes them dance at start-up",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 889217597,
+    "name": "DerfJagged/Lightshow"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Lightshow_v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

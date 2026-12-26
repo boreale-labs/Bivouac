@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hiddriver360",
+  "name": "HidDriver 360",
+  "summary": "Plays with the wired controllers of other consoles",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 984710249,
+    "name": "EinTim23/hiddriver360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "hiddriver.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

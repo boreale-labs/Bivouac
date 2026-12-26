@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ctr360",
+  "name": "CTR360",
+  "summary": "Port of Crash Team Racing, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1413112524,
+    "name": "dougieprishpreed/ctr360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "CTR360-Xbox360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The PlayStation disc of Crash Team Racing",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

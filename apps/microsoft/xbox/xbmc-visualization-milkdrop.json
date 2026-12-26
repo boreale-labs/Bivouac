@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-visualization-milkdrop",
+  "name": "MilkDrop for XBMC4Xbox",
+  "summary": "MilkDrop pictures that move with the music, for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 977565265,
+    "name": "xbmc4xbox/visualization.milkdrop"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "visualization.milkdrop-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

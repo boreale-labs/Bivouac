@@ -25,6 +25,16 @@
       "console": "vita",
       "file": "devilutionx-vita.vpk",
       "kind": "vpk"
+    },
+    {
+      "console": "xbox",
+      "file": "devilutionx-xbox.zip",
+      "kind": "xbe"
+    },
+    {
+      "console": "xboxone",
+      "file": "devilutionx-xbox-one-series.zip",
+      "kind": "msix"
     }
   ],
   "needs": "The data files of Diablo or of its shareware version",

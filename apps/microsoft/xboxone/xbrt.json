@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbrt",
+  "name": "xbrt",
+  "summary": "Starts games of the first Xbox on an Xbox One S, in test",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1433962631,
+    "name": "lopezjon45-web/xbrt"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "LopezJon.XboxRuntime_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox One S",
+  "reviewed": "2026-12-26"
+}

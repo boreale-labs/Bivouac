@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fatxtools",
+  "name": "FATXTools",
+  "summary": "Recovers files from an Xbox or Xbox 360 hard drive",
+  "category": "files",
+  "repository": {
+    "id": 231459470,
+    "name": "aerosoul94/FATXTools"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "FATXTools-Release.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

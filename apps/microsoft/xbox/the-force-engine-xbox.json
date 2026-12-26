@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "the-force-engine-xbox",
+  "name": "The Force Engine for Xbox",
+  "summary": "Plays Star Wars: Dark Forces on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1240291938,
+    "name": "GTTeancum/TheForceEngineXbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "TheForceEngine-Xbox-Install.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The computer version of Star Wars: Dark Forces",
+  "know": "Its author no longer supports it.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

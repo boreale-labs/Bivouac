@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "360-companion",
+  "name": "360 Companion",
+  "summary": "Manages the console and sets up the Blue360 plugin, over the network",
+  "category": "system",
+  "repository": {
+    "id": 1495539849,
+    "name": "RFC12/Blue360-Companion"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "360-Companion-Portable-*.exe"
+    },
+    {
+      "runs_on": "android",
+      "file": "360-Companion-*.apk"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

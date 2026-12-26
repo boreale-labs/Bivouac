@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "360central",
+  "name": "360Central",
+  "summary": "Home screen that keeps the games of 40 consoles together",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1481592627,
+    "name": "lukegoblin/360Central"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "360Central-Xbox360.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

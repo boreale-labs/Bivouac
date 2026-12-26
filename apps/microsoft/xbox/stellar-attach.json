@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "stellar-attach",
+  "name": "Attach",
+  "summary": "Opens the images of the user's own discs from the hard drive",
+  "category": "files",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 704717230,
+    "name": "MakeMHz/stellar-attach"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "attach.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

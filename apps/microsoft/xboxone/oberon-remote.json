@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "oberon-remote",
+  "name": "Oberon",
+  "summary": "Plays with any controller, through a phone or a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 943049901,
+    "name": "SamsidParty/OberonRemote"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Oberon.Msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The project's program on a computer or a phone",
+  "reviewed": "2026-12-26"
+}

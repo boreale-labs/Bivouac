@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "stremio-uwp-vlc",
+  "name": "Stremio UWP VLC",
+  "summary": "Stremio with the VLC player, which opens more kinds of films",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1415859621,
+    "name": "sharktie/stremio-uwp-vlc"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "StremioUWPVLC-x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-26"
+}

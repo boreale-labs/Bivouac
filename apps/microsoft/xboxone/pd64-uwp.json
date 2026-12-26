@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pd64-uwp",
+  "name": "Perfect Dark for Xbox",
+  "summary": "Port of Perfect Dark, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1213171450,
+    "name": "YTReviveMe/pd64-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "pd64-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game Perfect Dark",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

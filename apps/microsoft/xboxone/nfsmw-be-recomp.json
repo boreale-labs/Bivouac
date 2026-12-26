@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfsmw-be-recomp",
+  "name": "Most Wanted Black Edition for Xbox One",
+  "summary": "Port of the first Xbox's Need for Speed: Most Wanted",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1489889359,
+    "name": "victorgbd/NFSMW-BE-Recomp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "mostwanted-be-xbox-*.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Xbox game Need for Speed: Most Wanted Black Edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

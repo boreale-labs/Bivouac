@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "swanstation-uwp",
+  "name": "SwanStationUWP",
+  "summary": "PlayStation emulator with the games shown on a shelf",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1437828998,
+    "name": "darkxex/SwanStationUWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SwanStationXbox_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

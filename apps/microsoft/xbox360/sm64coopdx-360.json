@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sm64coopdx-360",
+  "name": "sm64coopdx for Xbox 360",
+  "summary": "Port of Super Mario 64 for several players online, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1503897005,
+    "name": "Scrazeloppe/xbox360-blue-archive-64"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "sm64coopdx-360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Nintendo 64 game Super Mario 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-matrixtrails",
+  "name": "Matrix Trails for XBMC4Xbox",
+  "summary": "Matrix Trails screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976836330,
+    "name": "xbmc4xbox/screensaver.matrixtrails"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.matrixtrails-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

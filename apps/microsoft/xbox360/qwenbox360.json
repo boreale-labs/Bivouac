@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qwenbox360",
+  "name": "QwenBox360",
+  "summary": "Answers with a small language model kept on the console, from a web page",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1424252501,
+    "name": "j0hann3sk/QwenBox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "qwen_server.xex",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

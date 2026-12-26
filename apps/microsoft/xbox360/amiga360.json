@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "amiga360",
+  "name": "Amiga360",
+  "summary": "Plays Amiga games and programs",
+  "category": "emulators",
+  "purposes": [
+    "emulator-amiga"
+  ],
+  "repository": {
+    "id": 890572193,
+    "name": "mLoaDs/Amiga360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Amiga360-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The system file of an Amiga",
+  "reviewed": "2026-12-26"
+}

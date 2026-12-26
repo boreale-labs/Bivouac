@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tiramisu-uwp",
+  "name": "Tiramisu",
+  "summary": "Runs some Windows games on the console",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1459113741,
+    "name": "xanstomper/Tiramisu"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Tiramisu.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the user's own Windows games",
+  "reviewed": "2026-12-26"
+}

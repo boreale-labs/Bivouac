@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nocturne-xbox",
+  "name": "Nocturne for Xbox",
+  "summary": "Port of the 1999 horror game Nocturne, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1437267506,
+    "name": "lefty420/NocturneXbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "NocturneDecomp.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the computer version of Nocturne",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

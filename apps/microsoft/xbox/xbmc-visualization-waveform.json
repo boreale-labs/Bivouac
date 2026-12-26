@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-visualization-waveform",
+  "name": "Waveform for XBMC4Xbox",
+  "summary": "Waveform pictures that move with the music, for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 977542685,
+    "name": "xbmc4xbox/visualization.waveform"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "visualization.waveform-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "gow-collection-x360",
+  "name": "God of War Collection for Xbox 360",
+  "summary": "Prepares God of War Collection for the Xbox 360, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1467779762,
+    "name": "rogerzinho9/gow-collection-x360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GOW-Collection-X360-Installer.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "GOW-Collection-X360-Installer.zip"
+    }
+  ],
+  "needs": "The PS Vita game God of War Collection",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "modi-pico2-flasher",
+  "name": "MODI Pico 2 Flasher",
+  "summary": "Turns a Pico 2 board into a reader and writer of the console's internal memory",
+  "category": "system",
+  "repository": {
+    "id": 1404616310,
+    "name": "modyfikatorcasper/modi-pico2-flasher-x360-turbo"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "MODI-Pico2-Flasher-X360-TURBO.uf2"
+    }
+  ],
+  "needs": "A Raspberry Pi Pico 2 wired to the console's board",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "burst-limit-uwp",
+  "name": "Burst Limit Recompiled for Xbox",
+  "summary": "Port of Dragon Ball Z: Burst Limit, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1490745751,
+    "name": "YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "BurstLimitUWP-*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Xbox 360 game Dragon Ball Z: Burst Limit",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

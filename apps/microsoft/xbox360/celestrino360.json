@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "celestrino360",
+  "name": "Celestrino 360",
+  "summary": "Plays music, with karaoke, playlists and a control page for the phone",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "ftp-server",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1511935009,
+    "name": "josotr33-cmyk/Celestrino360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Celestrino360.xex",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

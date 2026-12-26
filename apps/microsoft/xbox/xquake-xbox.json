@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xquake-xbox",
+  "name": "xquake",
+  "summary": "Port of the Quake III Arena engine, with the free game OpenArena",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1509233870,
+    "name": "kooscode/xquake"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xquake_v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

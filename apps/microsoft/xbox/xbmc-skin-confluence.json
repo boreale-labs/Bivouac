@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-skin-confluence",
+  "name": "Confluence for XBMC4Xbox",
+  "summary": "The classic look of XBMC, for the XBMC4Xbox media center",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1113259584,
+    "name": "xbmc4xbox/skin.confluence"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "skin.confluence-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-visualization-goom",
+  "name": "GOOM for XBMC4Xbox",
+  "summary": "GOOM pictures that move with the music, for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 977505694,
+    "name": "xbmc4xbox/visualization.goom"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "visualization.goom-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

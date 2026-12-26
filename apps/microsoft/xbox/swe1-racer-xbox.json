@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "swe1-racer-xbox",
+  "name": "Episode I: Racer for Xbox",
+  "summary": "Runs the computer version of Star Wars Episode I: Racer",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1509161087,
+    "name": "Prodigy488/swe1-racer-xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "swe1-racer-xbox-loader.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The computer version of Star Wars Episode I: Racer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "game-vault",
+  "name": "Game Vault",
+  "summary": "Shows the games of a USB drive with their covers, and opens each in its emulator",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "game-picker",
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1420088459,
+    "name": "skitzellez/xbox-game-vault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "GameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

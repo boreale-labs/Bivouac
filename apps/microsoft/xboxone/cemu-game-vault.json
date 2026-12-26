@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cemu-game-vault",
+  "name": "Game Vault: Wii U",
+  "summary": "Wii U emulator, for games started from Game Vault",
+  "category": "emulators",
+  "purposes": [
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1430333289,
+    "name": "skitzellez/Cemu-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "CemuForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and Game Vault",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbx-content-tool",
+  "name": "XBX Content Tool",
+  "summary": "Signs the extra content of the first Xbox's games",
+  "category": "files",
+  "repository": {
+    "id": 192849295,
+    "name": "feudalnate/XBX-Content-Tool"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XBX-Content-Tool.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

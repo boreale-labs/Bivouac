@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "netiso-srv",
+  "name": "netiso-srv",
+  "summary": "Lets the Xbox 360 start the user's disc images kept on a computer",
+  "category": "network",
+  "repository": {
+    "id": 952258772,
+    "name": "tuxuser/netiso-srv"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "netiso-srv-x86_64-pc-windows-gnu.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "netiso-srv-x86_64-unknown-linux-musl.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

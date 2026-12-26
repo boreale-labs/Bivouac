@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-drempels",
+  "name": "Drempels for XBMC4Xbox",
+  "summary": "Drempels screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976819927,
+    "name": "xbmc4xbox/screensaver.drempels"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.drempels-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

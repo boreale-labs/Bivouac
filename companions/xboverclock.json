@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xboverclock",
+  "name": "XBOverclock",
+  "summary": "Changes the speed of the first Xbox's processor and graphics chip",
+  "category": "system",
+  "repository": {
+    "id": 138164379,
+    "name": "WulfyStylez/XBOverclock"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xboverclock-*-win32.zip"
+    }
+  ],
+  "needs": "A console with a modchip",
+  "reviewed": "2026-12-26"
+}

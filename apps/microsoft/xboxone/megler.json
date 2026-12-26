@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "megler",
+  "name": "Megler",
+  "summary": "Opens Android apps on the console, and on Windows",
+  "category": "emulators",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1442237659,
+    "name": "Computershik73/megler-w10m"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Megler_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

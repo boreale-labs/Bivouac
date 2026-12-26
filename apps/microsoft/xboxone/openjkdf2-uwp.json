@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openjkdf2-uwp",
+  "name": "OpenJKDF2 for Xbox",
+  "summary": "Rebuilt engine for Star Wars: Dark Forces II",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 791412050,
+    "name": "worleydl/OpenJKDF2-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "openjkdf2-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Star Wars Jedi Knight: Dark Forces II",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

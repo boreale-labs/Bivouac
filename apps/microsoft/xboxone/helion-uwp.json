@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "helion-uwp",
+  "name": "Helion for Xbox",
+  "summary": "Fast engine for the very large levels of Doom",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1509204236,
+    "name": "uwp-ports/Helion-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "helion-uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Doom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

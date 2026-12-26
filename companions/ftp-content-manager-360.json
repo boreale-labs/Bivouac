@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ftp-content-manager-360",
+  "name": "FTP Content Manager",
+  "summary": "Shows and moves the console's games and content from a computer",
+  "category": "files",
+  "repository": {
+    "id": 1011994920,
+    "name": "omeranha/FtpContentManager"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "FtpContentManager-Windows.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "FtpContentManager-Linux.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
