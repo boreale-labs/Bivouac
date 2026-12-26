@@ -31,8 +31,8 @@ jobs:
     uses: ./.github/workflows/site-build.yml
     with:
       ref: ${{ github.event_name == 'workflow_run' && 'main' || '' }}
-      pages_artifact: true
 
+  # Only once the site is built and every check of it has passed (site-build.yml).
   deploy:
     needs: build
     runs-on: ubuntu-slim

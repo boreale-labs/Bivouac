@@ -27,7 +27,8 @@ jobs:
       - uses: ./.github/actions/pillow
       - run: python3 tools/check.py
       - run: python3 tools/source.py check examples/source
-      - run: python3 -m unittest discover -s tests -v
+      # `python3 -m unittest discover -s tests` on every processor: the same tests, each once.
+      - run: python3 tests/beside.py
       - name: ruff
         env:
           RUFF_VERSION: 0.16.9
