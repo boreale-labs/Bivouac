@@ -397,7 +397,25 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .mate .tile.logo { padding: 0; }
 .mate small { color: var(--muted); font-weight: 400; font-size: 0.9375rem; }
 .mates { display: flex; flex-wrap: wrap; gap: 4px 32px; margin: 0; padding: 0; list-style: none; }
-.games a { font-weight: 600; }
+.games { display: grid; gap: 10px; max-width: 36rem; }
+.games h2 { margin: 0; color: var(--muted); font: 500 0.9375rem/1.4 var(--body, inherit); letter-spacing: normal; }
+.games ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.games li a { display: flex; align-items: center; gap: 16px; padding: 12px 16px 12px 12px; border: 1px solid var(--edge); border-radius: 20px; background: var(--menu); color: var(--text); text-decoration: none; box-shadow: var(--card-shadow); transition: transform 0.18s ease, border-color 0.18s ease; }
+.games li a:hover { border-color: var(--link); transform: translateY(-2px); }
+.games li a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.game-cover { position: relative; flex: none; display: grid; place-items: center; width: 72px; height: 96px; overflow: hidden; border-radius: 10px; background: color-mix(in srgb, var(--accent) 16%, var(--bg)); color: var(--accent); }
+.game-cover b { font-size: 1.75rem; }
+.game-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.game-what { display: grid; gap: 4px; min-width: 0; }
+.game-what strong { font-size: 1.1875rem; line-height: 1.3; overflow-wrap: anywhere; }
+.game-what > span { color: var(--accent); font-size: 0.9375rem; line-height: 1.4; }
+.game-what > span > span { color: var(--muted); white-space: nowrap; }
+.game-what > span > span::before { content: "· "; }
+.game-go { flex: none; margin-left: auto; color: var(--muted); font-size: 1.25rem; }
+.games p { margin: 0; }
+.games-more a { font-weight: 600; }
+.games .games-from { color: var(--muted); font-size: 0.8125rem; }
+@media (prefers-reduced-motion: reduce) { .games li a { transition: none; } .games li a:hover { transform: none; } }
 .mates li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; min-height: 48px; }
 .needs-list { display: grid; }
 .named { font-weight: 600; color: var(--text); }

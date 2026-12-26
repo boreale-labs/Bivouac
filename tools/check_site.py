@@ -89,13 +89,15 @@ def counted(errors: list) -> list:
     return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
 
 
-# The pictures are served apart (docs/assets.md): the one other site a page may show something from.
+# The pictures are served apart (docs/assets.md). The one other thing a page may show from elsewhere is a game's cover,
+# which is not ours to copy: from IGDB or Steam through wsrv.nl, as Atlas draws them.
+COVER = re.compile(r": loads https://wsrv\.nl/\?url=https%3A%2F%2F(images\.igdb\.com|shared\.fastly\.steamstatic\.com)%2F[^ &]+&w=144&h=192&fit=cover&output=webp&q=75 from another site$")
 APART = re.compile(rf": loads {re.escape(assets.ADDRESS)}pictures/[\w-]+/[\w-]+\.webp from another site$")
 
 
 def apart(errors: list) -> list:
     """The errors, without those of an icon or a capture shown from where they are served."""
-    return [error for error in errors if not APART.search(error)]
+    return [error for error in errors if not (APART.search(error) or COVER.search(error))]
 
 
 # The pages whose length follows the index, not what somebody wrote.

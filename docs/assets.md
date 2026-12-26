@@ -57,3 +57,10 @@ python3 tools/assets.py missing <have.json> <data-dir>
 | `share` | the ids of the homebrews whose shared link has its picture |
 
 A field may be added; one that changes its meaning takes `schema` 2.
+
+## The games' covers
+
+A sheet shows the cover of the games a homebrew was made for (`games[].cover`, from Atlas). Box art is its
+owner's: it is never copied here. The visitor's browser asks [wsrv.nl](https://wsrv.nl/), an image proxy in the
+European Union, which asks IGDB or Steam, so neither sees the visitor. Without a cover, the card shows the
+game's first letter.

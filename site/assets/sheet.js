@@ -3,6 +3,12 @@
 // file. On an author's page, their homebrews as a list shows them. tools/whole.py does the same.
 (async () => {
   "use strict";
+  // A game's cover that does not come leaves its first letter, drawn under it.
+  for (const cover of document.querySelectorAll(".game-cover img")) {
+    const drop = () => cover.remove();
+    if (cover.complete && !cover.naturalWidth && cover.loading !== "lazy") drop();
+    else cover.addEventListener("error", drop);
+  }
   const place = document.querySelector("#rest");
   if (!place) return;
   const others = document.querySelectorAll(".others");
