@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vitamediadeck",
+  "name": "VitaMediaDeck",
+  "summary": "Gathers videos, music and photos, on the console and on home servers",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "picture-viewer",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1337045285,
+    "name": "spyro-98/VitaMediaDeck"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaMediaDeck-*-beta.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

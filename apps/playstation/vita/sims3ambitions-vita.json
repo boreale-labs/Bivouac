@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sims3ambitions-vita",
+  "name": "The Sims 3 Ambitions",
+  "summary": "Runs the iPhone version of The Sims 3 Ambitions, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1463116850,
+    "name": "MetalSyntax/The-Sims-3-Ambitions-iOS-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sims3ambitions.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

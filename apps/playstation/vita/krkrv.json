@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "krkrv",
+  "name": "krkrv",
+  "summary": "Plays visual novels made with Kirikiri, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 262871205,
+    "name": "uyjulian/krkrv"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "krkrv-v1.0.3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has moved the work to Kirikiri SDL2.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

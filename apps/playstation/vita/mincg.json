@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mincg",
+  "name": "mincg",
+  "summary": "Reads and changes the oldest firmware the console accepts",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 219685021,
+    "name": "SKGleba/mincg"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mincg.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

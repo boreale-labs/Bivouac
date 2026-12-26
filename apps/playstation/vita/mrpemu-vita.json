@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mrpemu-vita",
+  "name": "Mrpemu Vita",
+  "summary": "Plays the MRP games of old Chinese phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1486567611,
+    "name": "KoWming/Mrpemu-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Mrpemu-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

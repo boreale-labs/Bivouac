@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "raymanfiestarun-vita",
+  "name": "Rayman Fiesta Run",
+  "summary": "Runs the iPhone version of Rayman Fiesta Run, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1454637046,
+    "name": "MetalSyntax/Rayman-Fiesta-Run-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "raymanfiesta.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

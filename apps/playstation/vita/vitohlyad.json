@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitohlyad",
+  "name": "Vitohlyad",
+  "summary": "Puts the console in Ukrainian",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 841157216,
+    "name": "v-atamanenko/vitohlyad"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitohlyad.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crash-bandicoot-the-wrath-of-cortex-vita",
+  "name": "Crash Bandicoot: The Wrath of Cortex",
+  "summary": "Runs the GameCube version of Crash Bandicoot: The Wrath of Cortex, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1447089092,
+    "name": "sebaz07/crashwoc-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "crashwoc.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Crash Bandicoot: The Wrath of Cortex, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

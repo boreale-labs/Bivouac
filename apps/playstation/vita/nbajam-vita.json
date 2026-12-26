@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nbajam-vita",
+  "name": "NBA Jam",
+  "summary": "Runs the iPhone version of NBA Jam, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1476418641,
+    "name": "gmejia11/nba-jam-hd"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NBA-JAM-HD-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

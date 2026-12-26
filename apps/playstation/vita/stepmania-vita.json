@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stepmania-vita",
+  "name": "StepMania 5 for Vita",
+  "summary": "Rhythm game that plays the songs of dance games",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1412861960,
+    "name": "LuckyI13I/stepmania-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "StepMania5-Vita50-b*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

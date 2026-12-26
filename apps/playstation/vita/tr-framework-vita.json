@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tr-framework-vita",
+  "name": "TR Framework",
+  "summary": "A fan rebuild of how Tomb Raider: The Angel of Darkness plays",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1022525975,
+    "name": "MR-CROFT/TR.Framework-PSVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TR6_AlphaPSV.Paris.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

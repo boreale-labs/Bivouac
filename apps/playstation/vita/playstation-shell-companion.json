@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "playstation-shell-companion",
+  "name": "PlayStation Shell Companion",
+  "summary": "Lets an app go on working after it closes: music buttons, messages",
+  "category": "system",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1432659201,
+    "name": "Breezyslasher/playstation-shell-companion"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "shell_companion.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

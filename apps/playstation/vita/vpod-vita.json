@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vpod-vita",
+  "name": "Vpod",
+  "summary": "Music player with the look of an iPod, for your files and NetEase",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1506945249,
+    "name": "YAKKIIIIII/vpod-psv"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vpod_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

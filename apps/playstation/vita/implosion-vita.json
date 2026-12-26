@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "implosion-vita",
+  "name": "Implosion: Never Lose Hope",
+  "summary": "Runs the Android version of Implosion: Never Lose Hope, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1471753461,
+    "name": "dtwnkhung/Implosion_psvita_port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "implosion_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

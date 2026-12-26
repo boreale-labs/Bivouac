@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "area51-vita",
+  "name": "Area 51 for Vita",
+  "summary": "Plays Area 51 on its own engine, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1510981235,
+    "name": "sabaudaniel/Area-51-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Area51-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

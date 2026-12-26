@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mario-kart-ds-vita",
+  "name": "Mario Kart DS",
+  "summary": "Runs the DS version of Mario Kart DS, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1467039483,
+    "name": "PupueStudios/mkds-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mkds.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Mario Kart DS, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

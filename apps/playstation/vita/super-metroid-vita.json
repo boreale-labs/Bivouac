@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "super-metroid-vita",
+  "name": "Super Metroid",
+  "summary": "Runs the SNES version of Super Metroid, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1432044144,
+    "name": "DarthSully/SuperMetroid-Slopified-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SuperMetroid-Vita-r21.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Super Metroid",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

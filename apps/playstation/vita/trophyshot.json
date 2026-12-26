@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "trophyshot",
+  "name": "TrophyShot",
+  "summary": "Takes a screenshot each time you win a trophy",
+  "category": "media",
+  "purposes": [
+    "screen-capture",
+    "achievements"
+  ],
+  "repository": {
+    "id": 268628465,
+    "name": "FMudanyali/TrophyShot"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TrophyShot.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

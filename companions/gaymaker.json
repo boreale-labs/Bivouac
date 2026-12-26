@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "gaymaker",
+  "name": "GayMaker",
+  "summary": "Exports GameMaker Studio games to the Vita",
+  "repository": {
+    "id": 194249856,
+    "name": "LiEnby/GayMaker"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GayMaker*.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

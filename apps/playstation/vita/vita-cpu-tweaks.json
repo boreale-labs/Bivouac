@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "vita-cpu-tweaks",
+  "name": "CPU Tweaks",
+  "summary": "Turns on a feature of the processor that the system leaves off",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1469454041,
+    "name": "devnoname120/vita_cpu_tweaks"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "cpu_tweaks.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "One of its settings can corrupt data",
+      "protect": "Leave pl310.double_linefill off",
+      "quote": "pl310.double_linefill = on: ARM erratum 752271. Can corrupt data.",
+      "source": "https://github.com/devnoname120/vita_cpu_tweaks/blob/ee97d8b36a3a6d88c3baf88c48ea1d2b04380b1f/README.md?plain=1#L166",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vandal-hearts-vita",
+  "name": "Vandal Hearts",
+  "summary": "Runs the PS1 version of Vandal Hearts, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1424322697,
+    "name": "DarthSully/VandalHearts-Slopified-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vandal-vita-r09.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Vandal Hearts",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "onvita",
+  "name": "OnVita",
+  "summary": "Plays visual novels made for ONScripter, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1436313845,
+    "name": "Shujie-Xu/OnVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OnVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

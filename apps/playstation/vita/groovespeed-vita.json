@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "groovespeed-vita",
+  "name": "GrooveSpeed Vita",
+  "summary": "Measures the speed of a record player",
+  "category": "system",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1353560157,
+    "name": "smart-pickle/GrooveSpeed-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GrooveSpeedVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

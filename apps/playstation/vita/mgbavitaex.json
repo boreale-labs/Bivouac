@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mgbavitaex",
+  "name": "MGBAVitaEX",
+  "summary": "Emulates the Game Boy Advance, Game Boy Color and Game Boy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1338621900,
+    "name": "Zushikina-kun/MGBAVitaEX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MGBAVitaEX-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

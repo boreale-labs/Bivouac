@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "eqvita",
+  "name": "EQVita",
+  "summary": "Equaliser for the speakers, headphones and Bluetooth sound",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1121372007,
+    "name": "shev0k/EQVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EQVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaswitch",
+  "name": "VitaSwitch",
+  "summary": "Changes plugins between the dock and the hand",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1064239439,
+    "name": "Jakoczig/VitaSwitch"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitaswitch-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

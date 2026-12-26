@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "touhou123vita",
+  "name": "Touhou123Vita",
+  "summary": "Runs the PC version of Touhou 12.3: Hisoutensoku, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1418170986,
+    "name": "Botarguirix/Touhou123Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Touhou123Vita-beta-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Touhou 12.3: Hisoutensoku",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

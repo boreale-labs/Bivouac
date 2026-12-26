@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mania-vita",
+  "name": "Mania for Vita",
+  "summary": "Plays the songs made for osu!mania, with one to five keys",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1450934420,
+    "name": "sadports102/mania-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "maniavitav*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

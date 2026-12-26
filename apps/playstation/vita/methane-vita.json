@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "methane-vita",
+  "name": "Super Methane Bros for Vita",
+  "summary": "Puts enemies to sleep with gas, on a rebuilt Amiga game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 129317660,
+    "name": "usineur/methane"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Methane.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jellycar-vita",
+  "name": "JellyCar",
+  "summary": "Drives a car made of jelly, with the original author's permission",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 164689490,
+    "name": "DrakonPL/JellyCar"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "JellyCarVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "devunlocker",
+  "name": "DevUnlocker",
+  "summary": "Turns on the developer mode of a console with a development kit's system",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 745873004,
+    "name": "DoomYXZ/DevUnlocker"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DevUnlocker.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Its guide is in Russian.",
+  "reviewed": "2026-12-25"
+}

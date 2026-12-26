@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "adrenalinera",
+  "name": "AdrenalineRA",
+  "summary": "Adds RetroAchievements to the PSP games played in Adrenaline",
+  "category": "emulators",
+  "purposes": [
+    "achievements",
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1452598193,
+    "name": "vhenwie/AdrenalineRA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AdrenalineRA-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Adrenaline and a RetroAchievements account",
+  "reviewed": "2026-12-25"
+}

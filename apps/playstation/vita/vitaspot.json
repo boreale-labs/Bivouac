@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaspot",
+  "name": "VitaSpot",
+  "summary": "Spotify client that plays music on the console itself",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1426173888,
+    "name": "0oPerryo0/VitaSpot"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaSpot.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fnfvita",
+  "name": "FNFVita",
+  "summary": "Friday Night Funkin' on an engine written for the console",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1475488132,
+    "name": "Lellosport/FNFvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FNFVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of Friday Night Funkin'",
+  "reviewed": "2026-12-25"
+}

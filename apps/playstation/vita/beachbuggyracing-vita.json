@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "beachbuggyracing-vita",
+  "name": "Beach Buggy Racing",
+  "summary": "Runs the Android version of Beach Buggy Racing, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1301041827,
+    "name": "WolffsRoom/BeachBuggyRacing-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BeachBuggyRacing.Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

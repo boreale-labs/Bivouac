@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "two-touch-ftp",
+  "name": "Two Touch FTP",
+  "summary": "FTP server that starts in two touches",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 121141733,
+    "name": "theheroGAC/Two-Touch-FTP"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Two.Touch.FTP.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "cboc-vita-installer",
+  "name": "CBOC Vita Installer",
+  "summary": "Installs homebrew games on a Vita, over Wi-Fi or USB",
+  "repository": {
+    "id": 1424921481,
+    "name": "CBOC-Vita-Lab/vita-installer"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "CBOC-Vita-Installer-*-windows-x64.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "CBOC-Vita-Installer-*-mac.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "CBOC-Vita-Installer-*-linux-amd64.tar.gz"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "A Vita with HENkaku or Ensō, and VitaShell",
+  "goes_with": [
+    "vitashell"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

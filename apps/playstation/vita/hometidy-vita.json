@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hometidy-vita",
+  "name": "HomeTidy",
+  "summary": "Sorts the icons of the home screen, and ticks the games you finished",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1454288161,
+    "name": "orenatobr/hometidy-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HomeTidy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "badapplevita-background",
+  "name": "Bad Apple Vita in the background",
+  "summary": "Shows the Bad Apple video behind a game",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 234205047,
+    "name": "GrapheneCt/badapplevita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "badapple_VITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "badapplevita"
+      ],
+      "adds": "Runs at the same time as a game",
+      "quote": "aka version of BadappleVita that can be started simultaneously with the game application in the background.",
+      "source": "https://github.com/GrapheneCt/badapplevita/blob/9f67cb53608afe4d0e141b519fee5a2973d14cc8/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

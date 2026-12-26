@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "partia-vita",
+  "name": "Partia",
+  "summary": "Runs the Android version of Partia, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 516763882,
+    "name": "Rinnegatamante/partia-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Partia.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

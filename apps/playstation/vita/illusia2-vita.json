@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "illusia2-vita",
+  "name": "Illusia 2",
+  "summary": "Runs the Android version of Illusia 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1351943690,
+    "name": "MetalSyntax/ILLUSIA-2-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "illusia2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

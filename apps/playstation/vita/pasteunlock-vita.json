@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pasteunlock-vita",
+  "name": "PasteUnlock",
+  "summary": "Turns on the system's hidden copy and paste",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 411783542,
+    "name": "GrapheneCt/PasteUnlock"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PasteUnlock.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

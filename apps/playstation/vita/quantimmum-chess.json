@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quantimmum-chess",
+  "name": "Quantimmum Chess",
+  "summary": "Chess against the console, a friend or players on Lichess",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1221965008,
+    "name": "c0nduitra1n/QuantimmumChess"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "quantimmum_chess.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

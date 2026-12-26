@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "t64v-vita",
+  "name": "T64V",
+  "summary": "Runs the N64 version of Tetris 64, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1483436184,
+    "name": "T64NCollection/T64V-Release"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "T64V_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Tetris 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

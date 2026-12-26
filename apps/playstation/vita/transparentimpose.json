@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "transparentimpose",
+  "name": "TransparentImpose",
+  "summary": "Makes the menu of the PS button transparent",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 235698449,
+    "name": "GrapheneCt/TransparentImpose"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TrImpose.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

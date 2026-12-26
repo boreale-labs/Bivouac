@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "scpcb-vita",
+  "name": "SCP - Containment Breach for Vita",
+  "summary": "The free horror game, written again for the console",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1480213120,
+    "name": "arielxflores/scpcb-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "scpcb-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of SCP - Containment Breach",
+  "reviewed": "2026-12-25"
+}

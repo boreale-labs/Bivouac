@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dt2s-vita",
+  "name": "dt2s",
+  "summary": "Puts the console to sleep with two taps on the screen",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 308948325,
+    "name": "joel16/dt2s-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dt2s_statusbar.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

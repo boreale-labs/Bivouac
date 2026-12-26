@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "srb2kart-vita",
+  "name": "SRB2Kart for Vita",
+  "summary": "Kart races made by fans of Sonic, online too",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1300345223,
+    "name": "Esodland/SRB2Kart-PSVita-PSTV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "srb2kart-2019-vitagl.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

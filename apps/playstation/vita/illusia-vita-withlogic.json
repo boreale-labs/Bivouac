@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "illusia-vita-withlogic",
+  "name": "Illusia for Vita",
+  "summary": "Runs the Android version of Illusia, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1346792030,
+    "name": "withLogic/illusia-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Illusia.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

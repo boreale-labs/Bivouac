@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vitamote",
+  "name": "VitaMote",
+  "summary": "Plays Android games with a Vita as the controller",
+  "repository": {
+    "id": 78574131,
+    "name": "SonryP/VitaMote"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "*.apk"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "The VitaPad homebrew on the Vita"
+}

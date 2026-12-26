@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snapsync-vita",
+  "name": "SnapSync",
+  "summary": "Sends screenshots to a Feishu table, then to a Mac",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1501601800,
+    "name": "dawn939655/psv-album"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SnapSync-uploader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

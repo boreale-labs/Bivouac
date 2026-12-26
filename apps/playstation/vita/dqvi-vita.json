@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dqvi-vita",
+  "name": "Dragon Quest VI",
+  "summary": "Runs the Android version of Dragon Quest VI, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1441049860,
+    "name": "frangarcj/dqvi_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dqvin.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

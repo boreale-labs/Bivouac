@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "test-drive-ii-the-duel-vita",
+  "name": "Test Drive II: The Duel",
+  "summary": "Runs the DOS version of Test Drive II: The Duel, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1398242691,
+    "name": "smart-pickle/TestDriveII-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TestDrive2Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Test Drive II: The Duel",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

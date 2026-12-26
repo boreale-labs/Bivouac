@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sonic-triple-trouble-vita",
+  "name": "Sonic Triple Trouble 16-Bit for Vita",
+  "summary": "Runs the Android version of Sonic Triple Trouble 16-Bit, a fan game",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1483321659,
+    "name": "OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "STT16-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "know": "Its author calls it very experimental.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

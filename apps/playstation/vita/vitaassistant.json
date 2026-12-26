@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitaassistant",
+  "name": "VitaAssistant",
+  "summary": "Controls your lights and devices through Home Assistant",
+  "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1191081158,
+    "name": "RobDeGeorge/VitaAssistant"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaAssistant.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Home Assistant server",
+  "reviewed": "2026-12-25"
+}

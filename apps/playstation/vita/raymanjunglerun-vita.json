@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "raymanjunglerun-vita",
+  "name": "Rayman Jungle Run",
+  "summary": "Runs the Android version of Rayman Jungle Run, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1418317870,
+    "name": "MetalSyntax/Rayman-Jungle-Run-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "raymanjunglerun.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

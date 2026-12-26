@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "halo2d-vita",
+  "name": "Halo 2D",
+  "summary": "A small fan game inspired by Halo",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 663226249,
+    "name": "VegettoSan/Halo2D_PsVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Halo2D.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sc64vita",
+  "name": "StarCraft 64 for Vita",
+  "summary": "Plays StarCraft 64 with an emulator made for this game, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1446223194,
+    "name": "edenas/SC64VITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SC64VITA-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

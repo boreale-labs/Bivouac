@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dbtapbattle-vita",
+  "name": "Dragon Ball Tap Battle",
+  "summary": "Runs the Android version of Dragon Ball Tap Battle, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1404684241,
+    "name": "VegettoSan/Drag-n-Ball-Tap-Battle-PS-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DBTapBattle-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

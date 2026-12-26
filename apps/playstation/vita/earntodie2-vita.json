@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "earntodie2-vita",
+  "name": "Earn to Die 2",
+  "summary": "Runs the Android version of Earn to Die 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1502114166,
+    "name": "PKpro4/EarnToDie2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EarnToDie2Vita_public.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

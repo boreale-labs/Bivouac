@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "enmanga",
+  "name": "EnManga",
+  "summary": "Reads your own manga and comics, held upright",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1445398008,
+    "name": "En5an/EnManga"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EnManga-Beta-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

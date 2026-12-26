@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ssx-vita",
+  "name": "SSX",
+  "summary": "Runs the Android version of SSX, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1427067958,
+    "name": "lukebrl/ssx-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ssx_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

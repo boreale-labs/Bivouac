@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "cmepmgr",
+  "name": "CmepMgr",
+  "summary": "Runs code on the console's security processor, for developers",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 443379046,
+    "name": "TeamFAPS/CmepMgr"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "cmep_mgr.skprx",
+      "kind": "skprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.60",
+        "source": "Currently the framework only works with __3.60__."
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

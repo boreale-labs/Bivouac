@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sacredodyssey-vita",
+  "name": "Sacred Odyssey: Rise of Ayden",
+  "summary": "Runs the Android version of Sacred Odyssey: Rise of Ayden, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1372553112,
+    "name": "MetalSyntax/Sacred-Odyssey-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sacredodyssey.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftplaystation",
+  "name": "FTPlaystation",
+  "summary": "Simple FTP server",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 71736114,
+    "name": "StonedModder/FTPlaystation"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FTPlaystation.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

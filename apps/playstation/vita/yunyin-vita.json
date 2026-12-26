@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yunyin-vita",
+  "name": "YUNYIN",
+  "summary": "Plays the music of NetEase Cloud Music",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1357444063,
+    "name": "ATSPwang618/YUNYIN"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "yunyin-main.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nitronicrush-vita",
+  "name": "Nitronic Rush for Vita",
+  "summary": "A free racing game in a city of light",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1437559698,
+    "name": "arielxflores/NitronicRush-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NitronicRush-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of Nitronic Rush",
+  "reviewed": "2026-12-25"
+}

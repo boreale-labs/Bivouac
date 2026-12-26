@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitastrummer",
+  "name": "Vita Strummer",
+  "summary": "Plays chords like an electronic harp, on the touchscreen",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1420975009,
+    "name": "Senty3kat/VitaStrummer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Strummer-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

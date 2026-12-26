@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2-bootimage-extractor",
+  "name": "PSP2 Bootimage Extractor",
+  "summary": "Copies the system's start image, for developers",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 141174930,
+    "name": "Princess-of-Sleeping/PSP2-Bootimage-Extractor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "boot_image_extractor.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

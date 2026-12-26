@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "hardtime3-vita",
+  "name": "Hard Time III",
+  "summary": "Runs the Android version of Hard Time III, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1458434324,
+    "name": "ValencyLK/hardtime3-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "hardtime3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

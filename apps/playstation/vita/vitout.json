@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitout",
+  "name": "VitOut",
+  "summary": "Brick breaker with five strengths of bricks",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 203645988,
+    "name": "Dane64/VitOut"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitOut.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

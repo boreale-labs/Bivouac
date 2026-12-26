@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-recovery-menu",
+  "name": "PS Vita Recovery Menu",
+  "summary": "Diagnoses the console and repairs its plugins",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1176231607,
+    "name": "DrinkingSubset/PS-Vita-Recovery-Menu-Project"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaRecovery_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

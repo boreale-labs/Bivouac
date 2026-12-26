@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chess-online-vita",
+  "name": "Chess Online",
+  "summary": "Chess against the console or against players online, with lessons",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1455671108,
+    "name": "flowoverflow/chess-online-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ChessOnline-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

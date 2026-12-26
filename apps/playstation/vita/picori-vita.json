@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "picori-vita",
+  "name": "Picori for Vita",
+  "summary": "Runs the GBA version of The Legend of Zelda: The Minish Cap, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1424323381,
+    "name": "DarthSully/Picori-Slopified-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "picori-vita-r13.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: The Minish Cap",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

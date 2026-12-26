@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mikuvu",
+  "name": "MikuVU",
+  "summary": "Shows pictures of Hatsune Miku from a public site, and saves them",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 870846802,
+    "name": "Avellea/mikuvu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MikuVU_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

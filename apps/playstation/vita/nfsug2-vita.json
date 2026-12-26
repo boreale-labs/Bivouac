@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfsug2-vita",
+  "name": "NFSUG2 Vita",
+  "summary": "Runs the PC version of Need for Speed: Underground 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1458385496,
+    "name": "danos-x5/NFSUG2_VITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NFSU2VITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed: Underground 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

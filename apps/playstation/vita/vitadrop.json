@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitadrop",
+  "name": "VitaDrop",
+  "summary": "Manages the console's files from the browser of a phone or a computer",
+  "category": "files",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 1208065568,
+    "name": "ibrahim-dogan/vita-drop"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_drop.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

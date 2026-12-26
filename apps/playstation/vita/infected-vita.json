@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "infected-vita",
+  "name": "Infected",
+  "summary": "Runs the PSP version of Infected, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1424323363,
+    "name": "CBOC-Vita-Lab/infected-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "infected-aot-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Infected, and kubridge",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

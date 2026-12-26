@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ua-hub",
+  "name": "UA Hub",
+  "summary": "Installs the Ukrainian translations of games",
+  "category": "mods",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1492881406,
+    "name": "BolgarMaxym97/ps-vita-ua-hub"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "UAHub.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

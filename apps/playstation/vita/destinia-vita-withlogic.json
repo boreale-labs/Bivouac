@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "destinia-vita-withlogic",
+  "name": "Destinia for Vita",
+  "summary": "Runs the Android version of Destinia, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1335149756,
+    "name": "withLogic/destinia-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Destinia.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

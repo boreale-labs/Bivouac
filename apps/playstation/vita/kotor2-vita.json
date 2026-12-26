@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kotor2-vita",
+  "name": "Star Wars: Knights of the Old Republic II",
+  "summary": "Runs the Android version of Star Wars: Knights of the Old Republic II, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1404121359,
+    "name": "pyjabox/VitaKotor2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "KOTOR2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

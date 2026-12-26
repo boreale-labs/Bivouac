@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sopwith-vita",
+  "name": "SDL Sopwith for Vita",
+  "summary": "The biplane shooter of 1984",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1260349197,
+    "name": "withLogic/sdl-sopwith-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SDL-Sopwith.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

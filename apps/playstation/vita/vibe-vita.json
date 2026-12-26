@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vibe-vita",
+  "name": "Vibe",
+  "summary": "Music player with playlists, skins and visual effects",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1462890324,
+    "name": "disp06/vibe-ps-vita-music-player"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vibe.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

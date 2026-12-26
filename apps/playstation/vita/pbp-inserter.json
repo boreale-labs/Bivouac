@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pbp-inserter",
+  "name": "PSP PBP Inserter",
+  "summary": "Puts PSP homebrew where Adrenaline finds it",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1038507310,
+    "name": "theheroGAC/PBP-6.61-Inserter"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSP_PBP_Inserter.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Adrenaline",
+  "reviewed": "2026-12-25"
+}

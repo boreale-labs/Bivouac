@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "anomaly-defenders-vita",
+  "name": "Anomaly Defenders",
+  "summary": "Runs the Android version of Anomaly Defenders, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 607913471,
+    "name": "Rinnegatamante/anomaly-defenders_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "anomaly_defenders.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "btd5-vita",
+  "name": "Bloons TD 5",
+  "summary": "Runs the Android version of Bloons TD 5, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1299739956,
+    "name": "reallootfury/bloons-td-5-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "btd5-vita-v?.??.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

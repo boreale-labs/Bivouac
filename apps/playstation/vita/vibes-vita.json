@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vibes-vita",
+  "name": "ViBeS",
+  "summary": "Measures how smoothly a game runs",
+  "category": "system",
+  "purposes": [
+    "benchmark",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 576944505,
+    "name": "Rinnegatamante/ViBeS"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ViBeS.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

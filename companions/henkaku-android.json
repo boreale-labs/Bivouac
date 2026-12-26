@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "henkaku-android",
+  "name": "HENkaku Server",
+  "summary": "Starts HENkaku on a Vita from a phone",
+  "repository": {
+    "id": 65264161,
+    "name": "codestation/henkaku-android"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "henkaku_server-*.apk"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "A Vita with firmware 3.60"
+}

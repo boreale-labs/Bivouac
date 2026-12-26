@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pekkakana2-vita",
+  "name": "Pekka Kana 2",
+  "summary": "Runs the Android version of Pekka Kana 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 518892310,
+    "name": "Rinnegatamante/Pekka-Kana-2-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Pekka2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

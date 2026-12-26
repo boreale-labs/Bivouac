@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfs4-vita",
+  "name": "NFS4",
+  "summary": "Runs the PC version of Need for Speed: High Stakes, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1504867795,
+    "name": "Buyukcaglar/nfs4"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "NFS4-v*-PSVita-nodata.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed: High Stakes",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

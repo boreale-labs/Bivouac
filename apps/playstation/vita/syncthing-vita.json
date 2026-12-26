@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "syncthing-vita",
+  "name": "Syncthing for Vita",
+  "summary": "Keeps folders the same on the console and your other devices",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1449735770,
+    "name": "GeoffreyMetais/syncthing-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SYNCTHING.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

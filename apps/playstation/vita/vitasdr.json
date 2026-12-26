@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitasdr",
+  "name": "VitaSDR",
+  "summary": "Listens to radio receivers open to all on the web",
+  "category": "network",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1376612065,
+    "name": "hiraethsystems/VitaSDR"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaSDR.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "final-h-encore",
+  "name": "Final h-encore",
+  "summary": "Pushes the h-encore exploit to a PS Vita or PS TV, over USB",
+  "repository": {
+    "id": 140287921,
+    "name": "soarqin/finalhe"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "FinalHE_*_win32.7z"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "Firmware 3.60, 3.61, or 3.65 to 3.72"
+}

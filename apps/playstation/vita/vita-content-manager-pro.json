@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-content-manager-pro",
+  "name": "Content Manager Pro",
+  "summary": "Copies music, videos and photos to and from the console, without a special program",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1379085127,
+    "name": "shoui520/vita-content-manager-pro"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ContentManagerPro.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

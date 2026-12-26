@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blackout-vita",
+  "name": "Blackout",
+  "summary": "Turns off all the lights of a grid, each touch changing its neighbours",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 111952630,
+    "name": "dragaron/Blackout"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Blackout.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

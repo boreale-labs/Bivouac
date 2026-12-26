@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "animal-crossing-e-vita",
+  "name": "Animal Crossing e+",
+  "summary": "Runs the GameCube version of Animal Crossing e+, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1440901663,
+    "name": "bee-san/acgc-vita-eplus"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Doubutsu-no-Mori-eplus-r*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Animal Crossing e+, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bubblix-manager",
+  "name": "Bubblix Manager",
+  "summary": "Makes, changes and backs up the icons of the home screen",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts",
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1508512844,
+    "name": "theheroGAC/Bubblix-Manager"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BubblixManager.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

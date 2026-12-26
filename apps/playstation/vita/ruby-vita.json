@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ruby-vita",
+  "name": "Ruby for Vita",
+  "summary": "Runs programs written in Ruby, for developers",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 433744043,
+    "name": "LiEnby/ruby-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ruby.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

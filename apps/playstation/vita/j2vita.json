@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "j2vita",
+  "name": "J2Vita",
+  "summary": "Plays the Java games of old phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1439949090,
+    "name": "KiddRwxSsj/j2vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "j2vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

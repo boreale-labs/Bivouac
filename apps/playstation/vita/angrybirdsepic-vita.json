@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "angrybirdsepic-vita",
+  "name": "Angry Birds Epic",
+  "summary": "Runs the Android version of Angry Birds Epic, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1507542812,
+    "name": "DDGLyt/angry-birds-epic-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "epic.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

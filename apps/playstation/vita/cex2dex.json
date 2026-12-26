@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "cex2dex",
+  "name": "CEX2DEX",
+  "summary": "Turns a shop console into a test console for developers, and back",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 443481690,
+    "name": "TeamFAPS/CEX2DEX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CEX2DEX.vpk",
+      "kind": "vpk",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.60",
+        "source": "Currently, CEX2DEX application only works on FW 3.60. But once your device has been converted to DEX, you can move from a FW to another."
+      }
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "In rare cases, it can damage the console beyond repair",
+      "protect": "Do without it, unless you need the features of a development unit",
+      "quote": "Keep in mind that CEX2DEX has been thoroughly tested but can cause unrecoverable damage to your device (brick) in rare cases.",
+      "source": "https://github.com/TeamFAPS/CEX2DEX/blob/a40b36c13dcf0c32d24dfcd3218631e122febf32/README.md?plain=1#L15",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

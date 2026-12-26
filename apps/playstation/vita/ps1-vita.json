@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps1-vita",
+  "name": "PS1 Vita",
+  "summary": "PlayStation emulator, sharper than the original and at 60 frames a second",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1494584506,
+    "name": "marcellomassardo-collab/ps1-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ps1-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

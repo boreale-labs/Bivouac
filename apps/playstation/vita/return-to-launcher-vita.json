@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "return-to-launcher-vita",
+  "name": "Return to Launcher",
+  "summary": "Opens your launcher again when a game closes",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1490311801,
+    "name": "jimbob4000/Vita-Return-to-Launcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ReturnToLauncher-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

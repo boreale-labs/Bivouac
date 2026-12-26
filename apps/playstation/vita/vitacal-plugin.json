@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitacal-plugin",
+  "name": "vitacal",
+  "summary": "Makes the console's calendar work with Google again",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1486602649,
+    "name": "TQHYG/vitacal-plugin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psvcal.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

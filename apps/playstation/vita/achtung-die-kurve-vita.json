@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "achtung-die-kurve-vita",
+  "name": "Achtung, die Kurve!",
+  "summary": "Each player draws a line that must touch nothing, for up to six",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1439125777,
+    "name": "rsn8887/AchtungDieKurve"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AchtungDieKurve-*-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

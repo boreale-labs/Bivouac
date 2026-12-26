@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psv-pup-extractor",
+  "name": "PUP Extractor",
+  "summary": "Opens a system update file and takes out what it holds",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 120876579,
+    "name": "Princess-of-Sleeping/PSV-PUP-Extractor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PUP-Extractor.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

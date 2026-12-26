@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "quickbackup-vita",
+  "name": "QuickBackup",
+  "summary": "Starts the system's automatic save backup when you want",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 322739399,
+    "name": "GrapheneCt/QuickBackup"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "QuickBackup.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "An error appears when it installs, and it is normal.",
+  "reviewed": "2026-12-25"
+}

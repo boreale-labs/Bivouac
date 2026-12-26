@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpucoredumpdisable",
+  "name": "GPU Coredump Disable",
+  "summary": "Lets the console recover when a game crashes the graphics chip",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 421477377,
+    "name": "bythos14/GPUCoredumpDisable"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GPUCoredumpDisable.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

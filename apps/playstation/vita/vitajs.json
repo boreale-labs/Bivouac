@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitajs",
+  "name": "VitaJS",
+  "summary": "Runs games written in JavaScript, for developers",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1334342012,
+    "name": "AlphaSystemsPL/PSVitaJS"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitajs-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

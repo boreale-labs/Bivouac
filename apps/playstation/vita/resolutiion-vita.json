@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "resolutiion-vita",
+  "name": "RESOLUTIION for Vita",
+  "summary": "Runs the PC version of RESOLUTIION, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1025579379,
+    "name": "Rocroverss/resolutiion-patch-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Resolution.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

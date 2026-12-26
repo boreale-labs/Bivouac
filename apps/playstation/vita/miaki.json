@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "miaki",
+  "name": "Miaki",
+  "summary": "Turns a shop console into a development kit, for developers",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1002652467,
+    "name": "psp2swu/Miaki"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MIAKI.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

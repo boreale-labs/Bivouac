@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "the-legend-of-zelda-the-wind-waker-vita",
+  "name": "The Legend of Zelda: The Wind Waker",
+  "summary": "Runs the GameCube version of The Legend of Zelda: The Wind Waker, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1458578697,
+    "name": "JackRuss9/tww-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tww-vita-v*-beta.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: The Wind Waker, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

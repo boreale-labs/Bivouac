@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "super-vita-ball-2",
+  "name": "Super Vita Ball 2",
+  "summary": "Runs the GameCube version of Super Monkey Ball 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1493159588,
+    "name": "hypnomalice/Super-Vita-Ball-2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Super.Monkey.Ball.2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Super Monkey Ball 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

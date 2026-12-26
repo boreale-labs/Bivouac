@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zato-vita",
+  "name": "Z.A.T.O. for Vita",
+  "summary": "A visual novel set in a closed Soviet town",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1152982429,
+    "name": "ZFhuang/ZATO-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Z.A.T.O.I.Love.the.World.and.Everything.In.It-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

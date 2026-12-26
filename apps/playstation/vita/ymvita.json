@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ymvita",
+  "name": "YMVita",
+  "summary": "Plays the music of Yandex Music",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1486401055,
+    "name": "kyoJisin/YMVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "YMVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Yandex Music account",
+  "reviewed": "2026-12-25"
+}

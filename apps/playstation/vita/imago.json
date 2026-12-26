@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "imago",
+  "name": "Imago",
+  "summary": "Browses and installs themes for the console from the site psvt.ovh",
+  "category": "stores",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1428465207,
+    "name": "SevyW/imago"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "imago-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author no longer maintains it.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

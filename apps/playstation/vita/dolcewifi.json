@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dolcewifi",
+  "name": "DolceWiFi",
+  "summary": "Adds a Wi-Fi switch to the quick menu of a PS TV",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 621361819,
+    "name": "Ibrahim778/DolceWiFi"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DolceWiFi.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "QuickMenuReborn",
+  "reviewed": "2026-12-25"
+}

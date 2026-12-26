@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th06-vita-native",
+  "name": "th06-vita-native",
+  "summary": "Runs the PC version of Touhou 6: The Embodiment of Scarlet Devil, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1424224383,
+    "name": "kan8223-dotcom/th06-vita-native"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "th06-vita-native.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Touhou 6: The Embodiment of Scarlet Devil",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

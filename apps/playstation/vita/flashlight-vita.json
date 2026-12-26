@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flashlight-vita",
+  "name": "Flashlight",
+  "summary": "Lights the screen at full brightness",
+  "category": "system",
+  "purposes": [
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 97605499,
+    "name": "theheroGAC/flashlight"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "flashlight.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

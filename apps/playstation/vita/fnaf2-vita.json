@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fnaf2-vita",
+  "name": "Five Nights at Freddy's 2 for Vita",
+  "summary": "Plays Five Nights at Freddy's 2 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1467940122,
+    "name": "noxgp/fnaf2_ps_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FNaF2_Vita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

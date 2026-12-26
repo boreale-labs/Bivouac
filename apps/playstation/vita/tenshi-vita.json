@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tenshi-vita",
+  "name": "Tenshi Vita",
+  "summary": "Plays the visual novel Tenshi no Inai 12-gatsu, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1396898905,
+    "name": "dorakyuraduang/TenshinoInai12gatsu-psv"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tenshi-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Chinese.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

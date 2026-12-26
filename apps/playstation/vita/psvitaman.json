@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psvitaman",
+  "name": "PSVitaman",
+  "summary": "Drives the Spotify playing on another device, with the look of a cassette player",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1388190095,
+    "name": "Biodam/psvitaman"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVitaman.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Spotify account",
+  "reviewed": "2026-12-25"
+}

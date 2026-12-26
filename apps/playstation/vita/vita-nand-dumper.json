@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "vita-nand-dumper",
+  "name": "NAND Dumper",
+  "summary": "Copies the console's whole internal memory, for developers",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 391598907,
+    "name": "LiEnby/nand-dumper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kplugin.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "know": "Its author says to load it by hand: as a normal plugin it can block the start.",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Writing one of its copies back can stop the console",
+      "protect": "Keep the copy, and never write it back",
+      "quote": "Please dont attempt to restore a NAND backup made, as doing this is very likely to just brick your console",
+      "source": "https://github.com/LiEnby/nand-dumper/blob/64f83254ee592f279d14befec4ea2cd8b1b37f34/README.md?plain=1#L16",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

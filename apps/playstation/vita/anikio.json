@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "anikio",
+  "name": "Anikio",
+  "summary": "Watches anime, from the sites you add",
+  "category": "media",
+  "purposes": [
+    "video-sites",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1504460390,
+    "name": "basitalitech/anikio"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Anikio-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

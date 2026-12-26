@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "animbubble",
+  "name": "Animbubble",
+  "summary": "Moves the icons of the home screen",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1510472781,
+    "name": "usineur/animbubble"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "animbubble.suprx",
+      "kind": "suprx",
+      "firmware": {
+        "min": "3.60",
+        "max": "3.60",
+        "source": "Animated home screen bubbles for the PS Vita, on firmware 3.60."
+      }
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

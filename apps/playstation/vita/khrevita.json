@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "khrevita",
+  "name": "KHReVita",
+  "summary": "Runs the DS version of Kingdom Hearts Re:coded, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1504818363,
+    "name": "Chimi6/khrevita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "khrevita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Kingdom Hearts Re:coded",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

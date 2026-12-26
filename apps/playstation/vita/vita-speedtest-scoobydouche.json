@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-speedtest-scoobydouche",
+  "name": "Vita Speed Test",
+  "summary": "Measures the speed and the stability of the Wi-Fi",
+  "category": "network",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1495478141,
+    "name": "ScoobyDouche/vita-speedtest"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vita_Speed_Test_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

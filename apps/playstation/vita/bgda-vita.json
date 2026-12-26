@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bgda-vita",
+  "name": "Baldur's Gate: Dark Alliance",
+  "summary": "Runs the Android version of Baldur's Gate: Dark Alliance, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 940912897,
+    "name": "Nevak/bgda-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bgda.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

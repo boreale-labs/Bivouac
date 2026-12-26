@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitatello",
+  "name": "VitaTello",
+  "summary": "Flies a Tello drone",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 208481652,
+    "name": "JacekJagosz/VitaTello"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaTello.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

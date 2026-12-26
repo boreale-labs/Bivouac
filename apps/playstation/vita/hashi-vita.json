@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hashi-vita",
+  "name": "Hashi for Vita",
+  "summary": "Joins islands with bridges",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 682739947,
+    "name": "samobot/hashi-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "hashivita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

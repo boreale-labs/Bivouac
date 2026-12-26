@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps4linkcontrols-gui",
+  "name": "PS4 Link Controls GUI",
+  "summary": "Sets up the PS4 Link Controls plugin on the console",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping",
+    "remote-play"
+  ],
+  "repository": {
+    "id": 271797944,
+    "name": "keltar/ps4linkcontrols-gui"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ps4linkcontrols-gui.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

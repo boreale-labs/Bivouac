@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ridgeracer-slipstream-vita",
+  "name": "Ridge Racer Slipstream",
+  "summary": "Runs the Android version of Ridge Racer Slipstream, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1463669101,
+    "name": "gmejia11/ridgeracer_slipstream_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ridgeracer_slipstream.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

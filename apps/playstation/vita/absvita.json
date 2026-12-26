@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "absvita",
+  "name": "ABSvita",
+  "summary": "Plays the audiobooks of your own Audiobookshelf server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1413068460,
+    "name": "DarthTigerson/ABSvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ABSvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An Audiobookshelf server",
+  "reviewed": "2026-12-25"
+}

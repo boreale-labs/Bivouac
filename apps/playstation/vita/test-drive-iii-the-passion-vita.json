@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "test-drive-iii-the-passion-vita",
+  "name": "Test Drive III: The Passion",
+  "summary": "Runs the DOS version of Test Drive III: The Passion, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1398615209,
+    "name": "smart-pickle/TestDriveIII-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TestDrive3Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Test Drive III: The Passion",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

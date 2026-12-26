@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "re-degeneration-vita",
+  "name": "Resident Evil: Degeneration for Vita",
+  "summary": "Runs the iPhone version of Resident Evil: Degeneration, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1496820113,
+    "name": "Rinnegatamante/re-degeneration"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RE-Degeneration.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

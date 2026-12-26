@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitawarm",
+  "name": "VitaWarm",
+  "summary": "Warms the colours of the screen, and sets its brightness",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1507942961,
+    "name": "AgiLityOps/VitaWarm"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaWarm-v*.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

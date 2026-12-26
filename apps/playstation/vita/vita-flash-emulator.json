@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vita-flash-emulator",
+  "name": "Ruffle for Vita",
+  "summary": "Plays Flash games, from a library on the memory card",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1393744955,
+    "name": "ibrahim-dogan/vita-flash-emulator"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rufflevita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Plays with buttons and touch",
+    "Lets you choose what each button does"
+  ],
+  "reviewed": "2026-12-25"
+}

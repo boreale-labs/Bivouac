@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "layton3-vita",
+  "name": "Professor Layton and the Lost Future HD",
+  "summary": "Runs the Android version of Professor Layton and the Lost Future HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 696709205,
+    "name": "Rinnegatamante/layton3-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "layton3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

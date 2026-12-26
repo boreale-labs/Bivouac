@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "warband-vita",
+  "name": "Mount & Blade: Warband",
+  "summary": "Runs the Android version of Mount & Blade: Warband, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1492684064,
+    "name": "ShadowKingPSV/warband-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "warband.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

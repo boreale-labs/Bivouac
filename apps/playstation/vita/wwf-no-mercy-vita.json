@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wwf-no-mercy-vita",
+  "name": "WWF No Mercy",
+  "summary": "Runs the N64 version of WWF No Mercy, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1456711447,
+    "name": "SeveerJ/WWF-No-Mercy-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "WWF-No-Mercy-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of WWF No Mercy, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

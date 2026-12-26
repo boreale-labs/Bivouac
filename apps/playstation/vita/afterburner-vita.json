@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "afterburner-vita",
+  "name": "After Burner Climax",
+  "summary": "Runs the Android version of After Burner Climax, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1297867461,
+    "name": "Rinnegatamante/afterburner-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "afterburner.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

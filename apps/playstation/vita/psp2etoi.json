@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "psp2etoi",
+  "name": "psp2etoi",
+  "summary": "Backs up and changes the console's unique identifiers",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 532088720,
+    "name": "SKGleba/psp2etoi"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psp2etoi.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "A console with changed identifiers can be banned from the network.",
+  "warns": [
+    "keys"
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "A wrong setting can stop the console for good",
+      "protect": "Leave it to people who know the start of the console",
+      "quote": "It is extremely easy to permanently \"brick\" your console using this tool",
+      "source": "https://github.com/SKGleba/psp2etoi/blob/5c8b1e85a3c1db83c3cf38710e3bd1a9cc9500c3/README.md?plain=1#L55",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

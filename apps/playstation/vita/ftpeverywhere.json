@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpeverywhere",
+  "name": "ftpeverywhere",
+  "summary": "FTP server that is always on, behind everything",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 255179934,
+    "name": "teakhanirons/ftpeverywhere"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ftpeverywhere.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

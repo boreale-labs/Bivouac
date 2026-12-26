@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "the-simpsons-road-rage-vita",
+  "name": "The Simpsons: Road Rage",
+  "summary": "Runs the GameCube version of The Simpsons: Road Rage, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1481581767,
+    "name": "elmnt22/vita-roadrage"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "roadrage.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Simpsons: Road Rage, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "palmheroes-vita",
+  "name": "Palm Heroes for Vita",
+  "summary": "Runs the Windows Mobile version of Palm Heroes, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1404782986,
+    "name": "Cardas26/psp2-pheroes"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "palmheroes.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

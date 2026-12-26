@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "in-the-hunt-vita",
+  "name": "In the Hunt",
+  "summary": "Runs the arcade version of In the Hunt, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1488044783,
+    "name": "Tobic-99/inthunt-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "inthunt.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of In the Hunt, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

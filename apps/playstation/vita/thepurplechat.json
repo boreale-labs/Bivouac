@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "thepurplechat",
+  "name": "ThePurpleChat",
+  "summary": "Unofficial client for Discord",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1476999646,
+    "name": "joaopedr00000/ThePurpleChat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ThePurpleChat-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Discord account",
+  "reviewed": "2026-12-25"
+}

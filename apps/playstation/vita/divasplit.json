@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "divasplit",
+  "name": "Divasplit",
+  "summary": "Makes the Project DIVA games run more smoothly",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1411359971,
+    "name": "xpuska513/divasplit"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "divasplit_installer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

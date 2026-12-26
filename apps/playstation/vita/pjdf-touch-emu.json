@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pjdf-touch-emu",
+  "name": "PJDF Touch Emu",
+  "summary": "Uses the sticks for the swipes of Project Diva f",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 754827356,
+    "name": "counter185/pjdf-touch-emu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "divaf-touch-emu.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

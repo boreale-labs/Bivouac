@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psas-hooks",
+  "name": "PSAS Hooks",
+  "summary": "Changes PlayStation All-Stars Battle Royale, for those who make mods",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 732880259,
+    "name": "pschap/psas-hooks"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psas-hooks.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

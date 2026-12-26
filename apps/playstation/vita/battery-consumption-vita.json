@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "battery-consumption-vita",
+  "name": "Battery Consumption",
+  "summary": "Shows how much power the console draws",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1202613957,
+    "name": "noteMASTER11/BatteryConsumptionSuite"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BatteryConsumption.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

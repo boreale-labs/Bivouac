@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-shellbat-vita",
+  "name": "shellbat by Princess of Sleeping",
+  "summary": "Shows the battery's percentage in the status bar",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 322221587,
+    "name": "Princess-of-Sleeping/vita-shellbat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "shellbat.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "remapsv2",
+  "name": "remaPSV2",
+  "summary": "Changes what each button does, game by game",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 273236146,
+    "name": "MERLev/remaPSV2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "remaPSV2.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "Its author sends you to reVita, which replaces it.",
+  "reviewed": "2026-12-25"
+}

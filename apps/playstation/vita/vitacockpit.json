@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitacockpit",
+  "name": "Cockpit",
+  "summary": "Shows the state of the console, and turns plugins on and off",
+  "category": "system",
+  "purposes": [
+    "system-monitor",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1451040662,
+    "name": "ghostmeson/vitacockpit"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "cockpit-v0*-b172.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

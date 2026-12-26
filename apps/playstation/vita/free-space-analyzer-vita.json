@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "free-space-analyzer-vita",
+  "name": "Free Space Analyzer",
+  "summary": "Shows what fills each part of the storage",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1044527926,
+    "name": "theheroGAC/Free-Space-Analyzer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FreeSpaceAnalyzer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

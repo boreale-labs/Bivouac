@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tweebbo-vita",
+  "name": "Tweebbo",
+  "summary": "Builds rooms in the online hotel tweebbo.lol, and chats there",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1426043530,
+    "name": "Tweebbo/Tweebbo-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tweebbo.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Tweebbo account",
+  "reviewed": "2026-12-25"
+}

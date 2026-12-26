@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitacar",
+  "name": "VitaCar",
+  "summary": "Shows a phone's maps, music and calls on the console, like a car's screen",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1407202006,
+    "name": "inigosui/VitaCar"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCar.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The VitaCar app on an Android phone, or an iPhone",
+  "reviewed": "2026-12-25"
+}

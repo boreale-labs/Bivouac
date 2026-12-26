@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaflightradar",
+  "name": "VitaFlightRadar",
+  "summary": "Follows planes on a map",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1372871292,
+    "name": "1000660928-design/VitaFlightRadar"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaFlightRadar-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

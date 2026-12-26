@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vdbtcp",
+  "name": "VDBTCP",
+  "summary": "Debugs apps over the network with GDB, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 178068629,
+    "name": "DaveeFTW/vdbtcp"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vdbtcp.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "The kvdb plugin",
+  "reviewed": "2026-12-25"
+}

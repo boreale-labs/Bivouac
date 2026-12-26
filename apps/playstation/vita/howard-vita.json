@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "howard-vita",
+  "name": "Howard",
+  "summary": "Retro shooter inspired by Thexder, Metroid and Cave Story",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 271575942,
+    "name": "Narwher/Howard"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Howard.VPK",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

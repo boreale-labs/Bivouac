@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "metroid-prime-vita",
+  "name": "Metroid Prime",
+  "summary": "Runs the GameCube version of Metroid Prime, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1473403378,
+    "name": "CuriousFox446/Metroid-Prime-Vita-Port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MetroidPrimeVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Metroid Prime, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

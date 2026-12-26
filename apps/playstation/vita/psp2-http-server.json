@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2-http-server",
+  "name": "PSP2 HTTP Server",
+  "summary": "Shows the console's files in a browser",
+  "category": "files",
+  "purposes": [
+    "file-server"
+  ],
+  "repository": {
+    "id": 146272755,
+    "name": "Princess-of-Sleeping/PSP2-HTTP-Server"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSP2-HTTP-Server.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

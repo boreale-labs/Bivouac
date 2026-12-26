@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "warfare-incorporated-vita",
+  "name": "Warfare Incorporated for Vita",
+  "summary": "Real-time strategy game from pocket computers",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1468045196,
+    "name": "AlexRWeb/warfare-incorporated-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "WARF00001_v0*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "vhbb-android",
+  "name": "VHBB Android",
+  "summary": "Browses and downloads Vita homebrews and plugins on a phone",
+  "repository": {
+    "id": 268635398,
+    "name": "Electric1447/VHBB-Android"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "vhbb-android*.apk"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

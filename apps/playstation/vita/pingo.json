@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pingo",
+  "name": "Pingo",
+  "summary": "Paints every tile of a level in as few steps as possible",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 181197815,
+    "name": "Grzybojad/Pingo"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Pingo.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Has 60 levels, with up to three stars each",
+    "Has a level editor"
+  ],
+  "reviewed": "2026-12-25"
+}

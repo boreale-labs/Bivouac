@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nfh2-vita",
+  "name": "Neighbours from Hell: Season 2",
+  "summary": "Runs the Android version of Neighbours from Hell: Season 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1507518499,
+    "name": "PKpro4/NFH2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nfh2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}
