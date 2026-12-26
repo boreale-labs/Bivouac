@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "skyjo-ds",
+  "name": "Skyjo DS",
+  "summary": "The card game Skyjo: keep the lowest numbers",
+  "category": "games",
+  "repository": {
+    "id": 1241505435,
+    "name": "Warioware64/Skyjo-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "skyjo-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

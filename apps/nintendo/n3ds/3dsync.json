@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "3dsync",
+  "name": "3DSync",
+  "summary": "Sends saves to Dropbox",
+  "category": "saves",
+  "purposes": [
+    "cloud-storage",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 240043501,
+    "name": "Kyraminol/3DSync"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSync.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

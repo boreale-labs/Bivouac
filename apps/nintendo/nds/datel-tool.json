@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "datel-tool",
+  "name": "datelTool",
+  "summary": "Copies and rewrites the memory of Datel's DS cartridges",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1112787316,
+    "name": "ApacheThunder/datelTool"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "datelTool.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "legend-of-doom-3ds",
+  "name": "Legend of Doom 3DS",
+  "summary": "The first Zelda replayed in first person",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1349018893,
+    "name": "EstebanPdN/legend-of-doom-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "legend-of-doom-3ds-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sfiii3-3ds",
+  "name": "Street Fighter III: 3rd Strike 3DS",
+  "summary": "Plays Street Fighter III: 3rd Strike with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1441604780,
+    "name": "gibletto/sfiii3-cps3-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sfiii3-3ds-v*.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Street Fighter III: 3rd Strike (arcade)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gba-rtcread",
+  "name": "GBA RTCRead",
+  "summary": "Reads and sets the clock inside some Game Boy Advance cartridges",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 213080705,
+    "name": "megaboyexe/GBA_RTCRead"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "rtcread-ds.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs a DS or a DS Lite, with its Game Boy Advance slot.",
+  "reviewed": "2026-12-26"
+}

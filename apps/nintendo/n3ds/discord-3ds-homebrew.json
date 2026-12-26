@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "discord-3ds-homebrew",
+  "name": "Discord 3DS Homebrew",
+  "summary": "Discord client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1094663693,
+    "name": "BubblePlayzTHEREAL/discord-3ds-homebrew"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "discord-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Discord forbids signing in this way, and can close the account.",
+  "reviewed": "2026-12-26"
+}

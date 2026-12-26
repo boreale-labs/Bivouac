@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rtcchanger-nds",
+  "name": "RTCChanger NDS",
+  "summary": "Sets the DS's clock without the games noticing",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 213080274,
+    "name": "megaboyexe/RTCChanger_NDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "RTCChanger.NDS.v*.7z",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

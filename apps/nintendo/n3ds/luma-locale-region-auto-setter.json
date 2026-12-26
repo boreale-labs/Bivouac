@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "luma-locale-region-auto-setter",
+  "name": "Luma Locale Region Auto Setter",
+  "summary": "Gives each foreign game its own region, so that it starts",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 134771489,
+    "name": "DarkSynopsis/LumaLocaleRegionAutoSetter"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LumaLocaleRegionAutoSetter_v1-1_226.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

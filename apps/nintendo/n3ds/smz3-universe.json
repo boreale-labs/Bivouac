@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "smz3-universe",
+  "name": "SMZ3 Universe",
+  "summary": "Mixes the items of Super Metroid and A Link to the Past into one adventure",
+  "category": "games",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1475443098,
+    "name": "doctor-utsugi/smz3-universe"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SMZ3-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Super Metroid / The Legend of Zelda: A Link to the Past (Super Nintendo)",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed",
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

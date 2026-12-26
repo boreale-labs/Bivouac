@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3danmu",
+  "name": "3Danmu",
+  "summary": "Plays Bilibili's videos, with their comments flying by",
+  "category": "streaming",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1317601333,
+    "name": "OakRoller/3Danmu"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3danmu.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in Chinese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "dslibris-nextcode4u",
+  "name": "dslibris (nextcode4u)",
+  "summary": "Reads EPUB books",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1451400248,
+    "name": "nextcode4u/dslibris"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dslibris-blocksds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "dslibris"
+      ],
+      "adds": "Many other formats besides EPUB",
+      "quote": "This is nextcode4u's fork of",
+      "source": "https://github.com/nextcode4u/dslibris/blob/0f35c3c79d31493f285256d9dd4a598a3c3cd2f1/README.md?plain=1#L18"
+    }
+  ]
+}

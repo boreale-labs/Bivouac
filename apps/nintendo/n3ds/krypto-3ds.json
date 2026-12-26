@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "krypto-3ds",
+  "name": "krypto",
+  "summary": "Shows the prices of cryptocurrencies",
+  "category": "network",
+  "purposes": [
+    "cryptocurrency"
+  ],
+  "repository": {
+    "id": 84690184,
+    "name": "sereneblue/krypto"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "krypto.v*.3dsx.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

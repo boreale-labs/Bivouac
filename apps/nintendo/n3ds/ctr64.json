@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ctr64",
+  "name": "ctr64",
+  "summary": "Plays Nintendo 64 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1457535004,
+    "name": "gl91306/ctr64"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctr64_bigmem.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author warns that some games are slow.",
+  "reviewed": "2026-12-26"
+}

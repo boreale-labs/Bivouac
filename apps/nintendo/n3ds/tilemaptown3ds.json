@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tilemaptown3ds",
+  "name": "TilemapTown3DS",
+  "summary": "Visits Tilemap Town, an online town drawn by its people",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 600288346,
+    "name": "NovaSquirrel/TilemapTown3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TilemapTown3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

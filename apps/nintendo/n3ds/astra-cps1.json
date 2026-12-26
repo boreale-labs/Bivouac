@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "astra-cps1",
+  "name": "Astra CPS1",
+  "summary": "Plays Capcom's arcade games of the years around 1990",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1467726862,
+    "name": "SerialZ61/Astra-CPS1"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "AstraCPS1.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

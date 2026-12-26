@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kodiremote-3ds",
+  "name": "kodiremote-3ds",
+  "summary": "Remote control for Kodi",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 216764388,
+    "name": "proconsule/kodiremote-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "kodiclient-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

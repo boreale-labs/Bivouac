@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pwalkerhax",
+  "name": "pwalkerHax",
+  "summary": "Reads and changes a Pokéwalker by infrared",
+  "category": "system",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 931190560,
+    "name": "francesco265/pwalkerHax"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pwalkerHax.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "You need a Pokéwalker.",
+  "reviewed": "2026-12-26"
+}

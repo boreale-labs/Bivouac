@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ctgp-7-launcher",
+  "name": "CTGP-7 Launcher",
+  "summary": "Starts CTGP-7, a mod that adds tracks to Mario Kart 7",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 130040916,
+    "name": "PabloMK7/CTGP-7_Launcher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CTGP-7_Downloader.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dsusbcontroller",
+  "name": "3DSUSBController",
+  "summary": "Turns the console into a controller that plugs in over USB",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 517511288,
+    "name": "jcrm1/3DSUSBController-Homebrew"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSUSBController-Homebrew.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It needs a small circuit board besides, plugged into the machine to control.",
+  "reviewed": "2026-12-26"
+}

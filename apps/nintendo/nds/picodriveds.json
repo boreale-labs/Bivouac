@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "picodriveds",
+  "name": "PicoDriveDS",
+  "summary": "Plays Mega Drive games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 14244526,
+    "name": "ryanfb/picodriveds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "picodriveds.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author warns that some games are slow.",
+  "reviewed": "2026-12-26"
+}

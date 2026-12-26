@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dsi-ftp",
+  "name": "DSi FTP",
+  "summary": "Opens the SD card and the internal memory to a computer, over FTP",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1453517421,
+    "name": "nuraghex/dsi-ftp-nand-sd"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-ftp-nand-sd-*.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi. Its author presents it as an early version.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-26"
+}

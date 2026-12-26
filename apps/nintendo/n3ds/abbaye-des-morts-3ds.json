@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "abbaye-des-morts-3ds",
+  "name": "l'Abbaye des Morts",
+  "summary": "Platform game: a monk flees through an old abbey",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 100632862,
+    "name": "nop90/Abbayedesmorts-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Abbaye_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

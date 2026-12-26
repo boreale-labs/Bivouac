@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cement-3ds",
+  "name": "Cement",
+  "summary": "Opens the SD card to a computer, and installs apps",
+  "category": "network",
+  "purposes": [
+    "ftp-server",
+    "package-installer",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1442806061,
+    "name": "Synaelle/cement"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Cement.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

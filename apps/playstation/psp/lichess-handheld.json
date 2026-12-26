@@ -16,9 +16,14 @@
       "console": "psp",
       "file": "LichessHandheld-PSP-v*.zip",
       "kind": "pbp"
+    },
+    {
+      "console": "n3ds",
+      "file": "LichessHandheld-3DS-v*.zip",
+      "kind": "3dsx"
     }
   ],
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "touches": {
     "read": "3c0e7d023dcfafcb435d6cb0949a3152ff5ea07d",
     "changes": []

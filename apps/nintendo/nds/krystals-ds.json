@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "krystals-ds",
+  "name": "Krystals DS",
+  "summary": "Puzzle: line up crystals of one colour",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 195528784,
+    "name": "knightfox75/krystals_ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "krystals_ds_*.7z",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-26"
+}

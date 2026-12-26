@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "themora-3ds",
+  "name": "Themora",
+  "summary": "Finds and downloads themes, start-up pictures and badges",
+  "category": "themes",
+  "purposes": [
+    "home-themes",
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 1492971918,
+    "name": "ronokopl/Themora-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Themora.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "2048-nds",
+  "name": "2048-nds",
+  "summary": "The number puzzle 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 571291581,
+    "name": "mdmrk/2048-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "2048-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

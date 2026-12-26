@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jenesisds-plus",
+  "name": "jEnesisDS Plus",
+  "summary": "Plays Mega Drive games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1418520034,
+    "name": "DS-Homebrew/jEnesisDSPlus"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "jEnesisDSPlus.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

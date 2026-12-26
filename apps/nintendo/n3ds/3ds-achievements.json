@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-achievements",
+  "name": "3DS Achievements",
+  "summary": "Achievements in three 3DS games, with a banner when one is earned",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1427533622,
+    "name": "LiamTrader43/3ds-Achievements"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-achievements.zip",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

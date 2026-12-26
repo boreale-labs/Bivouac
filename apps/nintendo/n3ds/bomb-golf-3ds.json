@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bomb-golf-3ds",
+  "name": "Bomb Golf",
+  "summary": "Golf where the ball explodes and reshapes the course",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1165254788,
+    "name": "frankkormann/bomb-golf"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "golf.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

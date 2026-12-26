@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "am2r-3ds-chinese",
+  "name": "AM2R 3DS (Chinese)",
+  "summary": "Plays the fan game AM2R, with the map on the bottom screen",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1420386096,
+    "name": "frilxy/AM2R_3DS_CN"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "am2r-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The data files of the game, which its page links to",
+  "know": "Its interface is in Chinese. It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

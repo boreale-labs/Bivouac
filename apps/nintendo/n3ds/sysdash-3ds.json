@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sysdash-3ds",
+  "name": "SysDash",
+  "summary": "Shows the state of the console, and turns plugins on and off",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1443427458,
+    "name": "lafiabrew/3ds_sysdash"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_sysdash.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

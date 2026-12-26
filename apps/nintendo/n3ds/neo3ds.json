@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neo3ds",
+  "name": "neo3ds",
+  "summary": "Plays Neo Geo games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1412941414,
+    "name": "zzcx88/neo3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "neo3ds-launcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

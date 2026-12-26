@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "netpass-lafiabrew",
+  "name": "NetPass (lafiabrew)",
+  "summary": "Fills the Play Coins and reads the step counter",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1443427910,
+    "name": "lafiabrew/3ds_netpass"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_netpass.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

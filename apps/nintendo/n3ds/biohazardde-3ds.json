@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "biohazardde-3ds",
+  "name": "biohazardDE-3ds",
+  "summary": "Plays Resident Evil: Degeneration with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1415227387,
+    "name": "KiddRwxSsj/biohazardDE-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ResidentEvilDegeneration*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Resident Evil: Degeneration (Android)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

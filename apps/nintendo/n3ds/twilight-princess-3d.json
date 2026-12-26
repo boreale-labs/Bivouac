@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "twilight-princess-3d",
+  "name": "Twilight Princess 3D",
+  "summary": "Plays The Legend of Zelda: Twilight Princess with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1433522155,
+    "name": "EstebanPdN/twilight-princess-3d"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Twilight-Princess-3D-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: Twilight Princess (GameCube)",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

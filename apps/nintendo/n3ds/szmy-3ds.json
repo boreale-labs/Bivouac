@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "szmy-3ds",
+  "name": "szmy",
+  "summary": "Plays the music on the SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1184432925,
+    "name": "czyrustuazon/szmy"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "szmy.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

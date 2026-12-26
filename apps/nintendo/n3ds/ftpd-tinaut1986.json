@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ftpd-tinaut1986",
+  "name": "ftpd (tinaut1986)",
+  "summary": "Opens the SD card to a computer, over FTP",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1391529306,
+    "name": "tinaut1986/ftpd"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ftpd-classic.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has another file with a fuller interface. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

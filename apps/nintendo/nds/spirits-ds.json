@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spirits-ds",
+  "name": "Spirits DS",
+  "summary": "Remake of a Spanish game of 1987: a castle, its ghosts and its spells",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 195527176,
+    "name": "knightfox75/spirits_ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Spirits_DS_*.7z",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-26"
+}

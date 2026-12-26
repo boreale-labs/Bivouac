@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ruina-3ds",
+  "name": "Ruina 3DS",
+  "summary": "The free Japanese game Ruina: a ruined city to explore",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1505692939,
+    "name": "starrimly/ruina-3ds-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ruina-3ds-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its texts are in Japanese or Chinese.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

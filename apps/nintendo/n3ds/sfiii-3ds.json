@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sfiii-3ds",
+  "name": "Street Fighter III 3DS",
+  "summary": "Plays Street Fighter III: New Generation with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1442062028,
+    "name": "gibletto/sfIII-cps3-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sfiii-3ds-v*.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Street Fighter III: New Generation (arcade)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

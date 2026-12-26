@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "popcorn-and-play",
+  "name": "Popcorn & Play",
+  "summary": "Plays YouTube's videos, prepared by your computer",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1484690367,
+    "name": "Halyard-Interactive/popcorn-and-play"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PopcornPlay.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

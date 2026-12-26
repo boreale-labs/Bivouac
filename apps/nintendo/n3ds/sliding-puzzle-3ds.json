@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sliding-puzzle-3ds",
+  "name": "Sliding Puzzle",
+  "summary": "Sliding puzzles, with pictures of your own",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 106750255,
+    "name": "16BitWonder/Sliding-Puzzle"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Sliding-Puzzle.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

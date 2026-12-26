@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "twin-embers",
+  "name": "Twin Embers",
+  "summary": "Plays Pokémon FireRed with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1412432972,
+    "name": "alex61194/twin-embers"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TwinEmbers-Forwarder.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Pokémon FireRed (Game Boy Advance)",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

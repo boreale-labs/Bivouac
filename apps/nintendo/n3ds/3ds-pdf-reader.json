@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-pdf-reader",
+  "name": "3DS PDF Reader",
+  "summary": "Reads PDF files, and remembers the page",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1247071977,
+    "name": "Miro-Ali-Akbar/3DSToPDF"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsToPdf.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

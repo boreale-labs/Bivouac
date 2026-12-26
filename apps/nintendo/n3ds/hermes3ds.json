@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hermes3ds",
+  "name": "Hermes 3DS",
+  "summary": "Talks to your own Hermes Agent, by voice or by keyboard",
+  "category": "network",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1438959447,
+    "name": "rndaom/Hermes3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "hermes3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

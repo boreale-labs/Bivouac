@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "project-athena-3ds",
+  "name": "Project Athena",
+  "summary": "Menu that starts apps, homebrew and firmware files",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 203201964,
+    "name": "Universal-Team/Project-Athena"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Project-Athena.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

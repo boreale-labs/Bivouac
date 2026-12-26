@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rebank",
+  "name": "ReBank",
+  "summary": "Keeps Pokémon on a server and moves them between games",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1335485819,
+    "name": "Scorezyy/ReBank-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ReBank.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

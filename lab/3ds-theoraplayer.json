@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "3ds-theoraplayer",
+  "name": "3ds-theoraplayer",
+  "summary": "Plays videos in the Theora format",
+  "category": "media",
+  "repository": {
+    "id": 264075605,
+    "name": "oreo639/3ds-theoraplayer"
+  },
+  "reviewed": "2026-12-26",
+  "consoles": [
+    "n3ds"
+  ],
+  "missing": [
+    "Any use beyond the demonstration"
+  ],
+  "quote": "POC example of theora decoding for the Nintendo 3DS family of systems",
+  "source": "https://github.com/oreo639/3ds-theoraplayer#readme"
+}

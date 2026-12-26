@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pixel-dungeon-3ds",
+  "name": "Pixel Dungeon",
+  "summary": "Dungeon that is different each time, floor after floor",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1418326372,
+    "name": "deathbygin/pixeldungeon-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PixelDungeon.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

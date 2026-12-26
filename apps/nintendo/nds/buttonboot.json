@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "buttonboot",
+  "name": "ButtonBoot",
+  "summary": "Starts another homebrew for each button held",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 177213756,
+    "name": "FlameKat53/ButtonBoot"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ButtonBoot.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

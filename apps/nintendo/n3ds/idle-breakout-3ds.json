@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "idle-breakout-3ds",
+  "name": "Idle Breakout 3DS",
+  "summary": "Balls break the bricks while you buy better ones",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1449991355,
+    "name": "undon995/IdleBreakout3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "IdleBreakout*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

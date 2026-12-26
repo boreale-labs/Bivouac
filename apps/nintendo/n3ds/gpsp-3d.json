@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gpsp-3d",
+  "name": "gpSP 3D",
+  "summary": "Plays Game Boy Advance games in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1430527531,
+    "name": "bheppe/gpsp-3d"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "gpsp3d.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

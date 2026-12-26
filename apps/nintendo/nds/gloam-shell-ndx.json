@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "gloam-shell-ndx",
+  "name": "Gloam Shell NDX",
+  "summary": "Menu for games, homebrew, music and pictures, with themes",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "rom-library",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1450713950,
+    "name": "nextcode4u/gloam-shell-ndx"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "BOOT.NDS",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

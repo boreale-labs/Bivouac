@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ladxhd-3ds",
+  "name": "LADXHD-3DS",
+  "summary": "Plays Link's Awakening DX HD with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1484033184,
+    "name": "MBaliver/ladxhd-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ladxhd3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Link's Awakening DX HD (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

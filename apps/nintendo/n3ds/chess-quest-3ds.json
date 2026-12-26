@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chess-quest-3ds",
+  "name": "Chess Quest 3DS",
+  "summary": "Plays chess on Lichess and FICS, or offline against bots",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1468659038,
+    "name": "LunaSkyx/ChessQuest3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ChessQuest3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

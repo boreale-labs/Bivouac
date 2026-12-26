@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "flappy-bird-ds",
+  "name": "Flappy Bird DS",
+  "summary": "Remake of Flappy Bird",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 341903108,
+    "name": "Fewnity/Flappy-Bird-Nintendo-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Flappy_Bird_DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

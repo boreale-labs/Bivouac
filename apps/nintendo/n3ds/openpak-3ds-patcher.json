@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "openpak-3ds-patcher",
+  "name": "OpenPak 3DS Patcher",
+  "summary": "Switches between Nintendo's network and OpenPak",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1364740723,
+    "name": "openpak/3ds-patcher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "nimbus.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nimbus"
+      ],
+      "adds": "The OpenPak network",
+      "quote": "Based on",
+      "source": "https://github.com/openpak/3ds-patcher/blob/7e250d61fc8e75b64ca6fbdfeef04fa4c30a8e94/README.md?plain=1#L12"
+    }
+  ]
+}

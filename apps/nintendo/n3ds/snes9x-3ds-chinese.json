@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "snes9x-3ds-chinese",
+  "name": "Snes9x for 3DS (Chinese)",
+  "summary": "Plays Super Nintendo games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 725465678,
+    "name": "R-YaTian/snes9x_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Chinese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "snes9x-3ds"
+      ],
+      "adds": "Chinese, and files sorted by their Chinese names",
+      "quote": "This project is a fork of the legacy snes9x_3ds codebase",
+      "source": "https://github.com/R-YaTian/snes9x_3ds/blob/11f50f6f4a97c9d98be95723ab91d841e42b654b/README.md?plain=1#L16"
+    }
+  ]
+}

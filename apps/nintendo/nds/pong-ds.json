@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pong-ds",
+  "name": "Pong DS",
+  "summary": "Pong for one or two players",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 28729411,
+    "name": "aldatsa/pong-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "PongDS_v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

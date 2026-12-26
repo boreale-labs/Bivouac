@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "paintar",
+  "name": "PaintAR",
+  "summary": "Shooting game set in the room the camera sees",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 137123456,
+    "name": "LiquidFenrir/PaintAR"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PaintAR.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

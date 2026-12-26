@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "open-agb-firm-dleicht",
+  "name": "open_agb_firm (dleicht)",
+  "summary": "Plays Game Boy Advance games on the console's own circuits",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1324914035,
+    "name": "dleicht/open_agb_firm"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.firm",
+      "kind": "firm"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

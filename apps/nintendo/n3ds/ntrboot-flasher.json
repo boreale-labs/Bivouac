@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ntrboot-flasher",
+  "name": "ntrboot_flasher",
+  "summary": "Writes a DS flashcart so that it can unlock a 3DS",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 100093688,
+    "name": "ntrteam/ntrboot_flasher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.firm",
+      "kind": "firm"
+    }
+  ],
+  "know": "Its author no longer works on it.",
+  "unlocks": true,
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-26"
+}

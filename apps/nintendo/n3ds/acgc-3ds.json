@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "acgc-3ds",
+  "name": "Animal Crossing 3DS",
+  "summary": "Plays Animal Crossing with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1286369496,
+    "name": "AnimalCrossing-3ds-Port/ACGC-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "AnimalCrossing.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Animal Crossing (GameCube)",
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

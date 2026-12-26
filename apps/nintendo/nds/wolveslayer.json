@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wolveslayer",
+  "name": "WolveSlayer",
+  "summary": "Action game in relief, with wolves to fight",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 827562858,
+    "name": "AntonioND/wolveslayer"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "wolveslayer.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

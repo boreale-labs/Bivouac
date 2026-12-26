@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "celebihunter",
+  "name": "CelebiHunter",
+  "summary": "Helps to find a shiny Celebi in Pokémon Crystal",
+  "category": "mods",
+  "purposes": [
+    "pokemon-tools",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1397385174,
+    "name": "Kou1236/CelebiHunter"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RNG.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

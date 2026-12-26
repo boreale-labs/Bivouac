@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jamclown",
+  "name": "JamClown",
+  "summary": "Find the penguin among the cannons, in one minute",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 965549950,
+    "name": "lorenzolanglois/JamClown"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "jamclown.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

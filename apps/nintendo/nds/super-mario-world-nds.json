@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "super-mario-world-nds",
+  "name": "super-mario-world-nds",
+  "summary": "Plays Super Mario World with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1435190499,
+    "name": "jixovin/super-mario-world-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "smw-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "Your own copy of Super Mario World (Super Nintendo)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

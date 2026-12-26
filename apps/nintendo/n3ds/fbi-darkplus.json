@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "fbi-darkplus",
+  "name": "FBI-DarkPlus",
+  "summary": "FBI in dark colours",
+  "category": "files",
+  "purposes": [
+    "title-manager",
+    "package-installer",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 792353761,
+    "name": "2b-zipper/FBI-DarkPlus"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FBI-DarkPlus.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "fbi"
+      ],
+      "adds": "Dark colours",
+      "quote": "FBI was originally authored by Steveice10.",
+      "source": "https://github.com/2b-zipper/FBI-DarkPlus/blob/cba37d309e23d7b7fd5e8996e6037cba971ecd0e/README.md?plain=1#L4"
+    }
+  ]
+}

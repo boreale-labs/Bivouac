@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sdlpop-3ds",
+  "name": "SDLPoP 3DS",
+  "summary": "Port of the first Prince of Persia",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1316539853,
+    "name": "larm504/SDLPoP-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "prince.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

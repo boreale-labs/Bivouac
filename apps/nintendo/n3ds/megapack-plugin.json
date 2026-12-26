@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "megapack-plugin",
+  "name": "megapackPlugin",
+  "summary": "Adds functions and settings to Minecraft on the 3DS",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 945733105,
+    "name": "Cracko298/megapackPlugin"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "megapackPlugin.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

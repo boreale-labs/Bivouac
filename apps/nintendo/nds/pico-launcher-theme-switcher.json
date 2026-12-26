@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pico-launcher-theme-switcher",
+  "name": "ThemeSwitcher for Pico Launcher",
+  "summary": "Changes the look of Pico Launcher",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1248558678,
+    "name": "Mr-M-3/Pico-Launcher-ThemeChooser"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dspico-theme-switcher.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

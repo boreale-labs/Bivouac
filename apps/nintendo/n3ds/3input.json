@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3input",
+  "name": "3Input",
+  "summary": "Sends the buttons you press to another screen",
+  "category": "media",
+  "purposes": [
+    "input-display"
+  ],
+  "repository": {
+    "id": 291897781,
+    "name": "PhlexPlexico/3input"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Launcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "picopico",
+  "name": "PicoPico",
+  "summary": "Plays games made for PICO-8",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pico-8"
+  ],
+  "repository": {
+    "id": 486294924,
+    "name": "DavidVentura/PicoPico"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_pico.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

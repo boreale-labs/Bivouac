@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "oot3d-randomizer-hylianfreddy",
+  "name": "OoT3D Randomizer",
+  "summary": "Shuffles the items of Zelda: Ocarina of Time 3D",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 355313209,
+    "name": "HylianFreddy/OoT3D_Randomizer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "OoT3D_Randomizer.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "auroraos-3ds",
+  "name": "AuroraOS",
+  "summary": "A system of its own for the 3DS, with a menu, files and apps",
+  "category": "system",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1345381779,
+    "name": "TeamAuroraOS/AuroraOS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.firm",
+      "kind": "firm"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

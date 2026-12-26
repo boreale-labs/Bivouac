@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "pixelpix3d",
+  "name": "PixelPix 3D",
+  "summary": "Takes pictures that look like those of the Game Boy Camera",
+  "category": "media",
+  "repository": {
+    "id": 1181576394,
+    "name": "z-alzayer/PixelPix3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PixelPix3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

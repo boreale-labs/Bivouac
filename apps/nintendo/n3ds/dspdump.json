@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dspdump",
+  "name": "DspDump",
+  "summary": "Copies the console's sound firmware, which homebrew needs for sound",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 56930390,
+    "name": "Cruel/DspDump"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DspDump.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "virtuanes-3ds-tbirdsoars",
+  "name": "VirtuaNES for 3DS",
+  "summary": "Plays NES games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 208385383,
+    "name": "TBirdSoars/VirtuaNES"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "virtuanes_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pocket-youtube",
+  "name": "Pocket YouTube",
+  "summary": "Plays YouTube's videos, prepared by a Mac",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1303381348,
+    "name": "pocket-nexus/pocket-youtube"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pocket-youtube-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

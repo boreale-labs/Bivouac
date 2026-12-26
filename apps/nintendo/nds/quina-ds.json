@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quina-ds",
+  "name": "Quina",
+  "summary": "Guess a Portuguese word of five letters",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1426444523,
+    "name": "Coimbrice/quina-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "quina.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

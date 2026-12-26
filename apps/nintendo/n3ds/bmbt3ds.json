@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bmbt3ds",
+  "name": "bmbt3DS",
+  "summary": "Tests the buttons",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 642996658,
+    "name": "Gruetzig/bmbt3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.firm",
+      "kind": "firm"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-hw-test",
+  "name": "3ds_hw_test",
+  "summary": "Tests the memory of a 3DS that no longer starts",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 447778419,
+    "name": "aspargas2/3ds_hw_test"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.firm",
+      "kind": "firm"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

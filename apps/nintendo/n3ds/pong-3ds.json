@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pong-3ds",
+  "name": "Pong 3DS",
+  "summary": "Pong in depth, on the 3D screen",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 29781733,
+    "name": "AntonioND/pong-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pong-3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

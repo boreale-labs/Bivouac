@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "3ds-cartridge-fixer",
+  "name": "3DS Cartridge Fixer",
+  "summary": "GodMode9 with a repair of the errors in ageing cartridges",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 614513326,
+    "name": "skawo/GodMode9-with-Cartridge-Fixer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.firm",
+      "kind": "firm"
+    }
+  ],
+  "warns": [
+    "keys",
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "godmode9"
+      ],
+      "adds": "A repair of the errors in ageing cartridges",
+      "quote": "This fork of GodMode 9 has been edited to make more extensive use of this functionality",
+      "source": "https://github.com/skawo/GodMode9-with-Cartridge-Fixer/blob/21747881a20ed2a8e27a4bc42963ca41ed01087a/README.md?plain=1#L5"
+    }
+  ]
+}

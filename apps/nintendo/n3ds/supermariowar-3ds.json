@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "supermariowar-3ds",
+  "name": "Super Mario War",
+  "summary": "Fan game: several Marios jump on each other's heads",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 98534435,
+    "name": "nop90/supermariowar-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SMW_3DSX_v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

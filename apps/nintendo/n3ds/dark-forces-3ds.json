@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dark-forces-3ds",
+  "name": "DarkForces3DS",
+  "summary": "Plays Star Wars: Dark Forces with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1399736023,
+    "name": "benny04131985-lab/DarkForces3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DarkForces3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Star Wars: Dark Forces (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

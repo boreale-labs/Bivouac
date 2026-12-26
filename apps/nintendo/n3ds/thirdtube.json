@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "thirdtube",
+  "name": "ThirdTube",
+  "summary": "YouTube client",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 387550410,
+    "name": "windows-server-2003/ThirdTube"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ThirdTube.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

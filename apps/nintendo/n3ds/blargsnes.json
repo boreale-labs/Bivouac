@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "blargsnes",
+  "name": "blargSnes",
+  "summary": "Plays Super Nintendo games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 22613937,
+    "name": "Arisotura/blargSnes"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "blargSnes.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author warns that some games are slow.",
+  "reviewed": "2026-12-26"
+}

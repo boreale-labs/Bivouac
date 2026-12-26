@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ctrulua",
+  "name": "ctrµLua",
+  "summary": "Runs programs written in Lua",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 40786581,
+    "name": "ctruLua/ctruLua"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctruLua.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

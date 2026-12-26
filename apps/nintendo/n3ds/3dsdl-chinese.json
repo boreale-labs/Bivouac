@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dsdl-chinese",
+  "name": "3dsDL (Chinese)",
+  "summary": "Downloads files from a link, a QR code or a phone",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1445020271,
+    "name": "frilxy/3dsDL_CN"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsDL-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Chinese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

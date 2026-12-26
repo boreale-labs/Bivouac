@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsplit",
+  "name": "3DSplit",
+  "summary": "Times a speedrun, part by part",
+  "category": "media",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 193340345,
+    "name": "RootCubed/3DSplit"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSplit.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

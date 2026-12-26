@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rocket-video-player",
+  "name": "Rocket Video Player",
+  "summary": "Plays videos on a DS or a DSi, up to 72 images a second",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 187239096,
+    "name": "RocketRobz/RocketVideoPlayer"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "RocketVideoPlayer.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its program converts the videos on a computer first.",
+  "reviewed": "2026-12-26"
+}

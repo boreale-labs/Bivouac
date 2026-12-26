@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xmp-3ds",
+  "name": "xmp-3DS",
+  "summary": "Plays the music modules of old computers",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 604279195,
+    "name": "janso3/xmp-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "xmp-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

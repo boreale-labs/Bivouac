@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ds-medic",
+  "name": "DS Medic",
+  "summary": "Tests the memory, screens, buttons and sound of a DS or a DSi",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "screen-test",
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1504695550,
+    "name": "snakeyfr/DSMedic"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSMedic_Flashcart.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "The release has another file for the DSi.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "a-pix-ds",
+  "name": "A-Pix DS",
+  "summary": "Draws pictures pixel by pixel",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1051932252,
+    "name": "Alfombracitario/A-PIX_DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "A-Pix.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

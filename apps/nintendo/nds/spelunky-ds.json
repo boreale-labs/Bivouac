@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spelunky-ds",
+  "name": "SpelunkyDS",
+  "summary": "Remake of the first Spelunky: caves, traps and treasure",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 124692177,
+    "name": "dbeef/spelunky-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "spelunkyds.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

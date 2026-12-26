@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3dslgremote",
+  "name": "3DSLGremote",
+  "summary": "Remote control for LG televisions",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 573816679,
+    "name": "ali-raheem/3dsLGremote"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

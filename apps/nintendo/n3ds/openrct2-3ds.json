@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openrct2-3ds",
+  "name": "OpenRCT2 CE",
+  "summary": "Plays RollerCoaster Tycoon 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1422003573,
+    "name": "UhtredOfBamburg/OpenRCT2-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "openrct2.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of RollerCoaster Tycoon 2 (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

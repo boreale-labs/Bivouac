@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "corbenik-updater",
+  "name": "Corbenik CFW Updater",
+  "summary": "Updates the Corbenik custom firmware",
+  "category": "system",
+  "repository": {
+    "id": 60563131,
+    "name": "gnmmarechal/corbenik-updater"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "corbenikupdater*_BGM.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author no longer works on it.",
+  "reviewed": "2026-12-26"
+}

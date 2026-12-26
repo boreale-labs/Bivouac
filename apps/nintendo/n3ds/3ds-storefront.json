@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3ds-storefront",
+  "name": "3DS Storefront",
+  "summary": "Downloads files from the shop windows that people set up",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1120805866,
+    "name": "Drake-Rochelle/3DS-Storefront"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS-Storefront.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

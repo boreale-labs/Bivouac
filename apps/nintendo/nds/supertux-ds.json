@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "supertux-ds",
+  "name": "SuperTux DS",
+  "summary": "Platform game with the penguin Tux",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 561504287,
+    "name": "headshot2017/supertux-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "supertux-ds.7z",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author says it is unfinished and will stay so.",
+  "reviewed": "2026-12-26"
+}

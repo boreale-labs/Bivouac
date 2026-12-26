@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "balloon-pop-ds",
+  "name": "Balloon Pop DS",
+  "summary": "Pop balloons with the stylus",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1233848522,
+    "name": "Warioware64/Balloon-Pop-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "balloon-touch-ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

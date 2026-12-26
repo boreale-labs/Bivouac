@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tweebbo-3ds",
+  "name": "Tweebbo",
+  "summary": "Online hotel with rooms to furnish, pets and small games",
+  "category": "games",
+  "repository": {
+    "id": 1418113317,
+    "name": "Tweebbo/tweebbo-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tweebbo.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

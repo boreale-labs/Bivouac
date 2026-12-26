@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pocket-monitor-3ds",
+  "name": "Pocket Monitor",
+  "summary": "Turns the console into a second screen for a computer",
+  "category": "streaming",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1507944438,
+    "name": "loxivit/pocket-monitor"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pocket-monitor.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

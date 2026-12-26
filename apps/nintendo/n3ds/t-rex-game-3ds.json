@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "t-rex-game-3ds",
+  "name": "T-Rex Game 3DS",
+  "summary": "The running dinosaur game of Chrome",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 861951284,
+    "name": "BlyZeDev/T-Rex-Game-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TRexGame.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

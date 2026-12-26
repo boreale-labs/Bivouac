@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "breadbox-3ds",
+  "name": "BreadBox",
+  "summary": "Plays PlayStation, Game Boy, Game Boy Advance and NES games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation",
+    "emulator-game-boy",
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1432788252,
+    "name": "BreadChaser/BreadBox"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "BreadBox.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

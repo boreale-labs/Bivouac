@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jedecheck",
+  "name": "JEDECheck",
+  "summary": "Reads what a DS cartridge says of its save memory",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 148821102,
+    "name": "FlagBrew/JEDECheck"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "JEDECheck.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stuck-pixel-fixer-3ds",
+  "name": "Stuck Pixel Fixer",
+  "summary": "Flashes colours to try to free a stuck pixel",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 173740275,
+    "name": "harrisonmg/SPF"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SPF.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

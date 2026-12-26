@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "meets-on-3ds",
+  "name": "Meets-On-3DS",
+  "summary": "Runs the Tamagotchi Meets and ON",
+  "category": "emulators",
+  "purposes": [
+    "emulator-tamagotchi"
+  ],
+  "repository": {
+    "id": 1415719549,
+    "name": "maaartennn/Meets-On-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Meets-On-3DS-Experimental.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

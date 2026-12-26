@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "g-3ds",
+  "name": "G-3DS",
+  "summary": "Play with boxes, barrels and balls, in the manner of Garry's Mod",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1198990700,
+    "name": "Animalino5/G-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "G3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

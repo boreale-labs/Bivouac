@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pokestride",
+  "name": "PokeStride",
+  "summary": "Turns the console into a Pokéwalker",
+  "category": "emulators",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1279599271,
+    "name": "edgarburgues/pokestride"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pokeStride.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "You supply the Pokéwalker's own program yourself.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-26"
+}

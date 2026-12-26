@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jetski-3ds",
+  "name": "JETSKI 3DS",
+  "summary": "Jet ski game made in a weekend",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 79713038,
+    "name": "miltoncandelero/JETSKI-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "jetski3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

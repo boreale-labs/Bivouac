@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tmn3ds",
+  "name": "TMN3DS",
+  "summary": "Plays Teenage Mutant Ninja Turtles: Shredder's Revenge with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1403467059,
+    "name": "LiamTrader43/TMN3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TMN3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Teenage Mutant Ninja Turtles: Shredder's Revenge (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

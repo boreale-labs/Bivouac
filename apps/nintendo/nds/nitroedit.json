@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nitroedit",
+  "name": "NitroEdit",
+  "summary": "Edits DS games on the console itself",
+  "category": "files",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 384439601,
+    "name": "XorTroll/NitroEdit"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NitroEdit.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

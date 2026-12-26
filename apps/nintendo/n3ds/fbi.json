@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fbi",
+  "name": "FBI",
+  "summary": "Installs apps from the SD card or a QR code, and manages files and saves",
+  "category": "files",
+  "purposes": [
+    "title-manager",
+    "package-installer",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 820096863,
+    "name": "Steveice10/FBI"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FBI.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

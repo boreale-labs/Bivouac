@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3d-glasses-3ds",
+  "name": "3D Glasses",
+  "summary": "Turns the console into a pair of 3D glasses",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 560253083,
+    "name": "JeffRuLz/3DS-3D-Glasses"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DGlasses.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It does not work on a 2DS, which has no 3D. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

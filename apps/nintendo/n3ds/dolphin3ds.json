@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dolphin3ds",
+  "name": "Dolphin3DS",
+  "summary": "GameCube and Wii emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
+  "repository": {
+    "id": 1505348267,
+    "name": "adh64/Dolphin3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Dolphin3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author warns that some games are slow.",
+  "reviewed": "2026-12-26"
+}

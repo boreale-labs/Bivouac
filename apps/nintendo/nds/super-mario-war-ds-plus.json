@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "super-mario-war-ds-plus",
+  "name": "Super Mario War DS+",
+  "summary": "Fan game: several Marios jump on each other's heads",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1474965456,
+    "name": "nomingal/SuperMarioWarDSPlus"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "smwds+.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}
