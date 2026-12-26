@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dolphin-remote",
+  "name": "Dolphin Remote",
+  "summary": "Controls Dolphin's controllers and playback",
+  "repository": {
+    "id": 1182732717,
+    "name": "Ma-Rang/dolphin-remote-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Dolphin_Remote.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "Dolphin"
+}

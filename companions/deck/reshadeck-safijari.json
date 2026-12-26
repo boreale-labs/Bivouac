@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "reshadeck-safijari",
+  "name": "Reshadeck",
+  "summary": "Applies ReShade effects to the whole screen",
+  "repository": {
+    "id": 732241915,
+    "name": "safijari/Reshadeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "store": true
+}

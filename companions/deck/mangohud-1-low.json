@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "mangohud-1-low",
+  "name": "MangoHud 1% Low",
+  "summary": "Adds the lowest frame rates to the performance overlay",
+  "repository": {
+    "id": 1488716878,
+    "name": "lumen-tools/MangoHud-1-Percent-Low"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "MangoHud-1-Percent-Low.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

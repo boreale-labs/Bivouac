@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-progress-tracker",
+  "name": "Deck Progress Tracker",
+  "summary": "Marks games as played or finished, from achievements and play time",
+  "repository": {
+    "id": 1152775614,
+    "name": "maroun2/deck-progress-tracker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-progress-tracker.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

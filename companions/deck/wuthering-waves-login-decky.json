@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wuthering-waves-login-decky",
+  "name": "Wuthering Waves Login Decky",
+  "summary": "Centers the login window of Wuthering Waves",
+  "repository": {
+    "id": 1504059064,
+    "name": "jairoki/Wuthering-Waves-Login-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Wuthering-Waves-Login-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

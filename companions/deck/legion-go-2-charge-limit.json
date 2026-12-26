@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-go-2-charge-limit",
+  "name": "Legion Go 2 Charge Limit",
+  "summary": "Limits the battery charge of the Legion Go 2",
+  "repository": {
+    "id": 1437651453,
+    "name": "WilliamG007/legion-go2-charge-limit"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionGo2ChargeLimit.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

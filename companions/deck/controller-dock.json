@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "controller-dock",
+  "name": "Controller Dock",
+  "summary": "Turns the console's own controls off with an external controller",
+  "repository": {
+    "id": 755197158,
+    "name": "TacticalLaptopBag/decky-controller-dock"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Controller.Dock.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its author no longer maintains it",
+  "root": true
+}

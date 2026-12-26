@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "drivelabel",
+  "name": "DriveLabel",
+  "summary": "Shows on which drive each game is installed",
+  "repository": {
+    "id": 1414396842,
+    "name": "DavidDeNicola/decky-drive-label"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DriveLabel.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

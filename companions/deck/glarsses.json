@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glarsses",
+  "name": "glARsses",
+  "summary": "Virtual screens for XR glasses",
+  "repository": {
+    "id": 1440487765,
+    "name": "roodzofatoz/glarsses"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-glarsses.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

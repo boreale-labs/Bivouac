@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "playcount",
+  "name": "PlayCount",
+  "summary": "Shows how many people are playing each game",
+  "repository": {
+    "id": 909504263,
+    "name": "itsOwen/playcount-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PlayCount.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

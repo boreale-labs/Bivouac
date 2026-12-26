@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "muradeck",
+  "name": "MuraDeck",
+  "summary": "Corrects uneven patches on the screens of some OLED models",
+  "repository": {
+    "id": 981180658,
+    "name": "Moonveil-Kanata/MuraDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "MuraDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

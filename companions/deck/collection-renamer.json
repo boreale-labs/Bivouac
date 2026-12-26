@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "collection-renamer",
+  "name": "Collection Renamer",
+  "summary": "Renames Steam collections",
+  "repository": {
+    "id": 1432639078,
+    "name": "Infiresu/Collection-Renamer-for-Steam-Deck-"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "collection-renamer-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-time",
+  "name": "Decky Time",
+  "summary": "Shows the time over the game",
+  "repository": {
+    "id": 1499270364,
+    "name": "smurfxx/decky-time"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-time-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

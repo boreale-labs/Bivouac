@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "video-uploader",
+  "name": "Video Uploader",
+  "summary": "Turns game recordings into videos and sends them to YouTube",
+  "repository": {
+    "id": 1184748757,
+    "name": "SootyOwl/decky-video-uploader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-video-uploader.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "root": true
+}

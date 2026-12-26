@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "add-non-steam-games",
+  "name": "Add Non-Steam Games",
+  "summary": "Adds games from outside Steam to the library",
+  "repository": {
+    "id": 1330076979,
+    "name": "danielcamilo1/decky-add-non-steam-games"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Add-Non-Steam-Games-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

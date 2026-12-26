@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "moondeck",
+  "name": "MoonDeck",
+  "summary": "Streams Steam games from a computer with Moonlight",
+  "repository": {
+    "id": 524736456,
+    "name": "MoonDeckTeam/moondeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "needs": "MoonDeck Buddy on the computer",
+  "store": true
+}

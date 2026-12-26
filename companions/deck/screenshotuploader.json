@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "screenshotuploader",
+  "name": "ScreenshotUploader",
+  "summary": "Sends new screenshots to a server",
+  "repository": {
+    "id": 700352929,
+    "name": "codehz/DeckScreenshotManager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

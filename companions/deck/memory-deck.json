@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "memory-deck",
+  "name": "Memory Deck",
+  "summary": "Finds and changes values in the memory of a running game",
+  "repository": {
+    "id": 541253019,
+    "name": "CameronRedmore/memory-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "root": true,
+  "store": true
+}

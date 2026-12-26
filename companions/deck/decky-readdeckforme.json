@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-readdeckforme",
+  "name": "Decky-ReadDeckForMe",
+  "summary": "Reads the text on the screen out loud",
+  "repository": {
+    "id": 936690715,
+    "name": "szhshp/Decky-ReadDeckForMe"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-rifm.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

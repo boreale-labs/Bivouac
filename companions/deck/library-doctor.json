@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "library-doctor",
+  "name": "Library Doctor",
+  "summary": "Repairs and cleans the shortcuts of games outside Steam",
+  "repository": {
+    "id": 1470341091,
+    "name": "nch0083/decky-library-doctor"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LibraryDoctor-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

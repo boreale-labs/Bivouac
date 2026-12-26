@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vkiframes",
+  "name": "vkIFrames",
+  "summary": "Adds frame generation to games, without another program",
+  "repository": {
+    "id": 1439773402,
+    "name": "Senor-F/vkIFrames"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "vkIFrames-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

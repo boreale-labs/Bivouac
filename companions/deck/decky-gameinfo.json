@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-gameinfo",
+  "name": "decky-GameInfo",
+  "summary": "Shows lowest prices and Game Pass on the store pages",
+  "repository": {
+    "id": 1476084231,
+    "name": "jmac1990cn/Decky-Gameinfo"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-GameInfo.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores",
+  "know": "Its interface is in Chinese"
+}

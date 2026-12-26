@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jimmys-magic-optimiser",
+  "name": "Jimmy's Magic Optimiser",
+  "summary": "Sets launch options and system settings by itself",
+  "repository": {
+    "id": 1157843900,
+    "name": "bellyokelly-ship-it/Jimmys-Magic-Optimiser"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "jimmys-magic-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ce-decky",
+  "name": "CE Decky",
+  "summary": "Manages Cheat Engine tables from game mode",
+  "repository": {
+    "id": 1370530674,
+    "name": "goooroooX/CE-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CE-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

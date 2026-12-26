@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "couchlink",
+  "name": "CouchLink",
+  "summary": "Wakes the computer before Remote Play and puts it back to sleep",
+  "repository": {
+    "id": 1346204156,
+    "name": "Nico8324/CouchLink"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CouchLink.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "root": true
+}

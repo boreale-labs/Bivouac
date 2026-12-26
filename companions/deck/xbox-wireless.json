@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox-wireless",
+  "name": "Xbox Wireless",
+  "summary": "Pairs Xbox wireless controllers and shows their battery",
+  "repository": {
+    "id": 1443932311,
+    "name": "HK-Decky-Plugins/Xbox-Wireless"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "XboxWireless.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "needs": "The xone driver",
+  "root": true
+}

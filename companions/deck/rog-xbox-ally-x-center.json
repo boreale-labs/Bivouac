@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rog-xbox-ally-x-center",
+  "name": "ROG Xbox Ally X Center",
+  "summary": "Lights, battery and performance settings for the ROG Xbox Ally X",
+  "repository": {
+    "id": 1176086680,
+    "name": "VitProg/allycenter"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "allycenter-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gkinto-download-helper",
+  "name": "GKinto Download Helper",
+  "summary": "Downloads files from a direct link",
+  "repository": {
+    "id": 1358336887,
+    "name": "guodong168888-sudo/gkinto-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "gkinto-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

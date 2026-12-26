@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nonsteam-artwork-finder",
+  "name": "NonSteam Artwork Finder",
+  "summary": "Finds pictures for games from outside Steam",
+  "repository": {
+    "id": 1510927002,
+    "name": "nch0083/non-stean-artwork-finder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NonSteamArtworkFinder.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

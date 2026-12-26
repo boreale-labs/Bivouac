@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-timer",
+  "name": "Decky Timer",
+  "summary": "Shows timers over the game",
+  "repository": {
+    "id": 1464531523,
+    "name": "powange/decky-timer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-timer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vpn-decky-darkwolf3411",
+  "name": "VPN Decky",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "repository": {
+    "id": 1313804028,
+    "name": "darkwolf3411/vpn-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "vpn-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

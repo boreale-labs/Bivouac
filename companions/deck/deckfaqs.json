@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckfaqs",
+  "name": "DeckFAQs",
+  "summary": "Reads GameFAQs guides while playing",
+  "repository": {
+    "id": 505835575,
+    "name": "hulkrelax/deckfaqs"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckfaqs.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

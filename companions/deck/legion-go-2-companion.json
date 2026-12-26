@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-go-2-companion",
+  "name": "Legion Go 2 Companion",
+  "summary": "Power, fan, light and button settings for the Legion Go 2",
+  "repository": {
+    "id": 1357622209,
+    "name": "Rayekkk/LegionGo2Companion"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionGo2Companion-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

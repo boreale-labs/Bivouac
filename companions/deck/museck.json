@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "museck",
+  "name": "Museck",
+  "summary": "Plays music from Plex, Jellyfin, Navidrome and other servers",
+  "repository": {
+    "id": 1138629916,
+    "name": "Nezreka/Museck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "store": true
+}

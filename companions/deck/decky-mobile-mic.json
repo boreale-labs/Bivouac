@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-mobile-mic",
+  "name": "Decky Mobile Mic",
+  "summary": "Uses a phone as a wireless microphone",
+  "repository": {
+    "id": 1482712955,
+    "name": "Cobesz/decky-mobile-mic"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-mobile-mic-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

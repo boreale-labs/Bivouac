@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "playtime",
+  "name": "PlayTime",
+  "summary": "Counts play time, with weekly and monthly reports",
+  "repository": {
+    "id": 894713765,
+    "name": "0u73r-h34v3n/SDH-PlayTime"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDH-PlayTime-nightly.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "amnezia-deck",
+  "name": "Amnezia Deck",
+  "summary": "Connects to an AmneziaWG VPN",
+  "repository": {
+    "id": 1393788116,
+    "name": "Algorithm0/AmneziaVPN-DeckyLoader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Amnezia.Deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

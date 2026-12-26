@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vkfgr",
+  "name": "VKFGR",
+  "summary": "Adds frame generation to games on any graphics card",
+  "repository": {
+    "id": 1495146583,
+    "name": "IoannesC/VKFGR"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "VKFGR-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

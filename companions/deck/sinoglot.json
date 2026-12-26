@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sinoglot",
+  "name": "Sinoglot",
+  "summary": "Translates Decky plugins into Chinese",
+  "repository": {
+    "id": 1493931993,
+    "name": "jingzhanshi-lgtm/Sinoglot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Sinoglot.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "know": "Its interface is in Chinese",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpd-wincontrol",
+  "name": "GPD-WinControl",
+  "summary": "Button and light settings for GPD consoles",
+  "repository": {
+    "id": 765403427,
+    "name": "honjow/GPD-WinControl"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GPD-WinControl.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

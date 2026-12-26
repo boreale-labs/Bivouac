@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-lsfg-vk",
+  "name": "Decky LSFG-VK",
+  "summary": "Adds the frame generation of Lossless Scaling to games",
+  "repository": {
+    "id": 1017951687,
+    "name": "xXJSONDeruloXx/decky-lsfg-vk"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.LSFG-VK.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "Lossless Scaling, bought on Steam",
+  "store": true
+}

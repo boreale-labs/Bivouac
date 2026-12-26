@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "library-preview",
+  "name": "Library Preview",
+  "summary": "Shows trailers and details next to the selected game",
+  "repository": {
+    "id": 1476762543,
+    "name": "MatthewJohnstonDev/decky-library-preview"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-library-preview.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

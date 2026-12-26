@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "workbuddy",
+  "name": "WorkBuddy",
+  "summary": "Chats with WorkBuddy from game mode",
+  "repository": {
+    "id": 1475823207,
+    "name": "wann1216/workbuddy-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "workbuddy-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

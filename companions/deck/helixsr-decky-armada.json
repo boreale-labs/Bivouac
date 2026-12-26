@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "helixsr-decky-armada",
+  "name": "HelixSR Decky Armada",
+  "summary": "Sets up HelixSR for one game on the AYN Odin 3",
+  "repository": {
+    "id": 1416042114,
+    "name": "dawoodtogoo2020-code/HelixSR-Decky-Armada"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HelixSR-Decky-Armada-*-adreno-preview.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

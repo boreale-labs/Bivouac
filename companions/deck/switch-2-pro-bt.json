@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "switch-2-pro-bt",
+  "name": "Switch 2 Pro BT",
+  "summary": "Pairs the Switch 2 Pro Controller over Bluetooth",
+  "repository": {
+    "id": 1494017169,
+    "name": "kevinportella/decky-switch2-pro-bt"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "switch2-pro-bt.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its interface is in Portuguese",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "allyfancontrol",
+  "name": "AllyFanControl",
+  "summary": "Fan curves for the ROG Ally",
+  "repository": {
+    "id": 1286355277,
+    "name": "PedroReyVarela/AllyFanControl-"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AllyFanControl-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

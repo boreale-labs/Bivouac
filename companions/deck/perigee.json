@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "perigee",
+  "name": "Perigee",
+  "summary": "Adds the apps of a Moonshine computer to the library",
+  "repository": {
+    "id": 1325867111,
+    "name": "lutyjj/perigee"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "perigee.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

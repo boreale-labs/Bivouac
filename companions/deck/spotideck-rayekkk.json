@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spotideck-rayekkk",
+  "name": "SpotiDeck",
+  "summary": "Controls Spotify from the quick access menu",
+  "repository": {
+    "id": 1359502996,
+    "name": "Rayekkk/SpotiDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SpotiDeck-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "needs": "A Spotify Premium account"
+}

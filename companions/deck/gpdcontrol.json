@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpdcontrol",
+  "name": "GpdControl",
+  "summary": "Button and light settings for GPD consoles",
+  "repository": {
+    "id": 754710553,
+    "name": "aarron-lee/GpdControl"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GpdControl.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

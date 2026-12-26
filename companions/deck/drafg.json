@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drafg",
+  "name": "DraFG",
+  "summary": "Sets up DraFG frame generation",
+  "repository": {
+    "id": 1414448847,
+    "name": "DraskeLabs/drafg-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DraFG.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "DraFG, from Steam"
+}

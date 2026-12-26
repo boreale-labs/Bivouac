@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yomideck",
+  "name": "YomiDeck",
+  "summary": "Sends screenshots to YomiLLM, for learning Japanese",
+  "repository": {
+    "id": 1345951759,
+    "name": "m1kuk1m/decky-yomi-sync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-yomi-sync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "needs": "YomiLLM"
+}

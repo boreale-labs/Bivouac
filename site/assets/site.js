@@ -41,7 +41,16 @@
 
   // The tile of the homebrew opened goes to its sheet, and back.
   const tiles = (inside) => {
-    if (page === "sheet") return;                   // Its own tile has the name already.
+    if (page === "sheet") {
+      // From one sheet to another, the tile pressed takes the name that its own has until then.
+      for (const link of all(".near a, .app-what a", inside)) {
+        link.addEventListener("click", () => {
+          for (const tile of all(".tile")) tile.style.viewTransitionName = "none";
+          (link.closest(".app") ?? link).querySelector(".tile").style.viewTransitionName = "tile";
+        });
+      }
+      return;
+    }
     for (const link of all(".app-what a", inside)) {
       link.addEventListener("click", () => {
         for (const tile of all(".app .tile")) tile.style.viewTransitionName = "";
@@ -50,58 +59,76 @@
     }
   };
 
-  // A capture, whole, over the page: the arrows, the keys or a finger go to the next one, a press beside it closes it.
+  // The captures, whole, over the page: a row that a finger, the arrows or the keys move; a press beside one closes it.
   const captures = (inside) => {
     const shots = inside.querySelector("#shots");
     const links = shots ? all("a.shot", shots) : [];
     if (!links.length || !window.HTMLDialogElement) return;
-    const viewer = document.createElement("dialog");
-    const picture = document.createElement("img");
-    const said = document.createElement("div");
+    const make = (name, more = {}) => Object.assign(document.createElement(name), more);
+    const viewer = make("dialog", { className: "viewer" });
+    const row = make("ul");
+    const count = make("p", { className: "count" });
     const button = (name, sign, press) => {
-      const one = document.createElement("button");
-      one.type = "button";
-      one.className = name;
-      one.textContent = sign;
+      const one = make("button", { type: "button", className: name, textContent: sign });
       one.setAttribute("aria-label", shots.dataset[name]);
       one.addEventListener("click", press);
       return one;
     };
-    let at = 0;
-    let from = null;
-    const show = (index) => {
-      at = (index + links.length) % links.length;
-      const small = links[at].firstElementChild;
-      const facts = links[at].nextElementSibling;
-      // The small one, already here, holds the place until the whole one is.
-      picture.style.backgroundImage = `url("${small.currentSrc || small.src}")`;
-      picture.removeAttribute("src");
-      Object.assign(picture, { alt: small.alt, width: small.getAttribute("width"), height: small.getAttribute("height"), src: links[at].href });
-      said.replaceChildren(...(facts ? [facts.cloneNode(true)] : []));
-      viewer.setAttribute("aria-label", small.alt);
-    };
-    viewer.className = "viewer";
-    viewer.append(picture, said, button("close", "×", () => viewer.close()));
-    if (links.length > 1) viewer.append(button("before", "‹", () => show(at - 1)), button("next", "›", () => show(at + 1)));
-    document.body.append(viewer);
-    viewer.addEventListener("click", (event) => {
-      if (event.target === viewer) viewer.close();
+    const pictures = links.map((link) => {
+      const small = link.firstElementChild;
+      const place = make("li");
+      const picture = make("img", { alt: small.alt, decoding: "async" });
+      picture.width = small.getAttribute("width");
+      picture.height = small.getAttribute("height");
+      const facts = link.nextElementSibling;
+      place.append(picture, ...(facts ? [facts.cloneNode(true)] : []));
+      row.append(place);
+      return picture;
     });
+    const steps = links.length > 1 ? [button("before", "‹", () => go(at - 1)), button("next", "›", () => go(at + 1))] : [];
+    let at = 0;
+    const show = (index) => {
+      at = index;
+      viewer.setAttribute("aria-label", pictures[at].alt);
+      count.textContent = links.length > 1 ? `${at + 1} / ${links.length}` : "";
+      steps.forEach((step, side) => { step.disabled = side ? at === links.length - 1 : at === 0; });
+      // The one looked at and those beside it; the small ones, already here, hold their place until then.
+      for (const near of [at, at + 1, at - 1]) {
+        const picture = pictures[near];
+        if (!picture || picture.src) continue;
+        const small = links[near].firstElementChild;
+        picture.style.backgroundImage = `url("${small.currentSrc || small.src}")`;
+        picture.src = links[near].href;
+      }
+    };
+    const go = (index, smooth = true) => {
+      if (index < 0 || index >= links.length) return;
+      row.scrollTo({ left: row.clientWidth * index, behavior: smooth && !still.matches ? "smooth" : "instant" });
+      show(index);
+    };
+    row.addEventListener("scroll", () => {
+      const seen = Math.round(row.scrollLeft / row.clientWidth);
+      if (viewer.open && seen !== at && pictures[seen]) show(seen);
+    }, { passive: true });
+    viewer.append(row, count, button("close", "×", () => viewer.close()), ...steps);
+    document.body.append(viewer);
+    viewer.addEventListener("click", (event) => { if (!event.target.closest("img, p, button")) viewer.close(); });
     viewer.addEventListener("keydown", (event) => {
       const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      if (step) show(at + step);
+      if (step) { event.preventDefault(); go(at + step); }
     });
-    viewer.addEventListener("touchstart", (event) => { from = event.touches.length === 1 ? event.touches[0].clientX : null; }, { passive: true });
-    viewer.addEventListener("touchend", (event) => {
-      const moved = from === null ? 0 : event.changedTouches[0].clientX - from;
-      from = null;
-      if (Math.abs(moved) > 48 && links.length > 1) show(at + (moved < 0 ? 1 : -1));
-    });
+    // The capture pressed grows into its whole self, and the one left goes back to its place.
+    const from = (picture, change, to) => {
+      if (!document.startViewTransition || still.matches) { change(); return; }
+      picture.style.viewTransitionName = "shot";
+      document.startViewTransition(() => { picture.style.viewTransitionName = ""; change(); to().style.viewTransitionName = "shot"; })
+        .finished.finally(() => { to().style.viewTransitionName = ""; });
+    };
+    viewer.addEventListener("close", () => links[at].focus({ preventScroll: true }));
     links.forEach((link, index) => link.addEventListener("click", (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
       event.preventDefault();
-      show(index);
-      viewer.showModal();
+      from(link.firstElementChild, () => { viewer.showModal(); go(index, false); }, () => pictures[index]);
     }));
   };
 

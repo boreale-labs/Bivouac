@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cachyos-update-bertonha",
+  "name": "CachyOS Update",
+  "summary": "Updates CachyOS from game mode",
+  "repository": {
+    "id": 1238043729,
+    "name": "bertonha/decky-cachy-update"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-cachy-update.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "CachyOS"
+}

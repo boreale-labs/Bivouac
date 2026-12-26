@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wifidiagnostic",
+  "name": "WiFiDiagnostic",
+  "summary": "Watches Wi-Fi quality and repairs the connection",
+  "repository": {
+    "id": 1030894973,
+    "name": "WanderingxLotus/WiFiDiagnostic"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WiFiDiagnostic.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

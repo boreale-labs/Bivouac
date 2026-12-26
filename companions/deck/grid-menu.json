@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "grid-menu",
+  "name": "Grid Menu",
+  "summary": "Shows Decky plugins in a grid",
+  "repository": {
+    "id": 1398736360,
+    "name": "D3SOX/decky-grid-menu"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-grid-menu-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

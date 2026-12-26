@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps5-hardware-control",
+  "name": "PS5 Hardware Control",
+  "summary": "Sets the fan, clocks and lights of a PlayStation 5 running Linux",
+  "repository": {
+    "id": 1428659201,
+    "name": "NotHavocc/ps5-hwcon-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ps5-hwcon-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

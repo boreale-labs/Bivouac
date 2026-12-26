@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tailscale-control-liouly",
+  "name": "Tailscale Control",
+  "summary": "Controls Tailscale on Armada OS consoles",
+  "repository": {
+    "id": 1382985744,
+    "name": "liouly/Decky-TailscaleControl-ARM64"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-TailscaleControl-ARM64-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

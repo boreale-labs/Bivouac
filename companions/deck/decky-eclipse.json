@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-eclipse",
+  "name": "Decky Eclipse",
+  "summary": "Installs a set of performance mods for Eclipse",
+  "repository": {
+    "id": 1433314948,
+    "name": "sunim87/decky-eclipse"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Eclipse-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Its interface is in Korean"
+}

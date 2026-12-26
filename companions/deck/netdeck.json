@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "netdeck",
+  "name": "NetDeck",
+  "summary": "Creates a hotspot, shares internet and changes the network address",
+  "repository": {
+    "id": 1062192516,
+    "name": "fewtarius/NetDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NetDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

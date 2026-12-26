@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gameartwork",
+  "name": "GameArtwork",
+  "summary": "Finds pictures for games in several databases",
+  "repository": {
+    "id": 1439613531,
+    "name": "mops1k/decky-gameartwork"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GameArtwork-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

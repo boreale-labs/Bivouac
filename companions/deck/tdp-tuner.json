@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tdp-tuner",
+  "name": "TDP Tuner",
+  "summary": "Finds the lowest power that keeps the wanted frame rate",
+  "repository": {
+    "id": 1441915498,
+    "name": "sidharthify/DeckyTDPTuner"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyTDPTuner-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

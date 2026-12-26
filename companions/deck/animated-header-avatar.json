@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "animated-header-avatar",
+  "name": "Animated Header Avatar",
+  "summary": "Animates the avatar in the top bar",
+  "repository": {
+    "id": 1480023400,
+    "name": "WondrousAtelier/decky-animated-header-avatar"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "animated-header-avatar-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cpu-governor-toggle",
+  "name": "CPU Governor Toggle",
+  "summary": "Switches the processor between performance and saving",
+  "repository": {
+    "id": 1322328714,
+    "name": "j0shm1lls/decky-cpu-governor-toggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CPU-Governor-Toggle-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

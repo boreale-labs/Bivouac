@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bluetooth-speaker",
+  "name": "Bluetooth Speaker",
+  "summary": "Turns the console into a Bluetooth speaker",
+  "repository": {
+    "id": 1473036157,
+    "name": "fotlim/decky-bt-speaker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-bt-speaker.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

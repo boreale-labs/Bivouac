@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckybatteryhealth",
+  "name": "DeckyBatteryHealth",
+  "summary": "Shows the health of the battery",
+  "repository": {
+    "id": 945668061,
+    "name": "koda-git/DeckyBatteryHealth"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyBatteryHealth-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

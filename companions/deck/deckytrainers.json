@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckytrainers",
+  "name": "DeckyTrainers",
+  "summary": "Turns Cheat Engine tables into trainers",
+  "repository": {
+    "id": 1332261037,
+    "name": "raygunjohn/decky-trainers"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyTrainers.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

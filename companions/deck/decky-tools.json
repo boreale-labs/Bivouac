@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-tools",
+  "name": "Decky Tools",
+  "summary": "Downloads and manages Proton versions",
+  "repository": {
+    "id": 1413158869,
+    "name": "jinzhongjia/decky-tools"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.Tools.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "clarifydeck",
+  "name": "ClarifyDeck",
+  "summary": "Shows small game texts in larger letters",
+  "repository": {
+    "id": 1282750437,
+    "name": "Amooomo/Clarifydeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ClarifyDeck-v*-SteamDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

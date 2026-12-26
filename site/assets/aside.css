@@ -40,7 +40,19 @@
 .aside-rest[open] > summary { display: none; }
 .aside-rest > .asides { margin-top: 12px; }
 .aside-note { display: flex; align-items: center; max-width: 60rem; margin: 0 0 24px; padding: 14px 18px; border-radius: var(--round-card); background: var(--surface); font-weight: 500; }
+/* The Steam Deck's plugins: their purposes, then every name. */
+.kinds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.section-head + .kinds { margin-top: 26px; }
+.kinds a { display: grid; gap: 4px; height: 100%; padding: 20px 22px; border-radius: var(--round-card); background: var(--surface); color: var(--text); text-decoration: none; }
+.kinds li:only-child { grid-column: 1 / -1; }
+.kinds strong { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
+.kinds :is(span, small) { color: var(--muted); font-size: 1rem; }
+.plugins .names li { display: block; padding: 6px 0 12px; }
+.plugins .names p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
+@media (hover: hover) { .kinds a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
+#projects > .kinds { margin-bottom: 28px; }
 @media (max-width: 37.5em) {
+  .kinds a { padding: 16px 18px; border-radius: 22px; }
   .aside-all { gap: 32px; margin-top: 26px; }
   .asides, .aside-rest > .asides { gap: 8px; } .aside-rest > :is(summary, .asides) { margin-top: 8px; }
   .aside summary { padding: 12px 14px; gap: 12px; } .aside-in { padding: 2px 14px 16px; }

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-ai",
+  "name": "Deck AI",
+  "summary": "Controls Codex from game mode",
+  "repository": {
+    "id": 1438270686,
+    "name": "ivshalenko/codex-steamdeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-ai-*-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-compat-loader",
+  "name": "Decky Compat Loader",
+  "summary": "Installs Proton and Android tools on ARM consoles",
+  "repository": {
+    "id": 1467914461,
+    "name": "evoluketion/decky-compat-loader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-compat-loader-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

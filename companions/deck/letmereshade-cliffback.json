@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "letmereshade-cliffback",
+  "name": "LetMeReShade",
+  "summary": "Adds ReShade effects to games",
+  "repository": {
+    "id": 1070065955,
+    "name": "Cliffback/LetMeReShade"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LetUsReShade_v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

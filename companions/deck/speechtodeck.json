@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "speechtodeck",
+  "name": "SpeechToDeck",
+  "summary": "Writes down speech and copies it, without internet",
+  "repository": {
+    "id": 1373671601,
+    "name": "rusagent/SpeechToDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SpeechToDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

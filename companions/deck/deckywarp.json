@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckywarp",
+  "name": "DeckyWARP",
+  "summary": "Installs Cloudflare WARP and turns it on and off",
+  "repository": {
+    "id": 1334809242,
+    "name": "LamPPKK/DeckyWARP"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyWARP.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

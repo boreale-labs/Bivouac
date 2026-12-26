@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-terminal",
+  "name": "Decky Terminal",
+  "summary": "Full-screen terminal made for the controller",
+  "repository": {
+    "id": 677908068,
+    "name": "Alex4386/decky-terminal"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-terminal.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

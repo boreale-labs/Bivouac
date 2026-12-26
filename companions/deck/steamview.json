@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamview",
+  "name": "SteamView",
+  "summary": "Plays a short video of the selected game",
+  "repository": {
+    "id": 1338952405,
+    "name": "nabizzlesjj/steamview"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamView-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

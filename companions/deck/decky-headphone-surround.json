@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-headphone-surround",
+  "name": "Decky Headphone Surround",
+  "summary": "Surround sound for headphones",
+  "repository": {
+    "id": 1441122647,
+    "name": "lumen-tools/Decky-Headphone-Surround"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-headphone-surround.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

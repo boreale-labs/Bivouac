@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trigger-calibration",
+  "name": "Trigger Calibration",
+  "summary": "Sets the dead zone of the triggers",
+  "repository": {
+    "id": 1460496897,
+    "name": "Shushkata/Steam-Deck-Trigger-Calibration"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Trigger_Calibration_*_INSTALL.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

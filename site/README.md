@@ -26,12 +26,13 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/once.js`, `assets/sheet.js`, `assets/inflate.js` | what is written once, put in the page's language; the rest of a sheet or an author; what opens it in an old Safari |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality scale, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what changed lately, the visitor's own camp, the page for other programs |
-| `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
+| `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
-| `aside.html`, `assets/aside.js`, `assets/aside.css` | the two pages beside the catalogue: the companions, which run on something else than a console, and the lab ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
+| `aside.html`, `assets/aside.js`, `assets/aside.css` | the pages beside the catalogue: the companions, which run on something else than a console, the lab, and the Steam Deck's plugins for one purpose ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
+| `plugins.html` | the Steam Deck's plugins, at `companions/deck/`: by purpose, then every name |
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter: the authors, a console's homebrews |
@@ -71,7 +72,11 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - A list's own field, its needs and its filters are one line, which stays under the menu while the rows go by; quality, state and order open from it. Its first rows come before anything else: Where to begin and Rising are after the fifth, and leave once something is asked.
 - What is long starts short, and says how many more there are: a button, never a scroll that fills itself. Without script it is all in the page, behind `<details>`.
 - The news open on the latest seven days; each week before is behind its dates. A day shows its three most downloaded releases first. A risk's day there is the one it was noted on, and the page says "Noted": the risk itself is often older.
-- A sheet has a summary under its answer, made from the parts it has (`summary()` in `tools/sheet_page.py`). The risks and the download come before it. On a phone, what a sheet marks `tight` starts closed.
+- A sheet's first screen says what the homebrew is, for which device, its answer, its grade and what to know, then has the download and how its file is opened (`opens()` in `tools/sheet_page.py`, from what the file is; nothing when an archive does not say where its folders go).
+- Below what it does, each part of a sheet is one line that opens (`fold()` in `tools/site_parts.py`): its name, and what it comes to, so that a visitor reads the sheet without opening any. An address that names a part (`app/<id>/#quality`) opens it (`sheet.js`). The latest notes start open where a sheet has no feature nor capture to show.
+- Once the download is out of sight, the homebrew's name and a button stay under the header. The button goes straight to the file when there is one and nothing to know before it; otherwise back to the top of the sheet.
+- A sheet ends on its neighbours in the sky (`near()`): three more popular and three less, for the same need on its first device, in the order of `sky-map.js`. The star at the top and the button there lead to its own star, in the sky the visitor comes from.
+- On a phone, what a sheet marks `tight` starts closed.
 - The authors and a console's names are put by letter (`by_letter()` in `tools/site_parts.py`), with a field to find one. An author is found by the name of a homebrew of theirs too.
 - The news draw each category's tile once (`shared()` in `tools/site_art.py`): hundreds of homebrews can come in on one day, and the page has to stay under what `check_site.py` lets it load.
 - What a finger presses is 24 pixels high at least.
@@ -79,7 +84,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - It puts what a homebrew does first ([Finding by need](#finding-by-need)), then the most used. A list's own field finds the same way, on its console. What acts on the system is told in the results, after the grade. A slip of the finger is forgiven only when no word starts as it was typed.
 - `seek_<category>` in `i18n/` holds the other words a need is asked with (“backup” for the saves). Only general ones: a brand or a protocol is a fact about one homebrew, and is found in its own text. `seek_clocks` does the same for what a sheet's `touches` says a system tool changes.
 - What is looked for is never sent: it is at most in the address, after the `#`.
-- Without script, a sheet has its name, its answer, its grade, what to know before the download, its download, its source, what it does, its forks and what replaces it (in English, those like it too); an author has their homebrews, each with what it does; a list has its first rows and the page of every name; the search's button leads to the catalogue. The captures, the numbers, the scale in detail, the life, the notes and the file's facts need one, as the camp does. On a phone the file's facts start with two of them, the rest opens on demand (`sheet.js`).
+- Without script, a sheet has its name, its answer, its grade, what to know before the download, its download, its source, what it does, its forks and what replaces it (in English, those like it too); an author has their homebrews, each with what it does; a list has its first rows and the page of every name; the search's button leads to the catalogue. The captures, the numbers, the scale in detail, the life, the notes and the file's facts need one, as the camp does.
 - An author has a page from two homebrews up. With one, the name leads to the GitHub account.
 
 - A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the grade and what changes the device the least are the other orders.
@@ -114,6 +119,8 @@ On the home page the device chosen decides what follows: the find, the needs, wh
 ## Beside the catalogue
 
 The companions and the lab ([`tools/aside_page.py`](../tools/aside_page.py)) are lines that open, under the first device each is for. A device shows its two most followed ones and keeps the others behind a button, so the page stays short whatever their number. `aside.js` adds the choice of a device and of a need, twelve lines at a time; both are in the address (`companions/?console=ps5&category=saves`), and `companions/#<id>` opens one. The need is the sheet's `category`: one without it is found by its device only, and with none at all the page does not ask. Without script, everything is there, behind `<details>`.
+
+The Steam Deck's plugins are over a thousand: `companions/` only leads to them. `companions/deck/` has their purposes, then every name with a field to find one ([`assets/names.js`](assets/names.js)); each purpose has its page, `companions/deck/<category>/`, with the same lines, the most followed first.
 
 ## The sky
 

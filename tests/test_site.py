@@ -228,7 +228,6 @@ class Site(Building):
         self.assertIn('/app/torch/"', block)
         self.assertIn("Keeps &lt;its&gt; settings", block)
         self.assertEqual(block.count("<li>"), 1)
-        self.assertIn('href="#forks"', page.split('<nav class="summary"')[1].split("</nav>")[0])
         page = whole.page(out, "app/torch/")
         self.assertRegex(page, r'class="fork-of"><strong>Fork of <a href="[^"]*app/lamp/">Lamp</a></strong> <span>Keeps &lt;its&gt; settings</span>')
         self.assertNotIn('id="forks"', page)
@@ -251,18 +250,52 @@ class Site(Building):
         self.assertEqual(page.count('id="opening-title"'), 1)
 
     def test_the_files_facts_are_all_there_to_open(self):
-        block = self.sheet(app()).split('class="file-facts"')[1]
-        self.assertIn('<details class="tight" open><summary>', block)
+        block = self.sheet(app()).split('<details class="fold" id="file">')[1].split('<details class="fold"')[0]
+        self.assertIn('<span class="gist">2.4\u00a0MB</span>', block)
         self.assertIn("ab" * 32, block)
 
-    def test_the_summary_names_what_the_sheet_has_and_comes_after_the_risks(self):
+    def test_each_part_is_a_line_that_opens_after_the_risks(self):
         page = self.sheet(self.rated(risks=[self.RISK]))
-        listed = page.split('<nav class="summary"')[1].split("</nav>")[0]
-        self.assertLess(page.index('<div class="before">'), page.index('<nav class="summary"'))
-        leads = re.findall(r'href="#([\w-]+)"', listed)
-        self.assertGreater(len(leads), 1)
-        for one in leads:
+        parts = re.findall(r'<details class="fold" id="([\w-]+)"( open)?><summary><h2>[^<]+</h2>', page)
+        self.assertLess(page.index('<div class="before">'), page.index('<details class="fold"'))
+        self.assertGreater(len(parts), 3)
+        for one, opened in parts:
             self.assertEqual(page.count(f'id="{one}"'), 1, one)
+            self.assertFalse(opened, one)
+
+    def test_the_notes_are_open_where_the_sheet_shows_nothing_else(self):
+        noted = file(notes_blocks=[{"kind": "text", "spans": [{"text": "Brighter"}]}])
+        self.assertIn('id="notes" open>', self.sheet(app("lamp", noted)))
+        self.assertIn('id="notes">', self.sheet(app("lamp", noted, features=["Shines"])))
+        self.assertIn('id="notes">', self.sheet(app()))
+
+    def test_the_file_says_how_it_is_opened(self):
+        inside = lambda *paths: {**self.INSIDE, "places": [{"path": path, "size": 1} for path in paths]}   # noqa: E731
+        for one, words in ((file(), "the switch folder"), (file(name="lamp.ovl"), "switch/.overlays"),
+                           (file(name="lamp.zip", inside=inside("switch/lamp/", "README.md")), "at the root of the SD card"),
+                           (file("ps5", None, kind="elf"), "sent to the console over the network")):
+            self.assertRegex(self.sheet(app("lamp", one)), rf'<p class="opens">[^<]*{re.escape(words)}')
+        # An archive that does not say where its files go, and one nobody has read.
+        for one in (file(name="lamp.zip", inside=inside("switch/lamp/", "lamp/")), file(name="lamp.zip")):
+            self.assertNotIn('class="opens"', self.sheet(app("lamp", one)))
+
+    def test_the_download_at_hand_goes_through_what_to_know_first(self):
+        hand = lambda one: whole.read(self.build(one) / "app/lamp/sheet.json.gz")["top"]["hand"]    # noqa: E731
+        self.assertIn('href="https://github.com/example/lamp/releases/download/v2/switch.nro"', hand(app()))
+        self.assertIn('href="#opening"', hand(app(warns=["game"])))
+        self.assertIn('href="#opening"', hand(app("lamp", file(), file("ps5", None, kind="elf"))))
+
+    def test_a_sheet_has_its_neighbours_in_the_sky(self):
+        points = lambda many: {"popularity": {"points": many, "share": 1}}     # noqa: E731
+        stars = [app(f"star{at}", **points(100 - at)) for at in range(9)]
+        for one in stars:
+            one["repository"]["stars"] = 5
+        out = self.build(*stars, app("other", category="games"))
+        block = whole.page(out, "app/star4/").split('id="near"')[1].split("</section>")[0]
+        self.assertEqual(re.findall(r'<li class="low-\d"[^>]*>.*?<span>(\w+)</span>', block, re.S), [f"Star{at}" for at in range(1, 8)])
+        self.assertEqual(block.count('aria-current="page"'), 1)
+        self.assertIn('sky/?console=switch&amp;category=system#star4"', block)
+        self.assertNotIn('id="near"', whole.page(out, "app/other/"))
 
     def test_the_card_page_asks_for_nothing_by_itself(self):
         page = (self.build(app()) / "card" / "index.html").read_text(encoding="utf-8")

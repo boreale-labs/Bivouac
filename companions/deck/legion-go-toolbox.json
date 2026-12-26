@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-go-toolbox",
+  "name": "Legion Go Toolbox",
+  "summary": "Power, fan, light and button settings for the Legion Go",
+  "repository": {
+    "id": 1457212219,
+    "name": "kazzzzzzzzzzuya/LeGo-decky-toolbox"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "legion-go-toolbox.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

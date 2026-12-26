@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mtga-ru-desktop",
+  "name": "MTGA RU Desktop",
+  "summary": "Russian translation of Magic: The Gathering Arena",
+  "repository": {
+    "id": 1496829404,
+    "name": "davnozdu/mtga-ru-desktop"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "mtga-ru-steamos-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Its interface is in Russian"
+}

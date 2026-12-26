@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steamled",
+  "name": "SteamLED",
+  "summary": "Controls the light bar of a Steam Machine",
+  "repository": {
+    "id": 1313895227,
+    "name": "thesirms/SteamLED"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamLED.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

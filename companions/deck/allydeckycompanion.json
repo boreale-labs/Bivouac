@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "allydeckycompanion",
+  "name": "AllyDeckyCompanion",
+  "summary": "Power, light and battery settings for the ROG Ally",
+  "repository": {
+    "id": 853505770,
+    "name": "Emiliopg91/AllyDeckyCompanion"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AllyDeckyCompanion.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

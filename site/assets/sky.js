@@ -271,6 +271,8 @@ function choose(at, keyboard = false) {
   marks.append(element("span", "", Object.keys(app.consoles).map((key) => facts.consoles[key]).join(", ")));
   const to = element("p", "sky-to"), sheet = element("a", "button primary", words.sheet);
   sheet.href = link.href;
+  // The sheet leads back to this star, in this same sky.
+  for (const way of [link, sheet]) way.addEventListener("click", () => { try { sessionStorage.setItem("bivouac-sky", console_); } catch { /* Not kept. */ } });
   to.append(sheet, step(-1, "‹", words.before), step(1, "›", words.next));
   panel.replaceChildren(head, about, marks, to);
   panel.hidden = false;

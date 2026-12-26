@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "isthereanydeal-for-deck",
+  "name": "IsThereAnyDeal for Deck",
+  "summary": "Shows IsThereAnyDeal prices on the store pages",
+  "repository": {
+    "id": 782678151,
+    "name": "JtdeGraaf/IsThereAnyDeal-DeckyPlugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "isthereanydeal-for-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "store": true
+}

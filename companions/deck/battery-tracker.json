@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "battery-tracker",
+  "name": "Battery Tracker",
+  "summary": "Shows the history of the battery and of power use",
+  "repository": {
+    "id": 676795849,
+    "name": "safijari/steam-deck-battery-tracker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steam-deck-battery-tracker.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

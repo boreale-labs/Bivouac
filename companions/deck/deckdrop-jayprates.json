@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckdrop-jayprates",
+  "name": "DeckDrop",
+  "summary": "Receives files from a Windows computer",
+  "repository": {
+    "id": 1433899869,
+    "name": "JayPrates/deckdrop-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckDrop.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

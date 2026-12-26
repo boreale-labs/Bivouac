@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-translator-ru",
+  "name": "Decky Translator RU",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1435641188,
+    "name": "konst2/Decky-Translator-RU"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyTranslatorRu.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "know": "Its interface is in Russian"
+}

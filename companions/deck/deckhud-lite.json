@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckhud-lite",
+  "name": "DeckHUD Lite",
+  "summary": "Shows battery, power and time over the game",
+  "repository": {
+    "id": 1303454814,
+    "name": "wankyo83/deckhud-lite"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckhud-lite.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

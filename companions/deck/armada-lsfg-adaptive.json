@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "armada-lsfg-adaptive",
+  "name": "Armada LSFG Adaptive",
+  "summary": "Adds adaptive frame generation on Armada OS consoles",
+  "repository": {
+    "id": 1336641548,
+    "name": "drewano/armada-lsfg-adaptive"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ArmadaLSFGAdaptive-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "Lossless Scaling, bought on Steam"
+}

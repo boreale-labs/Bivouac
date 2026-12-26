@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "simple-timer",
+  "name": "Simple Timer",
+  "summary": "Sets alarms and timers",
+  "repository": {
+    "id": 920756922,
+    "name": "decktools-xyz/simple-timer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

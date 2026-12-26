@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "unifideck",
+  "name": "Unifideck",
+  "summary": "Installs and starts Epic, GOG, Amazon and Ubisoft games from Steam",
+  "repository": {
+    "id": 1127898610,
+    "name": "mubaraknumann/unifideck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "unifideck.dev.*.gab49ea9e.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

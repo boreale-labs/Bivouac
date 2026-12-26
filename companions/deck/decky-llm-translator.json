@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-llm-translator",
+  "name": "Decky LLM Translator",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1335163258,
+    "name": "Raindropx/Decky-LLM-Translator"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.LLM.Translator.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

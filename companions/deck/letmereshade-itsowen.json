@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "letmereshade-itsowen",
+  "name": "LetMeReShade",
+  "summary": "Adds ReShade effects to games",
+  "repository": {
+    "id": 927631347,
+    "name": "itsOwen/LetMeReShade"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LetMeReShade.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "store": true
+}

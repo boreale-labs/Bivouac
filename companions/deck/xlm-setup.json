@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xlm-setup",
+  "name": "XLM Setup",
+  "summary": "Installs XIVLauncher for Final Fantasy XIV",
+  "repository": {
+    "id": 1426879734,
+    "name": "PofMagicfingers/decky-xlm"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xlm-setup.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

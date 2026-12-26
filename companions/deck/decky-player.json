@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-player",
+  "name": "Decky Player",
+  "summary": "Plays music files in game mode",
+  "repository": {
+    "id": 1312281964,
+    "name": "mdusmb/decky-player"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-player-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

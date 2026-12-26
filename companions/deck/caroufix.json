@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "caroufix",
+  "name": "CarouFix",
+  "summary": "Centers the selected game on the home screen",
+  "repository": {
+    "id": 1323950286,
+    "name": "vibekun/CarouFix"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CarouFix.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

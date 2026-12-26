@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "launch-options",
+  "name": "Launch Options",
+  "summary": "Manages the launch options of games",
+  "repository": {
+    "id": 1131757272,
+    "name": "Wurielle/decky-launch-options"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-launch-options.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "know": "Its author says to use it at one's own risk",
+  "store": true
+}

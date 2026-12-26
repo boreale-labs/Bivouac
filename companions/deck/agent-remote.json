@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "agent-remote",
+  "name": "Agent Remote",
+  "summary": "Controls the DeepSeek Harness agent from game mode",
+  "repository": {
+    "id": 1432981275,
+    "name": "kongdayan/decky-agent-remote"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "agent-remote-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

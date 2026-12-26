@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "savesync-for-onedrive",
+  "name": "SaveSync for OneDrive",
+  "summary": "Syncs game saves with OneDrive",
+  "repository": {
+    "id": 1497277386,
+    "name": "Rio77/SaveSync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SaveSync-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

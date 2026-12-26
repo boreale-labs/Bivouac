@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wow-addons-rybun",
+  "name": "WoW Addons",
+  "summary": "Installs and updates World of Warcraft addons",
+  "repository": {
+    "id": 1444556418,
+    "name": "Rybun/decky-wow-addons"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-wow-addons.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

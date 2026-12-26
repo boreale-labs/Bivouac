@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "screen-saver-enhancements",
+  "name": "Screen Saver Enhancements",
+  "summary": "Keeps the console awake during videos and music",
+  "repository": {
+    "id": 1224188828,
+    "name": "Grails125/ScreenSaverEnhancements"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ScreenSaverEnhancements.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

@@ -1,35 +1,20 @@
-  {{summary}}
-
-  {{games}}
-
-  {{around}}
-
-  {{threads}}
-
-  {{changes}}
-
-  {{touches}}
-
-  {{quality}}
-
-  {{notes}}
-
-  {{life}}
-
-  {{popularity}}
-
-  <section class="section split" id="file">
-    <div class="section-head"><h2>{{check_title}}</h2><p><a href="{{home}}how/">{{nav_how}}</a></p></div>
+  <section class="section folds" aria-label="{{toc_label}}">
+    {{around}}
+    {{games}}
+    {{device}}
+    {{quality}}
+    {{notes}}
+    {{threads}}
     {{file_facts}}
+    {{life}}
+    {{popularity}}
+    <details class="fold" id="yours"><summary><h2>{{yours_title}}</h2></summary><div class="fold-in"><div class="fold-body">
+      <p class="section-text">{{yours_text}}</p>
+      <div class="actions"><a class="button" href="{{fix}}">{{yours_fix}}</a><a class="button" href="{{remove}}">{{yours_remove}}</a></div>
+      {{badge}}
+    </div></div></details>
   </section>
 
   {{also}}
 
-  <section class="section split" id="yours">
-    <div class="section-head"><h2>{{yours_title}}</h2></div>
-    <div>
-      <p class="section-text">{{yours_text}}</p>
-      <div class="actions"><a class="button" href="{{fix}}">{{yours_fix}}</a><a class="button" href="{{remove}}">{{yours_remove}}</a></div>
-      {{badge}}
-    </div>
-  </section>
+  {{near}}

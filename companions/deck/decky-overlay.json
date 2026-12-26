@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-overlay",
+  "name": "Decky Overlay",
+  "summary": "Lets several plugins share one overlay",
+  "repository": {
+    "id": 1467636037,
+    "name": "powange/decky-overlay"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-overlay.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "know": "Its interface is in French"
+}

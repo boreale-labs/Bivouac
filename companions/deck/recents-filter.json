@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "recents-filter",
+  "name": "Recents Filter",
+  "summary": "Filters the recently played games",
+  "repository": {
+    "id": 1414472904,
+    "name": "BirikuSistema/decky-recents-filter"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-recents-filter.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pongbar",
+  "name": "PongBar",
+  "summary": "Pong played on the light bar of a Steam Machine",
+  "repository": {
+    "id": 1389592363,
+    "name": "Alyenax/PongBar"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PongBar-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "root": true
+}

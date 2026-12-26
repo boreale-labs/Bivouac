@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "renpy-installer",
+  "name": "Renpy Installer",
+  "summary": "Installs Ren'Py games",
+  "repository": {
+    "id": 1172258646,
+    "name": "jasmeralia/decky-renpy-installer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-renpy-installer-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

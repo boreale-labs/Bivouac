@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decktation-deathtenk",
+  "name": "Decktation",
+  "summary": "Types what the player says out loud",
+  "repository": {
+    "id": 1334784821,
+    "name": "deathtenk/decktation"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decktation.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

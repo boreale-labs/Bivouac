@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-whatsapp",
+  "name": "Decky WhatsApp",
+  "summary": "Reads and sends WhatsApp messages",
+  "repository": {
+    "id": 1416853855,
+    "name": "db452/DeckyWhatsapp"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-whatsapp-decky-plugin-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "A computer that stays on",
+  "know": "WhatsApp may not allow it, its author warns"
+}

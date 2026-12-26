@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "potato-deals",
+  "name": "potato-deals",
+  "summary": "Follows the prices of the Steam wishlist",
+  "repository": {
+    "id": 1163899055,
+    "name": "koffcheck/potato-deals"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "potato-deals-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

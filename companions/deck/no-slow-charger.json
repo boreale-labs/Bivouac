@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "no-slow-charger",
+  "name": "No Slow Charger",
+  "summary": "Hides the slow charger warning",
+  "repository": {
+    "id": 1490120698,
+    "name": "8eoyw/decky-no-slow-charger"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "no-slow-charger.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

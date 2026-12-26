@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "colorblind",
+  "name": "Colorblind",
+  "summary": "Color filters for color-blind players",
+  "repository": {
+    "id": 1092562317,
+    "name": "jfrconley/decky-colorblind"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Colorblind.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

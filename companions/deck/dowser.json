@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dowser",
+  "name": "dowser",
+  "summary": "Finds and changes values in the memory of a running game",
+  "repository": {
+    "id": 1493116978,
+    "name": "ilijamt/dowser"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "dowser.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "root": true
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-sunshine",
+  "name": "Decky Sunshine",
+  "summary": "Streams the console's screen to another device, with Sunshine",
+  "repository": {
+    "id": 779207913,
+    "name": "s0t7x/decky-sunshine"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.Sunshine.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "root": true,
+  "store": true
+}

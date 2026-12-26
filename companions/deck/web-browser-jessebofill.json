@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "web-browser-jessebofill",
+  "name": "Web Browser",
+  "summary": "Web browser with tabs, in game mode",
+  "repository": {
+    "id": 640360104,
+    "name": "jessebofill/DeckWebBrowser"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "store": true
+}

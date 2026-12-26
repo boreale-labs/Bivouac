@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-pip",
+  "name": "Decky PiP",
+  "summary": "Plays web videos in a small window over the game",
+  "repository": {
+    "id": 1161175866,
+    "name": "Raanh/DeckyPiP"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyPiP-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

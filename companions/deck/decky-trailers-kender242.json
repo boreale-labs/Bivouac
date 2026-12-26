@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-trailers-kender242",
+  "name": "Decky Trailers",
+  "summary": "Shows game trailers on the game pages",
+  "repository": {
+    "id": 1119393406,
+    "name": "kEnder242/decky-trailers"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyTrailers.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

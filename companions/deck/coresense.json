@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "coresense",
+  "name": "CoreSense",
+  "summary": "Fan control and a performance overlay",
+  "repository": {
+    "id": 1497159627,
+    "name": "Aidem12/CoreSense"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CoreSense-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

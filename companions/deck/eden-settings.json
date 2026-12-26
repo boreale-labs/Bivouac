@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "eden-settings",
+  "name": "Eden Settings",
+  "summary": "Changes the settings of Eden, with explanations",
+  "repository": {
+    "id": 1443323288,
+    "name": "simkin/decky-eden-settings"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "EdenSettings-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "Eden"
+}

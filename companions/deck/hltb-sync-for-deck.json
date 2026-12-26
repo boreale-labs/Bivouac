@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hltb-sync-for-deck",
+  "name": "HLTB Sync for Deck",
+  "summary": "Sends play time to a HowLongToBeat account",
+  "repository": {
+    "id": 1391470817,
+    "name": "palharesf/decky-hltb-sync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "hltb-sync-for-deck-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

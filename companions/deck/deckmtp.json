@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckmtp",
+  "name": "DeckMTP",
+  "summary": "Sends files to a computer over USB",
+  "repository": {
+    "id": 588447454,
+    "name": "dafta/DeckMTP"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true,
+  "store": true
+}

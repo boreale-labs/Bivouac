@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "quicklayer",
+  "name": "QuickLayer",
+  "summary": "Keeps a history of play sessions",
+  "repository": {
+    "id": 1483567378,
+    "name": "santojon/QuickLayer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "quicklayer-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

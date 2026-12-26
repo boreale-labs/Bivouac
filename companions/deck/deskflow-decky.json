@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deskflow-decky",
+  "name": "Deskflow Decky",
+  "summary": "Uses a computer's keyboard and mouse in game mode, with Deskflow",
+  "repository": {
+    "id": 1342143851,
+    "name": "bschelst/deskflow-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deskflow-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "emudeck-retro-library",
+  "name": "EmuDeck Retro Library",
+  "summary": "Library view of the games installed with EmuDeck",
+  "repository": {
+    "id": 814661715,
+    "name": "EmuDeck/decky-rom-library"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-rom-library.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "EmuDeck",
+  "know": "Comes without any game: it is for copies of games the player owns"
+}

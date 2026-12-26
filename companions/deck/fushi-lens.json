@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fushi-lens",
+  "name": "Fushi Lens",
+  "summary": "Reads Japanese text on the screen and makes Anki cards",
+  "repository": {
+    "id": 1449093319,
+    "name": "samutw/fushi-lens"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "fushi-lens-*-ec6d925291.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "needs": "Fushi"
+}

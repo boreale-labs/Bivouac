@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xone-driver-manager",
+  "name": "Xone Driver Manager",
+  "summary": "Installs the driver of wireless Xbox controllers",
+  "repository": {
+    "id": 1142181643,
+    "name": "SavageCore/xone-decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xone-driver-manager-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-optimizer",
+  "name": "Game Optimizer",
+  "summary": "Finds the best settings for each game and applies them",
+  "repository": {
+    "id": 1177431516,
+    "name": "jacobdonahoe/decky-game-optimizer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-game-optimizer-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true
+}

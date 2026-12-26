@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckyclocker",
+  "name": "DeckyClocker",
+  "summary": "Changes the date and time of the system",
+  "repository": {
+    "id": 1421025007,
+    "name": "Jaccident/DeckyClocker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyClocker.*release.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

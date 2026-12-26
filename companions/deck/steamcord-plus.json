@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamcord-plus",
+  "name": "Steamcord Plus",
+  "summary": "Discord in game mode: voice, messages and screen sharing",
+  "repository": {
+    "id": 1468327048,
+    "name": "K1tsune12/kitsune-steamcord-plus"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Steamcord.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

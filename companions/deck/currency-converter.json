@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "currency-converter",
+  "name": "Currency Converter",
+  "summary": "Converts store prices to another currency",
+  "repository": {
+    "id": 1253929978,
+    "name": "S0S1S0CHKA/currency-converter"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "currency-converter.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "know": "Its interface is in Russian",
+  "root": true
+}

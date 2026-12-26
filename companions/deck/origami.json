@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "origami",
+  "name": "ORIGAMI",
+  "summary": "Settings and fixes for ROG Ally consoles",
+  "repository": {
+    "id": 1431204575,
+    "name": "lexdrev/origami"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ORIGAMI.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

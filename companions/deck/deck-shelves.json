@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-shelves",
+  "name": "Deck Shelves",
+  "summary": "Adds custom rows of games to the home screen",
+  "repository": {
+    "id": 828578828,
+    "name": "santojon/Deck-Shelves"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-shelves-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "store": true
+}

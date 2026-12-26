@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "screen-colors",
+  "name": "Screen Colors",
+  "summary": "Sets the colors of the screen",
+  "repository": {
+    "id": 1373366166,
+    "name": "PacificSilent/decky-screen-colors"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-screen-colors.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

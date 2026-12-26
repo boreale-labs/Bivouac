@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "battery-limit",
+  "name": "Battery Limit",
+  "summary": "Limits the battery charge of the Legion Go S",
+  "repository": {
+    "id": 1293485961,
+    "name": "ipuertas/battery-limit"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Battery.Limit.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Spanish",
+  "root": true
+}

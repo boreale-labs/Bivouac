@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-locker",
+  "name": "Deck Locker",
+  "summary": "Locks games and menus behind a code",
+  "repository": {
+    "id": 1367313671,
+    "name": "jhonniledio/DeckLocker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckLocker-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

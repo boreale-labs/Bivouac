@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cursor-scaler",
+  "name": "Cursor Scaler",
+  "summary": "Changes the size of the mouse pointer",
+  "repository": {
+    "id": 1234599447,
+    "name": "wingedtomato/decky-cursor-scaler-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "cursor-scaler-v1-0.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

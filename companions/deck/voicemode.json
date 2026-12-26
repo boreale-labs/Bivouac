@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "voicemode",
+  "name": "VoiceMode",
+  "summary": "Controls the console by voice, with an AI agent",
+  "repository": {
+    "id": 1506552754,
+    "name": "pedrocolon93/decky-voicemode"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-voicemode.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

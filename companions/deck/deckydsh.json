@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckydsh",
+  "name": "DeckyDSH",
+  "summary": "Controls the DeepSeek Harness agent from game mode",
+  "repository": {
+    "id": 1471846099,
+    "name": "Qiming-Liu/DeckyDSH"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyDSH.v*-test3.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

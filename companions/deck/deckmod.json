@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckmod",
+  "name": "DeckMod",
+  "summary": "Installs mods and collections from Nexus Mods",
+  "repository": {
+    "id": 1498540212,
+    "name": "kaeldotjar/deckmod"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckMod-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

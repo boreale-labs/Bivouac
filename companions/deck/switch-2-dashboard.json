@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switch-2-dashboard",
+  "name": "Switch 2 Dashboard",
+  "summary": "Home screen in the style of the Switch 2",
+  "repository": {
+    "id": 1433566093,
+    "name": "kromossomom-debug/decky-switch2-dashboard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "switch2-dashboard.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

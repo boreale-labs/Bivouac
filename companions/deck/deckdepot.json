@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckdepot",
+  "name": "DeckDepot",
+  "summary": "Installs, updates and removes Linux apps",
+  "repository": {
+    "id": 1375213731,
+    "name": "zany130/deckdepot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckDepot.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

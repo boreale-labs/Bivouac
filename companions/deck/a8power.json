@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "a8power",
+  "name": "A8Power",
+  "summary": "Power and battery settings for the MSI Claw A8",
+  "repository": {
+    "id": 1490777081,
+    "name": "krakerz/A8Power"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "A8Power-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

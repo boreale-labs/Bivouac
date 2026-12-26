@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legiongoremapper-linkj-r",
+  "name": "LegionGoRemapper",
+  "summary": "Power, fan, light and button settings for the Legion Go",
+  "repository": {
+    "id": 1208816435,
+    "name": "linkj-r/LegionGoRemapperWithAutoFanSetup"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionGoRemapper.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

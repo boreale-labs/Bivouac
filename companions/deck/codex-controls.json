@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "codex-controls",
+  "name": "Codex Controls",
+  "summary": "Controls Codex from game mode",
+  "repository": {
+    "id": 1503466338,
+    "name": "jason9075/steamdeck-codex-console"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "codex-controls.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

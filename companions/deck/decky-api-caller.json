@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-api-caller",
+  "name": "Decky API Caller",
+  "summary": "Creates buttons that call an API",
+  "repository": {
+    "id": 1433788703,
+    "name": "ZacTyAdams/Decky-API-Caller"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-API-Caller-acbcc81.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

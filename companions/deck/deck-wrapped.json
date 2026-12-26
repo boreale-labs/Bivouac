@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-wrapped",
+  "name": "Deck Wrapped",
+  "summary": "Shows a summary of the year in games",
+  "repository": {
+    "id": 1301523151,
+    "name": "Sabissimo/decky-wrapped"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-wrapped.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

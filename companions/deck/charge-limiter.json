@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "charge-limiter",
+  "name": "Charge Limiter",
+  "summary": "Limits the battery charge of Armada OS consoles",
+  "repository": {
+    "id": 1475796365,
+    "name": "NagaseKouichi/charge-limiter-armada"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "charge-limiter-v*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

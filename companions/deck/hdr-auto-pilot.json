@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hdr-auto-pilot",
+  "name": "HDR Auto Pilot",
+  "summary": "Turns HDR on for the games that support it",
+  "repository": {
+    "id": 1346293694,
+    "name": "Tri70n/hdr-auto-pilot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HDR-Auto-Pilot-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steam-machine-remote",
+  "name": "Steam Machine Remote",
+  "summary": "Wakes another SteamOS machine and puts it to sleep",
+  "repository": {
+    "id": 1499016490,
+    "name": "hoenchioma/steam-machine-remote"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steam-machine-remote.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

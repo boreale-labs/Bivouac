@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckygram-novasound6945",
+  "name": "Deckygram",
+  "summary": "Sends new screenshots and clips to Telegram or Discord",
+  "repository": {
+    "id": 1351691580,
+    "name": "novasound6945/deckygram"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckygram.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

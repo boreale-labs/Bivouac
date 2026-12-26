@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pixel-buddy",
+  "name": "Pixel Buddy",
+  "summary": "Shows the battery of Pixel Buds Pro and controls noise cancelling",
+  "repository": {
+    "id": 1230832424,
+    "name": "Phill544/Pixel-Buddy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

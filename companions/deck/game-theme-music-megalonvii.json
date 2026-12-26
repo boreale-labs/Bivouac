@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-theme-music-megalonvii",
+  "name": "Game Theme Music",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 1068263490,
+    "name": "MegalonVII/SDH-GameThemeMusic"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDH-GameThemeMusic.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "store": true
+}

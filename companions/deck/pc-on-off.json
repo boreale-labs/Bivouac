@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pc-on-off",
+  "name": "PC On Off",
+  "summary": "Wakes a computer through the network",
+  "repository": {
+    "id": 1146025238,
+    "name": "proilyxa/deck-pc-on-off"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PC-On-Off.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

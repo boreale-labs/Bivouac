@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "theme-loader",
+  "name": "Theme Loader",
+  "summary": "Installs console-style home screens for Steam",
+  "repository": {
+    "id": 1441187689,
+    "name": "kromossomom-debug/decky-theme-loader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xbox360-nxe-dashboard.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

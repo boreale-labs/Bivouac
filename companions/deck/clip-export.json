@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "clip-export",
+  "name": "Clip Export",
+  "summary": "Turns game recordings into videos and sends them to a computer",
+  "repository": {
+    "id": 1407378328,
+    "name": "p4xx07/decky-clip-export"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ClipExport-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

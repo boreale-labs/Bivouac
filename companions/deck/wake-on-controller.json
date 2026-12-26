@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wake-on-controller",
+  "name": "Wake on Controller",
+  "summary": "Wakes the console from a Bluetooth controller",
+  "repository": {
+    "id": 1259554948,
+    "name": "steve133t/decky-wake-on-controller"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "wake-on-controller.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

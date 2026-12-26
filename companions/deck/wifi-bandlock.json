@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wifi-bandlock",
+  "name": "WiFi BandLock",
+  "summary": "Forces Wi-Fi onto one band or access point",
+  "repository": {
+    "id": 1382349502,
+    "name": "joemossjr16/Decky-WiFi-BandLock"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WiFi-BandLock.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

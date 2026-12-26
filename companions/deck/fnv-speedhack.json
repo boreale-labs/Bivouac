@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fnv-speedhack",
+  "name": "FNV Speedhack",
+  "summary": "Changes the speed of Fallout: New Vegas",
+  "repository": {
+    "id": 1448019316,
+    "name": "lightview/fnv-speedhack"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "fnv-speed.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

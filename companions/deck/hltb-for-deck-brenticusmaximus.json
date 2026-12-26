@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hltb-for-deck-brenticusmaximus",
+  "name": "HLTB for Deck",
+  "summary": "Shows how long each game takes, from HowLongToBeat",
+  "repository": {
+    "id": 1461733736,
+    "name": "BrenticusMaximus/hltb-for-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HLTB-for-Deck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

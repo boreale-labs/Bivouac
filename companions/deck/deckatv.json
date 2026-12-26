@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckatv",
+  "name": "DeckaTV",
+  "summary": "Controls a TV and switches its input when docked",
+  "repository": {
+    "id": 1284154757,
+    "name": "jeanbottein/DeckaTV"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckatv.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

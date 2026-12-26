@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "frostdeck",
+  "name": "FrostDeck",
+  "summary": "Installs Battle.net and World of Warcraft addons",
+  "repository": {
+    "id": 1437712842,
+    "name": "cconroy11/FrostDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FrostDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

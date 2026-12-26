@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "junk-store-pro-installer",
+  "name": "Junk Store Pro Installer",
+  "summary": "Installs Junk Store Pro, a launcher for Epic, GOG and Amazon games",
+  "repository": {
+    "id": 1441619770,
+    "name": "ebenbruyns/junk-store-pro-installer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "junk-store-pro-installer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "A Junk Store Pro license"
+}

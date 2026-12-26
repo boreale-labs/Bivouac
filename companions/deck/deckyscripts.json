@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyscripts",
+  "name": "DeckyScripts",
+  "summary": "Runs scripts before a game starts",
+  "repository": {
+    "id": 1296619629,
+    "name": "MaybeAffan/DeckyScripts"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyScripts-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

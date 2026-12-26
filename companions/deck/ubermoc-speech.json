@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ubermoc-speech",
+  "name": "Ubermoc Speech",
+  "summary": "Types what the player says out loud",
+  "repository": {
+    "id": 1441309679,
+    "name": "ubermoc/Ubermoc-Speech"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Ubermoc-Speech.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

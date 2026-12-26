@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-smooth-frames",
+  "name": "Decky Smooth Frames",
+  "summary": "Adds frame generation to games, with afmf-linux",
+  "repository": {
+    "id": 1473151352,
+    "name": "lumen-tools/Decky-Smooth-Frames"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Smooth-Frames.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Files added to a game can get its player banned in online games"
+}

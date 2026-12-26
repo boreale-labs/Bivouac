@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cuivar-pulse",
+  "name": "Cuivar Pulse",
+  "summary": "Plays music while the controller lights up and vibrates",
+  "repository": {
+    "id": 1465264927,
+    "name": "shikamaru2694/CuivarPulse"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CuivarPulse.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

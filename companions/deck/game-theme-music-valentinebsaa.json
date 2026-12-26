@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-theme-music-valentinebsaa",
+  "name": "Game Theme Music",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 1391441051,
+    "name": "ValentineBSAA/Game-Theme-Music"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Game-Theme-Music-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

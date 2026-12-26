@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "airdeck",
+  "name": "AirDeck",
+  "summary": "Controls music that a phone plays through the console",
+  "repository": {
+    "id": 1275051906,
+    "name": "chebmann/AirDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AirDeck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

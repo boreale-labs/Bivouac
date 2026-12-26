@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decomp-buddy",
+  "name": "Decomp Buddy",
+  "summary": "Installs fan-made PC ports of older games",
+  "repository": {
+    "id": 1480993779,
+    "name": "TanookiStudios/decky-decomp-buddy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decomp-buddy-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores",
+  "needs": "Decomp Buddy"
+}

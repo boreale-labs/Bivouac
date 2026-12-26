@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "proton-vpn-unofficial",
+  "name": "Proton VPN (Unofficial)",
+  "summary": "Controls Proton VPN, unofficially",
+  "repository": {
+    "id": 1421261234,
+    "name": "acestronautical/decky-protonvpn"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-protonvpn-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Using a VPN with Steam is against Steam's terms, its author recalls"
+}

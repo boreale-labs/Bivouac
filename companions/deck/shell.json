@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "shell",
+  "name": "Shell",
+  "summary": "Creates buttons that run commands",
+  "repository": {
+    "id": 1501249842,
+    "name": "L1ttleFlyyy/decky-shell"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-shell.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

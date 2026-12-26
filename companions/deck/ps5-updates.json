@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-updates",
+  "name": "PS5 Updates",
+  "summary": "Updates Bazzite on a PlayStation 5",
+  "repository": {
+    "id": 1437386188,
+    "name": "cmartinespinosa/decky-ps5-bazzite-updater"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ps5-bazzite-updater.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author says to use it at one's own risk",
+  "root": true
+}

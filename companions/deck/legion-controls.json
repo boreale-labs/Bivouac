@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-controls",
+  "name": "Legion Controls",
+  "summary": "Limits the battery charge of the Legion Go",
+  "repository": {
+    "id": 1479225027,
+    "name": "JPZ13/decky-legion"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-legion.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

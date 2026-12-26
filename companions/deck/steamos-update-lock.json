@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steamos-update-lock",
+  "name": "SteamOS Update Lock",
+  "summary": "Blocks SteamOS updates and installs a chosen version",
+  "repository": {
+    "id": 1476285135,
+    "name": "loddi-o/steamos-update-lock"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steamos-update-lock-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

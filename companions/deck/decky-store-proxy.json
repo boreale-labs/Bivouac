@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-store-proxy",
+  "name": "Decky Store Proxy",
+  "summary": "Adds plugins from chosen GitHub accounts to the Decky store",
+  "repository": {
+    "id": 1465958727,
+    "name": "paulmiro/decky-store-proxy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-store-proxy-decky-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores",
+  "know": "Its author warns that every added account can run code on the console"
+}

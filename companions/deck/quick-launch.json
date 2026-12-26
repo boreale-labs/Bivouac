@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quick-launch",
+  "name": "Quick Launch",
+  "summary": "Starts apps from the quick access menu, without adding them to Steam",
+  "repository": {
+    "id": 489770219,
+    "name": "Fisch03/SDH-QuickLaunch"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true,
+  "store": true
+}

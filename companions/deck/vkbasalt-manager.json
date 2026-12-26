@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vkbasalt-manager",
+  "name": "vkBasalt Manager",
+  "summary": "Installs vkBasalt picture effects and sets them",
+  "repository": {
+    "id": 1300705444,
+    "name": "Vaddum/vkbasalt-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "vkbasalt-manager_v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

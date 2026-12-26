@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-blackout",
+  "name": "Decky Blackout",
+  "summary": "Covers the screen in black to save an OLED display",
+  "repository": {
+    "id": 1501042644,
+    "name": "Rayekkk/DeckyBlackout"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyBlackout-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

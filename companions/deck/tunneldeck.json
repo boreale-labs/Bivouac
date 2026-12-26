@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tunneldeck",
+  "name": "TunnelDeck",
+  "summary": "Connects to VPNs from game mode, OpenVPN included",
+  "repository": {
+    "id": 797812731,
+    "name": "bkohler616/TunnelDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "TunnelDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Using a VPN with Steam is against Steam's terms, its author recalls",
+  "root": true,
+  "store": true
+}

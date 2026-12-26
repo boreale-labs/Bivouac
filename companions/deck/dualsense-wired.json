@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dualsense-wired",
+  "name": "DualSense Wired",
+  "summary": "Gives a Bluetooth DualSense its sound, vibration and triggers",
+  "repository": {
+    "id": 1420786236,
+    "name": "mrFunkill/decky-dualsense-wired"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-dualsense-wired-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

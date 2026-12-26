@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-settings",
+  "name": "Deck Settings",
+  "summary": "Shows the settings other players use for a game",
+  "repository": {
+    "id": 912308737,
+    "name": "DeckSettings/decky-game-settings"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-game-settings.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

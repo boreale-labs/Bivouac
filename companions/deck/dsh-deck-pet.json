@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsh-deck-pet",
+  "name": "DSH Deck Pet",
+  "summary": "Animated companion that answers questions about the game",
+  "repository": {
+    "id": 1394825756,
+    "name": "228co/dsh-deck-pet"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "dsh-deck-pet.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "know": "Its interface is in Chinese"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "radiyo",
+  "name": "RadiYo!",
+  "summary": "Finds and plays web radio",
+  "repository": {
+    "id": 544127563,
+    "name": "isiah-lloyd/radiyo-steam-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "store": true
+}

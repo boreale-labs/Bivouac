@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "stwebsrv",
+  "name": "STWebSRV",
+  "summary": "Opens the console's files in the browser of another device",
+  "repository": {
+    "id": 1368553919,
+    "name": "koua29/decky-stwebsrv"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "STWebSRV.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

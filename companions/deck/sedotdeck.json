@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sedotdeck",
+  "name": "SedotDeck",
+  "summary": "Installs and updates games and emulators published on GitHub",
+  "repository": {
+    "id": 1432211997,
+    "name": "intermission88/SedotDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SedotDeck-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

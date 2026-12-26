@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyhub",
+  "name": "DeckyHub",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "repository": {
+    "id": 1364639729,
+    "name": "mazillka/deckyhub-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyHub.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

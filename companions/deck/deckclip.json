@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckclip",
+  "name": "DeckClip",
+  "summary": "Shares game clips with a QR code or a link",
+  "repository": {
+    "id": 1427292559,
+    "name": "ryudo261276/DeckClip"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckClip-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

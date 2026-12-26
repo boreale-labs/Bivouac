@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stoker",
+  "name": "Stoker",
+  "summary": "Installs and starts Stoker games from Steam",
+  "repository": {
+    "id": 1476407254,
+    "name": "StokerHQ/decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "stoker-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "Stoker"
+}

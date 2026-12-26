@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "non-steam-clip-fix",
+  "name": "Non-Steam Clip Fix",
+  "summary": "Makes Steam's clip shortcut work in games from outside Steam",
+  "repository": {
+    "id": 1510349843,
+    "name": "heyjoeway/NonSteamClipFix"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "non-steam-clip-fix.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pause-games",
+  "name": "Pause Games",
+  "summary": "Pauses a running game and resumes it",
+  "repository": {
+    "id": 791286074,
+    "name": "wynn1212/SDH-PauseGames"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDH-PauseGames.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

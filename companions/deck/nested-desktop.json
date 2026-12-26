@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nested-desktop",
+  "name": "Nested Desktop",
+  "summary": "Opens the desktop inside game mode",
+  "repository": {
+    "id": 1085826530,
+    "name": "xXJSONDeruloXx/decky-nested-desktop"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Nested.Desktop.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-animations",
+  "name": "Decky Animations",
+  "summary": "Changes the startup and sleep videos",
+  "repository": {
+    "id": 1433378853,
+    "name": "K1tsune12/decky-animations"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Animations.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-xmb",
+  "name": "PSP XMB",
+  "summary": "Home screen in the style of the PSP",
+  "repository": {
+    "id": 1462349511,
+    "name": "timskap/psp-xmb"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "psp-xmb-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tower-control",
+  "name": "Tower Control",
+  "summary": "Starts and stops system services",
+  "repository": {
+    "id": 1128302150,
+    "name": "matteocrippa/decky-tower-control"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Tower.Control-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

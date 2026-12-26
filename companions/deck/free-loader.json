@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "free-loader",
+  "name": "Free Loader",
+  "summary": "Tells when games are free on Steam, GOG, Epic and itch.io",
+  "repository": {
+    "id": 646747918,
+    "name": "jwhitlow45/free-loader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores",
+  "store": true
+}

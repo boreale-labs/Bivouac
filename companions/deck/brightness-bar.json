@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "brightness-bar",
+  "name": "Brightness Bar",
+  "summary": "Shows a bar when the brightness changes",
+  "repository": {
+    "id": 765789307,
+    "name": "rasitayaz/decky-brightness-bar"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "store": true
+}

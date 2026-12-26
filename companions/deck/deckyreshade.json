@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyreshade",
+  "name": "DeckyReshade",
+  "summary": "Adds ReShade effects to games",
+  "repository": {
+    "id": 1434759297,
+    "name": "Rayekkk/DeckyReshade"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyReshade-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Files added to a game can get its player banned in online games"
+}

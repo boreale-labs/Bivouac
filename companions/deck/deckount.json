@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckount",
+  "name": "Deckount",
+  "summary": "Shows GG.deals prices on the store pages",
+  "repository": {
+    "id": 1510256171,
+    "name": "Dasloh/decky-deckount"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckount.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

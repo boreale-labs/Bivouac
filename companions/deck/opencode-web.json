@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "opencode-web",
+  "name": "OpenCode Web",
+  "summary": "Starts and stops the OpenCode web service",
+  "repository": {
+    "id": 1239870722,
+    "name": "impuls42/decky-opencode"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-opencode-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "OpenCode"
+}

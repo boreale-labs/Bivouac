@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "audio-output-switcher-zomars",
+  "name": "Audio Output Switcher",
+  "summary": "Switches between audio outputs",
+  "repository": {
+    "id": 1329102884,
+    "name": "zomars/audio-output-switcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "audio-output-switcher.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

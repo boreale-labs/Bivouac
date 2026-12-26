@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "system-monitor",
+  "name": "System Monitor",
+  "summary": "Shows processor, memory and battery use",
+  "repository": {
+    "id": 1414707568,
+    "name": "paulorband/decky-system-monitor"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-system-monitor.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

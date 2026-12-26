@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "longshot",
+  "name": "Longshot",
+  "summary": "Starts Longshot and changes its options",
+  "repository": {
+    "id": 1486856292,
+    "name": "Pix13/Longshot-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "longshot-decky-v*-Decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "Longshot",
+  "root": true
+}

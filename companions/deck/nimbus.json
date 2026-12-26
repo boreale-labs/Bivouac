@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nimbus",
+  "name": "Nimbus",
+  "summary": "Syncs saves between the console and a computer through Google Drive",
+  "repository": {
+    "id": 1478063244,
+    "name": "happynewyear1/nimbus"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "nimbus-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

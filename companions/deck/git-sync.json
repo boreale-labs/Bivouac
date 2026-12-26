@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "git-sync",
+  "name": "Git Sync",
+  "summary": "Syncs game saves with Git",
+  "repository": {
+    "id": 723486944,
+    "name": "PeakKS/decky-git-save"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Git.Sync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "root": true
+}

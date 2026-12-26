@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "agent-balance",
+  "name": "Agent Balance",
+  "summary": "Shows what is left on accounts of AI services",
+  "repository": {
+    "id": 1483437727,
+    "name": "wann1216/decky-agent-balance"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "agent-balance-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese",
+  "root": true
+}
