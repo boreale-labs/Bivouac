@@ -291,7 +291,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
     own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"]},
-           "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}}, "audience": site.audience("@root@"),
+           "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}, **{f"dv-{console}": devices.whole(console) for console in CONSOLES}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
            "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}

@@ -17,10 +17,11 @@ import relations_page
 import site_art as art
 import threads
 from boreale_site import attribute, html_lang, landscape
-from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, form, kept, level_mark, link, listing, marked, newest, number, on, percent, said, said_of, site_root, size,
+from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, form, kept, level_mark, link, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
-ALSO = 4                    # other homebrews of its category, under a sheet
+ALSO = 4                    # other homebrews of its category, named for who has no script
+NEAR = 3                    # its neighbours in the sky, on each side
 NOTES = 8                   # blocks of an author's notes shown at once
 PEAKS = 80                  # versions drawn, the most downloaded ones
 HIGH, BASE = 150, 196       # the tallest peak and the ground, in pixels of a drawing 232 high
@@ -55,8 +56,16 @@ def sky(app: dict) -> str:
     return f'<div class="sky sky-own {tint(app)}">'
 
 
+def many(app: dict) -> bool:
+    return len({file["url"] for file in app["files"]}) > 2
+
+
 def downloads(app: dict, catalog: dict) -> str:
-    """The way to each file, at its author's: one button when both consoles have the same."""
+    """The way to each file, at its author's: one button when both consoles have the same; from three files up, their
+    consoles' names alone (hero() says once what they do)."""
+    if many(app):
+        return "".join(f'<a class="button primary" href="{link(file["url"])}" aria-label="{attribute(catalog["download_for"].replace("{console}", CONSOLES[file["console"]]))}">{CONSOLES[file["console"]]}</a>'
+                       for file in app["files"])
     if len({file["url"] for file in app["files"]}) == 1:
         return f'<a class="button primary" href="{link(app["files"][0]["url"])}">{catalog["download"]}</a>'
     return "".join(f'<a class="button primary" href="{link(file["url"])}">{catalog["download_for"].replace("{console}", CONSOLES[file["console"]])}</a>'
@@ -70,12 +79,11 @@ def keep(app: dict, catalog: dict) -> str:
             f'<span>{catalog["camp_add"]}</span></button>')
 
 
-def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
-    """The one answer, or each console's; what it means when it is not good news. On a PlayStation, what the
+def answer(app: dict, language: str, catalog: dict, grade: str) -> str:
+    """The one answer, or each console's, with `grade` beside the first; what it means when it is not good news. On a PlayStation, what the
     file is and the system versions its author gives: there is no other answer there."""
     files, stations = marked(app), [file for file in app["files"] if file["console"] not in MARKED]
     kinds = {file["status"] for file in files}
-    read_on = catalog["answer_read"].replace("{date}", day(index["date"], language))
     lines = [(state(files[0]["status"], catalog, f'{CONSOLES[files[0]["console"]]}: ' if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
         (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
     words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" else "")
@@ -85,8 +93,33 @@ def answer(app: dict, index: dict, language: str, catalog: dict) -> str:
     for file in stations[:1] if same else stations:
         name = f'{CONSOLES[file["console"]]}: ' if len(app["files"]) > 1 and not same else ""
         words += f'<p class="answer-state">{said_of(file, catalog, name)}</p>{firmware_line(file, catalog)}'
+    first, end, others = words.partition("</p>")
+    return f'<div class="answer">{first}{end}{grade}{others}</div>'
+
+
+def read_on(app: dict, index: dict, language: str, catalog: dict) -> str:
+    """Under the buttons: where the answer comes from, and that nobody tried it."""
     read = any(file.get("opened", True) for file in app["files"])
-    return f'<div class="answer">{words}{f'<p class="read">{read_on}</p>' if read else ""}</div>'
+    return f'<p class="read">{catalog["answer_read"].replace("{date}", day(index["date"], language))}</p>' if read else ""
+
+
+def opens(app: dict, catalog: dict) -> str:
+    """How its file is put on the device and opened, from what the file is. Nothing is said of an archive whose folders
+    do not say where they go, nor of so many files that nobody would read it."""
+    found = {}
+    for file in app["files"]:
+        kind = file.get("kind")
+        if file["console"] not in MARKED:
+            key = "kind_elf_text" if kind == "bin" else f"kind_{kind}_text"
+        else:
+            name, places = file["name"].lower(), [place["path"].lower() for place in (file.get("inside") or {}).get("places", [])]
+            folders = [path for path in places if not re.fullmatch(r"[^/]+\.(md|txt)", path)]
+            key = "open_nro" if name.endswith(".nro") else "open_ovl" if name.endswith(".ovl") else "open_root" if folders and all(path.startswith(ROOTS) for path in folders) else ""
+        if key:
+            found.setdefault(key, []).append(CONSOLES[file["console"]])
+    if len(found) > 2:
+        return ""
+    return "".join(f'<p class="opens">{f"<b>{', '.join(names)}</b> " if len(found) > 1 else ""}{catalog[key]}</p>' for key, names in found.items())
 
 
 @kept
@@ -154,11 +187,26 @@ def own_level(app: dict, catalog: dict, home: str) -> str:
     return f'<p class="own-level"><a href="{home}quality/">{found}</a></p>' if found else ""
 
 
+STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.500Q13 11 22.500 12 13 13 12 22.500 11 13 1.500 12 11 11 12 1.500Z"/></svg>'
+
+
+def star(app: dict, home: str) -> str:
+    """Its star, in the sky of its first console; sheet.js names the one the visitor comes from."""
+    return f'{home}sky/?console={app["files"][0]["console"]}&amp;category={app["category"]}#{app["id"]}'
+
+
+def hand(app: dict, catalog: dict) -> str:
+    """The download, at hand once its own button is out of sight: straight to the file when there is one, and nothing to know before it."""
+    alone = len({file["url"] for file in app["files"]}) == 1 and not quality_page.before(app, "en-US", dict(catalog), {})
+    return f'<a class="button primary" href="{link(app["files"][0]["url"]) if alone else "#opening"}">{catalog["get_short"]}</a>'
+
+
 def trail(app: dict, catalog: dict, home: str) -> str:
     """The way back to its list."""
     console, category = app["files"][0]["console"], catalog.get(f'cat_{app["category"]}', app["category"])
     return (f'<a href="{home}apps/">{catalog["nav_apps"]}</a> <span aria-hidden="true">/</span> <a href="{home}apps/{console}/">{CONSOLES[console]}</a> '
-            f'<span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a>')
+            f'<span aria-hidden="true">/</span> <a href="{home}apps/{console}/?category={app["category"]}">{category}</a>'
+            f'<a class="to-star" href="{star(app, home)}">{STAR}<span>{catalog["near_sky"]}</span></a>')
 
 
 def file_names(app: dict, language: str) -> str:
@@ -175,9 +223,9 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     return f'''<section class="hero hero-inner sheet">
     <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
-      <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{", ".join(CONSOLES[one["console"]] for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, index, language, catalog)}{own_level(app, catalog, home)}{instead}{quality_page.before(app, language, catalog, known)}</div>
-    <div class="sheet-get"><div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div></div>
+      <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, language, catalog, own_level(app, catalog, home))}{instead}{quality_page.before(app, language, catalog, known)}</div>
+    <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{read_on(app, index, language, catalog)}</div>
   </section>'''
 
 
@@ -215,6 +263,12 @@ def insides(app: dict) -> list:
     return list({file["url"]: file["inside"] for file in app["files"] if file.get("inside")}.values())
 
 
+def on_device(app: dict, language: str, catalog: dict) -> str:
+    """What it changes there, then what it can reach: one part, whichever of the two is known."""
+    (changed, few), reached = quality_page.changes(app, language, catalog), touches(app, language, catalog)
+    return fold("changes", catalog["chg_title"], changed + reached, few, wide=bool(reached)) if changed or reached else ""
+
+
 def touches(app: dict, language: str, catalog: dict) -> str:
     read = insides(app)
     if not read:
@@ -242,8 +296,8 @@ def touches(app: dict, language: str, catalog: dict) -> str:
     drawing = art.console(found | ({"card"} if first else set()), attribute(f'{catalog["s_drawing"]} {", ".join(names)}.'))
     # Only what is read in a Switch file: said when there is another one.
     title = catalog["s_touch"] + (" (Switch)" if len(marked(app)) < len(app["files"]) else "")
-    return section("touch", title, f'<div class="touch">{drawing}<div class="touch-words">{"".join(parts)}</div>{card}</div>',
-                   f'<p>{catalog["s_touch_text"]}</p>', split=False)
+    return (f'<div class="reaches" id="touch"><h3>{title}</h3><p class="reach-note">{catalog["s_touch_text"]}</p>'
+            f'<div class="touch">{drawing}<div class="touch-words">{"".join(parts)}</div>{card}</div></div>')
 
 
 # ---- Its life.
@@ -290,7 +344,7 @@ def versions_of(app: dict, language: str, catalog: dict) -> str:
 def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = "") -> str:
     life, versions = app.get("life"), versions_of(app, language, catalog)
     if not life:
-        return section("life", catalog["versions_title"], f"<div>{versions}{follow}</div>")
+        return fold("life", catalog["versions_title"], f"{versions}{follow}", text(newest(app)["version"]))
     points, end = life["releases"], date.fromisoformat(index["date"])
     start = min(date.fromisoformat(day) for day in [life["created"], *(point["date"] for point in points)])
     drawn = len(points) > 1 and (end - start).days >= TIGHT
@@ -301,9 +355,10 @@ def lives(app: dict, index: dict, language: str, catalog: dict, follow: str = ""
              (catalog["s_forks"], number(life["forks"], language)), (catalog["s_code"], shares),
              (catalog["s_origin"], f'<a href="{link(life["origin"]["url"])}">{text(life["origin"]["name"])}</a>' if life["origin"] else "")]
     told = "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in facts if value)
-    return section("life", catalog["s_life"], (f'<div class="life">{chart(points, start, end, catalog, language)}</div>' if drawn else "")
+    since, last = life["created"][:4], points[-1]["date"][:4] if points else ""
+    return fold("life", catalog["s_life"], (f'<div class="life">{chart(points, start, end, catalog, language)}</div>' if drawn else "")
                    + f'<dl class="life-facts">{told}</dl><details class="tight" open><summary>{catalog["versions_title"]}</summary>{versions}</details>{follow}',
-                   f'<p>{catalog["s_life_text"]}</p>' if drawn else "", split=False)
+                f"{since} – {last}" if last > since else since, f'<p>{catalog["s_life_text"]}</p>' if drawn else "", wide=True)
 
 
 def popularity(app: dict, index: dict, language: str, catalog: dict) -> str:
@@ -318,8 +373,10 @@ def popularity(app: dict, index: dict, language: str, catalog: dict) -> str:
     told = "".join(f"<div><dt>{name}</dt><dd>{value}</dd></div>" for name, value in facts if value)
     part = max(1, round(known["share"] * 100))
     shared = f'<p class="section-text">{catalog["pop_shared"].replace("{n}%", f"{part}{percent(language)}%")}</p>' if part < 95 else ""
-    return section("popularity", catalog["pop_title"], f'<div class="popularity"><dl class="life-facts">{told}</dl>{shared}<p><a href="{GITHUB}/blob/main/docs/popularity.md">{catalog["pop_how"]}</a></p></div>',
-                   f'<p>{catalog["pop_text"]}</p>')
+    first = consoles[0]
+    gist = place(app, first, index, language) or f'{number(app["repository"]["stars"], language)} <small>{catalog["s_stars"]}</small>'
+    return fold("popularity", catalog["pop_title"], f'<div class="popularity"><dl class="life-facts">{told}</dl>{shared}<p><a href="{GITHUB}/blob/main/docs/popularity.md">{catalog["pop_how"]}</a></p></div>', gist,
+                f'<p>{catalog["pop_text"]}</p>')
 
 
 # ---- Its last version's notes.
@@ -346,17 +403,21 @@ def written(blocks: list) -> str:
     return "".join(parts)
 
 
-def notes_of(file: dict, catalog: dict) -> str:
+def notes_of(app: dict, language: str, catalog: dict) -> str:
+    """The latest notes. Where the sheet has no feature nor capture to show, they are what says the most of it: open."""
+    file = newest(app)
+    out = when(file["date"], language)
+    bare = not app.get("features") and not (app.get("pictures") or {}).get("shots")
     page, blocks = f'<p><a href="{link(file["page"])}">{catalog["notes_link"]}</a></p>', file.get("notes_blocks")
     title = catalog["notes_title"].replace("{version}", text(file["version"]))
     if not blocks:
-        return section("notes", title, f'<div><p class="section-text">{catalog["notes_none"]}</p>{page}</div>')
+        return fold("notes", title, f'<p class="section-text">{catalog["notes_none"]}</p>{page}', out)
     # A long one opens on its first lines; never for a line or two more.
     cut = NOTES if len(blocks) > NOTES + 3 else len(blocks)
     rest = f'<details><summary>{catalog["s_rest"]}</summary><div class="notes">{written(blocks[cut:])}</div></details>' if blocks[cut:] else ""
     # In whatever language its author wrote it.
-    return section("notes", title, f'<div><blockquote class="notes" lang="und" translate="yes">{written(blocks[:cut])}{rest}</blockquote>{page}</div>',
-                   f'<p>{catalog["notes_text"]}</p>')
+    return fold("notes", title, f'<blockquote class="notes" lang="und" translate="yes">{written(blocks[:cut])}{rest}</blockquote>{page}', out,
+                f'<p>{catalog["notes_text"]}</p>', opened=bare)
 
 
 # ---- What its file says.
@@ -435,10 +496,9 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     return found
 
 
-def file_facts(app: dict, language: str, catalog: dict) -> str:
-    """All of it on a wide screen. A phone has the first two, the rest is behind a button (sheet.js closes it)."""
-    found = facts_of(app, language, catalog)
-    return (f'<div class="file-facts">{landscape.rows(found[:2])}<details class="tight" open><summary>{catalog["s_rest"]}</summary>{landscape.rows(found[2:])}</details></div>')
+def file_facts(app: dict, language: str, catalog: dict, home: str) -> str:
+    return fold("file", catalog["check_title"], f'<div class="file-facts">{landscape.rows(facts_of(app, language, catalog))}</div>', size(newest(app)["size"], language),
+                f'<p><a href="{home}how/">{catalog["nav_how"]}</a></p>')
 
 
 def badge(app: dict, home: str, language: str, catalog: dict, url: str) -> str:
@@ -490,8 +550,7 @@ def games(app: dict, catalog: dict) -> str:
         return ""
     line = lambda those: f'<ul class="mates games">{"".join(f"""<li><a href="{text(one["url"])}">{text(one["name"])}</a></li>""" for one in those)}</ul>'   # noqa: E731
     rows = [(catalog[f"game_{kind}"], line(those)) for kind, those in groupby(found, key=lambda one: one["kind"])]
-    return (f'<section class="section split" id="games">\n    <div class="section-head"><h2>{catalog["game_one" if len(found) == 1 else "game_many"]}</h2><p>{catalog["game_text"]}</p></div>\n'
-            f'    {landscape.rows(rows)}\n  </section>')
+    return fold("games", catalog["game_one" if len(found) == 1 else "game_many"], landscape.rows(rows), ", ".join(text(one["name"]) for one in found[:relations_page.NAMED]), f'<p>{catalog["game_text"]}</p>')
 
 
 def talk(app: dict, language: str, catalog: dict) -> str:
@@ -502,12 +561,45 @@ def talk(app: dict, language: str, catalog: dict) -> str:
                                f'<span class="proof">{known[0]} · {catalog["thr_read"].replace("{date}", day(one["read"], language))}</span></li>')
     rows = [(catalog[f"thr_{kind}"], f'<ul class="mates">{"".join(those)}</ul>') for kind in threads.KINDS
             if (those := [line(one, known) for one, known in found if one["kind"] == kind])]
-    return section("threads", catalog["thr_title"], landscape.rows(rows), f'<p>{catalog["thr_text"]}</p>') if rows else ""
+    return fold("threads", catalog["thr_title"], landscape.rows(rows), ", ".join(dict.fromkeys(known[0] for _, known in found)), f'<p>{catalog["thr_text"]}</p>') if rows else ""
+
+
+@kept
+def constellations(index: dict) -> dict:
+    """{(console, category): its homebrews, in the sky's order}: the most popular first (site/assets/sky-map.js)."""
+    found = {}
+    for console in CONSOLES:
+        there = sorted(on(index["apps"], console), key=lambda app: (-((app.get("popularity") or {}).get("points") or 0), -((app.get("life") or {}).get("downloads") or 0), app["id"]))
+        for app in there:
+            found.setdefault((console, app["category"]), []).append(app)
+    return found
+
+
+HEIGHT, STEP = 184, 18      # a neighbour's place in pixels, and how much lower the next of its four heights is
+
+
+def near(app: dict, index: dict, language: str, catalog: dict, home: str) -> str:
+    """Those beside it in the sky, joined as its constellation is: the more popular before it, the less popular after."""
+    console, root = app["files"][0]["console"], site_root(home, language)
+    those = constellations(index)[console, app["category"]]
+    if len(those) < 2:
+        return ""
+    at = those.index(app)
+    shown = those[max(0, at - NEAR):at + NEAR + 1]
+    # Always the same height for the same homebrew: it does not move from one sheet to the next.
+    low = [zlib.crc32(one["id"].encode()) % 4 for one in shown]
+    line = "L".join(f"{place * 10 + 5} {46 + down * STEP}" for place, down in enumerate(low))
+    stars = "".join(f'<li class="low-{down}"{" aria-current=\"page\"" if one is app else ""}>' + (f'{tile(one, root)}<span>{text(one["name"])}</span>' if one is app else
+                    f'<a href="{home}app/{one["id"]}/">{tile(one, root)}<span>{text(one["name"])}</span></a>') + "</li>" for one, down in zip(shown, low))
+    lede = catalog["near_text"].replace("{category}", catalog[f'cat_{app["category"]}']).replace("{console}", CONSOLES[console])
+    return (f'<section class="section near" id="near">\n    <div class="section-head"><h2>{catalog["near_title"]}</h2><p>{lede}</p></div>\n    <div class="near-sky sky-own {tint(app)}"><div class="near-scroll"><div class="near-row">'
+            f'<svg viewBox="0 0 {len(shown) * 10} {HEIGHT}" preserveAspectRatio="none" aria-hidden="true"><path d="M{line}"/></svg><ol>{stars}</ol></div></div></div>\n'
+            f'    <p><a class="button" href="{star(app, home)}">{STAR}{catalog["near_sky"]}</a></p>\n  </section>')
 
 
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
-TOP = ("trail", "keep", "numbers", "shots")
+TOP = ("trail", "keep", "numbers", "shots", "hand")
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     """What a page holds in its own language, for site/sheet.html: what it is, its grade, what to know first, its file, what it does
@@ -534,42 +626,23 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
     """What is written once for every language (once.py): TOP, the parts that sheet.js puts in the page's own half, then those
     of site/rest.html: the scale, what it changes and touches, its life, its notes, its file. `url` is the site's address,
     `follow` its feed's."""
-    console, found = app["files"][0]["console"], also(app, index)
-    parts = {
+    return {
         "trail": trail(app, catalog, home),
         "keep": keep(app, catalog),
-        "numbers": file_names(app, language) + figures(app, index, language, catalog),
+        "hand": hand(app, catalog),
+        "numbers": file_names(app, language) + opens(app, catalog) + figures(app, index, language, catalog),
         "shots": shots(app, site_root(home, language), language, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
-        "changes": quality_page.changes(app, language, catalog),
-        "touches": touches(app, language, catalog),
+        "device": on_device(app, language, catalog),
         "life": lives(app, index, language, catalog, follow and f'<details class="follow tight" open><summary>{catalog["follow_title"]}</summary><p>{catalog["follow_text"]}</p>{follow}</details>'),
         "popularity": popularity(app, index, language, catalog),
         "badge": badge(app, home, language, catalog, url),
-        "notes": notes_of(newest(app), catalog),
+        "notes": notes_of(app, language, catalog),
         "games": games(app, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
         "threads": talk(app, language, catalog),
-        "file_facts": file_facts(app, language, catalog),
-        "also": relations_page.similar(app, index, language, catalog, {}, home) or (
-            section("also", catalog["also_title"], listing(found, language, catalog, {}, home, console=console), split=False) if found else ""),
+        "file_facts": file_facts(app, language, catalog, home),
+        "also": relations_page.similar(app, index, language, catalog, {}, home),
+        "near": near(app, index, language, catalog, home),
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }
-    return {**parts, "summary": summary(app, {**parts, "forks": relations_page.links(app, "forks")}, catalog)}
-
-
-# The parts of a sheet its summary leads to, in the page's order: (the part, its section, its short name).
-PARTS = (("does", "does", "toc_does"), ("forks", "forks", "s_forks"), ("games", "games", "toc_games"), ("around", "around", "toc_around"), ("threads", "threads", "toc_threads"), ("changes", "changes", "toc_console"), ("touches", "touch", "toc_console"),
-         ("quality", "quality", "qual_word"), ("notes", "notes", "toc_notes"), ("life", "life", "toc_life"), ("popularity", "popularity", "pop_title"), ("file_facts", "file", "toc_file"), ("also", "also", "toc_also"))
-
-
-def summary(app: dict, parts: dict, catalog: dict) -> str:
-    """The way to each part there is. What it does and its forks are in the page's own half; what it changes and what it touches are one place.
-    What to know before the download is not in it: it is above it."""
-    there = {**parts, "does": any(app.get(key) for key in ("features", "know", "controls", "docs"))}
-    names = {}
-    for part, section_, name in PARTS:
-        if there[part]:
-            names.setdefault(name, section_)
-    links = "".join(f'<li><a href="#{section_}">{catalog[name]}</a></li>' for name, section_ in names.items())
-    return f'<nav class="summary" aria-label="{catalog["toc_label"]}"><ul>{links}</ul></nav>'

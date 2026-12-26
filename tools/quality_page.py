@@ -9,7 +9,7 @@ import quality
 import sheets
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import GITHUB, day, limits, link, marks, out_of, rank, said, text, when
+from site_parts import GITHUB, day, fold, limits, link, marks, out_of, rank, said, text, when
 
 SIGNS = {"met": '<path d="M4 10.5l4 4 8-9"/>', "missing": '<path d="M5 5l10 10M15 5L5 15"/>', "exempt": '<path d="M4 10h12"/>',
          "unknown": '<path d="M6.5 7.5a3.5 3.5 0 1 1 5.2 3.1c-1.1.6-1.7 1.2-1.7 2.4"/><path d="M10 16.4v.2"/>'}
@@ -97,19 +97,18 @@ def scale(app: dict, language: str, catalog: dict, home: str) -> str:
     if asked:
         title = catalog["grade_next"].replace("{grade}", out_of(at + 3, catalog))
         lacks = f'<div class="lacks"><h3>{title}</h3><ul class="rules">{"".join(f'<li class="{one["status"]}">{sign(one["status"])}<div><p>{catalog[f"rule_q_{one['id']}"]}</p><small><b>{catalog[f"qual_{one['status']}"]}</b></small></div></li>' for one in asked)}</ul></div>'
-    return (f'<section class="section split" id="quality">\n    <div class="section-head"><h2>{catalog["qual_on"]}</h2>'
-            f'<div class="level-large{"" if grade else " unrated"}">{art.crests(grade)}<p><strong>{catalog[f"grade_{grade}"]}</strong>{f"<span>{under}</span>" if under else ""}</p></div><p>{why}</p>{lacks}'
-            f'<p><a href="{home}quality/">{catalog["qual_link"]}</a></p></div>\n    <div class="areas">{"".join(areas)}</div>\n  </section>')
+    return fold("quality", catalog["qual_on"], f'<div class="areas">{"".join(areas)}</div>',
+                f'<span class="level{"" if grade else " unrated"}">{art.crests(grade)}<span>{catalog[f"grade_{grade}"]}</span></span>',
+                f'{f"<p><strong>{under}</strong></p>" if under else ""}<p>{why}</p>{lacks}<p><a href="{home}quality/">{catalog["qual_link"]}</a></p>')
 
 
-def changes(app: dict, language: str, catalog: dict) -> str:
-    """What it changes on the console, each with the line of its code; a backup first, where it goes that deep."""
+def changes(app: dict, language: str, catalog: dict) -> tuple:
+    """What it changes on the console, each with the line of its code; a backup first, where it goes that deep: (the block, in a few words)."""
     if rank(app) is None:
-        return ""
+        return "", ""
     touches = app.get("touches") or {}
-    head = f'<div class="section-head"><h2>{catalog["chg_title"]}</h2>'
     if "changes" not in touches:
-        return f'<section class="section split" id="changes">\n    {head}</div>\n    <p class="section-text">{catalog["chg_unread"]}</p>\n  </section>'
+        return f'<p class="section-text">{catalog["chg_unread"]}</p>', ""
     found = [one for one in touches["changes"] if one["what"] in quality.CHANGES]
     lines = "".join(f'<li>{catalog[f"chg_{one["what"]}"]} <a href="{link(one["source"])}">{catalog["qual_proof"]}<span class="sr">: {catalog[f"chg_{one["what"]}"]}</span></a></li>' for one in found)
     deep, first = {one["what"] for one in found}, ""
@@ -117,12 +116,10 @@ def changes(app: dict, language: str, catalog: dict) -> str:
         first = f'<p class="backup">{catalog["chg_backup_switch"]}</p>'
     elif deep & {"system", "titles", "saves", "accounts"}:
         first = f'<p class="backup">{catalog["chg_backup"]}</p>'
+    said_on = f'<p class="reach-note">{catalog["chg_text"].replace("{date}", day(app["reviewed"], language))}</p>'
     if not lines:           # Good news is short: the answer, then how it was looked for.
-        said_on = catalog["chg_text"].replace("{date}", day(app["reviewed"], language))
-        return f'<section class="section split" id="changes">\n    {head}</div>\n    <div><p class="section-text">{catalog["chg_none"]}</p><p class="reach-note">{said_on}</p></div>\n  </section>'
-    body = f'{first}<ul class="changes">{lines}</ul>'
-    said_on = catalog["chg_text"].replace("{date}", day(app["reviewed"], language))
-    return f'<section class="section split" id="changes">\n    {head}<p>{said_on}</p></div>\n    <div>{body}</div>\n  </section>'
+        return f'<p class="section-text">{catalog["chg_none"]}</p>{said_on}', catalog["chg_none"]
+    return f'{first}<ul class="changes">{lines}</ul>{said_on}', catalog[f'chg_{found[0]["what"]}']
 
 
 # ---- In a list: the filters.

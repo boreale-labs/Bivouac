@@ -39,7 +39,7 @@ def page(out: Path, path: str, language: str = "en-US") -> str:
     top = {name: told(html) for name, html in sheet.get("top", {}).items()}
     text = text.replace('<p class="trail"></p>', f'<p class="trail">{top.get("trail", "")}</p>')
     text = re.sub(r'(<div class="sheet-get">.*?)(</div>)', lambda found: f'{found[1]}{top.get("keep", "")}{found[2]}{top.get("numbers", "")}', text, count=1, flags=re.S)
-    text = text.replace('<div id="summary"></div>', f'<div id="summary"></div>{top.get("shots", "")}')
+    text = text.replace('<main id="main">', f'<main id="main">{top.get("shots", "")}')
     text = re.sub(r'<section class="section others">.*?</section>', "", text.replace('<div id="rest"></div>', told(sheet["rest"])), flags=re.S)
     if "land" in sheet:
         text = re.sub(r'(<div class="sky [^>]*>)', lambda match: match[1] + sheet["land"], text, count=1)

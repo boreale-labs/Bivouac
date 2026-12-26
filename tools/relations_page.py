@@ -13,11 +13,12 @@ import compare_page
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, by_letter, day, kept, left, level_mark, link, listing, marks, on, site_root, said, states, text, tile
+from site_parts import CONSOLES, by_letter, day, fold, kept, left, level_mark, link, listing, marks, on, site_root, said, states, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
 FORKS = 4                   # forks under a sheet; the rest opens
+NAMED = 3                   # homebrews it works with, named while that part of its sheet is closed
 SHOWN = 3                   # similar ones under a sheet; the rest opens
 CARD = 5                    # icons on an author's card
 MANY = 12                   # authors with a card; the letters have them all
@@ -173,7 +174,9 @@ def needs(app: dict, index: dict, language: str, catalog: dict, home: str) -> st
         rows.append((catalog["mates_sheet"], f'<ul class="mates">{near}</ul>'))
     if not rows:
         return ""
-    return f'<section class="section split" id="around">\n    <div class="section-head"><h2>{catalog["rel_title"]}</h2></div>\n    {landscape.rows(rows)}\n  </section>'
+    names = [name for kind in ("needed_by", "works_with", "port_of", "ports") for one in links(app, kind) if (name := names_of(one, apps))]
+    names = [name for need in links(app, "needs") if need["any"] and (name := names_of(need["any"][0], apps))] + names
+    return fold("around", catalog["rel_title"], landscape.rows(rows), ", ".join(map(text, dict.fromkeys(names).keys() if len(set(names)) <= NAMED else list(dict.fromkeys(names))[:NAMED])))
 
 
 # ---- Those like it.

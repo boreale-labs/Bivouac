@@ -172,6 +172,13 @@ def limits(file: dict, catalog: dict) -> str:
     return catalog["fw_short"].replace("{range}", f"{low} – {high}" if low and high else f"≥\u00a0{low}" if low else f"≤\u00a0{high}")
 
 
+def fold(name: str, title: str, body: str, gist: str = "", lede: str = "", wide: bool = False, opened: bool = False) -> str:
+    """A part of a sheet: one line, its name and `gist`, what it comes to; it opens on the rest."""
+    said_first = f'<div class="fold-lede">{lede}</div>' if lede else ""
+    return (f'<details class="fold" id="{name}"{" open" if opened else ""}><summary><h2>{title}</h2>{f"""<span class="gist">{gist}</span>""" if gist else ""}</summary>'
+            f'<div class="fold-in{" wide" if wide else ""}">{said_first}<div class="fold-body">{body}</div></div></details>')
+
+
 def said_of(file: dict, catalog: dict, before: str = "") -> str:
     """What a list says of one file: whether it is up to date, or elsewhere what it is."""
     if file["console"] in MARKED:
