@@ -19,8 +19,25 @@ def misplaced(path: Path, sheet: dict, root: Path = sheets.ROOT) -> list[str]:
     place, here = sheets.place(sheet), path.relative_to(root).as_posix()
     if here == place:
         return []
-    return [f"is in {here.rpartition('/')[0]}/, but the first console of its `files` is {sheet['files'][0]['console']}: "
+    console = sheet["files"][0]["console"]
+    why = f"the first console of its `files` is {console}"
+    if console in sheets.LETTERED and here.split("/")[:3] == place.split("/")[:3]:
+        why = f"the sheets of {console} are sorted by the first letter of their id"
+    return [f"is in {here.rpartition('/')[0]}/, but {why}: "
             f"it goes in {place.rpartition('/')[0]}/ (`python3 tools/check.py --move` puts it there)"]
+
+
+def crowded(root: Path = sheets.ROOT) -> tuple[list[str], list[str]]:
+    """The folders of apps/ that GitHub will not list whole, then those that get near it, in words."""
+    counts = {}
+    for path in sheets.paths(root / "apps"):
+        folder = path.parent.relative_to(root).as_posix()
+        counts[folder] = counts.get(folder, 0) + 1
+    said = lambda folder, count: (f"{folder}/ holds {count} sheets and GitHub lists {sheets.MOST} of a folder: "   # noqa: E731
+                                  + ("add its console to `LETTERED` in tools/sheets.py, then `python3 tools/check.py --move` sorts its sheets by first letter"
+                                     if folder.count("/") == 2 else "its letter needs a finer sorting in `letter()` of tools/sheets.py"))
+    return ([said(folder, count) for folder, count in sorted(counts.items()) if count > sheets.MOST],
+            [said(folder, count) for folder, count in sorted(counts.items()) if sheets.NEAR <= count <= sheets.MOST])
 
 
 def move(root: Path = sheets.ROOT) -> list[str]:
@@ -71,6 +88,10 @@ def main() -> int:
             repositories[number] = path.name
             linked[path.stem] = sheet
         wrong += [f"{path.name}: {problem}" for problem in found]
+    full, near = crowded()
+    wrong += full
+    for one in near:
+        print(f"::warning::{one}")
     wrong += relations.between(linked)
     if aimless := [name for name, sheet in linked.items() if not sheet.get("purposes")]:
         print(f"::warning::no `purposes`, so nothing similar to show: {', '.join(aimless)}")
