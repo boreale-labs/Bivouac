@@ -61,6 +61,11 @@ def drawn(console: str) -> str:
     return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true"><use href="#dv-{console}"/></svg>'
 
 
+def whole(console: str) -> str:
+    """One by itself, where the page has no set of them."""
+    return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true">{DRAWN.get(console, OTHER)}</svg>'
+
+
 def shelves(apps: list, catalog: dict, home: str, language: str) -> str:
     """The catalogue: each console with its number of homebrews and the icons of its most popular ones, by family."""
     left = [key for key in CONSOLES if not any(key in inside for _, inside in FAMILIES)]

@@ -6,6 +6,36 @@
   const place = document.querySelector("#rest");
   if (!place) return;
   const others = document.querySelectorAll(".others");
+  // The part an address leads to, opened and in sight.
+  const reach = () => {
+    const part = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!part) return;
+    for (let one = part.closest("details"); one; one = one.parentElement.closest("details")) one.open = true;
+    part.scrollIntoView();
+  };
+  // Its name and its download, under the header once the first screen is gone.
+  const atHand = (button, actions) => {
+    const bar = Object.assign(document.createElement("div"), { className: "at-hand", inert: true });
+    const line = document.createElement("div");
+    const tile = document.querySelector(".tile.large").cloneNode(true);
+    tile.classList.remove("large");
+    const name = Object.assign(document.createElement("strong"), { textContent: document.querySelector("h1").textContent });
+    line.append(tile, name, button);
+    bar.append(line);
+    document.querySelector("#main").before(bar);
+    new IntersectionObserver(([{ isIntersecting, boundingClientRect }]) => { bar.inert = isIntersecting || boundingClientRect.top > 0; }, { rootMargin: "-64px 0px 0px" }).observe(actions);
+  };
+  // Its place in the sky: from the device whose sky the visitor comes from, and its neighbours with it in the middle.
+  const neighbours = () => {
+    let from = "";
+    try { from = sessionStorage.getItem("bivouac-sky") || ""; } catch { /* None kept. */ }
+    if (document.querySelector(`.who-for [data-draw="dv-${CSS.escape(from)}"]`)) {
+      for (const way of document.querySelectorAll('a[href*="sky/?console="]')) way.href = way.href.replace(/console=[^&]*/, `console=${from}`);
+    }
+    const row = document.querySelector(".near-scroll");
+    const own = row?.querySelector("[aria-current]");
+    if (own) row.scrollLeft = own.offsetLeft - (row.clientWidth - own.offsetWidth) / 2;
+  };
   try {
     const [sheet, words] = await window.sheet;
     if (sheet.schema !== 1 || words.schema !== 1) throw new Error("another schema");
@@ -14,7 +44,7 @@
     const known = Object.fromEntries([...document.querySelectorAll(".others li")].map((one) => [one.querySelector("a").pathname.split("/").at(-2), one.querySelector("span").innerHTML]));
     for (const [id, texts] of Object.entries(sheet.said ?? {})) if (texts[lang]) known[id] = texts[lang];
     // What goes in the page's own half, each at its place; not twice in a page of before, still in the browser's cache.
-    const { trail, keep, numbers, shots } = sheet.top ?? {};
+    const { trail, keep, numbers, shots, hand } = sheet.top ?? {};
     const add = (there, html, put) => {
       if (!html || document.querySelector(there)) return;
       const part = made(told(html, words, known));
@@ -25,14 +55,12 @@
     add(".trail a", trail, (part) => document.querySelector(".trail").append(part));
     add(".keep", keep, (part) => actions.append(part));
     add(".figures", numbers, (part) => actions.after(part));
-    add("#shots", shots, (part) => document.querySelector("#summary").after(part));
+    add("#shots", shots, (part) => document.querySelector("#main").prepend(part));
+    add(".at-hand", hand, (part) => atHand(part, actions));
     document.body.dataset.whole = "";
     const inside = made(told(sheet.rest, words, known));
     // What few come for is folded on a phone.
     if (matchMedia("(max-width: 37.5em)").matches) for (const tight of inside.querySelectorAll("details.tight")) tight.open = false;
-    // Its summary stays at hand under the header, and says which part is being read.
-    const summary = inside.querySelector(".summary");
-    if (summary) document.querySelector("#summary").replaceWith(summary);
     document.querySelector(".sky").insertAdjacentHTML("afterbegin", sheet.land ?? "");
     // Those folded away have their words when they are looked at.
     for (const folded of inside.querySelectorAll("details")) {
@@ -44,30 +72,14 @@
     for (const one of others) one.remove();
     const level = document.querySelector(".own-level a");
     if (level && document.querySelector("#quality")) level.href = "#quality";
-    if (!summary) return;
-    const ways = new Map([...summary.querySelectorAll("a")].map((way) => [document.querySelector(way.hash), way]));
-    const row = summary.querySelector("ul");
-    const seen = new Set();
-    const reading = new IntersectionObserver((entries) => {
-      for (const { target, isIntersecting } of entries) seen[isIntersecting ? "add" : "delete"](target);
-      const here = [...document.querySelectorAll("main > section")].findLast((part) => seen.has(part));
-      if (!here) return;
-      // A part without a name of its own is said with the one before it.
-      const before = [...ways.keys()].filter((part) => part === here || part.compareDocumentPosition(here) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
-      for (const [part, way] of ways) {
-        if (part !== before) { way.removeAttribute("aria-current"); continue; }
-        if (way.hasAttribute("aria-current")) continue;
-        way.setAttribute("aria-current", "location");
-        row.scrollTo({ left: way.offsetLeft - (row.clientWidth - way.offsetWidth) / 2 });
-      }
-    }, { rootMargin: "-25% 0px -70%" });
-    for (const part of document.querySelectorAll("main > section")) reading.observe(part);
-    // An address that names a part of the sheet: it was not there yet.
-    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+    neighbours();
+    // An address that names a part of the sheet: it was not there yet, and is closed.
+    addEventListener("hashchange", reach);
+    document.addEventListener("click", (event) => { const way = event.target.closest?.('a[href^="#"]'); if (way?.hash === location.hash) reach(); });
+    reach();
   } catch {
     // Nothing more came: the page stands as it is, with the way to the others.
     place.remove();
-    document.querySelector("#summary")?.remove();
     document.body.dataset.whole = "";
     document.documentElement.classList.remove("js");
   }
