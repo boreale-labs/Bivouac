@@ -1,6 +1,6 @@
 # Reading Bivouac from another program
 
-Launchers, bots, websites, feed readers: everything below is a file on a plain web server, open to any origin. No key, no account, no limit but good sense. It is made again each day, after a change to the site, and when a new release is seen: Bivouac looks for them several times an hour, when GitHub lets it, and publishes at most twice an hour. Count on a day, hope for an hour or so.
+Launchers, bots, websites, feed readers: everything below is a file on a plain web server, open to any origin. No key, no account, no limit but good sense. It is made again each day, after a change to the site, and when a new release is seen: Bivouac looks for them two or three times an hour, when GitHub lets it, and publishes at most twice an hour. Count on a day, hope for an hour or so.
 
 `<site>` is `https://bivouac.boreale.dev/`. GitHub Pages sends the first address, `https://boreale-labs.github.io/Bivouac/`, to it, path included; what follows a `#` goes along.
 

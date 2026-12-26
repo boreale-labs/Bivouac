@@ -1,31 +1,63 @@
 # New releases, looked for between two daily runs (tools/watch.py): only the
 # homebrews whose file changed are read again, and nothing is published without
-# one. GitHub starts a schedule when it can, sometimes hours late: nothing here
-# promises a time.
+# one.
+#
+# GitHub starts a schedule when it can: on 26 December 2026, three times in
+# fifteen hours for one of every quarter of an hour. So each run starts the next
+# one, which first waits in the environment `watch` (Settings › Environments, a
+# wait timer of twenty minutes): waiting there takes no machine. The schedule
+# only starts the chain again if it breaks. To stop it: turn this workflow off.
 name: watch
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
+    inputs:
+      wait:
+        description: "Wait for the environment's timer first, as the runs that follow each other do."
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
+# One run at a time, the one that waits included: a scheduled one waits behind it, and the next one takes its place.
 concurrency:
   group: watch
   cancel-in-progress: false
 
 jobs:
+  wait:
+    if: inputs.wait
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    environment:
+      name: watch
+      deployment: false
+    steps:
+      # Without its timer, the runs would follow each other without a pause: the chain stops here instead.
+      - name: Whether it did wait
+        run: |
+          began=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          [ $(( $(date +%s) - $(date -d "$began" +%s) )) -ge 600 ] || { echo "::error::the environment 'watch' has no wait timer"; exit 1; }
+        env:
+          GH_TOKEN: ${{ github.token }}
+
   look:
+    needs: wait
+    if: ${{ !cancelled() && needs.wait.result != 'failure' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     permissions:
       contents: read
-      actions: read     # whether a daily run is on its way, and when the site was last made
+      actions: read     # whether a daily run is on its way, when the last one was, and when the site was last made
     outputs:
       ids: ${{ steps.look.outputs.ids }}
       site: ${{ steps.look.outputs.site }}
+      daily: ${{ steps.look.outputs.daily }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -42,7 +74,8 @@ jobs:
   # Opens files other people publish: no write access here.
   read:
     needs: look
-    if: needs.look.outputs.ids != ''
+    # Said in full: without it, `wait` skipped would skip this too.
+    if: ${{ !cancelled() && needs.look.result == 'success' && needs.look.outputs.ids != '' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 30
     outputs:
@@ -78,7 +111,7 @@ jobs:
 
   publish:
     needs: read
-    if: needs.read.outputs.changed == 'true'
+    if: ${{ !cancelled() && needs.read.result == 'success' && needs.read.outputs.changed == 'true' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     permissions:
@@ -117,5 +150,23 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - if: steps.due.outputs.site == 'true'
         run: gh workflow run site.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  # The daily run when GitHub skipped it, then the next run of this workflow, whatever became of this one.
+  next:
+    needs: [wait, look, read, publish, site]
+    if: ${{ !cancelled() && needs.wait.result != 'failure' }}
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - if: needs.look.outputs.daily == 'true'
+        run: gh workflow run daily.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: ${{ !cancelled() }}
+        run: gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref main -f wait=true
         env:
           GH_TOKEN: ${{ github.token }}

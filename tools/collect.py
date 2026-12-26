@@ -91,12 +91,12 @@ class Problem(Exception):
 def holes(repository: dict) -> bool:
     """Whether GitHub answered null for one of its releases or files, as it does in an answer it could not finish."""
     releases = repository["releases"]["nodes"]
-    return None in releases or any(None in release["releaseAssets"]["nodes"] for release in releases)
+    return None in releases or any(None in release["releaseAssets"]["nodes"] for release in releases if "releaseAssets" in release)
 
 
 def without_holes(repository: dict) -> dict:
     releases = [{**release, "releaseAssets": {**release["releaseAssets"], "nodes": [asset for asset in release["releaseAssets"]["nodes"] if asset]}}
-                for release in repository["releases"]["nodes"] if release]
+                if "releaseAssets" in release else release for release in repository["releases"]["nodes"] if release]
     return {**repository, "releases": {**repository["releases"], "nodes": releases}}
 
 

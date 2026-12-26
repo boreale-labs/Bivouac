@@ -26,7 +26,7 @@ def asset(name: str, data: bytes, digest: str | None = "") -> dict:
 
 
 def release(tag: str, *assets: dict, early: bool = False, draft: bool = False) -> dict:
-    return {"tagName": tag, "url": f"https://example.org/{tag}", "publishedAt": "2026-12-01T00:00:00Z",
+    return {"tagName": tag, "url": f"https://example.org/{tag}", "publishedAt": "2026-12-01T00:00:00Z", "updatedAt": "2026-12-01T00:00:00Z",
             "isPrerelease": early, "isDraft": draft, "description": "## New\n- A **lamp**", "releaseAssets": {"nodes": list(assets)}}
 
 

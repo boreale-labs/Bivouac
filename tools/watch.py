@@ -5,11 +5,11 @@
     tools/watch.py read <out-dir> --last <data-dir> [--captures <dir>] <id> ...
     tools/watch.py site                                 whether the site is to be made again
 
-`look` only asks GitHub for the last releases of each repository, fifty to a request, and downloads nothing.
+`look` only asks GitHub for the last releases of each repository, then for the files of those that moved, and downloads nothing.
 `read` reads those homebrews as the daily run does (collect.py), and writes the whole index with them; the others keep
 their facts. A repository gone, renamed or archived, a sheet added or removed, notes rewritten: the daily run's.
 
-`look` writes `ids` and `site`, `read` writes `changed` and `site` writes `site` to GITHUB_OUTPUT. Needs GITHUB_TOKEN.
+`look` writes `ids`, `site` and `daily` (whether a daily run is to be started: GitHub skips most of the schedules), `read` writes `changed` and `site` writes `site` to GITHUB_OUTPUT. Needs GITHUB_TOKEN.
 """
 import argparse
 import datetime
@@ -24,13 +24,18 @@ import sheets
 from github import API, PROJECT, ask, room
 
 RECENT = 3                  # releases looked at in each repository
-BATCH = 50                  # repositories in one request: two points of GitHub's thousand an hour
-LOOKED = 2500               # homebrews looked at in one run, a hundred points: with more, each run goes on where the last one stopped
+MANY = 100                  # repositories in one request: one point of GitHub's thousand an hour
+BATCH = 50                  # the same with the files of their releases: two points
+HOURS = 24                  # a release is looked at closely for that long after it came or changed: files are sent late
+OLD = 24                    # hours after which a homebrew should have been read again by a daily run
+STALE = 50                  # homebrews that old before one is started: a few that cannot be read are always there
+APART = 90                  # minutes between two daily runs, so that each has an hour's allowance
 MOST = 60                   # homebrews read in one run; the others wait for the next
 SENDING = 60                # minutes an author has to finish a release before a file that cannot be read is a problem
 GAP = 30                    # minutes between two publications of the site asked for here
 
-QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{
+RELEASES = """r%d:repository(owner:%s,name:%s){releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{tagName publishedAt updatedAt}}}"""
+FILES = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner releases(first:%d,orderBy:{field:CREATED_AT,direction:DESC}){nodes{
 isPrerelease isDraft releaseAssets(first:60){nodes{name size downloadUrl updatedAt}}}}}"""
 
 
@@ -71,33 +76,44 @@ def kept() -> list[dict]:
     return [sheet for sheet in sheets.load() if sheet["repository"]["id"] not in refused]
 
 
-def turn(wanted: list[dict], now: datetime.datetime) -> list[dict]:
-    """Those looked at in this quarter of an hour: all of them, or LOOKED, each quarter the next ones."""
-    if len(wanted) <= LOOKED:
-        return wanted
-    start = int(now.timestamp()) // 900 * LOOKED % len(wanted)
-    return (wanted[start:] + wanted[:start])[:LOOKED]
+def moved(sheet: dict, repository: dict | None, before: dict, since: str) -> bool:
+    """Whether the files of its releases are worth asking for: one that came or changed since then, or the index's taken back."""
+    releases = [release for release in repository["releases"]["nodes"] if release] if repository else []
+    if not repository or any(max(release["publishedAt"] or "", release["updatedAt"]) >= since for release in releases):
+        return bool(repository)
+    # Not among the last ones: it is further, unless it is newer than one of them.
+    tags, dates = {release["tagName"] for release in releases}, [release["publishedAt"][:10] for release in releases if release["publishedAt"]]
+    return any(file["version"] not in tags and (len(releases) < RECENT or not dates or file["date"] > min(dates)) for file in before["files"])
 
 
-def look(last: Path) -> list[str] | None:
-    """The homebrews to read again; None when GitHub answered nothing."""
+def answers(names: list[str], what: str, size: int) -> dict[str, dict | None]:
+    """GitHub's facts on each repository, but those it did not give. Raises when it gave none at all."""
+    facts, silent = {}, None
+    for start in range(0, len(names), size):
+        if not room("graphql"):
+            print(f"::notice::GitHub's allowance is nearly spent: {len(names) - start} repositories wait for the next run")
+            return facts
+        try:
+            facts |= collect.repositories(names[start:start + size], what, RECENT, size)
+        except (OSError, ValueError) as error:
+            silent = error
+            print(f"::warning::{len(names[start:start + size])} repositories could not be looked at ({error})")
+    if silent and not facts:
+        raise silent
+    return facts
+
+
+def look(last: Path, now: datetime.datetime) -> list[str]:
+    """The homebrews to read again. Every repository is asked for its last releases, and the files only of those that moved."""
     before = collect.previous(last)
     tried = {name: problem["tried"] for name, problem in collect.previous(last, "report.json", "problems").items() if "tried" in problem}
-    wanted, found, answered = turn([sheet for sheet in kept() if sheet["id"] in before], datetime.datetime.now(datetime.UTC)), [], False
-    for start in range(0, len(wanted), BATCH):
-        if not room("graphql"):
-            print(f"::notice::GitHub's allowance is nearly spent: {len(wanted) - start} homebrews wait for the next run")
-            answered = True
-            break
-        batch = wanted[start:start + BATCH]
-        try:
-            facts = collect.repositories(list(dict.fromkeys(sheet["repository"]["name"] for sheet in batch)), QUERY, RECENT, BATCH)
-        except (OSError, ValueError) as error:
-            print(f"::warning::{len(batch)} homebrews could not be looked at ({error})")
-            continue
-        answered = True
-        found += [sheet["id"] for sheet in batch if news(sheet, facts.get(sheet["repository"]["name"]), before[sheet["id"]], tried.get(sheet["id"]))]
-    return found[:MOST] if answered or not wanted else None
+    wanted, since = [sheet for sheet in kept() if sheet["id"] in before], f"{now - datetime.timedelta(hours=HOURS):%Y-%m-%dT%H:%M:%SZ}"
+    names = lambda those: list(dict.fromkeys(sheet["repository"]["name"] for sheet in those))   # noqa: E731
+    facts = answers(names(wanted), RELEASES, MANY)
+    some = [sheet for sheet in wanted if moved(sheet, facts.get(sheet["repository"]["name"]), before[sheet["id"]], since)]
+    print(f"{len(facts)} repositories looked at, {len(some)} homebrews whose releases moved")
+    files = answers(names(some), FILES, BATCH)
+    return [sheet["id"] for sheet in some if news(sheet, files.get(sheet["repository"]["name"]), before[sheet["id"]], tried.get(sheet["id"]))][:MOST]
 
 
 def read(ids: list[str], out: Path, last: Path, captures: Path | None, now: datetime.datetime) -> bool:
@@ -150,6 +166,15 @@ def due(now: datetime.datetime) -> bool:
     return began < data and began <= f"{now - datetime.timedelta(minutes=GAP):%Y-%m-%dT%H:%M:%SZ}"
 
 
+def late(last: Path, now: datetime.datetime) -> bool:
+    """Whether a daily run is to be started: many homebrews have not been read for a day, and the last run is far enough."""
+    day, read = f"{now - datetime.timedelta(hours=OLD):%Y-%m-%dT%H:%M:%SZ}", collect.reading(last)
+    if sum(read.get(name, {}).get("at", "") < day for name in collect.previous(last)) < STALE:
+        return False
+    began = next((run["created_at"] for run in runs("daily.yml") if run["conclusion"] not in ("cancelled", "skipped")), "")
+    return began <= f"{now - datetime.timedelta(minutes=APART):%Y-%m-%dT%H:%M:%SZ}"
+
+
 def say(**values) -> None:
     lines = "".join(f"{name}={str(value).lower() if isinstance(value, bool) else value}\n" for name, value in values.items())
     print(lines, end="")
@@ -177,12 +202,9 @@ def main() -> int:
         say(changed=read(options.ids, options.out, options.last, options.captures, now))
     elif options.unless_daily and busy():
         print("a daily run is on its way: it sees what is new")
-        say(ids="", site=False)
+        say(ids="", site=False, daily=False)
     else:
-        ids = look(options.last)
-        if ids is None:
-            return 1
-        say(ids=" ".join(ids), site=options.unless_daily and due(now))
+        say(ids=" ".join(look(options.last, now)), site=options.unless_daily and due(now), daily=options.unless_daily and late(options.last, now))
     return 0
 
 
