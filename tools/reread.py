@@ -40,16 +40,27 @@ def git(*words: str) -> str:
     return subprocess.run(["git", *words], check=True, capture_output=True, text=True, encoding="utf-8").stdout
 
 
+def contents(places: list[str]) -> list[str]:
+    """The files at these `commit:path`, in one go: one call each takes minutes when thousands change."""
+    data = subprocess.run(["git", "cat-file", "--batch"], check=True, capture_output=True, input="\n".join(places).encode()).stdout
+    found, at = [], 0
+    for _ in places:
+        end = data.index(b"\n", at)
+        size = int(data[at:end].split()[2])
+        found.append(data[end + 1:end + 1 + size].decode())
+        at = end + size + 2
+    return found
+
+
 def changed(before: str, after: str) -> dict[str, tuple[str | None, str]]:
     """The sheets that differ between two commits, deleted and only moved ones left out."""
-    found = {}
-    for line in git("diff", "--name-status", "--no-renames", "--diff-filter=AM", before, after, "--", "apps").splitlines():
-        status, path = line.split("\t", 1)
-        if path.endswith(".json"):
-            found[path] = status
     moved = {line.split("\t")[2] for line in git("diff", "--name-status", "-M100%", "--diff-filter=R", before, after, "--", "apps").splitlines()}
-    return {path.rsplit("/", 1)[1].removesuffix(".json"): (git("show", f"{before}:{path}") if status == "M" else None, git("show", f"{after}:{path}"))
-            for path, status in found.items() if path not in moved}
+    lines = [line.split("\t", 1) for line in git("diff", "--name-status", "--no-renames", "--diff-filter=AM", before, after, "--", "apps").splitlines()]
+    found = {path: status for status, path in lines if path.endswith(".json") and path not in moved}
+    modified = [path for path, status in found.items() if status == "M"]
+    old = dict(zip(modified, contents([f"{before}:{path}" for path in modified]), strict=True))
+    new = dict(zip(found, contents([f"{after}:{path}" for path in found]), strict=True))
+    return {path.rsplit("/", 1)[1].removesuffix(".json"): (old.get(path), new[path]) for path in found}
 
 
 if __name__ == "__main__":
