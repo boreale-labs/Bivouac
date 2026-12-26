@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "half-life-gc",
+  "name": "Half-Life for the Nintendo GameCube",
+  "summary": "Plays the Half-Life single-player campaign with the files from your own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1489367683,
+    "name": "MattxDragon/Half-Life-Gamecube-Port"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "release.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Your own copy of Half-Life and, to build the disc image, a Windows PC with Python",
+  "warns": [
+    "game"
+  ],
+  "know": "No multiplayer, expansions, mods or intro videos; less tested on real consoles than in the Dolphin emulator",
+  "features": [
+    "Saving, loading and quicksave",
+    "Music, sound effects and voices",
+    "Runs from a disc image or from files on an SD card"
+  ],
+  "reviewed": "2026-12-26"
+}

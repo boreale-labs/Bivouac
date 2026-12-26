@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "cubed-cube",
+  "name": "Cubed Cube",
+  "summary": "Shows a 3D world made of blocks, generated on the GameCube, as a demo of a voxel engine",
+  "category": "games",
+  "purposes": [
+    "demo",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 864160882,
+    "name": "valdessa/CubedCube"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "CubedCube.dol",
+      "kind": "cube"
+    }
+  ],
+  "features": [
+    "Generates a landscape of blocks with trees, flowers and herbs",
+    "Draws water that is see-through and animated",
+    "Plays skeleton-based animations"
+  ],
+  "reviewed": "2026-12-26"
+}

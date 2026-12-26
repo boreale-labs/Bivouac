@@ -11,7 +11,7 @@ export const endingOf = (name) => /\.([a-z0-9]+)$/i.exec(name.trim())?.[1].toLow
 
 // What an ending alone can be. A few are on several devices.
 const ENDINGS = {
-  kip1: ["kip"], dsi: ["nds"], elf: ["elf", "elf-wiiu", "elf-360"], bin: ["bin", "bin-ps4", "flash"], pkg: ["pkg", "pkg-ps4"], prx: ["prx", "prx-ps4"], xex: ["xex", "xex-plugin"],
+  kip1: ["kip"], dsi: ["nds"], dol: ["dol", "cube"], gci: ["gci"], gcm: ["iso-gc"], elf: ["elf", "elf-wiiu", "elf-360"], bin: ["bin", "bin-ps4", "flash"], pkg: ["pkg", "pkg-ps4"], prx: ["prx", "prx-ps4"], xex: ["xex", "xex-plugin"],
   tik: ["wup"], tmd: ["wup"], appx: ["msix"], msixbundle: ["msix"], appxbundle: ["msix"], "7z": ["zip"], rar: ["zip"], con: ["stfs"], live: ["stfs"],
 };
 const ALONE = new Set(["nro", "ovl", "nsp", "kip", "cia", "3dsx", "3gx", "firm", "nds", "wuhb", "rpx", "wps", "wms", "dol", "wad", "self", "sprx", "pbp", "vpk", "suprx", "skprx", "msix", "xbe", "iso", "ipk", "wgt", "tpk", "zip"]);
@@ -39,6 +39,7 @@ export const byBytes = (bytes, ending) => {
   if (letters(bytes, 16, 4) === "NRO0") return [ending === "ovl" ? "ovl" : "nro"];
   const plain = { PFS0: "nsp", KIP1: "kip", "3DSX": "3dsx", "3GX$": "3gx", FIRM: "firm", WUHB: "wuhb", XBEH: "xbe", "CON ": "stfs", LIVE: "stfs", PIRS: "stfs", "\0PBP": "pbp", "~PSP": "prx" }[four];
   if (plain) return [plain];
+  if (has(0x20) && view.getUint32(0x1c) === 0xc2339f3d) return ["iso-gc"];     // what every GameCube disc says
   if (number === 0x20200000 && has(0x2020)) return ["cia"];
   if (four === "\x7fELF" && has(20)) return elf(view, ending);
   if (number === 0x4f153d1d || number === 0x5414f5ee) return [ending === "prx" || ending === "sprx" ? "prx-ps4" : "elf"];

@@ -16,6 +16,11 @@
       "console": "wii",
       "file": "Snes9xTX-*[0-9]-Wii.zip",
       "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "Snes9xTX-[0-9]*[0-9]-GameCube.zip",
+      "kind": "cube"
     }
   ],
   "reviewed": "2026-12-25",

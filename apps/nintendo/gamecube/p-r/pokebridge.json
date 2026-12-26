@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "pokebridge",
+  "name": "PokéBridge",
+  "summary": "Reads, edits and exports saves of the third-generation Pokémon games",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1250540918,
+    "name": "logdog2325/pokebridge"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "pokebridge.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "An SD card and Swiss",
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Back up saves first: it writes straight to memory cards. Reading a cartridge over a link cable is untested. Pokémon Box saves are only detected",
+  "features": [
+    "Opens Game Boy Advance, Colosseum and XD saves",
+    "Finds Colosseum and XD saves on a memory card",
+    "Edits stats, moves, nature, shininess and held item",
+    "Converts ROM hack Pokémon into .pk3 files"
+  ],
+  "reviewed": "2026-12-26"
+}

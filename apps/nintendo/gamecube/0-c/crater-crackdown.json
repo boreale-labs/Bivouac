@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "crater-crackdown",
+  "name": "Crater Crackdown",
+  "summary": "A space shooter where a ship blasts asteroids through ever harder waves",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1455963467,
+    "name": "nxs8739/crater-crackdown"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "crater_crackdown.dol",
+      "kind": "cube"
+    }
+  ],
+  "know": "Not tested on a PAL console; no high-score table is kept",
+  "features": [
+    "Large asteroids split into smaller, faster ones",
+    "Waves get harder, and an extra life comes every 10,000 points",
+    "Original sound effects, and no memory card or save file needed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "cubicle-gc",
+  "name": "Cubicle",
+  "summary": "Edits plain text files and manages the files on the GameCube's cards and drives",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1500467051,
+    "name": "josephurban94/cubicle-gc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "cubicle-v*.zip",
+      "kind": "cube"
+    }
+  ],
+  "know": "Opens only plain text files up to 4 MB; characters other than plain English show as boxes",
+  "features": [
+    "Copies, moves, renames and deletes files and folders",
+    "Types with an on-screen keyboard",
+    "Checks saved and copied files by reading them back",
+    "Reads FAT16, FAT32 and exFAT cards"
+  ],
+  "reviewed": "2026-12-26"
+}

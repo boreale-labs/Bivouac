@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ioquake3-gc",
+  "name": "ioQuake3-GC",
+  "summary": "Plays Quake III Arena on a GameCube",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1355233026,
+    "name": "Mayo1970/ioQuake3-GC"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "ioquake3_gc.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Your own Quake III Arena .pk3 files, on an SD card",
+  "warns": [
+    "game"
+  ],
+  "know": "Pre-alpha: 22 of 30 maps load, there is no music and no on-screen keyboard, and only one controller works",
+  "features": [
+    "Plays matches against bots",
+    "Runs on a console with its stock memory",
+    "Offers 480i, 576i and 480p video",
+    "Supports a Broadband Adapter or an ENC28J60 adapter in serial port 1"
+  ],
+  "reviewed": "2026-12-26"
+}

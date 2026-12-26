@@ -16,6 +16,11 @@
       "console": "wii",
       "file": "gchttpserver-wii.zip",
       "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "gchttpserver-v*.dol",
+      "kind": "cube"
     }
   ],
   "reviewed": "2026-12-25",

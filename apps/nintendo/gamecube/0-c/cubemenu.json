@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "cubemenu",
+  "name": "Cube Menu",
+  "summary": "Shows your games as a 3D shelf of cases with video clips and music, then starts them through Swiss",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1423059633,
+    "name": "hudsonbrendon/cubemenu"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "cubemenu-*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Swiss, an SD card read by GC Loader, SD2SP2 or SD Gecko, and a computer with Python to prepare the card",
+  "warns": [
+    "copies"
+  ],
+  "know": "The included boot.iso is experimental and does not start on a real console yet; Swiss opens the menu instead",
+  "features": [
+    "Shelf, grid and list views with categories and favourites",
+    "Keeps track of play time for each game",
+    "Changes per-game video settings and cheats used by Swiss",
+    "Backs up memory card saves to the SD card"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "gc-jedi-knight",
+  "name": "Jedi Knight for GameCube",
+  "summary": "Plays Jedi Knight: Dark Forces II and Mysteries of the Sith from your own discs",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1410855331,
+    "name": "BigChat88/GCJediKnightPort"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "GCJediKnight-*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Your game discs, a computer with Python 3, a memory card, and Swiss with an SD adapter or a disc emulator",
+  "warns": [
+    "game"
+  ],
+  "know": "You first build a disc image on a computer from your own CDs",
+  "features": [
+    "Builds bootable disc images, keeping the CD music",
+    "Saves games and settings to a memory card",
+    "Runs in 480p with a component or digital cable"
+  ],
+  "reviewed": "2026-12-26"
+}

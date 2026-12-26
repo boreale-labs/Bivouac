@@ -19,9 +19,9 @@ CALM = 20                   # added to the older stars, so that a handful of new
 
 # A release file for a system Bivouac does not list, by its name. One that does not say is taken for the console's.
 ELSEWHERE = re.compile(r"\.(exe|msi|msix|dmg|appimage|deb|rpm|flatpak|snap|apk|ipa)$"
-                       r"|(?<![a-z])(win(dows)?(32|64)?|mac(os)?(x|64)?|osx|darwin|linux|ubuntu|debian|fedora|android|ios|gamecube|raspberry|rpi)(?![a-z])", re.IGNORECASE)
+                       r"|(?<![a-z])(win(dows)?(32|64)?|mac(os)?(x|64)?|osx|darwin|linux|ubuntu|debian|fedora|android|ios|dreamcast|raspberry|rpi)(?![a-z])", re.IGNORECASE)
 # What only the consoles and the televisions run, whatever its name says: a PS4 payload can be called linux.elf.
-HERE = re.compile(r"\.(nro|nsp|ovl|cia|3dsx|3gx|firm|nds|wuhb|rpx|wps|wms|dol|wad|elf|bin|pbp|prx|self|sprx|vpk|skprx|suprx|xbe|xex|ipk|wgt|tpk)$", re.IGNORECASE)
+HERE = re.compile(r"\.(nro|nsp|ovl|cia|3dsx|3gx|firm|nds|wuhb|rpx|wps|wms|dol|wad|gci|elf|bin|pbp|prx|self|sprx|vpk|skprx|suprx|xbe|xex|ipk|wgt|tpk)$", re.IGNORECASE)
 # Neither for one nor for the other: what comes with a file.
 BESIDE = re.compile(r"\.(sha\d+(sum)?|md5|asc|sig|minisig|blockmap|ya?ml|json|txt)$", re.IGNORECASE)
 

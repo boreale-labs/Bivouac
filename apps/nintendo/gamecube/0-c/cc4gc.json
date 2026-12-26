@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "cc4gc",
+  "name": "CC4GC",
+  "summary": "Plays a block-building game online on CC4GC's own servers, with a changed version of ClassiCube",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1487369053,
+    "name": "nxs8739/CC4GC"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "ClassiCube-GC-Client.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A compatible network adapter for online play, and a free CC4GC account",
+  "know": "Beta; ClassiCube.net accounts do not work; the game connection is not encrypted, so use a password used nowhere else; large maps are limited by memory",
+  "features": [
+    "Signs in to a CC4GC account and lists the servers to join",
+    "Comes with the source of a game server one can host on a computer"
+  ],
+  "reviewed": "2026-12-26"
+}

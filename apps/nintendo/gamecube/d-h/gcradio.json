@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "gcradio",
+  "name": "gcradio",
+  "summary": "Plays internet radio stations over a network adapter and shows the track title",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1318755613,
+    "name": "RyoSaeba89/gcradio"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "gcradio-gui.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A Broadband Adapter or ETH2GC, and an SD card adapter or GC Loader",
+  "warns": [
+    "sources",
+    "channels"
+  ],
+  "know": "Distant stations may break up at high bitrates; .pls and .m3u links and TLS 1.3-only servers do not work",
+  "features": [
+    "Plays MP3, AAC and Opus streams over HTTP or HTTPS",
+    "Keeps a list of up to 128 stations",
+    "Adds, edits and deletes stations on the console",
+    "Reconnects by itself when the stream drops",
+    "Shows a spectrum analyser and volume meters"
+  ],
+  "docs": "https://github.com/RyoSaeba89/gcradio/blob/HEAD/USER-GUIDE.md",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rsdkv3-gc",
+  "name": "RSDKv3-GC",
+  "summary": "Plays Sonic CD (2011) on the GameCube with the data file from the game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1321435422,
+    "name": "Ralcactus/RSDKv3-GC"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "SonicCD.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "The Data.rsdk file of your copy of Sonic CD, on the SD card",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

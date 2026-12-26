@@ -17,6 +17,11 @@
       "console": "wii",
       "file": "wii-mplayer-*.zip",
       "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "gamecube-mplayer-r*.zip",
+      "kind": "cube"
     }
   ],
   "reviewed": "2026-12-25",

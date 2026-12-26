@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "indigo",
+  "name": "Indigo",
+  "summary": "Shows your games as a poster library with an animated menu; a version of Swiss with a new interface",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1383305824,
+    "name": "spencernorton/indigo"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "Indigo-v*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A way to start homebrew, such as GC Loader, PicoBoot, FlippyDrive or Swiss, and an SD card",
+  "warns": [
+    "copies"
+  ],
+  "know": "An unofficial fork of Swiss. Back up the card's swiss folder and the ipl.dol or boot.dol you replace",
+  "features": [
+    "Library of the games in the /games folder, with cover art packs",
+    "Separate menu for other programs in the /apps folder",
+    "Cheat browser for Gecko codes",
+    "Moves, copies and erases memory card saves",
+    "Eight menu colours and a 16:9 menu option"
+  ],
+  "reviewed": "2026-12-26"
+}

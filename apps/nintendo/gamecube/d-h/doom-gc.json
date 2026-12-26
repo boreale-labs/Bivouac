@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "doom-gc",
+  "name": "DOOM GC",
+  "summary": "Plays DOOM on the GameCube with your own game data file",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1446211952,
+    "name": "fromdustz/doom_gc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "doom_gcV*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Your own DOOM WAD file, on an SD card",
+  "warns": [
+    "game"
+  ],
+  "know": "Only tested with DOOM version 1.9; network play with a broadband adapter is untested",
+  "features": [
+    "Single player with saved games",
+    "Settings menu for controls, brightness, saturation and screen mode",
+    "Returns to the Swiss menu on exit"
+  ],
+  "reviewed": "2026-12-26"
+}

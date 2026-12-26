@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "beanz-gamecube-monitor",
+  "name": "BEANZ GameCube System Monitor",
+  "summary": "Shows the console's memory, video and clock details, and what is plugged into its ports",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1449059758,
+    "name": "nxs8739/BEANZ-GameCube-Monitor"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "beanz_gc_monitor.dol",
+      "kind": "cube"
+    }
+  ],
+  "know": "It tells whether something answers in the SP1 and SP2 ports, not which device it is",
+  "features": [
+    "Shows memory sizes, video mode, clock speed and uptime",
+    "Shows which controller ports and memory card slots are in use",
+    "Says whether the SP1 and SP2 ports are occupied"
+  ],
+  "reviewed": "2026-12-26"
+}

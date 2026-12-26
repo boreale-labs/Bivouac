@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "robohaxx",
+  "name": "robohaxx",
+  "summary": "Starts homebrew from a saved game of Robotech: Battlecry",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 672580426,
+    "name": "InvoxiPlayGames/robohaxx"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "GRB*.gci",
+      "kind": "gci"
+    }
+  ],
+  "needs": "The game Robotech: Battlecry (USA or European), a way to copy the save to a memory card, and a boot.dol such as Swiss",
+  "unlocks": true,
+  "know": "Remove any other Robotech: Battlecry saves from the memory card before using it",
+  "reviewed": "2026-12-26"
+}

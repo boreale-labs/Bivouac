@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "twilight-hack-gc",
+  "name": "twilight-hack-gc",
+  "summary": "Starts homebrew from a saved game of The Legend of Zelda: Twilight Princess",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 52042116,
+    "name": "FIX94/twilight-hack-gc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "TwilightHack-GC-v*.zip",
+      "kind": "gci"
+    }
+  ],
+  "needs": "The game Zelda: Twilight Princess, a way to copy the .gci file to a memory card, and a boot.dol saved as .gci",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

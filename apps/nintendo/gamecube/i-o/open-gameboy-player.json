@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "open-gameboy-player",
+  "name": "Open GameBoy Player",
+  "summary": "Plays Game Boy and Game Boy Advance cartridges on the Game Boy Player, in place of its start-up disc",
+  "category": "system",
+  "repository": {
+    "id": 1508755224,
+    "name": "999sian/open-gameboy-player"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "open-gameboy-player-v*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A Game Boy Player, a cartridge, an SD card and Swiss or another loader",
+  "know": "Early version, with not every feature checked on a real console. It cannot load ROMs from the SD card",
+  "features": [
+    "Offers 240p, 480i, 480p and 960i video",
+    "Has filters and colour profiles",
+    "Rumbles with Game Boy Advance games that support it",
+    "Works with a GameCube pad, an N64 pad or a GBA on a link cable"
+  ],
+  "docs": "https://github.com/999sian/open-gameboy-player/blob/main/app/README.md",
+  "reviewed": "2026-12-26"
+}

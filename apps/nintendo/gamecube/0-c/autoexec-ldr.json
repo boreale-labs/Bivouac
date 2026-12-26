@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "autoexec-ldr",
+  "name": "autoexec-ldr",
+  "summary": "Starts the file autoexec.dol from an SD card, mainly after a save game exploit",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader",
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 246890943,
+    "name": "EnterpriseFreak-v2/autoexec-ldr"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "autoexec-ldr.iso",
+      "kind": "iso"
+    }
+  ],
+  "needs": "An SD Gecko or SD2SP2 adapter with a FAT16 or FAT32 card",
+  "unlocks": true,
+  "know": "Restoring its save file overwrites any other homebrew saved as boot.dol on the memory card",
+  "features": [
+    "Loads autoexec.dol from SD Gecko or SD2SP2",
+    "Made to be used together with save game exploits"
+  ],
+  "reviewed": "2026-12-26"
+}
