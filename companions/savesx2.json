@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "savesx2",
+  "name": "SAVESX2",
+  "summary": "Reads and edits PS2 memory card images and saves on Android",
+  "category": "saves",
+  "repository": {
+    "id": 1368193900,
+    "name": "mininxd/SAVESX2"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "app-release.apk"
+    }
+  ],
+  "needs": "Android 8 or newer",
+  "features": [
+    "Creates, formats and converts memory card images",
+    "Imports PSU, MAX and CBS saves",
+    "Repairs save checksums of the Grand Theft Auto games",
+    "Built-in hex viewer"
+  ],
+  "reviewed": "2026-12-26"
+}

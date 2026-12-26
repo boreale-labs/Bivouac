@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "mymcpp",
+  "name": "myMCpp",
+  "summary": "Manages PlayStation 2 memory card images and the saves in them",
+  "category": "saves",
+  "repository": {
+    "id": 1119324431,
+    "name": "PCSX2/myMCpp"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "myMCpp-*-windows-x64-installer.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "myMCpp-*-linux-x64-clang.AppImage"
+    },
+    {
+      "runs_on": "macos",
+      "file": "myMCpp-*-macos-universal.dmg"
+    }
+  ],
+  "features": [
+    "Opens .ps2, .mc2, .mcd, .vm2 and raw card images",
+    "Imports and exports saves",
+    "Creates, formats and checks card images",
+    "Works as a window or from the command line"
+  ],
+  "know": "Its authors call it alpha, experimental and unstable, not intended for general use.",
+  "reviewed": "2026-12-26"
+}

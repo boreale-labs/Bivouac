@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "es-ps2-vag-tool",
+  "name": "PlayStation 2 VAG Tool",
+  "summary": "Converts WAV and AIFF sounds to the PS2's VAG format, and VAG back to WAV",
+  "category": "media",
+  "repository": {
+    "id": 368249623,
+    "name": "eurotools/es-ps2-vag-tool"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "AIFF2VAG.exe"
+    }
+  ],
+  "features": [
+    "Handles mono and stereo 16-bit sound",
+    "Reads loop points from WAV and AIFF files"
+  ],
+  "reviewed": "2026-12-26"
+}

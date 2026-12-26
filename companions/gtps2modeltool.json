@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "gtps2modeltool",
+  "name": "GTPS2ModelTool",
+  "summary": "Makes custom models for Gran Turismo 3",
+  "category": "mods",
+  "repository": {
+    "id": 735317057,
+    "name": "Nenkai/GTPS2ModelTool"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GTPS2ModelTool-*-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "GTPS2ModelTool-*-linux-x64.zip"
+    }
+  ],
+  "needs": "Gran Turismo 3",
+  "know": "Early stage: it may break, and only fairly simple models can be rebuilt. Gran Turismo 4 is not supported.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

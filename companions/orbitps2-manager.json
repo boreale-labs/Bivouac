@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "orbitps2-manager",
+  "name": "OrbitPS2 Manager",
+  "summary": "Organizes a library of PS2 and PS1 games for Open PS2 Loader",
+  "category": "files",
+  "repository": {
+    "id": 1032518824,
+    "name": "Luden02/OrbitPS2-Manager"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OrbitPS2Manager.Setup.*.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "OrbitPS2Manager-*.AppImage"
+    },
+    {
+      "runs_on": "macos",
+      "file": "OrbitPS2Manager-*-arm64.dmg"
+    }
+  ],
+  "features": [
+    "Imports PS2 and PS1 disc images and homebrew programs",
+    "Downloads covers, icons and screenshots",
+    "Compresses ISO to ZSO and back",
+    "Edits the settings of each game and creates virtual memory cards"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

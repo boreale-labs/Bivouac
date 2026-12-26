@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "opl-pc-tools",
+  "name": "OPL PC Tools",
+  "summary": "Manages the game storage of Open PS2 Loader: games, covers, settings, cheats and virtual memory cards",
+  "category": "files",
+  "repository": {
+    "id": 100863624,
+    "name": "brainstream/OPL-PC-Tools"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "oplpctools_windows_*_amd64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "oplpctools_*_amd64.AppImage"
+    }
+  ],
+  "features": [
+    "Installs games from discs or from ISO, BIN, NRG and ZSO files",
+    "Converts games between ISO, ZSO and UL",
+    "Downloads covers and widescreen cheats",
+    "Creates, reads and writes virtual memory cards"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

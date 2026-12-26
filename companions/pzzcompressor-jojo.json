@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pzzcompressor-jojo",
+  "name": "PZZ compressor for JoJo",
+  "summary": "Decompresses and compresses the .pzz files of GioGio's Bizarre Adventure on the PS2",
+  "category": "mods",
+  "repository": {
+    "id": 266648447,
+    "name": "infval/pzzcompressor_jojo"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "pzzcomp_jojo-*-win-x86.7z"
+    }
+  ],
+  "needs": "The game's files",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

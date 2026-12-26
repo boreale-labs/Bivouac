@@ -65,7 +65,9 @@ def card(one: dict, part: str, names: dict, language: str, catalog: dict, known:
     if one.get("docs"):
         actions.append(f'<a href="{link(one["docs"])}">{catalog["mates_docs"]}<span class="sr">: {text(one["name"])}</span></a>')
     does = listed(lines("features")) if one.get("features") else ""
-    warns = "".join(f'<p class="aside-know">{art.NOTE}<span><strong>{catalog[f"warns_{kind}_title"]}</strong><br>{catalog[f"warns_{kind}_text"]}</span></p>' for kind in one.get("warns", []) if kind in sheets.WARNS)
+    online = part != "companions" or any(console not in sheets.OFFLINE for console in one["serves"])
+    words = lambda key: catalog[key if online or f"{key}_offline" not in catalog else f"{key}_offline"]   # noqa: E731
+    warns = "".join(f'<p class="aside-know">{art.NOTE}<span><strong>{catalog[f"warns_{kind}_title"]}</strong><br>{words(f"warns_{kind}_text")}</span></p>' for kind in one.get("warns", []) if kind in sheets.WARNS)
     know = f'<p class="aside-know">{said(one, known, language, "know")}</p>' if one.get("know") else ""
     left = f'<p class="aside-know">{art.NOTE}{catalog["rel_archived"]}</p>' if repository["archived"] else ""
     owner = catalog["by"].replace("{author}", text(repository["name"].split("/")[0]))

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "ps2vmc-tool",
+  "name": "PS2VMC Tool",
+  "summary": "Manages PS2 virtual memory cards from the command line",
+  "category": "saves",
+  "repository": {
+    "id": 730698681,
+    "name": "bucanero/ps2vmc-tool"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "psvmctools-*-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "psvmctools-*-ubuntu.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "psvmctools-*-macos.zip"
+    }
+  ],
+  "features": [
+    "Lists, extracts and adds files",
+    "Imports PSU, PSV, CBS, MAX and XPS saves",
+    "Exports saves to the same formats",
+    "Creates and formats cards; also has a tool for PS1 cards"
+  ],
+  "reviewed": "2026-12-26"
+}

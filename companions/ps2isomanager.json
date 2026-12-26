@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps2isomanager",
+  "name": "PS2 ISO Manager",
+  "summary": "Adds PS2 games to a USB drive for Open PS2 Loader and splits those too large for FAT32",
+  "category": "files",
+  "repository": {
+    "id": 1171165421,
+    "name": "imadali120/PS2IsoManager"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS2IsoManager.exe"
+    }
+  ],
+  "features": [
+    "Queues several ISO files and reads each game's ID from the disc",
+    "Converts between UL and ISO on the drive",
+    "Checks copies and finds damaged or missing parts",
+    "Downloads OPL artwork"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

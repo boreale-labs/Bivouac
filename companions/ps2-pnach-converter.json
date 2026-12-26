@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps2-pnach-converter",
+  "name": "PS2 PNACH Converter",
+  "summary": "Turns PCSX2 cheat patches into raw cheats for PS2rd or Open PS2 Loader",
+  "category": "mods",
+  "repository": {
+    "id": 526673531,
+    "name": "israpps/PS2-pnach-converter"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS2-pnach-converter.exe"
+    }
+  ],
+  "features": [
+    "Works as a window or from the command line",
+    "Converts cheats found inside comments too"
+  ],
+  "know": "Only patches to the EE memory are converted; IOP patches are ignored.",
+  "reviewed": "2026-12-26"
+}

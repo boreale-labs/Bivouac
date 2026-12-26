@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ac-emblem-tool",
+  "name": "Armored Core Emblem Tool",
+  "summary": "Takes emblems out of Armored Core PS2 saves as PNG images and puts new ones in",
+  "category": "saves",
+  "repository": {
+    "id": 392971555,
+    "name": "mparley/ac-emblem-tool"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "acet-gui-v*_win64.zip"
+    }
+  ],
+  "needs": "An emblem save taken from the memory card",
+  "know": "Its author calls it half finished. It backs up the save before changing it.",
+  "reviewed": "2026-12-26"
+}

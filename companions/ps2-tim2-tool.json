@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "ps2-tim2-tool",
+  "name": "PS2 TIM2 Tool",
+  "summary": "Converts images to PS2 TIM2 textures and back, from the command line",
+  "category": "mods",
+  "repository": {
+    "id": 1285131501,
+    "name": "PS2HomeDeveloper/ps2-tim2-tool"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps2-tim2-tool-windows-x86_64.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ps2-tim2-tool-linux-x86_64"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps2-tim2-tool-macos-arm64"
+    }
+  ],
+  "features": [
+    "Makes textures from 4 to 32 bits, with palettes and mipmaps",
+    "Extracts TIM2 files to common image formats",
+    "Checks a file and compares it with the original",
+    "Converts batches of images"
+  ],
+  "reviewed": "2026-12-26"
+}

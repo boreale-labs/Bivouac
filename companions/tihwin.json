@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "tihwin",
+  "name": "Tihwin",
+  "summary": "Splits PS2 games into the file format Open PS2 Loader reads from USB",
+  "category": "files",
+  "repository": {
+    "id": 537918186,
+    "name": "developersu/Tihwin"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Tihwin-*.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Tihwin-*.jar"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Tihwin-*.jar"
+    }
+  ],
+  "needs": "Java, except with the .exe",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "gcft",
+  "name": "GameCube File Tools",
+  "summary": "Opens and edits the files of GameCube games: disc images, archives, textures and models",
+  "category": "mods",
+  "repository": {
+    "id": 233658465,
+    "name": "LagoLunatic/GCFT"
+  },
+  "serves": [
+    "gamecube"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "gcft-*-windows.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "gcft-*-linux.zip"
+    }
+  ],
+  "features": [
+    "Extracts and replaces files in GCM disc images and RARC archives",
+    "Converts BTI images to PNG and back",
+    "Previews and edits BMD and BDL models",
+    "Compresses and decompresses Yaz0 and Yay0 files"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

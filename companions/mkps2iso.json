@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "mkps2iso",
+  "name": "mkps2iso",
+  "summary": "Takes PS2 DVD images apart into files and builds them again from an XML description",
+  "category": "files",
+  "repository": {
+    "id": 1168060622,
+    "name": "N4gtan/mkps2iso"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "mkps2iso-*-win64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "mkps2iso-*-Linux.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "mkps2iso-*-Darwin.zip"
+    }
+  ],
+  "features": [
+    "Rebuilds almost all images 1:1",
+    "Keeps control of the order of files on the disc",
+    "Builds DVD-5 and DVD-9 ISO images"
+  ],
+  "know": "CD images (.bin/.cue) and fragmented disc images are not supported.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}
