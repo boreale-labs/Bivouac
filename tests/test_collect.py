@@ -15,6 +15,7 @@ import github
 import life
 import table
 
+NOW = collect.datetime.datetime(2026, 12, 25, 12, tzinfo=collect.datetime.UTC)
 SHEET = {"schema": 1, "id": "lamp", "name": "Lamp", "summary": "Lights a | lamp", "category": "system",
          "repository": {"id": 7, "name": "someone/lamp"}, "files": [{"console": "switch", "file": "lamp-*.nro"}],
          "reviewed": "2026-12-25"}
@@ -178,9 +179,25 @@ class Collect(unittest.TestCase):
         with mock.patch.object(collect, "repositories", return_value={}):
             found, wrong = collect.collect([SHEET], last)
         self.assertEqual((found, wrong[0]["shown"]), ([last["lamp"]], True))
-        with mock.patch.object(collect, "repositories", return_value={"someone/lamp": None}):
+        with mock.patch.object(collect, "repositories", return_value={"someone/lamp": None}), mock.patch.object(collect, "find", return_value=None) as find:
             found, wrong = collect.collect([SHEET], last)
+            find.assert_called_once_with("repositories/7")
         self.assertEqual((found, wrong[0]["shown"]), ([], False))
+
+    def test_a_repository_is_asked_for_twice_before_its_homebrew_is_hidden(self):
+        last = {"lamp": {"id": "lamp", "files": []}}
+        # An answer GitHub could not finish says "not found" of one that is there, or gives another's facts.
+        for answer in (None, repository(databaseId=1), repository(nameWithOwner="other/lamp")):
+            with mock.patch.object(collect, "repositories", return_value={"someone/lamp": answer}), \
+                    mock.patch.object(collect, "find", return_value={"id": 7, "full_name": "Someone/Lamp"}):
+                found, wrong = collect.collect([SHEET], last)
+            self.assertEqual((found, wrong[0]["shown"]), ([last["lamp"]], True), answer)
+            for there in ({"side_effect": OSError}, {"return_value": {"id": 7, "full_name": "someone/lantern"}}):
+                with mock.patch.object(collect, "repositories", return_value={"someone/lamp": answer}), mock.patch.object(collect, "find", **there):
+                    self.assertEqual(len(collect.collect([SHEET], last)[0]), "side_effect" in there, answer)
+        # A new sheet has nothing to lose: it is not asked for.
+        with mock.patch.object(collect, "repositories", return_value={"someone/lamp": None}), mock.patch.object(collect, "find", side_effect=AssertionError):
+            self.assertEqual(collect.collect([SHEET], {})[0], [])
 
     def test_a_sheet_that_failed_in_a_pull_request_is_read_again(self):
         lamp, torch = SHEET, {**SHEET, "id": "torch"}
@@ -241,7 +258,7 @@ class Collect(unittest.TestCase):
                     mock.patch.object(collect.aside, "load", return_value=[]), \
                     mock.patch.object(collect, "repositories", return_value={}) as repositories:
                 collect.main()
-                self.assertEqual(repositories.call_args.args[0], read)
+                self.assertEqual(sorted({name for call in repositories.call_args_list for name in call.args[0]}), read)
 
     def test_after_a_merge_only_the_new_companion_is_asked_for(self):
         mate = {"schema": 1, "id": "mate", "name": "Mate", "summary": "Sends files to the console.", "repository": {"id": 7, "name": "someone/mate"},
@@ -254,11 +271,17 @@ class Collect(unittest.TestCase):
             self.assertEqual(self.run_main(Path(name), [], "--changed", beside=[mate, plugin])[0], [])
             self.assertEqual(self.run_main(Path(name), [], "--changed", beside=[{**mate, "summary": "Other words."}, plugin])[0], ["mate"])
 
-    def run_main(self, folder: Path, sheets: list[dict], *options: str, spent: bool = False, beside: list[dict] = ()) -> tuple[list[str], dict, dict]:
-        """The repositories asked for, then the index and the report written. What it writes is the next run's last."""
-        asked = []
+    def run_main(self, folder: Path, sheets: list[dict], *options: str, spent: bool = False, beside: list[dict] = (), glanced: dict | None = None,
+                 silent: tuple = ()) -> tuple[list[str], dict, dict]:
+        """The repositories asked for, then the index and the report written. What it writes is the next run's last.
+        `glanced` is what GitHub says of some that day, by id; `silent` those it fails to answer for."""
+        asked, glanced, silent = [], glanced or {}, {f"someone/{name}" for name in silent}
 
-        def repositories(names, *_, **__):
+        def repositories(names, what=collect.QUERY, *_, **__):
+            if what is collect.GLANCE:                       # Every repository, each day: not what is read in full.
+                return {name: repository(nameWithOwner=name, **glanced.get(name.split("/")[1], {})) for name in names if glanced.get(name.split("/")[1]) != "silent"}
+            if silent.intersection(names):
+                raise OSError("no answer")
             asked.extend(names)
             return {name: repository(release("v1", asset("lamp-1.nro", nro())), nameWithOwner=name) for name in names}
         with mock.patch("sys.argv", ["collect.py", f"{folder}/out", "--last", f"{folder}/last", *options]), mock.patch("builtins.print"), \
@@ -266,7 +289,7 @@ class Collect(unittest.TestCase):
                 mock.patch.object(collect.aside, "load", side_effect=lambda part, *_: copy.deepcopy(list(beside)) if part == "companions" else []), mock.patch.object(collect, "download", return_value=nro()), \
                 mock.patch.object(collect, "attested", return_value=False), mock.patch.object(collect, "by_workflow", return_value=False), \
                 mock.patch.object(collect.atlas, "add"), mock.patch.object(collect, "SLICE", 1), mock.patch.object(collect, "room", side_effect=lambda *_: not (spent and asked)), \
-                mock.patch.object(collect, "repositories", side_effect=repositories):
+                mock.patch.object(collect, "repositories", side_effect=repositories), mock.patch.object(collect, "find", return_value=None):
             self.assertEqual(collect.main(), 0)
         index, report = (json.loads((folder / "out" / name).read_text(encoding="utf-8")) for name in ("index.json", "report.json"))
         shutil.rmtree(folder / "last", ignore_errors=True)
@@ -285,18 +308,82 @@ class Collect(unittest.TestCase):
             self.assertEqual([one["id"] for one in index["apps"]], ["lamp", "moon", "torch"])
             self.assertEqual(sorted(report["read"]), ["lamp", "moon", "torch"])
             self.assertTrue((folder / "last" / "pictures" / "torch" / "icon.webp").is_file())
-            self.assertEqual(self.run_main(folder, [lamp, torch])[1]["apps"][1]["id"], "torch")             # The daily run: all of them.
+            self.assertEqual(self.run_main(folder, [lamp, torch])[0], ["lamp", "torch"])                    # Asked for the oldest: all of them.
+            self.assertEqual(self.run_main(folder, [lamp, torch], "--due")[0], [])                          # The day's share is read.
             self.assertEqual(self.run_main(folder, [lamp, torch], "--changed")[0], [])
 
-    def test_the_day_s_runs_share_the_catalogue(self):
+    def test_the_oldest_come_first_after_the_new_and_those_that_moved(self):
         lamp, torch, moon = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch", "moon"))
         known = {"lamp": {"at": "2026-12-25T01:30:00Z", "sheet": collect.digest(lamp)}, "torch": {"at": "2026-12-24T03:30:00Z", "sheet": collect.digest(torch)},
-                 "moon": {"at": "2026-12-24T01:30:00Z", "sheet": collect.digest(moon)}}
-        order = lambda *since: [sheet["id"] for sheet in collect.first([lamp, torch, moon], dict.fromkeys(known, {}), known, *since)]   # noqa: E731
-        self.assertEqual(order("2026-12-24T07:30:00Z"), ["moon", "torch"])
-        self.assertEqual((order(), order("")), (["moon", "torch", "lamp"], []))
+                 "moon": {"at": "2026-12-24T01:30:00Z", "sheet": "another"}}
+        order = lambda *more: [sheet["id"] for sheet in collect.first([lamp, torch, moon], dict.fromkeys(known, {}), known, *more)]   # noqa: E731
+        self.assertEqual(order(), ["moon", "torch", "lamp"])
+        self.assertEqual((order(lambda names: 0), order(lambda names: len(names) - 1)), (["moon"], ["moon", "torch"]))
+        self.assertEqual((order(lambda names: 0, {"lamp"}), order(None, {"lamp"})), (["moon", "lamp"], ["moon", "lamp", "torch"]))
         with mock.patch.object(collect, "SHEETS", 1):
             self.assertEqual(order(), ["moon"])
+
+    def test_a_day_owes_its_share_and_what_the_days_before_left(self):
+        now, names = NOW, [str(one) for one in range(60)]
+        at = lambda **ago: collect.stamp(now - collect.datetime.timedelta(**ago))   # noqa: E731
+        known = {name: {"at": at(days=2)} for name in names}
+        self.assertEqual(collect.owed(known, names, now), 10)                                   # A sixth of them.
+        known |= {name: {"at": at(hours=3)} for name in names[:4]}                               # Read since by a merge, or for a release.
+        self.assertEqual(collect.owed(known, names, now), 6)
+        known |= {name: {"at": at(hours=3)} for name in names[:30]}
+        self.assertEqual(collect.owed(known, names, now), 0)
+        known |= {name: {"at": at(days=6, hours=1)} for name in names[30:55]}                    # Days without a run: they are caught up.
+        self.assertEqual(collect.owed(known, names, now), 25)
+        self.assertEqual(collect.owed({}, names, now), 60)
+        self.assertEqual(collect.overdue(known | {"59": {"at": at(days=7, hours=1)}}, names, now), ["59"])
+
+    def test_no_homebrew_is_left_behind_whatever_the_days_bring(self):
+        """A year of runs that GitHub starts late, skips or cuts short: every sheet is read in turn, and none is ever older than said."""
+        sheets = [{**SHEET, "id": f"{one:03}"} for one in range(500)]
+        names, start = [sheet["id"] for sheet in sheets], NOW
+        known = {name: {"at": collect.stamp(start), "sheet": collect.digest(sheet)} for name, sheet in zip(names, sheets, strict=True)}
+        oldest = 0
+        for day in range(1, 366):
+            for hour in ((1, 7) if day % 11 else ()):                                           # A day in eleven has no run at all.
+                now = start + collect.datetime.timedelta(days=day, hours=hour + day % 5)
+                read = collect.first(sheets, dict.fromkeys(names, {}), known, lambda some, now=now: collect.owed(known, some, now))
+                read = read[:len(read) // 2] if day % 7 == 3 and hour == 1 else read              # Cut short: the next run reads what it left.
+                self.assertLessEqual(len(read), 200)
+                known |= {sheet["id"]: {"at": collect.stamp(now), "sheet": collect.digest(sheet)} for sheet in read}
+                self.assertEqual(collect.overdue(known, names, now), [], day)
+                oldest = max(oldest, (now - collect.datetime.datetime.fromisoformat(min(one["at"] for one in known.values()))).total_seconds() / 86400)
+        self.assertLess(oldest, collect.OLDEST)
+        self.assertGreater(oldest, collect.TURN - 1)                                           # And not read more often than needed.
+
+    def test_what_is_not_read_in_full_still_has_the_day_s_stars(self):
+        lamp, torch = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch"))
+        with tempfile.TemporaryDirectory() as name:
+            _, index, report = self.run_main(Path(name), [lamp, torch], "--due")
+            self.assertEqual([one["repository"]["stars"] for one in index["apps"]], [3, 3])
+            today = {"stargazerCount": 40, "isArchived": True, "pushedAt": "2026-12-26T08:00:00Z"}
+            asked, index, after = self.run_main(Path(name), [lamp, torch], "--due", glanced={"lamp": today, "torch": "silent"})
+            self.assertEqual(asked, [])
+            self.assertEqual([one["repository"] | {"points": one["popularity"]["points"]} for one in index["apps"]],
+                             [{**index["apps"][1]["repository"], "name": "someone/lamp", "url": index["apps"][0]["repository"]["url"],
+                               "stars": 40, "archived": True, "pushed": "2026-12-26", "points": 40},
+                              {**index["apps"][1]["repository"], "stars": 3, "archived": False, "points": 3}])
+            self.assertEqual((after["read"], index["apps"][0]["read"], after["overdue"]), (report["read"], report["read"]["lamp"]["at"][:10], 0))
+
+    def test_a_repository_that_moved_is_read_at_once(self):
+        lamp, torch = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch"))
+        with tempfile.TemporaryDirectory() as name:
+            self.run_main(Path(name), [lamp, torch], "--due")
+            self.assertEqual(self.run_main(Path(name), [lamp, torch], "--due", glanced={"torch": {"databaseId": 9}})[0], ["torch"])
+            self.assertEqual(self.run_main(Path(name), [lamp, torch], "--changed", glanced={"torch": {"databaseId": 9}})[0], [])     # A merge looks at its sheets only.
+
+    def test_github_failing_for_some_leaves_them_for_the_next_run(self):
+        lamp, torch, moon = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch", "moon"))
+        with tempfile.TemporaryDirectory() as name:
+            self.run_main(Path(name), [lamp, torch])
+            asked, index, report = self.run_main(Path(name), [lamp, torch, moon], silent=("torch", "moon"))
+            self.assertEqual((asked, [one["id"] for one in index["apps"]], report["problems"]), (["lamp"], ["lamp", "torch"], []))
+            asked, index, _ = self.run_main(Path(name), [lamp, torch, moon])
+            self.assertEqual((asked[0], sorted(asked), [one["id"] for one in index["apps"]]), ("moon", ["lamp", "moon", "torch"], ["lamp", "torch", "moon"]))
 
     def test_a_run_cut_short_keeps_what_it_read(self):
         lamp, torch = ({**SHEET, "id": name, "repository": {"id": 7, "name": f"someone/{name}"}} for name in ("lamp", "torch"))

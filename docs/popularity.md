@@ -10,10 +10,10 @@ Only counts that GitHub publishes for every public repository:
 
 | Count | Read |
 |---|---|
-| Stars | every day |
-| New stars, day by day, over 28 days | from GitHub's star history, up to 300 repositories and five minutes a run: those never read first, then those read the longest ago. In between, the stars that came since are added. Not asked under 5 stars |
-| Downloads of the files the sheet names | every day for the last 20 releases, and with [the repository's life](format.md) for the older ones |
-| Downloads of the repository's other files | every day, over the last 20 releases |
+| Stars | every day, for every homebrew |
+| New stars, day by day, over 28 days | from GitHub's star history, up to 300 repositories and five minutes a run: those never read first, then those read the longest ago. In between, the stars that came since are added, every day. Not asked under 5 stars |
+| Downloads of the files the sheet names | each time the homebrew is [read in full](format.md#what-a-run-reads), at each new release and once a week at least, for the last 20 releases; with [the repository's life](format.md) for the older ones |
+| Downloads of the repository's other files | with them, over the last 20 releases |
 
 Visits and clones are not in it: GitHub shows them only to a repository's owner.
 

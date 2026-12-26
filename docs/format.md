@@ -102,14 +102,15 @@ A plugin of the Steam Deck is a companion whose file is in `companions/deck/`: G
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. `date` is the day every homebrew was last read; one with a release since then may be newer. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `warns`, `know`, `features`, `controls`, `docs`, `purposes`, `authors`, `threads` and `reviewed`, and:
+`{schema, date, apps}`. `date` is the day every repository was last looked at ([what a run reads](#what-a-run-reads)); a homebrew's own `read` is the day it was last read in full. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `warns`, `know`, `features`, `controls`, `docs`, `purposes`, `authors`, `threads` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
 | `owner` | `id`, `login` and `kind` (`person` or `organisation`) of the account that owns the repository; its number survives a rename |
 | `upkeep` | `state`: `active`, `finished` (quiet, and nobody waits), `unmaintained`, `archived` or `unknown`; `crashes`: a file may crash on the current system |
 | `links` | the relations, worked out both ways ([the lists](relations.md#in-the-index)). A list with nothing in it is absent; skip a list, a `kind` or a `how` you do not know |
-| `repository` | `id`, `name`, `url`, `archived`, `pushed` (last push), `stars`, `license` (SPDX, `other` when GitHub finds a license it cannot name, `null` when it finds none) |
+| `read` | the day the homebrew was last read in full: never more than a week ago. Absent before 26 December 2026 |
+| `repository` | `id`, `name`, `url`, `archived`, `pushed` (last push), `stars` (those three are the day's), `license` (SPDX, `other` when GitHub finds a license it cannot name, `null` when it finds none) |
 | `files[]` | one per console: |
 | `.kind` | the sheet's, checked in the file; `null` for a Switch |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
@@ -172,27 +173,33 @@ A plugin of the Steam Deck is a companion whose file is in `companions/deck/`: G
 
 The journal tells what happened to a homebrew, not to us: a level that moves because an answer was unknown, or because the scale changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.
 
-`report.json` is `{schema, date, sheets, problems, read}`: how many sheets were asked for, those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again. `read` says, for each homebrew, when it was last read without a problem (`at`) and a digest of its sheet that day (`sheet`); what stands beside the catalogue is there as `companions/<id>` and `lab/<id>`.
+`report.json` is `{schema, date, sheets, problems, overdue, read}`: how many sheets were asked for, those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again. `read` says, for each homebrew, when it was last read without a problem (`at`) and a digest of its sheet that day (`sheet`); what stands beside the catalogue is there as `companions/<id>` and `lab/<id>`. `overdue` counts those no run came to for more than seven days, the ones with a problem aside: 0 when the runs go round the catalogue as they should.
 
 ### What a run reads
 
-- **Once a day**, every homebrew, in four runs two hours apart (1 to 7 o'clock UTC): each reads up to 1,500 of those not read for twenty hours, the new and changed sheets first, then those read the longest ago. One run for all would need more than GitHub allows in an hour.
-- **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last scheduled run; when that day is older than yesterday, the merge's run does what a scheduled one does.
-- **A run that lasts too long** (35 minutes), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
-- **The companions and the lab** follow the same rhythm, once a day and after a merge that changed them, ten repositories a question.
+A run's length does not follow the size of the catalogue: it looks at every repository, and reads in full only what needs it.
 
-A change to a tool shows in the facts that need GitHub or a file with the next daily run, or when `daily` is started by hand.
+- **Every day, every repository** is asked for its stars, its last push, whether it is archived, and whether it is still where its sheet says: a hundred repositories a request. Those facts and [the popularity](popularity.md) are today's in every homebrew, read in full or not.
+- **Read in full that day**: the new and changed sheets, the homebrews whose repository is gone or renamed, those Bivouac has new captures of, then a sixth of the others, those read the longest ago first. A full reading asks for the last twenty releases and their downloads, opens a file that is not the one already described, reads the notes and checks the sentences a sheet rests on. Each homebrew's `read` is the day of its last one.
+- **No homebrew goes a week without a full reading.** The share of a day is what a sixth of the catalogue asks for, less what was read in full since twenty hours (for a release, after a merge), and never less than what was not read for six days: a day without a run is caught up by the next ones. One that no run came to for more than seven days is counted in `report.json` (`overdue`) and said in the `data-alert` issue, once.
+- **After a merge**, the sheets that were added or changed since they were read, and nothing else: no repository is looked at. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`; when that day is older than yesterday, the merge's run does what a scheduled one does.
+- **A run that lasts too long** (35 minutes of reading, 48 in all), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
+- **A request GitHub fails to answer** leaves its repositories as they were, for the next run; the others are read. A repository GitHub says is gone or renamed is asked for a second time, by its number, before its homebrew is hidden: an answer GitHub could not finish says the same of one that is still there.
+- **The companions and the lab** follow the same rhythm: a sixth of them a day, and after a merge those it changed, ten repositories a question.
+- **When**: at 1:23 and 7:23 UTC, and whenever [`watch`](#between-two-daily-runs) sees that the day's share is not read, since GitHub skips most of the schedules it is given. One run is enough for a day; a second one finds little left.
+
+A change to a tool shows in the facts that need GitHub or a file as each homebrew is read in full again, within a week; `daily` started by hand with `oldest` reads up to 1,500 at once, the oldest first.
 
 ### Between two daily runs
 
 [`watch`](../.github/workflows/watch.yml) looks again about twenty minutes after it last did. GitHub skips most of the schedules it is given, so each run starts the next one, which waits in the environment `watch` (a wait timer of twenty minutes, in the repository's settings) without holding a machine; the schedule only starts the chain again if it breaks. [`tools/watch.py`](../tools/watch.py) asks for the last three releases of each repository, then for the files of those where one came or changed within a day, without opening anything, and compares them with the index.
 
 - **What it sees**: a new release, a file added to one or sent again, a release taken back. A pre-release only counts for a homebrew that has nothing else, as in the daily run.
-- **What it does**: those homebrews only are read, by the same code and the same checks as the daily run's, and the `data` branch is written again. The others keep their facts, and `index.json` its `date`.
+- **What it does**: those homebrews only are read in full, by the same code and the same checks as the daily run's, and the `data` branch is written again. The others keep their facts, and `index.json` its `date`. A homebrew read here is not owed by the day's run.
 - **A file it cannot read**: for an hour, nothing is said, since its author may still be sending it. After that, it is a problem as in a daily run, said once.
 - **The site**: made again when the data has something new, thirty minutes at least after it last was. Releases close to each other go together.
-- **What waits for the daily run**: a file replaced in an old release that says nothing of it, a repository renamed, gone or archived, notes rewritten, companions and the lab.
-- **The daily run, when GitHub skips it**: started from here once fifty homebrews have not been read for a day, ninety minutes at least after the last one.
+- **What waits for the daily run**: a repository renamed, gone or archived, and the day's stars, seen within a day; a file replaced in an old release that says nothing of it and notes rewritten, seen when the homebrew is next read in full; companions and the lab.
+- **The daily run**: started from here once fifty homebrews of the day's share are still to read, ninety minutes at least after the last one. This, not the schedule, is what the daily run rests on.
 - **What it costs**: one of the thousand points an hour GitHub gives the repository for a hundred homebrews, and two for fifty of those that moved: some 100 for 7,000 homebrews. It stops when less than 400 are left, and does nothing while a daily run is on its way.
 
 ## `captures.json`, on the `captures` branch

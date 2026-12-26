@@ -88,16 +88,18 @@ class Moved(unittest.TestCase):
 class Late(unittest.TestCase):
     """The daily run GitHub skipped."""
 
-    def late(self, old: int, began: str) -> bool:
-        read = {str(one): {"at": f"2026-12-{24 if one < old else 25}T11:00:00Z"} for one in range(100)}
+    def late(self, old: int, began: str, day: int = 24) -> bool:
+        read = {str(one): {"at": f"2026-12-{day if one < old else 25}T11:00:00Z"} for one in range(600)}
         with mock.patch.object(collect, "reading", return_value=read), mock.patch.object(collect, "previous", return_value=read), \
                 mock.patch.object(watch, "runs", return_value=[{"created_at": f"2026-12-25T{began}:00Z", "conclusion": "success"}]):
             return watch.late(Path("last"), NOW)
 
     def test_it_is_started_for_many_and_an_hour_after_the_last(self):
-        self.assertTrue(self.late(60, "10:00"))
-        self.assertFalse(self.late(60, "11:00"))
-        self.assertFalse(self.late(10, "10:00"))
+        self.assertTrue(self.late(600, "10:00"))                    # Nothing read for a day: a sixth of them is owed.
+        self.assertFalse(self.late(600, "11:00"))
+        self.assertFalse(self.late(500, "10:00"))                   # The day's share is read.
+        self.assertFalse(self.late(540, "10:00"))                   # Nearly: the few left wait.
+        self.assertTrue(self.late(60, "10:00", 18))                 # Read too long ago, whatever the day read.
 
 
 class Run(unittest.TestCase):
@@ -142,6 +144,9 @@ class Run(unittest.TestCase):
         self.assertEqual([(app["id"], app["files"][0]["version"], app["files"][0]["status"]) for app in index["apps"]],
                          [("lamp", "v2", "may-crash"), ("torch", "v1", "up-to-date")])
         self.assertEqual((index["date"], index["companions"]), ("2026-12-24", [{"id": "mate"}]))
+        # It was read in full: the daily runs leave it for a while, and its sheet says the day.
+        self.assertEqual((self.wrote("report.json")["read"], index["apps"][0]["read"], "read" in index["apps"][1]),
+                         ({"lamp": {"at": "2026-12-25T12:00:00Z", "sheet": collect.digest(SHEET)}}, "2026-12-25", False))
         self.assertTrue((self.out / "pictures/torch/icon.webp").is_file())
         # What the new file risks is in the journal, as after a daily run.
         self.assertIn(("lamp", "risk"), [(one["id"], one["kind"]) for one in self.wrote("history.json")["changes"]])
@@ -164,6 +169,20 @@ class Run(unittest.TestCase):
         self.assertEqual([(one["id"], one["tried"]) for one in self.wrote("report.json")["problems"]], [("lamp", "2026-12-01T00:00:00Z")])
         self.assertIn("**lamp**", (self.out / "new.md").read_text())
         self.assertEqual(watch.look(self.out, NOW), [])
+
+    def test_one_no_run_came_to_for_too_long_is_said_once(self):
+        report = self.last / "report.json"
+        old = {"lamp": {"at": "2026-12-25T00:00:00Z", "sheet": ""}, "torch": {"at": "2026-12-18T11:00:00Z", "sheet": ""},
+               "companions/mate": {"at": "2026-12-25T00:00:00Z", "sheet": ""}}
+        report.write_text(json.dumps({**json.loads(report.read_text()), "read": old, "overdue": 0}))
+        self.assertTrue(self.run_read("lamp"))
+        self.assertEqual(self.wrote("report.json")["overdue"], 1)
+        self.assertIn("**1 not read in full for more than 7 days**, `torch` first", (self.out / "new.md").read_text())
+        self.last = self.out
+        self.out = self.last.parent / "next"
+        self.facts["someone/lamp"]["releases"]["nodes"].insert(0, {**release("v3", asset("lamp-3.nro", nro(LIBNX))), "updatedAt": "2026-12-25T10:00:00Z"})
+        self.assertTrue(self.run_read("lamp"))
+        self.assertEqual((self.wrote("report.json")["overdue"], (self.out / "new.md").read_text()), (1, ""))
 
     def test_github_silent_is_a_failure_and_a_spent_allowance_is_not(self):
         with mock.patch.object(collect, "repositories", side_effect=OSError):

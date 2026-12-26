@@ -133,8 +133,11 @@ class Folder(unittest.TestCase):
     def test_what_is_not_answered_is_kept_and_what_is_gone_is_not(self):
         self.put(companions=MATE)
         before = {"companions": [{"id": "lantern", "name": "Before"}]}
-        self.assertEqual(self.collect({}, before)[0]["companions"], before["companions"])
+        self.assertEqual(self.collect({}, before)[:2], ({"companions": before["companions"], "lab": []}, []))        # It waits for the next run.
         self.assertEqual(self.collect({"someone/lantern": None}, before)[0]["companions"], [])
+        # Asked a second time, it is there: the answer could not be trusted.
+        index, wrong, *_ = aside.collect(lambda names: {"someone/lantern": None}, before, set(), self.root, gone=lambda sheet: False)
+        self.assertEqual((index["companions"], wrong), (before["companions"], []))
         self.assertEqual(self.collect({"someone/lantern": {**answer(MATE), "databaseId": 1}}, before)[0]["companions"], [])
         self.assertEqual(self.collect({"someone/lantern": answer(MATE)}, before, {8})[0]["companions"], [])
 

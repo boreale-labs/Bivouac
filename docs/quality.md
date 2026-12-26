@@ -115,4 +115,4 @@ A high level does not prove that a homebrew is safe, and a low one does not mean
 
 ## Contest an answer
 
-An author corrects the fact in the project, or in the sheet with a pull request or an issue ([the rules](rules.md#correct-withdraw)). The level follows with the next daily run.
+An author corrects the fact in the project, or in the sheet with a pull request or an issue ([the rules](rules.md#correct-withdraw)). A corrected sheet is read at once and its level follows; a fact corrected in the project is seen when the homebrew is next read in full, at its next release or within a week.

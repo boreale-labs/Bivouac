@@ -140,6 +140,8 @@ The mark exists because system 21.0.0 started to write to memory homebrew used. 
 
 These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii U, a Wii, a PSP, a PlayStation, an Xbox or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
 
+**When it is read.** Every repository is looked at every day, and for a new release two or three times an hour. A homebrew is read in full, its file opened, when its sheet or its release changes, and once a week at least; its page says the day ([how](format.md#what-a-run-reads)).
+
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 
 ## Quality and risks

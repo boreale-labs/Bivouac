@@ -106,9 +106,9 @@ def answer(app: dict, language: str, catalog: dict, grade: str) -> str:
 
 
 def read_on(app: dict, index: dict, language: str, catalog: dict) -> str:
-    """Under the buttons: where the answer comes from, and that nobody tried it."""
+    """Under the buttons: where the answer comes from, the day it was last read in full, and that nobody tried it."""
     read = any(file.get("opened", True) for file in app["files"])
-    return f'<p class="read">{catalog["answer_read"].replace("{date}", day(index["date"], language))}</p>' if read else ""
+    return f'<p class="read">{catalog["answer_read"].replace("{date}", day(app.get("read") or index["date"], language))}</p>' if read else ""
 
 
 def opens(app: dict, catalog: dict) -> str:

@@ -167,10 +167,10 @@ def facts(part: str, sheet: dict, repository: dict) -> tuple[dict, list[str]]:
     return one, wrong
 
 
-def collect(ask, last: dict, refused: set, root: Path = sheets.ROOT, due=lambda wanted, had: wanted) -> tuple[dict, list[dict], list[dict], list[dict]]:
+def collect(ask, last: dict, refused: set, root: Path = sheets.ROOT, due=lambda wanted, had: wanted, gone=lambda sheet: True) -> tuple[dict, list[dict], list[dict], list[dict]]:
     """({part: its projects}, the problems met, the sheets asked for, those GitHub answered for). `ask` is collect.repositories; `last` is
     the last run's index: what GitHub did not say is kept from it. `due(sheets, those the last run had)` picks the sheets to ask
-    for: the others keep their facts. Out of here, in what comes back as in what `due` is given, a sheet's id is `part/id`."""
+    for: the others keep their facts. `gone(sheet)` asks a second time before one the last run had is hidden. Out of here, in what comes back as in what `due` is given, a sheet's id is `part/id`."""
     wanted = {f"{part}/{sheet['id']}": (part, sheet) for part in PARTS for sheet in load(part, root) if sheet["repository"]["id"] not in refused}
     before = {f"{part}/{one['id']}": one for part in PARTS for one in last.get(part, [])}
     asked = due([{**sheet, "id": name} for name, (_, sheet) in wanted.items()], before)
@@ -182,9 +182,12 @@ def collect(ask, last: dict, refused: set, root: Path = sheets.ROOT, due=lambda 
             place = sheet["repository"]["name"]
             repository = answers.get(place)
             if place not in answers:
-                met = ["GitHub did not answer for its repository"]
+                pass                                    # Not answered: it keeps its facts, and is asked for by the next run.
             elif not repository or repository["databaseId"] != sheet["repository"]["id"] or repository["nameWithOwner"].lower() != place.lower():
-                kept, met = None, ["its repository is gone, or has another name or owner"]
+                if kept and not gone(sheet):
+                    pass                                # An answer GitHub could not finish: the same.
+                else:
+                    kept, met = None, ["its repository is gone, or has another name or owner"]
             else:
                 kept, met = facts(part, sheet, repository)
                 read.add(name)
