@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kakehashi",
+  "name": "kakehashi",
+  "summary": "Sends screenshots of Japanese games to a computer, which reads their text",
+  "category": "mods",
+  "purposes": [
+    "screen-capture",
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1431999864,
+    "name": "mikesenpachi/kakehashi"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kakehashi-vita.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A computer that runs its helper program",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "vitabench",
+  "name": "Vitabench",
+  "summary": "Tests a homebrew on a computer, with the memory limits of the real console",
+  "repository": {
+    "id": 1507445551,
+    "name": "samicocm12/vitabench"
+  },
+  "reviewed": "2026-12-26",
+  "serves": [
+    "vita"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "vitabench.zip"
+    }
+  ]
+}

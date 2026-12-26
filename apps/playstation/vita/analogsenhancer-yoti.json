@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "analogsenhancer-yoti",
+  "name": "AnalogsEnhancer by Yoti",
+  "summary": "Sets the dead zone of the sticks, and makes them more precise",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 194544415,
+    "name": "Yoti/AnalogsEnhancer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AnalogsEnhancerUr0.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

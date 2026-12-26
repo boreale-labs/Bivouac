@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "retail-razorconnect",
+  "name": "retail_razorconnect",
+  "summary": "Makes a retail console visible to Sony's development tools",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1415655180,
+    "name": "FlyingFoxEnt/retail_razorconnect"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "retail_razorconnect.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "Sony's own development tools, on a computer",
+  "reviewed": "2026-12-26"
+}

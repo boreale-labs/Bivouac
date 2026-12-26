@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vita-remote-aphot2004",
+  "name": "Vita Remote",
+  "summary": "Shows and controls the console from a computer's browser, over Wi-Fi",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "debugger",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1475059132,
+    "name": "aphot2004/vita-remote"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-remote-plugin-*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A computer that runs its helper program",
+  "reviewed": "2026-12-26"
+}

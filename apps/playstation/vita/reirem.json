@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "reirem",
+  "name": "ReiREM",
+  "summary": "Emulator of Irem's arcade boards",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1423175570,
+    "name": "Reyanon/ReiREM"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ReiREM_v*_vita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

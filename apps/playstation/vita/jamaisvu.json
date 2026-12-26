@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "jamaisvu",
+  "name": "JamaisVu",
+  "summary": "Saves the whole console at any moment, and comes back to it later",
+  "category": "system",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1441260739,
+    "name": "delon5/JamaisVu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "JamaisVu-*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A Vita with firmware 3.60",
+  "reviewed": "2026-12-26"
+}
