@@ -13,7 +13,7 @@ import compare_page
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, by_letter, day, fold, kept, left, level_mark, link, listing, marks, on, site_root, said, states, text, tile
+from site_parts import CONSOLES, by_letter, day, fold, kept, left, level_mark, link, listing, marks, newest, on, site_root, said, sorts_of, states, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -303,16 +303,25 @@ def author_line(one: dict, page: bool, home: str) -> str:
     return f'<li data-find="{words}"><a href="{home}author/{slug(one["login"])}/">{text(one["login"])}</a> <small>{len(all_of(one))}</small></li>'
 
 
+def author_facts(index: dict) -> dict:
+    """{address: [points, day]}: what the authors are sorted by, written once for every language (authors/facts.json). The points
+    of all their homebrews (tools/popularity.py), and the day of the latest file among them. How many they have is in the page."""
+    return {name: [sum((app.get("popularity") or {}).get("points", 0) for app in all_of(one)), max(newest(app)["date"] for app in all_of(one))]
+            for name, one in authors(index).items()}
+
+
 def authors_page(index: dict, language: str, catalog: dict, home: str) -> dict:
-    """Everyone by letter, with a field to find one; and those with the most homebrews, with their icons."""
+    """Everyone by letter, with a field to find one and the orders a list has; and those with the most homebrews, with their icons."""
     everyone, root, own = authors(index), site_root(home, language), paged(index)
     many = sorted(own.values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))[:MANY]
     cards = "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in all_of(one)[:CARD])}</span>'
                     f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(all_of(one))))}</span></a></li>' for one in many)
     lines = [(one["login"], author_line(one, name in own, home)) for name, one in everyone.items()]
+    sorts = sorts_of(catalog, f"{root}authors/facts.json", {"popularity": catalog["s_sort"], "most": catalog["aut_sort_most"], "date": catalog["sort_date"]})
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["aut_title"]}</h1>\n    <p class="lede">{catalog["aut_lede"]}</p>\n  </section>',
-        "all": f'<section class="section" id="all">\n    <div class="section-head"><h2>{catalog["aut_all"]}</h2></div>\n    {by_letter(lines, catalog, catalog["aut_find"], catalog["aut_found"])}\n  </section>',
+        "all": f'<section class="section" id="all">\n    <div class="section-head"><h2 data-sorted="{attribute(catalog["aut_everyone"])}">{catalog["aut_all"]}</h2></div>\n    '
+               f'{by_letter(lines, catalog, catalog["aut_find"], catalog["aut_found"], sorts)}\n  </section>',
         "many": f'<section class="section" id="many">\n    <div class="section-head"><h2>{catalog["aut_many"]}</h2></div>\n    <ul class="author-cards">{cards}</ul>\n  </section>' if cards else "",
     }
 

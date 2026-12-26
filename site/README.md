@@ -35,7 +35,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `plugins.html` | the Steam Deck's plugins, at `companions/deck/`: by purpose, then every name |
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
-| `assets/names.js` | the field that finds a name among those put by letter: the authors, a console's homebrews |
+| `assets/names.js` | the field that finds a name among those put by letter (the authors, a console's homebrews), and the orders the authors can be put in |
 | `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from |
 | `assets/news.js` | the news: their filters, and an author's notes when they are asked for |
 | `assets/choose.js` | on a console's list, the choice of those to compare |
@@ -80,7 +80,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - Once the download is out of sight, the homebrew's name and a button stay under the header. The button goes straight to the file when there is one and nothing to know before it; otherwise back to the top of the sheet.
 - A sheet ends on its neighbours in the sky (`near()`): three more popular and three less, for the same need on its first device, in the order of `sky-map.js`. The star at the top and the button there lead to its own star, in the sky the visitor comes from.
 - On a phone, what a sheet marks `tight` starts closed.
-- The authors and a console's names are put by letter (`by_letter()` in `tools/site_parts.py`), with a field to find one. An author is found by the name of a homebrew of theirs too.
+- The authors and a console's names are put by letter (`by_letter()` in `tools/site_parts.py`), with a field to find one. An author is found by the name of a homebrew of theirs too. The authors can be put in the orders a list has (`sorts_of()`): the most popular, by the points of all their homebrews, those with the most homebrews, the latest version. What they are sorted by is written once (`authors/facts.json`, `author_facts()` in `tools/relations_page.py`) and read when an order is asked for; the address says the order and the words, as a list's does. Without a script the page is from A to Z.
 - The news draw each category's tile once (`shared()` in `tools/site_art.py`): hundreds of homebrews can come in on one day, and the page has to stay under what `check_site.py` lets it load.
 - What a finger presses is 24 pixels high at least.
 - The search over every console loads nothing before it is opened: then `search/index.json` (the facts, the same in each language) and `search/<language>.json` (what each homebrew does, in the page's own). They are the site's own too.

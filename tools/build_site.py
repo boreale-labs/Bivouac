@@ -360,6 +360,7 @@ def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict, know
         if on(index["apps"], console):
             lists.write(out / "apps" / console / "rows.json", {"apps": lists.rows(index, console, words)})
     lists.write(out / "news" / "notes.json", {"notes": news_page.notes(index)})
+    lists.write(out / "authors" / "facts.json", {"authors": relations_page.author_facts(index)})
     lists.write(out / "apps" / "repositories.json", {"apps": {app["repository"]["name"].lower(): [app["id"], app["name"]] for app in index["apps"]}})
     # A search finds a homebrew by its category and its need too.
     return words.used | {f"{kind}_{category}" for kind in ("cat", "need") for category in {app["category"] for app in index["apps"]} if f"{kind}_{category}" in catalog}

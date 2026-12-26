@@ -329,7 +329,8 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 }
 /* Many names (names.js): a field, then a tile for each letter; the one opened takes the whole width under it. */
 .by-letter { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-.names-find { width: min(100%, 560px); } .names-find[hidden], .names-found[hidden], .letters[hidden] { display: none; }
+.names-find { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; } .names-find .filters-words { flex: 1 1 20rem; max-width: 560px; } .names-find .sort { flex-wrap: nowrap; } .names-find .sort select { flex: 1; min-width: 0; }
+.names-find[hidden], .names-found[hidden], .letters[hidden] { display: none; }
 @media (scripting: enabled) { .names-find.names-find[hidden] { display: flex; visibility: hidden; } }
 .names-said { color: var(--muted); } .names-said:empty { display: none; }
 .letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
@@ -347,6 +348,17 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .names :is(a:only-child, a:has(+ small)) { flex: 1; min-width: 0; }
 .names li > span { font-weight: 500; overflow-wrap: anywhere; } .names .made { color: var(--link); font-weight: 400; } .names small { color: var(--muted); font-size: 1rem; }
 @media (hover: hover) { .names a:hover { text-decoration: underline; text-underline-offset: 0.18em; } }
+/* Put in another order (sorts_of): each has its place, and the day it is sorted by. */
+.names.ranked { counter-reset: place; }
+.ranked li { flex-wrap: nowrap; } .ranked li > span { flex: none; max-width: 70%; overflow-wrap: break-word; } .ranked li > .made { flex: 0 1 auto; min-width: 0; }
+.ranked li::before { flex: none; counter-increment: place; content: counter(place); min-width: 2.5ch; color: var(--muted); font-variant-numeric: tabular-nums; }
+.names time { flex: none; margin-left: auto; color: var(--muted); }
+@media (max-width: 30em) {
+  .names-find .sort { display: grid; flex: 1 1 100%; gap: 4px; } .names-find .sort select { width: 100%; }
+  /* The name and its day on one line, the homebrew under them. */
+  .ranked li { display: grid; grid-template-columns: 2.5ch minmax(0, 1fr) auto auto; } .ranked li > span { min-width: 0; max-width: none; overflow-wrap: anywhere; } .ranked li > small { grid-column: 3; } .ranked li > time { grid-column: 4; }
+  .ranked li > .made { grid-area: 2 / 2 / auto / -1; min-height: 32px; margin-top: -8px; padding-bottom: 6px; }
+}
 
 /* ---- The camp (camp.js): a tent beside each homebrew, pitched when the visitor keeps it. */
 .app.with-pitch { grid-template-columns: 56px minmax(0, 1fr) clamp(176px, 18vw, 216px) 150px 44px; }

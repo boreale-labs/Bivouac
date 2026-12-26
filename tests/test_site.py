@@ -344,6 +344,22 @@ class Site(Building):
         self.assertIn('author/example/"', page)
         self.assertRegex(page, r'<li data-find="Lamp Torch"><a href="[^"]*author/friend/">Friend</a>')    # Found by what they made too.
 
+    def test_the_authors_can_be_put_in_a_list_s_orders(self):
+        followed = lambda name, stars: {"repository": {**app(name)["repository"], "stars": stars}, "popularity": {"points": stars, "share": 1}}     # noqa: E731
+        out = self.build(app(authors=[{"login": "Friend"}], **followed("lamp", 40)), app("torch", file(date="2025-03-04"), **followed("torch", 2)), app("candle", file(date="2024-01-02")))
+        page = (out / "authors/index.html").read_text(encoding="utf-8")
+        # From A to Z first, as the page is written; then the words a console's list sorts by.
+        self.assertRegex(page, r'<select name="sort" data-facts="[^"]*authors/facts\.json"><option value="">Name</option><option value="popularity">Most popular</option>'
+                               r'<option value="most">Most homebrews</option><option value="date">Latest release</option></select>')
+        self.assertIn('<h2 data-sorted="Everyone">Everyone, from A to Z</h2>', page)
+        facts = json.loads((out / "authors/facts.json").read_text(encoding="utf-8"))
+        self.assertEqual(facts["schema"], 1)
+        # The points of all their homebrews, and the day of the latest file among them; those they had a hand in count too.
+        self.assertEqual(facts["authors"], {"example": [42, "2026-12-01"], "friend": [40, "2026-12-01"]})
+        # A console's names have the field alone.
+        self.assertNotIn('name="sort"', (out / "apps/switch/all/index.html").read_text(encoding="utf-8"))
+
+
     def test_what_is_written_once_reads_as_each_language_would_write_it(self):
         lamp = app("lamp", file(inside=self.INSIDE, notes_blocks=[{"kind": "text", "spans": [{"text": "50 % \x91of\x94 {n}"}]}]), file("switch2", "may-crash"), life=self.LIFE, authors=[{"login": "Friend"}],
                    **{key: value for key, value in self.rated(risks=[self.RISK], read="abc", reach="storage", changes=[]).items() if key in ("quality", "risks", "reviewed", "touches")})
