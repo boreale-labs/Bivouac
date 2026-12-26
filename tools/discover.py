@@ -36,6 +36,7 @@ PAUSE = 2.1                         # seconds between two searches: GitHub takes
 BATCH = 25                          # repositories in one request
 SHOWN = 60                          # those named in the issue
 FORKS, FORKS_SHOWN = 20, 40         # of one homebrew, the last that moved; those named in the issue
+WEEK = 7                            # the daily run looks at the forks of a seventh of the homebrews: for all of them, GitHub takes over twenty minutes
 FORKED_BATCH = 10                   # homebrews in one request for their forks
 TOPICS = {
     "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
@@ -98,11 +99,11 @@ FORKED = "r%d:repository(owner:%s,name:%s){nameWithOwner forks(first:" + str(FOR
 AHEAD = "r%d:repository(owner:%s,name:%s){defaultBranchRef{compare(headRef:%s){aheadBy}}}"
 
 
-def searches(since: datetime.date | None) -> list[tuple[str, str]]:
-    """What is asked of GitHub: the console, and the search."""
+def searches(since: datetime.date | None, only: tuple = tuple(FILES)) -> list[tuple[str, str]]:
+    """What is asked of GitHub for these consoles: the console, and the search."""
     moved = f" pushed:>={since}" if since else ""
-    return [(console, f"topic:{topic}{moved}") for console, topics in TOPICS.items() for topic in topics] + [
-        (console, f"{words} in:name,description{moved}") for console, several in WORDS.items() for words in several]
+    return [(console, f"topic:{topic}{moved}") for console, topics in TOPICS.items() if console in only for topic in topics] + [
+        (console, f"{words} in:name,description{moved}") for console, several in WORDS.items() if console in only for words in several]
 
 
 def search(text: str) -> list[dict]:
@@ -142,16 +143,22 @@ def releases(names: list[str]) -> dict[str, dict]:
     return {name: about for (name,), about in together(QUERY, [(name,) for name in names], BATCH)}
 
 
-def forks(listed: list[dict], known: set[int], since: datetime.date | None) -> tuple[list[dict], set[int]]:
+def turn(listed: list[dict], today: datetime.date) -> list[dict]:
+    """The homebrews whose forks are looked at that day: each has its day of the week."""
+    return [sheet for sheet in listed if sheet["repository"]["id"] % WEEK == today.weekday()]
+
+
+def forks(listed: list[dict], known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> tuple[list[dict], set[int]]:
     """The forks of the homebrews with a sheet (`listed`) that publish a file for a console, with their original and how many
     commits of their own their release has; and the numbers of those with none: they add nothing. A person judges the rest."""
-    met, of, likes = {}, {}, {sheet["repository"]["name"]: {entry["console"]: entry["file"] for entry in sheet["files"]} for sheet in listed}
+    met, of, likes = {}, {}, {sheet["repository"]["name"]: {entry["console"]: entry["file"] for entry in sheet["files"]} for sheet in listed
+                            if any(entry["console"] in only for entry in sheet["files"])}
     for (name,), original in together(FORKED, [(name,) for name in likes], FORKED_BATCH):       # Few facts: GitHub counts what is asked.
         of |= {fork["nameWithOwner"]: (name, original["nameWithOwner"]) for fork in filter(None, original["forks"]["nodes"])
                if fork["releases"]["totalCount"] and not (since and fork["pushedAt"][:10] < str(since))}
     for name, about in releases(list(of)).items():
         sheet, original = of[name]
-        for one in ranked([told(about, {console}, likes[sheet].get(console, "")) for console in FILES], known):
+        for one in ranked([told(about, {console}, likes[sheet].get(console, "")) for console in only], known):
             met[one["repository"]["id"]] = {**one, "fork_of": original, "ahead": None}
     asked = [(one["fork_of"], f"{one['repository']['name'].split('/')[0]}:refs/tags/{one['files'][0]['version']}") for one in met.values()]
     ahead = {one: (answer["defaultBranchRef"] or {}).get("compare") for one, answer in together(AHEAD, asked, BATCH)}
@@ -178,10 +185,10 @@ def downloads(repository: dict) -> int:
     return sum(asset["downloadCount"] for release in filter(None, repository["releases"]["nodes"]) for asset in filter(None, release["releaseAssets"]["nodes"]))
 
 
-def discover(known: set[int], since: datetime.date | None) -> list[dict]:
+def discover(known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> list[dict]:
     """Every project worth a look, the most downloaded first."""
     met = {}
-    for console, text in searches(since):
+    for console, text in searches(since, only):
         try:
             answers = search(text)
         except urllib.error.HTTPError as error:
@@ -242,7 +249,7 @@ def page(found: list[dict], today: str) -> str:
     if not apart:
         return text
     rows = [f"| `{one['repository']['name']}` | `{one['fork_of']}` | {'?' if one['ahead'] is None else one['ahead']} | {one['downloads']} | {one['pushed']} | {cell(one['about'])} |" for one in apart[:FORKS_SHOWN]]
-    return text + (f"\n## Forks\n\n{len(apart)} forks of a homebrew in Bivouac publish a file of their own. One gets a sheet when it adds something, with its author's sentence or a commit "
+    return text + (f"\n## Forks\n\n{len(apart)} forks of a homebrew in Bivouac publish a file of their own; each day looks at a seventh of the homebrews. One gets a sheet when it adds something, with its author's sentence or a commit "
                    "that shows it ([`fork_of`](docs/relations.md)); the others go to `left-out.json` as `duplicate`.\n\n") + "\n".join(
         ["| Fork | Of | Commits of its own | Downloads | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
 
@@ -251,6 +258,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("out", type=Path)
     parser.add_argument("--days", type=int)
+    parser.add_argument("--consoles", nargs="+", choices=tuple(FILES), default=tuple(FILES))
     parser.add_argument("--names", nargs="+", metavar="OWNER/NAME")
     options = parser.parse_args()
     today = datetime.datetime.now(datetime.UTC).date()
@@ -260,8 +268,11 @@ def main() -> int:
         listed = {sheet["repository"]["id"]: {entry["console"] for entry in sheet["files"]} for sheet in sheets.load()}
         found = named(options.names, known, listed)
     else:
-        apart, empty = forks(sheets.load(), known, since)
-        found = ranked([*apart, *discover(known | empty, since)], known)
+        start = time.monotonic()
+        apart, empty = forks(turn(sheets.load(), today) if since and options.days > WEEK else sheets.load(), known, since, options.consoles)
+        print(f"{len(apart)} forks, after {time.monotonic() - start:.0f} s", flush=True)
+        found = ranked([*apart, *discover(known | empty, since, options.consoles)], known)
+        print(f"{len(found)} with the searches, after {time.monotonic() - start:.0f} s")
     options.out.mkdir(parents=True, exist_ok=True)
     (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (options.out / "found.md").write_text(page(found, str(today)), encoding="utf-8")

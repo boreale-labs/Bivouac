@@ -30,7 +30,7 @@ PURPOSES = ("account-activation", "achievements", "ambient-lighting", "android-g
             "controller-lights", "controller-tester", "cryptocurrency", "custom-firmware", "debugger", "demo", "desktop-pets", "dictionary", "discord-status",
             "dns-server", "dns-tester", "docked-mode", "drawing", "emulator-3ds", "emulator-amiga", "emulator-arcade",
             "emulator-atari", "emulator-chip-8", "emulator-commodore", "emulator-dreamcast", "emulator-ds", "emulator-flash", "emulator-game-boy",
-            "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-n64",
+            "emulator-gamecube", "emulator-intellivision", "emulator-java-phone", "emulator-mega-drive", "emulator-msx", "emulator-n64",
             "emulator-nes", "emulator-pc-98", "emulator-pc-engine", "emulator-pico-8", "emulator-playstation", "emulator-ps2",
             "emulator-ps3", "emulator-psp", "emulator-saturn", "emulator-snes", "emulator-switch", "emulator-tamagotchi", "emulator-virtual-boy",
             "emulator-vita", "emulator-wii", "emulator-wii-u", "emulator-xbox", "emulator-xbox-360", "exploit-launcher", "fan-control",
