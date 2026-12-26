@@ -25,6 +25,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "library" / "boreale-site"), str(ROOT / "tools")]
 import aside_page  # noqa: E402
+import assets  # noqa: E402
 import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
 import card_page  # noqa: E402
@@ -319,17 +320,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
 
 def pictures(out: Path, index: dict, data: Path) -> None:
     """The icons and captures the index names, from beside it; one that is not there is not shown."""
-    for app in index["apps"]:
-        found = app.get("pictures") or {}
-        there = lambda one: one and all(re.fullmatch(r"pictures/[\w-]+/[\w-]+\.webp", one[key]) and (data / one[key]).is_file()   # noqa: E731
-                                        for key in ("file", "small") if key in one)
-        kept = {"icon": found.get("icon") if there(found.get("icon")) else None, "shots": [shot for shot in found.get("shots") or [] if there(shot)],
-                "elsewhere": found.get("elsewhere")}
-        app["pictures"] = kept if any(kept.values()) else None
-        for one in filter(None, [kept["icon"], *kept["shots"]]):
-            for path in {one["file"], one.get("small", one["file"])}:
-                (out / path).parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(data / path, out / path)
+    assets.copy(out, assets.pictures(index, data), data)
 
 
 def sitemaps(out: Path, site: boreale.Site, paths: list) -> None:
