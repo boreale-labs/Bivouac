@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sonic4ep2-nx",
+  "name": "Sonic 4: Episode II",
+  "summary": "Plays Sonic the Hedgehog 4: Episode II with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1460075315,
+    "name": "FurryLilManChild/S4ep2-XBLA-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "S4ep2-XBLA-nx-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Sonic the Hedgehog 4: Episode II (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

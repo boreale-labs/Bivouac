@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ghostship-ps5",
+  "name": "Ghostship for PS5",
+  "summary": "Plays Super Mario 64 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1416061791,
+    "name": "griches/PS5_Ghostship"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "Mario64-PS5-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Super Mario 64 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

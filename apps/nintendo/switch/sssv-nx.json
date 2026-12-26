@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sssv-nx",
+  "name": "Space Station Silicon Valley",
+  "summary": "Plays Space Station Silicon Valley with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1491706271,
+    "name": "Hellsing/sssv-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sssv-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Space Station Silicon Valley (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

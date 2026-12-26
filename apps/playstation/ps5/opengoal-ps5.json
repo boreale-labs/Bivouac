@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "opengoal-ps5",
+  "name": "OpenGOAL for PS5",
+  "summary": "Plays Jak and Daxter 1, 2, 3 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1429952676,
+    "name": "0iy/opengoal-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "OpenGOAL-PS5.zip"
+    }
+  ],
+  "needs": "Your own copy of Jak and Daxter 1, 2, 3 (PlayStation 2)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

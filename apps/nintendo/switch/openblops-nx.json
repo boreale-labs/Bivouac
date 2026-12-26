@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "openblops-nx",
+  "name": "OpenBLOPS-NX",
+  "summary": "Plays Call of Duty: Black Ops with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1384324766,
+    "name": "HDErick/OpenBLOPS-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "OpenBLOPS-NX.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "OpenBLOPS-NX2.zip"
+    }
+  ],
+  "needs": "Your own copy of Call of Duty: Black Ops (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

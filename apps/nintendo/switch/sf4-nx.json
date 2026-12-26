@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sf4-nx",
+  "name": "Street Fighter IV",
+  "summary": "Plays Street Fighter IV with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1430343280,
+    "name": "jvankooo/sf4-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sf4-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Street Fighter IV (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

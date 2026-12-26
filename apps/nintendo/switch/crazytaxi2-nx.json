@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crazytaxi2-nx",
+  "name": "Crazy Taxi 2",
+  "summary": "Plays Crazy Taxi 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1448490089,
+    "name": "FurryLilManChild/CT2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CT2-nx-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Crazy Taxi 2 (Dreamcast)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

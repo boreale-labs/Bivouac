@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "the-simpsons-game-nx",
+  "name": "The Simpsons Game",
+  "summary": "Plays The Simpsons Game with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1402383876,
+    "name": "R-drg/the-simpsons-game-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "the_simpsons_game.nro"
+    }
+  ],
+  "needs": "Your own copy of The Simpsons Game (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

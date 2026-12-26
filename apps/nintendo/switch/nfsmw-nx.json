@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nfsmw-nx",
+  "name": "Need for Speed: Most Wanted",
+  "summary": "Plays Need for Speed: Most Wanted (2005) with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1390907723,
+    "name": "StevensND/nfsmw-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nfsmw-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed: Most Wanted (2005) (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

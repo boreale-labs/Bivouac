@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "source-port-ps5",
+  "name": "Half-Life 2",
+  "summary": "Plays Half-Life 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1432657722,
+    "name": "gmorb/source-port-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "PPSA20040.zip"
+    }
+  ],
+  "needs": "Your own copy of Half-Life 2 (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

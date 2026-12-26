@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "guardian-heroes-nx",
+  "name": "Guardian Heroes",
+  "summary": "Plays Guardian Heroes with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1431549693,
+    "name": "rashevskyv/guardian-heroes-recomp-public"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gh-*-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of Guardian Heroes (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

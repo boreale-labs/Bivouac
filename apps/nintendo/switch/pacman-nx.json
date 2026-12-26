@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pacman-nx",
+  "name": "PAC-MAN Championship Edition DX",
+  "summary": "Plays PAC-MAN Championship Edition DX with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1443820058,
+    "name": "ChanseyIsTheBest/pacman-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pacman-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of PAC-MAN Championship Edition DX (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sonic06-switch",
+  "name": "Sonic 2006",
+  "summary": "Plays Sonic the Hedgehog (2006) with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1505476257,
+    "name": "JatCool/sonic06-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sonic06-switch-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Sonic the Hedgehog (2006) (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

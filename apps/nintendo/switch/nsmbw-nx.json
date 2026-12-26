@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nsmbw-nx",
+  "name": "New Super Mario Bros. Wii",
+  "summary": "Plays New Super Mario Bros. Wii with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1456071604,
+    "name": "timschneeb/nsmbw-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NSMBW-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of New Super Mario Bros. Wii (Wii)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

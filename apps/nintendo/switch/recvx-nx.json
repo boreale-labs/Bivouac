@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "recvx-nx",
+  "name": "Code: Veronica X",
+  "summary": "Plays Resident Evil Code: Veronica X with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1456846112,
+    "name": "gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "recvx.nro"
+    }
+  ],
+  "needs": "Your own copy of Resident Evil Code: Veronica X (PlayStation 2)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

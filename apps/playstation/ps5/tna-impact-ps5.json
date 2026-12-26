@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tna-impact-ps5",
+  "name": "TNA iMPACT! Reloaded",
+  "summary": "Plays TNA iMPACT! with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1449368836,
+    "name": "kamb205/TNA-iMPACT-Reloaded-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "PPSA94007.zip"
+    }
+  ],
+  "needs": "Your own copy of TNA iMPACT! (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fc3-nx",
+  "name": "Far Cry 3",
+  "summary": "Plays Far Cry 3 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1467637146,
+    "name": "plv890/F-Cry3-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "F-Cry3-NX-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Far Cry 3 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

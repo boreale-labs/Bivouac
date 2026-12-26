@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "uprising-nx",
+  "name": "Kid Icarus: Uprising",
+  "summary": "Plays Kid Icarus: Uprising with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1466092763,
+    "name": "Angle-Brackets/UprisingRecompiled"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "uprising_nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Kid Icarus: Uprising (Nintendo 3DS)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

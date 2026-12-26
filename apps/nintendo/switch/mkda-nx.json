@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mkda-nx",
+  "name": "Mortal Kombat: Deadly Alliance",
+  "summary": "Plays Mortal Kombat: Deadly Alliance with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1426095223,
+    "name": "FOTLabs/mkda-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mkdax.nro"
+    }
+  ],
+  "needs": "Your own copy of Mortal Kombat: Deadly Alliance (Xbox)",
+  "know": "Only the European edition of the game works",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

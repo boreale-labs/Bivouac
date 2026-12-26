@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "project-spider-nx2",
+  "name": "Project Spider",
+  "summary": "Plays Spider-Man: Shattered Dimensions with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1505736666,
+    "name": "345688646789-ui/project-spider-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "spidermansd_v*.nro"
+    }
+  ],
+  "needs": "Your own copy of Spider-Man: Shattered Dimensions (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

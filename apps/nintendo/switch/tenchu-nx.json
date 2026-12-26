@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tenchu-nx",
+  "name": "Tenchu Z",
+  "summary": "Plays Tenchu Z with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1499961398,
+    "name": "ipungsx/tenchuZx360-Port-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "tenchu-nx-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Tenchu Z (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

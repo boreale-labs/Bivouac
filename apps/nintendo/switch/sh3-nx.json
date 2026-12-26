@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sh3-nx",
+  "name": "Silent Hill 3",
+  "summary": "Plays Silent Hill 3 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1411126233,
+    "name": "cutarev/sh3-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sh3-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Silent Hill 3 (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

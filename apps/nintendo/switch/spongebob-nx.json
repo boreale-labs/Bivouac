@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "spongebob-nx",
+  "name": "Plankton's Robotic Revenge",
+  "summary": "Plays SpongeBob: Plankton's Robotic Revenge with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1506005736,
+    "name": "iqbalriz/spongebob-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "spongebob-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of SpongeBob: Plankton's Robotic Revenge (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

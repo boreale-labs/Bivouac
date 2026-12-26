@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "madagascar-nx",
+  "name": "Madagascar",
+  "summary": "Plays Madagascar with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1455872944,
+    "name": "gerisson1996/MADAGASCAR-NX-PORT"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "madagascar.nro"
+    }
+  ],
+  "needs": "Your own copy of Madagascar (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

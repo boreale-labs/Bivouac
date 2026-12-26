@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mini-ninjas-nx",
+  "name": "Mini Ninjas",
+  "summary": "Plays Mini Ninjas with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1444662375,
+    "name": "infriker/mini-ninjas-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "mini-ninjas.nro"
+    }
+  ],
+  "needs": "Your own copy of Mini Ninjas (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

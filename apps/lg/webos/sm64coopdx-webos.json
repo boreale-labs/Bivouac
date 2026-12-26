@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sm64coopdx-webos",
+  "name": "sm64coopdx",
+  "summary": "Plays Super Mario 64 on the TV, alone or online with others, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1498987590,
+    "name": "tolgakurtuluss/sm64coopdx-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "kind": "ipk",
+      "file": "com.tk.sm64coopdx_*_arm.ipk"
+    }
+  ],
+  "needs": "Your own copy of Super Mario 64 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

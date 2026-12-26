@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dusklight-nx",
+  "name": "Dusklight, Alek's edition",
+  "summary": "Plays The Legend of Zelda: Twilight Princess with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1406365452,
+    "name": "Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "dusklight.nro"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: Twilight Princess (GameCube)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

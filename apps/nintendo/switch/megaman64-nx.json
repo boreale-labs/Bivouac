@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "megaman64-nx",
+  "name": "Mega Man 64: Recompiled",
+  "summary": "Plays Mega Man 64 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1429372959,
+    "name": "adumah/MegaMan64Recomp-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MegaMan64Recompiled.nro"
+    }
+  ],
+  "needs": "Your own copy of Mega Man 64 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

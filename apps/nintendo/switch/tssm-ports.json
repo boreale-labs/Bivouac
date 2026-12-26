@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "tssm-ports",
+  "name": "TSSM: Dehydrated",
+  "summary": "Plays The SpongeBob SquarePants Movie with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1457420495,
+    "name": "aidp2/tssm-ports"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TSSM-Dehydrated-*-Switch.nro"
+    },
+    {
+      "console": "n3ds",
+      "kind": "cia",
+      "file": "TSSM-Dehydrated-*-3DS.cia"
+    }
+  ],
+  "needs": "Your own copy of The SpongeBob SquarePants Movie (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

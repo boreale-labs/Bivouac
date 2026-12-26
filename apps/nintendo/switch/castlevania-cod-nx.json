@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "castlevania-cod-nx",
+  "name": "Castlevania: Curse of Darkness",
+  "summary": "Plays Castlevania: Curse of Darkness with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1435155585,
+    "name": "FurryLilManChild/cod-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "CoD-nx-v*-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of Castlevania: Curse of Darkness (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

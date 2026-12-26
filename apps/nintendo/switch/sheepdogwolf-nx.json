@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sheepdogwolf-nx",
+  "name": "Sheep, Dog 'n' Wolf",
+  "summary": "Plays Sheep, Dog 'n' Wolf with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1426381779,
+    "name": "adumah/SheepDogWolf-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sheepdogwolf.nro"
+    }
+  ],
+  "needs": "Your own copy of Sheep, Dog 'n' Wolf (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

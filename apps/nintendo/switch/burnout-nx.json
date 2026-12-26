@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "burnout-nx",
+  "name": "Burnout Revenge",
+  "summary": "Plays Burnout Revenge with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1470034934,
+    "name": "JediSolar1/burnout-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "burnout-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Burnout Revenge (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

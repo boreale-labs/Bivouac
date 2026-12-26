@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fzerogx-nx",
+  "name": "F-Zero GX",
+  "summary": "Plays F-Zero GX with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1477481486,
+    "name": "Thaolia/FZeroGX-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FZeroGX-nx_v*_usa.zip"
+    }
+  ],
+  "needs": "Your own copy of F-Zero GX (GameCube)",
+  "know": "Its author publishes one file per edition of the game: this one is for the American edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

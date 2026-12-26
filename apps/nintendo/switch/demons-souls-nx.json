@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "demons-souls-nx",
+  "name": "Demon's Souls",
+  "summary": "Plays Demon's Souls with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1510609968,
+    "name": "liartes/demons-souls-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "demons-souls-nx-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Demon's Souls (PlayStation 3)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

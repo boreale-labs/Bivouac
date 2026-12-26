@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "feedingfrenzy2-nx",
+  "name": "Feeding Frenzy 2",
+  "summary": "Plays Feeding Frenzy 2: Shipwreck Showdown with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1434282682,
+    "name": "ChanseyIsTheBest/feedingfrenzy2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "feedingfrenzy2.nro"
+    }
+  ],
+  "needs": "Your own copy of Feeding Frenzy 2: Shipwreck Showdown (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

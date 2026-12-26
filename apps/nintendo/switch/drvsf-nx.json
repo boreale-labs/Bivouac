@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "drvsf-nx",
+  "name": "Driver: San Francisco",
+  "summary": "Plays Driver: San Francisco with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1504714971,
+    "name": "YottaImoto/DRVSF-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "DRVSF-NX-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Driver: San Francisco (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

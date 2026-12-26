@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "strikers-nx",
+  "name": "Super Mario Strikers",
+  "summary": "Plays Super Mario Strikers with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1364100151,
+    "name": "new-coke/strikers"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "strikers-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of Super Mario Strikers (GameCube)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "faceship-ps5",
+  "name": "FaceShip for PS5",
+  "summary": "Plays Super Mario Galaxy 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1507730044,
+    "name": "ayanemran/faceship-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "FaceShip-PS5-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Super Mario Galaxy 2 (Wii)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

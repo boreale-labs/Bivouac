@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pgr4-nx",
+  "name": "Project Gotham Racing 4",
+  "summary": "Plays Project Gotham Racing 4 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1495627827,
+    "name": "ChanseyIsTheBest/pgr4-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "pgr4-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Project Gotham Racing 4 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "re-tasm-nx",
+  "name": "The Amazing Spider-Man",
+  "summary": "Plays The Amazing Spider-Man with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1505928003,
+    "name": "daitama/re_tasm-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "re_tasm-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of The Amazing Spider-Man (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

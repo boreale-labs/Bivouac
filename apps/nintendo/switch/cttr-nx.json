@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cttr-nx",
+  "name": "Crash Tag Team Racing",
+  "summary": "Plays Crash Tag Team Racing with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1462270432,
+    "name": "Eladerino/cttr-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cttr-nx-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Crash Tag Team Racing (PlayStation 2)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}
