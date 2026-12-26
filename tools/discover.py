@@ -98,11 +98,11 @@ FORKED = "r%d:repository(owner:%s,name:%s){nameWithOwner forks(first:" + str(FOR
 AHEAD = "r%d:repository(owner:%s,name:%s){defaultBranchRef{compare(headRef:%s){aheadBy}}}"
 
 
-def searches(since: datetime.date | None) -> list[tuple[str, str]]:
-    """What is asked of GitHub: the console, and the search."""
+def searches(since: datetime.date | None, only: tuple = tuple(FILES)) -> list[tuple[str, str]]:
+    """What is asked of GitHub for these consoles: the console, and the search."""
     moved = f" pushed:>={since}" if since else ""
-    return [(console, f"topic:{topic}{moved}") for console, topics in TOPICS.items() for topic in topics] + [
-        (console, f"{words} in:name,description{moved}") for console, several in WORDS.items() for words in several]
+    return [(console, f"topic:{topic}{moved}") for console, topics in TOPICS.items() if console in only for topic in topics] + [
+        (console, f"{words} in:name,description{moved}") for console, several in WORDS.items() if console in only for words in several]
 
 
 def search(text: str) -> list[dict]:
@@ -142,16 +142,17 @@ def releases(names: list[str]) -> dict[str, dict]:
     return {name: about for (name,), about in together(QUERY, [(name,) for name in names], BATCH)}
 
 
-def forks(listed: list[dict], known: set[int], since: datetime.date | None) -> tuple[list[dict], set[int]]:
+def forks(listed: list[dict], known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> tuple[list[dict], set[int]]:
     """The forks of the homebrews with a sheet (`listed`) that publish a file for a console, with their original and how many
     commits of their own their release has; and the numbers of those with none: they add nothing. A person judges the rest."""
-    met, of, likes = {}, {}, {sheet["repository"]["name"]: {entry["console"]: entry["file"] for entry in sheet["files"]} for sheet in listed}
+    met, of, likes = {}, {}, {sheet["repository"]["name"]: {entry["console"]: entry["file"] for entry in sheet["files"]} for sheet in listed
+                            if any(entry["console"] in only for entry in sheet["files"])}
     for (name,), original in together(FORKED, [(name,) for name in likes], FORKED_BATCH):       # Few facts: GitHub counts what is asked.
         of |= {fork["nameWithOwner"]: (name, original["nameWithOwner"]) for fork in filter(None, original["forks"]["nodes"])
                if fork["releases"]["totalCount"] and not (since and fork["pushedAt"][:10] < str(since))}
     for name, about in releases(list(of)).items():
         sheet, original = of[name]
-        for one in ranked([told(about, {console}, likes[sheet].get(console, "")) for console in FILES], known):
+        for one in ranked([told(about, {console}, likes[sheet].get(console, "")) for console in only], known):
             met[one["repository"]["id"]] = {**one, "fork_of": original, "ahead": None}
     asked = [(one["fork_of"], f"{one['repository']['name'].split('/')[0]}:refs/tags/{one['files'][0]['version']}") for one in met.values()]
     ahead = {one: (answer["defaultBranchRef"] or {}).get("compare") for one, answer in together(AHEAD, asked, BATCH)}
@@ -178,10 +179,10 @@ def downloads(repository: dict) -> int:
     return sum(asset["downloadCount"] for release in filter(None, repository["releases"]["nodes"]) for asset in filter(None, release["releaseAssets"]["nodes"]))
 
 
-def discover(known: set[int], since: datetime.date | None) -> list[dict]:
+def discover(known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> list[dict]:
     """Every project worth a look, the most downloaded first."""
     met = {}
-    for console, text in searches(since):
+    for console, text in searches(since, only):
         try:
             answers = search(text)
         except urllib.error.HTTPError as error:
@@ -251,6 +252,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("out", type=Path)
     parser.add_argument("--days", type=int)
+    parser.add_argument("--consoles", nargs="+", choices=tuple(FILES), default=tuple(FILES))
     parser.add_argument("--names", nargs="+", metavar="OWNER/NAME")
     options = parser.parse_args()
     today = datetime.datetime.now(datetime.UTC).date()
@@ -260,8 +262,8 @@ def main() -> int:
         listed = {sheet["repository"]["id"]: {entry["console"] for entry in sheet["files"]} for sheet in sheets.load()}
         found = named(options.names, known, listed)
     else:
-        apart, empty = forks(sheets.load(), known, since)
-        found = ranked([*apart, *discover(known | empty, since)], known)
+        apart, empty = forks(sheets.load(), known, since, options.consoles)
+        found = ranked([*apart, *discover(known | empty, since, options.consoles)], known)
     options.out.mkdir(parents=True, exist_ok=True)
     (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (options.out / "found.md").write_text(page(found, str(today)), encoding="utf-8")

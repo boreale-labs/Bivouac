@@ -83,6 +83,13 @@ class Discover(unittest.TestCase):
     def test_a_search_can_ask_for_what_moved(self):
         self.assertTrue(all(text.endswith(" pushed:>=2026-12-17") for _, text in discover.searches(datetime.date(2026, 12, 17))))
 
+    def test_a_search_for_some_consoles_only(self):
+        self.assertEqual({console for console, _ in discover.searches(None, ("n3ds", "nds"))}, {"n3ds", "nds"})
+        listed = [{"repository": {"id": at, "name": name}, "files": [{"console": console, "file": "*"}]} for at, (name, console) in enumerate((("a/lamp", "switch"), ("a/cup", "nds")))]
+        with mock.patch.object(discover, "together", return_value=[]) as asked:
+            discover.forks(listed, set(), None, ("n3ds", "nds"))
+        self.assertEqual(asked.call_args_list[0].args[1], [("a/cup",)])
+
     def test_someone_else_s_words_stay_words(self):
         self.assertEqual(discover.cell("Hi @someone, [see](https://example.org/a) | `x`\n#5"), "Hi someone, see ( x 5")
 

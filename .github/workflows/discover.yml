@@ -11,6 +11,9 @@ on:
       days:
         description: "Only the projects that moved in that many days (0: all)"
         default: "8"
+      consoles:
+        description: "Only these consoles, by their code (n3ds nds), with a space between them: all of GitHub for all of them takes more than an hour. The issue stays as it is"
+        default: ""
       names:
         description: "Only these repositories, owner/name, with a space between them. The issue stays as it is"
         default: ""
@@ -34,13 +37,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           DAYS: ${{ inputs.days || '8' }}
+          CONSOLES: ${{ inputs.consoles }}
           NAMES: ${{ inputs.names }}
         run: |
           read -ra names <<< "$NAMES"
+          read -ra consoles <<< "$CONSOLES"
           if [ ${#names[@]} -gt 0 ]; then
             python3 tools/discover.py out --names "${names[@]}"
           else
-            python3 tools/discover.py out --days "$DAYS"
+            python3 tools/discover.py out --days "$DAYS" ${consoles[@]:+--consoles "${consoles[@]}"}
           fi
           cat out/found.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -51,7 +56,7 @@ jobs:
 
   issue:
     needs: search
-    if: ${{ !inputs.names }}
+    if: ${{ !inputs.names && !inputs.consoles }}
     runs-on: ubuntu-26.04
     timeout-minutes: 5
     permissions:
