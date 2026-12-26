@@ -30,7 +30,9 @@ html.finding { overflow: hidden; }
 .find-consoles::-webkit-scrollbar { display: none; }
 .find-consoles .chip { flex: none; }
 .find-consoles .chip span { min-height: 40px; }
-.find-consoles .chip.empty:not(:has(:checked)) { opacity: 1; } .find-consoles .chip.empty input:not(:checked) + span { color: var(--muted); border-style: dashed; }
+.find-consoles .chip[hidden] { display: none; } .find-consoles .dv { width: 28px; height: 18px; }
+.find-consoles input:checked + span .dv { --dv-body: #7f9ac9; --dv-back: #566f9d; --dv-screen: #ffc983; --dv-part: #dbe6f8; }
+@media (prefers-color-scheme: dark) { .find-consoles input:checked + span .dv { --dv-body: #3d5684; --dv-back: #22375f; --dv-screen: #fff3d9; --dv-part: #dfe9f7; } }
 .find-consoles small:empty { display: none; }
 .find-said { padding: 12px var(--side) 10px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
 .find:not(.asked) .find-said { color: var(--text); font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
@@ -58,7 +60,7 @@ html.finding { overflow: hidden; }
 .hit-why::before { content: "+ "; color: var(--accent); font-weight: 600; }
 .hit mark { border-radius: 3px; background: color-mix(in srgb, var(--accent) 20%, transparent); color: var(--text); }
 .hit-marks { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; font-size: 0.9375rem; }
-.hit-consoles { color: var(--muted); font-size: 0.9375rem; }
+.hit-consoles { display: inline-flex; flex-wrap: wrap; gap: 2px 14px; color: var(--muted); font-size: 0.9375rem; } .hit-consoles span { display: inline-flex; align-items: center; gap: 7px; } .hit-consoles .dv { width: 26px; height: 17px; }
 @media (hover: hover) { .hit:hover a::after { background: var(--hover); } .asked .hit:first-child:not(:hover) a::after { background: color-mix(in srgb, var(--hover) 55%, transparent); } .asked .hits:has(.hit:hover, a:focus-visible) .hit:first-child:not(:hover) a::after { background: none; } }
 
 .find-needs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
@@ -72,6 +74,14 @@ html.finding { overflow: hidden; }
 .find-none p { max-width: 44ch; color: var(--muted); }
 .find-none .tent { width: 76px; height: 57px; }
 .find-none .b-tent { fill: var(--line); } .find-none .b-pole { fill: var(--muted); }
+
+/* What to try next: the same words spelled as the index does, the devices that have an answer, the nearest needs. */
+.find-mean { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 16px 0 6px; color: var(--muted); } .find-mean .button { min-height: 44px; padding-inline: 18px; }
+.find-start { padding-top: 22px; } .find-start h2 { max-width: none; font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; } .find-start .find-more { display: flex; }
+.find-elsewhere { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 10px; padding: 8px 0; }
+.find-elsewhere button { display: grid; justify-items: start; gap: 2px; padding: 16px 18px 14px; border: 0; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-align: start; cursor: pointer; }
+.find-elsewhere .dv { width: 64px; height: 42px; margin-bottom: 8px; } .find-elsewhere strong { font: 600 1.0625rem/1.3 var(--display); letter-spacing: -0.015em; } .find-elsewhere small { color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+@media (hover: hover) { .find-elsewhere button:hover { background: var(--hover); } }
 
 .find-keys { display: flex; gap: 22px; padding: 10px var(--side); border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
 .find-keys kbd { display: inline-grid; place-items: center; min-width: 26px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); font: 500 0.875rem/1.35 var(--body); }

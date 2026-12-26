@@ -250,14 +250,14 @@ class Site(Building):
         self.assertEqual(page.count('id="opening-title"'), 1)
 
     def test_the_files_facts_are_all_there_to_open(self):
-        block = self.sheet(app()).split('<details class="fold" id="file">')[1].split('<details class="fold"')[0]
+        block = self.sheet(app()).split('<details class="leaf" id="file">')[1].split('<details class="leaf"')[0]
         self.assertIn('<span class="gist">2.4\u00a0MB</span>', block)
         self.assertIn("ab" * 32, block)
 
     def test_each_part_is_a_line_that_opens_after_the_risks(self):
         page = self.sheet(self.rated(risks=[self.RISK]))
-        parts = re.findall(r'<details class="fold" id="([\w-]+)"( open)?><summary><h2>[^<]+</h2>', page)
-        self.assertLess(page.index('<div class="before">'), page.index('<details class="fold"'))
+        parts = re.findall(r'<details class="leaf" id="([\w-]+)"( open)?><summary><h2>[^<]+</h2>', page)
+        self.assertLess(page.index('<div class="before">'), page.index('<details class="leaf"'))
         self.assertGreater(len(parts), 3)
         for one, opened in parts:
             self.assertEqual(page.count(f'id="{one}"'), 1, one)
@@ -383,6 +383,29 @@ class Site(Building):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
         for words in ("Valley", "Trail", "Ridge", "Summit", "Very good", "5 out of 5", "Acts on the system", "docs/quality.md"):
             self.assertIn(words, page)
+
+    def test_a_place_on_the_mountain_opens_its_level(self):
+        page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
+        levels = re.findall(r'<details class="leaf" id="(\w+)" name="level"( open)?>', page)
+        self.assertEqual(levels, [("summit", " open"), ("ridge", ""), ("trail", ""), ("valley", "")])
+        for name, _ in levels:
+            self.assertIn(f'href="#{name}"', page)
+
+    def test_each_mark_of_the_real_sheet_leads_to_its_words(self):
+        page = (self.build(self.rated()) / "how" / "index.html").read_text(encoding="utf-8")
+        for name in ("words", "quality", "station", "rules", "camp", "steps", "data"):          # Addresses given elsewhere.
+            self.assertEqual(page.count(f' id="{name}"'), 1, name)
+        for name in re.findall(r'<li><a href="#([\w-]+)"', page):
+            self.assertIn(f'<details class="leaf" id="{name}"', page)
+
+    def test_a_lost_page_searches_from_the_address(self):
+        out = self.build(app())
+        page, french = ((out / path).read_text(encoding="utf-8") for path in ("404.html", "fr/404.html"))
+        self.assertLess(page.index("assets/lost.js"), page.index("assets/lang.js"))             # Before the language changes the address.
+        self.assertNotIn("assets/lost.js", french)
+        for one in (page, french):
+            self.assertIn('type="search"', one)
+            self.assertIn('class="finder', one)
 
     def test_each_console_has_its_answer(self):
         page = self.sheet(app("lamp", file(), file("switch2", "may-crash")))

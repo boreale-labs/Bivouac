@@ -13,6 +13,29 @@
     set(value) { try { value ? localStorage.setItem(KEY, value) : localStorage.removeItem(KEY); } catch { /* Not kept. */ } },
   };
 
+  // A mark or a place on a mountain opens the part it leads to, and stays lit with it (the pages that explain; a sheet has sheet.js).
+  const ways = page === "sheet" ? [] : all('a[href^="#"]').map((way) => [way, document.getElementById(way.hash.slice(1))]).filter(([, part]) => part?.matches("details.leaf"));
+  const light = () => { for (const [way, part] of ways) { way.classList.toggle("on", part.open); way.setAttribute("aria-expanded", part.open); } };
+  const reach = (part, behavior) => { part.open = true; part.scrollIntoView({ block: "nearest", behavior }); };
+  for (const [way, part] of ways) {
+    way.setAttribute("role", "button");
+    way.setAttribute("aria-controls", part.id);
+    way.addEventListener("keydown", (event) => { if (event.key === " ") { event.preventDefault(); way.click(); } });
+    way.addEventListener("click", (event) => {
+      event.preventDefault();
+      history.replaceState(history.state, "", way.hash);
+      reach(part, still.matches ? "instant" : "smooth");
+    });
+    part.addEventListener("toggle", light);
+  }
+  light();
+  const unfold = () => {
+    const part = page !== "sheet" && location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (part && part.matches("details.leaf")) { part.open = true; part.scrollIntoView(); }
+  };
+  unfold();
+  addEventListener("hashchange", unfold);
+
   // A recent day as people say it: "yesterday", "3 days ago"; the date stays in its title.
   const said = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
   const today = Date.parse(new Date().toISOString().slice(0, 10));
@@ -174,7 +197,7 @@
   };
 
   // The home page's search: the last console, and an address without what was not chosen.
-  const finder = document.querySelector(".finder:not(.own)");
+  const finder = page !== "lost" && document.querySelector(".finder:not(.own)");
   if (finder) {
     // The console chosen is the whole page's: the day's find, the needs it can answer, its news. Each says it, and changes it.
     const names = new Map(all("input[name=console]", finder).map((input) => [input.value, input.nextElementSibling.textContent]));

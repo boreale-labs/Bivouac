@@ -18,12 +18,12 @@ ENGINE = ROOT / "site" / "assets" / "search-engine.js"
 RUN = """
 import { readFileSync } from "node:fs";
 const { engine, folder, language, asked } = JSON.parse(readFileSync(0));
-const { prepare, search, marked, reason } = await import(engine);
+const { prepare, search, marked, reason, rescue } = await import(engine);
 const read = (name) => JSON.parse(readFileSync(`${folder}/${name}.json`));
 const ready = prepare(read("index"), read(language));
 console.log(JSON.stringify(asked.map(([query, on]) => {
   const { apps, counts, total, close, words } = search(ready, query, on);
-  return { ids: apps.map((one) => one.id), counts, total, close, lit: apps.map((one) => marked(one.name + " | " + one.summary, words).filter(([, found]) => found).map(([text]) => text)), why: apps.map((one) => reason(one, words)) };
+  return { ids: apps.map((one) => one.id), counts, total, close, lit: apps.map((one) => marked(one.name + " | " + one.summary, words).filter(([, found]) => found).map(([text]) => text)), why: apps.map((one) => reason(one, words)), near: rescue(ready, query, on) };
 })));
 """
 
@@ -180,6 +180,17 @@ class Finding(Building):
         some, none = self.find("ftp zzzzzz", "zzzzzz")
         self.assertEqual((some["ids"][0], some["close"]), ("ftpd", True))
         self.assertEqual(none["ids"], [])
+
+    def test_a_slip_leads_to_the_words_of_the_index(self):
+        slip, two, none, right = (one["near"] for one in self.find("spharai", "blutooth adaptor", "zzqx", "sphaira"))
+        self.assertEqual((slip["words"][0], slip["apps"][0]["id"]), ("Sphaira", "sphaira"))
+        self.assertEqual((two["words"][0].lower(), two["apps"][0]["id"]), ("bluetooth adapter", "mission-control"))
+        self.assertEqual((none["words"], none["apps"], none["needs"]), ([], [], []))
+        self.assertEqual(right["words"], [])
+
+    def test_the_nearest_needs_come_with_it(self):
+        self.assertEqual(self.find("spharai")[0]["near"]["needs"][0], "launchers")
+        self.assertIn("saves", self.find("sauvegardr mes jeux", language="fr")[0]["near"]["needs"])
 
     def test_what_was_found_is_marked(self):
         self.assertEqual(self.find("ftp")[0]["lit"][0], ["ftpd", "FTP"])

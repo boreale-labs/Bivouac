@@ -72,6 +72,26 @@ def peak(level: int) -> str:
     return f'<svg class="peak" viewBox="0 0 40 30" aria-hidden="true">{drawn}</svg>'
 
 
+def climb() -> str:
+    """The four levels on one mountain: its slopes k-1 to k-3, a tent at each stop of the trail (t-0 to t-3), and the flag at the top.
+    The page lights it up to the level that is open (site.css)."""
+    tent = lambda at, x, y: (f'<path class="k-tent" d="M{x - 24} {y}Q{x - 8} {y - 17} {x} {y - 40}Q{x + 8} {y - 17} {x + 24} {y}Z"/>'   # noqa: E731
+                             f'<path class="k-light t-{at}" d="M{x - 8} {y}Q{x - 2} {y - 14} {x} {y - 28}Q{x + 2} {y - 14} {x + 8} {y}Z"/>')
+    stars = "".join(f'<circle class="k-star" cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in
+                    ((60, 60, 2), (142, 118, 1.5), (208, 44, 2), (300, 92, 1.5), (356, 36, 1.5), (560, 40, 2), (640, 104, 1.5), (716, 58, 2), (764, 142, 1.5), (92, 190, 1.5)))
+    pines = "".join(landscape.pine(x, height) for x, height in ((76, 74), (112, 108), (150, 82), (664, 96), (700, 126), (738, 88)))
+    return ('<svg viewBox="0 0 800 560" aria-hidden="true">' + stars
+            + '<path class="k-far" d="M-10 480V330L70 262L128 304L214 214L296 300L520 280L610 196L690 268L742 226L810 296V480Z"/>'
+            '<path class="k-1" d="M-10 500L40 452L110 404L164 384L222 300L276 322L330 292L388 326L446 296L506 328L566 298L622 324L684 306L728 380L776 408L830 470V500Z"/>'
+            '<path class="k-2" d="M222 300L270 282L318 204L356 186L392 206L424 184L458 212L494 188L522 204L548 180L590 206L632 276L684 306L622 324L566 298L506 328L446 296L388 326L330 292L276 322Z"/>'
+            '<path class="k-3" d="M356 186L392 128L418 112L452 58L482 104L512 118L548 180L522 204L494 188L458 212L424 184L392 206Z"/>'
+            '<path class="k-shade" d="M452 58L482 104L512 118L548 180L590 206L632 276L684 306L728 380L776 408L830 470V500H560L520 408L546 336L486 256L500 178L462 128Z"/>'
+            '<path class="k-pole" d="M452 60V22"/><path class="k-flag" d="M453 22l30 9l-30 10z"/>'
+            '<path class="k-trail" d="M262 520C330 486 470 476 548 452S640 404 566 372S372 344 352 296S420 262 468 240S496 176 474 142S456 96 452 66"/>'
+            '<path class="k-ground" d="M-10 570V478Q120 452 300 476T620 470T810 462V570Z"/>'
+            + tent(3, 470, 150) + tent(2, 356, 280) + tent(1, 580, 380) + tent(0, 262, 522) + pines + "</svg>")
+
+
 def crests(grade: int) -> str:
     """`grade` 0 to 5: each crest is higher than the one before; the full ones differ from the empty ones without their colour."""
     drawn = lambda at: f"M{at * 10 + 1} 17l4-{at * 2 + 7} 4 {at * 2 + 7}z"   # noqa: E731
@@ -238,3 +258,12 @@ def shared(*parts: str) -> tuple:
         done.append(part)
     symbols = "".join(f'<symbol id="tile-{name}" viewBox="0 0 56 56">{TILES[name]}</symbol>' for name in met)
     return (f'<svg class="defs" width="0" height="0" aria-hidden="true"><defs>{symbols}</defs></svg>' if met else "", *done)
+
+
+def lost() -> str:
+    """The place of a page that is not there: a signpost whose arms point nowhere, and a tent with nobody in it."""
+    x = 690
+    post = (f'<path class="s-build" d="M{x - 4} {GROUND - 132}h8v132h-8z"/><path class="s-build" d="M{x - 62} {GROUND - 122}h104l16 13l-16 13h-104z"/>'
+            f'<path class="s-build-2" d="M{x + 56} {GROUND - 86}h-92l-15 12l15 12h92z"/>')
+    pines = "".join(landscape.pine(at, height) for at, height in ((486, 96), (524, 138), (566, 82), (962, 110), (1004, 76)))
+    return pines + post + tent(842, 112, 74, "dark")

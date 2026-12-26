@@ -13,6 +13,7 @@ from boreale_site import attribute
 from site_parts import CONSOLES, by_letter, said, text, link, when
 
 EACH = 2                    # projects a device shows at once
+FEW = 5                     # devices that show some on the companions' page; the others are a line each, which leads to their page
 # The names that are the same in every language; the others are texts (runs_<system>).
 SYSTEMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android", "ios": "iOS", aside.DECK: "Steam\u00a0Deck"}
 LOADER = "decky-loader"     # the sheet of what loads the Steam Deck's plugins
@@ -94,6 +95,11 @@ def group(console: str, cards: list, catalog: dict, apart: str = "") -> str:
             f'<ul class="asides">{"".join(cards[:first])}</ul>{more}</section>')
 
 
+def way_to(console: str, many: int, home: str) -> str:
+    """A device further down: its name and how many it has, to its own page."""
+    return f'<li><a href="{home}companions/{console}/">{devices.drawn(console)}<span>{CONSOLES[console]}</span> <small>{many}</small></a></li>'
+
+
 def counts(those: list, field: str) -> str:
     """{device: {need: how many}}, "" for any: the page does not have them all to count."""
     found = {}
@@ -143,12 +149,15 @@ def page(index: dict, part: str, language: str, catalog: dict, known: dict, home
     """Every project of a part, under the first console each is for, the most followed first."""
     names, field = {app["id"]: app["name"] for app in index["apps"]}, "serves" if part == "companions" else "consoles"
     key, found, apart = {"companions": "mates", "lab": "lab"}[part], followed(index, part), part == "companions"
-    under = [(console, [card(one, part, names, language, catalog, known, home) for one in found if one[field][0] == console]) for console in CONSOLES]
+    under = {console: cards for console in CONSOLES if (cards := [card(one, part, names, language, catalog, known, home) for one in found if one[field][0] == console])}
+    open_ = list(under)[:FEW] if apart else list(under)
+    others = "".join(way_to(console, len(those), home) for console, those in served(index).items() if console not in open_) if apart else ""
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog[f"{key}_title"]}</h1>\n    <p class="lede">{catalog[f"{key}_lede"]}</p>\n  </section>',
         "note": f'<p class="aside-note">{art.NOTE}<span>{catalog["lab_note"]}</span></p>' if part == "lab" else way_in(index, catalog, home),
         "drawings": devices.symbols("all"), "filters": filters(found, field, catalog, apart) if found else "",
-        "all": "".join(group(console, cards, catalog, f"{home}companions/{console}/" if apart else "") for console, cards in under if cards),
+        "all": "".join(group(console, under[console], catalog, f"{home}companions/{console}/" if apart else "") for console in open_)
+               + (f'<ul class="aside-devices">{others}</ul>' if others else ""),
     }
 
 

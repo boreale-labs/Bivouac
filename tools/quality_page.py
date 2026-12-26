@@ -146,22 +146,28 @@ def sorts(apps: list, catalog: dict) -> str:
 # ---- The page that explains it.
 
 def page(index: dict, catalog: dict, home: str) -> dict:
+    """The four levels on one mountain, the highest first; then the answers a rule can have, what asks for care, the limits."""
     apps = index["apps"]
     grades = {0: (2, 1), 1: (3,), 2: (4,), 3: (5,)}          # what each level gives (quality.grade)
     counted = [sum(rank(app) == at for app in apps) for at in range(len(quality.LEVELS))]
-    rows = []
+    folds, places = [], []
     for at in reversed(range(len(quality.LEVELS))):
         name = quality.LEVELS[at]
         rules = "".join(f'<li>{catalog[f"rule_q_{one}"]}</li>' for one, (asked, _) in quality.RULES.items() if asked == name)
-        many = f'<small>{catalog["found"].replace("{n}", str(counted[at]))}</small>' if any(counted) else ""
-        rows.append((f'<span class="level">{art.peak(at)}{catalog[f"qual_{name}"]}</span>{many}',
-                     f'<p class="gives">{"".join(f'<span class="level">{art.crests(one)}<span>{catalog[f"grade_{one}"]} <small>{out_of(one, catalog)}</small></span></span>' for one in grades[at])}</p>'
-                     f'<p>{catalog["grade_valley"] if not at else catalog[f"qual_{name}_text"]}</p>' + (f'<ul class="asks">{rules}</ul>' if rules else "")))
+        gives = "".join(f'<span class="level">{art.crests(one)}<span>{catalog[f"grade_{one}"]} <small>{out_of(one, catalog)}</small></span></span>' for one in grades[at])
+        many = f' <small>{counted[at]}</small>' if any(counted) else ""
+        places.append(f'<a class="at-{name}" href="#{name}">{catalog[f"qual_{name}"]}{many}</a>')
+        folds.append(fold(name, catalog[f"qual_{name}"], f'<ul class="asks">{rules}</ul>' if rules else "", f'<span class="gives">{gives}</span>',
+                          f'<p>{catalog["grade_valley"] if not at else catalog[f"qual_{name}_text"]}</p>', opened=at == len(quality.LEVELS) - 1, level=3, among="level"))
+    signs = landscape.rows((f'<span class="answer-sign {status}">{sign(status)}{catalog[f"qual_{status}"]}</span>', catalog[f"qual_{status}_text"]) for status in SIGNS)
+    deep = landscape.rows((catalog["warns_firmware_title" if one == "firmware" else f"deep_{one}_title"], catalog["warns_firmware_text" if one == "firmware" else f"deep_{one}_text"]) for one in quality.DEPTHS)
+    ways = lambda address, words: f'<div class="actions"><a class="button" href="{address}">{words}</a></div>'   # noqa: E731
+    paragraphs = lambda *keys: "".join(f"<p>{catalog[key]}</p>" for key in keys)   # noqa: E731
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["qual_title"]}</h1>\n    <p class="lede">{catalog["qual_lede"]}</p>\n  </section>',
-        "levels": landscape.rows(rows),
-        "deep": landscape.rows((catalog["warns_firmware_title" if one == "firmware" else f"deep_{one}_title"], catalog["warns_firmware_text" if one == "firmware" else f"deep_{one}_text"]) for one in quality.DEPTHS),
-        "deep_sign": marks({"unlocks": True, "category": ""}, catalog),
-        "signs": landscape.rows((f'<span class="answer-sign {status}">{sign(status)}{catalog[f"qual_{status}"]}</span>', catalog[f"qual_{status}_text"]) for status in SIGNS),
-        "rules_page": f"{GITHUB}/blob/main/docs/quality.md",
+        "climb": f'<div class="climb">{art.climb()}{"".join(places)}</div>', "levels": "".join(folds),
+        "more": fold("signs", catalog["qual_signs_title"], signs, f'<span class="signs">{"".join(f'<i class="{status}">{sign(status)}</i>' for status in SIGNS)}</span>', paragraphs("qual_signs_text"))
+                + fold("care", catalog["qual_risks_title"], deep, marks({"unlocks": True, "category": ""}, catalog), paragraphs("qual_risks_text"))
+                + fold("limits", catalog["qual_limits_title"], paragraphs("qual_performance") + ways(f"{GITHUB}/blob/main/docs/quality.md", catalog["rules_link"]), "", paragraphs("qual_limits_text"))
+                + fold("contest", catalog["qual_contest_title"], ways(f"{home}yours/", catalog["yours_fix"]), "", paragraphs("qual_contest_text")),
     }

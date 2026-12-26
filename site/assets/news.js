@@ -28,13 +28,20 @@
     return { first, rest, items: [...first.children, ...rest.children], most: Number(one.dataset.first), tucked: one.querySelector(".tucked") };
   });
   const left = (inside) => all("[data-consoles]:not([hidden])", inside).length;
+  const kinds = (inside) => new Set(all("[data-id]:not([hidden])", inside).map((one) => one.dataset.id)).size;       // one for two devices is one
   const weeks = all(".week");
   const show = () => {
     const console = picked.value;
     const own = mine.checked ? new Set(camp.keys()) : null;
-    for (const row of all("main [data-consoles]")) {
+    for (const row of all("main [data-id][data-consoles]")) {
       const consoles = row.dataset.consoles.split(" ");
       row.hidden = Boolean((console && !consoles.includes(console)) || (own && !consoles.some((name) => own.has(`${row.dataset.id}@${name}`))));
+    }
+    // Many that came in on one day: a device chosen is open at once; the camp's alone are named, not counted by need.
+    for (const device of all("[data-device]")) {
+      device.hidden = Boolean((console && device.dataset.device !== console) || (own && !left(device)));
+      device.firstElementChild.open = !device.hidden && Boolean(console || own);
+      device.querySelector(".wave-needs").hidden = Boolean(own);
     }
     // As many first ones as before, out of those that are left.
     for (const { first, rest, items, most, tucked } of lists) {
@@ -46,10 +53,13 @@
       summary.textContent = summary.dataset.words.replace("{n}", some.length - open);
       tucked.hidden = open === some.length;
     }
-    for (const part of all("#risks, .arrivals, .turned, .day-what > .first-ones, .day-what > .apps, .day, .week")) part.hidden = !left(part);
+    for (const part of all("#risks, .arrivals, .turned, .day-what > .first-ones, .day-what > .apps")) part.hidden = !left(part);
+    // A day with nothing left in it goes too, then a week.
+    for (const day of all(".day")) day.hidden = !day.querySelector(".day-what > :not([hidden])");
+    for (const week of weeks) week.hidden = !week.querySelector(".day:not([hidden])");
     // The page has only some of those that came in on a busy day: the title counts them all.
     for (const title of all(".arrivals h4")) {
-      title.textContent = title.dataset.words.replace("{n}", own ? left(title.parentElement) : JSON.parse(title.dataset.counts)[console] ?? 0);
+      title.textContent = title.dataset.words.replace("{n}", own ? kinds(title.closest(".arrivals")) : JSON.parse(title.dataset.counts)[console] ?? 0);
     }
     // Nothing in the open week: the latest one that has something.
     const seen = weeks.filter((week) => !week.hidden);
