@@ -21,5 +21,14 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fd63d8958d1d936852038babbf8b8a4bb36da02c",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/platform_ps5.c#L125"
+      }
+    ]
+  }
 }

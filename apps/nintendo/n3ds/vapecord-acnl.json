@@ -19,5 +19,17 @@
       "kind": "3gx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "31257966100051f3ae134f6dea3786f400d310d2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/features/MovementCodes.cpp#L106"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

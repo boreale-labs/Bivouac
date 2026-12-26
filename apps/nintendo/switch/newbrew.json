@@ -20,5 +20,17 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1a9ccc61083989ef93d7d25c68c1a26f561a537b",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/install/NcmWrapper.cpp#L207"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

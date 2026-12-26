@@ -19,5 +19,17 @@
     }
   ],
   "needs": "QuickMenuReborn",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "280c859efabf0500791f3a6368da3a41842372e8",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/main.cpp#L48"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

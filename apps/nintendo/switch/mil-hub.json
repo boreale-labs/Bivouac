@@ -23,5 +23,29 @@
     "others",
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6dcb68f7a6843e1f68131f8ae80a2abbd6bdbfa6",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "hub/src/app/forwarder.cpp#L421"
+      },
+      {
+        "what": "saves",
+        "where": "src/installer.cpp#L1463"
+      },
+      {
+        "what": "modules",
+        "where": "src/installer.cpp#L1709"
+      },
+      {
+        "what": "system",
+        "where": "src/installer.cpp#L717"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

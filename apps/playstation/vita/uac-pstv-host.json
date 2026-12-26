@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db4360eaf424c2ff4dc6e5ea1e99c1033106c2e9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/audio_tap.c#L234"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -31,5 +31,21 @@
       "source": "https://github.com/LiEnby/enso-dex/blob/ebc6257e73e1af67409a6b0bd745061c25d35677/README.md?plain=1#L1"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ebc6257e73e1af67409a6b0bd745061c25d35677",
+    "changes": [
+      {
+        "what": "system",
+        "where": "installer/src/kernel.c#L610"
+      },
+      {
+        "what": "modules",
+        "where": "installer/src/kernel.c#L486"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

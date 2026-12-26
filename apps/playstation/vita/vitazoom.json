@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6d601eb6969a50985e5606194c53a07680924193",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/zoom.c#L693"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -40,5 +40,22 @@
     }
   ],
   "shots_elsewhere": "https://github.com/webosbrew/home-chooser#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cb4ae46ed30540337b814b92eed6a723e49cbb6f",
+    "changes": [
+      {
+        "what": "services",
+        "where": "service/src/gate-mount.c#L30"
+      },
+      {
+        "what": "settings",
+        "where": "app/src/homechooser/index.js#L155"
+      },
+      {
+        "what": "titles",
+        "where": "service/src/service/launcher.c#L724"
+      }
+    ]
+  }
 }

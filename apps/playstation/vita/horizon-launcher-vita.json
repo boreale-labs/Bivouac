@@ -20,5 +20,29 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "372734096906170463ee54b2d302ada640d3afeb",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/modules/uninstall.h#L26"
+      },
+      {
+        "what": "modules",
+        "where": "src/modules/plugins.h#L266"
+      },
+      {
+        "what": "settings",
+        "where": "plugin/return/main.c#L350"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/cover/main.c#L679"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

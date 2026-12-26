@@ -19,5 +19,14 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "10cadbfbf4afac442f07d8f2a168d65359ed912f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/game/ps5_game_memory.cpp#L75"
+      }
+    ]
+  }
 }

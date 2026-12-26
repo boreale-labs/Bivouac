@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1023e4192fcbaaf39ae58d00bac891c650366e7c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "novsync.c#L47"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

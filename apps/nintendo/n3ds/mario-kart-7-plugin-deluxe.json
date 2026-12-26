@@ -20,5 +20,17 @@
     }
   ],
   "know": "Its author warns that using it online on Pretendo may ban the console for good.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "972c9d31317e1618c50ab638d1803a17437a25cd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/Sources/cheats.cpp#L161"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

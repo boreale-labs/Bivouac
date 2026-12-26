@@ -24,5 +24,18 @@
     "Changes the root password and the port"
   ],
   "shots_elsewhere": "https://github.com/ohmybahgosh/LG-WEBOS-SSH-DOCTOR#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "46b65e51fe97db6b56089dd01c98dec0a70e9c79",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "ssh-doctor.sh#L587"
+      },
+      {
+        "what": "services",
+        "where": "ssh-doctor.sh#L561"
+      }
+    ]
+  }
 }

@@ -30,5 +30,22 @@
       "source": "https://github.com/Zushikina-kun/VitaShellEnhanced/blob/7a4816704809c122403fc05b52a453effe357488/README.md?plain=1#L10"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7a4816704809c122403fc05b52a453effe357488",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "package_installer.c#L107"
+      },
+      {
+        "what": "memory",
+        "where": "modules/patch/main.c#L39"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "main.c#L425"
+    }
+  }
 }

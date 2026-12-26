@@ -18,5 +18,13 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2a7050756e5da8e83fda9250cf3ca566b30a0210",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L544"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7310b5c83e2df83670c350c44504518c5ff793c9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vita/plugin/mincg.c#L119"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

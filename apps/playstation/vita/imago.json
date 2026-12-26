@@ -22,5 +22,17 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "37ed272e21f5a36a0e4cc9129144a0ed0721f1f1",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/themedb.c#L176"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

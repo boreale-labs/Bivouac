@@ -24,5 +24,26 @@
     "Says when a game asks for other files",
     "Keeps what is installed up to date"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6ce4d0e02a52b3aa7fe357f29f2dc0340850c164",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/install/promoter.rs#L48"
+      },
+      {
+        "what": "modules",
+        "where": "src/install/tai/store.rs#L74"
+      },
+      {
+        "what": "system",
+        "where": "src/install/theme_db.rs#L450"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/notify_vita.c#L101"
+      }
+    ]
+  }
 }

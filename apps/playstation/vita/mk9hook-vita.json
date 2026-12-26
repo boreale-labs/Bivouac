@@ -19,5 +19,17 @@
     }
   ],
   "know": "For the European version of the game only.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a54140b2eb703c2243fc5bf670204b09be211203",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "mk9.c#L55"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

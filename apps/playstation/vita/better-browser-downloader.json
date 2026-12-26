@@ -19,5 +19,21 @@
     }
   ],
   "know": "Its author has stopped working on it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7b9da614db925e50b47ac6a970764a6ce7088b18",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L61"
+      },
+      {
+        "what": "titles",
+        "where": "src/package_installer.c#L144"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

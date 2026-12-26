@@ -20,5 +20,25 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "It is a fork of Hearth. Its best functions need a rooted TV.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "268b0a84f5b2646d8e8db511b97f97c836601d65",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/lib/homeappcmd.ts#L88"
+      },
+      {
+        "what": "services",
+        "where": "src/screensaver/screensaver.sh#L253"
+      },
+      {
+        "what": "settings",
+        "where": "src/homeapp/guard.sh#L60"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

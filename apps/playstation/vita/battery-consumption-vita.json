@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "de9b6a2a01e91c4d99faabaa05b025bd628d1f7a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/src/main.c#L588"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

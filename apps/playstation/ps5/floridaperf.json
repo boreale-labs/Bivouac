@@ -18,5 +18,14 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dec04e8bfa452574ad7acc01ba8fb8726e7d7f6b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "native/patch/pssroff.c#L141"
+      }
+    ]
+  }
 }

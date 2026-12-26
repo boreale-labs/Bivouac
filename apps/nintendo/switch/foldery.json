@@ -21,6 +21,12 @@
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3411eafb43f78927899d2d0128ef10c2bd8a7403",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/main.ts#L56"
+      }
+    ],
     "listens": {
       "how": "no"
     }

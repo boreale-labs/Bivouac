@@ -19,5 +19,25 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "01b2cca6894cc82dd0b3876f0261f74f22302de3",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main.c#L925"
+      },
+      {
+        "what": "modules",
+        "where": "main.c#L525"
+      },
+      {
+        "what": "memory",
+        "where": "tls13/provider/host_redirect.c#L183"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

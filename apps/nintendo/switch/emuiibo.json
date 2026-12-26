@@ -19,5 +19,17 @@
   ],
   "needs": "Tesla or another overlay menu to choose a figure",
   "know": "Copied while the console is on, it only works after a restart.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "28b357d5ce4aa373891c5294127f79137e0917ff",
+    "changes": [
+      {
+        "what": "services",
+        "where": "emuiibo/src/main.rs#L81"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

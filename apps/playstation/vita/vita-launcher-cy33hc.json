@@ -20,5 +20,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ec4fd7be5f5747e247f4a3ff6954dccb0edbdb71",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/game.cpp#L1888"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5c9044fb9bf4b4f2c62c84c11f3bd3c05f3a2e05",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "packages/sdb-core/index.js#L361"
+      }
+    ]
+  }
 }

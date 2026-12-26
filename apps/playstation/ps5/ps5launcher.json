@@ -19,5 +19,13 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1eae235884a621fb02cff1554d43ffffee0fc492",
+    "changes": [],
+    "listens": {
+      "how": "guarded",
+      "where": "src/http.c#L161"
+    }
+  }
 }

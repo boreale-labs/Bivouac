@@ -19,5 +19,22 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b87591d489df8e507deb4d7f48d73a1b2db96605",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "tv/home.sh#L71"
+      },
+      {
+        "what": "services",
+        "where": "tv/home.sh#L44"
+      },
+      {
+        "what": "settings",
+        "where": "src/platform.rs#L383"
+      }
+    ]
+  }
 }

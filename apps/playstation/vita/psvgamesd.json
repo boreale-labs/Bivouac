@@ -22,5 +22,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ea241872e228d7f3e5274a46278e7893472c85d2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "driver/ins_rem_card.c#L171"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

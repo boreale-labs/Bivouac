@@ -19,5 +19,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e1ac5bfc884b69abeb6fa0d42cebf5bb73cd373e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin_src/force_60_fps/source/main.c#L36"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

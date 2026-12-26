@@ -17,5 +17,13 @@
       "file": "SimpleFTP.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "282e72808712f8b53ed090abf0f4f6fe7aef5919",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "main.c#L89"
+    }
+  }
 }

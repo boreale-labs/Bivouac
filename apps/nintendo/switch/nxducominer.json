@@ -18,5 +18,13 @@
     }
   ],
   "needs": "A Duino-Coin account",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "04a69723059c4a3adedfad67deb30beb7b2f0182",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/main.c#L745"
+    }
+  }
 }

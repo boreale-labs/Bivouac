@@ -18,5 +18,18 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0988d2950872901fb68dde907cd843ca0421201e",
+    "changes": [
+      {
+        "what": "system",
+        "where": "BGFTP_bgapp/main.c#L80"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "BGFTP_bgapp/main.c#L65"
+    }
+  }
 }

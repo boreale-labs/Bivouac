@@ -20,5 +20,22 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c7b597de6655885ff2204a46ff83edf56a8907d9",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "package_installer.c#L107"
+      },
+      {
+        "what": "memory",
+        "where": "modules/patch/main.c#L41"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "main.c#L425"
+    }
+  }
 }

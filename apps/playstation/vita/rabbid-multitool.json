@@ -21,5 +21,25 @@
     }
   ],
   "know": "Its author has stopped working on this version.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5abbf99b345f71ebb24770635b993a0028cf0ff8",
+    "changes": [
+      {
+        "what": "system",
+        "where": "RBMT78900/menus/db.lua#L37"
+      },
+      {
+        "what": "settings",
+        "where": "RBMT78900/menus/registry.lua#L13"
+      },
+      {
+        "what": "titles",
+        "where": "RBMT78900/menus/app/app1.lua#L40"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

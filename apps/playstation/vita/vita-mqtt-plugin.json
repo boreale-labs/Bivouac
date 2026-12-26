@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An MQTT server",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "01687a6ee66083303b3b30b60abeee954cd90954",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L91"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

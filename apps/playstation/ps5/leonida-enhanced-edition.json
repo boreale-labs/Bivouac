@@ -19,5 +19,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f4df1c125892d203054602a8cbb43a6e90f1b151",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/proc_rw.h#L14"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -21,5 +21,17 @@
     "fetches",
     "keys"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e546d465c825d561ab81bd03fbbf452550d2f9f2",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/install/NcmWrapper.cpp#L167"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

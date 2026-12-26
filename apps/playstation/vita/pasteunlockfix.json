@@ -29,5 +29,17 @@
       "source": "https://github.com/alirezazd/PasteUnlockFix/blob/7d8db07615fd9c4821facdf020e8bd6f45942ed8/README.md?plain=1#L7"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7d8db07615fd9c4821facdf020e8bd6f45942ed8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L66"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

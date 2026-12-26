@@ -19,5 +19,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "eca5e97b8df7e507cd3ed6faf124d3af5e7e497c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/game/game_thread.cpp#L136"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

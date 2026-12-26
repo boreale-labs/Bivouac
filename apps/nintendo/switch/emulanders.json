@@ -30,5 +30,17 @@
       "read": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ee7ba5c8196f11d25a4c2a59dc3281001ed933fd",
+    "changes": [
+      {
+        "what": "services",
+        "where": "emulanders/src/main.rs#L59"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

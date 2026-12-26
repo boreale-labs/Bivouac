@@ -23,5 +23,14 @@
     "No PSN account needed"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/C2V4ZA/ORBIT#readme"
+  "shots_elsewhere": "https://github.com/C2V4ZA/ORBIT#readme",
+  "touches": {
+    "read": "30e1737463b2b40e1d83dca3dba72e6ba0f6a848",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/goldhen_plugins.c#L236"
+      }
+    ]
+  }
 }

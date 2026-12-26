@@ -18,5 +18,14 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1ec22735191a73643a8c62235cc1d25f959cb738",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/transfer.cpp#L463"
+      }
+    ]
+  }
 }

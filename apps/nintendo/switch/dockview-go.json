@@ -17,5 +17,13 @@
       "file": "dockview-go.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1dceca1fafe92d799d8e93b10a04cd1c6eff5e4f",
+    "changes": [],
+    "listens": {
+      "how": "guarded",
+      "where": "app/source/phone.c#L55"
+    }
+  }
 }

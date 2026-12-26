@@ -23,5 +23,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1a7419bf8e635c26ee184fbdaf834f72f536f3b4",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/patch.cpp#L138"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

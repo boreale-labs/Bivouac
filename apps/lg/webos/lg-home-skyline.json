@@ -21,5 +21,17 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Its interface is in French.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e7a9cae499bb6f83af31e0c3ff9f0bb21a743591",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "appli/tele.js#L196"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

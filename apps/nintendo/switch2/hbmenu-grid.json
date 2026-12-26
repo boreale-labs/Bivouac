@@ -47,5 +47,13 @@
   "shots": [
     "docs/screenshots/hbmenu-grid-1-night.png",
     "docs/screenshots/hbmenu-grid-3-shelf.png"
-  ]
+  ],
+  "touches": {
+    "read": "b57b1310ac2bad922375f0a03f55f0545183361b",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "common/netloader.c#L578"
+    }
+  }
 }

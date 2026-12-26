@@ -39,5 +39,21 @@
     }
   ],
   "shots_elsewhere": "https://github.com/KaykCaputo/WiiOS-webOS#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "65d53175f059a7c8d177e9220fb52dbec86a02c0",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "bridge.js#L60"
+      },
+      {
+        "what": "services",
+        "where": "home/operations/owned_mount.sh#L94"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

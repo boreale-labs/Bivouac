@@ -18,5 +18,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f3ed3533e1db5da3d5542118c6c6a91ec938d853",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/backend_ps5.c#L904"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/http.c#L336"
+    }
+  }
 }

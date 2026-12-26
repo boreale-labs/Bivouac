@@ -30,5 +30,26 @@
     "Managed from a phone or a computer"
   ],
   "shots_elsewhere": "https://github.com/ecklf/lg-luma#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "003842ed3fdc98d4d693a604e7c1f520b9866bf3",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "tv-helper/src/home.rs#L907"
+      },
+      {
+        "what": "services",
+        "where": "tv-helper/src/home.rs#L721"
+      },
+      {
+        "what": "settings",
+        "where": "src/platform/quick.rs#L73"
+      },
+      {
+        "what": "titles",
+        "where": "src/platform.rs#L892"
+      }
+    ]
+  }
 }

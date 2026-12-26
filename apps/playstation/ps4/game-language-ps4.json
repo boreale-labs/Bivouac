@@ -32,6 +32,16 @@
   ],
   "touches": {
     "read": "e0aefc4595c9b87a09c85e7c021c55f9ca2af8bb",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/source/main.c#L94"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/source/main.c#L66"
+      }
+    ],
     "listens": {
       "how": "no"
     }

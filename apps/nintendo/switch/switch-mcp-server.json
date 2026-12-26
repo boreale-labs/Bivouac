@@ -17,5 +17,13 @@
       "file": "atmosphere.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5800f80d2eb9a6d7355ef4b5e62b4b821e5b5127",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/transport/streamable_http.c#L27"
+    }
+  }
 }

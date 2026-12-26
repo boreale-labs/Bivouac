@@ -18,5 +18,21 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3110c1bd1bea668ac4452e6c3e8ca982b27ca0eb",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "bhbb_dl/src/promote.c#L212"
+      },
+      {
+        "what": "memory",
+        "where": "bhbb_dl/src/main.cpp#L156"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

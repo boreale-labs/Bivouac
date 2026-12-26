@@ -19,5 +19,25 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "67210aca2166be1bc5d9d3b37dcfca724961c576",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "takeover.sh#L166"
+      },
+      {
+        "what": "services",
+        "where": "takeover.sh#L73"
+      },
+      {
+        "what": "titles",
+        "where": "src/data.rs#L220"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

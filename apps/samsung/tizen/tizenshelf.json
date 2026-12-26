@@ -24,5 +24,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Set it up with its own installer, for a phone or a computer: the file here is not signed.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a6dbb1ff32beaa009ed8174212cca2a550295161",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "packages/store/src/service/installer.ts#L355"
+      }
+    ]
+  }
 }

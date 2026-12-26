@@ -19,5 +19,13 @@
   ],
   "needs": "A Telegram bot of your own",
   "know": "It reads the album of the emuMMC only.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "27e781cede9a05dd5dd182636f4dea88f2312412",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/main.cpp#L724"
+    }
+  }
 }

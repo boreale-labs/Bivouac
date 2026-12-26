@@ -19,5 +19,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "14298ee4ba8bc67ce774489d7cbc89e99b44c678",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/DTAFuncs.c#L837"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

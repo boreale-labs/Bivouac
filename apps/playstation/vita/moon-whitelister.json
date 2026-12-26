@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "52fec31fab91161f0d490d8318c9a3987472c08a",
+    "changes": [
+      {
+        "what": "system",
+        "where": "index.lua#L22"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

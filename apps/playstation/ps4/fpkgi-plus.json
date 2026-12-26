@@ -22,5 +22,18 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "22880d092b55ae956544721bb521957178ab9c2d",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/store/installer_ps4.cpp#L275"
+      },
+      {
+        "what": "system",
+        "where": "source/store/service_ps4.cpp#L82"
+      }
+    ]
+  }
 }

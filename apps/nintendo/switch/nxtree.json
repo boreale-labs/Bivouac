@@ -17,5 +17,17 @@
       "file": "NXTree-v*.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bd88f9c3137c9ca291c62165f1a4b4754a62c047",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/deleter.cpp#L147"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

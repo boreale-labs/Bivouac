@@ -30,5 +30,17 @@
       "source": "https://github.com/Electric1447/VITABatteryPlus/blob/7f7ae522f3868224878415e4885d109acb0e62f6/README.md?plain=1#L3"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7f7ae522f3868224878415e4885d109acb0e62f6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "batteryPercent.c#L99"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

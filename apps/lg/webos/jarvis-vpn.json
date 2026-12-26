@@ -20,5 +20,14 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5ccdd5a27cb2f2bf494549e30ffb911982573f75",
+    "changes": [
+      {
+        "what": "services",
+        "where": "dpi-tv/transport/bin/start.sh#L15"
+      }
+    ]
+  }
 }

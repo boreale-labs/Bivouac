@@ -23,5 +23,14 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "236a5a40dd68bc585d916961fa6a56b451b54a0c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/nphook.c#L192"
+      }
+    ]
+  }
 }

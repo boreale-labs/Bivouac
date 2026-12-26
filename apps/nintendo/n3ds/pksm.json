@@ -21,5 +21,14 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9cad15694c1e90cc058ddd285eb68d56c7ad9ac8",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "3ds/source/titles/loader.cpp#L951"
+      }
+    ]
+  }
 }

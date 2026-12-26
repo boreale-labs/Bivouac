@@ -18,5 +18,17 @@
       "file": "ssbu-mod-manager.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "975df413fe93cf71687857367f0d00b1ec316408",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/mod_manager.c#L86"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

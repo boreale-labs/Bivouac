@@ -21,5 +21,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Install the second file of the release too: the overlay.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "80db72917c4bee2b99d7d12d78b81057fa00f141",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/com.spinoff.lumahome/runtime/setup.sh#L21"
+      },
+      {
+        "what": "services",
+        "where": "src/com.spinoff.lumahome/runtime/voice-mic.sh#L12"
+      }
+    ]
+  }
 }

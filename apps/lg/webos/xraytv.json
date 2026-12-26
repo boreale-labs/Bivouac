@@ -20,5 +20,14 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1e20a9b3b7646996cfb61640e845eafe056e6f4d",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/xrayctl#L133"
+      }
+    ]
+  }
 }

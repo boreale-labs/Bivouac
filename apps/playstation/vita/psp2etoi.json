@@ -32,5 +32,17 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5c8b1e85a3c1db83c3cf38710e3bd1a9cc9500c3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/main.c#L89"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

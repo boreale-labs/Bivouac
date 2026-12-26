@@ -29,5 +29,17 @@
       "source": "https://github.com/SonicMastr/rePatch-reLoaded/blob/70e87de66050225a7fc40fe9e23506ae312310ff/README.md?plain=1#L3"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "70e87de66050225a7fc40fe9e23506ae312310ff",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "repatch.c#L255"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

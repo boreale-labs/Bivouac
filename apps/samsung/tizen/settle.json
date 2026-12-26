@@ -20,5 +20,17 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Tested on one TV, with Tizen 9. The Home button and the control centre need a TV rooted with Vetro.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1155e85ec7824cfa6add05003189233377a50e84",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/js/vetro.js#L509"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

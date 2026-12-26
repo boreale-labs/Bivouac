@@ -18,5 +18,17 @@
       "file": "gdrive-sync.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ac273f0b6f858df13d8e5bf1f14cc433da78e84b",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/storage/save_fs.cpp#L118"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

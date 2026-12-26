@@ -19,5 +19,25 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "03a8ef2d96245c56a40d5128eabfcb346ceadf7c",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "tv/install.sh#L68"
+      },
+      {
+        "what": "services",
+        "where": "tv/init.d/offpixel-home#L12"
+      },
+      {
+        "what": "settings",
+        "where": "crates/offpixel-control/src/system.rs#L128"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

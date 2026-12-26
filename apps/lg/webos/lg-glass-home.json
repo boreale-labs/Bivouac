@@ -20,5 +20,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for the LG B9 with webOS 4.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "68568b9502d5bebd7556523bd5afae674dcafa41",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "installer.js#L308"
+      },
+      {
+        "what": "settings",
+        "where": "installer.js#L280"
+      }
+    ]
+  }
 }

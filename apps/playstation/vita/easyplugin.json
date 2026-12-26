@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "122eca8249d7efb02463a8ac95b989c6f895a491",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/screens/popup.cpp#L245"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

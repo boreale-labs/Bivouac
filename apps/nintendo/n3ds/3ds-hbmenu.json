@@ -18,5 +18,13 @@
       "kind": "3dsx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5a0110a6e8f790c1b6a621e91ed6c733ebfcefd7",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/ui/netloader.c#L85"
+    }
+  }
 }

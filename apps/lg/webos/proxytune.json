@@ -30,5 +30,18 @@
       "source": "https://github.com/sobolevcode/ProxyTune/blob/17bb27037da42ccabd0e38cf898fec4f5f072661/README.md?plain=1#L52"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "17bb27037da42ccabd0e38cf898fec4f5f072661",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "com.proxytune.service/proxy_service.js#L821"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "com.proxytune.service/proxy_service.js#L1543"
+    }
+  }
 }

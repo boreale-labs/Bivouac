@@ -27,5 +27,21 @@
   "shots": [
     "docs/main-page.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "41f8fc2cf368374293d036979390e683e40c370d",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "installer/tv-install.sh#L53"
+      },
+      {
+        "what": "settings",
+        "where": "service/service.js#L122"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

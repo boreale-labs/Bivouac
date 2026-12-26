@@ -25,5 +25,18 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "On LG TVs it is experimental. The Samsung file is not signed: sign it with your own certificate.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "556a9d9570a92b97f90be16c28d569f30bd42e4c",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "webos/app/app.js#L2055"
+      },
+      {
+        "what": "services",
+        "where": "webos/app/app.js#L2120"
+      }
+    ]
+  }
 }

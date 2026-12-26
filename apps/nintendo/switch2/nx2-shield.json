@@ -19,5 +19,17 @@
     }
   ],
   "needs": "kaiHEN",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8febd2ed53633e4788693f6f027b87d065dda654",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "plugin/source/main.cpp#L141"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

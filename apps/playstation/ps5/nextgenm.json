@@ -18,5 +18,14 @@
       "kind": "app"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "48311e2c06723111eae2c8766d5d9b6dd06906b1",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "client/platforms/ps5/gta6_ped.c#L132"
+      }
+    ]
+  }
 }

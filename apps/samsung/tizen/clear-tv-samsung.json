@@ -20,5 +20,17 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "The file is not signed: sign it with your own Samsung certificate to install it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b70000f7159802bc24a331c675a5a13575f55852",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "tizen/tv.js#L191"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

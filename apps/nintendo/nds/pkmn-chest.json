@@ -19,5 +19,17 @@
       "kind": "nds"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a847bb63a021a39375a5cb6673b2ed3f24195a2f",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "arm9/source/saves/cardSaves.cpp#L140"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

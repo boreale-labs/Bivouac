@@ -20,5 +20,14 @@
     }
   ],
   "know": "Its author calls it a beta: try it with copies of your images.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "620a51c4ae80b552c347499b4905238707496275",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/vitadrive_kern.c#L287"
+      }
+    ]
+  }
 }

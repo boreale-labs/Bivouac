@@ -19,5 +19,17 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "eb6d14afc5054f938bb8b214a98690307ca94578",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "standalone/source/wifi_slot.cpp#L42"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

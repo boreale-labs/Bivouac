@@ -17,5 +17,26 @@
       "file": "onyxshell.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "911643098ae085cee14f44d193d441d17cb920d9",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/forwarder.cpp#L171"
+      },
+      {
+        "what": "saves",
+        "where": "source/bridge_saves.cpp#L112"
+      },
+      {
+        "what": "settings",
+        "where": "overlay/source/main.cpp#L326"
+      },
+      {
+        "what": "modules",
+        "where": "overlay/source/main.cpp#L253"
+      }
+    ]
+  }
 }

@@ -24,6 +24,12 @@
   "shots_elsewhere": "https://github.com/MasterShivnath007/ytps5-sponsorblock#readme",
   "touches": {
     "read": "3d41e6cde6ecd324cb6bb1c9168ec75956581fbb",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "injector/main.cpp#L556"
+      }
+    ],
     "listens": {
       "how": "open",
       "where": "injector/dump_server.c#L247"

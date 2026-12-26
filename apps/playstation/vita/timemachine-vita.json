@@ -18,5 +18,21 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "80d85ac9795abe307a66797059efa5ce44057701",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "kern/kern_clockset.c#L21"
+      },
+      {
+        "what": "memory",
+        "where": "kern/kern_clockset.c#L67"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

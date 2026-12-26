@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 6.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f4d7cd2ac345b103aaf674b53e1e14ed05bd8a48",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "clean-home/clean-home.sh#L186"
+      },
+      {
+        "what": "services",
+        "where": "clean-home/clean-home.sh#L29"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

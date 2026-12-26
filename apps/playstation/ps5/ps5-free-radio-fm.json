@@ -22,5 +22,17 @@
   ],
   "needs": "GTA VI 01.002.001, an ELF loader and ps5-mvfg",
   "know": "Its author tested it on firmware 12.20.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "01596e9046fb24a32c5dddaf7d58bf12ac23d4c9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/menu/menu.c#L1865"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

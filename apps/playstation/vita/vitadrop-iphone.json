@@ -19,5 +19,18 @@
     }
   ],
   "needs": "Its app on the iPhone",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d7c75ae42ddd265ab90e83d91e58d196bbf9703f",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "receiver/src/infrastructure/installer.c#L31"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "receiver/src/platform.c#L240"
+    }
+  }
 }

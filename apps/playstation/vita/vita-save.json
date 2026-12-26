@@ -19,5 +19,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b56d211a0a2e6f610f9674e8c8ed683b9797b97a",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/backup/mod.rs#L315"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

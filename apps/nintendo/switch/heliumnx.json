@@ -18,5 +18,22 @@
       "file": "HeliumNX.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b6601313203b0371b80db7d717f2a688fcd3dfd3",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/platform/nx/console_nx.cpp#L464"
+      },
+      {
+        "what": "saves",
+        "where": "source/platform/nx/console_nx.cpp#L486"
+      },
+      {
+        "what": "settings",
+        "where": "source/platform/nx/platform_nx.cpp#L499"
+      }
+    ]
+  }
 }

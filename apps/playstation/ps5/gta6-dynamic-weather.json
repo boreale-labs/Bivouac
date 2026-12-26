@@ -19,5 +19,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "89240c4fc0d435b6cfbb4c9a42c59b0b4a851f6d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L520"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

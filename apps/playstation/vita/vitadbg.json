@@ -18,5 +18,18 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "30505b3fd869a3beea842ed1c608fff2d64040e1",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "vita-agent/src/app.c#L157"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "vita-agent/src/shell.c#L243"
+    }
+  }
 }

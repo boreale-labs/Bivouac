@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0b3a308b1b6f71795ed8acb79fa5bd2434b53fe1",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "pkg/homehook/homehook.sh#L179"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3e716db00f5981feac4de55322abcfc46f924a2e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/ps5_injector.c#L197"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

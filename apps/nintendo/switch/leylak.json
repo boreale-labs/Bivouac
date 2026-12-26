@@ -29,5 +29,26 @@
       "source": "https://github.com/miyqwx-dev/leylak/blob/4b162396bcb2ea598d9b1a77bbf260ad73aae658/README.md?plain=1#L36"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4b162396bcb2ea598d9b1a77bbf260ad73aae658",
+    "changes": [
+      {
+        "what": "system",
+        "where": "sphaira/source/utils/devoptab_fatfs.cpp#L210"
+      },
+      {
+        "what": "titles",
+        "where": "sphaira/source/exefs32.cpp#L435"
+      },
+      {
+        "what": "saves",
+        "where": "sphaira/include/fs.hpp#L572"
+      },
+      {
+        "what": "settings",
+        "where": "sphaira/source/ui/menus/leylak_device.cpp#L51"
+      }
+    ]
+  }
 }

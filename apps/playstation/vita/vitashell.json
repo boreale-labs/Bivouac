@@ -27,5 +27,22 @@
     "Moves files over Wi-Fi or USB",
     "Reads text, pictures and music"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dade3169e19a85b08975c5f5aa1fedaf8e07fb85",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "package_installer.c#L108"
+      },
+      {
+        "what": "memory",
+        "where": "modules/patch/main.c#L39"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "main.c#L425"
+    }
+  }
 }

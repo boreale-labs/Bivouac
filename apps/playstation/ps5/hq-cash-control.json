@@ -18,5 +18,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9c46086b6cb33234f93aa9af23961eb2cce1c962",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L230"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L128"
+    }
+  }
 }

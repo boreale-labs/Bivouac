@@ -27,5 +27,17 @@
       "read": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ff2179350ae5cc016452753306b428bda997940e",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/AmiigoUISettings.cpp#L355"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

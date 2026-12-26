@@ -19,5 +19,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e158ea923496248085a111ef968176c4d2d72fe4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/depth_stencil.c#L95"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

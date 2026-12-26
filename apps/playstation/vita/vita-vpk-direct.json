@@ -21,5 +21,17 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4af7eb1c6f924de5a982248dc4e69ad962c15377",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/vpk_installer.c#L210"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "aa8a5e59ba2e0b9e77fbdf29a10a23139cc5917c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "SLKernel/src/main.c#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

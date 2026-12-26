@@ -24,5 +24,25 @@
     "Adds TLS 1.2 to the system",
     "Installs newer root certificates, alone if you prefer"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "52de56883c3a25b7d8a2d1942ca9b7f717656b88",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main.c#L195"
+      },
+      {
+        "what": "modules",
+        "where": "main.c#L96"
+      },
+      {
+        "what": "memory",
+        "where": "kernel/main.c#L58"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

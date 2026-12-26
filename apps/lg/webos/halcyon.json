@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "22476f67a1083aad16a2e20c55b197140d9e0f4b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/halcyon.html#L1454"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

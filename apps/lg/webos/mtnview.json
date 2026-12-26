@@ -25,5 +25,21 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "The Samsung file is a test version, not signed.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a853972db621c76216aa236451aaadd1e72bb2f1",
+    "changes": [
+      {
+        "what": "services",
+        "where": "tv-backup/init.d/10-adblock-hosts#L38"
+      },
+      {
+        "what": "settings",
+        "where": "tv-backup/init.d/10-adblock-hosts#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
