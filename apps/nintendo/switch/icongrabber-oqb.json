@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "icongrabber-oqb",
+  "name": "IconGrabber OQB",
+  "summary": "Finds icons for your games, and puts them on the HOME menu",
+  "category": "themes",
+  "purposes": [
+    "title-manager",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1403790922,
+    "name": "ohquebacan/IconGrabber-OQB"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "IconGrabber-OQB.nro"
+    }
+  ],
+  "needs": "sys-icon and a SteamGridDB key",
+  "features": [
+    "Searches SteamGridDB from the console",
+    "Fits the pictures to vertical themes"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "icongrabber"
+      ],
+      "adds": "Applies icons that were too big, and keeps the data of archived games",
+      "quote": "Corregido el limite de tamaño de los iconos.",
+      "source": "https://github.com/ohquebacan/IconGrabber-OQB/blob/f501baf1631a13e6c3b0778be886d7b8b6cc5bb7/README.md?plain=1#L9"
+    }
+  ],
+  "touches": {
+    "read": "f501baf1631a13e6c3b0778be886d7b8b6cc5bb7",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "example/main.cpp#L999"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

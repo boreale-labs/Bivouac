@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "icongrabber",
+  "name": "IconGrabber",
+  "summary": "Finds icons for your games, and puts them on the HOME menu",
+  "category": "themes",
+  "purposes": [
+    "title-manager",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 397395745,
+    "name": "Slluxx/IconGrabber"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "IconGrabber.nro"
+    }
+  ],
+  "needs": "sys-tweak and a SteamGridDB key",
+  "know": "An icon shows once the console has restarted.",
+  "touches": {
+    "read": "0be69baad5216a12b175ff11112551bfd305f245",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}
