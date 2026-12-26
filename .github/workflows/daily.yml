@@ -11,7 +11,7 @@ on:
   # A sheet added, corrected or withdrawn shows at once
   push:
     branches: [main]
-    paths: [ "apps/**", "companions/**", "lab/**", "withdrawn.json", "tools/aside.py", "tools/atlas.py", "tools/collect.py", "tools/content.py", "tools/github.py", "tools/handheld.py", "tools/issues.py", "tools/journal.py", "tools/life.py", "tools/notes.py", "tools/pictures.py", "tools/playstation.py", "tools/popularity.py", "tools/programs.py", "tools/ps3.py", "tools/psp.py", "tools/quality.py", "tools/relations.py", "tools/sheets.py", "tools/table.py", "tools/television.py", "tools/threads.py", "tools/vita.py", "tools/wii.py", "tools/xbox.py" ]
+    paths: [ "apps/**", "companions/**", "lab/**", "withdrawn.json", "tools/aside.py", "tools/atlas.py", "tools/cards.py", "tools/collect.py", "tools/content.py", "tools/github.py", "tools/handheld.py", "tools/issues.py", "tools/journal.py", "tools/life.py", "tools/notes.py", "tools/pictures.py", "tools/playstation.py", "tools/popularity.py", "tools/programs.py", "tools/ps3.py", "tools/psp.py", "tools/quality.py", "tools/relations.py", "tools/sheets.py", "tools/table.py", "tools/television.py", "tools/threads.py", "tools/vita.py", "tools/wii.py", "tools/xbox.py" ]
 
 permissions:
   contents: read

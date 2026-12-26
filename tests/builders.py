@@ -85,10 +85,12 @@ def ipk(files: dict[str, bytes]) -> bytes:
     return out
 
 
-def smdh(colour=0xF800) -> bytes:
+def smdh(colour=0xF800, name="", author="", language=1) -> bytes:
     """What names a 3DS program: its large icon in one colour but for its first point, which is green."""
     data = bytearray(0x36C0)
     data[:4] = b"SMDH"
+    for at, text in ((0, name), (0x180, author)):
+        data[8 + 0x200 * language + at:8 + 0x200 * language + at + 2 * len(text)] = text.encode("utf-16-le")
     struct.pack_into("<2304H", data, 0x24C0, 0x07E0, *[colour] * 2303)
     return bytes(data)
 
@@ -100,13 +102,14 @@ def threedsx(icon: bytes | None = None) -> bytes:
     return b"3DSX" + struct.pack("<HH", 0x2C, 8) + bytes(24) + struct.pack("<III", 0x2C, len(icon), 0) + icon
 
 
-def cia(icon: bytes | None = None, inside: bytes = b"") -> bytes:
-    """A 3DS title: `icon` in the part kept after its content, `inside` in the content itself."""
+def cia(icon: bytes | None = None, inside: bytes = b"", title: str = "") -> bytes:
+    """A 3DS title: `icon` in the part kept after its content, `inside` in the content itself, `title` its number."""
     even = lambda data: data + bytes(-len(data) % 64)   # noqa: E731
     meta = bytes(0x400) + icon if icon else b""
     content = bytes(100) + inside
-    header = struct.pack("<IHHIIIIQ", 0x2020, 0, 0, 10, 20, 30, len(meta), len(content)) + bytes(0x2000)
-    return even(header) + even(bytes(10)) + even(bytes(20)) + even(bytes(30)) + even(content) + meta
+    ticket = (b"\0\1\0\4" + bytes(0x1D8) + bytes.fromhex(title)).ljust(0x350, b"\0") if title else bytes(20)
+    header = struct.pack("<IHHIIIIQ", 0x2020, 0, 0, 10, len(ticket), 30, len(meta), len(content)) + bytes(0x2000)
+    return even(header) + even(bytes(10)) + even(ticket) + even(bytes(30)) + even(content) + meta
 
 
 def nds(drawn=True) -> bytes:
@@ -127,15 +130,37 @@ def elf(sort=2, section=b"", machine=20, small=False) -> bytes:
     return header + struct.pack(">IIIIIIIIII", 1, 3, 0x08000000 if small else 0, 0, 92, len(held), 0, 0, 1, 0) + held
 
 
-def dol(start=0x100, address=0x80004000) -> bytes:
+def noted(section: bytes, small=False, **fields) -> bytes:
+    """A plugin (`.wups.meta`) or a module (`.wums.meta`) of Aroma that describes itself."""
+    names, text = b"\0" + section + b"\0.names\0", b"\0".join(f"{key}={value}".encode() for key, value in fields.items()) + b"\0"
+    held = [struct.pack(">I", len(part)) + zlib.compress(part) if small else part for part in (text, names)]
+    header = b"\x7fELF\x01\x02\x01" + bytes(9) + struct.pack(">HHIIIIIHHHHHH", 0xFE01, 20, 1, 0x02000000, 0, 52, 0, 52, 0, 0, 40, 2, 1)
+    table = b"".join(struct.pack(">IIIIIIIIII", name, 1, 0x08000000 if small else 0, 0, at, len(part), 0, 0, 1, 0)
+                     for name, at, part in ((1, 132, held[0]), (2 + len(section), 132 + len(held[0]), held[1])))
+    return header + table + b"".join(held)
+
+
+def meta_xml(name="Lamp", author="Someone", version="1.2.0") -> bytes:
+    """What the Homebrew Channel and the Homebrew Launcher read beside a program."""
+    return f'<?xml version="1.0"?>\n<app version="1">\n<!-- <name>Not this one</name> -->\n<name>{name}</name><coder>{author}</coder>\n<version>{version}</version></app>'.encode()
+
+
+def luma_plugin(name="Lamp", author="Someone", version=(1, 2, 0)) -> bytes:
+    """A plugin of Luma3DS."""
+    one, other = author.encode() + b"\0", name.encode() + b"\0"
+    major, minor, revision = version
+    return b"3GX$0002" + struct.pack("<6I", major << 24 | minor << 16 | revision << 8, 0, len(one), 0x40, len(other), 0x40 + len(one)) + bytes(0x20) + one + other
+
+
+def dol(start=0x100, address=0x80004000, more=b"") -> bytes:
     """A program for the Wii, in one part."""
     words = [start, *[0] * 17, address, *[0] * 17, 64, *[0] * 17, 0, 0, address, *[0] * 7]
-    return struct.pack(">64I", *words) + bytes(64)
+    return struct.pack(">64I", *words) + bytes(64) + more
 
 
-def wuhb(icon: bytes | None = None) -> bytes:
-    """A bundle for the Wii U, and its icon in the folder `meta`."""
-    held = gzip.compress(icon) if icon else b""
+def wuhb(icon: bytes | None = None, ini: bytes = b"") -> bytes:
+    """A bundle for the Wii U, and its icon in the folder `meta`; without one, its description there."""
+    held = gzip.compress(icon) if icon else ini
     name = b"iconTex.tga.gz" if icon else b"meta.ini"
     table = struct.pack(">IIQQII", 0, 0xFFFFFFFF, 0, len(held), 0xFFFFFFFF, len(name)) + name
     return b"WUHB" + struct.pack(">IQQQQQQQQQ", 0x50, 0, 0, 0, 0, 0, 0, 0x200 + len(held), len(table), 0x200) + bytes(0x200 - 0x50) + held + table
@@ -148,15 +173,30 @@ def tga(runs=False) -> bytes:
     return struct.pack("<BBBHHBHHHHBB", 0, 0, 10 if runs else 2, 0, 0, 0, 0, 0, 128, 128, 32, 8) + points
 
 
-def pbp(icon: bytes = b"") -> bytes:
-    """An app for the PSP: its eight parts one after the other, with only a picture and a program."""
-    starts = [40, 40, *[40 + len(icon)] * 5, 48 + len(icon)]
-    return b"\0PBP" + struct.pack("<9I", 0x10000, *starts) + icon + b"~PSP" + bytes(4)
+def pbp(icon: bytes = b"", said: bytes = b"") -> bytes:
+    """An app for the PSP: its eight parts one after the other, with only a description, a picture and a program."""
+    first = 40 + len(said)
+    starts = [40, first, *[first + len(icon)] * 5, first + len(icon) + 8]
+    return b"\0PBP" + struct.pack("<9I", 0x10000, *starts) + said + icon + b"~PSP" + bytes(4)
 
 
-def psp_elf(sort=0xFFA0, machine=8) -> bytes:
-    """A program for the PSP, or one of its plugins."""
-    return b"\x7fELF\x01\x01\x01" + bytes(9) + struct.pack("<HH", sort, machine) + bytes(32)
+def param_sfo(**fields) -> bytes:
+    """The description an app of the PSP begins with."""
+    keys = b"".join(key.encode() + b"\0" for key in fields)
+    values = [value.encode() + b"\0" for value in fields.values()]
+    start, table, key_at, at = 20 + 16 * len(fields) + len(keys), b"", 0, 0
+    for key, value in zip(fields, values, strict=True):
+        table += struct.pack("<HHIII", key_at, 0x0204, len(value), len(value), at)
+        key_at, at = key_at + len(key) + 1, at + len(value)
+    return b"\0PSF" + struct.pack("<IIII", 0x101, 20 + 16 * len(fields), start, len(fields)) + table + keys + b"".join(values)
+
+
+def psp_elf(sort=0xFFA0, machine=8, name="") -> bytes:
+    """A program for the PSP, or one of its plugins, whose first part names it."""
+    header = b"\x7fELF\x01\x01\x01" + bytes(9) + struct.pack("<HH", sort, machine)
+    if not name:
+        return header + bytes(32)
+    return header + struct.pack("<III", 1, 0, 52) + bytes(20) + struct.pack("<IIII", 1, 84, 0, 0x80000000 | 84) + bytes(16) + bytes(4) + name.encode().ljust(28, b"\0")
 
 
 def signed(sort=2, magic=b"\x7fELF\x02\x02") -> bytes:

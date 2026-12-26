@@ -15,7 +15,6 @@ Exits 1 when a sheet asked for with --only has a problem, or when so many
 sheets failed that the source, not they, is at fault: nothing is written then.
 """
 import argparse
-import contextlib
 import datetime
 import hashlib
 import json
@@ -26,12 +25,14 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import quote
 
 import aside
 import atlas
+import cards
 import content
 import handheld
 import issues
@@ -64,7 +65,7 @@ LARGEST = 400 * 1024 * 1024         # a release file larger than this is not dow
 VERSIONS = 5                        # the last ones named, for each console
 LIVES = 200                         # repositories whose life is asked for in one run (life.py)
 FRESH = 3                           # days before it is asked for again
-AGAIN = 150                         # files read before their programs were told apart, opened again in one run
+FILLING = 12 * 60                   # seconds a run gives to the files read before `known_by` was (fill())
 REREAD = (120, 300)                    # seconds waited before each new reading of the sheets that failed in a pull request
 FEW = 30                               # above so many that failed, the fault is elsewhere: they are not read again
 SLICE = 100                         # sheets whose repositories are asked for before the clock is looked at
@@ -237,7 +238,7 @@ def opener(entry: dict, name: str):
 def station(entry: dict, repository: dict, asset: dict, published: str | None, icons: list[bytes]) -> dict:
     """What is read in a file for a device other than a Switch. The mark that tells a Switch homebrew that may crash has no
     equal there: no status. A file too large to be downloaded has the SHA-256 GitHub gives, and is not opened."""
-    digest, opened = published, asset["size"] <= LARGEST
+    digest, opened, known = published, asset["size"] <= LARGEST, {}
     if opened:
         data = download(asset["downloadUrl"])
         digest = hashlib.sha256(data).hexdigest()
@@ -250,10 +251,12 @@ def station(entry: dict, repository: dict, asset: dict, published: str | None, i
             raise Problem(f"`{asset['name']}` is not the kind of file the sheet says")
         if icon:
             icons.append(icon)
+        if entry["console"] in cards.CONSOLES:
+            known = {"known_by": cards.read(entry["console"], asset["name"], data)}
     elif not published:
         raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
     return {"sha256": digest, "digest_published": bool(published), "attested": attested(repository["nameWithOwner"], digest),
-            "wanted": None, "status": None, "programs": [], "inside": None, "opened": opened, "reader": READER}
+            "wanted": None, "status": None, "programs": [], "inside": None, "opened": opened, "reader": READER, **known}
 
 
 def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes]) -> dict:
@@ -303,18 +306,25 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
             "status": status(found), "programs": found, "inside": held, "reader": READER}
 
 
-def tell_apart(file: dict) -> None:
-    """Gives the programs of a file read before December 2026 what `content.named` says of them. It only downloads the
-    file again: GitHub is asked nothing, so its allowance is left alone."""
-    data = download(file["url"])
-    if hashlib.sha256(data).hexdigest() != file["sha256"]:
-        raise Problem(f"`{file['name']}` is not the file that was read")
-    try:
-        inside = programs.inside(file["name"], data)
-    except programs.Unreadable:
-        inside = {}
-    for program in file["programs"]:
-        program |= content.named(inside[program["path"]]) if program["path"] in inside else {"size": None, "sha256": None, "said": None}
+def fill(found: list[dict], seconds: float) -> int:
+    """Opens again the files read before `known_by` was, the lightest first, until the time is spent: how many are left.
+    It only downloads them: GitHub is asked nothing, so its allowance is left alone. To be removed once every file has it."""
+    began, some = time.monotonic(), [file for one in found for file in one["files"] if file["console"] in cards.CONSOLES and file["opened"] and "known_by" not in file]
+
+    def again(file: dict) -> bool:
+        if time.monotonic() - began > seconds:
+            return False
+        try:
+            data = download(file["url"])
+        except Problem:                                 # Tried again by the next run.
+            return False
+        if hashlib.sha256(data).hexdigest() != file["sha256"]:
+            return False
+        file["known_by"] = cards.read(file["console"], file["name"], data)
+        return True
+
+    with ThreadPoolExecutor(4) as several:
+        return len(some) - sum(several.map(again, sorted(some, key=lambda file: file["size"])))
 
 
 def app(sheet: dict, repository: dict | None, before: dict | None, icons: list[bytes] | None = None) -> dict:
@@ -449,7 +459,6 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     stars = popularity.read(popularity.due(wanted, facts, last, today), today)
     took(f"{len(stars)} star histories read")
     shown, own = pictures.dates(wanted) if out else {}, pictures.captured(captures)
-    again = AGAIN
     for at, sheet in enumerate(wanted):
         if late():
             wanted = wanted[:at]
@@ -461,11 +470,6 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
                 raise Problem("GitHub did not answer for its repository")
             icons = []
             one = app(sheet, facts[name], before, icons)
-            for file in one["files"]:
-                if again and any("sha256" not in program for program in file["programs"]):
-                    again -= 1
-                    with contextlib.suppress(Problem):      # Tried again by the next run.
-                        tell_apart(file)
             enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder, *more)
             popularity.add(one, facts[name], [entry["file"] for entry in sheet["files"]], stars.get(name), before, today)
             found.append(one)
@@ -574,6 +578,8 @@ def main() -> int:
         found.sort(key=lambda one: place[one["id"]])
         known = previous(options.last, "report.json", "problems")
         wrong += [known[sheet["id"]] for sheet in rest if sheet["id"] in known]
+        if left := fill(found, FILLING):
+            print(f"{left} files wait to be opened again for what tells them on a card", flush=True)
     # Said after the count above: a thread nobody has opened for long is no fault of the source.
     said = {problem["id"] for problem in wrong}
     wrong += [{"id": sheet["id"], "problem": f"nobody has opened {' and '.join(old)} for {threads.AGAIN} days: is it still there, and still within the rules?", "shown": True}
