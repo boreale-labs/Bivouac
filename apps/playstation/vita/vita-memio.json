@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-memio",
+  "name": "vita-memio",
+  "summary": "Speeds up the memory card, or a microSD card in an SD2Vita",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1436427402,
+    "name": "Osaul4ik/vita-memio"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-memio-*[0-9].zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Never use it together with Vita Turbo Storage.",
+  "reviewed": "2026-12-26"
+}

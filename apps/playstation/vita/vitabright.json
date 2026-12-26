@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitabright",
+  "name": "vitabright",
+  "summary": "Lowers the screen's brightness below the minimum, or raises it above the maximum",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 87748262,
+    "name": "devnoname120/vitabright"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitabright-*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

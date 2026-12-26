@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "usbhostfs",
+  "name": "USBHOSTFS VITA",
+  "summary": "Shows a computer's drive on the console, over USB",
+  "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 95093375,
+    "name": "Cpasjuste/usbhostfs"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "usbhostfs_release-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A computer that runs its helper program",
+  "reviewed": "2026-12-26"
+}

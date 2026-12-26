@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "libvf",
+  "name": "libvf",
+  "summary": "Driver for USB serial adapters, for apps that use them",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 580338892,
+    "name": "isage/libvf"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "release.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A serial adapter with an FTDI chip",
+  "reviewed": "2026-12-26"
+}

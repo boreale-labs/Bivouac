@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitacraft-handitems",
+  "name": "Vitacraft HandItems",
+  "summary": "Shows the arm holding every item in Minecraft, in first person",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1497200804,
+    "name": "CanOfPringles/Vitacraft-handitems"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HandItems-v*[0-9].zip",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "Minecraft: PlayStation Vita Edition",
+  "reviewed": "2026-12-26"
+}

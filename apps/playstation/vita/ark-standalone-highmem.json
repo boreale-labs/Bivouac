@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ark-standalone-highmem",
+  "name": "ark_standalone_highmem",
+  "summary": "Gives more memory to the PSP mode under ARK",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1063970749,
+    "name": "Kethen/ark_standalone_highmem"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ark_standalone_highmem_*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "The ARK custom firmware",
+  "reviewed": "2026-12-26"
+}

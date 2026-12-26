@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cook-xenity-game",
+  "name": "Cook Xenity Game",
+  "summary": "Small burger-cooking game, a sample of the Xenity engine",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1006524611,
+    "name": "Fewnity/Cook_Xenity_Game"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Cook.PsVita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
