@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "multilingual-keyboard-3ds",
+  "name": "Multilingual Keyboard 3DS",
+  "summary": "Adds languages to the console's keyboard",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1504216000,
+    "name": "hamsterb0t/multilingual-keyboard-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "multilingual-keyboard-3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

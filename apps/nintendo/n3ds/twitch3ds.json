@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "twitch3ds",
+  "name": "Twitch3ds",
+  "summary": "Twitch client, with the chat on the bottom screen",
+  "category": "streaming",
+  "purposes": [
+    "video-sites",
+    "chat"
+  ],
+  "repository": {
+    "id": 1183291508,
+    "name": "wk0t/Twitch3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "twitch3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

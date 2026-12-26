@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hbmenu-plus",
+  "name": "hbmenu Plus",
+  "summary": "The Homebrew Launcher's menu, written anew",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1475992678,
+    "name": "KaliLugu/hbmenu-plus"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

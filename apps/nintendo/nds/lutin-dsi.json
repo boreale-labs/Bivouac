@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lutin-dsi",
+  "name": "Lutin",
+  "summary": "Writes and runs small Lua programs with a language model",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "language-model"
+  ],
+  "repository": {
+    "id": 1391954651,
+    "name": "sachahjkl/lutin"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "lutin-v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

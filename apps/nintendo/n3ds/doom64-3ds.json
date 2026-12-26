@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doom64-3ds",
+  "name": "Doom 64 3DS",
+  "summary": "Plays Doom 64 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1472234075,
+    "name": "Computer-Freak-2004/doom64-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "doom64-3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Doom 64 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "spacecadetpinball-3ds-two-screens",
+  "name": "Space Cadet Pinball for 3DS",
+  "summary": "The pinball table of old Windows, over two screens",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1443349047,
+    "name": "imphuochuynh/SpaceCadetPinball-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SpaceCadetPinball.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of the game",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

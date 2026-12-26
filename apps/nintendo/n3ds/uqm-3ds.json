@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uqm-3ds",
+  "name": "The Ur-Quan Masters for 3DS",
+  "summary": "Space adventure, the open version of Star Control II",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1466960059,
+    "name": "Bamboo01/ur-quan-masters-3ds-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "uqm.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

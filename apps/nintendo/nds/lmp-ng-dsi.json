@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lmp-ng-dsi",
+  "name": "LMP-ng DSi",
+  "summary": "Music player with a click wheel, covers and playlists",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1473158992,
+    "name": "Cozymichis/lmp-ng-dsi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "LMP-ng-DSi-*.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

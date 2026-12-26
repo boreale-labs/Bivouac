@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bidoof-clicker-3ds",
+  "name": "Bidoof Clicker",
+  "summary": "Taps a Pokémon to earn more and more",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 625730189,
+    "name": "GolyBidoof/bidoof-clicker-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bidoof-clicker-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

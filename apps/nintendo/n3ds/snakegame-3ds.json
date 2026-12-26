@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snakegame-3ds",
+  "name": "Snake Game 3DS",
+  "summary": "The classic snake game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 166423913,
+    "name": "0c0de/SnakeGame3DSHomebrew"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SnakeGame.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-ingame-guides",
+  "name": "3DS In-Game Guides",
+  "summary": "Reads a game's walkthrough without leaving the game",
+  "category": "overlays",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1423739280,
+    "name": "djaysan/3ds-ingame-guides"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS-InGame-Guides.zip",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

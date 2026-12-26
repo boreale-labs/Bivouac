@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sonnis",
+  "name": "Sonnis",
+  "summary": "Controls Sonos speakers",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1465895715,
+    "name": "Basis4ajake/sonnis"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sonnis.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It needs Sonos speakers on the same network. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

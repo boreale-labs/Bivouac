@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blockblastds",
+  "name": "Block Blast DS",
+  "summary": "Blocks to place on a grid to clear its lines",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1498078833,
+    "name": "MapDex/blockblastds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "BlockBlastDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

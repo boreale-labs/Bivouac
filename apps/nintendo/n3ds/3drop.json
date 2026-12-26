@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3drop",
+  "name": "3Drop",
+  "summary": "Receives a homebrew from a computer, installs it and opens it",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1469860454,
+    "name": "MadeOfBees/3Drop"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3drop.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

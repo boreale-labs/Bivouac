@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "myst-nds",
+  "name": "Myst NDS",
+  "summary": "Plays Myst with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1306661285,
+    "name": "Warioware64/myst-nds-port"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "myst-nds-port.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "Your own copy of Myst (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "betterdex",
+  "name": "BetterDex",
+  "summary": "Pokédex to browse on the console",
+  "category": "games",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 195405373,
+    "name": "Universal-Team/BetterDex"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "BetterDex.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

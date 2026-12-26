@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pokemon-sun-moon-3d",
+  "name": "Pokémon Sun and Moon 3D",
+  "summary": "Shows Pokémon Sun and Moon in stereoscopic 3D",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1492846741,
+    "name": "thetalldutchie/Pokemon-Sun-and-Moon-3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pokewalker-virtual",
+  "name": "Pokéwalker Virtual",
+  "summary": "Links HeartGold and SoulSilver to a Pokéwalker on a phone",
+  "category": "games",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1467102242,
+    "name": "LittleCherryyy/PokeWalkerForkSDTRANSPORTER"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Pokewalker-SD-Transporter*",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

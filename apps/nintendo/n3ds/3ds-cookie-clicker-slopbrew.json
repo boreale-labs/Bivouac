@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "3ds-cookie-clicker-slopbrew",
+  "name": "3DS Cookie Clicker (slopbrew)",
+  "summary": "Taps a cookie to earn more and more",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1501275020,
+    "name": "slopbrew/3dsCookieClicker"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CookieClicker-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "3ds-cookie-clicker"
+      ],
+      "adds": "The garden and the other small games",
+      "quote": "This fork builds on",
+      "source": "https://github.com/slopbrew/3dsCookieClicker/blob/ac7fcd82f490fdeecaee772f679e58f07c9d2b28/README.md?plain=1#L5"
+    }
+  ]
+}

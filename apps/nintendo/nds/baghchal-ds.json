@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "baghchal-ds",
+  "name": "Bagh Chal",
+  "summary": "Board game from Nepal, with tigers and goats",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 684405265,
+    "name": "Garhoogin/BaghChal"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "BaghChal.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

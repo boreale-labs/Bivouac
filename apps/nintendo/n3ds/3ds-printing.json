@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "3ds-printing",
+  "name": "3DS Printing",
+  "summary": "Prints a file on a printer of the network",
+  "category": "files",
+  "repository": {
+    "id": 673054786,
+    "name": "PeterWarrington/3ds-printing"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "printing-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

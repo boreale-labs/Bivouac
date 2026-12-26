@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "luma3ds-flashback",
+  "name": "Luma3DS Flashback",
+  "summary": "Custom firmware that records the last seconds of play",
+  "category": "system",
+  "purposes": [
+    "custom-firmware",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1402332175,
+    "name": "LiamTrader43/Luma3DS-Flashback"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "luma3ds"
+      ],
+      "adds": "The last seconds of play, recorded",
+      "quote": "This is an unofficial fork of Luma3DS.",
+      "source": "https://github.com/LiamTrader43/Luma3DS-Flashback/blob/a927806f6c5a4b7749b0cc390e28a67e177bfd29/README.md?plain=1#L12"
+    }
+  ]
+}

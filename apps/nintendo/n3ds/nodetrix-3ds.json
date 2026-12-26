@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nodetrix-3ds",
+  "name": "nodeTrix",
+  "summary": "Makes rhythms and controls music programs over the network",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1459542285,
+    "name": "ogbabydiesal/nodeTrix"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "nodeTrix.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

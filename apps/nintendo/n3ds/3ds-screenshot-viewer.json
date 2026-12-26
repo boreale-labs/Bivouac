@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-screenshot-viewer",
+  "name": "3DS Screenshot Viewer",
+  "summary": "Shows the screenshots taken on the console",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 586523079,
+    "name": "KellerMartins/3ds-screenshot-viewer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ScreenshotViewer.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

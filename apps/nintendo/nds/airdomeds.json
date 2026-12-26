@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "airdomeds",
+  "name": "AirdomeDS",
+  "summary": "Shoots down what falls from the sky",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1250335405,
+    "name": "omerkot/AirdomeDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "AirdomeDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

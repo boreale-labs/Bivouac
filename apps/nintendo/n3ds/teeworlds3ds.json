@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "teeworlds3ds",
+  "name": "Teeworlds 3DS",
+  "summary": "Plays Teeworlds online with the players on computers",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1480740572,
+    "name": "eyakens/Teeworlds3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "teeworlds-3ds-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

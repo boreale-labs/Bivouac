@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blocksmith-3ds",
+  "name": "Blocksmith",
+  "summary": "Builds, digs and survives in a world of blocks",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1339555640,
+    "name": "stevenjc2009-byte/blocksmith"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "blocksmith*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

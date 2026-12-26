@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "everlasting-summer-3ds",
+  "name": "Everlasting Summer 3DS",
+  "summary": "Port of the free visual novel Everlasting Summer",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1422841286,
+    "name": "btfkk/Everlasting-Summer-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Everlasting.Summer.3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Russian.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retroarchforwarder3ds",
+  "name": "RetroArch Forwarder Generator",
+  "summary": "Puts a RetroArch game on the HOME menu, with its cover",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1373883612,
+    "name": "Fadgiras/RetroArchForwarder3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "fwdgen.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

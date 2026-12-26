@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "shield-mp3-downloader",
+  "name": "Shield MP3 Downloader",
+  "summary": "Keeps the sound of online videos on the SD card",
+  "category": "streaming",
+  "purposes": [
+    "youtube",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1430249088,
+    "name": "Shield-77/Shield-MP3-downloader"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MP3Downloader_dev.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in French.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

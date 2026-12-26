@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "myfarm-3ds",
+  "name": "MyFarm",
+  "summary": "Farms and survives in an open world",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1304005269,
+    "name": "whatadeer/MyFarm"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "myfarm.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

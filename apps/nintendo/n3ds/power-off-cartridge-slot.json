@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "power-off-cartridge-slot",
+  "name": "Power Off Cartridge Slot",
+  "summary": "Turns the cartridge slot off and on",
+  "category": "system",
+  "repository": {
+    "id": 177285420,
+    "name": "WiiDatabase/Power-Off-Cartridge-Slot"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Power-Off-Cartridge-Slot.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

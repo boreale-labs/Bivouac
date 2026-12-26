@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nds-wifidump",
+  "name": "nds-wifidump",
+  "summary": "Copies GBA cartridges and their saves to a computer over Wi-Fi",
+  "category": "saves",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 514660525,
+    "name": "Roman-Port/nds-wifidump"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "wifidump.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

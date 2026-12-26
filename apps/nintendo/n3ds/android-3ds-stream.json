@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "android-3ds-stream",
+  "name": "Android 3DS Stream",
+  "summary": "Shows an Android tablet and controls it with the buttons",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1494766820,
+    "name": "hunterstroud89/android-3ds-stream"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "android-3ds-stream.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

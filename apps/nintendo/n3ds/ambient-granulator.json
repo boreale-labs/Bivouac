@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ambient-granulator",
+  "name": "Ambient Granulator",
+  "summary": "Makes calm music out of grains of sound",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1299374493,
+    "name": "little-scale/ambient-granulator-for-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ambient-granulator-for-3DS-v*.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

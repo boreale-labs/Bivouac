@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "testpad-nds",
+  "name": "TestPad NDS",
+  "summary": "Shows the buttons pressed and the point touched",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1449791253,
+    "name": "PiSaucer/TestPad-NDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "TestPad-NDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

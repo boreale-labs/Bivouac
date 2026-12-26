@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-scanline-offset",
+  "name": "3DS Scanline Offset",
+  "summary": "Bends the picture line by line",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 397806532,
+    "name": "TheGag96/3ds-scanline-offset-shader"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "geoshader.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

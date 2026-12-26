@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ncard-usb-examples",
+  "name": "nCard USB Examples",
+  "summary": "Turns the console into a USB controller or mouse",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 708283191,
+    "name": "ApacheThunder/nCard_USB_Examples"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsmouse.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs an N-Card or one of its copies.",
+  "reviewed": "2026-12-26"
+}

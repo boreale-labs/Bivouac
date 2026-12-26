@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "goldeneye3ds",
+  "name": "GoldenEye 3DS",
+  "summary": "Plays GoldenEye 007 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1429757319,
+    "name": "beanowild/Goldeneye3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ge007.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of GoldenEye 007 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsi-media-player",
+  "name": "DSi Media Player",
+  "summary": "Plays music with covers, lyrics and playlists",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1437019335,
+    "name": "charlesmach/dsi-media-player"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-media-player-v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

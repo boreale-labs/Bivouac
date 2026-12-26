@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsc",
+  "name": "3DSC",
+  "summary": "Turns the console into a USB controller for a computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 59500178,
+    "name": "Jeflux/3DSC"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

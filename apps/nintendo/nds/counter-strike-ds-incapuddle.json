@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "counter-strike-ds-incapuddle",
+  "name": "Counter-Strike DS (IncApuddle)",
+  "summary": "Remake of Counter-Strike, online or against bots",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 952072382,
+    "name": "IncApuddle/Counter-Strike-Nintendo-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "CS_DS_1_1_2.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

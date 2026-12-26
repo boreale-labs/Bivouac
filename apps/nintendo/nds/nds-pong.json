@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nds-pong",
+  "name": "nds-pong",
+  "summary": "The classic Pong game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 481400965,
+    "name": "nathan-r-a-schultz/nds-pong"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-pong.v0.0.10.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

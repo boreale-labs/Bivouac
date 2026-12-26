@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "protarium-connect",
+  "name": "Protarium Connect",
+  "summary": "Links the console to a Protarium server, to play online",
+  "category": "network",
+  "repository": {
+    "id": 1436507144,
+    "name": "Protarium-Network/protarium-connect-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ProtariumConnect.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-26"
+}

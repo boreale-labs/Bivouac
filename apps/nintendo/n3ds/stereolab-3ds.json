@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stereolab-3ds",
+  "name": "StereoLab",
+  "summary": "Shows and adjusts pictures in stereoscopic 3D",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1494841709,
+    "name": "StereoLab3D/StereoLab"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "StereoLab.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

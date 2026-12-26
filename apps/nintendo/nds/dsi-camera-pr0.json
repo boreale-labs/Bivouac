@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "dsi-camera-pr0",
+  "name": "DSi Camera (PR0-CAVIAR)",
+  "summary": "Takes photos and films with sound",
+  "category": "media",
+  "repository": {
+    "id": 1433552842,
+    "name": "PR0-CAVIAR/dsi-camera"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-camera.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "dsi-camera"
+      ],
+      "adds": "Videos with sound",
+      "quote": "adds the video recording with sound to",
+      "source": "https://github.com/PR0-CAVIAR/dsi-camera/blob/e32ec37d34375992aa10aefe1865ae82d00b2d56/README.md?plain=1#L5"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ingamemusic3ds",
+  "name": "InGameMusic3DS",
+  "summary": "Plays music over a game",
+  "category": "overlays",
+  "purposes": [
+    "game-plugins",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1473685118,
+    "name": "meerok/InGameMusic3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

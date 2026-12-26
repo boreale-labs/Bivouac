@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nds-signer",
+  "name": "NDS Signer",
+  "summary": "Signs Bitcoin payments on a console that stays offline",
+  "category": "system",
+  "purposes": [
+    "cryptocurrency"
+  ],
+  "repository": {
+    "id": 1399393133,
+    "name": "ndssigner/nds-signer"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-signer.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

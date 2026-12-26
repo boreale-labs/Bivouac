@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "solis-3ds",
+  "name": "Solis",
+  "summary": "Light launcher for games and homebrew, over two screens",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1510151558,
+    "name": "xplaysgamesyt/Solis"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Solis.v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

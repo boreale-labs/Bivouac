@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "grairc",
+  "name": "grairc",
+  "summary": "IRC chat client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1131843185,
+    "name": "electron271/grairc"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "grairc.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

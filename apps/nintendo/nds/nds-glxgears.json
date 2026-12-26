@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nds-glxgears",
+  "name": "nds-glxgears",
+  "summary": "Shows turning gears",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 396096232,
+    "name": "NetRiceCake/nds-glxgears"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "glxgears.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

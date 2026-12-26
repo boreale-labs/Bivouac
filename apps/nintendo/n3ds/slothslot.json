@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "slothslot",
+  "name": "SlothSlot",
+  "summary": "Starts a cartridge as soon as it is inserted",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1494444760,
+    "name": "Gogo-Fogo/SlothSlot"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SlothSlot.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It is made for American consoles only. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

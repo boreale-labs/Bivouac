@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds-file-transfer",
+  "name": "DS File Transfer",
+  "summary": "Sends files to the flashcard from a web browser",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1507643707,
+    "name": "Kaic245/DS-File-Transfer-Community"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ds-file-transfer.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

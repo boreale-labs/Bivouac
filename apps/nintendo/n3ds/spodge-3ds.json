@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spodge-3ds",
+  "name": "Spodge",
+  "summary": "Avoid the objects that fly by",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 406346218,
+    "name": "Techcrafter/Spodge"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Spodge.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

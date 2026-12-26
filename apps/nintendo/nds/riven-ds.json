@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "riven-ds",
+  "name": "Riven DS",
+  "summary": "Plays Riven: The Sequel to Myst with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1260211483,
+    "name": "Warioware64/Riven-The-Sequel-Of-Myst-NDS-Port"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "riven-nds-port.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "Your own copy of Riven: The Sequel to Myst (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

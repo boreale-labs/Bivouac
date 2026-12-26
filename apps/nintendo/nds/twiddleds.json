@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "twiddleds",
+  "name": "Twiddlefinger DS",
+  "summary": "Port of a mod of Friday Night Funkin'",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1458826142,
+    "name": "RonyxDumb/twiddleDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "TwiddlefingerDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "canuckleds",
+  "name": "CanuckleDS",
+  "summary": "Finds a Canadian word in six tries",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 471850711,
+    "name": "DBShorts/CanuckleDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "CanuckleDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

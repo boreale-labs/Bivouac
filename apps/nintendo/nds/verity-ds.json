@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "verity-ds",
+  "name": "Verity",
+  "summary": "Edits Pokémon saves of the fourth and fifth generations",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1440549278,
+    "name": "llamington/verity"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "verity.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

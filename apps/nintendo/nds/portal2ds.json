@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "portal2ds",
+  "name": "portal2ds",
+  "summary": "Portal in two dimensions",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 485377234,
+    "name": "hentedguitar/portal2ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "portal2ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

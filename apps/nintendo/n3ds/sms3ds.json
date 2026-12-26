@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sms3ds",
+  "name": "SMS3DS",
+  "summary": "Runs a supermarket",
+  "category": "games",
+  "repository": {
+    "id": 1117784564,
+    "name": "HadriX69/SMS3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SMS3DS_Alpha_*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author no longer works on it.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

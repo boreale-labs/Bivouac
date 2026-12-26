@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cookieclickerclassic-nds",
+  "name": "Cookie Clicker Classic NDS",
+  "summary": "Taps a cookie to earn more and more",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1289457033,
+    "name": "YourLocalProgrammer-nds/cookieclickerclassic-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "cookieclickerclassic-nds-main.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

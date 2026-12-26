@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "gameyobbs",
+  "name": "GameYobBS",
+  "summary": "Plays Game Boy games on the bottom screen",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 555033604,
+    "name": "z31t/GameYobBS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gameyob.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

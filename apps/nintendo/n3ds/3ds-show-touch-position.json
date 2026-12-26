@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-show-touch-position",
+  "name": "3ds_show_touch_position",
+  "summary": "Shows where the stylus touches the screen",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 800585556,
+    "name": "nuclearcodecat/3ds_show_touch_position"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_libctru_show_touch_position.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

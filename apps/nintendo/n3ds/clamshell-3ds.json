@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "clamshell-3ds",
+  "name": "Clamshell",
+  "summary": "Studies Anki flashcards, in step with AnkiWeb",
+  "category": "system",
+  "repository": {
+    "id": 1471645109,
+    "name": "Sabicool/clamshell"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "clamshell.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

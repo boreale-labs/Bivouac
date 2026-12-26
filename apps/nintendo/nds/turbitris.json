@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "turbitris",
+  "name": "turbitris",
+  "summary": "Falling blocks on two boards at once",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1084023934,
+    "name": "notsomealex/turbitris"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "turbitris.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

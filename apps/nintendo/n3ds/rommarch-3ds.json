@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rommarch-3ds",
+  "name": "RomMArch 3DS",
+  "summary": "RetroArch linked to a RomM server for games and saves",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1355386476,
+    "name": "thezphynx/RomMArch-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RomMArch-v*-3DS.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

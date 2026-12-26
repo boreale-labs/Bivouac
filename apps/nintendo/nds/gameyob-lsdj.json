@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "gameyob-lsdj",
+  "name": "GameYob with better LSDj",
+  "summary": "Plays Game Boy games, with better support of Little Sound Dj",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1159448392,
+    "name": "CamdenFlannagan/GameYob-with-better-LSDj"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gameyob.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "gameyob"
+      ],
+      "adds": "Better support of Little Sound Dj",
+      "quote": "of Little Sound Dj",
+      "source": "https://github.com/CamdenFlannagan/GameYob-with-better-LSDj/blob/d6a4fb051a192b843433652029de210f165b0704/README.txt?plain=1#L4"
+    }
+  ]
+}

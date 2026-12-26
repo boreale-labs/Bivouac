@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bstone-3ds",
+  "name": "BStone 3DS",
+  "summary": "Plays Blake Stone with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1433604942,
+    "name": "xXNukem/bstone-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bstone.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Blake Stone (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

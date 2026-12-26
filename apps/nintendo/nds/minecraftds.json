@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "minecraftds",
+  "name": "MinecraftDS",
+  "summary": "Builds and digs in a world of blocks",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1311963163,
+    "name": "EMIX028/MinecraftDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "MinecraftDSv1.2.1a.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

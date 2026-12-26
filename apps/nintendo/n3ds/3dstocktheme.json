@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dstocktheme",
+  "name": "3DStockTheme",
+  "summary": "Installs themes and badges beside the official ones",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1468820355,
+    "name": "albxncom/3dstocktheme"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DStockTheme.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It is made for European consoles only. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "inklink-3ds",
+  "name": "InkLink",
+  "summary": "Turns the touch screen into a drawing tablet for the computer",
+  "category": "controllers",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1160787952,
+    "name": "Redkush01/InkLink"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "InkLink-3DS-Homebrew-SD.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

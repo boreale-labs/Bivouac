@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "open-agb-firm-igor-domin",
+  "name": "open_agb_firm (Igor-Domin)",
+  "summary": "Plays Game Boy Advance games, with the display changed in play",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1337129698,
+    "name": "Igor-Domin/open_agb_firm"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "oaf_launcher.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "open-agb-firm"
+      ],
+      "adds": "The display changed in play",
+      "quote": "Fork of open_agb_firm that adds:",
+      "source": "https://github.com/Igor-Domin/open_agb_firm/blob/19b00b59ebe300e392b7b5f49ccf26036d28c63a/README.md?plain=1#L2"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "eigenmath-ds",
+  "name": "Eigenmath DS",
+  "summary": "Calculator that solves equations and draws curves",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 917430678,
+    "name": "AntonioND/eigenmathds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "eigenmathds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

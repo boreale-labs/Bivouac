@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "legend-of-toadstool",
+  "name": "legend-of-toadstool",
+  "summary": "Text adventure in Mario's world",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 146147603,
+    "name": "wlhcode/legend-of-toadstool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}
