@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "jolly-con",
+  "name": "Jolly-Con",
+  "summary": "Creates virtual controllers for local multiplayer",
+  "repository": {
+    "id": 1460169148,
+    "name": "alphros/jolly-con"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Jolly-Con-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

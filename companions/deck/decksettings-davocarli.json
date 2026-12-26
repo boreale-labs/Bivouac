@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decksettings-davocarli",
+  "name": "DeckSettings",
+  "summary": "Shows recommended settings from ShareDeck and SteamDeckHQ",
+  "repository": {
+    "id": 549846222,
+    "name": "davocarli/sharedeck-y"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "sharedeck-y-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

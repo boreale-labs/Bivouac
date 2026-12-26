@@ -1,7 +1,8 @@
 """What stands beside the catalogue (docs/format.md): the companions, programs that serve a
-console without running on it, and the lab, projects their author has not finished.
+console without running on it, and the lab, projects their author has not finished. The
+Steam Deck's plugins (Decky Loader) are companions too: it is no console of the catalogue.
 
-Their sheets are in companions/ and lab/, never in apps/: no list, count, search or
+Their sheets are in companions/ (the Steam Deck's in companions/deck/) and lab/, never in apps/: no list, count, search or
 comparison of homebrew holds them, and no app is offered to install them (own_source.py).
 """
 import json
@@ -12,18 +13,21 @@ from pathlib import Path
 import sheets
 
 PARTS = ("companions", "lab")
+DECK = "deck"           # the Steam Deck: what its plugins serve, where they run, and the folder of their sheets
 # Where a companion runs. A board is a card of one's own: an ESP32, a Pico, an Arduino.
-SYSTEMS = ("windows", "macos", "linux", "android", "ios", "web", "board")
+SYSTEMS = ("windows", "macos", "linux", "android", "ios", "web", "board", DECK)
+FOR = {"companions": (*sheets.CONSOLES, DECK), "lab": sheets.CONSOLES}
 COMMON = {"schema", "id", "name", "summary", "repository", "reviewed"}
 REQUIRED = {"companions": COMMON | {"serves", "files"}, "lab": COMMON | {"consoles", "missing", "quote", "source"}}
-FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns"}, "lab": REQUIRED["lab"] | {"works", "know", "warns"}}
+FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns", "category", "root", "store"}, "lab": REQUIRED["lab"] | {"works", "know", "warns"}}
 LINES = {"features": 5, "works": 5, "missing": 5}      # at most, each a text to translate
 QUOTE = 200
+RELEASES, BATCH = 10, 10        # what is asked of each repository at GitHub, and how many of them at once
 
 
 def load(part: str, root: Path = sheets.ROOT) -> list[dict]:
     """The sheets of a part, by id. One of a newer schema counts as absent."""
-    found = [json.loads(path.read_text(encoding="utf-8")) for path in sorted((root / part).glob("*.json"))]
+    found = [json.loads(path.read_text(encoding="utf-8")) for path in sorted((root / part).rglob("*.json"))]
     return [sheet for sheet in found if sheet.get("schema") == sheets.SCHEMA]
 
 
@@ -57,17 +61,31 @@ def problems(part: str, name: str, sheet: object) -> list[str]:
     if not isinstance(repository, dict) or set(repository) != {"id", "name"} or type(repository["id"]) is not int or not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+", str(repository["name"])):
         wrong.append("`repository` must be {id, name}: GitHub's number and owner/name")
     for field in ("serves", "consoles"):
-        if field in sheet and (not isinstance(sheet[field], list) or not sheet[field] or len(set(map(str, sheet[field]))) != len(sheet[field]) or set(map(str, sheet[field])) - set(sheets.CONSOLES)):
-            wrong.append(f"`{field}` is a list of {', '.join(sheets.CONSOLES)}")
+        if field in sheet and (not isinstance(sheet[field], list) or not sheet[field] or len(set(map(str, sheet[field]))) != len(sheet[field]) or set(map(str, sheet[field])) - set(FOR[part])):
+            wrong.append(f"`{field}` is a list of {', '.join(FOR[part])}")
     for field in ("docs", "source"):
         if field in sheet and not re.fullmatch(r"https://github\.com/[^\s\"<>]+", str(sheet[field])):
             wrong.append(f"`{field}` is an address on GitHub")
+    if part == "companions":
+        wrong += plugin(sheet)
     if "goes_with" in sheet and (not isinstance(sheet["goes_with"], list) or not all(isinstance(one, str) for one in sheet["goes_with"])):
         wrong.append("`goes_with` is a list of ids of homebrews")
     if "warns" in sheet and not sheets.warned(sheet["warns"]):
         wrong.append(f"`warns` is a list of {', '.join(sheets.WARNS)}, each once")
     if part == "companions" and (not isinstance(sheet["files"], list) or not sheet["files"] or not all(good(file) for file in sheet["files"])):
         wrong.append(f"`files` is a list of {{runs_on, file}}: `runs_on` is {', '.join(SYSTEMS)}; `file`, a pattern, is left out when no file is published")
+    return wrong
+
+
+def plugin(sheet: dict) -> list[str]:
+    """What is wrong with what only a plugin of the Steam Deck says: what it is for, its rights and where it is installed from."""
+    if not isinstance(sheet["serves"], list) or DECK not in sheet["serves"]:
+        return [f"`{field}` is for the Steam Deck's plugins" for field in ("category", "root", "store") if field in sheet]
+    wrong = [f"`{field}` is `true`, or is left out" for field in ("root", "store") if sheet.get(field, True) is not True]
+    if sheet["serves"] != [DECK]:
+        wrong.append(f"`serves` names `{DECK}` alone")
+    if sheet.get("category") not in sheets.CATEGORIES:
+        wrong.append(f"`category` is one of {', '.join(sheets.CATEGORIES)}")
     return wrong
 
 
@@ -81,27 +99,33 @@ def good(file: object) -> bool:
 
 def check(repositories: dict, homebrews: set, root: Path = sheets.ROOT) -> list[str]:
     """What is wrong in both folders. `repositories` are those that have a sheet, by number: the ones read here are added."""
-    wrong, refused = [], sheets.withdrawn()
+    wrong, refused, ids = [], sheets.withdrawn(), set()
     for part in PARTS:
-        for path in sorted((root / part).glob("*")):
+        for path in sorted(path for path in (root / part).rglob("*") if path.is_file()):
+            name = path.relative_to(root)
             try:
                 text = path.read_text(encoding="utf-8")
                 sheet = json.loads(text)
             except ValueError as error:
-                wrong.append(f"{part}/{path.name}: {error}")
+                wrong.append(f"{name}: {error}")
                 continue
             found = problems(part, path.stem, sheet)
             if not found:
                 number = sheet["repository"]["id"]
+                if path.parent != (home := root / part / DECK if DECK in sheet.get("serves", []) else root / part):
+                    found.append(f"goes in {home.relative_to(root)}/")
+                if (part, path.stem) in ids:
+                    found.append("has the id of another sheet")
+                ids.add((part, path.stem))
                 if text != json.dumps(sheet, indent=2, ensure_ascii=False) + "\n":
                     found.append("is not written as `json.dumps(indent=2)` writes it")
                 if number in refused:
                     found.append("its author asked to be left out (withdrawn.json)")
                 if number in repositories:
                     found.append(f"is the same repository as {repositories[number]}")
-                repositories[number] = f"{part}/{path.name}"
+                repositories[number] = str(name)
                 found += [f"goes with {one}, which has no sheet" for one in sheet.get("goes_with", []) if one not in homebrews]
-            wrong += [f"{part}/{path.name}: {problem}" for problem in found]
+            wrong += [f"{name}: {problem}" for problem in found]
     return wrong
 
 
@@ -141,23 +165,28 @@ def facts(part: str, sheet: dict, repository: dict) -> tuple[dict, list[str]]:
     return one, wrong
 
 
-def collect(ask, last: dict, refused: set, root: Path = sheets.ROOT) -> tuple[dict, list[dict]]:
-    """({part: its projects}, the problems met). `ask` is collect.repositories; `last` is the last run's index: what GitHub did not say is kept from it."""
-    wanted = {part: [sheet for sheet in load(part, root) if sheet["repository"]["id"] not in refused] for part in PARTS}
-    answers = ask([sheet["repository"]["name"] for part in PARTS for sheet in wanted[part]])
-    index, wrong = {}, []
-    for part in PARTS:
-        before, index[part] = {one["id"]: one for one in last.get(part, [])}, []
-        for sheet in wanted[part]:
-            name, kept = sheet["repository"]["name"], before.get(sheet["id"])
-            repository, problems_ = answers.get(name), []
-            if name not in answers:
-                problems_ = ["GitHub did not answer for its repository"]
-            elif not repository or repository["databaseId"] != sheet["repository"]["id"] or repository["nameWithOwner"].lower() != name.lower():
-                kept, problems_ = None, ["its repository is gone, or has another name or owner"]
+def collect(ask, last: dict, refused: set, root: Path = sheets.ROOT, due=lambda wanted, had: wanted) -> tuple[dict, list[dict], list[dict], list[dict]]:
+    """({part: its projects}, the problems met, the sheets asked for, those GitHub answered for). `ask` is collect.repositories; `last` is
+    the last run's index: what GitHub did not say is kept from it. `due(sheets, those the last run had)` picks the sheets to ask
+    for: the others keep their facts. Out of here, in what comes back as in what `due` is given, a sheet's id is `part/id`."""
+    wanted = {f"{part}/{sheet['id']}": (part, sheet) for part in PARTS for sheet in load(part, root) if sheet["repository"]["id"] not in refused}
+    before = {f"{part}/{one['id']}": one for part in PARTS for one in last.get(part, [])}
+    asked = due([{**sheet, "id": name} for name, (_, sheet) in wanted.items()], before)
+    answers, now = ask([sheet["repository"]["name"] for sheet in asked]), {sheet["id"] for sheet in asked}
+    index, wrong, read = {part: [] for part in PARTS}, [], set()
+    for name, (part, sheet) in wanted.items():
+        kept, met = before.get(name), []
+        if name in now:
+            place = sheet["repository"]["name"]
+            repository = answers.get(place)
+            if place not in answers:
+                met = ["GitHub did not answer for its repository"]
+            elif not repository or repository["databaseId"] != sheet["repository"]["id"] or repository["nameWithOwner"].lower() != place.lower():
+                kept, met = None, ["its repository is gone, or has another name or owner"]
             else:
-                kept, problems_ = facts(part, sheet, repository)
-            if kept:
-                index[part].append(kept)
-            wrong += [{"id": f"{part}/{sheet['id']}", "problem": problem, "shown": bool(kept)} for problem in problems_]
-    return index, wrong
+                kept, met = facts(part, sheet, repository)
+                read.add(name)
+        if kept:
+            index[part].append(kept)
+        wrong += [{"id": name, "problem": problem, "shown": bool(kept)} for problem in met]
+    return index, wrong, asked, [sheet for sheet in asked if sheet["id"] in read]

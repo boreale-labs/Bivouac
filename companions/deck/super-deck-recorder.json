@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "super-deck-recorder",
+  "name": "Super Deck Recorder",
+  "summary": "Records the screen while a game runs",
+  "repository": {
+    "id": 1510863251,
+    "name": "SuperSkypper/super-deck-recording"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Super-Deck-Recorder.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "root": true
+}

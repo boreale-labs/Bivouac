@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "datedeck",
+  "name": "DateDeck",
+  "summary": "Shows the date next to the clock",
+  "repository": {
+    "id": 1429365078,
+    "name": "JDLKMR/DateDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DateDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

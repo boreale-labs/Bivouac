@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ambideck",
+  "name": "Ambideck",
+  "summary": "Makes the console's lights follow the colors on the screen",
+  "repository": {
+    "id": 1403260274,
+    "name": "michpalm/ambideck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ambideck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-ai-assistant-nemec163",
+  "name": "Decky AI Assistant",
+  "summary": "Runs AI coding agents from game mode",
+  "repository": {
+    "id": 1276229950,
+    "name": "Nemec163/decky-ai-assistant"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ai-assistant-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

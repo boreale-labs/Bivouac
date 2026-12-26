@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-curfew",
+  "name": "Deck Curfew",
+  "summary": "Blocks games outside chosen hours",
+  "repository": {
+    "id": 1416965735,
+    "name": "MichielSaey/deck-curfew"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckCurfew-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

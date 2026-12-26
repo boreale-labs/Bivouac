@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "timeout",
+  "name": "Timeout",
+  "summary": "Limits play time, with parental controls",
+  "repository": {
+    "id": 1330087091,
+    "name": "Lakeland97/timeout-decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "timeout-decky-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

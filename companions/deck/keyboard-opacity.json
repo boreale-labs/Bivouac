@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "keyboard-opacity",
+  "name": "Keyboard Opacity",
+  "summary": "Makes Steam's keyboard see-through",
+  "repository": {
+    "id": 1461784364,
+    "name": "kaioh1990/decky-keyboard-opacity"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Keyboard-Opacity-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

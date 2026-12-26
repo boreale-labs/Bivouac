@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-onexgpu",
+  "name": "decky-onexgpu",
+  "summary": "Switches to an ONEXGPU 2 external graphics card and ejects it",
+  "repository": {
+    "id": 1365901285,
+    "name": "anslwy/decky-onexgpu"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-onexgpu.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

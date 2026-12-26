@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "moonlight-shortcuts",
+  "name": "Moonlight Shortcuts",
+  "summary": "Adds the apps of a Sunshine computer to the library",
+  "repository": {
+    "id": 1464698677,
+    "name": "brandonrjguth/decky-moonlight"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-moonlight-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "needs": "Moonlight"
+}

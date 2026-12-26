@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "what-should-i-play",
+  "name": "What Should I Play",
+  "summary": "Picks a random game from the library",
+  "repository": {
+    "id": 1276124108,
+    "name": "shwomz/whatshouldiplay-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "whatshouldiplay-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

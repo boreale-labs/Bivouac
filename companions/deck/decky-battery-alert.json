@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-battery-alert",
+  "name": "Decky Battery Alert",
+  "summary": "Warns when the battery is low",
+  "repository": {
+    "id": 1452091401,
+    "name": "Aidem12/decky-battery-alert"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-battery-alert-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

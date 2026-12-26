@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chatpad",
+  "name": "Chatpad",
+  "summary": "Types in games from a phone",
+  "repository": {
+    "id": 1454159923,
+    "name": "GallagherSam/decky-chatpad"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Chatpad-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

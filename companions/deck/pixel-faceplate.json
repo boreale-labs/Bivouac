@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pixel-faceplate",
+  "name": "Pixel Faceplate",
+  "summary": "Shows game pictures on the JSAUX pixel faceplate of a Steam Machine",
+  "repository": {
+    "id": 1406216416,
+    "name": "hodapp/pixel-faceplate"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Pixel-Faceplate-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "local-saves-sync",
+  "name": "Local Saves Sync",
+  "summary": "Syncs saves with a Windows computer on the network",
+  "repository": {
+    "id": 1360801565,
+    "name": "danielcamilo1/decky-local-saves-sync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-local-saves-sync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "root": true
+}

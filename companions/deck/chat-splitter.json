@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chat-splitter",
+  "name": "Chat Splitter",
+  "summary": "Sends voice chat and game sound to different outputs",
+  "repository": {
+    "id": 1422397219,
+    "name": "Pollito001/chat-splitter"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "chat-splitter.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author says to use it at one's own risk"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "notebook",
+  "name": "Notebook",
+  "summary": "Takes handwritten notes while playing",
+  "repository": {
+    "id": 798893237,
+    "name": "wynn1212/SDH-Notebook"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

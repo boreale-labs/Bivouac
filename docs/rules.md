@@ -103,6 +103,7 @@ LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns
 Two parts stand apart from the homebrews: they are in no list, count, search or comparison, and [the open source](source.md) does not hold them, so no app offers them. The same rule on source code holds.
 
 - **The companions** run on a computer, a phone, a browser or a small board, and serve a console. Each says where it runs, for which console and what it needs. A program that only uses a console's controller on a computer is not one, nor is a library.
+- **The Steam Deck's plugins**, which Decky Loader loads, are companions too, on a page of their own: the Steam Deck is no console of the catalogue. Any whose source is public on GitHub, with a file its author published or a place in Decky's store, has a sheet. It says when the plugin has administrator rights (`root` in the `flags` of its `plugin.json`): a fact read in its source, not a reproach. A warning needs what a homebrew's needs: the author or the code says it. Programs for SteamOS that are no plugin are not listed.
 - **The lab** holds what its author has not finished: prototypes, trials, proofs of concept. Each says what is missing, in our words, with the author's own sentence and its address. It has no download button. When its author publishes a stable version after the day its sheet was read, the daily run asks for a new reading: it moves to the catalogue, or stays.
 
 ## Boréale's own apps

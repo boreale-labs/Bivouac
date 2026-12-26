@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "e-ink-faceplate",
+  "name": "E-Ink Faceplate",
+  "summary": "Shows the time, weather and game on the JSAUX E-Ink faceplate",
+  "repository": {
+    "id": 1408902888,
+    "name": "v1k0d3n/monoink"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "monoink.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

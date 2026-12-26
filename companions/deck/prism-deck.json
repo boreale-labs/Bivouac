@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prism-deck",
+  "name": "Prism Deck",
+  "summary": "Creates and updates Minecraft instances of Prism Launcher",
+  "repository": {
+    "id": 1508233213,
+    "name": "jinthagerman/prism-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "prism-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "Prism Launcher"
+}

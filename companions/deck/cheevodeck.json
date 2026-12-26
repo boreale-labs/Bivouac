@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cheevodeck",
+  "name": "CheevoDeck",
+  "summary": "Follows RetroAchievements progress",
+  "repository": {
+    "id": 1349175834,
+    "name": "FAILINATOR5000/decky-cheevodeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CheevoDeck-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-as-controller",
+  "name": "Deck as Controller",
+  "summary": "Turns the console into a Bluetooth controller",
+  "repository": {
+    "id": 1398204177,
+    "name": "jmedina21/deck-as-controller"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-as-controller.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

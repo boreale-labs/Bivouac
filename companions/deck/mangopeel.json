@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mangopeel",
+  "name": "MangoPeel",
+  "summary": "Changes the style of the performance overlay",
+  "repository": {
+    "id": 616257837,
+    "name": "Gawah/MangoPeel"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "MangoPeel.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "store": true
+}

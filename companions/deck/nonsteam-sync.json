@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nonsteam-sync",
+  "name": "NonSteam Sync",
+  "summary": "Adds games from a memory card to Steam, with their pictures and saves",
+  "repository": {
+    "id": 1345755902,
+    "name": "JoseArkadio/decky-nonsteam-sync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NonSteam-Sync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

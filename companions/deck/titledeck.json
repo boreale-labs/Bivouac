@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "titledeck",
+  "name": "TitleDeck",
+  "summary": "Changes game titles, descriptions and fonts",
+  "repository": {
+    "id": 1432117453,
+    "name": "ValentineBSAA/TitleDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "TitleDeck-*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

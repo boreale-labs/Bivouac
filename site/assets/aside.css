@@ -14,4 +14,13 @@
 .aside dd { margin: 0; }
 .aside-to { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; }
 .aside-note { display: flex; align-items: center; max-width: 60rem; margin: 40px auto 0; padding: 16px 20px; border-radius: var(--round-card); background: var(--surface); font-weight: 500; }
-@media (max-width: 37.5em) { .aside { padding: 20px; border-radius: 22px; } .aside-note { margin-inline: 20px; } }
+.kinds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.section-head + .kinds { margin-top: 26px; }
+.kinds a { display: grid; gap: 4px; height: 100%; padding: 20px 22px; border-radius: var(--round-card); background: var(--surface); color: var(--text); text-decoration: none; }
+.kinds li:only-child { grid-column: 1 / -1; }
+.kinds strong { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
+.kinds :is(span, small) { color: var(--muted); font-size: 1rem; }
+.plugins .names li { display: block; padding: 6px 0 12px; }
+.plugins .names p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
+@media (hover: hover) { .kinds a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
+@media (max-width: 37.5em) { .kinds a { padding: 16px 18px; border-radius: 22px; } .aside { padding: 20px; border-radius: 22px; } .aside-note { margin-inline: 20px; } }

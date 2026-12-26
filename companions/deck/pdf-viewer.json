@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pdf-viewer",
+  "name": "PDF Viewer",
+  "summary": "Reads PDF and EPUB guides while playing",
+  "repository": {
+    "id": 1144610361,
+    "name": "IANmO0ne/pdf-viewer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-pdf-viewer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

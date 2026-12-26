@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pitwall",
+  "name": "Pitwall",
+  "summary": "Racing companion: telemetry, coaching and wheel settings",
+  "repository": {
+    "id": 1447269845,
+    "name": "crspytopgn/pitwall"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Pitwall-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "root": true
+}

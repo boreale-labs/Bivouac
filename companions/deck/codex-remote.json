@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "codex-remote",
+  "name": "Codex Remote",
+  "summary": "Controls Codex from game mode",
+  "repository": {
+    "id": 1255037438,
+    "name": "VovasaeXranitel/decky-codex-remote"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CodexRemote.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

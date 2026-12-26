@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-go-2-brightness-fix-cachyos",
+  "name": "Legion Go 2 Brightness fix CachyOS",
+  "summary": "Brightness control for the Legion Go 2 on CachyOS",
+  "repository": {
+    "id": 1116262929,
+    "name": "jorgemmsilva/decky-plugin-fix-lego2-brightness-cachyos"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "legion-go2-brightness.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

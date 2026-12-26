@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckdeals-draftdev-plex",
+  "name": "Deckdeals",
+  "summary": "Shows price history and deals on the store pages",
+  "repository": {
+    "id": 1154405404,
+    "name": "draftdev-plex/deckdeals"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckdeals-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

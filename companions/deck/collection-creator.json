@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "collection-creator",
+  "name": "Collection Creator",
+  "summary": "Creates and fills Steam collections",
+  "repository": {
+    "id": 1451665496,
+    "name": "foXaCe/decky-collection-creator"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "collection-creator-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

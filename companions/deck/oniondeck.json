@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "oniondeck",
+  "name": "OnionDeck",
+  "summary": "Sends the console's traffic through Tor",
+  "repository": {
+    "id": 1474861820,
+    "name": "modernbarbarian/OnionDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "OnionDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "OnionHop",
+  "root": true
+}

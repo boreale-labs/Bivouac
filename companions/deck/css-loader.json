@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "css-loader",
+  "name": "CSS Loader",
+  "summary": "Changes the look of Steam with community themes",
+  "repository": {
+    "id": 484420482,
+    "name": "DeckThemes/SDH-CssLoader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDH-CSSLoader-Decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "store": true
+}

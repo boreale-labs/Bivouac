@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bazzite-buddy",
+  "name": "Bazzite Buddy",
+  "summary": "Shows what changed in each version of Bazzite",
+  "repository": {
+    "id": 1044598320,
+    "name": "ublue-os/decky-bazzite-buddy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Bazzite.Buddy.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "Bazzite",
+  "root": true
+}

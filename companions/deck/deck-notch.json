@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-notch",
+  "name": "Deck Notch",
+  "summary": "Shows frame rate, power, battery and time over the game",
+  "repository": {
+    "id": 1474295848,
+    "name": "pietruh00s/Deck-Notch"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-notch.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retrodecky",
+  "name": "RetroDECKY",
+  "summary": "Hotkeys and game settings for RetroDECK",
+  "repository": {
+    "id": 1120878611,
+    "name": "Teppichseite/RetroDECKY"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RetroDECKY.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "RetroDECK"
+}

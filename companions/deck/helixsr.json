@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "helixsr",
+  "name": "HelixSR",
+  "summary": "Sets up HelixSR upscaling for each game",
+  "repository": {
+    "id": 1475044075,
+    "name": "ItsUhMeDario/HelixSR-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HelixSR-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

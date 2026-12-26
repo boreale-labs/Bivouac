@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "themehub",
+  "name": "ThemeHub",
+  "summary": "Changes power and resolution on battery, plugged in or docked",
+  "repository": {
+    "id": 1408018672,
+    "name": "Kaal31/benderthemes"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckHomeThemes-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

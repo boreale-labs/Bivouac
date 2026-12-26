@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "odin3-fg-npu",
+  "name": "Odin3 FG NPU",
+  "summary": "Adds frame generation to games on the AYN Odin 3",
+  "repository": {
+    "id": 1465784003,
+    "name": "54pkp/Odin3-FG-NPU"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "odin3-fg-npu-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gleipnir",
+  "name": "Gleipnir",
+  "summary": "Limits the battery charge of the AYN Thor",
+  "repository": {
+    "id": 1409889332,
+    "name": "venatrix-ritz/Gleipnir"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Gleipnir.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

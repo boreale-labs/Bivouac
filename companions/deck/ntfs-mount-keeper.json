@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ntfs-mount-keeper",
+  "name": "NTFS Mount Keeper",
+  "summary": "Keeps a Windows drive mounted after SteamOS updates",
+  "repository": {
+    "id": 1322128675,
+    "name": "aaron-pengx/ntfs-mount-keeper"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ntfs-mount-keeper.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true
+}

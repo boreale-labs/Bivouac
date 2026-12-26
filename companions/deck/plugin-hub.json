@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "plugin-hub",
+  "name": "Plugin-Hub",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "repository": {
+    "id": 1461992937,
+    "name": "lauridskern/decky-plugin-hub"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Plugin-Hub.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

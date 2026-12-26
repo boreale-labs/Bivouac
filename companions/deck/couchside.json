@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "couchside",
+  "name": "Couchside",
+  "summary": "Turns a phone into a dashboard and a controller",
+  "repository": {
+    "id": 1288729283,
+    "name": "emerytech/couchside-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Couchside.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

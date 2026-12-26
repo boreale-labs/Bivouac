@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "melodeck",
+  "name": "Melodeck",
+  "summary": "Plays music files, web radio and online music",
+  "repository": {
+    "id": 1455527533,
+    "name": "zhouLife/Melodeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Melodeck.full.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ed-journal-monitor",
+  "name": "ED Journal Monitor",
+  "summary": "Sends Elite Dangerous discoveries to the EDDN network",
+  "repository": {
+    "id": 1241019381,
+    "name": "AwaNoodle/ed-journal-monitor-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ed-journal-monitor-decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

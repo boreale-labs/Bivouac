@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-vibrance-hdr",
+  "name": "Decky Vibrance HDR",
+  "summary": "Sets color saturation, separately for SDR and HDR",
+  "repository": {
+    "id": 1315413050,
+    "name": "Rayekkk/DeckyVibranceHDR"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyVibranceHDR-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

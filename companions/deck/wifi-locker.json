@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wifi-locker",
+  "name": "WiFi Locker",
+  "summary": "Keeps Wi-Fi on one access point",
+  "repository": {
+    "id": 956820252,
+    "name": "felipejfc/decky-wifi-locker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-wifi-locker.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

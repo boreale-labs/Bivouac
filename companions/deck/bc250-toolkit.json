@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bc250-toolkit",
+  "name": "BC250 Toolkit",
+  "summary": "Tunes games and graphics on a BC-250 board",
+  "repository": {
+    "id": 1277906118,
+    "name": "Necrosiak/bc250-toolkit-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "BC250-Toolkit.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

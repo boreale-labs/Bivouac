@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "egpu-buddy",
+  "name": "EGPU Buddy",
+  "summary": "Switches between an external graphics card and the built-in one",
+  "repository": {
+    "id": 1366917116,
+    "name": "denver8989/EGPU-Buddy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "EGPU-Buddy-Decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

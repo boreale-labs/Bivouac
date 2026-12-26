@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-ui-restored",
+  "name": "Decky UI Restored",
+  "summary": "Brings back parts of Steam's interface that updates changed",
+  "repository": {
+    "id": 1314215779,
+    "name": "beallio/Decky-UI-Restored"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-SteamAchievements.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

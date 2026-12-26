@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openwincontrols",
+  "name": "OpenWinControls",
+  "summary": "Remaps the back buttons of GPD consoles",
+  "repository": {
+    "id": 1405011572,
+    "name": "TheOmega-hash/decky-openwincontrols"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "OpenWinControls-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

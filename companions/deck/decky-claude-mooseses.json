@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-claude-mooseses",
+  "name": "Decky Claude",
+  "summary": "Controls Claude Code from game mode",
+  "repository": {
+    "id": 1468423867,
+    "name": "mooseses/decky-claude"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-claude-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

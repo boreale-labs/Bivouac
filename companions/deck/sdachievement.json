@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sdachievement",
+  "name": "SDAchievement",
+  "summary": "Shows achievement progress on the game pages",
+  "repository": {
+    "id": 1041590394,
+    "name": "Wariie/SDAchievement"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDAchievement-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

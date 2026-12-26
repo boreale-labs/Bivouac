@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckmate",
+  "name": "DeckMate",
+  "summary": "Helps to set the console up",
+  "repository": {
+    "id": 1312020782,
+    "name": "Bwlazelek/deckmate"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckmate.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

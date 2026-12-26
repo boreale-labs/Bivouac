@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "scoff",
+  "name": "ScOFF",
+  "summary": "Turns the screen off while everything keeps running",
+  "repository": {
+    "id": 1462881084,
+    "name": "meoiswa/decky-scoff"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ScOFF.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

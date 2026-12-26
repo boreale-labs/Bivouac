@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "right-stick-navigation",
+  "name": "Right Stick Navigation",
+  "summary": "Moves through Steam with the right stick",
+  "repository": {
+    "id": 1470946286,
+    "name": "dimmujed/Right-Stick-Navigation"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Right.Stick.Navigation.*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

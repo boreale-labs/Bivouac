@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "haqgen",
+  "name": "HaqGen",
+  "summary": "Adds the frame generation of Lossless Scaling to games",
+  "repository": {
+    "id": 1462230050,
+    "name": "Enotherms/HaqGen"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HaqGen-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "Lossless Scaling, bought on Steam"
+}

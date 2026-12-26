@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamgriddb",
+  "name": "SteamGridDB",
+  "summary": "Changes the pictures of games, from SteamGridDB",
+  "repository": {
+    "id": 574922611,
+    "name": "SteamGridDB/decky-steamgriddb"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "store": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyemu",
+  "name": "DeckyEmu",
+  "summary": "Installs emulators, receives games and backs up saves",
+  "repository": {
+    "id": 1339933322,
+    "name": "elpendor/deckyemu"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckyemu.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "know": "Comes without any game: it is for copies of games the player owns"
+}

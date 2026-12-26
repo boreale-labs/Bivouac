@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wowdeck-input",
+  "name": "WoWDeck Input",
+  "summary": "Types Chinese with the keyboard or by voice",
+  "repository": {
+    "id": 1446905651,
+    "name": "iCodyYang/WoWDeck-Input"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WoWDeck-Input-*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese",
+  "root": true
+}

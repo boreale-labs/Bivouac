@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckforge",
+  "name": "DeckForge",
+  "summary": "Turns on cheats in a running game",
+  "repository": {
+    "id": 1327575912,
+    "name": "firmanjml/deckforge"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckforge.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Not for online games: changing memory there can get a player banned"
+}

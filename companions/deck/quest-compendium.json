@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "quest-compendium",
+  "name": "Quest Compendium",
+  "summary": "Answers questions about the running game with an AI",
+  "repository": {
+    "id": 1378788808,
+    "name": "TuriusX/Quest-Compendium-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "quest-compendium-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

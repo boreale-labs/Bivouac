@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "animated-screensaver",
+  "name": "Animated Screensaver",
+  "summary": "Animates game pictures in Steam's screensaver",
+  "repository": {
+    "id": 1433387900,
+    "name": "Alyenax/Decky-Animated-Screensaver"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Animated-Screensaver-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

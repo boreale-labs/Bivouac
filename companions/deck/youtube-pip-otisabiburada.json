@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "youtube-pip-otisabiburada",
+  "name": "YouTube PiP",
+  "summary": "Plays YouTube in a small window over the game",
+  "repository": {
+    "id": 1423284253,
+    "name": "otisabiburada/decky-video-pip"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "video-pip-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

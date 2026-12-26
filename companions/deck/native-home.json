@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "native-home",
+  "name": "Native Home",
+  "summary": "Adds logos and quick buttons to the home screen",
+  "repository": {
+    "id": 1468045978,
+    "name": "qualbyyy/decky-native-home"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-native-home-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

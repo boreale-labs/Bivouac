@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ally-ledsync",
+  "name": "Ally LEDSync",
+  "summary": "Makes the console's lights follow the colors on the screen",
+  "repository": {
+    "id": 1499008064,
+    "name": "pietruh00s/Deck-Ally-LEDSync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deck-Ally-LEDSync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

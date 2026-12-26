@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckgrade",
+  "name": "DeckGrade",
+  "summary": "Sets the colors of the screen",
+  "repository": {
+    "id": 1414376341,
+    "name": "Olajur/DeckGrade"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckGrade-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

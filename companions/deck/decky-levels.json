@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-levels",
+  "name": "Decky Levels",
+  "summary": "Shows brightness and volume bars in chosen colors",
+  "repository": {
+    "id": 1510695232,
+    "name": "Rayekkk/DeckyLevels"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyLevels-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

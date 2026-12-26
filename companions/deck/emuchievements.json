@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "emuchievements",
+  "name": "Emuchievements",
+  "summary": "Follows RetroAchievements progress",
+  "repository": {
+    "id": 554477239,
+    "name": "EmuDeck/Emuchievements"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "store": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "criticdeck",
+  "name": "CriticDeck",
+  "summary": "Shows Metacritic scores on the game pages",
+  "repository": {
+    "id": 1162127865,
+    "name": "BrenticusMaximus/CriticDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CriticDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

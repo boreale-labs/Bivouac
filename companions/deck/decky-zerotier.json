@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-zerotier",
+  "name": "Decky Zerotier",
+  "summary": "Joins and leaves ZeroTier networks",
+  "repository": {
+    "id": 833523914,
+    "name": "hyacz/decky-zerotier"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-zerotier-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "kde-connect",
+  "name": "KDE Connect",
+  "summary": "Exchanges files and text with KDE Connect",
+  "repository": {
+    "id": 731812707,
+    "name": "safijari/Decky-KDE-Connect"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

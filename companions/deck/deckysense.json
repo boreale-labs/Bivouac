@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckysense",
+  "name": "DeckySense",
+  "summary": "Screen, vibration and performance profiles for consoles",
+  "repository": {
+    "id": 1304324840,
+    "name": "Heric-Olier/DeckySense"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckysense-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

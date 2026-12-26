@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "playercount",
+  "name": "PlayerCount",
+  "summary": "Shows how many people are playing each game",
+  "repository": {
+    "id": 791235103,
+    "name": "miva2/decky-playercount"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-playercount.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

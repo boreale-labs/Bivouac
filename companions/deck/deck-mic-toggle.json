@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-mic-toggle",
+  "name": "Deck Mic Toggle",
+  "summary": "Mutes the built-in microphone",
+  "repository": {
+    "id": 1357625375,
+    "name": "SpookyJoshua/Deck-Mic-Toggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckMicToggle-main.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

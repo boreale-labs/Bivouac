@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cyberdecky",
+  "name": "CyberDecky",
+  "summary": "Manages mods for Cyberpunk 2077",
+  "repository": {
+    "id": 1000389913,
+    "name": "n4krug/cyberdecky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "cyberdecky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

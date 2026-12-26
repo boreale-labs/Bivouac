@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cornerman",
+  "name": "Cornerman",
+  "summary": "Shows the terminal of an AI agent over the game",
+  "repository": {
+    "id": 1485740372,
+    "name": "bp-behrooz/cornerman"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "cornerman-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

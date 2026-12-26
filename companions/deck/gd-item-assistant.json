@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gd-item-assistant",
+  "name": "GD Item Assistant",
+  "summary": "Sends stored items to Grim Dawn from Item Assistant",
+  "repository": {
+    "id": 1340761322,
+    "name": "lbr88-labs/decky-grim-dawn-item-assistant"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-grim-dawn-item-assistant.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-mode-keyboard",
+  "name": "Game Mode Keyboard",
+  "summary": "Changes the layout of a physical keyboard",
+  "repository": {
+    "id": 1507741854,
+    "name": "nkay08/decky-game-mode-keyboard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-game-mode-keyboard-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

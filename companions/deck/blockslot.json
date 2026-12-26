@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blockslot",
+  "name": "BlockSlot",
+  "summary": "Syncs game saves with a server of one's own",
+  "repository": {
+    "id": 1387919191,
+    "name": "datbird/blockslot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "BlockSlot-*-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "needs": "A BlockSlot server"
+}

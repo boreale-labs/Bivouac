@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "deckymus",
+  "name": "DeckyMus",
+  "summary": "Plays and downloads music from streaming sites",
+  "repository": {
+    "id": 1451447357,
+    "name": "Kowalski-coder/DeckyMus"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyMus.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "know": "Its interface is in Russian",
+  "warns": [
+    "fetches"
+  ],
+  "root": true
+}

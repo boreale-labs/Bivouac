@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "screensaver-art",
+  "name": "Screensaver Art",
+  "summary": "Fills Steam's screensaver with screenshots of recent games",
+  "repository": {
+    "id": 1485452566,
+    "name": "JerrickLewis7190/decky-screensaver-art"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "screensaver-art-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

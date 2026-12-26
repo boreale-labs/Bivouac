@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vaportype",
+  "name": "VaporType",
+  "summary": "Swipe typing and word suggestions for Steam's keyboard",
+  "repository": {
+    "id": 1431588156,
+    "name": "dmitrii-galantsev/VaporType"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "VaporType.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

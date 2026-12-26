@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-recorder",
+  "name": "Decky Recorder",
+  "summary": "Records the screen while a game runs",
+  "repository": {
+    "id": 587733833,
+    "name": "marissa999/decky-recorder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-recorder.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

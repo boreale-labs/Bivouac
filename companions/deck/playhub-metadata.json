@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "playhub-metadata",
+  "name": "Playhub Metadata",
+  "summary": "Adds descriptions, news and trophies to games from outside Steam",
+  "repository": {
+    "id": 1264962013,
+    "name": "LoZazaMastro/Playhub-Metadata"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Playhub-Metadata_*_Installer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

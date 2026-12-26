@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-cloud-save",
+  "name": "Decky Cloud Save",
+  "summary": "Copies the saves of any game to a cloud storage",
+  "repository": {
+    "id": 585913465,
+    "name": "GedasFX/decky-cloud-save"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-cloud-save.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "store": true
+}

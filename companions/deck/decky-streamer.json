@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-streamer",
+  "name": "Decky Streamer",
+  "summary": "Streams games live to Twitch or YouTube",
+  "repository": {
+    "id": 1146966795,
+    "name": "deamos/decky-streamer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-streamer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

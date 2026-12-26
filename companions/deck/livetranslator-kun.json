@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "livetranslator-kun",
+  "name": "LiveTranslator-kun",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1341017640,
+    "name": "neatsorg/livetranslate-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "livetranslate-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

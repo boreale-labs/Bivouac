@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wake-pc",
+  "name": "Wake PC",
+  "summary": "Wakes a computer through the network",
+  "repository": {
+    "id": 1381266075,
+    "name": "patrickshao/wake-pc"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "wake-pc-latest.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

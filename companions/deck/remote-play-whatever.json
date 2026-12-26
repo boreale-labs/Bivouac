@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "remote-play-whatever",
+  "name": "Remote Play Whatever",
+  "summary": "Starts Remote Play Together with games from outside Steam",
+  "repository": {
+    "id": 529980259,
+    "name": "joamjoamjoam/RemotePlayWhatever"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RemotePlayWhatever.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "root": true
+}

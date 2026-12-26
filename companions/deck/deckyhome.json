@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyhome",
+  "name": "DeckyHome",
+  "summary": "Chooses which games appear on the home screen",
+  "repository": {
+    "id": 1500896512,
+    "name": "jltorre/deckyhome"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyHome.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "know": "Its interface is in Spanish"
+}

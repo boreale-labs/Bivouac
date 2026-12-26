@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glowy-lights",
+  "name": "Glowy Lights",
+  "summary": "Stick lights and startup videos for consoles",
+  "repository": {
+    "id": 1506463527,
+    "name": "BryanPuckettGH/glowy-lights"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GlowyLights.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

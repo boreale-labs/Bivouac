@@ -86,7 +86,7 @@ def counted(errors: list) -> list:
 
 
 # The pages whose length follows the index, not what somebody wrote.
-LONGER = re.compile(r"^([\w-]+/)?(authors|news|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
+LONGER = re.compile(r"^([\w-]+/)?(authors|news|companions(/deck(/[a-z]+)?)?|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
 
 
 def longer(errors: list) -> tuple:

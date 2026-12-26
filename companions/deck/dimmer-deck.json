@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dimmer-deck",
+  "name": "Dimmer Deck",
+  "summary": "Lowers the brightness below the lowest setting",
+  "repository": {
+    "id": 1059243832,
+    "name": "chenx-dust/DimmerDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Dimmer.Deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

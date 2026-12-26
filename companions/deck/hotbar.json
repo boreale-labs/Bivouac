@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hotbar",
+  "name": "HotBar",
+  "summary": "Uses a phone as a keyboard and mouse",
+  "repository": {
+    "id": 1457614228,
+    "name": "Neilfau/hotbar-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HotBar.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "needs": "The HotBar app",
+  "root": true
+}

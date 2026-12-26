@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "alarme",
+  "name": "AlarMe",
+  "summary": "Sets alarms and timers",
+  "repository": {
+    "id": 1139520928,
+    "name": "lemossilva/alarme-decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "alarme-decky-plugin-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

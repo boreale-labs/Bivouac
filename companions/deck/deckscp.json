@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckscp",
+  "name": "DeckSCP",
+  "summary": "Sends files to a computer through SCP",
+  "repository": {
+    "id": 686892415,
+    "name": "ArnonGuttel/decky-filetransfer-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckSCP.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true
+}

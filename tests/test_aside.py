@@ -1,4 +1,5 @@
 """What stands beside the catalogue: its sheets, what the daily run reads of them, and the site's two pages."""
+import gzip
 import json
 import tempfile
 import unittest
@@ -13,6 +14,8 @@ COMMON = {"schema": 1, "name": "Lantern", "summary": "Lights a lamp from afar", 
 MATE = {**COMMON, "id": "lantern", "repository": {"id": 8, "name": "someone/lantern"}, "serves": ["ps5"], "files": [{"runs_on": "windows", "file": "lantern-*.zip"}]}
 DRAFT = {**COMMON, "id": "spark", "name": "Spark", "repository": {"id": 9, "name": "someone/spark"}, "consoles": ["switch"], "missing": ["The light"],
          "quote": "nothing works yet", "source": "https://github.com/someone/spark#readme"}
+PLUGIN = {**COMMON, "id": "lamp-deck", "name": "Lamp Deck", "repository": {"id": 10, "name": "someone/lamp-deck"}, "serves": ["deck"], "category": "system",
+          "files": [{"runs_on": "deck", "file": "lamp-*.zip"}], "root": True, "store": True}
 SHEETS = {"companions": MATE, "lab": DRAFT}
 
 
@@ -30,6 +33,13 @@ class Sheets(unittest.TestCase):
     def test_good_ones(self):
         for part, sheet in SHEETS.items():
             self.assertEqual(aside.problems(part, sheet["id"], sheet), [], part)
+
+    def test_a_plugin_of_the_steam_deck(self):
+        self.assertEqual(aside.problems("companions", "lamp-deck", PLUGIN), [])
+        for change in ({"category": "toys"}, {"root": False}, {"store": "yes"}, {"serves": ["deck", "ps5"]}, {"serves": ["ps5"]}, {"serves": 3}):
+            self.assertTrue(aside.problems("companions", "lamp-deck", {**PLUGIN, **change}), change)
+        self.assertTrue(aside.problems("companions", "lamp-deck", {key: value for key, value in PLUGIN.items() if key != "category"}))
+        self.assertTrue(aside.problems("lab", "spark", {**DRAFT, "consoles": ["deck"]}))       # It is no console of the catalogue.
 
     def test_what_is_refused(self):
         changes = {"companions": ({"schema": 2}, {"id": "Lantern"}, {"summary": "Lights."}, {"serves": []}, {"serves": ["n64"]}, {"files": []}, {"files": [{"runs_on": "ps5"}]},
@@ -50,11 +60,35 @@ class Folder(unittest.TestCase):
 
     def put(self, **sheets):
         for part, sheet in sheets.items():
-            (self.root / part).mkdir(exist_ok=True)
-            (self.root / part / f"{sheet['id']}.json").write_text(json.dumps(sheet, indent=2) + "\n", encoding="utf-8")
+            folder = self.root / part / ("deck" if "category" in sheet else "")
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / f"{sheet['id']}.json").write_text(json.dumps(sheet, indent=2) + "\n", encoding="utf-8")
 
     def collect(self, answers: dict, last=None, refused=()):
-        return aside.collect(lambda names: {name: answers[name] for name in names if name in answers}, last or {}, set(refused), self.root)
+        return aside.collect(lambda names: {name: answers[name] for name in names if name in answers}, last or {}, set(refused), self.root)[:2]
+
+    def test_a_plugin_has_its_own_folder(self):
+        self.put(companions=PLUGIN)
+        self.assertEqual(aside.check({}, set(), self.root), [])
+        self.assertEqual([sheet["id"] for sheet in aside.load("companions", self.root)], ["lamp-deck"])
+        (self.root / "companions" / "deck" / "lamp-deck.json").rename(self.root / "companions" / "lamp-deck.json")
+        self.assertEqual(aside.check({}, set(), self.root), ["companions/lamp-deck.json: goes in companions/deck/"])
+
+    def test_an_id_is_used_once_in_both_folders(self):
+        self.put(companions=PLUGIN)
+        self.put(companions={**MATE, "id": "lamp-deck"})
+        self.assertEqual(len(aside.check({}, set(), self.root)), 1)
+
+    def test_only_what_is_due_is_asked_for(self):
+        self.put(companions=MATE, lab=DRAFT)
+        asked, before = [], {"companions": [{"id": "lantern", "name": "Before"}]}
+
+        def ask(names):
+            asked.extend(names)
+            return {"someone/spark": answer(DRAFT)}
+        index, wrong, looked, read = aside.collect(ask, before, set(), self.root, due=lambda wanted, had: [sheet for sheet in wanted if sheet["id"] not in had])
+        self.assertEqual((asked, wrong, [sheet["id"] for sheet in looked], [sheet["id"] for sheet in read]), (["someone/spark"], [], ["lab/spark"], ["lab/spark"]))
+        self.assertEqual((index["companions"], len(index["lab"])), (before["companions"], 1))
 
     def test_a_repository_has_one_sheet(self):
         self.put(**SHEETS)
@@ -102,8 +136,9 @@ class Folder(unittest.TestCase):
 class Pages(Building):
     def setUp(self):
         mate, _ = aside.facts("companions", {**MATE, "goes_with": ["lamp"]}, answer(MATE, release()))
+        plugin, _ = aside.facts("companions", PLUGIN, answer(PLUGIN, release(name="lamp-1.zip")))
         draft, _ = aside.facts("lab", DRAFT, answer(DRAFT, release()))
-        self.out = self.build(app(), companions=[mate], lab=[draft])
+        self.out = self.build(app(), companions=[mate, plugin], lab=[draft])
 
     def read(self, path: str) -> str:
         return (self.out / path).read_text(encoding="utf-8")
@@ -112,6 +147,15 @@ class Pages(Building):
         page = self.read("companions/index.html")
         for one in ('id="lantern"', "Windows", "PS5", 'href="https://github.com/someone/x/releases/download/v1/lantern-1.zip"', 'app/lamp/"'):
             self.assertIn(one, page)
+
+    def test_the_plugins_of_the_steam_deck_have_their_pages(self):
+        self.assertIn('companions/deck/"', self.read("companions/index.html"))
+        self.assertNotIn("Lamp Deck", self.read("companions/index.html"))
+        self.assertIn('companions/deck/system/#lamp-deck"', self.read("companions/deck/index.html"))
+        page = self.read("fr/companions/deck/system/index.html")
+        for one in ('id="lamp-deck"', "Depuis le magasin de Decky", "Administrateur (root)", "releases/download/v1/lamp-1.zip"):
+            self.assertIn(one, page)
+        self.assertIn("companions/deck/system/", "".join(gzip.decompress(path.read_bytes()).decode() for path in self.out.glob("sitemap-*.xml.gz")))
 
     def test_the_lab_downloads_nothing(self):
         page = self.read("lab/index.html")
@@ -125,11 +169,14 @@ class Pages(Building):
 
     def test_no_list_nor_source_holds_them(self):
         for path in (*self.out.rglob("api/1/*.json"), *self.out.rglob("rows.json"), *self.out.rglob("search/*.json")):
-            self.assertNotRegex(path.read_text(encoding="utf-8"), "someone/(lantern|spark)", str(path))
+            self.assertNotRegex(path.read_text(encoding="utf-8"), "someone/(lantern|spark|lamp-deck)", str(path))
 
     def test_an_index_without_them_has_empty_pages(self):
         out = self.build(app())
-        self.assertNotIn('class="aside"', (out / "companions" / "index.html").read_text(encoding="utf-8"))
+        page = (out / "companions" / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn('class="aside"', page)
+        self.assertNotIn("companions/deck/", page)
+        self.assertFalse((out / "companions" / "deck").exists())
 
 
 if __name__ == "__main__":

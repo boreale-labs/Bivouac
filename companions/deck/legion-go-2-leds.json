@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-go-2-leds",
+  "name": "Legion Go 2 LEDs",
+  "summary": "Controls the lights of the Legion Go 2",
+  "repository": {
+    "id": 1435140665,
+    "name": "WilliamG007/legion-go2-leds"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionGo2LEDs.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autosuspend",
+  "name": "AutoSuspend",
+  "summary": "Warns when the battery is low, then puts the console to sleep",
+  "repository": {
+    "id": 558222548,
+    "name": "jurassicplayer/decky-autosuspend"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-autosuspend.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

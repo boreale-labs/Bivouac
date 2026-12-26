@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-window-switcher",
+  "name": "decky-window-switcher",
+  "summary": "Switches between windows with the controller",
+  "repository": {
+    "id": 875381857,
+    "name": "voidiz/decky-window-switcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-window-switcher.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

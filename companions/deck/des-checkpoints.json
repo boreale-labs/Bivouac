@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "des-checkpoints",
+  "name": "DeS Checkpoints",
+  "summary": "Saves and restores progress in Demon's Souls",
+  "repository": {
+    "id": 1310346923,
+    "name": "marcodallagatta/decky-demons-souls-save-restore"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "demons-souls-checkpoints.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

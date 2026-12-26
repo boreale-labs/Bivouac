@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "waves",
+  "name": "Waves",
+  "summary": "Plays music files in game mode",
+  "repository": {
+    "id": 1498462119,
+    "name": "Aidem12/Waves"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Waves-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

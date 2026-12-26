@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wavesafe",
+  "name": "WaveSafe",
+  "summary": "Plays music files in game mode",
+  "repository": {
+    "id": 1268619324,
+    "name": "embergabor/wavesafe-deck-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WaveSafe.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "handheld-rgb",
+  "name": "Handheld RGB",
+  "summary": "Controls the lights of handheld consoles",
+  "repository": {
+    "id": 1338448485,
+    "name": "drewano/decky-handheld-rgb"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-rgb.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

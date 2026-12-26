@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckseinen",
+  "name": "DeckSeinen",
+  "summary": "Syncs saves with Google Drive, OneDrive and Dropbox",
+  "repository": {
+    "id": 1459310927,
+    "name": "Mrpapita2124/Deck-Seinen"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckSeinen-DeckyPlugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "know": "Its interface is in Spanish",
+  "root": true
+}

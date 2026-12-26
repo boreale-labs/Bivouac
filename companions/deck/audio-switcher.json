@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "audio-switcher",
+  "name": "Audio Switcher",
+  "summary": "Switches between audio outputs",
+  "repository": {
+    "id": 1325812134,
+    "name": "SethPDA/Decky-Audio-Switcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "audio-switcher-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "apps-manager",
+  "name": "Apps Manager",
+  "summary": "Updates Flatpak apps and AppImages from game mode",
+  "repository": {
+    "id": 1350605578,
+    "name": "moi952/decky-apps-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-apps-manager-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steam-diet",
+  "name": "Steam Diet",
+  "summary": "Finds and deletes Proton folders left by removed games",
+  "repository": {
+    "id": 1481385000,
+    "name": "kwaadrat/steam-diet"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steam-diet-*-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

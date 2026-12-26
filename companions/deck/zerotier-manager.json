@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zerotier-manager",
+  "name": "ZeroTier Manager",
+  "summary": "Joins and leaves ZeroTier networks",
+  "repository": {
+    "id": 1361521415,
+    "name": "WuKavin/decky-zerotier-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "zerotier-manager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

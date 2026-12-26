@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "battery-usage",
+  "name": "Battery Usage",
+  "summary": "Shows how much battery the last day used",
+  "repository": {
+    "id": 817362591,
+    "name": "maslomeister/decky-battery-usage"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Battery.Usage.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author no longer maintains it"
+}

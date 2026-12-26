@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-claude-tuxlux40",
+  "name": "decky-claude",
+  "summary": "Controls Claude Code from game mode",
+  "repository": {
+    "id": 1248552574,
+    "name": "TuxLux40/decky-claude"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-claude.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "truffle-proxy",
+  "name": "Truffle Proxy",
+  "summary": "Runs a VLESS proxy",
+  "repository": {
+    "id": 1507214695,
+    "name": "koffcheck/truffle-proxy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Truffle-Proxy-decky-stable-v97.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-game-profiles",
+  "name": "Decky Game Profiles",
+  "summary": "Changes power and upscaling on battery, plugged in or docked",
+  "repository": {
+    "id": 1476201040,
+    "name": "Antonioescp/decky-game-profiles"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-game-profiles-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

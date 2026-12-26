@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "amethyst-deploy",
+  "name": "Amethyst Deploy",
+  "summary": "Manages mods with Amethyst Mod Manager",
+  "repository": {
+    "id": 1426014332,
+    "name": "BradleySharp/amethyst-deploy-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "amethyst-deploy-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "Amethyst Mod Manager"
+}

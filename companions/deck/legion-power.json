@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "legion-power",
+  "name": "Legion Power",
+  "summary": "Battery alerts and charge limit for the Legion Go S",
+  "repository": {
+    "id": 1494515271,
+    "name": "RDeckard/decky-legion-power"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionPower-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

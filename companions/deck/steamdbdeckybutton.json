@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamdbdeckybutton",
+  "name": "steamdbDeckyButton",
+  "summary": "Adds a link to SteamDB price history on the store",
+  "repository": {
+    "id": 1181777434,
+    "name": "evkosenk/steamdbDeckyButton"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steamdbbutton-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ai-deck",
+  "name": "AI Deck",
+  "summary": "Finds values in a game's memory with the help of an AI",
+  "repository": {
+    "id": 1196929618,
+    "name": "leoredrum/Ai-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ai-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "root": true
+}

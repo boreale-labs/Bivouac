@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "heroic-library",
+  "name": "Heroic Library",
+  "summary": "Starts GOG and Epic games from Heroic",
+  "repository": {
+    "id": 1436169203,
+    "name": "fmenezes/decky-heroic"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-heroic.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "Heroic Games Launcher"
+}

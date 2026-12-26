@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-webdav",
+  "name": "decky-webdav",
+  "summary": "Copies game saves to a WebDAV server",
+  "repository": {
+    "id": 1495688483,
+    "name": "comeintome/decky-webdav"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-webdav-v1.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-dialogs",
+  "name": "Decky Dialogs",
+  "summary": "Shows messages and dialogs sent by scripts",
+  "repository": {
+    "id": 1402317978,
+    "name": "Lukaswnd/decky-dialogs"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-dialogs.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

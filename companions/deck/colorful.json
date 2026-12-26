@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "colorful",
+  "name": "Colorful",
+  "summary": "Shows pictures and play data next to the library",
+  "repository": {
+    "id": 1412982031,
+    "name": "cedricdelpoux/steam-deck-colorful"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Colorful.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

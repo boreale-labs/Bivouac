@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "proton-picker",
+  "name": "Proton Picker",
+  "summary": "Shows the state of Proton Picker",
+  "repository": {
+    "id": 1430440010,
+    "name": "Shadoww23/proton-picker-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ProtonPickerDecky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "Proton Picker"
+}

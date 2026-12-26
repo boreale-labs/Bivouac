@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glucose-dash",
+  "name": "Glucose Dash",
+  "summary": "Shows a blood sugar reading in the corner of the screen",
+  "repository": {
+    "id": 1504232428,
+    "name": "pablomuelascc/glucose-dash-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GlucoseDash-Decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "needs": "A connected glucose monitor"
+}

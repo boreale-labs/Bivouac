@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sweetspot",
+  "name": "SweetSpot",
+  "summary": "Finds the best settings of each game for the console",
+  "repository": {
+    "id": 1497436314,
+    "name": "Cenadros/sweetspot-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "sweetspot.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyfilebrowser",
+  "name": "DeckyFileBrowser",
+  "summary": "Opens the console's files in the browser of another device",
+  "repository": {
+    "id": 762250552,
+    "name": "heydemoura/decky-filebrowser-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyFileBrowser.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

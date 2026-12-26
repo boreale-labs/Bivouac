@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fnv-settings",
+  "name": "FNV Settings",
+  "summary": "Graphics settings of Fallout: New Vegas in game mode",
+  "repository": {
+    "id": 1447482628,
+    "name": "qahtni/decky-fnv-settings"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "fnv-settings.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

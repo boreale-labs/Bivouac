@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steamy-power",
+  "name": "Steamy Power",
+  "summary": "Fan and power settings for consoles",
+  "repository": {
+    "id": 1506350870,
+    "name": "BryanPuckettGH/steamy-power"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamyPower.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

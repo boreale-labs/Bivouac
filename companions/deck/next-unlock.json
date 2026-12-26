@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "next-unlock",
+  "name": "Next Unlock",
+  "summary": "Suggests which achievement to unlock next",
+  "repository": {
+    "id": 1369610836,
+    "name": "vlmaier/next-unlock"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "next-unlock.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

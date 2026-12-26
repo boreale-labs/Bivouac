@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xmdeck",
+  "name": "XMDeck",
+  "summary": "Controls Sony WH-1000XM and WF-1000XM headphones",
+  "repository": {
+    "id": 1382251604,
+    "name": "PrivateiFox/XMDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "XMDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

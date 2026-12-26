@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-llm",
+  "name": "Decky LLM",
+  "summary": "Answers questions about the running game with an AI",
+  "repository": {
+    "id": 1311973353,
+    "name": "tetractius/Decky-LLM"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-llm.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

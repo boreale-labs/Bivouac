@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-mod-manager-oneimado",
+  "name": "Decky Mod Manager",
+  "summary": "Manages mods for GTA IV",
+  "repository": {
+    "id": 1477699362,
+    "name": "OneimadO/decky-mod-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Mod-Manager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Its interface is in French"
+}

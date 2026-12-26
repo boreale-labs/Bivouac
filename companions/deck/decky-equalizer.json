@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-equalizer",
+  "name": "Decky Equalizer",
+  "summary": "Equalizer for the sound of the whole system",
+  "repository": {
+    "id": 1340924677,
+    "name": "dlavia/decky-equalizer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-equalizer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

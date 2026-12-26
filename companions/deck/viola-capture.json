@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "viola-capture",
+  "name": "VIOLA Capture",
+  "summary": "Sends the game's picture to the VIOLA video mixer",
+  "repository": {
+    "id": 1510351449,
+    "name": "loreska/VIOLA-Capture-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "viola-capture-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "needs": "VIOLA"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-disk-doctor",
+  "name": "Decky Disk Doctor",
+  "summary": "Shows what fills the disk and cleans it",
+  "repository": {
+    "id": 1473331196,
+    "name": "nch0083/decky-disk-doctor"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyDiskDoctor-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true
+}

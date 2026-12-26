@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deck-unlock-guard",
+  "name": "Deck Unlock Guard",
+  "summary": "Warns when power settings of the BIOS were lost",
+  "repository": {
+    "id": 1498166625,
+    "name": "padok/decky-unlock-guard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-unlock-guard.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author says to use it at one's own risk",
+  "root": true
+}

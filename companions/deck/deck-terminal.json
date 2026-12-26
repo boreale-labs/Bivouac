@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-terminal",
+  "name": "Deck Terminal",
+  "summary": "Full-screen terminal made for the controller",
+  "repository": {
+    "id": 1494514807,
+    "name": "Sethndd/deck-terminal"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-terminal-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

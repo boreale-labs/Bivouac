@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sideloader",
+  "name": "Sideloader",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "repository": {
+    "id": 1434308978,
+    "name": "ZacharyQin/decky-sideloader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-sideloader-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flatpakupdater",
+  "name": "FlatpakUpdater",
+  "summary": "Updates Flatpak apps from game mode",
+  "repository": {
+    "id": 560974522,
+    "name": "0xD34D/FlatpakUpdater"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FlatpakUpdater_*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

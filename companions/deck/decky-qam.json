@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-qam",
+  "name": "decky-QAM",
+  "summary": "Opens the quick access menu from a back button",
+  "repository": {
+    "id": 1255049754,
+    "name": "nphil/decky-QAM"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-QAM.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

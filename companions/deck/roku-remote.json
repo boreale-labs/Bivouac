@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "roku-remote",
+  "name": "Roku Remote",
+  "summary": "Controls a Roku TV",
+  "repository": {
+    "id": 1324600059,
+    "name": "UnforgettableJuan/Decky-Roku-Remote"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Roku-Remote-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cec-volume-osd",
+  "name": "CEC Volume OSD",
+  "summary": "Shows the volume of a TV or amplifier over the game",
+  "repository": {
+    "id": 1341195311,
+    "name": "enjihn/cec-volume-osd-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "cec-volume-osd-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

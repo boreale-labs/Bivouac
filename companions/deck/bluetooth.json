@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bluetooth",
+  "name": "Bluetooth",
+  "summary": "Connects paired Bluetooth devices quickly",
+  "repository": {
+    "id": 484863659,
+    "name": "Outpox/Bluetooth"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Bluetooth-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "store": true
+}

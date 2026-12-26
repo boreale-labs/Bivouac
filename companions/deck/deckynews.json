@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckynews",
+  "name": "DeckyNews",
+  "summary": "Reads gaming news, even offline",
+  "repository": {
+    "id": 1153485509,
+    "name": "th3pajay/DeckyNews"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyNews-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

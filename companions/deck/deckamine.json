@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckamine",
+  "name": "Deckamine",
+  "summary": "Shows moving dots that follow the console's motion, against motion sickness",
+  "repository": {
+    "id": 1388522673,
+    "name": "elyarim/Deckamine"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckamine.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "store": true
+}

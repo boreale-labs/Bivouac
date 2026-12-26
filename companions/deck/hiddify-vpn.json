@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hiddify-vpn",
+  "name": "Hiddify VPN",
+  "summary": "Controls the Hiddify VPN",
+  "repository": {
+    "id": 1188219857,
+    "name": "b-ostrov/decky-hiddify"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-hiddify-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "Hiddify"
+}

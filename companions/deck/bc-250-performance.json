@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bc-250-performance",
+  "name": "BC-250 Performance",
+  "summary": "Sets the graphics clock of a BC-250 board",
+  "repository": {
+    "id": 1273012501,
+    "name": "mix3d/bc250-perf-profile-switcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "bc250-power.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

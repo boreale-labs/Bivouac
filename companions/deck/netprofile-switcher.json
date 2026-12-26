@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "netprofile-switcher",
+  "name": "NetProfile Switcher",
+  "summary": "Switches between saved network settings",
+  "repository": {
+    "id": 1248091719,
+    "name": "sixiaolong1117/NetProfile-Switcher-for-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NetProfile.Switcher.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

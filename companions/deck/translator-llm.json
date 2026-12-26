@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "translator-llm",
+  "name": "Translator LLM",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1193871548,
+    "name": "worldnine/Decky-Translator-LLM"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Translator.LLM.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nolag",
+  "name": "NoLag",
+  "summary": "Lowers delay with Mudfish and Wi-Fi settings",
+  "repository": {
+    "id": 1457232754,
+    "name": "Havok027/NoLag"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NoLag-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its interface is in Portuguese",
+  "root": true
+}

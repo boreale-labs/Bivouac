@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckwarden",
+  "name": "DeckWarden",
+  "summary": "Opens the passwords of a Vaultwarden server",
+  "repository": {
+    "id": 1457002020,
+    "name": "nithou/deckwarden"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckWarden.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "A Vaultwarden server"
+}

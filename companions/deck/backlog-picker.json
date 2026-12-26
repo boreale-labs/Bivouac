@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "backlog-picker",
+  "name": "Backlog Picker",
+  "summary": "Picks a random game that was never finished",
+  "repository": {
+    "id": 1224198916,
+    "name": "babi723/decky-backlog-picker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-backlog-picker-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

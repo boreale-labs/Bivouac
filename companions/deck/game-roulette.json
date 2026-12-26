@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-roulette",
+  "name": "Game Roulette",
+  "summary": "Picks a random game from the library",
+  "repository": {
+    "id": 1308155181,
+    "name": "ayrshirepixels/game-roulette"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "game-roulette-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

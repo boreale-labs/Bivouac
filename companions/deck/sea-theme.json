@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sea-theme",
+  "name": "sea_theme",
+  "summary": "Keeps CSS Loader themes working after a Steam update",
+  "repository": {
+    "id": 1510903505,
+    "name": "seatann-dev/sea_theme"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "sea_theme-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

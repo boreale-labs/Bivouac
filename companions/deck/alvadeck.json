@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "alvadeck",
+  "name": "AlvaDeck",
+  "summary": "Shares screenshots and achievements on Alvanista",
+  "repository": {
+    "id": 1487677135,
+    "name": "TellurianCorp/alvadeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AlvaDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "An Alvanista account"
+}

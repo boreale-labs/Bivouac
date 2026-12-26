@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-optiscaler-n1ckmp3",
+  "name": "Decky OptiScaler",
+  "summary": "Adds OptiScaler to games, for upscaling and frame generation",
+  "repository": {
+    "id": 1428238144,
+    "name": "n1ckmp3/decky-optiscaler"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-OptiScaler-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

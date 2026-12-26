@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dont-dimmadeck",
+  "name": "Don't Dimmadeck",
+  "summary": "Keeps the screen on while chosen apps run",
+  "repository": {
+    "id": 921828112,
+    "name": "JaxonWright/decky-dont-dimmadeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "dont-dimmadeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

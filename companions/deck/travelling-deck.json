@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "travelling-deck",
+  "name": "Travelling Deck",
+  "summary": "Shows a virtual horizon against motion sickness",
+  "repository": {
+    "id": 1323422707,
+    "name": "cernoh/travelling-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "travelling-deck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jarngrip",
+  "name": "JarnGrip",
+  "summary": "Turns the second screen of the AYN Thor into a control pad",
+  "repository": {
+    "id": 1420668091,
+    "name": "Zensenshi/JarnGrip"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "JarnGrip-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its author says to use it at one's own risk"
+}

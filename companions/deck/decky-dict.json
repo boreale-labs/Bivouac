@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-dict",
+  "name": "Decky Dict",
+  "summary": "Dictionary for learning a language while playing",
+  "repository": {
+    "id": 562252992,
+    "name": "zdcthomas/decky_dict"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Dict-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "root": true
+}

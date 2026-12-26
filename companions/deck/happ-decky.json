@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "happ-decky",
+  "name": "Happ Decky",
+  "summary": "Controls the Happ VPN app",
+  "repository": {
+    "id": 1510612631,
+    "name": "dredodel/Happ-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HappDecky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

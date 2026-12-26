@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-glance-shak18",
+  "name": "Game Glance",
+  "summary": "Shows large pictures, play times and descriptions on game pages",
+  "repository": {
+    "id": 1409021492,
+    "name": "shak18/game-glance"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "glance-library.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

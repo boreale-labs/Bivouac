@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gc-deck",
+  "name": "GC Deck",
+  "summary": "Downloads trainers and starts them with their game",
+  "repository": {
+    "id": 1298515122,
+    "name": "hikoxy/game-cheats-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "game-cheats-deck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Not for online games: changing memory there can get a player banned"
+}

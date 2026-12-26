@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "start-in-library",
+  "name": "Start In Library",
+  "summary": "Opens the library when Steam starts",
+  "repository": {
+    "id": 1200676891,
+    "name": "hyprlande/decky_boot_into_library_plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky_boot_into_library_plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true
+}

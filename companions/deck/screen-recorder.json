@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "screen-recorder",
+  "name": "Screen Recorder",
+  "summary": "Records the screen while a game runs",
+  "repository": {
+    "id": 1463139764,
+    "name": "gomburger/decky-screen-recorder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-screen-recorder-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "know": "Its author warns that unplugging the drive while recording can damage the recording",
+  "root": true
+}

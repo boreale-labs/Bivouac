@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-jisho",
+  "name": "Decky Jisho",
+  "summary": "Reads Japanese text on the screen and looks it up",
+  "repository": {
+    "id": 963816144,
+    "name": "IktaS/deck-jisho"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.Jisho.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

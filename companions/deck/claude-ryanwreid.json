@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "claude-ryanwreid",
+  "name": "Claude",
+  "summary": "Controls Claude Code from game mode",
+  "repository": {
+    "id": 1409229714,
+    "name": "RyanWReid/claude-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "claude-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

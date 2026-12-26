@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decksweep",
+  "name": "DeckSweep",
+  "summary": "Closes frozen games and what they leave running",
+  "repository": {
+    "id": 1497033872,
+    "name": "Aidem12/DeckSweep"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckSweep-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

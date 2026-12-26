@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "time-changer",
+  "name": "Time Changer",
+  "summary": "Changes the date and time of the system",
+  "repository": {
+    "id": 1412432094,
+    "name": "nanwangjkl/decky-time-changer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-time-changer-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author says to use it at one's own risk",
+  "root": true
+}

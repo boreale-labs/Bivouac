@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyeq",
+  "name": "DeckyEQ",
+  "summary": "Equalizer for the sound of the whole system",
+  "repository": {
+    "id": 1360594035,
+    "name": "Rayekkk/DeckyEQ"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyEQ-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

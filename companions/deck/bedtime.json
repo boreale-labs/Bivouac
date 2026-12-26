@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bedtime",
+  "name": "Bedtime",
+  "summary": "Stops games at a bedtime set from a phone",
+  "repository": {
+    "id": 1465569241,
+    "name": "paulmiro/decky-bedtime"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-bedtime-decky-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

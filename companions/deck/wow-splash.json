@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wow-splash",
+  "name": "WoW Splash",
+  "summary": "Hides the windows that open before World of Warcraft",
+  "repository": {
+    "id": 1469972560,
+    "name": "AstroPhyzix/wow-splash"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "wow-splash.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -501,7 +501,7 @@ def complete(found: list[dict], wanted: list[dict], before: dict[str, dict], tod
 def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None, before: dict[str, dict], now: datetime.datetime,
         read: dict[str, dict] | None = None) -> None:
     """The files of a run, but the pictures. `before` is the last run's homebrews, `asked` how many sheets there are, `read` what this run read."""
-    listed = {app["id"] for app in index["apps"]}
+    listed = {app["id"] for app in index["apps"]} | {f"{part}/{one['id']}" for part in aside.PARTS for one in index.get(part, [])}
     write(out / "index.json", index)
     write(out / "report.json", {"schema": SCHEMA, "date": index["date"], "sheets": asked, "problems": wrong,
                                  "read": {name: one for name, one in sorted({**reading(last), **(read or {})}.items()) if name in listed}})
@@ -576,9 +576,17 @@ def main() -> int:
     options.out.mkdir(parents=True, exist_ok=True)
     if (made / "pictures").is_dir():
         shutil.copytree(made / "pictures", options.out / "pictures", dirs_exist_ok=True)
-    beside, unsure = aside.collect(repositories, whole(options.last), refused) if not options.only else ({}, [])
+    beside = {}
+    if not options.only:
+        # The companions and the lab are read as the homebrews are: after a merge, only what changed.
+        beside, unsure, looked, answered = aside.collect(lambda names: repositories(names, releases=aside.RELEASES, size=aside.BATCH), whole(options.last), refused,
+                                                         due=lambda those, had: first(those, had, reading(options.last), since))
+        print(f"{len(looked)} projects beside the catalogue to read, {len(answered)} read")
+        read |= {sheet["id"]: {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "sheet": digest(sheet)} for sheet in answered}
+        there, looked = {f"{part}/{one['id']}" for part, those in beside.items() for one in those}, {sheet["id"] for sheet in looked}
+        wrong += unsure + [problem for name, problem in previous(options.last, "report.json", "problems").items() if name in there - looked]
     day = whole(options.last)["date"] if changed else today         # The day of the last scheduled run.
-    put(options.out, {"schema": SCHEMA, "date": day, "apps": found, **beside}, len(wanted), wrong + unsure, options.last, before, now, read)
+    put(options.out, {"schema": SCHEMA, "date": day, "apps": found, **beside}, len(wanted), wrong, options.last, before, now, read)
     return 1 if options.only and wrong else 0
 
 

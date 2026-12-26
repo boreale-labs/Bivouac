@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "controller-tools",
+  "name": "Controller Tools",
+  "summary": "Shows the battery of connected controllers",
+  "repository": {
+    "id": 580894669,
+    "name": "jfernandez/ControllerTools"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its author no longer maintains it",
+  "store": true
+}

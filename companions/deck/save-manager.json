@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "save-manager",
+  "name": "Save Manager",
+  "summary": "Stores saves and loads them again",
+  "repository": {
+    "id": 780846211,
+    "name": "SDH-Stewardship/decky-save-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "root": true,
+  "store": true
+}

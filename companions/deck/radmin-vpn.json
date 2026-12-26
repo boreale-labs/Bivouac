@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "radmin-vpn",
+  "name": "Radmin VPN",
+  "summary": "Starts and stops the Radmin VPN",
+  "repository": {
+    "id": 1447880249,
+    "name": "Buly-dog/radmin-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Radmin-VPN-*-Decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its interface is in Russian",
+  "root": true
+}

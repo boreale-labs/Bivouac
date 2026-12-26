@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hltb-for-deck-morwy",
+  "name": "HLTB for Deck",
+  "summary": "Shows how long each game takes, from HowLongToBeat",
+  "repository": {
+    "id": 903325578,
+    "name": "morwy/hltb-for-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "hltb-for-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

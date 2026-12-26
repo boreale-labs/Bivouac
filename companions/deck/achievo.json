@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "achievo",
+  "name": "Achievo",
+  "summary": "Changes the look of achievement notifications",
+  "repository": {
+    "id": 1432829450,
+    "name": "kromossomom-debug/decky-achievo"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "achievo.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

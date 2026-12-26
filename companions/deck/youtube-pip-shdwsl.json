@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "youtube-pip-shdwsl",
+  "name": "YouTube PiP",
+  "summary": "Plays YouTube in a small window over the game",
+  "repository": {
+    "id": 1449457856,
+    "name": "shdwsl/decky-youtube-pip"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "youtube-pip.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

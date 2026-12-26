@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-center",
+  "name": "Legion Center",
+  "summary": "Power, fan, light and button settings for the Legion Go",
+  "repository": {
+    "id": 1322422275,
+    "name": "InnoVision-Games/legion-center"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionCenter-*.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

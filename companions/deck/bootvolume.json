@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bootvolume",
+  "name": "BootVolume",
+  "summary": "Lowers the volume of the startup animation",
+  "repository": {
+    "id": 1401243535,
+    "name": "branchingjade/boot-volume"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "BootVolume.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

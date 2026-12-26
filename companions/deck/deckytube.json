@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckytube",
+  "name": "DeckyTube",
+  "summary": "Plays YouTube in a small window over the game",
+  "repository": {
+    "id": 1497685467,
+    "name": "vTorex/DeckyTube"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyTube-V1.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

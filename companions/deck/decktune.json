@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decktune",
+  "name": "DeckTune",
+  "summary": "Finds game settings that suit the battery",
+  "repository": {
+    "id": 1494027875,
+    "name": "pchelekx/DeckTune"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckTune.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

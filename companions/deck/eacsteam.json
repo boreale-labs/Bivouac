@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "eacsteam",
+  "name": "eacsteam",
+  "summary": "Starts SteamOS with Secure Boot, for games that ask for it",
+  "repository": {
+    "id": 1495317029,
+    "name": "decky-slopware/eacsteam-boot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "eacsteam-*-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

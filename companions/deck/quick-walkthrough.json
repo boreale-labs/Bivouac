@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "quick-walkthrough",
+  "name": "Quick Walkthrough",
+  "summary": "Finds game guides on the web and translates them",
+  "repository": {
+    "id": 1472844886,
+    "name": "vumaquan/decky-quick-walkthrough"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-quick-walkthrough-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

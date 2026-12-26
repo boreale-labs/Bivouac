@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "docky",
+  "name": "Docky",
+  "summary": "Runs actions by itself when docking, charging or starting up",
+  "repository": {
+    "id": 1278734501,
+    "name": "datbird/docky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Docky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

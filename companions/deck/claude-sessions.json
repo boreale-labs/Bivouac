@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "claude-sessions",
+  "name": "Claude Sessions",
+  "summary": "Controls Claude Code from game mode",
+  "repository": {
+    "id": 1416163063,
+    "name": "brunoccst/claude-decky-loader-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "claude-sessions.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

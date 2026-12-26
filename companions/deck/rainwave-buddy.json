@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rainwave-buddy",
+  "name": "RainWave Buddy",
+  "summary": "Plays Rainwave web radio",
+  "repository": {
+    "id": 1168849121,
+    "name": "BrenticusMaximus/RainWaveBuddy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RainWaveBuddy-build-2026-02-26-235208-EST.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

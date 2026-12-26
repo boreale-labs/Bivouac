@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "helix-deck",
+  "name": "Helix Deck",
+  "summary": "Sets up HelixSR upscaling for each game",
+  "repository": {
+    "id": 1412479601,
+    "name": "ks692/dlss-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HelixDeck-v*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

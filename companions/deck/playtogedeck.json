@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "playtogedeck",
+  "name": "PlayTogedeck",
+  "summary": "Lets a friend join a game on the console through the internet",
+  "repository": {
+    "id": 1484834950,
+    "name": "m-kiszka/play-togedeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PlayTogedeck-[0-9]*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyscaler",
+  "name": "DeckyScaler",
+  "summary": "Manages upscaling, frame generation and Proton for games",
+  "repository": {
+    "id": 1430233875,
+    "name": "arttttt/DeckyScaler"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyScaler-cb1bd5d.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

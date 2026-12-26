@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "moddy",
+  "name": "Moddy",
+  "summary": "Installs and manages mods for several games",
+  "repository": {
+    "id": 1255326198,
+    "name": "FunkyByte1/Moddy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "moddy-nightly-d24d8a1.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Its author says to use it at one's own risk"
+}

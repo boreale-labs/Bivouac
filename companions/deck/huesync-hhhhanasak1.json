@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "huesync-hhhhanasak1",
+  "name": "HueSync",
+  "summary": "Controls the lights of handheld consoles",
+  "repository": {
+    "id": 1378293369,
+    "name": "HHHHanasak1/HueSync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "huesync-oxp3.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

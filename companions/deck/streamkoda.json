@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "streamkoda",
+  "name": "StreamKoda",
+  "summary": "Streams a game already installed on another Steam machine",
+  "repository": {
+    "id": 1344275304,
+    "name": "JustAChucklin/StreamKoda"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "stream-koda.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

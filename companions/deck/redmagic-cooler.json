@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "redmagic-cooler",
+  "name": "REDMAGIC Cooler",
+  "summary": "Controls REDMAGIC phone coolers over Bluetooth",
+  "repository": {
+    "id": 1482255916,
+    "name": "xuao125/decky-redmagic-cooler"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-redmagic-cooler.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

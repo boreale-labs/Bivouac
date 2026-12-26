@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openrac-install-links",
+  "name": "OpenRAC Install Links",
+  "summary": "Makes the install buttons of openrac.dev work",
+  "repository": {
+    "id": 1495650150,
+    "name": "qwrwed/openrac-steam-links"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "openrac-install-links.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "The OpenRAC launcher"
+}

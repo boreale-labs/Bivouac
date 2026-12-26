@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-glass",
+  "name": "Decky Glass",
+  "summary": "Adds RetroArch picture filters to the whole screen",
+  "repository": {
+    "id": 1447213580,
+    "name": "lumen-tools/Decky-Glass"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Glass-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

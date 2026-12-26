@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "reshadeck-mspeedo",
+  "name": "Reshadeck",
+  "summary": "Adds ReShade effects to games",
+  "repository": {
+    "id": 1007122230,
+    "name": "mspeedo/Reshadeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "reshadeck_v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "live-translator",
+  "name": "Live Translator",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1470863404,
+    "name": "Veter1904/decky-live-translator"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Live-Translator-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

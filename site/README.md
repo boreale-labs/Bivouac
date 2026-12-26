@@ -31,7 +31,8 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
-| `aside.html`, `assets/aside.css` | the two pages beside the catalogue: the companions, which run on something else than a console, and the lab |
+| `aside.html`, `assets/aside.css` | the pages beside the catalogue: the companions, which run on something else than a console, the lab, and the Steam Deck's plugins for one purpose |
+| `plugins.html` | the Steam Deck's plugins, at `companions/deck/`: by purpose, then every name |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter: the authors, a console's homebrews |
 | `assets/news.js` | the news: their filters, and an author's notes when they are asked for |

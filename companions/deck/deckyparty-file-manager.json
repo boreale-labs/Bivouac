@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyparty-file-manager",
+  "name": "DeckyParty File Manager",
+  "summary": "Runs a copyparty file server on the console",
+  "repository": {
+    "id": 1113242095,
+    "name": "39sdev/Decky-CP"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "audio-bridge",
+  "name": "Audio Bridge",
+  "summary": "Sends the sound of the console to a computer",
+  "repository": {
+    "id": 1473694966,
+    "name": "60plus/Decky-AudioBridge"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AudioBridge-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

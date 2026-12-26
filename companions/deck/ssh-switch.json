@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ssh-switch",
+  "name": "SSH Switch",
+  "summary": "Turns remote access by SSH on and off",
+  "repository": {
+    "id": 1368647063,
+    "name": "nicholasyoannou/decky-ssh-switch"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ssh-switch-[0-9]*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

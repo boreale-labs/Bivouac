@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "moonbeam",
+  "name": "Moonbeam",
+  "summary": "Streams a computer's games from their Steam page",
+  "repository": {
+    "id": 1399283366,
+    "name": "Sabissimo/decky-moonbeam"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-moonbeam.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "needs": "Moonlight"
+}

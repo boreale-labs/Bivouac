@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mumble",
+  "name": "Mumble",
+  "summary": "Joins Mumble voice chat",
+  "repository": {
+    "id": 625711260,
+    "name": "manbearpig3130/deckyble"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "mumble-deck-v01.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

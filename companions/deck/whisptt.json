@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "whisptt",
+  "name": "WhisPTT",
+  "summary": "Types what the player says out loud",
+  "repository": {
+    "id": 1275638804,
+    "name": "PsykomantaBrain/WhisPTT"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WhisPTT.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "An OpenAI API key",
+  "root": true
+}

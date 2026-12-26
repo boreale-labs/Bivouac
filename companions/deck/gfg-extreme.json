@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gfg-extreme",
+  "name": "GFG Extreme",
+  "summary": "Adds frame generation and a power limiter to games",
+  "repository": {
+    "id": 1402559491,
+    "name": "wavessevaw/GFG-Extreme"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GFG-Eclipse-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "root": true
+}

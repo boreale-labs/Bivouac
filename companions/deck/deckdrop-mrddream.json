@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckdrop-mrddream",
+  "name": "DeckDrop",
+  "summary": "Moves files between the console, other devices and servers",
+  "repository": {
+    "id": 1499503315,
+    "name": "MrDDream/DeckDrop"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckDrop-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

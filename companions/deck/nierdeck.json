@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nierdeck",
+  "name": "NieRDeck",
+  "summary": "Launcher in the style of NieR:Automata's menus",
+  "repository": {
+    "id": 1426912237,
+    "name": "Farfaboulette7/NieR-UI"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NieRDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

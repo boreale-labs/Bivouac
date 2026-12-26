@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ror-phone-music",
+  "name": "Ror Phone Music",
+  "summary": "Plays music sent from a phone over Wi-Fi",
+  "repository": {
+    "id": 1504813812,
+    "name": "Rorenheim/ror-phone-music"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ror-phone-music-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

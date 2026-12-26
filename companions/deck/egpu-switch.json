@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "egpu-switch",
+  "name": "eGPU-Switch",
+  "summary": "Switches between an external graphics card and the built-in one",
+  "repository": {
+    "id": 1295737556,
+    "name": "TiPSilva/egpu-switch"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "egpu-switch.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author now points to Yby eGPU instead",
+  "root": true
+}

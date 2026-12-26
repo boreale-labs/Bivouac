@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nintendo-music-unofficial",
+  "name": "Nintendo Music (unofficial)",
+  "summary": "Plays Nintendo Music while a game runs",
+  "repository": {
+    "id": 1506917948,
+    "name": "Zgn-Bhr/decky-nintendo-music"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-nintendo-music.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}
