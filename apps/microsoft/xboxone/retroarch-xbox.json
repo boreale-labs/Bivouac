@@ -19,9 +19,15 @@
     {
       "console": "xboxone",
       "file": "RetroArch-SeriesConsoles.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "RetroArch-XboxOne.appx, RetroArch-SeriesConsoles.appx"
+      }
     }
   ],
+  "know": "For an Xbox One, take RetroArch-XboxOne.appx, in the same release.",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "054ecb461c0d560cd657ca3edd2eb4c5f9ac86bd",

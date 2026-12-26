@@ -17,6 +17,8 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
 # The folders of apps/: a family, then a console.
 FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
+# The models of a console a file can be for alone. One is added here when a sheet needs it.
+MODELS = {"xboxone": {"one": "Xbox One", "series": "Xbox Series"}}
 # What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py, tools/wii.py and tools/xbox.py check it).
 KINDS = {"n3ds": ("cia", "3dsx", "3gx", "firm"), "nds": ("nds",), "wiiu": ("wuhb", "rpx", "hbl", "wps", "wms", "wup"), "wii": ("dol", "wad"),
          "ps3": ("pkg", "self", "sprx", "app", "bin", "data"), "psp": ("pbp", "prx", "data"),
@@ -105,6 +107,11 @@ def withdrawn(root: Path = ROOT) -> set[int]:
 
 def line(value, longest: int) -> bool:
     return isinstance(value, str) and 0 < len(value) <= longest and value == value.strip() and "\n" not in value and not ADDRESS.search(value)
+
+
+def model(value, console: str) -> bool:
+    return (isinstance(value, dict) and set(value) == {"name", "how", "source"} and value["name"] in MODELS.get(console, {})
+            and value["how"] in ("only", "made") and line(value["source"], KNOW))
 
 
 def firmware(value) -> bool:
@@ -238,12 +245,14 @@ def problems(name: str, sheet: dict) -> list[str]:
     if not isinstance(files, list) or not files:
         return wrong + ["`files` must name at least one release file"]
     for entry in files:
-        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware", "install"}:
-            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs`, `firmware` and `install`")
+        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware", "model", "install"}:
+            wrong.append("each of `files` is {console, file} and maybe `kind`, `programs`, `firmware`, `model` and `install`")
         elif entry["console"] not in CONSOLES or not isinstance(entry["file"], str) or not isinstance(entry.get("programs", ""), str):
             wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
             wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
+        elif "model" in entry and not model(entry["model"], entry["console"]):
+            wrong.append("a file's `model` is {name, how, source}: one of its console's MODELS (tools/sheets.py), `only` or `made`, and the author's sentence")
         elif "install" in entry and (entry["console"] not in source.CARDS or source.install(plain(entry["install"]), entry["console"]) or entry["install"]["how"] not in source.WAYS):
             wrong.append("a file's `install` is {how, to} or {how, from, to, take} (docs/source.md), for a Switch only, and as its author's manual says")
         elif entry.get("kind") not in KINDS.get(entry["console"], (None,)):

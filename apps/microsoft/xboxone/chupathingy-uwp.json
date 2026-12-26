@@ -16,10 +16,15 @@
     {
       "console": "xboxone",
       "file": "Warthog-UWP-x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Warthog UWP brings the Warthog and ChupathingyCE game code to Xbox Series consoles in Developer Mode."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and the user's own copy of the computer version of Halo",
+  "needs": "The user's own copy of the computer version of Halo",
   "warns": [
     "game"
   ],

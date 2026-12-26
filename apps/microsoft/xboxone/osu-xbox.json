@@ -15,10 +15,14 @@
     {
       "console": "xboxone",
       "file": "UwpOsu-*-MsId.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "An unofficial port bringing osu!lazer to Xbox Series X|S using UWP technologies."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "ccf0cf0f3d56ca5e409aff00c834e3137c2ae683",

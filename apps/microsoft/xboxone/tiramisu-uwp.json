@@ -15,10 +15,15 @@
     {
       "console": "xboxone",
       "file": "Tiramisu.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Run PC games on Xbox Series X|S — natively, in Dev Mode."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and the user's own Windows games",
+  "needs": "The user's own Windows games",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "1d8a6eb5143503fbe8b3abfd4b5678b7c2c4abaa",

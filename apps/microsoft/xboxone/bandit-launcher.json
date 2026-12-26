@@ -16,7 +16,12 @@
     {
       "console": "xboxone",
       "file": "BanditLauncherNative-nightly.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "Xbox One, Xbox One S and Xbox One X are not supported. Both launcher builds are for Xbox Series S and Xbox Series X only."
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and an account that owns Minecraft: Java Edition",

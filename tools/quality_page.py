@@ -9,7 +9,7 @@ import quality
 import sheets
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import GITHUB, day, fold, limits, link, marks, number, out_of, rank, said, text, when
+from site_parts import GITHUB, day, fold, limits, link, marks, newest, number, out_of, rank, said, text, when
 
 SIGNS = {"met": '<path d="M4 10.5l4 4 8-9"/>', "missing": '<path d="M5 5l10 10M15 5L5 15"/>', "exempt": '<path d="M4 10h12"/>',
          "unknown": '<path d="M6.5 7.5a3.5 3.5 0 1 1 5.2 3.1c-1.1.6-1.7 1.2-1.7 2.4"/><path d="M10 16.4v.2"/>'}
@@ -135,6 +135,15 @@ def filters(apps: list, catalog: dict) -> str:
     names = [(at, catalog[f"grade_{at + 2}"]) for at in range(1, len(quality.LEVELS))]
     return (choice("level", catalog["qual_word"], [("", catalog["flt_all"]), *((at, catalog["flt_from"].replace("{level}", name) if at < 3 else name) for at, name in names)])
             + choice("does", catalog["toc_console"], [("", catalog["flt_all"]), ("files", catalog["flt_files"]), ("deep", catalog["deep_mark"])]))
+
+
+def models(apps: list, console: str, catalog: dict) -> str:
+    """For the models of a console: what is not kept for another one, then what is made for it. A choice that changes nothing is not there."""
+    found = [one for app in apps if (one := newest(app, console).get("model"))]
+    names = sheets.MODELS.get(console, {}).items()
+    options = [(key, catalog["model_for"].replace("{model}", name)) for key, name in names if any(one["how"] == "only" and one["name"] != key for one in found)]
+    options += [(f"made-{key}", catalog["model_made"].replace("{model}", name)) for key, name in names if any(one["name"] == key for one in found)]
+    return choice("model", catalog["model_label"], [("", catalog["flt_all"]), *options]) if options else ""
 
 
 def sorts(apps: list, catalog: dict) -> str:

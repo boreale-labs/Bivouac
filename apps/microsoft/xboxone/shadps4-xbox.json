@@ -12,10 +12,14 @@
     {
       "console": "xboxone",
       "file": "shadPS4-Xbox_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "running PS4 games on a Series X"
+      }
     }
   ],
-  "needs": "An Xbox Series X or S",
   "warns": [
     "emulates"
   ],

@@ -15,9 +15,13 @@
     {
       "console": "xboxone",
       "file": "XgpuE0_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Native GPU trainer for FloppyLM, running on a retail Xbox Series S."
+      }
     }
   ],
-  "needs": "An Xbox Series S",
   "reviewed": "2026-12-26"
 }

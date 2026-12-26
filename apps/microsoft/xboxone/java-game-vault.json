@@ -16,7 +16,12 @@
     {
       "console": "xboxone",
       "file": "JavaForGameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "Requirements: Xbox Series X|S in Dev Mode with Game Vault"
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and Game Vault",

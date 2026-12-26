@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "vitox-*.zip",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Vitox is a PlayStation Vita runtime for the Xbox Series X|S (Developer Mode)."
+      }
     }
   ],
   "reviewed": "2026-12-26",

@@ -171,7 +171,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["apps_for"].replace("{console}", CONSOLES[console])}</h1>\n    <p class="lede">{lede}</p>\n    {devices.links(console, index["apps"], catalog, home)}\n  </section>',
         "console": console, "only": only, "search_field": search_field(catalog), "chips": choice,
-        "quality_filters": quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
+        "quality_filters": quality_page.models(apps, console, catalog) + quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{number(len(apps), language)}</b>"),
         "found_words": attribute(catalog["found"]),
         "list": f'<ul class="apps" data-begin="{BEGIN}">{"\n".join(rows)}</ul>',

@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "OpenMoHAA.UWP_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "This build is for Xbox Series consoles only as It uses Mesa for OpenGL."
+      }
     }
   ],
   "needs": "The files of Medal of Honor: Allied Assault",

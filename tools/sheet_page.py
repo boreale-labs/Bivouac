@@ -17,7 +17,7 @@ import relations_page
 import site_art as art
 import threads
 from boreale_site import attribute, html_lang, landscape
-from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, for_one, form, kept, left, level_mark, link, marked, newest, number, on, percent, said, said_of, site_root, size,
+from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, for_one, form, kept, left, level_mark, link, marked, model, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, named for who has no script
@@ -81,7 +81,7 @@ def keep(app: dict, catalog: dict) -> str:
 
 def alike(stations: list, catalog: dict) -> bool:
     """The same is said of each file: once is enough."""
-    return len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog)) for file in stations}) == 1
+    return len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog), model_line(file, catalog)) for file in stations}) == 1
 
 
 def answer(app: dict, language: str, catalog: dict, grade: str) -> str:
@@ -97,7 +97,7 @@ def answer(app: dict, language: str, catalog: dict, grade: str) -> str:
     same = alike(stations, catalog)
     for file in stations[:1] if same else () if many(app) else stations:       # Many: each is said beside its name (file_names).
         name = for_one(file["console"], catalog) if len(app["files"]) > 1 and not same else ""
-        words += f'<p class="answer-state">{said_of(file, catalog, name)}</p>{firmware_line(file, catalog)}'
+        words += f'<p class="answer-state">{said_of(file, catalog, name)}</p>{model_line(file, catalog)}{firmware_line(file, catalog)}'
     if not words:
         return f'<div class="answer">{grade}</div>'
     first, end, others = words.partition("</p>")
@@ -220,7 +220,7 @@ def file_names(app: dict, language: str, catalog: dict) -> str:
     """Each file, by its name; from three up, with its console and what it is, which the answer leaves to it."""
     if many(app):
         told = not alike([one for one in app["files"] if one["console"] not in MARKED], catalog)
-        kind = lambda one: f' · {catalog[f"kind_{one["kind"]}"]}{firmware_line(one, catalog)}' if told and one["console"] not in MARKED else ""   # noqa: E731
+        kind = lambda one: f' · {catalog[f"kind_{one["kind"]}"]}{model_line(one, catalog)}{firmware_line(one, catalog)}' if told and one["console"] not in MARKED else ""   # noqa: E731
         return f'<ul class="files each">{"".join(f"<li><b>{CONSOLES[one["console"]]}</b><div><code>{text(one["name"])}</code> {size(one["size"], language)}{kind(one)}</div></li>" for one in app["files"])}</ul>'
     different = {one["url"]: one for one in app["files"]}
     return f'<ul class="files">{"".join(f"<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>" for one in different.values())}</ul>'
@@ -440,6 +440,13 @@ def hash_row(file: dict, catalog: dict, name: str = "") -> str:
     digest = text(file["sha256"])
     return (f'<div class="hash">{f"<strong>{name}</strong>" if name else ""}<code>{digest}</code>'
             f'<button class="copy" type="button" data-copy="{digest}" data-done="{attribute(catalog["copied"])}" hidden>{catalog["copy"]}</button></div>')
+
+
+def model_line(file: dict, catalog: dict) -> str:
+    """The one model it is for, and the sentence that says so."""
+    found = file.get("model")
+    return (f'<p><b>{model(file, catalog)}</b>. {catalog[f"model_{found["how"]}_text"]}</p><blockquote class="fw-said" lang="en">“{text(found["source"])}”</blockquote>'
+            if found else "")
 
 
 def firmware_line(file: dict, catalog: dict, name: str = "") -> str:
