@@ -53,11 +53,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          # The sheets that change, not those only moved to another folder. When a tool does, eighty others besides, always the same:
+          # The sheets that change, as tools/reread.py says. When a tool does, eighty others besides, always the same:
           # GitHub would not let every one be read again for each push.
+          python3 tools/reread.py > changed
           mapfile -t ids < <({
-            git diff --name-only -M100% --diff-filter=dr HEAD^1 HEAD -- apps
-            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|handheld|life|notes|pictures|playstation|popularity|programs|quality|relations|sheets|table|television|threads|vita|wii)\.py$'; then
+            cat changed
+            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|handheld|life|notes|pictures|playstation|popularity|programs|quality|relations|reread|sheets|table|television|threads|vita|wii)\.py$'; then
               find apps -name '*.json' -printf '%f\n' | while read -r name; do echo "$(sha256sum <<< "$name") $name"; done | sort | head -n 80 | sed 's/.* //'
             fi
           } | sed 's|.*/||; s/\.json$//' | sort -u)
