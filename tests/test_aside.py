@@ -10,6 +10,7 @@ from tests import builders  # noqa: F401  (puts tools/ on the path)
 from tests.test_site import LIBRARY, Building, app
 
 import aside
+import expected
 
 COMMON = {"schema": 1, "name": "Lantern", "summary": "Lights a lamp from afar", "reviewed": "2026-12-20"}
 MATE = {**COMMON, "id": "lantern", "repository": {"id": 8, "name": "someone/lantern"}, "serves": ["ps5"], "files": [{"runs_on": "windows", "file": "lantern-*.zip"}]}
@@ -172,19 +173,37 @@ class Pages(Building):
         def mate(at, **more):
             one = aside.facts("companions", {**MATE, "id": f"mate{at}", "name": f"Mate {at}", **more}, answer(MATE, release()))[0]
             return {**one, "repository": {**one["repository"], "stars": at}}
-        page = lambda many: (self.build(app(), companions=[mate(at, category="saves") for at in range(many)]) / "companions" / "index.html").read_text(encoding="utf-8")   # noqa: E731
-        shown, kept = page(6).split('<details class="aside-rest">')
-        self.assertEqual((re.findall(r'id="mate(\d)"', shown), re.findall(r'id="mate(\d)"', kept)), (["5", "4"], ["3", "2", "1", "0"]))
+        def page(many):
+            self.out = self.build(app(), companions=[mate(at, category="saves") for at in range(many)])
+            return self.read("companions/index.html")
+        shown = page(6)
+        self.assertEqual(re.findall(r'id="mate(\d)"', shown), ["5", "4"])
+        self.assertIn('href="../companions/ps5/">', shown)
+        self.assertIn('data-counts="{&quot;&quot;:{&quot;&quot;:6,&quot;saves&quot;:6},&quot;ps5&quot;:{&quot;&quot;:6,&quot;saves&quot;:6}}" data-apart', shown)
+        self.assertEqual(re.findall(r'id="mate(\d)"', self.read("fr/companions/ps5/index.html")), ["5", "4", "3", "2", "1", "0"])
+        self.assertIn("companions/ps5/", "".join(gzip.decompress(path.read_bytes()).decode() for path in self.out.glob("sitemap-*.xml.gz")))
         self.assertIn('data-for="ps5" data-need="saves"', shown)
         self.assertEqual(re.findall(r'name="(?:console|category)" value="(\w+)"', shown), ["ps5", "saves"])
-        self.assertNotIn("aside-rest", page(3))         # No button for a single one.
+        self.assertNotIn("companions/ps5/", page(3))         # No button for a single one.
 
     def test_without_a_need_there_is_no_choice_of_one(self):
         self.assertNotIn('name="category"', self.read("companions/index.html"))
 
     def test_a_homebrew_names_its_companion(self):
         import whole
-        self.assertIn('companions/#lantern"', whole.page(self.out, "app/lamp/", "en-US"))
+        self.assertIn('companions/ps5/#lantern"', whole.page(self.out, "app/lamp/", "en-US"))
+
+    def test_a_pull_request_is_built_with_those_it_adds(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for part, sheet in (("companions", MATE), ("lab", DRAFT)):
+                (root / part).mkdir()
+                (root / part / f"{sheet['id']}.json").write_text(json.dumps(sheet), encoding="utf-8")
+            index = {"companions": [{"id": "mate"}]}
+            self.assertEqual(expected.add(index, root), {"companions": 1, "lab": 1})
+            self.assertEqual(expected.add(index, root), {"companions": 0, "lab": 0})
+        self.assertEqual([one["id"] for one in index["companions"]], ["mate", MATE["id"]])
+        self.assertTrue(index["companions"][1]["files"][0]["url"].startswith("https://github.com/"))
 
     def test_no_list_nor_source_holds_them(self):
         for path in (*self.out.rglob("api/1/*.json"), *self.out.rglob("rows.json"), *self.out.rglob("search/*.json")):

@@ -364,6 +364,9 @@ class Site(Building):
     def test_a_page_as_long_as_the_index_never_stops_the_site(self):
         long, own = "fr/authors/index.html: 834 KB loaded at once (23 files", "how/index.html: 834 KB loaded at once (23 files"
         self.assertEqual(check_site.longer([long, own]), ([own], [long]))
+        mates = "fr/companions/index.html: 767 KB loaded at once (24 files and the page), above the budget of 700 KB"
+        self.assertEqual(check_site.longer([long, mates]), ([], [long, mates]))
+        self.assertEqual(check_site.longer([long, mates], strict=True), ([mates], [long]))      # Before a merge.
 
     def test_a_list_has_its_first_rows_and_the_way_to_the_others(self):
         many = [app(f"lamp-{at}") for at in range(build_site.FIRST + 2)]

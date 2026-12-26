@@ -1,7 +1,10 @@
 """The pages beside the catalogue, the companions, the Steam Deck's plugins and the lab (aside.py), and what a sheet says of the companions of its homebrew.
 
-A project is a line that opens. Each device shows its few most followed ones and keeps the others behind a button, so a page
-stays short whatever their number; site/assets/aside.js adds the choice of a device and of a need."""
+A project is a line that opens. The companions' page has the few most followed of each device, and the lab's all it has, the
+others behind a button. Each device has a page with all its companions: site/assets/aside.js takes from there those that a
+choice asks for, so the first page stays light whatever their number."""
+import json
+
 import aside
 import devices
 import sheets
@@ -26,6 +29,11 @@ def system(one: str, catalog: dict) -> str:
 
 def listed(texts: list) -> str:
     return f'<ul class="aside-lines">{"".join(f"<li>{one}</li>" for one in texts)}</ul>'
+
+
+def place(one: dict) -> str:
+    """The page that has a companion: its first device's, or its purpose's for a plugin of the Steam Deck."""
+    return f'companions/{aside.DECK}/{one["category"]}/' if is_plugin(one) else f'companions/{one["serves"][0]}/'
 
 
 def card(one: dict, part: str, names: dict, language: str, catalog: dict, known: dict, home: str) -> str:
@@ -65,7 +73,7 @@ def card(one: dict, part: str, names: dict, language: str, catalog: dict, known:
     if plugin:      # All of them are for the Steam Deck and run there: who made it says more.
         where, runs = "", f"<small>{owner}</small>"
     field = " ".join(one["serves" if part == "companions" else "consoles"])
-    return (f'<li class="aside" id="{attribute(one["id"])}" data-for="{field}" data-need="{one.get("category", "")}"><details><summary>{art.tile(one.get("category", "system"))}'
+    return (f'<li class="aside" id="{attribute(one["id"])}" data-for="{field}" data-need="{one.get("category", "")}" data-stars="{repository.get("stars", 0)}"><details><summary>{art.tile(one.get("category", "system"))}'
             f'<div><h3>{text(one["name"])}</h3><p>{said(one, known, language)}</p>{where}{runs}</div></summary>'
             f'<div class="aside-in">{"" if plugin else f'<p class="aside-by">{owner}</p>'}{left}{warns}{know}{does}'
             f'<dl>{"".join(f"<div><dt>{name}</dt><dd>{what}</dd></div>" for name, what in facts)}</dl><p class="aside-to">{"".join(actions)}</p></div></details></li>')
@@ -75,38 +83,72 @@ def runs_on(one: dict, catalog: dict) -> str:
     return ", ".join(dict.fromkeys(system(file["runs_on"], catalog) for file in one["files"]))
 
 
-def group(console: str, cards: list, catalog: dict) -> str:
-    """A device's projects: the first ones, then the others when they are asked for. Without a script too."""
+def group(console: str, cards: list, catalog: dict, apart: str = "") -> str:
+    """A device's projects: the first ones, then the others when they are asked for, or the page they are on. Without a script too."""
     first = EACH if len(cards) > EACH + 1 else len(cards)       # No button for a single one.
     more = (f'<details class="aside-rest"><summary class="button">{catalog["s_more"].replace("{n}", str(len(cards) - first))}</summary><ul class="asides">{"".join(cards[first:])}</ul></details>'
             if len(cards) > first else "")
+    if more and apart:
+        more = f'<p class="aside-more"><a class="button" href="{apart}">{catalog["s_more"].replace("{n}", str(len(cards) - first))}<span class="sr">: {CONSOLES[console]}</span></a></p>'
     return (f'<section class="aside-of"><h2>{devices.drawn(console)}<span>{CONSOLES[console]} <small>{len(cards)}</small></span></h2>'
             f'<ul class="asides">{"".join(cards[:first])}</ul>{more}</section>')
 
 
-def filters(those: list, field: str, catalog: dict) -> str:
-    """The device, then the need. Shown by aside.js, which works out how many each leaves."""
+def counts(those: list, field: str) -> str:
+    """{device: {need: how many}}, "" for any: the page does not have them all to count."""
+    found = {}
+    for one in those:
+        for console in ("", *one[field]):
+            for need in {"", one.get("category", "")}:
+                held = found.setdefault(console, {})
+                held[need] = held.get(need, 0) + 1
+    return attribute(json.dumps(found, separators=(",", ":"), sort_keys=True))
+
+
+def filters(those: list, field: str, catalog: dict, apart: bool = False) -> str:
+    """The device, then the need. Shown by aside.js. `apart`: the others are on each device's page."""
     served = [(key, name) for key, name in CONSOLES.items() if any(key in one[field] for one in those)]
     choice = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if key else " checked"}><span>{devices.drawn(key or "all")}{name}</span></label>'
                      for key, name in [("", catalog["console_all"]), *served])
     needs = sorted({one["category"] for one in those if one.get("category")}, key=lambda key: catalog[f"cat_{key}"].lower())
     chips = "".join(f'<label class="chip"><input type="radio" name="category" value="{key}"{"" if key else " checked"}><span>{name} <small></small></span></label>'
                     for key, name in [("", catalog["console_all"]), *((key, catalog[f"cat_{key}"]) for key in needs)])
-    return (f'<form class="aside-filters" data-audience="filter" aria-label="{attribute(catalog["filters_label"])}" hidden>'
+    return (f'<form class="aside-filters" data-audience="filter" aria-label="{attribute(catalog["filters_label"])}" data-counts="{counts(those, field)}"{" data-apart" if apart else ""} hidden>'
             f'<fieldset class="devices"><legend class="sr">{catalog["console_label"]}</legend><div class="devices-row">{choice}</div></fieldset>'
             + (f'<fieldset class="chips"><legend class="sr">{catalog["filter_category"]}</legend>{chips}</fieldset>' if needs else "") + "</form>")
+
+
+def followed(index: dict, part: str) -> list:
+    """A part's projects without the plugins, the most followed first."""
+    return sorted((one for one in index.get(part, []) if not is_plugin(one)), key=lambda one: (-one["repository"].get("stars", 0), one["name"].lower()))
+
+
+def served(index: dict) -> dict:
+    """{device: its companions, the most followed first}, in the site's order."""
+    found = followed(index, "companions")
+    return {console: those for console in CONSOLES if (those := [one for one in found if console in one["serves"]])}
+
+
+def device_page(index: dict, console: str, language: str, catalog: dict, known: dict, home: str) -> dict:
+    """Every companion for one device, those that serve another first too."""
+    those, names = served(index)[console], {app["id"]: app["name"] for app in index["apps"]}
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <p class="trail-line"><a href="{home}companions/">{catalog["mates_title"]}</a></p>\n    <h1>{CONSOLES[console]}</h1>\n    <p class="lede">{catalog["mates_lede"]}</p>\n  </section>',
+        "drawings": "", "note": "", "filters": "",
+        "all": f'<ul class="asides">{"".join(card(one, "companions", names, language, catalog, known, home) for one in those)}</ul>',
+    }
 
 
 def page(index: dict, part: str, language: str, catalog: dict, known: dict, home: str) -> dict:
     """Every project of a part, under the first console each is for, the most followed first."""
     names, field = {app["id"]: app["name"] for app in index["apps"]}, "serves" if part == "companions" else "consoles"
-    key, found = {"companions": "mates", "lab": "lab"}[part], sorted((one for one in index.get(part, []) if not is_plugin(one)), key=lambda one: (-one["repository"].get("stars", 0), one["name"].lower()))
+    key, found, apart = {"companions": "mates", "lab": "lab"}[part], followed(index, part), part == "companions"
     under = [(console, [card(one, part, names, language, catalog, known, home) for one in found if one[field][0] == console]) for console in CONSOLES]
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog[f"{key}_title"]}</h1>\n    <p class="lede">{catalog[f"{key}_lede"]}</p>\n  </section>',
         "note": f'<p class="aside-note">{art.NOTE}<span>{catalog["lab_note"]}</span></p>' if part == "lab" else way_in(index, catalog, home),
-        "drawings": devices.symbols("all"), "filters": filters(found, field, catalog) if found else "",
-        "all": "".join(group(console, cards, catalog) for console, cards in under if cards),
+        "drawings": devices.symbols("all"), "filters": filters(found, field, catalog, apart) if found else "",
+        "all": "".join(group(console, cards, catalog, f"{home}companions/{console}/" if apart else "") for console, cards in under if cards),
     }
 
 
@@ -156,5 +198,5 @@ def kind_page(index: dict, category: str, language: str, catalog: dict, known: d
 
 def beside(app: dict, index: dict, catalog: dict, home: str) -> str:
     """On a homebrew's sheet: the companions that go with it."""
-    return "".join(f'<li><a href="{home}companions/#{one["id"]}">{text(one["name"])}</a> <small>{runs_on(one, catalog)}</small></li>'
+    return "".join(f'<li><a href="{home}{place(one)}#{one["id"]}">{text(one["name"])}</a> <small>{runs_on(one, catalog)}</small></li>'
                    for one in index.get("companions", []) if app["id"] in one.get("goes_with", []))

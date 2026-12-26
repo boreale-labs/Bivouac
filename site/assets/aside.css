@@ -38,6 +38,7 @@
 .aside-to { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .aside-rest > summary { width: max-content; max-width: 100%; margin-top: 12px; list-style: none; }
 .aside-rest[open] > summary { display: none; }
+.aside-more { margin: 12px 0 0; }
 .aside-rest > .asides { margin-top: 12px; }
 .aside-note { display: flex; align-items: center; max-width: 60rem; margin: 0 0 24px; padding: 14px 18px; border-radius: var(--round-card); background: var(--surface); font-weight: 500; }
 /* The Steam Deck's plugins: their purposes, then every name. */

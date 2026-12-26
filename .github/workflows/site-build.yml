@@ -27,13 +27,16 @@ jobs:
     with:
       ref: ${{ inputs.ref }}
       address: url
+      # A pull request is built with the companions it adds too (tools/expected.py).
       # Pillow draws the picture of each sheet's shared link (tools/share.py).
       setup: |
         git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/data"
+        if [ "$GITHUB_EVENT_NAME" = pull_request ]; then python3 tools/expected.py "$RUNNER_TEMP/data"; fi
         python3 -m venv "$RUNNER_TEMP/pillow"
         "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
       build: '"$RUNNER_TEMP/pillow/bin/python" tools/build_site.py build "$RUNNER_TEMP/data"'
-      check: python3 tools/check_site.py build
+      # A companions' page too heavy stops a pull request, never the publication.
+      check: python3 tools/check_site.py build ${{ github.event_name == 'pull_request' && '--strict' || '' }}
       # The sheets are one page, and the authors another, drawn as many times as
       # there are of them: a few, one for each answer, rather than all in fifteen languages.
       skip: '["app", "author"]'

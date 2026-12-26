@@ -3,8 +3,9 @@
 languages, that a sheet only sends to GitHub, and the files other programs read
 against their JSON Schemas; then its weight, against what GitHub Pages takes.
 
-    tools/check_site.py <site-dir>
+    tools/check_site.py <site-dir> [--strict]
 
+`--strict` is for a pull request: a companions' page past the budget is an error there, and a warning when publishing.
 A summary with no translation is a warning, not an error: a sheet can be added in
 English, and its page says so to the browser (lang="en").
 """
@@ -89,9 +90,15 @@ def counted(errors: list) -> list:
 LONGER = re.compile(r"^([\w-]+/)?(authors|news|companions(/deck(/[a-z]+)?)?|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
 
 
-def longer(errors: list) -> tuple:
-    """(the errors, the warnings): a page too heavy because the index grew must not keep the site from being published."""
-    return [error for error in errors if not LONGER.match(error)], [error for error in errors if LONGER.match(error)]
+# Those a pull request must keep light all the same: the others are the whole of a list, asked for as such.
+LIGHT = re.compile(r"^([\w-]+/)?companions/")
+
+
+def longer(errors: list, strict: bool = False) -> tuple:
+    """(the errors, the warnings): a page too heavy because the index grew must not keep the site from being published.
+    `strict`, for a pull request: what makes the companions' pages too heavy is seen before the merge."""
+    kept = [error for error in errors if not LONGER.match(error) or strict and LIGHT.match(error)]
+    return kept, [error for error in errors if error not in kept]
 
 
 def weight(out: Path) -> tuple:
@@ -125,9 +132,10 @@ def weight(out: Path) -> tuple:
 
 
 def main() -> None:
-    if len(sys.argv) != 2:
+    strict, given = "--strict" in sys.argv[1:], [one for one in sys.argv[1:] if one != "--strict"]
+    if len(given) != 1:
         sys.exit(__doc__)
-    out = Path(sys.argv[1])
+    out = Path(given[0])
     site = build_site.site_of()
     errors = boreale.check_catalogs(build_site.SITE / "i18n")
     # The two long ones side by side: together they read every page twice.
@@ -136,7 +144,7 @@ def main() -> None:
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
         found = misled(out, counted(found) + whole_ones.result())
     heavy, warnings, line = weight(out)
-    found, long = longer(found)
+    found, long = longer(found, strict)
     warnings += long
     errors += found + heavy + check.llms(out, site) + open_data.check(out) + source.Check(str(out / "api" / "1")).run().wrong
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):

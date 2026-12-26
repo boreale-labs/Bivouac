@@ -445,6 +445,8 @@ def in_language(language: str) -> None:
     for part, key in (("companions", "mates"), ("lab", "lab")):
         write("aside", f"{part}/", lambda home: aside_page.page(index, part, language, catalog, words, home), f'{catalog[f"{key}_title"]} · Bivouac', catalog[f"{key}_lede"])   # noqa: B023
     title, about = f'{catalog["deck_title"]} · Bivouac', catalog["deck_lede"]
+    for console in aside_page.served(index):
+        write("aside", f"companions/{console}/", lambda home: aside_page.device_page(index, console, language, catalog, words, home), f'{CONSOLES[console]} · {catalog["mates_title"]} · Bivouac', catalog["mates_lede"])   # noqa: B023
     if kinds := aside_page.plugins(index):
         write("plugins", "companions/deck/", lambda home: aside_page.plugins_page(index, language, catalog, words, home), title, about)
     for category in kinds:
@@ -512,7 +514,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
         for language in CODES:
             in_language(language)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(["companions/deck/", *(f"companions/deck/{category}/" for category in kinds)] if (kinds := aside_page.plugins(index)) else []), "lab/", "sky/", "news/", "camp/", "card/", "compare/", "how/", "quality/", "data/", "yours/", "authors/",
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), *(["companions/deck/", *(f"companions/deck/{category}/" for category in kinds)] if (kinds := aside_page.plugins(index)) else []), "lab/", "sky/", "news/", "camp/", "card/", "compare/", "how/", "quality/", "data/", "yours/", "authors/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{app['id']}/" for app in index["apps"])]
     sitemaps(out, site, paths)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")
