@@ -57,7 +57,7 @@ def picture(app: dict) -> str | int:
 
 def facts(index: dict) -> dict:
     """Id, name, author, category, icon, the answer for each console, grade, 1 when it goes deep, what it can change (the least first), downloads, changes with words of their own,
-    purposes (their places in `purposes`), 1 when nobody looks after it any more."""
+    purposes (their places in `purposes`), 1 when nobody looks after it any more, its popularity (the sky's stars)."""
     apps = ordered(index)
     uses = sorted({one for app in apps for one in app.get("purposes") or []})
     kept = sorted({app["category"] for app in apps})
@@ -67,7 +67,7 @@ def facts(index: dict) -> dict:
                       {file["console"]: STATES.get(file["status"], "") for file in app["files"]}, quality.grade(app), int(bool(quality.deep(app))), order(app) % 10,
                       (app.get("life") or {}).get("downloads", 0),
                       [one for one in CHANGES if app["category"] == "system" and any(change["what"] == one for change in (app.get("touches") or {}).get("changes") or [])],
-                      [uses.index(one) for one in app.get("purposes") or []], int(left(app))] for app in apps]}
+                      [uses.index(one) for one in app.get("purposes") or []], int(left(app)), (app.get("popularity") or {}).get("points", 0)] for app in apps]}
 
 
 def words(index: dict, language: str, catalog: dict, english: dict, known: dict, needs: tuple) -> dict:

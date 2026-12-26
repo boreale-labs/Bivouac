@@ -107,6 +107,15 @@ class Site(Building):
         self.assertNotIn('class="starts"', (few / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
         self.assertNotIn('class="starts"', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
+    def test_a_list_starts_with_homebrews_then_says_where_to_begin(self):
+        many = [app(f"app{at}", category="saves" if at % 2 else "media", purposes=["save-manager" if at % 2 else "video-player"], quality={"level": "ridge", "rules": []},
+                    life={**self.LIFE, "downloads": 9000 - at}) for at in range(12)]
+        page = (self.build(*many) / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
+        rows = re.search(r'<ul class="apps" data-begin="(\d+)">(.*)', page, re.S)
+        before = rows[2].split('<li class="apps-break">')[0]
+        self.assertEqual(before.count('<li class="app"'), int(rows[1]))
+        self.assertLess(page.index('class="filters-bar"'), page.index('<li class="app"'))
+
     def test_authors_find_their_sheet_and_the_forms(self):
         out = self.build(app())
         page = (out / "yours" / "index.html").read_text(encoding="utf-8")
@@ -375,7 +384,7 @@ class Site(Building):
         self.assertFalse((out / "apps" / "switch2").exists())
         self.assertIn('name="state"', read("apps/switch/index.html"))
         self.assertNotIn('name="state"', read("apps/ps4/index.html"))
-        self.assertNotIn("Up to date", re.search(r'<ul class="apps">.*?</ul>', read("apps/ps4/index.html"), re.S)[0])
+        self.assertNotIn("Up to date", re.search(r'<ul class="apps".*?</ul>', read("apps/ps4/index.html"), re.S)[0])
         self.assertEqual(re.findall(r'<li id="(\w+)"><a href="../apps/\1/"', read("apps/index.html")), ["switch", "ps4", "ps5"])
         self.assertEqual(read("how/index.html").count('class="camp"'), 1)
 

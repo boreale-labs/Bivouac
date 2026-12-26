@@ -297,7 +297,8 @@
   const fits = (app, now) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (does[now.does]?.(app) ?? true);
 
   const more = document.querySelector(".more-of");
-  const starts = all(".starts", filters);
+  // Where to begin, among the first rows until something is asked.
+  const begin = list.querySelector(".apps-break");
   const first = filters.elements.sort.options[0], used = first.textContent;
   // Half as many on a phone, where each takes four times the height.
   const FIRST = matchMedia("(max-width: 37.5em)").matches ? 20 : 40;
@@ -305,10 +306,10 @@
   more.addEventListener("click", async (event) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
-    const next = Math.min(most, list.children.length);
+    const next = Math.min(most, all(":scope > .app", list).length);
     most = Infinity;
     window.borealeCount?.("more", "list");
-    if (await update()) list.children[next]?.querySelector("a").focus();
+    if (await update()) all(":scope > .app", list)[next]?.querySelector("a").focus();
   });
 
   // Shows what is asked, once what it takes is here; only the last thing asked. Without the network, the page with every name.
@@ -346,8 +347,10 @@
     found.replaceChildren(before, number, after);
     if (answer?.close && shown.size) found.replaceChildren(finds.told.words.find_close);
     first.textContent = place ? first.dataset.asked : used;
-    // Where to begin, until something is asked.
-    for (const one of starts) one.hidden = Object.values(now).some(Boolean);
+    if (begin && !Object.values(now).some(Boolean)) {
+      begin.hidden = false;
+      list.insertBefore(begin, list.children[Number(list.dataset.begin)] ?? null);
+    }
     // How many of these choices are made, on the button that hides them.
     const chosen = [now.level, now.does, now.sort, now.state].filter(Boolean).length;
     refine.querySelector("b").textContent = chosen || "";
@@ -368,37 +371,56 @@
     }
   }
 
-  // On a phone, the grade, what it changes and the order wait behind a button: the list comes first.
+  // The grade, what it changes and the order wait behind a button: the list comes first.
   const refine = filters.querySelector(".refine");
-  refine.hidden = false;
   refine.addEventListener("click", () => refine.setAttribute("aria-expanded", String(filters.classList.toggle("open"))));
 
   kept.set(filters.dataset.console);
   reset(new URLSearchParams(location.search));
   // Never seen and then gone, for who comes with something asked.
-  for (const one of starts) one.hidden = Object.values(read()).some(Boolean);
+  if (begin) begin.hidden = Object.values(read()).some(Boolean);
   filters.classList.add("ready");
   more.hidden = total <= FIRST;
   for (const row of all(":scope > .app", list).slice(FIRST)) row.remove();
   if (Object.values(read()).some(Boolean)) update();
-  filters.querySelector(".chip input:checked").closest(".chip").scrollIntoView({ block: "nearest", inline: "center" });
+
+  // The needs stay under the header, on one line, however far the list is read. The room they had is kept: nothing moves.
+  const bar = filters.querySelector(".filters-bar");
+  const line = filters.querySelector(".chips");
+  const chosenInSight = () => { const one = line.querySelector("input:checked").closest(".chip"); line.scrollTo({ left: one.offsetLeft - (line.clientWidth - one.offsetWidth) / 2, behavior: "instant" }); };
+  const top = Number.parseFloat(getComputedStyle(bar).top) || 0;
+  new IntersectionObserver(([mark]) => {
+    const stuck = !mark.isIntersecting && mark.boundingClientRect.top < top + 1;
+    if (stuck === bar.classList.contains("stuck")) return;
+    const { height } = bar.getBoundingClientRect();
+    bar.style.marginBottom = "";
+    bar.classList.toggle("stuck", stuck);
+    if (stuck) bar.style.marginBottom = `${height - bar.getBoundingClientRect().height}px`;
+    chosenInSight();
+  }, { rootMargin: `-${top + 1}px 0px 0px` }).observe(filters.querySelector(".filters-mark"));
+  chosenInSight();
+  // What is asked from down the list is answered from its first row.
+  const toFirst = () => {
+    const over = list.parentElement.querySelector(".filters-end").getBoundingClientRect().top - bar.getBoundingClientRect().bottom;
+    if (bar.classList.contains("stuck") && over < 0) scrollBy({ top: over - 8, behavior: "instant" });
+  };
   filters.addEventListener("submit", (event) => { event.preventDefault(); document.activeElement.blur(); });
   filters.addEventListener("input", (event) => { if (event.target.name === "q") update(); });
   // A need's title filters the list where it is.
-  filters.querySelector(".starts:not(.rising)")?.addEventListener("click", (event) => {
+  list.querySelector(".starts:not(.rising)")?.addEventListener("click", (event) => {
     const link = event.target.closest("h3 a");
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
     choose(filters, "category", new URL(link.href).searchParams.get("category"));
     window.borealeCount?.("filter", `category=${filters.elements.category.value}`);
-    update(true).then(() => filters.querySelector(".chip input:checked").focus());
+    update(true).then(() => { toFirst(); filters.querySelector(".chip input:checked").focus({ preventScroll: true }); chosenInSight(); });
   });
   // The words to search are on their way before the first letter.
   filters.elements.q.addEventListener("focus", () => load(true).catch(() => {}), { once: true });
   filters.addEventListener("change", (event) => {
     if (event.target.name === "q") return;
     // A choice: the list goes from one to the other. Not for each letter typed.
-    update(true);
+    update(true).then(toFirst);
   });
   none.querySelector("button").addEventListener("click", () => {
     reset(new URLSearchParams());
