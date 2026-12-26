@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "target-practice",
+  "name": "Target Practice",
+  "summary": "Shoot the targets with the Wii Remote",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 457915604,
+    "name": "mrkct/wii-homebrews"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "output.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "marcviiew",
+  "name": "MarcViiew",
+  "summary": "Catalogues a video game collection as a library does",
+  "category": "files",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1365331388,
+    "name": "AmandaHJLIS/MarcViiew"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "MarcViiew*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

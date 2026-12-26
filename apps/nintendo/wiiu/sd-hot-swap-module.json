@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sd-hot-swap-module",
+  "name": "SD Hot Swap Module",
+  "summary": "Lets you change the SD card while the console is on",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 465923060,
+    "name": "wiiu-env/SDHotSwapModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SDHotSwapModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

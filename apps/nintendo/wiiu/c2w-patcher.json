@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "c2w-patcher",
+  "name": "c2w_patcher",
+  "summary": "Lets Wii games started from the Wii U menu load a changed cafe2wii",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 247995371,
+    "name": "V10lator/c2w_patcher"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "c2w_patcher.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

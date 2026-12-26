@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "syobon-action-u",
+  "name": "Syobon Action U",
+  "summary": "A platform game full of unfair traps",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1468916642,
+    "name": "PortBREW/Syobon-Action-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Syobon.Action.U.7z",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

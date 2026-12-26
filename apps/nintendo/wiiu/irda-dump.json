@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "irda-dump",
+  "name": "IrDA dump",
+  "summary": "Records what the infrared port of the GamePad receives",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1214584840,
+    "name": "HenkKalkwater/irdadump"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "irdadump.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

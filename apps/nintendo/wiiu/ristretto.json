@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ristretto",
+  "name": "Ristretto",
+  "summary": "Lets home automation read the Wii U's state and command it",
+  "category": "network",
+  "purposes": [
+    "home-automation",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 843029207,
+    "name": "wiiu-smarthome/Ristretto"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Ristretto.wps",
+      "kind": "wps"
+    }
+  ],
+  "know": "It opens a server on the home network",
+  "reviewed": "2026-12-25"
+}

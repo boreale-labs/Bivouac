@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpiiu-plugin",
+  "name": "ftpiiu Plugin",
+  "summary": "FTP server that runs behind the games",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 223747081,
+    "name": "wiiu-env/ftpiiu_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ftpiiu_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

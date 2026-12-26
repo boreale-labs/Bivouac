@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiingpong",
+  "name": "WiingPong",
+  "summary": "Pong with the Wii Remote",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 972366982,
+    "name": "cristianino/WiingPong"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiingPong-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

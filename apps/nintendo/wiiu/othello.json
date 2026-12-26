@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "othello",
+  "name": "Othello",
+  "summary": "Othello against the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1110544308,
+    "name": "MartinButlerAAA/Othello"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Othello.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

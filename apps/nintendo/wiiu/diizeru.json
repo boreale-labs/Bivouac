@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "diizeru",
+  "name": "DiizerU",
+  "summary": "Plays your Deezer library, on the TV and the GamePad",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1277917709,
+    "name": "Cycl0o0/DiizerU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DiizerU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Deezer Premium account",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nic-cage-eats-stuff",
+  "name": "Nic Cage Eats Stuff",
+  "summary": "Catch the chicken and avoid the celery",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1101618421,
+    "name": "Cart1416/nces-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "nces-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

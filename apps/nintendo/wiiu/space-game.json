@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "space-game",
+  "name": "Space Game",
+  "summary": "Space shooter on the GamePad",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 50817478,
+    "name": "vgmoose/wiiu-space"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Space.Game.SPGM01.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

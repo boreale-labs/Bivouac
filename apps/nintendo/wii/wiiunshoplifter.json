@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wiiunshoplifter",
+  "name": "WiiUnShoplifter",
+  "summary": "Undoes the damage done by a harmful program for the Wii",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 943586269,
+    "name": "WiiLink24/WiiUnShoplifter"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiUnShoplifter.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

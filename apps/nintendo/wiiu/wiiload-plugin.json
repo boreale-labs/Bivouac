@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiload-plugin",
+  "name": "Wiiload Plugin",
+  "summary": "Receives a homebrew from a computer and starts it",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader",
+    "programming"
+  ],
+  "repository": {
+    "id": 223749185,
+    "name": "wiiu-env/wiiload_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiload_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

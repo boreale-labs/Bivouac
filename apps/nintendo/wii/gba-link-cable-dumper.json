@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gba-link-cable-dumper",
+  "name": "GBA Link Cable Dumper",
+  "summary": "Copies Game Boy Advance cartridges and their saves, through the console",
+  "category": "files",
+  "purposes": [
+    "game-dumper",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 55731501,
+    "name": "FIX94/gba-link-cable-dumper"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gba-link-cable-dumper-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

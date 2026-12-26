@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "twwhd-data-viewer",
+  "name": "TWWHD Data Viewer",
+  "summary": "Sends what the controller does in The Wind Waker HD to a computer",
+  "category": "mods",
+  "purposes": [
+    "input-display"
+  ],
+  "repository": {
+    "id": 976892810,
+    "name": "Nyatlov/dataviewer-server-twwhd"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TWWHD-DataViewerV3.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

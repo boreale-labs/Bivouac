@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiu-artoggle",
+  "name": "WiiU-ARToggle",
+  "summary": "Puts the Homebrew Channel in widescreen or in 4:3, on a Wii U",
+  "category": "system",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 102692472,
+    "name": "akemin-dayo/WiiU-ARToggle"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiU-ARToggle-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

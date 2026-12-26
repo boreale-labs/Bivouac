@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gx-blue",
+  "name": "Wiistation (GX Blue)",
+  "summary": "Animated menu for Wii games, based on USB Loader GX",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1511659092,
+    "name": "thatOPdude/Wiistation"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wiistation-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies",
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

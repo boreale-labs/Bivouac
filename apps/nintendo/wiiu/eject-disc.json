@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "eject-disc",
+  "name": "Eject Disc",
+  "summary": "Ejects the disc",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 995205004,
+    "name": "Lynx64/EjectDisc"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "EjectDisc.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

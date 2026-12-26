@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "themiify",
+  "name": "Themiify",
+  "summary": "Installs and manages themes for the Wii U menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1196412410,
+    "name": "ThemeCafe/Themiify"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "themiify.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The StyleMiiU plugin",
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

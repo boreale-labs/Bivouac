@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-turbo-ftp",
+  "name": "Wii Turbo FTP",
+  "summary": "Sends files to the Wii at high speed over a wired network",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1488539126,
+    "name": "soapdishbandit/wii-turbo-ftp"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii-Turbo-FTP-*-HBC.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A USB network adapter",
+  "reviewed": "2026-12-25"
+}

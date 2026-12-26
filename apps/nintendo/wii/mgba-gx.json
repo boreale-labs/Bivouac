@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mgba-gx",
+  "name": "mGBA GX",
+  "summary": "Plays the games of the three Game Boy consoles",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1290434597,
+    "name": "nateynaate/mgba-gx"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mGBAGX_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

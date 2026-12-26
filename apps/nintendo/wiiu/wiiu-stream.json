@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiu-stream",
+  "name": "Wii U Stream",
+  "summary": "Sends the picture and sound of the Wii U to a computer",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1354167034,
+    "name": "D4ead3ye/wiiu-stream"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu-stream-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

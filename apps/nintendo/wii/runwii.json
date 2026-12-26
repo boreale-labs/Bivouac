@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "runwii",
+  "name": "RunWii",
+  "summary": "Run through tunnels in space and turn the walls into floors",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1509360678,
+    "name": "giggles848/RunWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "RunWii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

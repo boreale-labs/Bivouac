@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ppsspp4wii",
+  "name": "PPSSPP4Wii",
+  "summary": "Tries to play PSP games on a Wii",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1426194219,
+    "name": "geoticraft-cyber/PPSSPP4Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "know": "Abandoned: its author found it too slow.",
+  "reviewed": "2026-12-25"
+}

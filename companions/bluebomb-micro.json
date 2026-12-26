@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bluebomb-micro",
+  "name": "BlueBomb Micro",
+  "summary": "Installs homebrews on a Wii or a Wii mini from a Raspberry Pi Pico W",
+  "repository": {
+    "id": 790266574,
+    "name": "GaryOderNichts/bluebomb_micro"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "bluebomb_micro_pico_w_*.zip"
+    },
+    {
+      "runs_on": "board",
+      "file": "bluebomb_micro_pico2_w_*.zip"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

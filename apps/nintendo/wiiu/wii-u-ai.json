@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-ai",
+  "name": "Wii U AI",
+  "summary": "Writes and chats with language models that run on the Wii U",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1467741220,
+    "name": "NILKNARFGonzo/wii-u-ai"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wii-ran-ai-u.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

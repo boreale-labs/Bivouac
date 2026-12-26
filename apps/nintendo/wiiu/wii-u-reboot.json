@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-reboot",
+  "name": "Wii U Reboot",
+  "summary": "Restarts the console",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 534873976,
+    "name": "Fangal-Airbag/WiiUReboot"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUReboot.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiucrashlogdumper",
+  "name": "WiiUCrashLogDumper",
+  "summary": "Copies the console's crash reports to the SD card",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 630846691,
+    "name": "wiiu-env/WiiUCrashLogDumper"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUCrashLogDumper_*_Aroma.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "easy-button-wii",
+  "name": "Easy Button Wii",
+  "summary": "A big button that says it was easy",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1169625041,
+    "name": "August-WW/Easy-Button-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "EasyButton.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

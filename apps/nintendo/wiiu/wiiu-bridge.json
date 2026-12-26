@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wiiu-bridge",
+  "name": "WiiU Bridge Controller",
+  "summary": "Uses on the Wii U controllers sent by a computer over Wi-Fi",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1342096942,
+    "name": "Eremosisima/WiiU-Bridge-Plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu_bridge_plugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program on the computer that speaks DSU",
+  "reviewed": "2026-12-25"
+}

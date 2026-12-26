@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiicalib",
+  "name": "Wiicalib",
+  "summary": "Calibrates the sticks of a Classic Controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1245025566,
+    "name": "mardy/wiicalib"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiicalib_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

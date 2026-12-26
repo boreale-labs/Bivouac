@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wmcpp",
+  "name": "WMCPP",
+  "summary": "Draws the Mandelbrot set",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 881483197,
+    "name": "DeltaResero/WMCPP"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WMCPP-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

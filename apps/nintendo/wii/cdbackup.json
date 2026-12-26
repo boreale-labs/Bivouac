@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cdbackup",
+  "name": "cdbackup",
+  "summary": "Backs up and restores the Wii message board",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 672700552,
+    "name": "Naim2000/cdbackup"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "cdbackup.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

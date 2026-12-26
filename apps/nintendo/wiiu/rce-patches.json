@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rce-patches",
+  "name": "rce_patches",
+  "summary": "Fixes security flaws of online Wii U games, such as Mario Kart 8",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 581887135,
+    "name": "PretendoNetwork/rce_patches"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "rce_patches.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

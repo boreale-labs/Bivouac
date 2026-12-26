@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mfb-loader",
+  "name": "MFB Loader",
+  "summary": "Starts a Wii disc with the picture settings of your choice",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 1299873925,
+    "name": "matthewdavidrichardanderson/mfb-loader"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mfb-loader-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

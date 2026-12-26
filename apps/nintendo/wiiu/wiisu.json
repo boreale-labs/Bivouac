@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiisu",
+  "name": "WiiSU",
+  "summary": "Plays the songs of osu! with the stylus or a controller",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1322670312,
+    "name": "Padino/WiiSU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiSU-*.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

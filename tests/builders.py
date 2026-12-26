@@ -2,6 +2,7 @@
 import gzip
 import io
 import struct
+import zlib
 import sys
 import tarfile
 import zipfile
@@ -115,3 +116,32 @@ def nds(drawn=True) -> bytes:
     struct.pack_into("<I", header, 0x68, 0x200 if drawn else 0)
     struct.pack_into("<H", header, 0x15E, handheld.crc16(bytes(header[:0x15E])))
     return bytes(header) + bytes(0x20) + b"\x10" + b"\x11" * 511 + struct.pack("<16H", 0x7FFF, 0x001F, *[0] * 14)
+
+
+def elf(sort=2, section=b"", machine=20, small=False) -> bytes:
+    """A program for a PowerPC; `section`: the name of one of its parts, which can be made small as the Wii U does."""
+    names = b"\0" + section + b"\0"
+    held = struct.pack(">I", len(names)) + zlib.compress(names) if small else names
+    header = b"\x7fELF\x01\x02\x01" + bytes(9) + struct.pack(">HHIIIIIHHHHHH", sort, machine, 1, 0x02000000, 0, 52, 0, 52, 0, 0, 40, 1, 0)
+    return header + struct.pack(">IIIIIIIIII", 1, 3, 0x08000000 if small else 0, 0, 92, len(held), 0, 0, 1, 0) + held
+
+
+def dol(start=0x100, address=0x80004000) -> bytes:
+    """A program for the Wii, in one part."""
+    words = [start, *[0] * 17, address, *[0] * 17, 64, *[0] * 17, 0, 0, address, *[0] * 7]
+    return struct.pack(">64I", *words) + bytes(64)
+
+
+def wuhb(icon: bytes | None = None) -> bytes:
+    """A bundle for the Wii U, and its icon in the folder `meta`."""
+    held = gzip.compress(icon) if icon else b""
+    name = b"iconTex.tga.gz" if icon else b"meta.ini"
+    table = struct.pack(">IIQQII", 0, 0xFFFFFFFF, 0, len(held), 0xFFFFFFFF, len(name)) + name
+    return b"WUHB" + struct.pack(">IQQQQQQQQQ", 0x50, 0, 0, 0, 0, 0, 0, 0x200 + len(held), len(table), 0x200) + bytes(0x200 - 0x50) + held + table
+
+
+def tga(runs=False) -> bytes:
+    """An icon of 128 points a side, its lowest line first: red, but for the last line drawn, which is green."""
+    red, green, count = b"\0\0\xff\xff", b"\0\xff\0\xff", 128 * 127
+    points = (b"\xff" + red) * 127 + b"\x7f" + green * 128 if runs else red * count + green * 128
+    return struct.pack("<BBBHHBHHHHBB", 0, 0, 10 if runs else 2, 0, 0, 0, 0, 0, 128, 128, 32, 8) + points

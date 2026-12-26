@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swfii",
+  "name": "SWFii",
+  "summary": "Plays Flash games and animations from the SD card",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1478058473,
+    "name": "SpaceGhost1993/SWFii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SWFii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

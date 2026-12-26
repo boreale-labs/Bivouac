@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fstoolbox-mod",
+  "name": "FSToolBox Mod",
+  "summary": "Browses the Wii's internal memory and copies its files",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 186673086,
+    "name": "WiiDatabase/FSToolBox-Mod"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "FSToolBox-Mod-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

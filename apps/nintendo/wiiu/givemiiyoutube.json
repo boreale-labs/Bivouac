@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "givemiiyoutube",
+  "name": "GiveMiiYouTube",
+  "summary": "Lets the Wii U's YouTube app open after its end of service",
+  "category": "mods",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 559009822,
+    "name": "PretendoNetwork/GiveMiiYouTube"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GiveMiiYouTube.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

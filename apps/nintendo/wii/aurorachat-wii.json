@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aurorachat-wii",
+  "name": "Aurorachat Wii",
+  "summary": "Chats with the users of Aurorachat",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1181306382,
+    "name": "Unitendo/aurorachat-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "aurorachat-wii*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

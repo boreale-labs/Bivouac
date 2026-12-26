@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "betterkeydumper",
+  "name": "BetterKeyDumper",
+  "summary": "Saves the keys of your own Wii U to a file",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 842222185,
+    "name": "PretendoNetwork/BetterKeyDumper"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "BetterKeyDumper.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "wiipy",
+  "name": "WiiPy",
+  "summary": "Opens and builds the file formats of the Wii from a command line",
+  "repository": {
+    "id": 767331534,
+    "name": "NinjaCheetah/WiiPy"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WiiPy-Windows-bin.zip"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

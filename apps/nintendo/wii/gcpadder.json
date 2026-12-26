@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gcpadder",
+  "name": "GCPadder",
+  "summary": "Uses GameCube controllers on the computer, through the Wii",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 320203985,
+    "name": "InvoxiPlayGames/GCPadder"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GCPadder-[0-9]*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

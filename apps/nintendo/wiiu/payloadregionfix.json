@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "payloadregionfix",
+  "name": "PayLoadRegionFix",
+  "summary": "Installs the Aroma loader on a Wii U that holds two regions",
+  "category": "system",
+  "purposes": [
+    "payload-loader"
+  ],
+  "repository": {
+    "id": 1391633842,
+    "name": "ThisJackRN/PayLoadRegionFix"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PayloadLoaderInstaller-RegionFix.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "It changes what the console starts first.",
+  "warns": [
+    "firmware"
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

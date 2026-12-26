@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mii-renamer",
+  "name": "Mii Renamer",
+  "summary": "Renames Miis, even those of another console",
+  "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 1001054940,
+    "name": "skyfloogle/mii-renamer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mii-renamer-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

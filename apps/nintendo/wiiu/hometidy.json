@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hometidy",
+  "name": "HomeTidy",
+  "summary": "Sorts the Wii U Menu and marks the games you have finished",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1454285425,
+    "name": "orenatobr/hometidy-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HomeTidy.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

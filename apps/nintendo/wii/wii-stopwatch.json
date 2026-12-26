@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-stopwatch",
+  "name": "Wii Stopwatch",
+  "summary": "Stopwatch",
+  "category": "system",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 395009467,
+    "name": "Ilovemyhous/Wii-Stopwatch"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "template.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

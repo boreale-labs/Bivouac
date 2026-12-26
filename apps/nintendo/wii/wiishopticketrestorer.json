@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiishopticketrestorer",
+  "name": "WiiShopTicketRestorer",
+  "summary": "Brings back the tickets of your Wii Shop purchases, to download them again",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 889651416,
+    "name": "Quadraxis-v2/WiiShopTicketRestorer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiShopTicketRestorer_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

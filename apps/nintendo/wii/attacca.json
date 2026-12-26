@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "attacca",
+  "name": "Attacca",
+  "summary": "Plays your music, each track chained to one that sounds like it",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1448381759,
+    "name": "sadurni/attacca"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "AttaccaTV-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

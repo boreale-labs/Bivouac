@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-time-sync",
+  "name": "Wii U Time Sync",
+  "summary": "Sets the console's clock from the Internet",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 654690994,
+    "name": "Nightkingale/Wii-U-Time-Sync"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Wii_U_Time_Sync.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

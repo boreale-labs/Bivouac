@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiuftpserver",
+  "name": "WiiUFtpServer",
+  "summary": "FTP server for the files of the Wii U",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 356544225,
+    "name": "Laf111/WiiUFtpServer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HBL-WiiUFtpServer_*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

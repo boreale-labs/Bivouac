@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiuenvselector",
+  "name": "Wii U Env Selector",
+  "summary": "Chooses the environment the console starts with, such as Aroma or Tiramisu",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 1392052681,
+    "name": "dkosmari/WiiUEnvSelector"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUEnvSelector.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

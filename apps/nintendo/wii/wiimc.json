@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wiimc",
+  "name": "WiiMC",
+  "summary": "Plays videos, music and online radio from a drive or the network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 37751308,
+    "name": "dborth/wiimc"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiMC.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

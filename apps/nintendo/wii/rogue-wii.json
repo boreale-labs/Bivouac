@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rogue-wii",
+  "name": "Rogue Wii",
+  "summary": "A small turn-based role-playing game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 365047803,
+    "name": "StavenX/rogue-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "rogue.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

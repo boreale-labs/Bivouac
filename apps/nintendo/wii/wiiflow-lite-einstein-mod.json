@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wiiflow-lite-einstein-mod",
+  "name": "WiiFlow Lite Einstein Mod",
+  "summary": "A version of WiiFlow Lite with a reworked look",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 133188269,
+    "name": "einsteinx2/wiiflow-lite-einstein-mod"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiFlow.Lite.Einstein.Mod.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

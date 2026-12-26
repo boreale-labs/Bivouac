@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wiiflorked",
+  "name": "WiiFlorked",
+  "summary": "A version of WiiFlow Lite that reads two drives at once",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1236044497,
+    "name": "germ3n/Wiiflorked"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiiflorked.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiisx",
+  "name": "WiiSX",
+  "summary": "Plays PlayStation games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 74572778,
+    "name": "emukidid/pcsxgc"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiSX-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mame4wii",
+  "name": "MAME4Wii",
+  "summary": "Arcade emulator, based on MAME 0.289",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1462869721,
+    "name": "quatric/MAME4Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mame4wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

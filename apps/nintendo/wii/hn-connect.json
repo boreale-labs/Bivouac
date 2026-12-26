@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hn-connect",
+  "name": "HN Connect",
+  "summary": "Moves files between a computer and the Wii over the local network",
+  "category": "network",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1496527247,
+    "name": "Heivoli-dev/hn-connect"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "hn-connect-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

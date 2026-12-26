@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "title-manager-wii",
+  "name": "Title Manager",
+  "summary": "Installs and removes the titles of the Wii",
+  "category": "system",
+  "purposes": [
+    "title-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 912388228,
+    "name": "Naim2000/title_manager"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "title_manager.dol",
+      "kind": "dol"
+    }
+  ],
+  "know": "Removing a system title can stop the console from starting.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

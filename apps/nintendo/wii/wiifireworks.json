@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiifireworks",
+  "name": "WiiFireworks",
+  "summary": "Sets off fireworks on the television",
+  "category": "games",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1094609686,
+    "name": "evanejk/WiiFireworksScreensaver"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "apps.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

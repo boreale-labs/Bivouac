@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "still-alive",
+  "name": "Still Alive",
+  "summary": "The song that ends Portal, with its text and drawings",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1138076811,
+    "name": "snailatlarge/wiilove-stillalive"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiilove-stillalive-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

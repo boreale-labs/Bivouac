@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "scpcb-wiiu",
+  "name": "SCP Containment Breach for Wii U",
+  "summary": "Free horror game in an underground laboratory, on a rebuilt engine",
+  "category": "games",
+  "repository": {
+    "id": 1418204382,
+    "name": "NanoBunTV/Wii-U-SCPCB"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Wii-U-SCPCB-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ania",
+  "name": "ANIA+",
+  "summary": "Sends battle passes made on a phone to Pokémon Battle Revolution",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1347628809,
+    "name": "FerdinandoPH/aniaplus"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "aniaplus-*-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The game",
+  "reviewed": "2026-12-25"
+}

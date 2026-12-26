@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dkr-r-wii",
+  "name": "Diddy Kong Racing Recompiled for Wii",
+  "summary": "Races in karts, boats and planes, remade from the game's own code",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1424096618,
+    "name": "Ch1nguya/DKR-R-WII"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "DKR-R-Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of Diddy Kong Racing",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

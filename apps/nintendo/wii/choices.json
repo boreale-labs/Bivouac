@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "choices",
+  "name": "Choices",
+  "summary": "Guess the right number, twenty times in a row",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1252792619,
+    "name": "awes145-neo/choices"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "choices-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

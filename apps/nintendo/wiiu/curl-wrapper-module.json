@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "curl-wrapper-module",
+  "name": "CURL Wrapper Module",
+  "summary": "Gives plugins access to the internet",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 591433746,
+    "name": "wiiu-env/CURLWrapperModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CURLWrapperModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

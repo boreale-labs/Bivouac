@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-menu-sort",
+  "name": "Wii U Menu Sort",
+  "summary": "Sorts the Wii U menu by name, for consoles without Aroma",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 260182138,
+    "name": "doino-gretchenliev/menu_sort"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "menu_sort.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

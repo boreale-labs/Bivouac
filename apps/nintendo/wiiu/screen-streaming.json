@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "screen-streaming",
+  "name": "Screen Streaming",
+  "summary": "Sends the picture of the GamePad or the television to a computer",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1499110756,
+    "name": "DanXDanXD/streanwiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "screenstreaming.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

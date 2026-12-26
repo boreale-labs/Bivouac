@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "separatedefaultnetworks",
+  "name": "SeparateDefaultNetworks",
+  "summary": "Uses one network connection for the Wii U and another for its Wii mode",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1352782781,
+    "name": "limesdotpink/SeparateDefaultNetworks"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SeparateDefaultNetworks.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

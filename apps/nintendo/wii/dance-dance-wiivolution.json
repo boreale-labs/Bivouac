@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dance-dance-wiivolution",
+  "name": "Dance Dance Wiivolution",
+  "summary": "Dance to StepMania songs on a GameCube mat",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1450064514,
+    "name": "DorfDorf/dance-dance-wiivolution"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "DanceDanceWiivolution-*-sd.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

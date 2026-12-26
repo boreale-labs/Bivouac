@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "piictochat",
+  "name": "PiictoChat",
+  "summary": "Opens a PictoChat room for nearby Nintendo DS consoles",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1266613768,
+    "name": "abdelali221/PiictoChat"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "know": "Its development has stopped.",
+  "reviewed": "2026-12-25"
+}

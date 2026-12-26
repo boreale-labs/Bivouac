@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tiramisu",
+  "name": "Tiramisu",
+  "summary": "The homebrew environment that came before Aroma",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 443365347,
+    "name": "wiiu-env/Tiramisu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "environmentloader-ba9c126+wiiu-nanddumper-payload-5c5ec09+fw_img_loader-c2da326+payloadloaderinstaller-ec7176d+tiramisu-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

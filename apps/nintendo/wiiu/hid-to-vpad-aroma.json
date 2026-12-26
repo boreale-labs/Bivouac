@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hid-to-vpad-aroma",
+  "name": "HID to VPAD Aroma",
+  "summary": "Uses a USB controller as if it were the GamePad",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1264452615,
+    "name": "Sb-Bot-s/hid_to_vpad"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "hid_to_vpad_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

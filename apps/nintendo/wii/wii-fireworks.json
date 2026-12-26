@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-fireworks",
+  "name": "Wii Fireworks",
+  "summary": "Fireworks on the TV",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1092516375,
+    "name": "evanejk/WiiFireworks"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "apps.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

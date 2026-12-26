@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "aroma-updater",
+  "name": "Aroma Updater",
+  "summary": "Updates Aroma, its plugins and its modules",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 590045647,
+    "name": "wiiu-env/AromaUpdater"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AromaUpdater_*[0-9].zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

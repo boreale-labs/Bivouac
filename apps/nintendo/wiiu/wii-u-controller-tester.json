@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-controller-tester",
+  "name": "Wii U Controller Tester",
+  "summary": "Tests every button, stick and sensor of the Wii U's controllers",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1493102585,
+    "name": "cassiojsl/Wii-U-Controller-Tester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUControllerTester.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

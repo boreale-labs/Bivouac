@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "roxoptr2",
+  "name": "Roxoptr2",
+  "summary": "Fly a helicopter between the obstacles",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 341335504,
+    "name": "tjol/roxoptr2"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "roxoptr2-*_wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "goombasend",
+  "name": "GoombaSend",
+  "summary": "Sends Game Boy games to a Game Boy Advance, with an emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 55356846,
+    "name": "FIX94/GoombaSend"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GoombaSend_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

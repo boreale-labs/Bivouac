@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "niiofetch",
+  "name": "NiioFetch",
+  "summary": "Sums up the console beside a logo, as Neofetch does",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1074405253,
+    "name": "abdelali221/NiioFetch"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "smwwii",
+  "name": "smwwii",
+  "summary": "An older port of Super Mario War to the Wii",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 100663804,
+    "name": "jpzm/smwwii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "smwwii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

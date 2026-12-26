@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "2048-wii-u",
+  "name": "2048 Wii U",
+  "summary": "Slide the numbers together until 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 171686786,
+    "name": "rw-r-r-0644/2048_WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "2048.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

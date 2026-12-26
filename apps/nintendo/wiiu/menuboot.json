@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "menuboot",
+  "name": "menuboot",
+  "summary": "Starts one game by itself when the console turns on",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 681912984,
+    "name": "LittleFIve233/menuboot_module"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "99_menuboot.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

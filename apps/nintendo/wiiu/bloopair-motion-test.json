@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bloopair-motion-test",
+  "name": "Bloopair Motion Test",
+  "summary": "Compares the motion sensors of several controllers",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester",
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 1437742375,
+    "name": "M-F-DS/MotionTest"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "bloopair-motion-test.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "siios",
+  "name": "SiiOS",
+  "summary": "Reads a Seos badge placed on the GamePad",
+  "category": "system",
+  "repository": {
+    "id": 1266706247,
+    "name": "aaronjamt/SiiOS"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SiiOS.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

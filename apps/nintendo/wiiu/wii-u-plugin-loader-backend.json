@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-u-plugin-loader-backend",
+  "name": "Wii U Plugin Loader Backend",
+  "summary": "Loads the plugins of Aroma",
+  "category": "system",
+  "purposes": [
+    "game-plugins",
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 202502363,
+    "name": "wiiu-env/WiiUPluginLoaderBackend"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUPluginLoaderBackend_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

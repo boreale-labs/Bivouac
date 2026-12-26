@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "thredlist",
+  "name": "ThredList",
+  "summary": "Lists the threads that are running",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 797451459,
+    "name": "jpeisach/ThredList"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ThredList.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

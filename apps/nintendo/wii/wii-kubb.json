@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-kubb",
+  "name": "Wii Kubb",
+  "summary": "Throw sticks at wooden blocks, as in the lawn game",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1501089371,
+    "name": "RealLarsBars/Wii-Kubb"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiikubb.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bluebomb",
+  "name": "BlueBomb",
+  "summary": "Installs homebrews on a Wii or a Wii mini over Bluetooth",
+  "repository": {
+    "id": 211540751,
+    "name": "Fullmetal5/bluebomb"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "bluebomb*.zip"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

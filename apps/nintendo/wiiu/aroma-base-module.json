@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "aroma-base-module",
+  "name": "Aroma Base Module",
+  "summary": "The base on which the modules of Aroma rest",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 528810562,
+    "name": "wiiu-env/AromaBaseModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AromaBaseModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

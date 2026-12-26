@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snort48-mod",
+  "name": "snort48-mod",
+  "summary": "Shows more than 48 channels in the Wii menu, from a copy of the memory on SD",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 846676542,
+    "name": "Quadraxis-v2/snort48-mod"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stuck-pixels",
+  "name": "Stuck Pixels",
+  "summary": "Makes colours flash fast to free a TV's stuck pixels",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 45654779,
+    "name": "Crayon2000/Stuck-Pixels"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "StuckPixels.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

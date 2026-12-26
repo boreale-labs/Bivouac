@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mame-wii-saulfabreg",
+  "name": "MAME Wii saulfabreg Edition",
+  "summary": "Arcade emulator, a continuation of MAME Wii with fixes",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 498787434,
+    "name": "saulfabregwiivc/MAME-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "MAME-Wii_saulfabreg_Wii_VC_Edition_v*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "audiobridge",
+  "name": "AudioBridge",
+  "summary": "Lets Aroma plugins play sound and use the microphone",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1506280683,
+    "name": "antu2010/WiiU-AudioBridge"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiU-AudioBridge-*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-gamepad-input-test",
+  "name": "Wii U GamePad Input Test",
+  "summary": "Shows the buttons and sticks of the GamePad",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1021869171,
+    "name": "DamiansStupidCodeLMAO/WiiUGamePadInputTest"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUGamePadTest.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

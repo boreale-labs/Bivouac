@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "schism-tracker",
+  "name": "Schism Tracker",
+  "summary": "Makes music from samples, in the manner of Impulse Tracker",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 58543204,
+    "name": "schismtracker/schismtracker"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "schismtracker-*-wiiu.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "schismtracker-*-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "The Wii can type on a USB keyboard",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "levi-unlock",
+  "name": "levi-unlock",
+  "summary": "Removes a forgotten PIN from uLoader",
+  "category": "launchers",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1441971963,
+    "name": "doggywatty/levi-unlock"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "levi-unlock.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

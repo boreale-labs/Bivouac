@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "liichess",
+  "name": "Liichess",
+  "summary": "Plays chess online on Lichess",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 675402749,
+    "name": "RaspberryEqualsPi/LiichessDev"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Liichess.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "isfshax-installer-launcher",
+  "name": "ISFShax Installer Launcher",
+  "summary": "Starts the installer of ISFShax from Aroma",
+  "category": "system",
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 1283312142,
+    "name": "zer00p/isfshax_installer_loader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "isfshax_installer_loader.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "It leads to a change in the console's boot chain: follow the ISFShax guide.",
+  "warns": [
+    "firmware"
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

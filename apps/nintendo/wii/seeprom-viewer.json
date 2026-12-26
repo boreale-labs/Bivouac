@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "seeprom-viewer",
+  "name": "Seeprom Viewer",
+  "summary": "Shows what the Wii's SEEPROM memory holds",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 233488405,
+    "name": "VegaASM/Seeprom-Viewer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "seeprom-viewer-*-hbc.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

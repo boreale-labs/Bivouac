@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiphoto",
+  "name": "wiiphoto",
+  "summary": "Shows JPEG, PNG and WebP pictures in high resolution",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1488211191,
+    "name": "randomouscrap98/wiiphoto"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiiphoto_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

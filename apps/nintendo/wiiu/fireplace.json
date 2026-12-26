@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fireplace",
+  "name": "Fireplace",
+  "summary": "A fire of pixels on the TV",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 149312537,
+    "name": "rw-r-r-0644/Fireplace-WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "fireplace.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiixl",
+  "name": "WiiXL",
+  "summary": "Plays Atari 5200 and Atari 8-bit computer games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 37588467,
+    "name": "raz0red/wiixl"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiixl-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

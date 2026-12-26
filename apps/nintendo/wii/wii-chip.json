@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-chip",
+  "name": "Wii-Chip",
+  "summary": "Plays an animation drawn with letters",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 906697880,
+    "name": "nicode3141/Wii-Chip"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii-Chip.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "savemii",
+  "name": "SaveMii",
+  "summary": "Backs up and restores saves, for consoles without Aroma",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 87039014,
+    "name": "Ryuzaki-MrL/savemii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "savemii.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

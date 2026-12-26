@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "geezy",
+  "name": "Geezy",
+  "summary": "Makes 3D pictures live for a show, with the Wii Remote or a MIDI pad",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1430468595,
+    "name": "7MPra/geezy"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "geezy.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

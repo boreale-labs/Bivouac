@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "electrode",
+  "name": "Electrode",
+  "summary": "Connects the Wii U to Samtendo Network, in place of Nintendo Network",
+  "category": "network",
+  "repository": {
+    "id": 1247845287,
+    "name": "SamtendoNetwork/Electrode"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Electrode-samtendo.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It turns off the check of the servers' certificates in most cases",
+  "reviewed": "2026-12-25"
+}

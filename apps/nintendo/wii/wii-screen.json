@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-screen",
+  "name": "Wii Screen",
+  "summary": "Tries the video modes of the Wii",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 764850434,
+    "name": "mardy/wii-screen"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-screen.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

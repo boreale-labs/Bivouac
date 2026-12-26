@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "consolefetch",
+  "name": "consolefetch",
+  "summary": "Shows the console's details beside a drawing made of text",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1176261448,
+    "name": "viewerofall/consolefetch"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiifetch.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

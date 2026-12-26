@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "100-boxes",
+  "name": "100 Boxes",
+  "summary": "Fill a grid of a hundred boxes by jumping from one to another",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 149805961,
+    "name": "rw-r-r-0644/100_Boxes_WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "100_Boxes.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

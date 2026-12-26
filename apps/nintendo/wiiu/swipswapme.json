@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swipswapme",
+  "name": "SwipSwapMe",
+  "summary": "Swaps the pictures and sounds of the TV and the GamePad",
+  "category": "system",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 139243682,
+    "name": "wiiu-env/SwipSwapMe"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SwipSwapMe_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

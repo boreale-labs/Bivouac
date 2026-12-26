@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "auto-tiramisu-setup",
+  "name": "Auto Tiramisu Setup",
+  "summary": "Prepares the SD card to use Tiramisu",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 507693056,
+    "name": "Xpl0itU/auto-tiramisu-setup"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "setup.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

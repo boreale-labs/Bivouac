@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flamecafe",
+  "name": "FlameCafe",
+  "summary": "Measures where a program spends its time, as a flame graph",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 933671433,
+    "name": "GaryOderNichts/FlameCafe"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "FlameCafe.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

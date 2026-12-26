@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wiicontroller",
+  "name": "WiiController",
+  "summary": "Uses the controllers of the Wii and the Wii U on a Mac",
+  "repository": {
+    "id": 271876128,
+    "name": "WiiController/WiiController"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "WiiController.*.dmg"
+    }
+  ],
+  "serves": [
+    "wii",
+    "wiiu"
+  ]
+}

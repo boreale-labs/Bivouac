@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xrick-wii",
+  "name": "XRick Wii",
+  "summary": "Replays the adventures of Rick Dangerous",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 692850234,
+    "name": "bomblik/xrick_wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "xrick_*_wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

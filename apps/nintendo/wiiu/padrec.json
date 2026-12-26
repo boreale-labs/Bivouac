@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "padrec",
+  "name": "PadRec",
+  "summary": "Records the GamePad's picture and sound to the SD card",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1508935285,
+    "name": "kuiyasaigono/PadRec"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PadRec-*-Aroma.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

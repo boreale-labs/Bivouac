@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiireflex",
+  "name": "WiiReflex",
+  "summary": "Lead a purple ball past the snipers",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1205287040,
+    "name": "Lunar-Bytes/WiiReflex"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiReflex-*.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

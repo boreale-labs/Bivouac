@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-rcm-payload-injector",
+  "name": "Wii U RCM Payload Injector",
+  "summary": "Sends a payload to a Switch plugged into the Wii U",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 501714825,
+    "name": "GaryOderNichts/wiiu-rcm-payloadinjector"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu-rcm-payloadinjector.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

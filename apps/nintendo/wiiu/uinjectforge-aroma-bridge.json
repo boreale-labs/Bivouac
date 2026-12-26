@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uinjectforge-aroma-bridge",
+  "name": "UInjectForge Aroma Bridge",
+  "summary": "Changes the buttons of the GamePad game by game",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1351821326,
+    "name": "ZestyTS/UInjectForge-Aroma-Bridge"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "UInjectForge-Aroma-Bridge-*[0-9].zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

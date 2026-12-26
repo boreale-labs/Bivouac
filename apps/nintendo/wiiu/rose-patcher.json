@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rose-patcher",
+  "name": "Rosé Patcher",
+  "summary": "Brings back Nintendo TVii with the servers of Project Rosé",
+  "category": "mods",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 859290399,
+    "name": "Project-Rose/RosePatcher"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RosePatcher.wps",
+      "kind": "wps"
+    }
+  ],
+  "know": "The service is in beta",
+  "reviewed": "2026-12-25"
+}

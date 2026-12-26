@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "beebem-wii",
+  "name": "Beebem Wii",
+  "summary": "Runs the programs of the BBC Micro",
+  "category": "emulators",
+  "repository": {
+    "id": 142210721,
+    "name": "Wiimpathy/BeebemWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "BeebemWii_0-1.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

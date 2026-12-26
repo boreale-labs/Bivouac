@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neocd-wii",
+  "name": "NeoCD-Wii",
+  "summary": "Plays Neo Geo CD games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 134661925,
+    "name": "Wiimpathy/Neocd-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "NeoCD-Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

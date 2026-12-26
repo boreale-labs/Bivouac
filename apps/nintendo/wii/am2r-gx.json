@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "am2r-gx",
+  "name": "AM2R GX",
+  "summary": "Fan remake of Metroid II, run by an open-source engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1382474653,
+    "name": "cmyksoda/AM2R-GX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "am2r-gx-*[0-9].zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

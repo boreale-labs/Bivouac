@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "wuhb-packager",
+  "name": "WUHB Packager",
+  "summary": "Packs a homebrew for the Wii U Menu",
+  "repository": {
+    "id": 533584856,
+    "name": "Nightkingale/WUHB-Packager"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WUHB_Packager_-_*_-_Windows.exe"
+    }
+  ],
+  "serves": [
+    "wiiu"
+  ]
+}

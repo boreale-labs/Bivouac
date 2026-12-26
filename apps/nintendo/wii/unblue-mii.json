@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "unblue-mii",
+  "name": "UnBlue Mii",
+  "summary": "Makes Miis that came from another console editable",
+  "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 872042635,
+    "name": "ResidentNintendoNerd/UnBlue-Mii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "UnBlue_Mii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

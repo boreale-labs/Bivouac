@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swkbd-unlock",
+  "name": "Swkbd Unlock",
+  "summary": "Allows every symbol on the on-screen keyboard",
+  "category": "system",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1411955247,
+    "name": "KatsuMaki1/SwkbdUnlock"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SwkbdUnlock.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

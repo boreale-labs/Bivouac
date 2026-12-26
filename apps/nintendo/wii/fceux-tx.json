@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fceux-tx",
+  "name": "FCEUX TX",
+  "summary": "NES emulator, based on FCE Ultra GX, with more options",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 392145954,
+    "name": "saulfabregwiivc/FCEUXTX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "FCEUXTX-*-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

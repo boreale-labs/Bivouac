@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "luwii",
+  "name": "LuWii",
+  "summary": "Game Boy and NES emulators in one menu, with RetroAchievements",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "emulator-nes",
+    "achievements"
+  ],
+  "repository": {
+    "id": 1479804484,
+    "name": "SoHaiNp/luwii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "luwii-*-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "An early version",
+  "reviewed": "2026-12-25"
+}

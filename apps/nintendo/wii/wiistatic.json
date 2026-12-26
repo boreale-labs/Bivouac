@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiistatic",
+  "name": "WiiStatic",
+  "summary": "Shows the snow of an old television",
+  "category": "games",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1402253972,
+    "name": "jacnils/wiistatic"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiistatic-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

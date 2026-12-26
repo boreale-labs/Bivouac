@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "descent-wii",
+  "name": "Descent Wii",
+  "summary": "Plays Descent from the files of your own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 284840558,
+    "name": "niuus/Descent-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "descent-wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

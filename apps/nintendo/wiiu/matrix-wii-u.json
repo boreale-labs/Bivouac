@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "matrix-wii-u",
+  "name": "Matrix Wii U",
+  "summary": "Reads and writes on Matrix",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1311044259,
+    "name": "Happynico7504/matrix-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "matrix-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

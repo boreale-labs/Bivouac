@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "homebrew-loader",
+  "name": "Homebrew Loader",
+  "summary": "Starts homebrews from a menu opened with a button combination",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1144243544,
+    "name": "Sudachi-E/Homebrew-Loader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HomebrewLoader.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

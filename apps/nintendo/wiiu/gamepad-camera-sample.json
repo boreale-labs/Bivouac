@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-camera-sample",
+  "name": "GamePad Camera Sample",
+  "summary": "Shows what the camera of the GamePad sees",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 702771343,
+    "name": "Fangal-Airbag/Gamepad-Camera-Sample"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Gamepad-Camera-Sample.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

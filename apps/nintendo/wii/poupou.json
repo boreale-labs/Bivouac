@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "poupou",
+  "name": "Poupou",
+  "summary": "First steps with the Wii Remote, for small children",
+  "category": "games",
+  "purposes": [
+    "for-children"
+  ],
+  "repository": {
+    "id": 45685612,
+    "name": "Crayon2000/Poupou"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Poupou.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

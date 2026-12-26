@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cubemusic",
+  "name": "CubeMusic",
+  "summary": "Plays the music found on your own game discs",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 54966640,
+    "name": "emukidid/cubemusic"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "cubemusic-wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own disc of the game",
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

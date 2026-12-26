@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tube-u",
+  "name": "Tube U",
+  "summary": "Plays YouTube videos, as an experimental version",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1511553523,
+    "name": "Heivoli-dev/Tube-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Tube-U.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

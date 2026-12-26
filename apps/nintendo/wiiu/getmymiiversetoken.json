@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "getmymiiversetoken",
+  "name": "Get My Miiverse Token!",
+  "summary": "Saves the key that opens your Miiverse account from a computer",
+  "category": "network",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1096553689,
+    "name": "dwyazzo90/GetMyMiiverseToken"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GetMyMiiverseToken.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "The saved file gives access to the account: keep it to yourself",
+  "reviewed": "2026-12-25"
+}

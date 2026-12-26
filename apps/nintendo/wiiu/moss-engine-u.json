@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moss-engine-u",
+  "name": "Moss Engine U",
+  "summary": "Shows a small game engine at work",
+  "category": "games",
+  "purposes": [
+    "game-engine",
+    "demo"
+  ],
+  "repository": {
+    "id": 462144895,
+    "name": "cellos51/Moss-Engine-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Moss.Engine.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

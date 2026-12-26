@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "pictocard-client",
+  "name": "PictoCard Client",
+  "summary": "Sends a photo card with a Mii by email or to a Wii",
+  "category": "network",
+  "purposes": [
+    "chat",
+    "drawing"
+  ],
+  "repository": {
+    "id": 1419559644,
+    "name": "larsenv/PictoCard-Client"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PictoCard.nro"
+    },
+    {
+      "console": "n3ds",
+      "file": "PictoCard.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "PictoCard.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "PictoCard.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "PictoCard-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

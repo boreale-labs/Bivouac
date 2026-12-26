@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pingus-console-edition",
+  "name": "Pingus Console Edition",
+  "summary": "Guide a group of penguins to the exit of each level",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1491260621,
+    "name": "OscarLop22/Pingus-Console-Edition"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Pingus-Console-Edition-*.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wiiu",
+      "file": "Pingus-Console-Edition-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mkw-sp",
+  "name": "MKW Service Pack",
+  "summary": "Adds tracks, settings and online play to Mario Kart Wii",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 433610539,
+    "name": "mkw-sp/mkw-sp"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mkw-sp-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own disc of the game",
+  "reviewed": "2026-12-25"
+}

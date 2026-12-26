@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "givemiiyoutube-universal",
+  "name": "GiveMiiYouTube Universal",
+  "summary": "Brings the YouTube application of the Wii U back to life",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1343586682,
+    "name": "Protarium-Network/GiveMiiYouTubeUniversal"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GiveMiiYouTubeUniversal.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "The YouTube application of the console",
+  "reviewed": "2026-12-25"
+}

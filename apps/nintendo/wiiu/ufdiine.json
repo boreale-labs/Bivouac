@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ufdiine",
+  "name": "UFDiine",
+  "summary": "Deletes the update folder of the Wii U, or makes it again",
+  "category": "system",
+  "purposes": [
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 266555303,
+    "name": "GaryOderNichts/UFDiine"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ufdiine.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

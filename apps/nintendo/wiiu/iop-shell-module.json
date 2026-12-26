@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "iop-shell-module",
+  "name": "IOP Shell Module",
+  "summary": "Opens a command line on the Wii U over a USB serial cable",
+  "category": "system",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1184657471,
+    "name": "wiiu-env/IOPShellModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "IOPShellModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

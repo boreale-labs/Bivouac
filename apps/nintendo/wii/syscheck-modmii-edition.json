@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "syscheck-modmii-edition",
+  "name": "SysCheck ModMii Edition",
+  "summary": "Checks the Wii's system modules and writes a report",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 611885634,
+    "name": "modmii/SysCheck-ModMii-Edition"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SysCheckME.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

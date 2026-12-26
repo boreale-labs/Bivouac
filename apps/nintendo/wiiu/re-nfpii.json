@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "re-nfpii",
+  "name": "re_nfpii",
+  "summary": "Stands in for amiibo figures, from files on the SD card",
+  "category": "games",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 534805157,
+    "name": "GaryOderNichts/re_nfpii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "re_nfpii.zip",
+      "kind": "wms"
+    }
+  ],
+  "needs": "Copies of your own figures",
+  "know": "Experimental",
+  "reviewed": "2026-12-25"
+}

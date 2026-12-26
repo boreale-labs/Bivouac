@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "wiilink-patcher",
+  "name": "WiiLink Patcher",
+  "summary": "Prepares the online channels of the Wii for WiiLink",
+  "repository": {
+    "id": 318555843,
+    "name": "WiiLink24/WiiLink24-Patcher"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WiiLinkPatcher_Windows-x64_*.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "WiiLinkPatcher_macOS-ARM64_*"
+    },
+    {
+      "runs_on": "macos",
+      "file": "WiiLinkPatcher_macOS-x64_*"
+    },
+    {
+      "runs_on": "linux",
+      "file": "WiiLinkPatcher_Linux-x64_*"
+    },
+    {
+      "runs_on": "linux",
+      "file": "WiiLinkPatcher_Linux-ARM64_*"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ra-wiifi",
+  "name": "RA-WiiFi",
+  "summary": "Unlocks RetroAchievements while you play",
+  "category": "games",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1493586131,
+    "name": "Wheels56/RA-WiiFi"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "RA-WiiFi_WiiOnly_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It installs its own system module.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

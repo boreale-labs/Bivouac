@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-u-plugin-loader",
+  "name": "Wii U Plugin Loader",
+  "summary": "The first loader of Wii U plugins, from before Aroma",
+  "category": "system",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 149892344,
+    "name": "Maschell/WiiUPluginLoader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUPluginLoader_-nightly-*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "know": "Its author points to the newer version, built into Aroma.",
+  "reviewed": "2026-12-25"
+}

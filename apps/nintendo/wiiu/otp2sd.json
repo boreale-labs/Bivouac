@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "otp2sd",
+  "name": "otp2sd",
+  "summary": "Copies the console's own keys to the SD card",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 72680554,
+    "name": "dimok789/otp2sd_dumper"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "otp2sd.zip",
+      "kind": "hbl"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

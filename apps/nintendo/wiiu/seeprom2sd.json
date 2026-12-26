@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "seeprom2sd",
+  "name": "seeprom2sd",
+  "summary": "Copies the console's SEEPROM memory to the SD card",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 74174911,
+    "name": "dimok789/seeprom2sd"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "seeprom2sd.zip",
+      "kind": "hbl"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "button-combo-module",
+  "name": "Button Combo Module",
+  "summary": "Tells plugins when a set of buttons is pressed",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 909664961,
+    "name": "wiiu-env/ButtonComboModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ButtonComboModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

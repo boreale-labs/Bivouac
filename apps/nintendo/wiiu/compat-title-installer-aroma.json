@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "compat-title-installer-aroma",
+  "name": "Compat Title Installer for Aroma",
+  "summary": "Prepares and repairs the Wii mode: Homebrew Channel, cIOS and loader",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 500501194,
+    "name": "Xpl0itU/vwii-compat-installer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "compat_installer-Aroma.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gba-link-cable-demo",
+  "name": "GBA Link Cable Demo",
+  "summary": "Shows the buttons pressed on a Game Boy Advance",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 54597650,
+    "name": "FIX94/gc-gba-link-cable-demo"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GC.GBA.Link.Cable.Demo.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

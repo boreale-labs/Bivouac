@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "streammii",
+  "name": "StreamMii",
+  "summary": "Sends the picture of the television or the GamePad to another device",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1295772979,
+    "name": "ItsFuntum/StreamMii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "StreamMii.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "better-settings",
+  "name": "Better Settings",
+  "summary": "Opens the system settings to the Pro Controller and shows more on the TV",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 655440992,
+    "name": "Fangal-Airbag/Better-Settings"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "BetterSettings.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

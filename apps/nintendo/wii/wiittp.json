@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiittp",
+  "name": "WiiTTP",
+  "summary": "Manages the files of the Wii from a web browser",
+  "category": "network",
+  "purposes": [
+    "file-server",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1497844643,
+    "name": "varadig/WiiTTP"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiTTP-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

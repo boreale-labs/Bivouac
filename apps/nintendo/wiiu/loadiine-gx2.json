@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "loadiine-gx2",
+  "name": "Loadiine GX2",
+  "summary": "Menu for Wii U games on the SD card",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 51177731,
+    "name": "dimok789/loadiine_gx2"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "loadiine_gx2_*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiibrowser-lite",
+  "name": "WiiBrowser Lite",
+  "summary": "A small web browser, still a test version",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 347690949,
+    "name": "bastiro03/WiiBrowser-Lite"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Archive.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "Its author advises against typing passwords in it.",
+  "reviewed": "2026-12-25"
+}

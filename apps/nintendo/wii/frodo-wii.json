@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "frodo-wii",
+  "name": "Frodo Wii",
+  "summary": "Plays Commodore 64 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 38268412,
+    "name": "Oibaf66/frodo-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "frodo_mod.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

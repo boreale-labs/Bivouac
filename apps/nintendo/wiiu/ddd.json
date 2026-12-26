@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ddd",
+  "name": "DDD",
+  "summary": "Sends a game's files to the computer",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 53682014,
+    "name": "dimok789/ddd"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ddd.*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

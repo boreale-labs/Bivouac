@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rb3enhanced",
+  "name": "RB3Enhanced",
+  "summary": "Fixes and adds features to Rock Band 3",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 430870905,
+    "name": "RBEnhanced/RB3Enhanced"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "RB3Enhanced_*-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The game",
+  "reviewed": "2026-12-25"
+}

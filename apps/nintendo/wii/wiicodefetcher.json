@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiicodefetcher",
+  "name": "WiiCodeFetcher",
+  "summary": "Downloads cheat codes for Wii games",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 42267253,
+    "name": "pvrs12/WiiCodeFetcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "CodeFetcher.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

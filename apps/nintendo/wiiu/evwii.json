@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "evwii",
+  "name": "Enhanced vWii",
+  "summary": "Improves the Wii mode: power button, picture settings and widescreen",
+  "category": "system",
+  "purposes": [
+    "power-menu",
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 618893385,
+    "name": "GaryOderNichts/evwii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "evwii.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

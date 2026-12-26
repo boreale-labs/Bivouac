@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-ds-rom-sender",
+  "name": "Wii DS ROM Sender",
+  "summary": "Sends a DS program to a DS through Download Play",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 94148344,
+    "name": "FIX94/wii-ds-rom-sender"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-ds-rom-sender-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

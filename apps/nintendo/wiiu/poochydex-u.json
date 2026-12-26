@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "poochydex-u",
+  "name": "Poochydex U",
+  "summary": "Shows the sheet of every Pokémon",
+  "category": "games",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1506335797,
+    "name": "BastianSandovalUwU/Poochydex-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "poochydex_u.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

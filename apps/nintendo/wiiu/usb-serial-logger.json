@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "usb-serial-logger",
+  "name": "USB Serial Logger",
+  "summary": "Sends the system's messages over a USB serial cable",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 441852082,
+    "name": "wiiu-env/USBSerialLogger"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "USBSerialLogger_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

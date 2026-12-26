@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cosmou",
+  "name": "CosmoU",
+  "summary": "A home menu for games and homebrews, drawn after the Wii U's",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1432180498,
+    "name": "Eryski/CosmoU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CosmoU-WiiU-*.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

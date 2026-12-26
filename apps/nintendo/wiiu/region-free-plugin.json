@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "region-free-plugin",
+  "name": "Region Free Plugin",
+  "summary": "Starts games of other regions and chooses their language",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 412520920,
+    "name": "wiiu-env/region_free_plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "region_free_plugin_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

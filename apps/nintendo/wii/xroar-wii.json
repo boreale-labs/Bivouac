@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "xroar-wii",
+  "name": "XRoar Wii",
+  "summary": "Runs the programs of the Dragon and the Tandy CoCo",
+  "category": "emulators",
+  "repository": {
+    "id": 139157469,
+    "name": "Wiimpathy/Xroar-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "XRoarWii_0-4.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The ROM of the computer",
+  "reviewed": "2026-12-25"
+}

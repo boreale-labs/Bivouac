@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tbct-wii",
+  "name": "Text-based Controller Test",
+  "summary": "Tests the controllers, in text",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 828293652,
+    "name": "sctech-tr/tbct-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

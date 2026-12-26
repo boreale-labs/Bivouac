@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "marea-wii",
+  "name": "Marea Wii",
+  "summary": "Turns an iPhone into a Wii Remote, over Bluetooth",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1507659264,
+    "name": "L14dev/marea-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

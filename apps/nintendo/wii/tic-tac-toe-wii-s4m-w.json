@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tic-tac-toe-wii-s4m-w",
+  "name": "Tic-Tac-Toe Wii",
+  "summary": "Tic-tac-toe, drawn with letters",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 375753807,
+    "name": "S4m-w/Tic-Tac-Toe-Wii-Console-Based"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "tttwii.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

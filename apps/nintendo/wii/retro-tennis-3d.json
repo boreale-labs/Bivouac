@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retro-tennis-3d",
+  "name": "Retro Tennis 3D",
+  "summary": "Pong in three dimensions, installed as a Wii channel",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 507197302,
+    "name": "ZombieNW/Retro-Tennis-3D"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Retro_Tennis_3D_RR3E_Wii_Channel.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

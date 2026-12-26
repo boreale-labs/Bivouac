@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiibrowser27",
+  "name": "WiiBrowser27",
+  "summary": "Shows today's web pages, drawn by a computer",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1507819236,
+    "name": "aidaninvents/WiiBrowser27"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiBrowser27.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

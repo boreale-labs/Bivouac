@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rgnsel-booter",
+  "name": "rgnsel booter",
+  "summary": "Opens the Wii's hidden region channel",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 70434815,
+    "name": "Brawl345/rgnsel_booter"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "rgnsel_booter-v*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

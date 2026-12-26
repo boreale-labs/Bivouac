@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-macro",
+  "name": "GamePad Macro",
+  "summary": "Plays back a series of GamePad buttons at one press",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1240315038,
+    "name": "wei134102/Wii-U-Pad-Macro"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GamePad_Macro_Demo.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

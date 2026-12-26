@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ticket-cleaner",
+  "name": "Ticket Cleaner",
+  "summary": "Deletes the tickets the console no longer uses",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 569710918,
+    "name": "V10lator/Ticket_Cleaner"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Ticket_Cleaner.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

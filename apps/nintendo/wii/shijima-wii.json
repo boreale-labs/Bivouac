@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "shijima-wii",
+  "name": "Shijima-Wii",
+  "summary": "Shimeji characters walk on the TV",
+  "category": "media",
+  "purposes": [
+    "desktop-pets"
+  ],
+  "repository": {
+    "id": 959974066,
+    "name": "pixelomer/Shijima-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Shijima-Wii-release.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "slippwii",
+  "name": "SlippWii",
+  "summary": "Online play for Super Smash Bros. Melee, against Slippi players",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1436519186,
+    "name": "2gifts/SlippWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SlippWii-v*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The game and a Slippi account",
+  "reviewed": "2026-12-25"
+}

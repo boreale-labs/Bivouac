@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "uloader-sp",
+  "name": "uLoader SP",
+  "summary": "A version of uLoader, which starts Wii games from a USB drive",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 87599350,
+    "name": "sepalani/uloader-sp"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "uloader.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

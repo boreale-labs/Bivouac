@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ioquake3-u",
+  "name": "ioQuake3-U",
+  "summary": "Plays Quake III Arena, against bots or online",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1296529233,
+    "name": "Mayo1970/ioQuake3-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ioquake3_wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

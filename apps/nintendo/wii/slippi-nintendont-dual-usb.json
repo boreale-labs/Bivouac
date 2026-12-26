@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "slippi-nintendont-dual-usb",
+  "name": "Slippi Nintendont Dual USB",
+  "summary": "A version of Nintendont for Slippi that chooses between two USB drives",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1413740612,
+    "name": "LukeBrock/slippi-nintendont-dual-usb"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "loader.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

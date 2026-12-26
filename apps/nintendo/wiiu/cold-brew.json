@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cold-brew",
+  "name": "Cold Brew",
+  "summary": "Hides chosen accounts from the list shown at start-up",
+  "category": "system",
+  "purposes": [
+    "tv-privacy"
+  ],
+  "repository": {
+    "id": 1317399997,
+    "name": "luxbiter/Cold_Brew"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "cold_brew.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

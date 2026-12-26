@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "usbhide",
+  "name": "USBHide",
+  "summary": "Hides a USB drive from the Wii U, which then no longer offers to format it",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 497075028,
+    "name": "Xpl0itU/USBHide"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "USBHide.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

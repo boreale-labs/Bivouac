@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pixmo-games",
+  "name": "Pixmo Games",
+  "summary": "Shows Wii U, Wii and GameCube games and homebrews in one library",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1458371250,
+    "name": "DonSeba14/Pixmo-Games-Wii-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PixmoGames-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

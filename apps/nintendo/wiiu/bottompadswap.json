@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bottompadswap",
+  "name": "BottomPadSwap",
+  "summary": "Replaces the GamePad's bottom buttons when they are broken",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 671462860,
+    "name": "L-Dev31/BottomPadSwap"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "BottomPadSwap.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

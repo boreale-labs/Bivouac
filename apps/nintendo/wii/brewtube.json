@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "brewtube",
+  "name": "BrewTube",
+  "summary": "Finds and plays YouTube videos",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1387990835,
+    "name": "ReviveMii/brewtube"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "know": "An early version",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tuna",
+  "name": "Tuna",
+  "summary": "Sends music to a Game Boy Advance, which plays it without a cartridge",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1419929431,
+    "name": "KyberCritter/Tuna"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "tuna-gamecube.dol",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

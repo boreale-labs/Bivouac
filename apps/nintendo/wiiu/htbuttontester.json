@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "htbuttontester",
+  "name": "HTButtonTester",
+  "summary": "Tests the buttons",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 649185252,
+    "name": "TheHighTide/HTButtonTester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HTButtonTester.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "miiverse-language",
+  "name": "Miiverse Language",
+  "summary": "Chooses the language of Miiverse on Pretendo",
+  "category": "network",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1505550734,
+    "name": "hamsterb0t/miiverse-language-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "miiverse-language-wiiu-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

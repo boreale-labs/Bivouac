@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiu-hello",
+  "name": "wiiu-hello",
+  "summary": "A first test program for the Wii U",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1492742726,
+    "name": "111wanxia/wiiu-hello"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu-hello.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

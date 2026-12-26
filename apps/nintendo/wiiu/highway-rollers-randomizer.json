@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "highway-rollers-randomizer",
+  "name": "Highway Rollers Randomizer",
+  "summary": "Shuffles the board of Highway Rollers in Wii Party U",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1432782973,
+    "name": "luamaxxing/Highway-Rollers-Randomizer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HighwayRollersRandomizer.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "The game",
+  "reviewed": "2026-12-25"
+}

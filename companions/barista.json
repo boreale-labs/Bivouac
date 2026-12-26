@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "barista",
+  "name": "Barista",
+  "summary": "Uses the GamePad of a Wii U as a second screen for a computer",
+  "repository": {
+    "id": 1358680231,
+    "name": "ProjectBarista/Barista"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BaristaSetup.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Barista-*-x86_64.AppImage"
+    }
+  ],
+  "serves": [
+    "wiiu"
+  ]
+}

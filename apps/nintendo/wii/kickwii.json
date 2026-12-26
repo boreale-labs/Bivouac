@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kickwii",
+  "name": "KickWii",
+  "summary": "Watches Kick, with the chat",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1449881264,
+    "name": "tobais200/kickwii-project"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "kickwii.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

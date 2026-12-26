@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "boot2vwii",
+  "name": "Boot2vWii",
+  "summary": "Opens a program of the Wii mode straight from the Wii U Menu",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 357621875,
+    "name": "WiiDatabase/Boot2vWii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Wii-Menu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

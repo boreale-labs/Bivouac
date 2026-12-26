@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gba-link-cable-rom-sender",
+  "name": "GBA Link Cable ROM Sender",
+  "summary": "Sends small Game Boy Advance programs to the console, without a cartridge",
+  "category": "files",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 123602507,
+    "name": "FIX94/gba-link-cable-rom-sender"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gba-link-cable-rom-sender-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdl-mame-wii-0-6",
+  "name": "SDL MAME Wii 0.6",
+  "summary": "Plays arcade games, from an older version of the port",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 675038991,
+    "name": "saulfabregwiivc/old-SDL-MAME-Wii-0.6"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SDL_MAME_Wii_*_MOD_*-saulfabreg.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "quakegx-mod",
+  "name": "QuakeGX MOD",
+  "summary": "Plays Quake",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 824654982,
+    "name": "leahanderson1/QuakeGX-MOD"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "quake.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

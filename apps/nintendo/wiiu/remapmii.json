@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "remapmii",
+  "name": "RemapMii",
+  "summary": "Moves or turns off the buttons of the GamePad",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1475512505,
+    "name": "Nessexe/RemapMii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RemapMii.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

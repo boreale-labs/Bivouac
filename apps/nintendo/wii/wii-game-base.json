@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-game-base",
+  "name": "Wii Game Base",
+  "summary": "A small test game with a debug menu",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1452864868,
+    "name": "BusterZero99/Wii-Game-Base"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii-Game-Base.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

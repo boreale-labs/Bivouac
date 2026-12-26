@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wwhd-trainer",
+  "name": "WWHD Trainer",
+  "summary": "Helps practise The Wind Waker HD, with cheats and a menu",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 932348450,
+    "name": "rust-wiiu/wwhd-trainer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wwhd-trainer.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

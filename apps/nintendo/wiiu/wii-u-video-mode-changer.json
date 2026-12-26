@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-video-mode-changer",
+  "name": "Wii U Video Mode Changer",
+  "summary": "Changes the video output until the console restarts",
+  "category": "system",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 954735865,
+    "name": "Lynx64/wiiu-video-mode-changer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "VideoModeChanger.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

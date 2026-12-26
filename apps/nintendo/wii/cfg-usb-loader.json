@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cfg-usb-loader",
+  "name": "Configurable USB Loader",
+  "summary": "Starts Wii and GameCube games from a USB drive or an SD card",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 565585854,
+    "name": "nitraiolo/CfgUSBLoader"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "cfg70r78.??.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

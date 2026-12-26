@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-ran-ai",
+  "name": "Wii Ran AI",
+  "summary": "Writes tiny stories with a language model that runs on the Wii",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1467128103,
+    "name": "NILKNARFGonzo/wii-ran-ai"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-ran-ai-hbc.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "padlink",
+  "name": "PadLink",
+  "summary": "Sends the GamePad's picture and sound to a computer",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1510169290,
+    "name": "kuiyasaigono/PadLink"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PadLink-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

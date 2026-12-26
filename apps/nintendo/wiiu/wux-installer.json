@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wux-installer",
+  "name": "Wux Installer",
+  "summary": "Installs your disc images and packages from the SD card",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1369910802,
+    "name": "steve-anus/Wux-Installer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wux_installer.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

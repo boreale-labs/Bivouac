@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "flappy-bird",
+  "name": "Flappy Bird",
+  "summary": "Flappy Bird",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 69061040,
+    "name": "rw-r-r-0644/Flappy-Bird_GX2"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "flappy_bird.elf",
+      "kind": "hbl"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

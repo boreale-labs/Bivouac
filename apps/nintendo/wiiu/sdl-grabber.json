@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sdl-grabber",
+  "name": "SDL Grabber",
+  "summary": "Notes who you play with in Splatoon",
+  "category": "mods",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 822063849,
+    "name": "sdlfoundation/sdl-grabber"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sdl-grabber.wps",
+      "kind": "wps"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

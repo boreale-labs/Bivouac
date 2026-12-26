@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nintendo-quiz",
+  "name": "Nintendo Quiz",
+  "summary": "Answers questions about Nintendo",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1350814102,
+    "name": "lennybytes/nintendo-quiz-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "nintendo-quiz.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

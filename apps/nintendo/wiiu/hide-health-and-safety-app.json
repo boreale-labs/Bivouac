@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hide-health-and-safety-app",
+  "name": "Hide Health and Safety App",
+  "summary": "Hides the health and safety icon of the Wii U menu",
+  "category": "system",
+  "purposes": [
+    "game-hiding"
+  ],
+  "repository": {
+    "id": 796237579,
+    "name": "Lekoopapaul/HideHealthandSafetyApp"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HideHealthandSafetyApp.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "motionplusvideoseen",
+  "name": "MotionPlusVideoSeen",
+  "summary": "Skips the Wii MotionPlus video before games",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 181308743,
+    "name": "WiiDatabase/MotionPlusVideoSeen"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "MotionPlusVideoSeen.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "emerald-online-trade",
+  "name": "Emerald Online Trade",
+  "summary": "Trades Pokémon of Emerald online, with a Game Boy Advance plugged in",
+  "category": "mods",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 969396277,
+    "name": "KittyPBoxx/Emerald-Mystery-Event-Online-Trade"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiChannel.zip",
+      "kind": "wad"
+    }
+  ],
+  "needs": "A Game Boy Advance and its GameCube cable",
+  "reviewed": "2026-12-25"
+}

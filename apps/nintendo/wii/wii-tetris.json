@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-tetris",
+  "name": "Wii Tetris",
+  "summary": "Stack falling blocks into full lines",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 785948382,
+    "name": "Christonkler/Wii-Tetris"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

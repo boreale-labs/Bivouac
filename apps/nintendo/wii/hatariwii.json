@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hatariwii",
+  "name": "HatariWii",
+  "summary": "Plays Atari ST games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 134892958,
+    "name": "Wiimpathy/HatariWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "HatariWii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

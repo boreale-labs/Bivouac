@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-paint",
+  "name": "Wii U Paint",
+  "summary": "Draws on the GamePad",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1490571305,
+    "name": "N64Player/Wii-U-Paint"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Wii-U-Paint.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-ai-chatbot",
+  "name": "WII-AI Chatbot",
+  "summary": "Talks with a small chatbot that runs on the Wii",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1256572943,
+    "name": "carterobviously-creator/WII-ai-chatbot"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-ai-chatbot-sd.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

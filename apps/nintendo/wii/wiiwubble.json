@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiwubble",
+  "name": "WiiWubble",
+  "summary": "Chop, mine, fish and fight in an online world shared with other devices",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1489495134,
+    "name": "zachebrow/WiiWubble"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiiwubble-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dual-u",
+  "name": "Dual U",
+  "summary": "Connects two GamePads at the same time",
+  "category": "controllers",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1175110517,
+    "name": "tech-will/Dual-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Dual.U.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

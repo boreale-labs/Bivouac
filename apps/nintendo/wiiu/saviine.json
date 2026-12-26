@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "saviine",
+  "name": "Saviine",
+  "summary": "Copies saves to the computer and back",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 44382573,
+    "name": "Maschell/saviine"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "saviine*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

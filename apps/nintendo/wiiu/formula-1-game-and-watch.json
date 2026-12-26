@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "formula-1-game-and-watch",
+  "name": "Formula 1 Game & Watch",
+  "summary": "A racing game drawn like a pocket LCD game",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1372459072,
+    "name": "joyrider3774/formula1_embedded"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiU_Formula1.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "Wii_Formula1.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

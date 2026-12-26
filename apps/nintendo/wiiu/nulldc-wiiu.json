@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "nulldc-wiiu",
+  "name": "nullDC for Wii U",
+  "summary": "Dreamcast emulator, ported from NullDC4Wii",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast"
+  ],
+  "repository": {
+    "id": 1457168795,
+    "name": "nulldc4wiiu/nulldc_wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "nulldc.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nulldc4wii"
+      ],
+      "adds": "A version for the Wii U itself, outside its Wii mode",
+      "quote": "independent Wii U port",
+      "source": "https://github.com/nulldc4wiiu/nulldc_wiiu/blob/5e037c69ce7c0dc261aa17b3a0c78439a657766c/README.md?plain=1#L26"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

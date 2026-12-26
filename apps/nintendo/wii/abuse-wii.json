@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "abuse-wii",
+  "name": "Abuse Wii",
+  "summary": "A dark side-scrolling shooter full of aliens",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 32129433,
+    "name": "HunterZ/abuse-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "abuse-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

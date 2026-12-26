@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "greenu",
+  "name": "GreenU",
+  "summary": "Plays Xbox Cloud Gaming on the television and the GamePad",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1486588975,
+    "name": "ImperioYoshi363/GreenU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "greenu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

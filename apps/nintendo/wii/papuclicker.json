@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "papuclicker",
+  "name": "PapuClicker",
+  "summary": "Click to earn more clicks",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 834782710,
+    "name": "DevKarpa/SimpleWiiHomebrewClicker"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "papuclicker_build001.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

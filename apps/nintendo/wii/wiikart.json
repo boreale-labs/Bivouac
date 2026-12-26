@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiikart",
+  "name": "WiiKart",
+  "summary": "Races karts on tracks of its own",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1161375186,
+    "name": "Nessie404/starwarsgame"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiikart.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

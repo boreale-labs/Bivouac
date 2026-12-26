@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiiu-shell",
+  "name": "WiiU-Shell",
+  "summary": "File manager that opens pictures, ZIP files and music",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 552003926,
+    "name": "Xpl0itU/WiiU-Shell"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiU_Shell.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
