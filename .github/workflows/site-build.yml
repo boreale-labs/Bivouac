@@ -1,6 +1,10 @@
 # Bivouac's website built from the data branch and checked: its links, texts
 # and policy, then the layout of its pages on phones to desktops, with axe.
 # Called by site.yml, which deploys it, and by test.yml on a pull request.
+#
+# Built once, then checked by three jobs side by side, each on the folder the
+# first one kept (the Pages artifact, a pull request's too): one after the other
+# they took as long again as the build. Whoever calls this waits for all four.
 name: site (build and check)
 
 on:
@@ -10,10 +14,6 @@ on:
         description: "The ref to check out; empty is the event's own."
         type: string
         default: ""
-      pages_artifact:
-        description: "Keep the built folder for GitHub Pages."
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -35,8 +35,50 @@ jobs:
         python3 -m venv "$RUNNER_TEMP/pillow"
         "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
       build: '"$RUNNER_TEMP/pillow/bin/python" tools/build_site.py build "$RUNNER_TEMP/data"'
+      layout: false
+      # Kept for the jobs below, and for site.yml to publish once they have all passed.
+      pages_artifact: true
+      timeout_minutes: 20
+
+  # Its links, texts, policy and weight.
+  check:
+    needs: build
+    permissions:
+      contents: read
+      pages: read
+    uses: boreale-labs/boreale-site/.github/workflows/site.yml@1f2753bb3c46eaee01cc43b22d1a122ad3ff92c4 # main after #78
+    with:
+      ref: ${{ inputs.ref }}
+      address: url
+      download_artifact: github-pages
+      setup: |
+        mkdir build
+        tar -xf artifact.tar -C build
+        rm artifact.tar
       # A companions' page too heavy stops a pull request, never the publication.
       check: python3 tools/check_site.py build ${{ github.event_name == 'pull_request' && '--strict' || '' }}
+      layout: false
+      timeout_minutes: 20
+
+  # Its pages in a browser, one job for each: they were opened in one, then in the other.
+  browser:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    permissions:
+      contents: read
+      pages: read
+    uses: boreale-labs/boreale-site/.github/workflows/site.yml@1f2753bb3c46eaee01cc43b22d1a122ad3ff92c4 # main after #78
+    with:
+      ref: ${{ inputs.ref }}
+      library_only: true
+      download_artifact: github-pages
+      setup: |
+        mkdir build
+        tar -xf artifact.tar -C build
+        rm artifact.tar
       # The sheets are one page, and the authors another, drawn as many times as
       # there are of them: a few, one for each answer, rather than all in fifteen languages.
       skip: '["app", "author"]'
@@ -45,8 +87,7 @@ jobs:
       extra: '["companions/xbox360/", "companions/deck/", "companions/deck/system/", "ru/companions/ps3/", "ja/companions/deck/", "app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/", "compare/#switch=jksv,checkpoint,edizon", "de/compare/#switch=horizon-oc,sys-clk"]'
       wide: '["", "apps/"]'
       axe_english: true
-      browsers: '["chromium", "webkit"]'
+      browsers: ${{ format('["{0}"]', matrix.browser) }}
       wait: networkidle   # The pages fetch their lists: WebKit blames the next page for those it leaves unfinished.
-      timeout_minutes: 40
-      layout_timeout_minutes: 25
-      pages_artifact: ${{ inputs.pages_artifact }}
+      timeout_minutes: 30
+      layout_timeout_minutes: 20
