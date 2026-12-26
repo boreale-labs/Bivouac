@@ -57,7 +57,7 @@ def install(file: dict) -> dict | None:
 
 def sheet(app: dict) -> dict:
     """A homebrew as a source says it."""
-    out = {key: value for key, value in app.items() if key not in ("life", "popularity")}
+    out = {key: value for key, value in app.items() if key not in ("life", "popularity", "read")}        # `read` moves without the file: `rev` would too.
     out["repository"] = {key: value for key, value in app["repository"].items() if key not in MOVING}
     if (grade := quality.grade(app)) is not None:
         out["quality"] = {**app["quality"], "grade": grade}

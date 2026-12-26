@@ -44,6 +44,17 @@ class Counting(unittest.TestCase):
         self.assertEqual(gone["popularity"]["recent"], 14)
         self.assertIsNone(add(repository(), before=first, today=TODAY + datetime.timedelta(days=28))["popularity"]["recent"])
 
+    def test_today_s_stars_are_enough_between_two_readings(self):
+        one = add(repository(("lamp-1.nro", 0), ("lamp.exe", 0)), [0] * 26 + [20, 10])
+        self.assertEqual((one["popularity"]["recent"], one["popularity"]["points"]), (30, 100 + 9 * 30))
+        one["repository"]["stars"] = 106
+        popularity.again(one, TODAY + datetime.timedelta(days=2))
+        self.assertEqual(one["popularity"], {"points": 106 + 9 * 36, "share": 1, "recent": 36, "rising": one["popularity"]["rising"], "read": "2026-12-25", "stars": 100, "days": [0] * 26 + [20, 10]})
+        self.assertGreater(one["popularity"]["rising"], 3)
+        bare = {"repository": {"stars": 3}}
+        popularity.again(bare, TODAY)                              # Never read: nothing to say yet.
+        self.assertNotIn("popularity", bare)
+
     def test_a_small_new_one_rises_above_a_large_old_one(self):
         small, large = (add(repository(stars=stars), [0] * 27 + [many])["popularity"]["rising"] for stars, many in ((40, 30), (20000, 300)))
         self.assertGreater(small, large)

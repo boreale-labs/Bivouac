@@ -100,8 +100,20 @@ def add(one: dict, repository: dict, patterns: list[str], days: list[int] | None
         freshen(one["life"], repository, patterns)
     stars, part = one["repository"]["stars"], share(repository, patterns)
     known = {"read": f"{today}", "stars": stars, "days": days} if days is not None else {key: old[key] for key in ("read", "stars", "days") if key in old}
+    one["popularity"] = points(one, part, known, today)
+
+
+def again(one: dict, today: datetime.date) -> None:
+    """The same from today's stars alone, in a homebrew that is not read in full today: its share and its downloads are those
+    of its last reading."""
+    if old := one.get("popularity"):
+        one["popularity"] = points(one, old["share"], {key: old[key] for key in ("read", "stars", "days") if key in old}, today)
+
+
+def points(one: dict, part: float, known: dict, today: datetime.date) -> dict:
+    stars = one["repository"]["stars"]
     new = recent(known, stars, today)
     here, fresh = stars * part, (new or 0) * part
     points = here + (NEW - 1) * fresh + min((one.get("life") or {}).get("downloads", 0) / DOWNLOADS, stars)
     rising = fresh / (here - fresh + CALM) ** .5 if fresh >= FEW else 0
-    one["popularity"] = {"points": round(points), "share": part, "recent": new, "rising": round(rising, 2), **known}
+    return {"points": round(points), "share": part, "recent": new, "rising": round(rising, 2), **known}

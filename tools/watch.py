@@ -7,9 +7,10 @@
 
 `look` only asks GitHub for the last releases of each repository, then for the files of those that moved, and downloads nothing.
 `read` reads those homebrews as the daily run does (collect.py), and writes the whole index with them; the others keep
-their facts. A repository gone, renamed or archived, a sheet added or removed, notes rewritten: the daily run's.
+their facts. A repository gone, renamed or archived, a sheet added or removed, notes rewritten: the daily run's, which
+looks at every repository each day and reads a sixth of the homebrews in full (collect.py).
 
-`look` writes `ids`, `site` and `daily` (whether a daily run is to be started: GitHub skips most of the schedules), `read` writes `changed` and `site` writes `site` to GITHUB_OUTPUT. Needs GITHUB_TOKEN.
+`look` writes `ids`, `site` and `daily` (whether a daily run is to be started: GitHub skips most of the schedules, so this is what starts it), `read` writes `changed` and `site` writes `site` to GITHUB_OUTPUT. Needs GITHUB_TOKEN.
 """
 import argparse
 import datetime
@@ -27,8 +28,8 @@ RECENT = 3                  # releases looked at in each repository
 MANY = 100                  # repositories in one request: one point of GitHub's thousand an hour
 BATCH = 50                  # the same with the files of their releases: two points
 HOURS = 24                  # a release is looked at closely for that long after it came or changed: files are sent late
-OLD = 24                    # hours after which a homebrew should have been read again by a daily run
-STALE = 50                  # homebrews that old before one is started: a few that cannot be read are always there
+OLD = 24                    # hours in which a daily run should have read the day's share of the homebrews (collect.owed())
+STALE = 50                  # homebrews still owed before one is started: a few that cannot be read are always there
 APART = 90                  # minutes between two daily runs, so that each has an hour's allowance
 MOST = 60                   # homebrews read in one run; the others wait for the next
 SENDING = 60                # minutes an author has to finish a release before a file that cannot be read is a problem
@@ -120,7 +121,8 @@ def read(ids: list[str], out: Path, last: Path, captures: Path | None, now: date
     """Writes the index with these homebrews read again; False, and nothing written, when they bring nothing."""
     index, before, every = collect.whole(last), collect.previous(last), kept()
     wanted, made = [sheet for sheet in every if sheet["id"] in ids and sheet["id"] in before], Path(tempfile.mkdtemp())
-    found, wrong = collect.collect(wanted, collect.previous(last), made, last, captures, fresh=0)
+    had = collect.previous(last)
+    found, wrong = collect.collect(wanted, had, made, last, captures, fresh=0)
     # An author sends the files of a release one after the other: what cannot be read yet is looked at again.
     late = f"{now - datetime.timedelta(minutes=SENDING):%Y-%m-%dT%H:%M:%SZ}"
     failed = {problem["id"] for problem in wrong if "tried" in problem or not problem["shown"]}
@@ -145,7 +147,10 @@ def read(ids: list[str], out: Path, last: Path, captures: Path | None, now: date
     again = {*new, *(problem["id"] for problem in told)}
     report = [problem for name, problem in collect.previous(last, "report.json", "problems").items() if name not in again]
     report += told + [problem for problem in wrong if problem["id"] in new]
-    collect.put(out, {**index, "apps": apps}, len(every), report, last, before, now)      # Its date stays: the day all were read.
+    # Read in full: the daily runs leave them for a while (collect.owed()).
+    read = {sheet["id"]: {"at": collect.stamp(now), "sheet": collect.digest(sheet)} for sheet in wanted
+            if sheet["id"] in new and new[sheet["id"]] is not had.get(sheet["id"])}
+    collect.put(out, {**index, "apps": apps}, len(every), report, last, before, now, read)      # Its date stays: the day all were looked at.
     return True
 
 
@@ -167,9 +172,9 @@ def due(now: datetime.datetime) -> bool:
 
 
 def late(last: Path, now: datetime.datetime) -> bool:
-    """Whether a daily run is to be started: many homebrews have not been read for a day, and the last run is far enough."""
-    day, read = f"{now - datetime.timedelta(hours=OLD):%Y-%m-%dT%H:%M:%SZ}", collect.reading(last)
-    if sum(read.get(name, {}).get("at", "") < day for name in collect.previous(last)) < STALE:
+    """Whether a daily run is to be started: the day's share of the homebrews has not been read, and the last run is far enough."""
+    names = list(collect.previous(last))
+    if collect.owed(collect.reading(last), names, now, OLD) < min(STALE, -(-len(names) // collect.TURN)):
         return False
     began = next((run["created_at"] for run in runs("daily.yml") if run["conclusion"] not in ("cancelled", "skipped")), "")
     return began <= f"{now - datetime.timedelta(minutes=APART):%Y-%m-%dT%H:%M:%SZ}"
