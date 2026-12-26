@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "iso-compressor",
+  "name": "ISO Compressor",
+  "summary": "Compresses PS1, PS2 and PSP disc images to CHD, ZSO or CSO",
+  "category": "files",
+  "repository": {
+    "id": 1366353159,
+    "name": "wako69420/iso-compressor"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ISO_Compressor_Windows.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ISO_Compressor_Mac.zip"
+    }
+  ],
+  "needs": "chdman for CHD files",
+  "features": [
+    "Drag and drop with batch conversion",
+    "Converts CSO to ZSO"
+  ],
+  "know": "On a real PS2, ZSO needs Open PS2 Loader 1.2.0 Beta or newer. CHD is for emulators.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

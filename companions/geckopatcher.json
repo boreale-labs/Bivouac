@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "geckopatcher",
+  "name": "GeckoPatcher",
+  "summary": "Makes and applies patches for the user's GameCube and Wii game images",
+  "category": "mods",
+  "repository": {
+    "id": 663694001,
+    "name": "zsrtp/geckopatcher"
+  },
+  "serves": [
+    "gamecube"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "geckopatcher-windows-x86_64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "geckopatcher-linux-x86_64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "geckopatcher-apple-arm.zip"
+    }
+  ],
+  "needs": "An image of the game the patch is for",
+  "features": [
+    "Applies patch files to a game image",
+    "Makes a patch by comparing an original and a modified image",
+    "Builds mods from a project with added code and files"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

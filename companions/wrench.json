@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "wrench",
+  "name": "Wrench",
+  "summary": "Modding tools for the Ratchet & Clank games on the PS2",
+  "category": "mods",
+  "repository": {
+    "id": 192336611,
+    "name": "chaoticgd/wrench"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "wrench_v*_windows.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "wrench_v*_linux-glibc*.zip"
+    }
+  ],
+  "needs": "Ratchet & Clank 1, 2, 3 or Deadlocked for PS2",
+  "features": [
+    "Unpacks and packs whole disc images",
+    "Level editor for moving and changing objects",
+    "Creates and loads mods",
+    "Edits saves from PCSX2 folder memory cards"
+  ],
+  "docs": "https://github.com/chaoticgd/wrench/blob/HEAD/docs/README.md",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

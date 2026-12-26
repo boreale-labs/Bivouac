@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "gamecube-backup-manager",
+  "name": "GameCube Backup Manager",
+  "summary": "Converts the user's GameCube disc images and puts them on a drive for Nintendont",
+  "category": "files",
+  "repository": {
+    "id": 458493444,
+    "name": "AxionDrak/GameCube-Backup-Manager"
+  },
+  "serves": [
+    "gamecube"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "gcbm_setup.exe"
+    }
+  ],
+  "needs": "64-bit Windows with .NET Framework; a FAT32 or exFAT drive for Nintendont",
+  "features": [
+    "Reads ISO, GCM and NKit ISO files and writes ISO",
+    "Transfers games one by one or in batches",
+    "Copies games 1:1 or scrubbed",
+    "Downloads covers for USB Loader GX and WiiFlow"
+  ],
+  "know": "NTFS drives only serve as a backup: Nintendont does not work from them.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

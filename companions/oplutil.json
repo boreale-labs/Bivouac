@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "oplutil",
+  "name": "OPLUtil",
+  "summary": "Manages PS2 disc images used with Open PS2 Loader, from an Android device",
+  "category": "files",
+  "repository": {
+    "id": 353662451,
+    "name": "IsseiYoshida/OPLUtil"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "OPLUtil.v*-Android-ARMv7.apk"
+    }
+  ],
+  "docs": "https://github.com/IsseiYoshida/OPLUtil/wiki/FAQ",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "gut-archive-tools",
+  "name": "GUT Archive Tools",
+  "summary": "Unpacks and rebuilds the archives of Genki's racing games, mostly on the PS2",
+  "category": "mods",
+  "repository": {
+    "id": 802505434,
+    "name": "igorciz777/GUTArchiveTools"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "gut-archive-tools-windows-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "gut-archive-tools-linux-x86_64.zip"
+    }
+  ],
+  "needs": "A Genki game that uses these archives",
+  "features": [
+    "Extracts and rebuilds BUILD.DAT archives",
+    "Appends new files to an archive",
+    "Extracts and builds .dat containers"
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

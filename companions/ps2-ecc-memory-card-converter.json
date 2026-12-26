@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps2-ecc-memory-card-converter",
+  "name": "PS2 ECC Memory Card Converter",
+  "summary": "Converts PS2 memory card images between the formats with and without ECC",
+  "category": "saves",
+  "repository": {
+    "id": 945607163,
+    "name": "ffgriever-pl/PS2-ECC-Memory-Card-Converter"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "convmcecc-windows-x64-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

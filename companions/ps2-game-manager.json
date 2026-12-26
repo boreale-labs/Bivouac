@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ps2-game-manager",
+  "name": "PS2 Game Manager",
+  "summary": "Manages an Open PS2 Loader game folder from a terminal",
+  "category": "files",
+  "repository": {
+    "id": 758289367,
+    "name": "dheison0/ps2-game-manager"
+  },
+  "serves": [
+    "ps2"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "ps2manager-linux-amd64"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps2manager-darwin-arm64"
+    }
+  ],
+  "features": [
+    "Installs games from ISO files",
+    "Renames and removes games",
+    "Downloads cover art",
+    "Exports games back to ISO"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

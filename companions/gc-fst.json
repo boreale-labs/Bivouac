@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "gc-fst",
+  "name": "gc_fst",
+  "summary": "Extracts, changes and rebuilds the file system of GameCube disc images",
+  "category": "files",
+  "repository": {
+    "id": 853592603,
+    "name": "AlexanderHarrison/gc_fst"
+  },
+  "serves": [
+    "gamecube"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "gc_fst.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "gc_fst"
+    }
+  ],
+  "features": [
+    "Extracts an ISO and rebuilds it",
+    "Inserts and deletes files inside an ISO",
+    "Changes the game ID and title in the header"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

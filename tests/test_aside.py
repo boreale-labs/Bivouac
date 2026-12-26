@@ -179,6 +179,14 @@ class Pages(Building):
         for key in set(keys) - set(shown):
             self.assertIn(f'companions/{key}/"', more)
 
+    def test_no_ban_where_no_online_service_is_left(self):
+        both = [{**MATE, "id": f"mate-{key}", "serves": [key], "warns": ["copies"]} for key in ("ps2", "ps5")]
+        mates = [aside.facts("companions", one, answer(one, release()))[0] for one in both]
+        page = (self.build(app(), companions=mates) / "companions" / "index.html").read_text(encoding="utf-8")
+        old, new = (page.split(f'id="mate-{key}"')[1].split("</li>")[0] for key in ("ps2", "ps5"))
+        self.assertIn("banned", new)
+        self.assertNotIn("banned", old)
+
     def test_the_lab_downloads_nothing(self):
         page = self.read("lab/index.html")
         for one in ("The light", "nothing works yet", 'href="https://github.com/someone/spark#readme"'):
