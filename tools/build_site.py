@@ -58,6 +58,7 @@ SCHEMA = 1
 FIRST = 40                  # rows a console's list has in the page; the rest is in rows.json (lists.py)
 BEGIN = 5                   # rows before "where to begin", which a list gives way to once something is asked of it
 MANY = 60                   # homebrews from which the languages are built side by side
+SOME = 200                  # the sheets a process writes at a time of what is written once
 PATHS = 1500                # in one sitemap, each in every language
 NEW = 4                     # homebrews of each console on the home page
 # A need for each category, the plainest first (need_<category>).
@@ -342,12 +343,13 @@ def sitemaps(out: Path, site: boreale.Site, paths: list) -> None:
                                      + "".join(f"  <sitemap><loc>{site.url}{name}</loc></sitemap>\n" for name in names) + "</sitemapindex>\n", encoding="utf-8")
 
 
-def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict, known: dict) -> set:
-    """What every language shares (once.py): the rest of each sheet, its feed and the rows of the lists; the keys of the texts they ask for."""
+def sheets_once(part: tuple) -> set:
+    """What every language shares of some sheets, those of WORK's index from one place to another; the keys of the texts they ask for."""
+    out, index, site, catalog, known = (WORK[key] for key in ("out", "index", "site", "catalog", "known"))
     words = once.Words(catalog)
     # links_out() reads what comes before <main> as the menu.
     linked = lambda html: site.links_out(f"<main>{html}").removeprefix("<main>")   # noqa: E731
-    for app in index["apps"]:
+    for app in index["apps"][slice(*part)]:
         path = f"app/{app['id']}/"
         (out / path).mkdir(parents=True, exist_ok=True)
         # The authors write their notes in one language: a feed in each would say the same.
@@ -355,6 +357,18 @@ def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict, know
         parts = sheet_page.rest(app, index, once.EVERY, words, once.HOME, site.url, releases.address(f"{site.url}{path}feed.xml", words))
         rest = fill(template("rest.html"), ChainMap({**parts, "home": once.HOME, "root": once.ROOT}, words))
         lists.write_small(out / path / "sheet.json.gz", {"land": art.land(app["id"], lit(app)), "top": {name: linked(parts[name]) for name in sheet_page.TOP if parts[name]}, "rest": linked(rest), "said": sheet_page.told(app, index, known)})
+    return words.used
+
+
+def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict, known: dict, run=map) -> set:
+    """What every language shares (once.py): the rest of each sheet, its feed and the rows of the lists; the keys of the texts they ask for.
+    `run` is map, or one that works side by side: the sheets are the long part, some for each process (it reads WORK)."""
+    words = once.Words(catalog)
+    linked = lambda html: site.links_out(f"<main>{html}").removeprefix("<main>")   # noqa: E731
+    WORK.update(out=out, index=index, site=site, catalog=catalog, known=known)
+    count = len(index["apps"])
+    for used in run(sheets_once, [(at, at + SOME) for at in range(0, count, SOME)]):
+        words.used |= used
     for name, one in relations_page.paged(index).items():
         lists.write_small(out / "author" / name / "sheet.json.gz", {"rest": linked(relations_page.author_lists(one, once.EVERY, words, {}, once.HOME))})
     for console in CONSOLES:
@@ -468,16 +482,22 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
     open_data.publish(out, index, site)
     search_index.publish(out / "search", index, catalogs, known, NEEDS)
-    # Many homebrews: one process for each processor, which starts with all of this in memory.
-    side = ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) if len(index["apps"]) >= MANY else None
-    run = side.map if side else map
-    shared = share.draw(out, index, run)
-    if side:
-        side.shutdown()
-    WORK.update(out=out, index=index, site=site, versions=versions, catalogs=catalogs, known=known, shared=shared, used=written_once(out, index, site, catalogs["en-US"], known))
-    if side:
-        with ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) as side:
-            list(side.map(in_language, CODES))
+    # Many homebrews: one process for each processor, which starts with all of this in memory. A new set of them
+    # for each step, since each reads what the step before left in WORK.
+    many = len(index["apps"]) >= MANY
+    side = lambda: ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork"))   # noqa: E731
+
+    def beside(step, *given):
+        if not many:
+            return step(*given, map)
+        with side() as pool:
+            return step(*given, pool.map)
+    shared = beside(share.draw, out, index)
+    used = beside(written_once, out, index, site, catalogs["en-US"], known)
+    WORK.update(out=out, index=index, site=site, versions=versions, catalogs=catalogs, known=known, shared=shared, used=used)
+    if many:
+        with side() as pool:
+            list(pool.map(in_language, CODES))
     else:
         for language in CODES:
             in_language(language)

@@ -55,8 +55,9 @@ def fitted(name: str, size: int, room: int):
 
 
 def picture(app: dict, icon: Path, mark):
-    colours, twice = night(app), 2
-    # The land is drawn at twice the size and brought down: its slopes are smooth.
+    colours, twice = night(app), 1
+    # The land is drawn at the size of the whole and written at half of it (SHOWN): that is what smooths its slopes.
+    # Twice that size took three times as long for each homebrew, and showed no better.
     sky = Image.new("RGB", (1, HIGH))
     for y in range(HIGH):
         part = min(1, y / (LAND * .95))
@@ -67,7 +68,8 @@ def picture(app: dict, icon: Path, mark):
     place = lambda x, y, scale=1.0: (x * twice * scale, (LAND + (y - art.LAND) * 1.25) * twice)   # noqa: E731
     for x, y, r in stars:
         at_x, at_y = place(x, y)
-        draw.ellipse((at_x - r * 2.4, at_y - 200 - r * 2.4, at_x + r * 2.4, at_y - 200 + r * 2.4), fill=(255, 255, 255, 120))
+        up, half = at_y - 100 * twice, r * 1.2 * twice
+        draw.ellipse((at_x - half, up - half, at_x + half, up + half), fill=(255, 255, 255, 120))
     draw.polygon([place(x, y) for x, y in far], fill=colours["far"])
     draw.polygon([place(x, y) for x, y in near], fill=colours["near"])
     tent, foot, bright = 1010 * twice, (LAND + 6) * twice, lit(app)
