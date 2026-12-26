@@ -133,6 +133,21 @@ def land(name: str, bright: bool) -> str:
             f'<path class="l-ground" d="M-200 360V{LAND + 16}Q60 {LAND + 26} 330 {LAND + 14}T884 {LAND}T1640 {LAND + 22}V360Z"/></svg>')
 
 
+def postcard(name: str) -> str:
+    """The same homebrew's mountains, smaller, behind its picture on the home page: a few summits, a moon or a sun, no tent."""
+    rolls = random.Random(f"{name} card")
+
+    def line(step: int, low: int, high: int) -> str:
+        points, x, up = [], 0, bool(rolls.randint(0, 1))
+        while x < 720 + step:
+            points.append((x, 320 - rolls.randint(*((low + high) // 2, high) if up else (low, (low + high) // 2))))
+            x, up = x + rolls.randint(step * 7 // 10, step * 13 // 10), not up
+        return path([(-60, 330), (-60, 320 - low), *points, (820, 330)])
+    return ('<svg class="trove-land" viewBox="0 0 720 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
+            f'<circle class="l-sun" cx="{rolls.randint(200, 520)}" cy="{rolls.randint(50, 110)}" r="{rolls.randint(18, 30)}"/>'
+            f'<path class="l-far" d="{line(96, 90, 210)}"/><path class="l-near" d="{line(80, 24, 96)}"/></svg>')
+
+
 def clearing() -> str:
     """The night behind a visitor's own camp: camp.js pitches their tents in front."""
     stars, far, near, _ = mountains("bivouac")

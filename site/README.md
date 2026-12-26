@@ -29,6 +29,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, a capture opened whole |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
+| `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
 | `aside.html`, `assets/aside.css` | the two pages beside the catalogue: the companions, which run on something else than a console, and the lab |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
@@ -54,7 +55,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - A page says what the file says, never more: "up to date", "may crash", "not verifiable" ([rules](../docs/rules.md)).
 - Every download goes to the author's file on GitHub. The build stops on any other address.
 - Notes are shown without their links, in the index's blocks ([`notes.py`](../tools/notes.py)): their text is escaped, and the only tags are the build's own.
-- A sheet's colour is its icon's hue, one of `sheet.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
+- A sheet's colour is its icon's hue, one of `site.css`'s classes: the pages' policy allows no style of their own. Its mountains come from its id, so they stay the same.
 - What a homebrew "can reach" is what its code holds, not what it does: the sheet says so, and a block with nothing to say is not there.
 - "Skip to content" leads to a page's title, not to `<main>`: a sheet's risks are between the two.
 - A list, the camp and the card say when a homebrew is no longer maintained (`left()` in `tools/site_parts.py`). Among what deserves a look, the camp and the card put a file that may crash first; a documented risk moves nobody.
@@ -100,7 +101,19 @@ Among equals, the most downloaded. It counts as ten times less when nobody looks
 
 **Rising.** Under Where to begin, up to six homebrews that gain the most stars for their size (`risen()` in the same file), without what unlocks a console, touches its system software or its hardware, or is left. [How it is worked out](../docs/popularity.md).
 
-**Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded a thousand times or more, and neither unlock the console nor touch its system software or its hardware (`gentle()`). One that changes the system's files has the sign there. The same rule for all, Boréale's apps included.
+**Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded five thousand times or more, and neither unlock the console nor touch its system software or its hardware (`gentle()`). One that changes the system's files has the sign there. The same rule for all, Boréale's apps included. Better a need fewer than a poor answer: the need must come first in the sheet's `purposes`, one downloaded far less than the first is left out (`BESIDE`), a need with a single answer takes ten thousand downloads (`ALONE`), and a console with a single need has no such shelf (`LEAST`).
+
+## The devices
+
+[`tools/devices.py`](../tools/devices.py) draws each device: a flat silhouette, ours, with no maker's mark. One set of `<symbol>`s a page, and four colours as variables (`.dv` in `site.css`), so that the chosen one lights its screen. It makes the row of the home page and of the lists (one line that a finger moves, the chosen one in sight), and the catalogue's cards, by family. A new console in `CONSOLES` needs its drawing and its family: a test says so.
+
+On the home page the device chosen decides what follows: the find, the needs, what came out. Each of these sections names it, and changes it, through a real `<select>` that `site.js` adds.
+
+## Today's find
+
+One homebrew a day for each device, among those few visitors would meet ([`tools/finds.py`](../tools/finds.py)). Nobody picks it: past the ten most popular of the device, looked after, built for today's system, on the Trail at least, with no word of care, not one that unlocks or changes what a device starts with, and with something to show. When seven have a capture, only those. The order is drawn once from the names and moves by one each day; the same rule for all, Boréale's apps included.
+
+The card is a postcard: the capture, before mountains of its icon's hue. The page holds the day's; the button reads the next ones, once asked, in `<language>/finds/<console>.json`. Without a script, the first device's is there.
 
 ## The card
 
@@ -153,6 +166,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 | `author/<name>/sheet.json.gz` | an author's homebrews, as cards |
 | `assets/slim.css` | the five style sheets of these pages, in one: one address to repeat, not five |
 | `apps/<console>/rows.json` | a console's homebrews: what the filters read, and their rows |
+| `<language>/finds/<console>.json` | the finds that follow the day's |
 | `news/notes.json` | the authors' notes on the latest releases, as they wrote them |
 | `<language>/words.json` | the texts these ask for, and how the language writes a day, a number and a size |
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |

@@ -20,13 +20,22 @@ STARTS = {
 }
 EACH = 3                    # homebrews for a need
 SHOWN = 6                   # homebrews that rise
-USED = 1000                 # downloads: with fewer, too early to send a newcomer there
+USED = 5000                 # downloads: with fewer, too early to send a newcomer there
+ALONE = 10_000              # for one that is alone to answer its need: with fewer, better no need than a poor answer
+BESIDE = 25                 # one downloaded that many times less than the first of its need is no choice beside it
+LEAST = 2                   # needs in the shelf: under one title alone, it says nothing of where to begin
 
 
 def gentle(app: dict) -> bool:
     """Nothing it does can by itself stop a device from starting or damage it: a file manager that can open the system's files
     stays, a bootloader does not. A risk its author explains keeps nobody out."""
     return not set(quality.deep(app)) - {"system"}
+
+
+def mainly(app: dict, purposes: tuple) -> bool:
+    """Made for that first of all: a camera's viewer that also plays a video is no video player. Under the emulators, only what emulates."""
+    first = next(iter(app.get("purposes") or []), "")
+    return first in purposes if purposes else first.startswith("emulator-")
 
 
 def fit(app: dict, console: str) -> bool:
@@ -36,12 +45,14 @@ def fit(app: dict, console: str) -> bool:
 
 
 def picks(apps: list, console: str) -> dict:
-    """{category: its few homebrews}: the most downloaded."""
+    """{category: its few homebrews}: the most downloaded; no need whose only answer is hardly used."""
     found = {}
     for category, purposes in STARTS.items():
-        inside = [app for app in on(apps, console) if app["category"] == category and fit(app, console) and (not purposes or set(purposes) & set(app.get("purposes") or []))]
-        if inside:
-            found[category] = by_use(inside)[:EACH]
+        inside = [app for app in on(apps, console) if app["category"] == category and fit(app, console) and mainly(app, purposes)]
+        few = by_use(inside)[:EACH]
+        few = [app for app in few if downloads(app) * BESIDE >= downloads(few[0])]
+        if len(few) > 1 or few and downloads(few[0]) >= ALONE:
+            found[category] = few
     return found
 
 
@@ -57,7 +68,7 @@ def shelf(apps: list, console: str, language: str, catalog: dict, known: dict, h
         number = sum(app["category"] == category for app in on(apps, console))
         cards.append(f'<li><h3><a href="?category={category}">{art.tile(category)}<span>{catalog[f"need_{category}"]}</span><small>{number}</small></a></h3>'
                      f'<ul>{"".join(shown(app, language, catalog, known, home, root) for app in few)}</ul></li>')
-    if not cards:
+    if len(cards) < LEAST:
         return ""
     return f'<section class="starts" aria-labelledby="starts"><h2 id="starts">{catalog["start_go"]}</h2><p>{catalog["start_how"]}</p><ul class="starts-row">{"".join(cards)}</ul></section>'
 

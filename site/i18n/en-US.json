@@ -23,7 +23,7 @@
   "fact_same": "No place for sale",
   "fact_same_text": "Our own apps follow the same rules.",
   "new_title": "Released or updated recently",
-  "new_text": "The latest ones for each device. What is written beside a name is read in the file itself, not tried on a device.",
+  "new_text": "The most followed of those that just came out. What is written beside a name is read in the file itself, not tried on a device.",
   "state_up": "Up to date",
   "state_risk": "May crash",
   "state_unknown": "Not verifiable",
@@ -458,7 +458,7 @@
   "start_go_text": "Choose your device, then a need. Before the download, each sheet says what the homebrew changes and which risks are known.",
   "start_how": "The most downloaded for each need, among those that are looked after and are gentle with the device.",
   "news_all": "See all the news",
-  "news_lede": "What changed in the last {n} days: the newcomers, the releases in their authors' words, the precautions to know.",
+  "news_lede": "What changed lately: the newcomers, the releases in their authors' words, the precautions to know.",
   "news_mine": "My camp only",
   "news_none": "Nothing came out here lately.",
   "news_before": "Just before: {versions}",
@@ -771,5 +771,10 @@
   "kind_skprx": "Kernel plugin (SKPRX)",
   "kind_skprx_text": "An add-on that taiHEN loads into the heart of the system, when the console starts. One that does not suit your system can stop it from starting: its author says where to put it.",
   "kind_suprx": "Plugin to add (SUPRX)",
-  "kind_suprx_text": "An add-on that taiHEN loads in an app, a game or the home screen. Its author says where to put it."
+  "kind_suprx_text": "An add-on that taiHEN loads in an app, a game or the home screen. Its author says where to put it.",
+  "find_title": "Today's find",
+  "find_text": "A homebrew fewer people know, another one each day.",
+  "find_next": "Show me another",
+  "family_tv": "Televisions",
+  "family_other": "Others"
 }

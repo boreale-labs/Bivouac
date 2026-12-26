@@ -4,7 +4,7 @@ or a number is written, a homebrew's icon and answer, and the list of homebrews.
 import html
 import sys
 import unicodedata
-from datetime import date
+from datetime import date, timedelta
 from urllib.parse import quote, urlparse
 
 import boreale_site as boreale
@@ -20,6 +20,7 @@ SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
+LATELY = 7                  # days in which a release is a recent one, on the home page
 STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
 
 
@@ -92,6 +93,15 @@ def by_date(apps: list, console: str = "") -> list:
     return sorted(sorted(apps, key=lambda app: app["name"].lower()), key=lambda app: newest(app, console)["date"], reverse=True)
 
 
+def lately(apps: list, console: str = "") -> list:
+    """The most popular of what came out in the last days first: by day alone, the first of a busy day are those whose name
+    starts with an A. Then the others, the latest first."""
+    latest = by_date(apps, console)
+    since = str(date.fromisoformat(newest(latest[0], console)["date"]) - timedelta(days=LATELY)) if latest else ""
+    recent = [app for app in latest if newest(app, console)["date"] >= since]
+    return by_popularity(recent) + latest[len(recent):]
+
+
 def downloads(app: dict) -> int:
     return (app.get("life") or {}).get("downloads") or 0
 
@@ -131,6 +141,11 @@ def author(app: dict, catalog: dict, address: str) -> str:
     """Whose it is, and the way to their other homebrews."""
     login = app["repository"]["name"].split("/")[0]
     return f'<a href="{address}">{catalog["by_us"]}</a>' if app.get("ours") else catalog["by"].replace("{author}", f'<a href="{address}">{text(login)}</a>')
+
+
+def row_author(app: dict, catalog: dict) -> str:
+    """Whose it is, without a link: where the whole card leads to the sheet."""
+    return catalog["by_us"] if app.get("ours") else catalog["by"].replace("{author}", text(app["repository"]["name"].split("/")[0]))
 
 
 def said(app: dict, known: dict, language: str, field: str = "summary") -> str:

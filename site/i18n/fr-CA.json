@@ -23,7 +23,7 @@
   "fact_same": "Aucune place à vendre",
   "fact_same_text": "Nos propres apps suivent les mêmes règles.",
   "new_title": "Sortis ou mis à jour récemment",
-  "new_text": "Les derniers de chaque appareil. Ce qui est écrit à côté d'un nom est lu dans le fichier lui-même, pas essayé sur un appareil.",
+  "new_text": "Les plus suivis parmi ceux qui viennent de sortir. Ce qui est écrit à côté d'un nom est lu dans le fichier lui-même, pas essayé sur un appareil.",
   "state_up": "À jour",
   "state_risk": "Peut planter",
   "state_unknown": "Pas vérifiable",
@@ -458,7 +458,7 @@
   "start_go_text": "Choisissez votre appareil, puis un besoin. Avant le téléchargement, chaque fiche dit ce que le homebrew change et quels risques sont connus.",
   "start_how": "Les plus téléchargés pour chaque besoin, parmi ceux qui sont suivis et qui ménagent l'appareil.",
   "news_all": "Voir toutes les nouveautés",
-  "news_lede": "Ce qui a changé ces {n} derniers jours : les nouveaux venus, les versions avec les mots de leurs auteurs, les précautions à connaître.",
+  "news_lede": "Ce qui a changé dernièrement : les nouveaux venus, les versions avec les mots de leurs auteurs, les précautions à connaître.",
   "news_mine": "Mon camp seulement",
   "news_none": "Rien n'est sorti ici dernièrement.",
   "news_before": "Juste avant : {versions}",
@@ -771,5 +771,10 @@
   "kind_skprx": "Plugin du noyau (SKPRX)",
   "kind_skprx_text": "Un ajout que taiHEN charge au cœur du système, au démarrage de la console. S'il ne convient pas à votre système, il peut l'empêcher de démarrer : son auteur dit où le mettre.",
   "kind_suprx": "Plugin à ajouter (SUPRX)",
-  "kind_suprx_text": "Un ajout que taiHEN charge dans une app, un jeu ou l'écran d'accueil. Son auteur dit où le mettre."
+  "kind_suprx_text": "Un ajout que taiHEN charge dans une app, un jeu ou l'écran d'accueil. Son auteur dit où le mettre.",
+  "find_title": "La trouvaille du jour",
+  "find_text": "Un homebrew moins connu, un autre chaque jour.",
+  "find_next": "En voir un autre",
+  "family_tv": "Téléviseurs",
+  "family_other": "Autres"
 }

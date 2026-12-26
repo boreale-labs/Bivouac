@@ -16,6 +16,8 @@ LIBRARY = (ROOT / "library" / "boreale-site" / "boreale_site").is_dir()
 if LIBRARY:
     import build_site
     import check_site
+    import devices
+    import finds
     import once
     import whole
 
@@ -93,11 +95,16 @@ class Site(Building):
             return app(name, *files, **{"category": "saves", "purposes": ["save-manager"], "quality": ridge, "life": {**life, "downloads": downloads}, **more})
         out = self.build(saver("calm"), saver("loved", downloads=9000), saver("risky", downloads=90000, risks=risk("security")),
                          saver("brick", risks=risk("brick")), saver("opener", unlocks=True), saver("old", file(status="may-crash")), saver("left", upkeep={"state": "unmaintained", "crashes": False}),
-                         saver("new", downloads=10), saver("low", quality={"level": "valley", "rules": []}), saver("editor", purposes=["save-editor"]))
+                         saver("new", downloads=10), saver("dwarf", downloads=3000), saver("low", quality={"level": "valley", "rules": []}), saver("editor", purposes=["save-editor"]),
+                         saver("aside", downloads=70000, purposes=["save-editor", "save-manager"]),      # That comes second for it.
+                         *(saver(name, category="media", purposes=["video-player"], downloads=many) for name, many in (("film", 300000), ("clip", 6000))))
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
         shelf = re.search(r'<section class="starts".*?</section>', page, re.S)[0]
-        self.assertEqual(re.findall(r'app/([a-z]+)/"', shelf), ["risky", "loved", "brick"])
-        self.assertEqual(re.findall(r'<li class="app" data-id="([a-z]+)"', page)[:2], ["risky", "loved"])      # The list: the most downloaded first.
+        self.assertEqual(re.findall(r'app/([a-z]+)/"', shelf), ["risky", "loved", "brick", "film"])
+        self.assertEqual(re.findall(r'<li class="app" data-id="([a-z]+)"', page)[:2], ["film", "risky"])      # The list: the most downloaded first.
+        # No need whose only answer is hardly used, and no shelf for a single need.
+        few = self.build(saver("calm"), saver("loved"), saver("film", category="media", purposes=["video-player"]))
+        self.assertNotIn('class="starts"', (few / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
         self.assertNotIn('class="starts"', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
     def test_authors_find_their_sheet_and_the_forms(self):
@@ -369,8 +376,37 @@ class Site(Building):
         self.assertIn('name="state"', read("apps/switch/index.html"))
         self.assertNotIn('name="state"', read("apps/ps4/index.html"))
         self.assertNotIn("Up to date", re.search(r'<ul class="apps">.*?</ul>', read("apps/ps4/index.html"), re.S)[0])
-        self.assertEqual(re.findall(r'<h2><a href="../apps/(\w+)/"', read("apps/index.html")), ["switch", "ps4", "ps5"])
+        self.assertEqual(re.findall(r'<li id="(\w+)"><a href="../apps/\1/"', read("apps/index.html")), ["switch", "ps4", "ps5"])
         self.assertEqual(read("how/index.html").count('class="camp"'), 1)
+
+    def test_a_find_each_day_among_those_few_would_meet(self):
+        ridge = {"level": "ridge", "rules": []}
+
+        def found(name, stars, **more):
+            return app(name, **{"repository": {**app(name)["repository"], "stars": stars, "watchers": 1}, "quality": ridge, "pictures": {"icon": {"file": f"pictures/{name}/icon.webp", "source": None, "hue": 40}}, "popularity": {"points": stars, "share": 5, "recent": 0}, **more})
+        apps = [found(f"top{at}", 900 - at) for at in range(finds.KNOWN)] + [found(name, 9) for name in ("oak", "elm", "ash")]
+        apps += [found("opener", 8, unlocks=True), found("left", 8, upkeep={"state": "unmaintained", "crashes": False}), found("low", 8, quality={"level": "valley", "rules": []}),
+                 found("bare", 8, pictures={}), app("torch", self.station("ps4", "pkg"))]
+        # Each in turn, then again.
+        turns = [[one["id"] for one in finds.finds({"date": f"2026-12-{day}", "apps": apps})["switch"]] for day in (24, 25, 26, 27)]
+        self.assertEqual({turn[0] for turn in turns[:3]}, {"oak", "elm", "ash"})
+        self.assertEqual(turns[0], turns[3])
+        self.assertNotIn("ps4", finds.finds({"date": "2026-12-24", "apps": apps}))
+        out = self.build(*apps, pictures=[f"pictures/{one['id']}/icon.webp" for one in apps])
+        page = (out / "fr" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(re.search(r'data-key="(\w+)@switch"', page[page.index('id="trove"'):])[1], turns[0][0])
+        held = json.loads((out / "fr" / "finds" / "switch.json").read_text(encoding="utf-8"))["finds"]
+        self.assertEqual([re.search(r'data-key="(\w+)@', card)[1] for card in held], turns[0])
+        self.assertTrue(held[0] in page)
+        self.assertNotIn('id="trove"', (self.build(app()) / "index.html").read_text(encoding="utf-8"))
+
+    def test_every_console_is_drawn(self):
+        self.assertEqual(set(build_site.CONSOLES) - set(devices.DRAWN), set())
+        self.assertEqual(set(build_site.CONSOLES) - {key for _, inside in devices.FAMILIES for key in inside}, set())
+        page = (self.build(app(), app("torch", self.station("ps4", "pkg"))) / "index.html").read_text(encoding="utf-8")
+        for console in ("switch", "ps4"):
+            self.assertIn(f'<symbol id="dv-{console}"', page)
+            self.assertIn(f'href="#dv-{console}"', page)
 
     INSIDE = {"said": None, "languages": ["en", "fr"], "access": ["network", "clocks"], "everything": False, "files": 3, "unpacked": 4096,
               "modules": [{"id": "4200000000000001", "path": "a.nsp", "kernel": None, "boot": True}],
