@@ -14,6 +14,7 @@ from tests.test_site import LIBRARY, app, file
 ROOT = Path(__file__).resolve().parent.parent
 if LIBRARY:
     import check_site
+    import grown
     import open_data
     import releases
     import whole
@@ -107,6 +108,23 @@ class OpenData(test_site.Building):
         self.assertIn("for 2 homebrews", line)
         with mock.patch.object(check_site, "LIMIT", 10_000):
             self.assertEqual(len(check_site.weight(out)[0]), 1)
+        # What 10,000 like these would be, in megabytes and in files, and what a language's own sheets cost.
+        self.assertRegex(line, r"with 10000, \d+ MB in \d+ files, of the 1000 MB GitHub Pages takes; room for \d+ more before 95%")
+        self.assertIn("13 languages have sheets of their own, ", line)
+        with mock.patch.dict(check_site.site_parts.SHARED, {}, clear=True):
+            self.assertIn("15 languages have sheets of their own, ", check_site.weight(self.build(app(), app("torch")))[2])
+
+    def test_a_copy_of_the_data_with_more_homebrews(self):
+        """grown.py: twins of the real ones, each with its own id, author and repository, that the site is built with."""
+        index = {"schema": 1, "date": "2026-12-24", "apps": [app(owner={"id": 7, "login": "example", "kind": "person"}), app("torch", owner={"id": 7, "login": "example", "kind": "person"})]}
+        self.assertEqual(grown.grow(index, 5), 3)
+        self.assertEqual(len({one["id"] for one in index["apps"]}), 5)
+        self.assertEqual(len({one["repository"]["name"] for one in index["apps"]}), 5)
+        self.assertEqual({one["owner"]["login"] for one in index["apps"][2:]}, {"example-twin1", "example-twin2"})
+        again = {"apps": [app(owner={"id": 7, "login": "example", "kind": "person"}), app("torch", owner={"id": 7, "login": "example", "kind": "person"})]}
+        grown.grow(again, 5)
+        self.assertEqual([one["id"] for one in again["apps"]], [one["id"] for one in index["apps"]])
+        self.assertIn("for 5 homebrews", check_site.weight(self.build(*index["apps"]))[2])
 
     def test_a_homebrew_too_heavy_is_a_warning(self):
         # An error here would keep the site from being published, with nothing wrong in it.

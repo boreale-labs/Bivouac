@@ -9,8 +9,9 @@ try { sessionStorage.setItem("bivouac-lost", location.pathname); } catch { /* Th
   const asked = location.pathname.replace(/^(.*\/app\/[^/]+\/)feed\.xml$/, "$1");
   // A regional variant has no sheets and no authors' pages of its own (site/README.md, "Weight"): their addresses in
   // its folder, where lang.js sends a visitor who chose it, lead to those of its closest language, which frame.js
-  // shows in the variant. The same variants as SHARED in tools/site_parts.py: a test says so.
-  const SHARED = { "fr-ca": "fr", "es-419": "es" };
+  // shows in the variant. Which variants, and what each reads, is a setting of the build (SHARED in
+  // tools/site_parts.py), which writes it on this script in the page: "fr-ca=fr es-419=es".
+  const SHARED = Object.fromEntries((document.currentScript?.dataset.shared ?? "").split(" ").filter(Boolean).map((one) => one.split("=")));
   const read = asked.replace(/^(.*\/)([a-z]{2}-[a-z0-9]+)(\/(?:app|author)\/[^/]+\/(?:index\.html)?)$/,
     (all, before, folder, rest) => (Object.hasOwn(SHARED, folder) ? `${before}${SHARED[folder]}${rest}` : all));
   if (read !== location.pathname) {

@@ -33,7 +33,7 @@ BUDGET = 700 * 1024          # what a page may load at once
 SLIM = ("app/*", "*/app/*", "author/*", "*/author/*")   # pages frame.js completes: whole.py puts them together
 LIMIT = 1_000_000_000        # bytes: GitHub Pages takes no larger site
 WARNED, STOPPED = .6, .95    # parts of it: from there a warning; then an error, as Pages would soon refuse it
-AIM = 7000                   # the homebrews the site must have room for
+AIM = 10000                  # the homebrews the site must have room for
 EACH = 110 * 1024            # what one homebrew may weigh, its pictures apart, in every language, before a warning
 # What grows with their number: not a list's first page nor its feed, which stop at so many.
 GROWS = ("app", "apps", "author", "authors", "badge", "api", "search")
@@ -114,9 +114,10 @@ def longer(errors: list, strict: bool = False) -> tuple:
 
 
 def weight(out: Path) -> tuple:
-    """(errors, warnings, a line that says it): what the site's files weigh, and what they would with AIM homebrews like these.
+    """(errors, warnings, a line that says it): what the site's files weigh and how many they are, what they would be
+    with AIM homebrews like these, how many more it has room for, and what a language's own sheets cost.
     The archive sent to Pages adds up to a kilobyte to each file and is compressed: neither is the published site."""
-    total, grows, pictures, files = 0, 0, 0, 0
+    total, files, grows, growing, pictures, pages, paged = 0, 0, 0, 0, 0, 0, 0
     for folder, _, names in os.walk(out):
         parts = Path(folder).relative_to(out).parts
         inside = parts[1:] if parts and any(parts[0] + "/" == boreale.folder(code) for code in build_site.CODES) else parts
@@ -124,12 +125,19 @@ def weight(out: Path) -> tuple:
             size = os.path.getsize(os.path.join(folder, name))
             total, files = total + size, files + 1
             if inside[:1] == ("pictures",):
-                pictures += size
+                pictures, growing = pictures + size, growing + 1
             elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json", "risks.json") or name.startswith("sitemap"):
-                grows += size
+                grows, growing = grows + size, growing + 1
+                # The pages there are thousands of, written in each language that has its own (site_parts.SHARED).
+                if inside[:1] in (("app",), ("author",)) and name == "index.html":
+                    pages, paged = pages + size, paged + 1
     count = len(list((out / "app").iterdir()))
-    each, then = grows / count, total + (grows + pictures) / count * max(0, AIM - count)
-    line = f"{total / 1e6:.0f} MB in {files} files for {count} homebrews, {each / 1024:.0f} KB each and {pictures / count / 1024:.0f} KB of pictures; with {AIM}, {then / 1e6:.0f} MB of the {LIMIT / 1e6:.0f} GitHub Pages takes"
+    more, own = max(0, AIM - count), len(build_site.CODES) - len(site_parts.SHARED)
+    each, then = grows / count, total + (grows + pictures) / count * more
+    room = max(0, int((LIMIT * STOPPED - total) / ((grows + pictures) / count)))
+    line = (f"{total / 1e6:.0f} MB in {files} files for {count} homebrews, {each / 1024:.0f} KB each and {pictures / count / 1024:.0f} KB of pictures, in {growing / count:.0f} files; "
+            f"with {AIM}, {then / 1e6:.0f} MB in {files + round(growing / count * more)} files, of the {LIMIT / 1e6:.0f} MB GitHub Pages takes; room for {room} more before {STOPPED:.0%}; "
+            f"{own} languages have sheets of their own, {pages / own / count / 1024:.1f} KB and {paged / own / count:.1f} files a homebrew for each")
     errors, warnings = [], []
     if total > LIMIT * STOPPED:
         errors.append(f"weight: {line}: past {STOPPED:.0%} (site/README.md, Weight)")

@@ -22,9 +22,13 @@ SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
-# The regional variants that have no sheets and no authors' pages of their own (site/README.md, "Weight"): those of the
-# closest language stand for them, and frame.js gives them the variant's menus and words. Their other pages are their own.
+# The setting of how many languages have sheets and authors' pages of their own (site/README.md, "Weight"): every one
+# but these. Those of the language named stand for them, and frame.js gives them the variant's menus and words. Their
+# other pages are their own. Only a regional variant, read in its closest language (CLOSEST): build_site.py stops on
+# anything else. Nothing else is to change: the browser's languages a variant is known by are VARIANTS, for all three.
 SHARED = {"fr-CA": "fr", "es-419": "es"}
+# A browser's language that is a variant's, among those of its closest language (lang.js chooses the same way).
+VARIANTS = {"fr-CA": "^fr-ca\\b", "es-419": "^es-(?!es\\b)", "pt-BR": "^pt-br\\b"}
 LATELY = 7                  # days in which a release is a recent one, on the home page
 STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
 
@@ -265,6 +269,11 @@ def site_root(home: str, language: str) -> str:
         return ROOT
     own = folder(language)
     return home if not own else home.removesuffix(own) if home.endswith(own) else f"{home}../"
+
+
+def unfit() -> list:
+    """What SHARED asks for that the site cannot do: a language that is no variant, or read in another than its closest."""
+    return sorted(code for code, near in SHARED.items() if CLOSEST.get(code) != near or code not in VARIANTS)
 
 
 def sheets_home(home: str, language: str) -> str:
