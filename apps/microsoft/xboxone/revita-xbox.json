@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "Vita3K.UWP_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "An Xbox Series X or Series S in Developer Mode. Xbox One consoles aren't supported."
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

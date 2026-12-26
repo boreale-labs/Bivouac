@@ -16,7 +16,12 @@
     {
       "console": "xboxone",
       "file": "MegaManX8-16bit-UWP-*.zip",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "UWP Xbox Series S"
+      }
     }
   ],
   "warns": [

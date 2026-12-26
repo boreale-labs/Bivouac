@@ -12,6 +12,7 @@ import quality
 import site_art as art
 from boreale_site import folder
 from once import EVERY, ROOT, Mark
+from sheets import MODELS
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
@@ -180,6 +181,12 @@ def limits(file: dict, catalog: dict) -> str:
     return catalog["fw_short"].replace("{range}", f"{low} – {high}" if low and high else f"≥\u00a0{low}" if low else f"≤\u00a0{high}")
 
 
+def model(file: dict, catalog: dict) -> str:
+    """The one model of its console it is for, in a few words."""
+    found = file.get("model")
+    return catalog[f"model_{found['how']}"].replace("{model}", MODELS[file["console"]][found["name"]]) if found else ""
+
+
 def fold(name: str, title: str, body: str, gist: str = "", lede: str = "", wide: bool = False, opened: bool = False, level: int = 2, among: str = "") -> str:
     """A part of a page: one line, its name and `gist`, what it comes to; it opens on the rest. Of those with the same `among`, one is open at a time."""
     said_first = f'<div class="fold-lede">{lede}</div>' if lede else ""
@@ -271,7 +278,7 @@ def tile(app: dict, root: str, css: str = "") -> str:
 def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "") -> str:
     """A homebrew's row after its icon."""
     file = newest(app, console)
-    under = limits(file, catalog) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
+    under = "".join(f"<span>{one}</span>" for one in (limits(file, catalog), model(file, catalog)) if one) if console else "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     return (f'<div class="app-what"><h{level}><a href="{home}app/{app["id"]}/">{text(app["name"])}</a></h{level}>'
             f'<p>{said(app, known, language)}</p></div>'
             f'<div class="app-state">{states(app, catalog, console)}{f'<span class="left"><i aria-hidden="true"></i>{catalog["rel_left"]}</span>' if left(app) else ""}{level_mark(app, catalog)}{marks(app, catalog)}{f'<small class="consoles">{under}</small>' if under else ""}</div>'

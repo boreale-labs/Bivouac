@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "CemuForGameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "Game Vault · Wii U (Cemu) (Xbox Series X|S only)."
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and Game Vault",

@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "xbased-*-xbox-x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "An Xbox Series X or Series S in Developer Mode."
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

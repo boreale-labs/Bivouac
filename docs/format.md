@@ -41,6 +41,7 @@ These are optional too. A person writes them from the project's own repository, 
 | Field | Content |
 |---|---|
 | `files[].firmware` | `{min, max, source}`, one at least: the console's system versions its author says it works with, and `source`, the author's own sentence, word for word, 200 characters at most. `source` comes alone when the sentence gives no range (“tested on”). For a television, the version of webOS or Tizen |
+| `files[].model` | `{name, how, source}`, on a console with several models when the author or the code sets one apart: `name` is one of them (`one` or `series` for an Xbox One or Series), `how` is `only` (the author asks for it, says the others are not supported, or the file cannot run on them) or `made` (meant for it, with nothing promised on the others), and `source` the sentence or the line of code that says so, word for word, 200 characters at most. Left out without such proof, as when an author wrote “Xbox One” before the Series existed |
 | `files[].install` | where the file goes on the SD card, as its author's manual says ([the open format](source.md#a-homebrew-appidjson)). Only for a Switch, and only when the file does not say it: an archive without a `switch/` or `atmosphere/` folder, or shared by two consoles. `from` may have a `*`, for a folder named after the version (`Lamp-*/`) |
 | `know` | what to know before using it, 200 characters at most: a limit, a warning, a condition |
 | `features` | two to five things it does, 100 characters each at most, no full stop |
@@ -109,6 +110,7 @@ A plugin of the Steam Deck is a companion whose file is in `companions/deck/`: G
 | `.kind` | the sheet's, checked in the file; `null` for a Switch |
 | `.console`, `.version`, `.date`, `.prerelease`, `.page` | the newest release that has the file; a pre-release only when no other does |
 | `.firmware` | the sheet's, or `null` |
+| `.model` | the sheet's; absent when it has none |
 | `.install` | the sheet's, or `null`; the open format works it out when it can |
 | `.name`, `.url`, `.size`, `.updated` | the file, at its author's |
 | `.notes` | what the author wrote of that release, as plain text: 900 characters at most, without links, pictures or blocks of code; `null` when there is nothing to show |

@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "SwanStationXbox_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "An Xbox Series X|S in developer mode (Dev Home), with Remote Management on."
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

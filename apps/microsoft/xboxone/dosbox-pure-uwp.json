@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "dosbox-uwp_*_x64.zip",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Runs natively on Windows 11 and Xbox Series (Dev Mode)"
+      }
     }
   ],
   "reviewed": "2026-12-26",

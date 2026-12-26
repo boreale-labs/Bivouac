@@ -15,10 +15,14 @@
     {
       "console": "xboxone",
       "file": "osu-Xbox-V*-Controller-x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Unofficial osu! lazer port for Xbox Series X|S · Developer Mode"
+      }
     }
   ],
-  "needs": "An Xbox Series X or S",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "f0dde57915444dd927bb771e017ee45cdcf41030",

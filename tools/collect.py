@@ -265,11 +265,11 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
              "prerelease": release["isPrerelease"], "page": release["url"], "name": asset["name"],
              "url": asset["downloadUrl"], "size": asset["size"], "updated": asset["updatedAt"],
              "described": bool((release.get("description") or "").strip()), "notes": notes.plain(written), "notes_blocks": written,
-             "versions": versions(repository["releases"]["nodes"], entry["file"])}
+             "versions": versions(repository["releases"]["nodes"], entry["file"]), **({"model": entry["model"]} if "model" in entry else {})}
     same = ("url", "size", "updated")
     if before and before.get("reader") == READER and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
         known, proof = before.get("by_workflow"), before.get("attested")         # None: GitHub did not say, it is asked again.
-        return {**before, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
+        return {**{key: value for key, value in before.items() if key != "model"}, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
                 "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
     if entry["console"] in handheld.CONSOLES + playstation.CONSOLES + ps3.CONSOLES + psp.CONSOLES + vita.CONSOLES + television.CONSOLES + wii.CONSOLES + xbox.CONSOLES:

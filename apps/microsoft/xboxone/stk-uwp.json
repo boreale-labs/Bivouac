@@ -16,7 +16,12 @@
     {
       "console": "xboxone",
       "file": "supertuxkart_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "This build is intended for Xbox Series consoles through Xbox Dev Mode."
+      }
     }
   ],
   "reviewed": "2026-12-26",

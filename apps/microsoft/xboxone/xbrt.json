@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "LopezJon.XboxRuntime_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "one",
+        "how": "made",
+        "source": "An original-Xbox runtime for the Xbox One S (Dev Mode)"
+      }
     }
   ],
   "needs": "An Xbox One S",

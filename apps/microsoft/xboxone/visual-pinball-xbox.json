@@ -16,10 +16,15 @@
     {
       "console": "xboxone",
       "file": "VisualPinball_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "An Xbox Series X or Series S in Dev Mode. It has not been tried on Xbox One."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and Visual Pinball tables",
+  "needs": "Visual Pinball tables",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "4190ead43cecbd12f3c0fd4b96f6ec58a6556940",

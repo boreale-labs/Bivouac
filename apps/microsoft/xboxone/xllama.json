@@ -16,7 +16,12 @@
     {
       "console": "xboxone",
       "file": "xllama_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "AVX2 for Zen 2 (Xbox Series S CPU)"
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

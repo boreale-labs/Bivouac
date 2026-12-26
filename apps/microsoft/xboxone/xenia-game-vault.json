@@ -15,10 +15,14 @@
     {
       "console": "xboxone",
       "file": "XeniaForGameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Xbox 360 games on Xbox Series X|S in Dev Mode, from any USB drive."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "0f46f51efa3ee6844040209cb3226ecfc2285b25",
