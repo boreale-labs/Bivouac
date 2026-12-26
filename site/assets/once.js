@@ -2,7 +2,7 @@
 // it is written, and does the same in told()): the rest of a sheet, the rows of a list.
 window.once = (() => {
   "use strict";
-  const { root, home, lang } = document.body.dataset;
+  const { root, home, sheets, lang } = document.body.dataset;
   const [OPEN, OLD, NEW, CLOSE] = "\u0091\u0092\u0093\u0094";
   const INNER = new RegExp(`${OPEN}([^${OPEN}${CLOSE}]*)${CLOSE}`, "g");
   const ESCAPES = [["&", "&amp;"], ["<", "&lt;"], [">", "&gt;"]];
@@ -46,7 +46,8 @@ window.once = (() => {
     };
     let text = written;
     while (text.includes(OPEN)) text = text.replace(INNER, one);
-    return text;
+    // A variant with no sheets of its own: those it reads (site_parts.nearest does the same to a page).
+    return sheets === home ? text : text.replaceAll(`"${home}app/`, `"${sheets}app/`).replaceAll(`"${home}author/`, `"${sheets}author/`);
   };
   // As Python rounds: a half goes to the even number.
   const even = (value) => { const low = Math.floor(value); return value - low === 0.5 ? low + (low % 2) : Math.round(value); };

@@ -4,7 +4,7 @@
 // What is looked for stays in the browser: at most in the address, after the #.
 (() => {
   "use strict";
-  const { root, home, page } = document.body.dataset;
+  const { root, home, sheets, page } = document.body.dataset;
   const trigger = document.querySelector(".top-find");
   if (!trigger || !window.HTMLDialogElement) return;
   const STEP = 30;
@@ -120,7 +120,7 @@
   const device = (key) => drawing(`viewBox="0 0 64 42">${facts.devices?.[key] ?? ""}`, "dv");
   const row = (app, words, console) => {
     const item = element("li", "hit"), what = element("div", "hit-what"), name = element("a"), marks = element("div", "hit-marks");
-    name.href = `${home}app/${app.id}/`;
+    name.href = `${sheets}app/${app.id}/`;
     put(name, app.name, words);
     const title = element("p", "hit-name");
     title.append(name, " ", put(element("small"), app.author, words));

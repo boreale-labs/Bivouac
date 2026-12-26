@@ -3,7 +3,7 @@
 // everyone and before the card is looked at: no request depends on the card, so none can tell what is on it.
 import { fromEntry, fromFiles, fromHandle, journal, look } from "./card-reader.js";
 
-const { root, home } = document.body.dataset;
+const { root, home, sheets } = document.body.dataset;
 const one = (selector, inside = document) => inside.querySelector(selector);
 const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
 const element = (name, css, text) => Object.assign(document.createElement(name), { className: css, ...(text === undefined ? {} : { textContent: text }) });
@@ -71,7 +71,7 @@ const drawn = ({ known: { icons: { side, across } }, icons }, app) => {
 };
 
 // ---- What is said of one.
-const link = (app) => { const to = element("a", "", app.name); to.href = `${home}app/${app.id}/`; return to; };
+const link = (app) => { const to = element("a", "", app.name); to.href = `${sheets}app/${app.id}/`; return to; };
 const told = (sentence, mark, parts) => {
   const line = element("p", "camp-why");
   const [before, after = ""] = sentence.split(mark);

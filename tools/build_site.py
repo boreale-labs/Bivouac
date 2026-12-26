@@ -11,6 +11,7 @@ Python's standard library and library/boreale-site only.
 """
 import functools
 import gzip
+import html
 import json
 import multiprocessing
 import os
@@ -51,7 +52,7 @@ import sheet_page  # noqa: E402
 import sky_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, by_popularity, categories, day, followed, form, lately, listing, lit, number, on, text  # noqa: E402
+from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, SHARED, by_popularity, categories, day, followed, form, lately, listing, lit, number, on, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
@@ -240,6 +241,7 @@ def lost_page(catalog: dict, home: str) -> dict:
 # ---- What they share.
 
 SLIM = ("sheet", "author")  # the pages there are thousands of: site/slim.html, and frame.js brings what is around them
+SLIM_PATHS = ("app/", "author/")
 
 
 def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, root: str, home: str, path: str, page: str) -> tuple:
@@ -256,12 +258,22 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
 def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dict) -> str:
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
-    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"], "thousands": number(1000, language)[1:-3]},
+    # The menu of the languages leads to this page in each: a variant with no such page reads its closest language's.
+    for code, near in SHARED.items():
+        header = header.replace(f'href="@root@{folder(code)}@path@"', f'href="@root@{folder(near)}@path@"')
+    # `sheets`: the folder of the pages this frame goes around. `near`: the variant that reads this language's, by its
+    # folder and by what a browser's language looks like when it is that one.
+    variant = next((code for code, near in SHARED.items() if near == language), None)
+    own = {"folder": folder(language), "sheets": folder(SHARED.get(language, language)), **({"near": {"folder": folder(variant), "is": VARIANTS[variant]}} if variant else {}), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"], "thousands": number(1000, language)[1:-3]},
            "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}, **{f"dv-{console}": devices.whole(console) for console in CONSOLES}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
            "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
+
+
+# A browser's language that is a variant's, among those of its closest language (lang.js chooses the same way).
+VARIANTS = {"fr-CA": "^fr-ca\\b", "es-419": "^es-(?!es\\b)"}
 
 
 # The looks a page has of its own, after the site's.
@@ -287,10 +299,10 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     first = {("home", "en-US"): ' data-first-visit=""', ("lost", "en-US"): f' data-lost="{root}"'}.get((page, language), "")
     hidden = lost or os.environ.get("SITE_NOINDEX") == "1"
     # The other languages of a slim page are in the sitemap. In English they are in the page too: lang.js reads them there.
-    indexing = site.indexing(language, path, hidden) if hidden or not slim or language == "en-US" else f'<link rel="canonical" href="{site.address(language, path)}">'
+    indexing = site.indexing(language, path, hidden) if hidden or not slim else alternates(site, path) if language == "en-US" else f'<link rel="canonical" href="{site.address(language, path)}">'
     image = values.get("share_image") or (share.card(f"{site.url}assets/social/{language}.jpg") if slim else site.share_image(language, catalog["title_home"]))
     own = {
-        **values, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root, "home": home, "page": page, "first": first, "github": GITHUB,
+        **values, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root, "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": image,
         "indexing": indexing, "theme": landscape.theme(root if page in ("home", "lost") else None),
@@ -310,11 +322,19 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     whole = site.links_out(fill(template("slim.html" if slim else "template.html"), everything))
     # Thousands of pages: no indent and no empty line.
     if not slim:
-        return whole
+        return site_parts.nearest(whole, home, language)
     # A category's drawing is the same on thousands of pages: frame.js puts it in its tile.
     for name, drawing in art.TILES.items():
         whole = whole.replace(f' viewBox="0 0 56 56" aria-hidden="true">{drawing}</svg>', f' viewBox="0 0 56 56" aria-hidden="true" data-draw="tile-{name}"></svg>')
     return re.sub(r"\s*\n\s*", "\n", whole)
+
+
+def alternates(site: boreale.Site, path: str) -> str:
+    """A slim page's address in English and in each language, for search engines and for lang.js: a variant with no
+    such page (SHARED) is answered by its closest language's."""
+    lines = [f'<link rel="canonical" href="{site.address("en-US", path)}">']
+    lines += [f'<link rel="alternate" hreflang="{html_lang(code)}" href="{site_parts.sheet_address(site, code, path)}">' for code in CODES]
+    return "\n".join([*lines, f'<link rel="alternate" hreflang="x-default" href="{site.address("en-US", path)}">'])
 
 
 def pictures(out: Path, index: dict, data: Path) -> None:
@@ -332,13 +352,27 @@ def pictures(out: Path, index: dict, data: Path) -> None:
                 shutil.copyfile(data / path, out / path)
 
 
+def sitemap(site: boreale.Site, paths: list) -> str:
+    """One sitemap, as boreale-site's: each page in each language, with every language's. A variant with no sheets
+    (SHARED) has no page for one, and its language is answered there by its closest's."""
+    urls = []
+    for path in paths:
+        slim = path.startswith(SLIM_PATHS)
+        where = {code: site_parts.sheet_address(site, code, path) if slim else site.address(code, path) for code in CODES}
+        others = "".join(f'    <xhtml:link rel="alternate" hreflang="{html_lang(code)}" href="{address}"/>\n' for code, address in where.items())
+        others += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{where["en-US"]}"/>\n'
+        urls += [f"  <url>\n    <loc>{address}</loc>\n{others}  </url>\n" for code, address in where.items() if not (slim and code in SHARED)]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+            f' xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{"".join(urls)}</urlset>\n')
+
+
 def sitemaps(out: Path, site: boreale.Site, paths: list) -> None:
     """sitemap.xml, the list of the others: each page in each language, with every language's, some paths at a time (a
     sitemap holds 50,000 addresses and 50 MB) and compressed, being the same words over and over."""
     names = []
     for at in range(0, len(paths), PATHS):
         names.append(f"sitemap-{len(names) + 1}.xml.gz")
-        (out / names[-1]).write_bytes(gzip.compress(site.sitemap(paths[at:at + PATHS]).encode(), mtime=0))
+        (out / names[-1]).write_bytes(gzip.compress(sitemap(site, paths[at:at + PATHS]).encode(), mtime=0))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"  <sitemap><loc>{site.url}{name}</loc></sitemap>\n" for name in names) + "</sitemapindex>\n", encoding="utf-8")
 
@@ -393,7 +427,8 @@ def in_language(language: str) -> None:
         target = own / path / name
         target.parent.mkdir(parents=True, exist_ok=True)
         values = {"extra": extra, "share_image": image, **make(home)}
-        target.write_text(frame(site, versions, page, path, language, catalog, values, title, description), encoding="utf-8")
+        # What `make` wrote leads to a sheet by `home`, the shortest way; frame() has seen to what goes by the language's folder.
+        target.write_text(site_parts.nearest(frame(site, versions, page, path, language, catalog, values, title, description), home, language), encoding="utf-8")
 
     def follow(path: str, page: str, title: str, apps: list, console: str = "") -> str:
         """Writes a page's feed, and says where it is to the readers that look for it."""
@@ -445,20 +480,68 @@ def in_language(language: str) -> None:
     write("yours", "yours/", lambda home: yours_page(index, catalog, home), catalog["title_own"], catalog["own_lede"])
     write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")
     write("authors", "authors/", lambda home: relations_page.authors_page(index, language, catalog, home), f'{catalog["aut_title"]} · Bivouac', catalog["aut_lede"])
-    for name, one in relations_page.paged(index).items():
-        write("author", f"author/{name}/", lambda home: relations_page.author_page(one, index, language, catalog, words, home),   # noqa: B023
-              f"{one['login']} · Bivouac", catalog["aut_description"].replace("{name}", one["login"]))
+    # A variant with no sheets of its own: its closest language's are read in it (near_pages).
+    if language in SHARED:
+        return
+    for path, page in slim_pages(index):
+        target = own / path / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(page(language), encoding="utf-8")
     for old, one in relations_page.moves(index).items():
         target = own / "author" / old / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(relations_page.moved(one["login"]), encoding="utf-8")
-    for app in index["apps"]:
-        path, summary, title = f"app/{app['id']}/", words.get(app["summary"], app["summary"]), f"{app['name']} · Bivouac"
-        write("sheet", path, lambda home: sheet_page.page(app, index, language, catalog, words, home),
-              title, f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.",
-              # Its project's feed and its facts for search engines are the same whatever the page: they are said once.
-              extra="" if folder(language) else releases.discover("", followed(app), f"{app['name']} · GitHub") + open_data.program(app, summary, language, catalog, site),
-              image=share.meta(site, app) if app["id"] in shared else "")
+
+
+def slim_pages(index: dict) -> list:
+    """[(its path, what gives it in a language)]: each author's page, then each sheet, from what build() put in WORK."""
+    site, versions, catalogs, known, shared = (WORK[key] for key in ("site", "versions", "catalogs", "known", "shared"))
+
+    def whole(page: str, path: str, language: str, values: dict, title: str, description: str, extra: str = "", image: str = "") -> str:
+        return frame(site, versions, page, path, language, catalogs[language], {"extra": extra, "share_image": image, **values}, title, description)
+
+    def author(name: str, one: dict, language: str) -> str:
+        catalog, path = catalogs[language], f"author/{name}/"
+        return whole("author", path, language, relations_page.author_page(one, index, language, catalog, known[language], "../" * path.count("/")),
+                     f"{one['login']} · Bivouac", catalog["aut_description"].replace("{name}", one["login"]))
+
+    def sheet(app: dict, language: str) -> str:
+        catalog, words, path = catalogs[language], known[language], f"app/{app['id']}/"
+        summary = words.get(app["summary"], app["summary"])
+        return whole("sheet", path, language, sheet_page.page(app, index, language, catalog, words, "../" * path.count("/")),
+                     f"{app['name']} · Bivouac", f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.",
+                     # Its project's feed and its facts for search engines are the same whatever the page: they are said once.
+                     extra="" if folder(language) else releases.discover("", followed(app), f"{app['name']} · GitHub") + open_data.program(app, summary, language, catalog, site),
+                     image=share.meta(site, app) if app["id"] in shared else "")
+
+    return ([(f"author/{name}/", functools.partial(author, name, one)) for name, one in relations_page.paged(index).items()]
+            + [(f"app/{app['id']}/", functools.partial(sheet, app)) for app in index["apps"]])
+
+
+PARTS = re.compile(r"(<[^>]+>)")
+
+
+def differing(read: str, own: str) -> dict:
+    """{a text of the page `read`: what `own` says there}, in what a visitor sees of both, for sheet.js to say the second in
+    the first. Two pages that are not made of the same parts have nothing to exchange: the page read stays as it is."""
+    one, other = (PARTS.split(page[page.index("<body"):]) for page in (read, own))
+    if one[1::2] != other[1::2]:
+        return {}
+    return {html.unescape(before): html.unescape(after) for before, after in zip(one[::2], other[::2]) if before != after}
+
+
+def near_pages(part: tuple) -> int:
+    """For some sheets and authors' pages, from one place to another: what each variant with no page of its own (SHARED)
+    says otherwise than the page it reads, put with what is written once (`near` in sheet.json.gz); how many have some."""
+    out, index, many = WORK["out"], WORK["index"], 0
+    for path, page in slim_pages(index)[slice(*part)]:
+        found = {html_lang(code): words for code, near in SHARED.items()
+                 if (words := differing((out / folder(near) / path / "index.html").read_text(encoding="utf-8"), page(code)))}
+        if found:
+            written = json.loads(gzip.decompress((out / path / "sheet.json.gz").read_bytes()))
+            lists.write_small(out / path / "sheet.json.gz", {**written, "near": found})
+            many += 1
+    return many
 
 
 WORK = {}                   # what the processes of the languages share, read only
@@ -500,6 +583,9 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     else:
         for language in CODES:
             in_language(language)
+    # Once every language has its pages: what the variants say otherwise than those they read.
+    count = len(slim_pages(index))
+    beside(lambda run: sum(run(near_pages, [(at, at + SOME) for at in range(0, count, SOME)])))
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
     paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), *(["companions/deck/", *(f"companions/deck/{category}/" for category in kinds)] if (kinds := aside_page.plugins(index)) else []), "lab/", "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "authors/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{app['id']}/" for app in index["apps"])]
@@ -530,7 +616,8 @@ def main() -> None:
     index = read(data)
     paths = build(out, index, data)
     total = sum(path.stat().st_size for path in out.rglob("*") if path.is_file())
-    print(f"build_site: {len(paths) * len(CODES)} pages, {len(index['apps'])} homebrews of {index['date']}, {total / 1e6:.1f} MB in {out}")
+    slim = sum(path.startswith(SLIM_PATHS) for path in paths)
+    print(f"build_site: {len(paths) * len(CODES) - slim * len(SHARED)} pages, {len(index['apps'])} homebrews of {index['date']}, {total / 1e6:.1f} MB in {out}")
 
 
 if __name__ == "__main__":

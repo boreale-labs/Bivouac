@@ -3,7 +3,7 @@
 // compared is in the address after the #: it can be shared, and neither a server nor the audience counter gets it from there.
 import { MOST, address, apart, asked, between, facts } from "./compare-facts.js";
 
-const { root, home, lang } = document.body.dataset;
+const { root, home, sheets, lang } = document.body.dataset;
 const one = (selector, inside = document) => inside.querySelector(selector);
 const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
 const element = (name, css = "", ...inside) => { const made = Object.assign(document.createElement(name), css && { className: css }); made.append(...inside.filter((part) => part !== null)); return made; };
@@ -65,7 +65,7 @@ const levelOf = (app) => (app.level === null ? unsure() : element("span", app.gr
 const answer = (status) => element("span", `answer-sign ${status}`, drawing(`sign-${status}`), words[`qual_${status}`]);
 const system = (state) => element("span", `state ${state}`, element("i"), words[`state_${state}`]);
 const list = (items, css) => element("ul", css, ...items.map((item) => element("li", "", item)));
-const sheet = (id, name, css = "") => { const link = element("a", css, name); link.href = `${home}app/${id}/`; return link; };
+const sheet = (id, name, css = "") => { const link = element("a", css, name); link.href = `${sheets}app/${id}/`; return link; };
 const stack = (...lines) => { const group = document.createDocumentFragment(); group.append(...lines.filter(Boolean).map((line) => element("p", "", line))); return group; };
 const joined = (items, between_) => items.flatMap((item, at) => (at ? [between_, item] : [item]));
 const tile = (app) => {

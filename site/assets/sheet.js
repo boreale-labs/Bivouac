@@ -40,7 +40,20 @@
     const [sheet, words] = await window.sheet;
     if (sheet.schema !== 1 || words.schema !== 1) throw new Error("another schema");
     const { told, made, said } = window.once;
-    const { lang } = document.body.dataset;
+    const { lang, home, sheets } = document.body.dataset;
+    // The page of the closest language, read in a variant that has no sheets of its own (frame.js): the words the
+    // variant says otherwise (`near`, tools/build_site.py), and the way back to the variant's own pages.
+    if (sheets !== home) {
+      const words = sheet.near?.[lang] ?? {};
+      const [from, to] = [sheets, home].map((one) => new URL(one, location.href).pathname);
+      for (const part of document.querySelectorAll(".hero, #main")) {
+        const texts = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
+        for (let text = texts.nextNode(); text; text = texts.nextNode()) if (Object.hasOwn(words, text.data)) text.data = words[text.data];
+        for (const way of part.querySelectorAll("a[href]")) {
+          if (way.origin === location.origin && way.pathname.startsWith(from) && !/^(?:app|author)\//.test(way.pathname.slice(from.length))) way.pathname = to + way.pathname.slice(from.length);
+        }
+      }
+    }
     const known = Object.fromEntries([...document.querySelectorAll(".others li")].map((one) => [one.querySelector("a").pathname.split("/").at(-2), one.querySelector("span").innerHTML]));
     for (const [id, texts] of Object.entries(sheet.said ?? {})) if (texts[lang]) known[id] = texts[lang];
     // What goes in the page's own half, each at its place; not twice in a page of before, still in the browser's cache.

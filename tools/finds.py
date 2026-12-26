@@ -7,7 +7,7 @@ from datetime import date
 
 import site_art as art
 import starting
-from site_parts import CONSOLES, by_popularity, kept, left, level_mark, lit, on, rank, row_author, said, site_root, states, text, tile, tint
+from site_parts import CONSOLES, by_popularity, kept, left, level_mark, lit, on, rank, row_author, said, sheets_home, site_root, states, text, tile, tint
 
 KNOWN = 10                  # the most popular of a console, already at the top of its list
 HELD = 16                   # homebrews in a console's file
@@ -46,7 +46,7 @@ def picture(app: dict, root: str, link: str) -> str:
 
 
 def card(app: dict, console: str, language: str, catalog: dict, known: dict, home: str) -> str:
-    root, link = site_root(home, language), f'{home}app/{app["id"]}/'
+    root, link = site_root(home, language), f'{sheets_home(home, language)}app/{app["id"]}/'
     file = next(one for one in app["files"] if one["console"] == console)
     return (f'<article class="trove {tint(app)}" data-key="{app["id"]}@{console}" data-version="{text(file["version"])}">{art.postcard(app["id"])}{picture(app, root, link)}'
             f'<div class="trove-said">{tile(app, root)}<div><h3><a href="{link}">{text(app["name"])}</a></h3><p class="trove-by">{row_author(app, catalog)}</p></div>'

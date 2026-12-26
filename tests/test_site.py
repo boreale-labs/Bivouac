@@ -1,4 +1,5 @@
 """The site, built from a small index: what a sheet claims, where it sends, and what it does without."""
+import gzip
 import json
 import os
 import re
@@ -61,7 +62,7 @@ class Building(unittest.TestCase):
 class Site(Building):
     def test_every_page_in_every_language(self):
         out = self.build(app(), app("torch"))
-        self.assertEqual(len(list(out.rglob("app/*/index.html"))), 2 * len(build_site.CODES))
+        self.assertEqual(len(list(out.rglob("app/*/index.html"))), 2 * (len(build_site.CODES) - len(build_site.SHARED)))
         self.assertTrue((out / "fr" / "apps" / "index.html").exists())
         self.assertTrue((out / "favicon.ico").exists())
 
@@ -446,13 +447,94 @@ class Site(Building):
     def test_the_old_feed_of_a_homebrew_leads_to_its_sheet(self):
         """lost.js, as the page runs it: the address of a feed that is gone goes to the sheet, in its language, and no other does."""
         run = ("const went = []; globalThis.sessionStorage = { setItem() {} }; globalThis.document = { documentElement: { removeAttribute: (name) => went.push(name) } };"
-               "globalThis.location = { pathname: process.argv[2], replace: (where) => went.push(where) };"
+               "globalThis.location = { pathname: process.argv[2], search: process.argv[3] ?? '', hash: '', replace: (where) => went.push(where) };"
                "(0, eval)(require('node:fs').readFileSync(process.argv[1], 'utf8')); console.log(JSON.stringify(went));")
-        went = lambda path: json.loads(subprocess.run(["node", "-e", run, str(ROOT / "site" / "assets" / "lost.js"), path], capture_output=True, text=True, check=True).stdout)   # noqa: E731
+        went = lambda path, *more: json.loads(subprocess.run(["node", "-e", run, str(ROOT / "site" / "assets" / "lost.js"), path, *more], capture_output=True, text=True, check=True).stdout)   # noqa: E731
         self.assertEqual(went("/app/lamp/feed.xml"), ["data-lost", "/app/lamp/"])
         self.assertEqual(went("/Bivouac/fr/app/lamp/feed.xml"), ["data-lost", "/Bivouac/fr/app/lamp/"])
         for path in ("/feed.xml", "/apps/switch/feed.xml", "/app/lamp/", "/app/lamp/sheet.json.gz"):
             self.assertEqual(went(path), [], path)
+        # A variant with no sheets of its own: the address in its folder leads to its closest language's, once.
+        self.assertEqual(went("/fr-ca/app/lamp/"), ["data-lost", "/fr/app/lamp/"])
+        self.assertEqual(went("/Bivouac/es-419/author/example/index.html", "?sort=date"), ["data-lost", "/Bivouac/es/author/example/index.html?sort=date"])
+        self.assertEqual(went("/fr-ca/app/lamp/feed.xml"), ["data-lost", "/fr/app/lamp/"])
+        for path in ("/fr/app/lamp/", "/pt-br/app/lamp/", "/fr-ca/apps/switch/", "/fr-ca/app/", "/fr-ca/authors/", "/fr-ca/app/lamp/sheet.json.gz"):
+            self.assertEqual(went(path), [], path)
+        named = dict(re.findall(r'"([a-z0-9-]+)": "([a-z0-9-]+)"', re.search(r"const SHARED = \{(.*?)\};", (ROOT / "site" / "assets" / "lost.js").read_text(encoding="utf-8"))[1]))
+        self.assertEqual(named, {build_site.folder(code)[:-1]: build_site.folder(near)[:-1] for code, near in build_site.SHARED.items()})
+
+    def test_a_variant_reads_the_sheets_of_its_closest_language(self):
+        """fr-CA and es-419 have no sheets and no authors' pages: their lists, their feeds and the search engines lead to
+        those of fr and es, which say what the variant says otherwise, in its own menus."""
+        said = {code: {"Lights the <lamp>": f"A lamp, {code}"} for code in build_site.CODES}
+        with mock.patch.object(build_site, "summaries", return_value=said):
+            out = self.build(app(), app("torch"))
+        for code, near in build_site.SHARED.items():
+            own, read = build_site.folder(code), build_site.folder(near)
+            self.assertFalse((out / own / "app").exists() or (out / own / "author").exists(), code)
+            # Its own pages, in its own words, lead to the sheets it reads; nothing leads to one it has not.
+            for path in ("index.html", "apps/switch/index.html", "apps/switch/all/index.html", "news/index.html", "feed.xml", "apps/switch/feed.xml"):
+                page = (out / own / path).read_text(encoding="utf-8")
+                self.assertIn(f"{read}app/lamp/", page, f"{own}{path}")
+                self.assertNotIn(f"{own}app/", page, f"{own}{path}")
+            self.assertIn(f'href="../../../{read}app/lamp/"', (out / own / "apps/switch/index.html").read_text(encoding="utf-8"))
+            self.assertIn(f'data-sheets="../../../{read}"', (out / own / "apps/switch/index.html").read_text(encoding="utf-8"))
+            # For search engines and lang.js: the variant's language is answered by the sheet it reads, which is no page of its own.
+            address = f'hreflang="{build_site.html_lang(code)}" href="https://bivouac.example.org/{read}app/lamp/"'
+            self.assertIn(f"<link rel=\"alternate\" {address}>", (out / "app/lamp/index.html").read_text(encoding="utf-8"))
+            maps = "".join(gzip.decompress(path.read_bytes()).decode() for path in out.glob("sitemap-*.xml.gz"))
+            self.assertIn(f"<xhtml:link rel=\"alternate\" {address}/>", maps)
+            self.assertNotIn(f"{own}app/", maps)
+            self.assertNotIn(f"{own}author/", maps)
+            self.assertIn(f"<loc>https://bivouac.example.org/{own}apps/switch/</loc>", maps)
+            # The sheet read says what the variant says otherwise, and frame.js puts the variant's menus around it.
+            words = whole.read(out / "app/lamp/sheet.json.gz")["near"][build_site.html_lang(code)]
+            self.assertEqual(words[f"A lamp, {near}"], f"A lamp, {code}")
+            frame, frame_read = ((out / folder / "frame.js").read_text(encoding="utf-8") for folder in (own, read))
+            self.assertIn(f'"sheets":"{read}"', frame)
+            self.assertIn(f'"near":{{"folder":"{own}"', frame_read)
+            self.assertIn(f'href=\\"@root@{read}@path@\\" data-lang=\\"{own[:-1]}\\"', frame)
+            self.assertNotIn(f"@root@{own}@path@", frame + frame_read)
+            page = whole.page(out, "app/lamp/", code)
+            self.assertIn(f'<html lang="{build_site.html_lang(code)}"', page)
+            self.assertIn(f"A lamp, {code}", page)
+            self.assertNotIn(f"A lamp, {near}<", page)
+            self.assertIn(f'href="../../../{own}apps/"', page)
+            self.assertNotIn('href="../../apps/', page)
+        # Brazil's Portuguese has its own.
+        self.assertTrue((out / "pt-br/app/lamp/index.html").exists())
+        self.assertNotIn("near", json.loads((out / "pt/frame.js").read_text(encoding="utf-8").split("const own = ")[1].split(";\n")[0]))
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js is not there")
+    def test_the_frame_of_a_language_gives_way_to_its_variant(self):
+        """frame.js, as a sheet runs it the first time: who chose the variant, or whose browser asks for it with nothing chosen, has the variant's."""
+        out = self.build(app())
+        run = ("const [file, chosen, tags] = process.argv.slice(1); const wrote = []; const body = { dataset: {} };"
+               "globalThis.localStorage = { getItem: () => chosen || null }; Object.defineProperty(globalThis, 'navigator', { value: { languages: tags.split(',') } });"
+               "globalThis.location = { pathname: '/fr/app/lamp/', href: 'https://bivouac.example.org/fr/app/lamp/' };"
+               "globalThis.document = { body, documentElement: { classList: { add() {} } }, head: { insertAdjacentHTML() {} }, write: (html) => wrote.push(html),"
+               " currentScript: { getAttribute: () => '../../frame.js', insertAdjacentHTML() {} } };"
+               "globalThis.fetch = () => new Promise(() => {}); globalThis.window = globalThis;"
+               "(0, eval)(require('node:fs').readFileSync(file, 'utf8')); console.log(JSON.stringify([wrote, body.dataset.near, body.dataset.sheets ?? null]));")
+        went = lambda language, chosen, tags: json.loads(subprocess.run(["node", "-e", run, str(out / language / "frame.js"), chosen, tags], capture_output=True, text=True, check=True).stdout)   # noqa: E731
+        variant = [['<script src="../../../fr-ca/frame.js"></script>'], "fr-ca/", None]
+        self.assertEqual(went("fr", "", "fr-CA,en"), variant)
+        self.assertEqual(went("fr", "fr-ca", "fr-FR"), variant)
+        self.assertEqual(went("fr", "", "en-CA,fr-CA"), variant)
+        for chosen, tags in (("", "fr-FR,fr-CA"), ("", "fr"), ("fr", "fr-CA"), ("de", "fr-CA"), ("", "en-US"), ("es-419", "fr-FR")):
+            self.assertEqual(went("fr", chosen, tags), [[], "", "../../"], (chosen, tags))
+        self.assertEqual(went("es", "", "es-MX")[1], "es-419/")
+        self.assertEqual(went("es", "", "es-419")[1], "es-419/")
+        for tags in ("es-ES", "es", "pt-BR"):
+            self.assertEqual(went("es", "", tags)[1], "", tags)
+        # Brazil's Portuguese has its own sheets: Portugal's frame gives way to nothing.
+        self.assertEqual(went("pt", "pt-br", "pt-BR"), [[], None, "../../"])
+
+    def test_two_pages_not_made_alike_exchange_nothing(self):
+        page = lambda inside: f"<html><head><title>Lamp</title></head><body><main>{inside}</main></body></html>"   # noqa: E731
+        self.assertEqual(build_site.differing(page("<p>Good to know &amp; so on</p><p>Same</p>"), page("<p>Worth knowing &amp; so on</p><p>Same</p>")), {"Good to know & so on": "Worth knowing & so on"})
+        self.assertEqual(build_site.differing(page("<p>One</p>"), page("<p>One</p>")), {})
+        self.assertEqual(build_site.differing(page("<p>One</p>"), page("<p><b>Un</b></p>")), {})
 
     def test_a_lost_page_searches_from_the_address(self):
         out = self.build(app())
