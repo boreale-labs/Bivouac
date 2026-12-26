@@ -41,7 +41,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/choose.js` | on a console's list, the choice of those to compare |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself. The look is loaded there and on the news only |
 | `sw.js`, `assets/offline.js` | the camp and its sheets when there is no internet ([Without internet](#without-internet)): what reads the copy, what keeps it |
-| `assets/carry.js`, `assets/camp-link.js`, `assets/qr.js` | the camp taken along: that part of its page, what a camp's link holds, the QR code drawn in the browser. The last two have nothing of the page, so that the tests run them |
+| `assets/carry.js`, `assets/camp-link.js`, `assets/qr.js`, `assets/postcard.js` | the camp taken along: that part of its page, what a camp's link holds, the QR code and the postcard, drawn in the browser. `camp-link.js` and `qr.js` have nothing of the page, so that the tests run them |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
 | `i18n/<language>.json` | the texts, the same keys in each |
 | `summaries/<language>.json` | what each homebrew does, by the English text of its sheet; `fr-CA`, `es-419` and `pt-BR` hold only what differs from `fr`, `es` and `pt` |
@@ -166,6 +166,7 @@ The card is a postcard: the capture, before mountains of its icon's hue. The pag
 
 - **It names no winner.** It says what sets them apart, always in the same order: what each changes on the console, its grade, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
 - **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A level stopped by an answer nobody has is said to be so. A documented risk is in the table and sets nobody behind; none does not mean no risk, and the page says it.
+- On a phone each homebrew has a column, three of them too. What takes a sentence (the lines marked `long` in `compare.js`) goes one under the other.
 - A line that is the same for all is folded away, behind a button that says how many. A documented risk, what is changed, the level, the upkeep, the system and the size never are.
 - Two sizes within a tenth of each other are the same.
 - Two that cannot stay together, and one its author names as the successor of the other, are said before anything else.
@@ -184,6 +185,8 @@ A visitor's camp opens without internet, with the sheets they have opened: the c
 - `kept.json` has a `schema`: one written by a newer site is neither read nor written over.
 - Safari removes what a site keeps after seven days of use without a visit to it, except for one added to the home screen. That one starts empty: the camp's link is pasted into it.
 - `sw.js` stays at the root, or it would not see the pages. To turn it off everywhere, remove it from the build: a browser drops a worker whose address answers 404, and the camps stay.
+
+The postcard is the camp as an image: a tent for each homebrew, lit as on the page, its icon for a flag. The browser draws it on a canvas (`assets/postcard.js`), and saves it or hands it to the phone's share sheet. It is neither sent to the site nor counted.
 
 The QR code holds the camp's link and nothing else, and is drawn by the page: no service is asked for it. [A camp](../docs/interoperability.md#a-camp) says what an app can do with it, and how a camp reaches a console.
 

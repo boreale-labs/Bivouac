@@ -4,7 +4,7 @@ import quality
 import site_art as art
 import sheets
 from boreale_site import landscape
-from site_parts import CONSOLES, GITHUB, MARKED, STATES, categories, fold, kept, level_mark, lit, marks, newest, on, rank, row_author, said, site_root, size, state, text, tile, tint, when, by_popularity
+from site_parts import CONSOLES, GITHUB, MARKED, STATES, categories, fold, kept, level_mark, lit, marks, newest, on, rank, row_author, number, said, site_root, size, state, text, tile, tint, when, by_popularity
 
 TENTS = 24                  # at most, for a category of the camp
 
@@ -63,7 +63,7 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str) -> d
     tents = [lit(app, console) for console, inside in camps for app in inside]
     shown = example(index)
     sheet, folds = specimen(shown, language, catalog, known, home) if shown else ("", "")
-    words = catalog["camp_text"].replace("{n}", f"<b>{sum(tents)}</b>").replace("{total}", str(len(tents)))
+    words = catalog["camp_text"].replace("{n}", f"<b>{number(sum(tents), language)}</b>").replace("{total}", number(len(tents), language))
     rules = landscape.rows((catalog[f"rule_{key}"], catalog[f"rule_{key}_text"]) for key in ("in", "out", "same"))
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_how"]}</h1>\n    <p class="lede">{catalog["how_lede"]}</p>\n  </section>',
@@ -75,7 +75,7 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str) -> d
     </div>
   </section>''' if shown else "",
         "more": (fold("camp", catalog["camp_title"], art.symbols() + "".join(rows_of_tents(inside, console, catalog, home) for console, inside in camps),
-                      f'<span class="camp-gist">{art.alone()}{sum(tents)} / {len(tents)}</span>', f"<p>{words}</p>", wide=True) if camps else "")
+                      f'<span class="camp-gist">{art.alone()}{number(sum(tents), language)} / {number(len(tents), language)}</span>', f"<p>{words}</p>", wide=True) if camps else "")
                 + fold("station", catalog["q_station"], f'<p>{catalog["station_text"]}</p>')
                 + fold("rules", catalog["rules_title"], f'{rules}<div class="actions"><a class="button" href="{GITHUB}/blob/main/docs/rules.md">{catalog["rules_link"]}</a></div>',
                        " / ".join(catalog[f"rule_{key}"] for key in ("in", "out"))),

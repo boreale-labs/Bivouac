@@ -57,6 +57,10 @@ const { readFileSync } = await import("node:fs");
 const asked = JSON.parse(readFileSync(0));
 const tell = (value) => console.log(JSON.stringify(value));
 """
+PLACES = """
+const { MOST, places } = await import(asked.module);
+tell(asked.many.map((many) => ({ most: MOST, rows: places(many) })));
+"""
 # The first characters of the SHA-256 of a code's squares, one line of 0 and 1 for each line. The same squares, one for
 # one, as the Python package "qrcode" 8 makes for that text, version, correction and mask.
 CAMP = "https://bivouac.example.org/camp/#switch="
@@ -103,6 +107,16 @@ class Link(Running):
 
 @unittest.skipUnless(NODE, "Node.js is not installed")
 class Code(Running):
+    def test_a_postcard_has_room_for_every_tent(self):
+        many = [1, 3, 5, 6, 9, 12, 60]
+        for number, made in zip(many, self.run_node(PLACES, module=(ASSETS / "postcard.js").as_uri(), many=many)):
+            tents = [tent for row in made["rows"] for tent in row]
+            self.assertEqual([tent["at"] for tent in tents], list(range(min(number, made["most"]))))
+            for row in made["rows"]:
+                self.assertGreater(row[0]["x"] - row[0]["cell"] / 2, 34)
+                self.assertLess(row[-1]["x"] + row[-1]["cell"] / 2, 1500 - 34)
+                self.assertTrue(all(tent["wide"] <= tent["cell"] for tent in row))
+
     def test_the_squares_are_those_of_another_encoder(self):
         for (text, (version, digest)), made in zip(CODES.items(), self.run_node(CODE, module=(ASSETS / "qr.js").as_uri(), texts=list(CODES))):
             side = version * 4 + 17

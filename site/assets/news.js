@@ -50,7 +50,7 @@
       first.replaceChildren(...some.slice(0, open));
       rest.replaceChildren(...some.slice(open), ...items.filter((item) => item.hidden));
       const summary = tucked.querySelector("summary");
-      summary.textContent = summary.dataset.words.replace("{n}", some.length - open);
+      summary.textContent = summary.dataset.words.replace("{n}", once.number(some.length - open));
       tucked.hidden = open === some.length;
     }
     for (const part of all("#risks, .arrivals, .turned, .day-what > .first-ones, .day-what > .apps")) part.hidden = !left(part);
@@ -59,7 +59,7 @@
     for (const week of weeks) week.hidden = !week.querySelector(".day:not([hidden])");
     // The page has only some of those that came in on a busy day: the title counts them all.
     for (const title of all(".arrivals h4")) {
-      title.textContent = title.dataset.words.replace("{n}", own ? kinds(title.closest(".arrivals")) : JSON.parse(title.dataset.counts)[console] ?? 0);
+      title.textContent = title.dataset.words.replace("{n}", once.number(own ? kinds(title.closest(".arrivals")) : JSON.parse(title.dataset.counts)[console] ?? 0));
     }
     // Nothing in the open week: the latest one that has something.
     const seen = weeks.filter((week) => !week.hidden);

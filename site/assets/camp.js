@@ -337,7 +337,7 @@
       const away = elsewhere();
       ageing(copy.date, [away && words.camp_away, lacking() && count(words.camp_kept_missing, lacking())].filter(Boolean).join(" "), away || location.href);
     }
-    tell("camp", { address: address(), visiting });
+    tell("camp", { address: address(), visiting, homes: keys.map((key) => ({ key, name: rows.get(key).name, lit: Boolean(lit(rows.get(key))) })) });
     for (const button of all(".pick-one")) button.setAttribute("aria-pressed", String(Object.hasOwn(apps, button.dataset.key)));
   }
   const title = document.querySelector("#camp-title").textContent;
@@ -393,6 +393,7 @@
   // The tiles to press, a console at a time.
   async function choose() {
     const consoles = all('[name="camp-console"]');
+    const row = consoles[0].closest(".devices-row");
     const list = document.querySelector(".pick-all");
     const find = document.querySelector("#pick-find");
     const more = list.parentElement.querySelector(".more-of");
@@ -455,8 +456,9 @@
     try { last = localStorage.getItem("bivouac-console") || ""; } catch { /* None kept. */ }
     for (const one of consoles) {
       if (one.value === last) one.checked = true;
-      one.addEventListener("change", () => open().catch(closed));
+      one.addEventListener("change", () => { open().catch(closed); window.deviceInSight(row, true); });
     }
+    window.deviceInSight(row);
     await open();
   }
 
@@ -499,7 +501,7 @@
       setTimeout(() => URL.revokeObjectURL(link.href), 1000);
     },
   };
-  for (const button of all("[data-do]")) button.addEventListener("click", doing[button.dataset.do]);
+  for (const button of all("[data-do]")) if (doing[button.dataset.do]) button.addEventListener("click", doing[button.dataset.do]);
   const closed = () => { document.querySelector("#closed").hidden = false; };
   start().catch(closed);
 })();

@@ -166,6 +166,8 @@
     if (one) row.scrollTo({ left: one.offsetLeft - (row.clientWidth - one.offsetWidth) / 2, behavior: smooth && !still.matches ? "smooth" : "instant" });
   };
   for (const row of all(".devices-row, .pick")) inSight(row);
+  // For a line that shows later (camp.js, compare.js).
+  window.deviceInSight = inSight;
 
   // The catalogue lights the device of the last visit.
   if (page === "apps" && kept.get()) document.getElementById(kept.get())?.querySelector("a")?.classList.add("chosen-one");
@@ -224,7 +226,7 @@
       for (const need of all(".needs li")) {
         const number = JSON.parse(need.dataset.counts)[console] ?? 0;
         need.hidden = !number;
-        need.querySelector("small").textContent = number;
+        need.querySelector("small").textContent = window.once.number(number);
         need.querySelector("a").href = `${finder.action}${console}/?category=${need.dataset.category}`;
       }
       for (const one of all(".consoles-all .console")) one.classList.toggle("other", one.dataset.console !== console);
@@ -388,12 +390,12 @@
     more.hidden = shown.size <= most;
     for (const { chip, value, count } of chips) {
       const number = value ? matching.filter((app) => app.category === value).length : matching.length;
-      count.textContent = number;
+      count.textContent = window.once.number(number);
       chip.classList.toggle("empty", !number);
     }
     const [before, after] = filters.dataset.found.split("{n}");
     const number = document.createElement("b");
-    number.textContent = shown.size;
+    number.textContent = window.once.number(shown.size);
     found.replaceChildren(before, number, after);
     if (answer?.close && shown.size) found.replaceChildren(finds.told.words.find_close);
     first.textContent = place ? first.dataset.asked : used;

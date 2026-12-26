@@ -33,7 +33,7 @@
 /* ---- Every homebrew as a tile to press. */
 .pick-all { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
 .pick-all[hidden], .pick-all li[hidden] { display: none; }
-.pick-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+.pick-top { display: grid; gap: 16px; margin-top: 24px; } .pick-top .filters-words { width: min(100%, 560px); }
 .pick-one { position: relative; display: grid; justify-items: center; align-content: start; gap: 10px; width: 100%; height: 100%; min-height: 118px; padding: 14px 8px 12px; border: 2px solid transparent; border-radius: 20px; background: var(--surface); color: var(--text); font: 500 0.9375rem/1.25 var(--body); min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
 .pick-one > span:last-child { max-width: 100%; }
 .pick-one[aria-pressed="true"] { border-color: var(--accent); }
@@ -43,10 +43,12 @@
 @media (max-width: 30em) { .pick-all { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .pick-one { padding-inline: 4px; font-size: 0.875rem; } }
 
 /* ---- The news: a trail, a mark for each day. */
+/* Without a script, nothing; with one, its place is kept until it is there. */
 .news-filters { display: none; flex-wrap: wrap; gap: 12px; }
 [data-page="news"] #choose { padding-bottom: 0; }
 #choose + .section { padding-top: clamp(36px, 4vw, 56px); }
 .news-filters.ready { display: flex; }
+@media (scripting: enabled) { .news-filters { display: flex; } .news-filters:not(.ready) { visibility: hidden; } }
 .news-filters .devices { flex: 1 1 100%; }
 .news-filters .only[hidden] { display: none; }
 .days { display: grid; margin: 28px 0 0; padding: 0; list-style: none; }
@@ -149,6 +151,7 @@
 /* ---- The camp taken along (carry.js): its code, always dark on white, whatever the theme; a link pasted; the console that waits. */
 .camp-risk { flex: 1 1 100%; max-width: 72ch; margin: 0; color: var(--muted); } .camp-risk strong { color: var(--text); font-weight: 600; }
 .app .camp-risk { color: var(--muted); }
+.post canvas { display: block; width: 100%; max-width: 640px; height: auto; aspect-ratio: 3 / 2; margin-top: 18px; border-radius: 10px; background: #0e1d38; box-shadow: var(--shot-shadow); }
 .qr { width: min(100%, 380px); margin: 18px 0 0; }
 .qr svg { display: block; width: 100%; height: auto; border-radius: 20px; background: #fff; fill: #000; }
 .qr figcaption { margin-top: 12px; font-size: 1rem; } .qr.none figcaption { display: none; }

@@ -2,7 +2,7 @@
 
 /* ---- Each stands on a mountain as high as its level, at night in both themes. */
 [data-page="compare"] #compared { padding-top: 8px; }
-[data-page="compare"] :is(.section, .actions, .button, .pick, .like, .heights, .more-of)[hidden] { display: none; }
+[data-page="compare"] :is(.section, .actions, .button, .devices, .like, .heights, .more-of)[hidden] { display: none; }
 .heights { position: relative; isolation: isolate; overflow: hidden; border: 1px solid rgb(232 238 247 / 0.1); border-radius: var(--round); background: linear-gradient(#081430, #1c3a66 62%); color: #eef3fb; color-scheme: dark; --risk: #ffbd66; --accent: #3fe0bd; --muted: #a9b8d0; --bg: #0e1d38; }
 .heights .clearing { bottom: auto; top: 0; height: 300px; }
 .heights ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0 clamp(6px, 2vw, 28px); list-style: none; }
@@ -26,7 +26,7 @@
   .at-1 .height { height: 62px; } .at-2 .height { height: 96px; } .at-3 .height { height: 130px; }
   .heights .of-3 .out { top: 4px; right: 4px; }
   .who-is { padding-inline: 4px; font-size: 0.9375rem; } .of-3 .who-is a { font-size: 1rem; }
-  .who-is .deep { flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
+  .who-is :is(.deep, .level) { flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
 }
 .compare-said { max-width: 62ch; color: var(--text); font-weight: 500; }
 .section > .compare-said:empty, .between:empty { display: none; }
@@ -81,23 +81,25 @@
   .versus tbody th { grid-column: 1 / -1; } .versus tbody th[scope="row"] { color: var(--muted); font-weight: 500; font-size: 1rem; }
   .versus td { font-size: 1rem; line-height: 1.45; }
   .versus .ways { border: 0; } .versus .ways .button { width: 100%; padding-inline: 10px; }
-  .versus.of-3 thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .versus.of-3 tr { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .versus.of-3 td { display: grid; grid-template-columns: minmax(5.75rem, 2fr) minmax(0, 5fr); gap: 4px 14px; }
-  .versus.of-3 .whose { display: block; font-weight: 600; } .versus.of-3 .ways td { align-items: center; }
+  /* Three: a third each for a word or a number; what takes a sentence goes one under the other, with whose it is. */
+  .versus.of-3 tr { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 12px; }
+  .versus.of-3 thead th { display: grid; justify-items: start; align-content: start; gap: 6px; font-size: 0.9375rem; } .versus.of-3 thead th > span { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
+  .versus.of-3 td { font-size: 0.9375rem; } .versus.of-3 td :is(.level, .answer-sign, .state) { flex-wrap: wrap; gap: 2px 7px; }
+  .versus.of-3 .long { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .versus.of-3 .long td { display: grid; grid-template-columns: minmax(5.75rem, 2fr) minmax(0, 5fr); gap: 4px 14px; font-size: 1rem; }
+  .versus.of-3 .long .whose { display: block; font-weight: 600; }
 }
 @media (max-width: 23em) { .of-3 .who-is { padding-inline: 0; font-size: 0.8125rem; } .of-3 .who-is a { font-size: 0.875rem; } }
-/* Large letters on a small screen: the same, for two. */
+/* Large letters on a small screen: one under the other, whatever their number. */
 @media (max-width: 19em) {
-  .versus.of-2 thead { position: static; } .versus.of-2 tbody tr, .versus.of-2 .ways { grid-template-columns: minmax(0, 1fr); }
-  .versus.of-2 .whose { display: block; font-weight: 600; }
+  .versus.versus thead { position: static; } .versus.versus :is(tbody, tfoot) tr { grid-template-columns: minmax(0, 1fr); }
+  .versus.versus .whose { display: block; font-weight: 600; }
   .heights ul[class] { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---- One more to compare: the camp's tiles. */
 [data-page="compare"] .like { margin-top: 28px; }
 [data-page="compare"] .like + .pick-all { margin-top: 14px; }
-.pick-top > .pick[hidden] { display: none; }
 .pick-none:empty { display: none; }
 #choose h2:focus { outline: none; }
 .pick-all .pick-one { padding-inline: 2px; }

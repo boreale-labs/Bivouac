@@ -54,7 +54,7 @@
     const actions = document.querySelector(".sheet-get .actions");
     add(".trail a", trail, (part) => document.querySelector(".trail").append(part));
     add(".keep", keep, (part) => actions.append(part));
-    add(".figures", numbers, (part) => actions.after(part));
+    add(".figures", numbers, (part) => (document.querySelector(".sheet-get .files") ?? actions).after(part));
     add("#shots", shots, (part) => document.querySelector("#main").prepend(part));
     add(".at-hand", hand, (part) => atHand(part, actions));
     document.body.dataset.whole = "";

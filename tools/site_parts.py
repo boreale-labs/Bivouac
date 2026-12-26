@@ -187,6 +187,11 @@ def fold(name: str, title: str, body: str, gist: str = "", lede: str = "", wide:
             f'<div class="fold-in{" wide" if wide else ""}">{said_first}<div class="fold-body">{body}</div></div></details>')
 
 
+def for_one(console: str, catalog: dict) -> str:
+    """A console's name before what is said of it, with the colon as the language writes it."""
+    return f'{CONSOLES[console]}{catalog["colon"]}'
+
+
 def said_of(file: dict, catalog: dict, before: str = "") -> str:
     """What a list says of one file: whether it is up to date, or elsewhere what it is."""
     if file["console"] in MARKED:
@@ -199,7 +204,7 @@ def states(app: dict, catalog: dict, console: str = "") -> str:
     files = [file for file in app["files"] if console in ("", file["console"])]
     if len({(file["status"], file.get("kind")) for file in files}) == 1:
         return said_of(files[0], catalog)
-    return "".join(said_of(file, catalog, f"{CONSOLES[file['console']]}: ") for file in files)
+    return "".join(said_of(file, catalog, for_one(file["console"], catalog)) for file in files)
 
 
 # ---- The quality scale, on a card (the rest is in quality_page.py).
@@ -215,7 +220,7 @@ def level_mark(app: dict, catalog: dict, drawn: bool = True) -> str:
     if at is None:
         return ""
     mark = "" if drawn else f' data-draw="crests-{at}"'
-    return f'<span class="level{"" if at else " unrated"}"{mark}>{art.crests(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}: </span><span>{catalog[f"grade_{at}"]}{f'<span class="sr">, {out_of(at, catalog)}</span>' if at else ""}</span></span>'
+    return f'<span class="level{"" if at else " unrated"}"{mark}>{art.crests(at) if drawn else ""}<span class="sr">{catalog["qual_word"]}{catalog["colon"]}</span><span>{catalog[f"grade_{at}"]}{f'<span class="sr">, {out_of(at, catalog)}</span>' if at else ""}</span></span>'
 
 
 def out_of(grade: int, catalog: dict) -> str:

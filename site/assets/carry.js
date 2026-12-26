@@ -2,6 +2,7 @@
 // it, the copy this device keeps. Loaded by the camp's page only; camp.js says what the camp holds.
 import { camps, pasted, waiting, written } from "./camp-link.js";
 import { measure } from "./offline.js";
+import { draw } from "./postcard.js";
 import { path, squares } from "./qr.js";
 
 const one = (selector, inside = document) => inside.querySelector(selector);
@@ -9,8 +10,8 @@ const carry = one("#carry");
 const words = JSON.parse(carry.dataset.words);
 const { lang, kept } = document.body.dataset;
 const consoles = [...document.querySelectorAll('[name="camp-console"]')].map(({ value }) => value);
-// {address, visiting}, once camp.js has drawn it.
-const drawnCamp = () => window.camp?.camp ?? { address: "", visiting: false };
+// {address, visiting, homes}, once camp.js has drawn it.
+const drawnCamp = () => window.camp?.camp ?? { address: "", visiting: false, homes: [] };
 
 // ---- The QR code: the same address as the link's, read by any phone.
 const show = one("#qr-show");
@@ -43,6 +44,39 @@ show.addEventListener("click", () => {
   if (!place.hidden) place.scrollIntoView({ block: "nearest" });
 });
 
+// ---- The postcard: drawn when it comes in sight, then again when the camp changes.
+const post = one(".post");
+const canvas = one("canvas", post);
+const button = one("button", post);
+const file = () => new Promise((done) => { canvas.toBlob((blob) => done(new File([blob], "bivouac.png", { type: "image/png" })), "image/png"); });
+const shares = matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [new File([""], "bivouac.png", { type: "image/png" })] });
+if (shares) button.textContent = button.dataset.share;
+let near = false;
+let turn = 0;
+const posting = async () => {
+  const { homes, visiting } = drawnCamp();
+  if (!near || visiting || !homes.length) return;
+  const mine = ++turn;
+  // Beside the page's own, so that a card half drawn is never seen.
+  const next = document.createElement("canvas");
+  const said = words.camp_lit_of.replace("{n}", homes.filter(({ lit }) => lit).length).replace("{total}", homes.length);
+  const today = (form) => new Intl.DateTimeFormat(lang, form).format(new Date());
+  await draw(next, { homes: homes.map((home) => ({ ...home, tile: one(`.app[data-key="${CSS.escape(home.key)}"] .tile`) })), land: one(".campsite .clearing"), mark: new URL("marks/bivouac.svg", import.meta.url).href,
+    words: { title: words.nav_camp, said, day: [today({ day: "numeric", month: "short" }), today({ year: "numeric" })] } });
+  if (mine !== turn) return;
+  [canvas.width, canvas.height] = [next.width, next.height];
+  canvas.getContext("2d").drawImage(next, 0, 0);
+  canvas.setAttribute("aria-label", `${words.camp_post}. ${said}. ${homes.map(({ name }) => name).join(", ")}`);
+};
+new IntersectionObserver(([{ isIntersecting }], seen) => { if (isIntersecting) { near = true; seen.disconnect(); posting(); } }, { rootMargin: "600px" }).observe(post);
+button.addEventListener("click", async () => {
+  const image = await file();
+  if (shares) { await navigator.share({ files: [image] }).catch(() => {}); return; }
+  const link = Object.assign(document.createElement("a"), { href: URL.createObjectURL(image), download: image.name });
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+});
+
 // ---- A camp's link, pasted: a new address, an app just installed, or a camp found again.
 const bring = one(".bring");
 bring.addEventListener("submit", (event) => {
@@ -72,7 +106,7 @@ const send = () => {
   if (to && holds) link.href = `${to.address}?${holds}`;
 };
 
-document.addEventListener("camp", () => { drawn(); send(); });
+document.addEventListener("camp", () => { drawn(); send(); posting(); });
 addEventListener("hashchange", send);
 send();
 

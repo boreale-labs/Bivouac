@@ -9,7 +9,7 @@ import quality
 import sheets
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import GITHUB, day, fold, limits, link, marks, out_of, rank, said, text, when
+from site_parts import GITHUB, day, fold, limits, link, marks, number, out_of, rank, said, text, when
 
 SIGNS = {"met": '<path d="M4 10.5l4 4 8-9"/>', "missing": '<path d="M5 5l10 10M15 5L5 15"/>', "exempt": '<path d="M4 10h12"/>',
          "unknown": '<path d="M6.5 7.5a3.5 3.5 0 1 1 5.2 3.1c-1.1.6-1.7 1.2-1.7 2.4"/><path d="M10 16.4v.2"/>'}
@@ -86,7 +86,7 @@ def scale(app: dict, language: str, catalog: dict, home: str) -> str:
     for area, inside in groupby(rules, key=lambda one: one["area"]):
         inside = list(inside)
         dots = "".join(f'<i class="{one["status"]}">{sign(one["status"])}</i>' for one in inside)
-        counts = ", ".join(f'{catalog[f"qual_{status}"]}: {many}' for status in SIGNS if (many := sum(one["status"] == status for one in inside)))
+        counts = ", ".join(f'{catalog[f"qual_{status}"]}{catalog["colon"]}{many}' for status in SIGNS if (many := sum(one["status"] == status for one in inside)))
         areas.append(f'<details><summary><span>{catalog[f"area_{area}"]}</span><span class="dots" role="img" aria-label="{attribute(counts)}">{dots}</span></summary>'
                      f'<ul class="rules">{"".join(rule(one, language, catalog) for one in inside)}</ul></details>')
     areas.append(f'<div class="area-none"><span>{catalog["area_performance"]}</span><p>{catalog["qual_performance"]}</p></div>')
@@ -145,7 +145,7 @@ def sorts(apps: list, catalog: dict) -> str:
 
 # ---- The page that explains it.
 
-def page(index: dict, catalog: dict, home: str) -> dict:
+def page(index: dict, language: str, catalog: dict, home: str) -> dict:
     """The four levels on one mountain, the highest first; then the answers a rule can have, what asks for care, the limits."""
     apps = index["apps"]
     grades = {0: (2, 1), 1: (3,), 2: (4,), 3: (5,)}          # what each level gives (quality.grade)
@@ -155,7 +155,7 @@ def page(index: dict, catalog: dict, home: str) -> dict:
         name = quality.LEVELS[at]
         rules = "".join(f'<li>{catalog[f"rule_q_{one}"]}</li>' for one, (asked, _) in quality.RULES.items() if asked == name)
         gives = "".join(f'<span class="level">{art.crests(one)}<span>{catalog[f"grade_{one}"]} <small>{out_of(one, catalog)}</small></span></span>' for one in grades[at])
-        many = f' <small>{counted[at]}</small>' if any(counted) else ""
+        many = f' <small>{number(counted[at], language)}</small>' if any(counted) else ""
         places.append(f'<a class="at-{name}" href="#{name}">{catalog[f"qual_{name}"]}{many}</a>')
         folds.append(fold(name, catalog[f"qual_{name}"], f'<ul class="asks">{rules}</ul>' if rules else "", f'<span class="gives">{gives}</span>',
                           f'<p>{catalog["grade_valley"] if not at else catalog[f"qual_{name}_text"]}</p>', opened=at == len(quality.LEVELS) - 1, level=3, among="level"))

@@ -21,8 +21,9 @@ window.once = (() => {
     return kept.get(address);
   };
 
+  // A whole number, its thousands apart as the language does.
+  const number = (value, mark = document.body.dataset.thousands) => String(value).replace(/\B(?=(\d{3})+$)/g, mark);
   const told = (written, words, said = {}) => {
-    const number = (value) => value.replace(/\B(?=(\d{3})+$)/g, words.thousands);
     const size = (value) => {
       const large = value >= 1024 * 1024;
       const amount = value / 1024 / (large ? 1024 : 1);
@@ -32,7 +33,7 @@ window.once = (() => {
       const [y, n, d] = value.split("-").map(Number);
       return words.day.replace(/\{([dmny])\}/g, (_, part) => ({ y, n, d, m: words.months[n - 1] ?? "" })[part]);
     };
-    const signs = { "#": number, "%": size, "@": day, "&": () => words.percent, "/": () => home, ".": () => root,
+    const signs = { "#": (value) => number(value, words.thousands), "%": size, "@": day, "&": () => words.percent, "/": () => home, ".": () => root,
       "~": (id) => said[id] ?? `<span data-late="${id}"></span>` };
     const one = (_, inside) => {
       const [what, ...swaps] = inside.split(OLD);
@@ -101,5 +102,5 @@ window.once = (() => {
   const said = () => read(`${home}texts.json`).then((texts) => texts.said);
   // What a homebrew's documented risks are, and how to be safe: {id: [[what, protect]]}.
   const risks = () => read(`${home}risks.json`).then((found) => found.risks);
-  return { told, made, read, rows, found, said, risks, search };
+  return { told, made, number, read, rows, found, said, risks, search };
 })();

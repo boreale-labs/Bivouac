@@ -4,7 +4,7 @@ console and the catalogue (site/README.md, "The devices"). All stand on one shel
 page lights the screen of the one chosen (.dv in site/assets/site.css).
 """
 from boreale_site import attribute
-from site_parts import CONSOLES, by_popularity, on, site_root, text, tile
+from site_parts import CONSOLES, by_popularity, number, on, site_root, text, tile
 
 BODY, SCREEN, PART = 'fill="var(--dv-body)"', 'fill="var(--dv-screen)"', 'fill="var(--dv-part)"'
 # The grips, the feet, the back: a second plane, behind.
@@ -43,6 +43,10 @@ DRAWN = {
 # A console that has no drawing yet: a screen and two sticks.
 OTHER = f'<path {BODY} d="M12 13h40c6 0 9 6 9 13s-3 14-9 14H12c-6 0-9-7-9-14s3-13 9-13Z"/><path {SCREEN} d="M17 17h30v19H17z"/>' + sticks((10, 26, 2.5), (54, 26, 2.5))
 
+# Not one of the catalogue's: its plugins have pages of their own (aside_page.py).
+DECK = (f'<path {BODY} d="M8 11h48c4 0 7 4 7 10s-2 17-7 17c-3 0-4-2-6-2H14c-2 0-3 2-6 2-5 0-7-11-7-17s3-10 7-10Z"/><path {SCREEN} d="M16 14h32v19H16z"/><path {BACK} d="M4 26h6v6H4zM54 26h6v6h-6z"/>'
+        + sticks((11, 18, 2.6), (53, 18, 2.6), (5, 17, 1.3), (59, 17, 1.3)))
+
 # All of them at once, where a choice may be left open.
 ALL = f'<path {BACK} d="M4 17h20a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V20a3 3 0 0 1 3-3Z"/><path {BODY} d="M23 5h38v26H23z"/><path {SCREEN} d="M26 8h32v20H26z"/><path {BACK} d="M38 31h8v7h7v2H31v-2h7z"/><path {SCREEN} d="M5 21h14v15H5z"/>'
 
@@ -61,9 +65,14 @@ def drawn(console: str) -> str:
     return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true"><use href="#dv-{console}"/></svg>'
 
 
+def named(console: str) -> str:
+    """Its name in a narrow column, which a long one ("Xbox One/Series") may break in two."""
+    return CONSOLES[console].replace("/", "/<wbr>")
+
+
 def whole(console: str) -> str:
     """One by itself, where the page has no set of them."""
-    return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true">{DRAWN.get(console, OTHER)}</svg>'
+    return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true">{DECK if console == "deck" else DRAWN.get(console, OTHER)}</svg>'
 
 
 def shelves(apps: list, catalog: dict, home: str, language: str) -> str:
@@ -77,7 +86,7 @@ def shelves(apps: list, catalog: dict, home: str, language: str) -> str:
                 continue
             icons = [app for app in those if (app.get("pictures") or {}).get("icon")][:SHOWN]
             names = ", ".join(text(app["name"]) for app in those[:3])
-            cards.append(f'<li id="{console}"><a href="{home}apps/{console}/">{drawn(console)}<h3>{CONSOLES[console]} <small>{len(those)}</small></h3>'
+            cards.append(f'<li id="{console}"><a href="{home}apps/{console}/">{drawn(console)}<h3>{named(console)} <small>{number(len(those), language)}</small></h3>'
                          f'<p>{names}</p><span class="icons">{"".join(tile(app, root) for app in icons)}</span></a></li>')
         if cards:
             title = name or (catalog["family_tv"] if set(inside) & {"webos", "tizen"} else catalog["family_other"])
@@ -85,11 +94,14 @@ def shelves(apps: list, catalog: dict, home: str, language: str) -> str:
     return symbols() + "".join(parts)
 
 
-def choice(apps: list, catalog: dict) -> str:
-    """The home page's choice of a console; site.js keeps the last one, and says it above what depends on it."""
-    there = [(key, name) for key, name in CONSOLES.items() if on(apps, key)]
-    inside = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if at else " checked"}><span>{drawn(key)}{name}</span></label>' for at, (key, name) in enumerate(there))
-    return f'<fieldset class="devices" id="device"><legend class="sr">{catalog["console_label"]}</legend><div class="devices-row">{inside}</div></fieldset>'
+def choice(apps: list, catalog: dict, name: str = "console", every: bool = False, field: str = "") -> str:
+    """The choice of a device, the same wherever one is made. `every`: all of them at once is the first choice, else the first
+    device is. `field`: of what is not in the catalogue, where each names its devices. On the home page site.js keeps the last
+    one, and says it above what depends on it."""
+    there = [(key, called) for key, called in CONSOLES.items() if (any(key in one[field] for one in apps) if field else on(apps, key))]
+    inside = "".join(f'<label><input type="radio" name="{name}" value="{key}"{"" if at else " checked"}><span>{drawn(key or "all")}{called}</span></label>'
+                     for at, (key, called) in enumerate([("", catalog["flt_all"]), *there] if every else there))
+    return f'<fieldset class="devices"><legend class="sr">{catalog["console_label"]}</legend><div class="devices-row">{inside}</div></fieldset>'
 
 
 def links(console: str, apps: list, catalog: dict, home: str) -> str:

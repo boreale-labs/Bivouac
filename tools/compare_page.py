@@ -4,6 +4,7 @@ written once more for it (site/README.md, "Comparing").
 """
 import json
 
+import devices
 import quality
 import quality_page
 import site_art as art
@@ -19,7 +20,7 @@ WORDS = (
     "cmp_answered", "cmp_none_asked", "cmp_system", "cmp_unsaid", "cmp_behind", "cmp_no", "cmp_download", "cmp_unpacked", "cmp_no_features", "cmp_missing", "card_failed", "cmp_risks", "cmp_file", "cmp_title", "cmp_open", "rel_conflicts",
     "sort_level", "sort_date", "flt_none", "questions_title", "deep_mark", "grade_of", "qual_title", "qual_word", "chg_title", "chg_none", "chg_unread", "upkeep", "rel_left", "upkeep_archived", "area_upkeep", "area_compatibility",
     "state_up", "state_risk", "state_unknown", "fw_title", "fw_short", "fw_none", "kind_title", "rel_needs", "rel_or", "s_boot", "s_background", "s_replaces", "s_does", "s_languages", "s_downloads",
-    "licence", "licence_other", "licence_none", "own_see", "camp_out", "camp_clash", "camp_after", "copied", "none_title", "rel_similar", "early",
+    "licence", "licence_other", "licence_none", "own_see", "camp_out", "camp_clash", "camp_after", "colon", "copied", "none_title", "rel_similar", "early",
 )
 
 
@@ -44,7 +45,6 @@ def page(index: dict, language: str, catalog: dict) -> dict:
     words |= {f"grade_{at}": catalog[f"grade_{at}"] for at in range(quality.BEST + 1)}
     words |= {f"kind_{kind}": catalog[f"kind_{kind}"] for kind in KINDS}
     consoles = [(key, name) for key, name in CONSOLES.items() if on(index["apps"], key)]
-    choice = "".join(f'<label><input type="radio" name="compare-console" value="{key}"{"" if at else " checked"}><span>{name}</span></label>' for at, (key, name) in enumerate(consoles))
     label = attribute(catalog["find_label"])
     drawn = {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, "deep": art.DEEP, "note": art.NOTE, **{f"sign-{status}": quality_page.sign(status) for status in quality_page.SIGNS},
              **{f"tile-{category}": art.tile(category) for category in sorted({app["category"] for app in index["apps"]})}}
@@ -54,6 +54,6 @@ def page(index: dict, language: str, catalog: dict) -> dict:
         # The language of api/1/text/, which has none for English.
         "texts": "" if language == "en-US" else language,
         "clearing": art.clearing(), "drawn": "".join(f'<span data-drawn="{name}">{drawing}</span>' for name, drawing in drawn.items()),
-        "picker": f'<div class="pick-top" data-audience="filter"><fieldset class="pick"><legend class="sr">{catalog["console_label"]}</legend>{choice}</fieldset>'
+        "symbols": devices.symbols(), "picker": f'<div class="pick-top" data-audience="filter">{devices.choice(index["apps"], catalog, "compare-console")}'
                   f'<div class="filters-words"><input type="search" id="compare-find" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" spellcheck="false"></div></div>',
     }

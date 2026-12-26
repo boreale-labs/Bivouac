@@ -2,6 +2,7 @@
 #projects { padding-top: 0; }
 .aside-filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .aside-filters[hidden], .aside-all[hidden], .aside-found[hidden], .more-of[hidden] { display: none; }
+@media (scripting: enabled) { .aside-filters.aside-filters[hidden] { display: grid; visibility: hidden; } }
 .aside-all { display: grid; grid-template-columns: minmax(0, 1fr); gap: 44px; margin-top: 36px; }
 .aside-found { margin-top: 24px; }
 .aside-of h2 { display: flex; align-items: center; gap: 14px; font-size: 1.5rem; letter-spacing: -0.03em; }
@@ -44,7 +45,8 @@
 /* The Steam Deck's plugins: their purposes, then every name. */
 .kinds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
 .section-head + .kinds { margin-top: 26px; }
-.kinds a { display: grid; gap: 4px; height: 100%; padding: 20px 22px; border-radius: var(--round-card); background: var(--surface); color: var(--text); text-decoration: none; }
+.kinds a { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-content: center; gap: 2px 16px; height: 100%; padding: 16px 18px; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-decoration: none; }
+.kinds a > :not(.tile, .dv) { grid-column: 2; } .kinds :is(.tile, .dv) { grid-row: 1 / span 3; align-self: center; } .kinds .tile { width: 48px; height: 48px; }
 .kinds li:only-child { grid-column: 1 / -1; }
 .kinds strong { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
 .kinds :is(span, small) { color: var(--muted); font-size: 1rem; }
@@ -53,7 +55,8 @@
 @media (hover: hover) { .kinds a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
 #projects > .kinds { margin-bottom: 28px; }
 @media (max-width: 37.5em) {
-  .kinds a { padding: 16px 18px; border-radius: 22px; }
+  .kinds a { padding: 14px 16px; border-radius: 22px; }
+  .kinds:has(> :nth-child(3)) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .kinds:has(> :nth-child(3)) a { gap: 2px 12px; padding: 12px; } .kinds .tile { width: 40px; height: 40px; border-radius: 11px; } .kinds:has(> :nth-child(3)) strong { font-size: 1rem; } .kinds:has(> :nth-child(3)) small { font-size: 0.875rem; }
   .aside-all { gap: 32px; margin-top: 26px; }
   .asides, .aside-rest > .asides { gap: 8px; } .aside-rest > :is(summary, .asides) { margin-top: 8px; }
   .aside summary { padding: 12px 14px; gap: 12px; } .aside-in { padding: 2px 14px 16px; }
