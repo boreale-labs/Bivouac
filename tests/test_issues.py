@@ -110,7 +110,7 @@ class Issues(unittest.TestCase):
         self.assertEqual(sheets.problems("lamp", sheet), [])
         self.assertEqual((sheet["summary"], sheet["category"], sheet["files"]), ("Lights a lamp", "media", [{"console": "switch", "file": "lamp-*.nro"}]))
         link = parse_qs(urlparse(text.split("as a new file](")[1].split(")")[0]).query)
-        self.assertEqual((link["filename"], json.loads(link["value"][0])), (["apps/nintendo/switch/lamp.json"], sheet))
+        self.assertEqual((link["filename"], json.loads(link["value"][0])), (["apps/nintendo/switch/i-o/lamp.json"], sheet))
 
     def test_a_proposal_s_file_and_consoles(self):
         sheet = self.sheet(self.proposed(FILE="lamp-1.2.zip", CONSOLE="Both"))

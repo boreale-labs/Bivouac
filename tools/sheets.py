@@ -22,7 +22,7 @@ CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consol
 # gets there: its sheets then go in the folder of RANGES that holds the first character of their id, and
 # `tools/check.py --move` puts them there. The ranges are the same for every console and do not change with the counts:
 # they were cut so that the 3DS and the PS Vita get folders of 50 to 350 sheets. tools/check.py warns from NEAR sheets in one folder and refuses more than MOST.
-LETTERED = ("n3ds", "vita")
+LETTERED = ("switch", "n3ds", "vita")
 RANGES = ("0-c", "d-h", "i-o", "p-r", "s-u", "v-z")
 NEAR, MOST = 900, 1000
 # The models of a console a file can be for alone. One is added here when a sheet needs it.
