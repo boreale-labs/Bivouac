@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps2-240p-test-suite-native",
+  "name": "PS2 240p Test Suite (Native)",
+  "summary": "Shows test patterns to adjust a CRT screen",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1256665355,
+    "name": "jimmyBizMobile/ps2-240ptestsuite-native"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "240ptestsuite.elf",
+      "kind": "ee"
+    }
+  ],
+  "features": [
+    "Shows grid, monoscope, PLUGE and color bar patterns",
+    "Switches between 240p and 480i"
+  ],
+  "reviewed": "2026-12-26"
+}

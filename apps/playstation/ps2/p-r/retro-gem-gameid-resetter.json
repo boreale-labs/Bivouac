@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "retro-gem-gameid-resetter",
+  "name": "Retro GEM Game ID Resetter",
+  "summary": "Resets the Retro GEM video mod's game ID and settings after quitting a game",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 817414325,
+    "name": "CosmicScale/Retro-GEM-GameId-Resetter"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "GameIdResetter.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A Retro GEM, and a build of Open PS2 Loader that sends the game ID",
+  "know": "Goes in a folder named BOOT on a memory card, set as the return path (IGR Path) in Open PS2 Loader",
+  "reviewed": "2026-12-26"
+}

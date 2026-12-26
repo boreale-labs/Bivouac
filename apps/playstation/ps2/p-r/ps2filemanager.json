@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps2filemanager",
+  "name": "PS2FileManager",
+  "summary": "Copies, moves and deletes files on memory cards, USB, hard drive and network shares",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1426295917,
+    "name": "VeroSilvaa/PS2FileManager"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2FileManager.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "In development, with a screen in Portuguese; starting a game installed by it has not been tested on a real console",
+  "features": [
+    "Checks copies against the original",
+    "Plays MP3 files and starts ELF programs",
+    "Formats USB drives and hard drives, and manages partitions",
+    "Installs your game images to the internal hard drive"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "epochsync",
+  "name": "EpochSync",
+  "summary": "Sets the console's clock from a time server over the network",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1286212760,
+    "name": "SahilThete/EpochSync"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "EpochSync.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A network connection",
+  "know": "Version 0.3.0, which its author describes as a working prototype",
+  "features": [
+    "Starts a time sync from a menu, with a confirmation",
+    "Writes the result to the console's clock"
+  ],
+  "reviewed": "2026-12-26"
+}

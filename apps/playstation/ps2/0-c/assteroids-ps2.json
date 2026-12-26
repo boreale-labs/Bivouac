@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "assteroids-ps2",
+  "name": "assteroids",
+  "summary": "Plays a small clone of the classic game Asteroids",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 604265902,
+    "name": "jendo42/assteroids-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "assteroids.elf",
+      "kind": "ee"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps1vmodeneg",
+  "name": "PS1VModeNeg",
+  "summary": "Starts an imported PlayStation 1 disc with the right video mode",
+  "category": "system",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 451053469,
+    "name": "ps2homebrew/PS1VModeNeg"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS1VModeNeg.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PlayStation 1 game disc",
+  "know": "On SCPH-70000 and older consoles, its author warns that faulty code could damage a TV. Use at your own risk",
+  "features": [
+    "Reads the disc to find its region",
+    "Changes the video setting that the console's PlayStation driver uses"
+  ],
+  "reviewed": "2026-12-26"
+}

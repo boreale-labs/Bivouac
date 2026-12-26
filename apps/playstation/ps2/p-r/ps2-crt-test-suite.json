@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps2-crt-test-suite",
+  "name": "PS2 CRT Test Suite",
+  "summary": "Shows test patterns to adjust a CRT television",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1300245569,
+    "name": "alekszverr-jpg/ps2-crt-test-suite"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2Grid.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "Do not leave a still pattern up for long on plasma or OLED screens; the flicker test may cause discomfort",
+  "features": [
+    "Outputs 240p, 288p, 480i and 576i",
+    "Offers grids, grey steps, colour bars and convergence patterns",
+    "Includes moving tests for scrolling, shadows and flicker",
+    "Restores the previous video mode if a new one is not confirmed"
+  ],
+  "reviewed": "2026-12-26"
+}

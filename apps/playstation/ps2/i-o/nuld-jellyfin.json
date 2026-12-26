@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "nuld-jellyfin",
+  "name": "NULD Jellyfin",
+  "summary": "Plays the videos of your Jellyfin server on the PlayStation 2",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1402574407,
+    "name": "danielnuld/nuld-jellyfin"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "jfplay.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A Jellyfin server on your network, and a USB drive with the settings file",
+  "know": "Enter the server's IP address, not a .local name. Video is converted by the server to standard definition",
+  "features": [
+    "Continues where you left off",
+    "Shows subtitles, with a choice of track",
+    "Skips back and forward during playback",
+    "Appears under APPS in the NULD launcher"
+  ],
+  "reviewed": "2026-12-26"
+}

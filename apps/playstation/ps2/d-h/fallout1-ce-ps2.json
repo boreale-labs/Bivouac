@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "fallout1-ce-ps2",
+  "name": "Fallout Community Edition for PS2",
+  "summary": "Plays the first Fallout on the PlayStation 2, using the files of your own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1424022767,
+    "name": "Nicolasalucin/fallout1-ce-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "fallout1-ce-ps2-v*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "MASTER.DAT, CRITTER.DAT and the data folder from your own copy of Fallout, on a USB drive or similar",
+  "warns": [
+    "game"
+  ],
+  "know": "Its author says checks on a real console are still in progress",
+  "features": [
+    "Saves to the memory card",
+    "Has an on-screen keyboard and DualShock 2 controls",
+    "Loads mods from a folder, chosen in a menu before the game starts"
+  ],
+  "reviewed": "2026-12-26"
+}

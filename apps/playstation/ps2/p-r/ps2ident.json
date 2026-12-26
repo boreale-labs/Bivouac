@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps2ident",
+  "name": "PS2Ident",
+  "summary": "Identifies a PlayStation 2 and saves copies of its ROM chips and drive chip memory",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 324859726,
+    "name": "ps2homebrew/PS2Ident"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2Ident.7z",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A memory card or a USB drive",
+  "warns": [
+    "firmware"
+  ],
+  "know": "Its author says it can fail on a PS3 without full PS2 hardware and in the PS4's PS2 emulation",
+  "features": [
+    "Gathers details about the console's chips and mainboard",
+    "Copies the boot and DVD ROM chips and the drive chip's memory",
+    "Writes to a memory card or a USB drive"
+  ],
+  "reviewed": "2026-12-26"
+}

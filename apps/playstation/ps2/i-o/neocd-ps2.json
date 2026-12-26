@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "neocd-ps2",
+  "name": "NeoCD/PS2",
+  "summary": "Plays Neo Geo CD games on the PlayStation 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 668658921,
+    "name": "obiot/NeoCD-PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "neocd_ps2_06c.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "The Neo Geo CD BIOS file, which is not provided, and your own game discs",
+  "know": "Sound can echo or drop when the frame rate falls, and some games have graphics glitches",
+  "features": [
+    "Loads games from the disc drive",
+    "Supports two controllers",
+    "Detects PAL or NTSC, with a manual choice",
+    "Saves to a Neo Geo CD memory card kept on the console's card"
+  ],
+  "reviewed": "2026-12-26"
+}

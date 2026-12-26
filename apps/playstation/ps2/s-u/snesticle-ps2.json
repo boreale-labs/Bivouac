@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "snesticle-ps2",
+  "name": "SNESticle",
+  "summary": "Plays Super Nintendo games on the PlayStation 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1220954471,
+    "name": "hugorsgarcia/PS2SNESticle"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "SNESticle.elf",
+      "kind": "ee"
+    }
+  ],
+  "features": [
+    "Saves game progress to the memory card",
+    "Comes as one program, with its drivers built in",
+    "Ported to the open source PlayStation 2 toolkit"
+  ],
+  "reviewed": "2026-12-26"
+}

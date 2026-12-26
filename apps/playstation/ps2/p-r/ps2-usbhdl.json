@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps2-usbhdl",
+  "name": "ps2-usbhdl",
+  "summary": "Installs game ISO files from a USB drive to the internal hard drive, without a computer",
+  "category": "games",
+  "repository": {
+    "id": 1233680978,
+    "name": "binkynz/ps2-usbhdl"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "ps2-usbhdl.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A fat PS2 that starts homebrew, an internal HDD with its adapter and a FAT32 USB drive",
+  "warns": [
+    "copies"
+  ],
+  "know": "Alpha. About 1 MB per second; some games need compatibility modes in Open PS2 Loader, and dual-layer discs are not detected",
+  "features": [
+    "Installs several games in one run, with a progress bar",
+    "Joins ISO files split into parts to get past the FAT32 size limit",
+    "Lists and deletes installed games",
+    "Gives a 10-second countdown to abort before writing or deleting"
+  ],
+  "reviewed": "2026-12-26"
+}

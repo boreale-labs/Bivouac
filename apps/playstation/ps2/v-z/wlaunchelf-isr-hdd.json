@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wlaunchelf-isr-hdd",
+  "name": "wLaunchELF ISR HDD",
+  "summary": "Manages files and adds icons and other data to the internal hard drive's partitions",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 369667482,
+    "name": "israpps/wLaunchELF_ISR_HDD"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "ULE_ISR_HDD.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "An internal hard drive",
+  "know": "Meant only for partition header changes, on an unstable base; its author points to wLaunchELF 4.43x_isr for everyday use",
+  "reviewed": "2026-12-26"
+}

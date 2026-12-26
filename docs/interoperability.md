@@ -31,7 +31,7 @@ Atom, sixty entries at most: each release, with its author's words, each risk ne
 | Address | Content |
 |---|---|
 | `<site>feed.xml` | everything |
-| `<site>apps/<console>/feed.xml` | a console: `switch`, `switch2`, `n3ds` (3DS), `nds` (DS), `wiiu`, `wii`, `gamecube`, `ps3`, `ps4`, `ps5`, `psp`, `vita`, `xbox`, `xbox360`, `xboxone` (Xbox One and Series), `webos` or `tizen` |
+| `<site>apps/<console>/feed.xml` | a console: `switch`, `switch2`, `n3ds` (3DS), `nds` (DS), `wiiu`, `wii`, `gamecube`, `ps2`, `ps3`, `ps4`, `ps5`, `psp`, `vita`, `xbox`, `xbox360`, `xboxone` (Xbox One and Series), `webos` or `tizen` |
 
 With a language's folder first (`<site>fr/feed.xml`), in that language.
 

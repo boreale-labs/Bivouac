@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps2dvdplayer",
+  "name": "PS2DVDPlayer",
+  "summary": "Plays DVD video images from a network share, USB drive or internal hard drive",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1426227148,
+    "name": "VeroSilvaa/PS2DVDPlayer"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2DVDPlayer.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own unprotected DVD-Video ISO files in a FILMES folder",
+  "know": "Tested only in an emulator; plays AC3 sound only; the screens are in Portuguese",
+  "features": [
+    "Shows the disc's menus and chapters",
+    "Switches audio tracks and subtitles",
+    "Reads from SMB1 shares and exFAT or FAT32 drives",
+    "Shows PNG covers you add"
+  ],
+  "reviewed": "2026-12-26"
+}

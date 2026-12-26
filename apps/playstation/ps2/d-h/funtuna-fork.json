@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "funtuna-fork",
+  "name": "FunTuna Fork",
+  "summary": "Installs a memory card setup that starts homebrew on PS2 models that Free McBoot does not work on",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler",
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 331481781,
+    "name": "israpps/Funtuna-Fork"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "FunTuna-Fork_Installer.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A memory card",
+  "unlocks": true,
+  "features": [
+    "Starts homebrew apps from a menu",
+    "Keeps its booting icon in a separate folder",
+    "Comes with wLaunchELF and Open PS2 Loader",
+    "Lets every part of its menu be customised"
+  ],
+  "docs": "https://github.com/israpps/Funtuna-Fork/wiki",
+  "reviewed": "2026-12-26"
+}

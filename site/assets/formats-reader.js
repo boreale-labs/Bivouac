@@ -11,7 +11,7 @@ export const endingOf = (name) => /\.([a-z0-9]+)$/i.exec(name.trim())?.[1].toLow
 
 // What an ending alone can be. A few are on several devices.
 const ENDINGS = {
-  kip1: ["kip"], dsi: ["nds"], dol: ["dol", "cube"], gci: ["gci"], gcm: ["iso-gc"], elf: ["elf", "elf-wiiu", "elf-360"], bin: ["bin", "bin-ps4", "flash"], pkg: ["pkg", "pkg-ps4"], prx: ["prx", "prx-ps4"], xex: ["xex", "xex-plugin"],
+  kip1: ["kip"], dsi: ["nds"], dol: ["dol", "cube"], gci: ["gci"], gcm: ["iso-gc"], elf: ["elf", "elf-wiiu", "elf-360", "ee"], bin: ["bin", "bin-ps4", "flash"], pkg: ["pkg", "pkg-ps4"], prx: ["prx", "prx-ps4"], xex: ["xex", "xex-plugin"],
   tik: ["wup"], tmd: ["wup"], appx: ["msix"], msixbundle: ["msix"], appxbundle: ["msix"], "7z": ["zip"], rar: ["zip"], con: ["stfs"], live: ["stfs"],
 };
 const ALONE = new Set(["nro", "ovl", "nsp", "kip", "cia", "3dsx", "3gx", "firm", "nds", "wuhb", "rpx", "wps", "wms", "dol", "wad", "self", "sprx", "pbp", "vpk", "suprx", "skprx", "msix", "xbe", "iso", "ipk", "wgt", "tpk", "zip"]);
@@ -27,7 +27,7 @@ const elf = (view, ending) => {
     return machine === 21 || wide ? ["elf-360"] : machine === 20 ? ["elf-wiiu"] : [];
   }
   if (machine === 62) return [ending === "prx" ? "prx-ps4" : "elf"];
-  return machine === 8 ? ["prx"] : [];
+  return machine === 8 ? [type === 2 && ending !== "prx" ? "ee" : "prx"] : [];     // a program of the PlayStation 2, a module of the PSP
 };
 
 /** What the first bytes say: names, or null when they say nothing. */
@@ -94,7 +94,9 @@ export const recognise = async ({ name, size, read }) => {
   if (said) return { found: said, inside: [] };
   if (ending === "iso") {
     const disc = size > DISC + 20 && new TextDecoder("latin1").decode(await read(DISC, DISC + 20)) === DISC_SAYS;
-    return { found: disc ? ["iso"] : [], inside: [] };
+    if (disc) return { found: ["iso"], inside: [] };
+    const plain = size > 0x8006 && new TextDecoder("latin1").decode(await read(0x8000, 0x8006)) === "\x01CD001";     // an ordinary disc: a PlayStation 2 one
+    return { found: plain ? ["iso-ps2"] : [], inside: [] };
   }
   return { found: by, inside: [] };
 };

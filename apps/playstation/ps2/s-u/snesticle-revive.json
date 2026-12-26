@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "snesticle-revive",
+  "name": "SNESticle Revive",
+  "summary": "Plays Super Nintendo and NES games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes",
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1251724306,
+    "name": "ReyFxck/SNESticleRevive"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "SNESticleRevive.v*.zip",
+      "kind": "ee"
+    }
+  ],
+  "know": "Save states work only for SNES games without an extra chip and for NES cartridges; some large or special-chip games may freeze",
+  "features": [
+    "Keeps five save-state slots per game",
+    "Loads games from USB, memory card, hard drive, disc or a read-only network share",
+    "Shows cover art in the game list",
+    "Plays tracker music in the menus",
+    "Offers 480i and 1080i picture modes"
+  ],
+  "reviewed": "2026-12-26"
+}

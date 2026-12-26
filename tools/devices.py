@@ -30,6 +30,7 @@ DRAWN = {
            f'<path {BODY} d="M46 15h7a1.5 1.5 0 0 1 1.5 1.500V38a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2V16.500A1.5 1.5 0 0 1 46 15Z"/><path {PART} d="M48.8 18h1.400v1.500h1.500v1.400h-1.500v1.500h-1.400v-1.500h-1.500v-1.400h1.500z"/>' + sticks((49.5, 27, 1.5), (49.5, 34, 1)),
     "gamecube": f'<path {BACK} d="M25 10V5h14v5h-3V8h-8v2z"/><path {BODY} d="M17 10h30v30H17z"/><path {SCREEN} d="M20.500 13h23v2h-23z"/><path {PART} d="M21 24h9.500v2H21zM33.500 24H43v2h-9.500z"/>'
                 + sticks((23, 33, 1.9), (29, 33, 1.9), (35, 33, 1.9), (41, 33, 1.9)),
+    "ps2": f'<path {BACK} d="M10 20h44v9H10z"/><path {BODY} d="M4 28h56v12H4z"/><path {SCREEN} d="M9 31.500h23v2.500H9z"/><path {PART} d="M36 31.500h9v1.300h-9zM36 34.500h9v1.300h-9zM14 22.500h36v1.300H14zM14 25h36v1.300H14z"/>' + sticks((51, 33.5, 1.3), (55.5, 33.5, 1.3)),
     "ps3": f'<path {BACK} d="M6 34h52v6H6z"/><path {BODY} d="M4 33c0-9 11-15 29-15 17 0 27 4 27 11v5H4z"/><path {SCREEN} d="M12 30h27v1.800H12z"/>' + sticks((52, 30.5, 1.5)),
     "ps4": f'<path {BACK} d="M8 30h50l-3 10H5z"/><path {BODY} d="M11 20h50l-3 10H8z"/><path {SCREEN} d="M29.5 20h2.200l-3 10h-2.200z"/><path {PART} d="M36 25h16l-.4 1.400h-16z"/>',
     "ps5": f'<path {PART} d="M26 6h12v32H26z"/><path {BODY} d="M19 3c5 1 8 4 8 9v27h-6c-2 0-3-1-3-3zM45 3c-5 1-8 4-8 9v27h6c2 0 3-1 3-3z"/><path {SCREEN} d="M27.5 8h1.500v28h-1.500zM35 8h1.500v28H35z"/><path {BACK} d="M18 38h28v2H18z"/>',
@@ -53,7 +54,7 @@ DECK = (f'<path {BODY} d="M8 11h48c4 0 7 4 7 10s-2 17-7 17c-3 0-4-2-6-2H14c-2 0-
 ALL = f'<path {BACK} d="M4 17h20a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V20a3 3 0 0 1 3-3Z"/><path {BODY} d="M23 5h38v26H23z"/><path {SCREEN} d="M26 8h32v20H26z"/><path {BACK} d="M38 31h8v7h7v2H31v-2h7z"/><path {SCREEN} d="M5 21h14v15H5z"/>'
 
 # The catalogue's shelves. A maker's name is the same in every language; the televisions have a text.
-FAMILIES = (("Nintendo", ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube")), ("PlayStation", ("ps3", "ps4", "ps5", "psp", "vita")), ("Xbox", ("xbox", "xbox360", "xboxone")), ("", ("webos", "tizen")))
+FAMILIES = (("Nintendo", ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube")), ("PlayStation", ("ps2", "ps3", "ps4", "ps5", "psp", "vita")), ("Xbox", ("xbox", "xbox360", "xboxone")), ("", ("webos", "tizen")))
 SHOWN = 4                   # icons on a console's card
 
 

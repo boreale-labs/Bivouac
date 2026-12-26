@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ouroboros-loader",
+  "name": "Ouroboros Loader",
+  "summary": "Starts PlayStation 2 games from a library with cover art, 3D game cases and PDF manuals",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1512240304,
+    "name": "brunausenpai/ouroboros-loader"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OUROBOROS_*.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "Built on Open PS2 Loader. Covers, descriptions and manuals are files you add to your drive",
+  "features": [
+    "Shows a 3D case for each game that you can turn and zoom",
+    "Reads PDF game manuals on the console",
+    "Changes the interface color",
+    "Takes XInput and PlayStation USB controllers, in menus and in games"
+  ],
+  "reviewed": "2026-12-26"
+}

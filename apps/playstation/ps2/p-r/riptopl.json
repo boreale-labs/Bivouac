@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "riptopl",
+  "name": "RiptOPL",
+  "summary": "Starts PlayStation 2 and PlayStation games from drives or the network, with cover views and themes",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1374597468,
+    "name": "NathanNeurotic/RiptOPL"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "RIPTOPL-v*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start homebrew, and a drive or a network server holding your games",
+  "warns": [
+    "copies"
+  ],
+  "know": "A fork of Open PS2 Loader. Its author calls RetroAchievements and the in-game menu experimental",
+  "features": [
+    "Shows games as a list, a grid or a cover carousel, with a favorites tab",
+    "Reads USB, MX4SIO, iLink, MMCE and internal hard drives, and several network protocols",
+    "Runs PS2 games on the Open PS2 Loader core or on Neutrino",
+    "Runs PlayStation games through POPSTARTER or Ember"
+  ],
+  "reviewed": "2026-12-26"
+}

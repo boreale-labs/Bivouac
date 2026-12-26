@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "open-ps2-loader-http",
+  "name": "Open PS2 Loader HTTP",
+  "summary": "Streams PS2 game images from a web server on your network",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1356292312,
+    "name": "Docmine17/Open-PS2-Loader-HTTP"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A network connection, a web server that answers range requests and a games.csv list on it",
+  "warns": [
+    "copies"
+  ],
+  "know": "Proof of concept forked from Open PS2 Loader: read-only, no password, virtual memory cards not saved over HTTP",
+  "features": [
+    "Reads the game list from a games.csv file",
+    "Reads game data over HTTP instead of an SMB share"
+  ],
+  "reviewed": "2026-12-26"
+}

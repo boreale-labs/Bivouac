@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "chip8-emulator-ps2",
+  "name": "Chip 8 Emulator",
+  "summary": "Plays CHIP-8 programs on the PlayStation 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 1065937233,
+    "name": "Silver148/Chip8-PS2-Emulator"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "Chip8-Emulator-PS2-first-version.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A USB drive with your CHIP-8 ROMs",
+  "know": "Runs only from a USB drive, with its core file in a \"core\" folder and ROMs in the drive's root",
+  "features": [
+    "Maps the CHIP-8 keypad to the DualShock 2",
+    "Pauses, and returns to pick another program"
+  ],
+  "reviewed": "2026-12-26"
+}

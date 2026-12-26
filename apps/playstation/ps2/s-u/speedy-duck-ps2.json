@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "speedy-duck-ps2",
+  "name": "Speedy Duck 3D",
+  "summary": "Runs an endless race where a duck dodges blocks, jumps barriers and grabs coins",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1506367734,
+    "name": "Danilo-Pinto/speedy-duck-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "speedy-duck-ps2.iso",
+      "kind": "iso"
+    }
+  ],
+  "needs": "A way to start homebrew, such as Free McBoot or Open PS2 Loader",
+  "features": [
+    "Gets faster the longer you last",
+    "Gives three lives",
+    "Plays with the D-pad or the left stick"
+  ],
+  "reviewed": "2026-12-26"
+}

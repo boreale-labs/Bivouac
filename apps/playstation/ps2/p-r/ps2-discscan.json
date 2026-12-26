@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps2-discscan",
+  "name": "discscan",
+  "summary": "Checks that every sector of a PlayStation 2 game disc can be read",
+  "category": "system",
+  "repository": {
+    "id": 497675611,
+    "name": "b65sol/ps2-discscan"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "discscan.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start programs, such as Free McBoot with uLaunchELF, and a USB drive",
+  "features": [
+    "Reads the disc sector by sector",
+    "Reports how many problems it met"
+  ],
+  "reviewed": "2026-12-26"
+}

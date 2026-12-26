@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "open-ps2-loader",
+  "name": "Open PS2 Loader",
+  "summary": "Starts PS2 games and homebrew from USB, hard drive, network share or SD card",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 70989832,
+    "name": "ps2homebrew/Open-PS2-Loader"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "features": [
+    "Reads games from USB, MX4SIO, iLink, SMB shares and internal drives",
+    "Opens ISO and compressed ZSO images",
+    "Uses virtual memory cards, cheat files and themes",
+    "Lists and starts homebrew programs"
+  ],
+  "reviewed": "2026-12-26"
+}

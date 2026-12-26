@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "mechapwn",
+  "name": "MechaPwn",
+  "summary": "Changes the disc drive chip's region settings so a PS2 accepts other regions and some burned discs",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 353724409,
+    "name": "MechaResearch/MechaPwn"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "MechaPwn-*.7z",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A USB drive for the backup of the drive chip's memory",
+  "unlocks": true,
+  "warns": [
+    "copies"
+  ],
+  "know": "Models before SCPH-50000 are not supported. Keep the backup it makes; Free McBoot users need the cross-region install first",
+  "features": [
+    "Backs up the drive chip's memory to USB and can restore it",
+    "Turns off disc region checks in its DEX mode",
+    "Changes the menu and DVD region on SCPH-70000 and later"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "opl-jump",
+  "name": "OPL JUMP",
+  "summary": "Starts games like Open PS2 Loader and sorts PlayStation 1 shortcuts apart from other apps",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1429338025,
+    "name": "juankyt505/OPL-JUMP"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPL-JUMP-*.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "A community fork of Open PS2 Loader (revision 2267), not an official release; back up your current loader and settings",
+  "features": [
+    "Adds a JUMP page listing PlayStation 1 shortcuts by device",
+    "Switches the APPS page between apps and PS1 shortcuts with L3",
+    "Recognises shortcuts by file name prefix or PS1 game ID",
+    "Finds shortcuts on USB, MX4SIO, the internal drive and SMB shares"
+  ],
+  "reviewed": "2026-12-26"
+}

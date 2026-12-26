@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "open-ps2-loader-psx-desr",
+  "name": "Open PS2 Loader for PSX DVR",
+  "summary": "Starts PS2 games on the PSX DVR, including from its internal drive",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 577046789,
+    "name": "SvenGDK/Open-PS2-Loader"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "Fork of Open PS2 Loader 1.0.0, made for PSX DVR (DESR) consoles that have trouble starting games through OPL-Launcher",
+  "features": [
+    "Works with OPL-Launcher",
+    "Shares the internal drive with a computer through HDL or NBD",
+    "Adds menus for controller settings, console language and apps",
+    "Allows partitions other than +OPL"
+  ],
+  "reviewed": "2026-12-26"
+}

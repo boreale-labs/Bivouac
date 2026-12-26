@@ -25,7 +25,7 @@ class Format(NamedTuple):
 
 
 # The devices whose files are the same stand together.
-GROUPS = (("switch", "switch2"), ("n3ds",), ("nds",), ("wiiu",), ("wii",), ("gamecube",), ("ps5", "ps4"), ("ps3",), ("psp",), ("vita",), ("xboxone",), ("xbox360",), ("xbox",), ("webos",), ("tizen",), ())
+GROUPS = (("switch", "switch2"), ("n3ds",), ("nds",), ("wiiu",), ("wii",), ("gamecube",), ("ps5", "ps4"), ("ps3",), ("ps2",), ("psp",), ("vita",), ("xboxone",), ("xbox360",), ("xbox",), ("webos",), ("tizen",), ())
 _SWITCH, _PS = GROUPS[0], GROUPS[6]
 FORMATS = (
     Format("nro", ".nro", "open", _SWITCH, "open_nro", "/switch/", ("nx-hbmenu", "sphaira"), ("homebrew", "launcher")),
@@ -54,6 +54,8 @@ FORMATS = (
     Format("bin-ps4", ".bin", "send", ("ps4",), "kind_elf_text", "", ("elfldr-ps4",), ("payload", "exploit")),
     Format("prx-ps4", ".prx", "add", ("ps4",), "kind_prx_text", "/data/GoldHEN/plugins/", ("goldhen-plugins",), ("plugin", "jailbreak")),
     Format("folder", "eboot.bin", "copy", ("ps5",), "kind_app_text", "", ("etahen", "websrv"), ("jailbreak",)),
+    Format("ee", ".elf", "open", ("ps2",), "kind_ee_text", "", ("wlaunchelf", "open-ps2-loader"), ("launcher", "memcard")),
+    Format("iso-ps2", ".iso", "copy", ("ps2",), "kind_iso_text", "", ("open-ps2-loader",), ("modchip", "exploit")),
     Format("pkg", ".pkg", "install", ("ps3",), "kind_pkg_text", "", (), ("cfw", "jailbreak")),
     Format("self", ".self", "open", ("ps3",), "kind_self_text", "", ("webman-mod",), ("cfw",)),
     Format("sprx", ".sprx", "add", ("ps3",), "kind_sprx_text", "", ("webman-mod",), ("plugin", "jailbreak")),
@@ -85,9 +87,9 @@ WORDS = {
 }
 
 # What the words of a sheet come to here: what its file is, by the index's `kind`.
-KINDS = {("wiiu", "hbl"): "elf-wiiu", ("gamecube", "iso"): "iso-gc", ("ps4", "pkg"): "pkg-ps4", ("ps4", "bin"): "bin-ps4", ("ps4", "prx"): "prx-ps4", ("ps5", "app"): "folder", ("xbox360", "plugin"): "xex-plugin", ("xbox360", "xenon"): "elf-360"}
+KINDS = {("wiiu", "hbl"): "elf-wiiu", ("gamecube", "iso"): "iso-gc", ("ps2", "iso"): "iso-ps2", ("ps4", "pkg"): "pkg-ps4", ("ps4", "bin"): "bin-ps4", ("ps4", "prx"): "prx-ps4", ("ps5", "app"): "folder", ("xbox360", "plugin"): "xex-plugin", ("xbox360", "xenon"): "elf-360"}
 BY_NAME = {one.name: one for one in FORMATS}
-TEXT = {"elf-wiiu": "hbl", "iso-gc": "isogc", "pkg-ps4": "pkg4", "bin-ps4": "bin4", "prx-ps4": "prx4", "folder": "app5", "pkg": "pkg3", "xex-plugin": "plugin", "elf-360": "xenon"}
+TEXT = {"elf-wiiu": "hbl", "iso-gc": "isogc", "iso-ps2": "isops2", "pkg-ps4": "pkg4", "bin-ps4": "bin4", "prx-ps4": "prx4", "folder": "app5", "pkg": "pkg3", "xex-plugin": "plugin", "elf-360": "xenon"}
 SHOWN = 4                   # links a sheet gives at most
 
 

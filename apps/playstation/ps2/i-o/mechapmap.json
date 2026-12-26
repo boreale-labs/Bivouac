@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mechapmap",
+  "name": "MechaPMAP",
+  "summary": "Calibrates the disc drive's laser and servos from the console itself",
+  "category": "system",
+  "repository": {
+    "id": 1451815708,
+    "name": "amxcs/MechaPMAP"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "MechaPMAP.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A USB drive",
+  "know": "Writes to the console's memory chip (EEPROM); several drive controller versions are untested. Use at your own risk",
+  "features": [
+    "Measures CD, single-layer and dual-layer DVD",
+    "Edits the servo values and checks the laser",
+    "Backs up the console's settings memory to USB before writing",
+    "Checks every write"
+  ],
+  "reviewed": "2026-12-26"
+}

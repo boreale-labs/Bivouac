@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps2-memory-card-formatter",
+  "name": "Mass Format Utility",
+  "summary": "Formats all connected PS2 memory cards at once",
+  "category": "saves",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 134528060,
+    "name": "Zero1UP/PS2-Memory-Card-Formatter"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "MFU-Packed.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "Start formats every connected card with no final confirmation: everything on them is lost",
+  "features": [
+    "Works with up to eight cards on two multitaps",
+    "Lists the connected cards and their free space",
+    "Can power off the console"
+  ],
+  "reviewed": "2026-12-26"
+}

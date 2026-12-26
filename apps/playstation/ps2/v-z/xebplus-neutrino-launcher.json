@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "xebplus-neutrino-launcher",
+  "name": "XEB+ neutrino Launcher Plugin",
+  "summary": "Adds to the XEB+ dashboard a menu that starts your PlayStation 2 games through neutrino",
+  "category": "launchers",
+  "repository": {
+    "id": 844079551,
+    "name": "sync-on-luma/xebplus-neutrino-loader-plugin"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "xeb_neutrino.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "XEB+ on a USB drive, a way to start homebrew and a computer to build the game lists",
+  "warns": [
+    "copies"
+  ],
+  "features": [
+    "Loads games from hard drive, MX4SIO, MMCE, USB or the network (UDPBD)",
+    "Shows artwork and details for each game",
+    "Keeps favorites and the last ten games played",
+    "Sets compatibility options, video modes, virtual memory cards and cheats"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "retro-gem-disc-launcher",
+  "name": "Retro GEM Disc Launcher",
+  "summary": "Starts PlayStation and PS2 discs and tells the Retro GEM which game is in",
+  "category": "launchers",
+  "repository": {
+    "id": 843490917,
+    "name": "CosmicScale/Retro-GEM-PS2-Disc-Launcher"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "Retro-GEM-PS2-Disc-Launcher.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A Retro GEM, and a way to start homebrew such as Free McBoot",
+  "know": "Changing the video mode for a disc of another region needs PS1VModeNeg beside it",
+  "features": [
+    "Sets the Retro GEM game ID so each disc keeps its own settings",
+    "Adjusts the video mode for PlayStation discs of another region",
+    "Skips the logo check of PS2 discs, for consoles changed with MechaPwn"
+  ],
+  "reviewed": "2026-12-26"
+}

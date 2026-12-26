@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ejectdvd-menu",
+  "name": "ejectdvd_menu",
+  "summary": "Opens and closes the disc tray of a PS2 whose eject button is stuck",
+  "category": "system",
+  "repository": {
+    "id": 1459251863,
+    "name": "BarkhelicTriangle/ejectdvd_menu"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "ejectdvd_menu.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "Its author tests on an SCPH-30001R",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "repairbox-psx-xmb-installer",
+  "name": "RepairBox.pl PSX XMB App Installer",
+  "summary": "Adds PS2 homebrew programs to the Games section of the PSX (DESR) menu",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1342915542,
+    "name": "DanielFergisz/RepairBox-PSX-XMB-Apps-Installer"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "RepairBox.pl-PSX-XMB-App-Installer-v*-USB-MX4SIO.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PSX (DESR) that has booted its menu once, wLaunchELF, and a USB drive or MX4SIO",
+  "know": "For the Sony PSX (DESR), not a regular PS2. Each new app needs 128 MiB of free hard drive space",
+  "features": [
+    "Detects the PSX1 or PSX2 revision",
+    "Installs up to 16 app folders per run, with optional title and cover",
+    "Updates an app that keeps the same id",
+    "Can remove all the apps installed this way"
+  ],
+  "reviewed": "2026-12-26"
+}

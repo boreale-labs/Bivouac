@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "hdd-checker",
+  "name": "HDDChecker",
+  "summary": "Tests the health of the console's hard drive and checks its partitions",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 457004803,
+    "name": "ps2homebrew/HDDChecker"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "HDDChecker-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "An internal hard drive",
+  "know": "Zero-filling and remapping bad sectors erase data. A drive reported NG is about to fail",
+  "features": [
+    "Shows the drive's model, serial number, firmware and S.M.A.R.T. status",
+    "Scans the surface and can fill the disk with zeros",
+    "Checks the APA scheme and PFS partitions for damage",
+    "Optimizes partitions to reclaim space",
+    "Supports drives up to 2 TB"
+  ],
+  "reviewed": "2026-12-26"
+}

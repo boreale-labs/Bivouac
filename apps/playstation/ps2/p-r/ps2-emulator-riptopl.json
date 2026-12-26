@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "ps2-emulator-riptopl",
+  "name": "NES, SNES, Genesis and Game Boy games in RiptOPL",
+  "summary": "Plays NES, SNES, Genesis and Game Boy games picked from tabs in a modified RiptOPL",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1510897909,
+    "name": "ironsniper1/PS2-Emulator-RiptOPL"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2-Emulator-RiptOPL-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PS2 that already runs homebrew, a drive RiptOPL can read and your own unzipped games",
+  "warns": [
+    "emulates",
+    "copies"
+  ],
+  "know": "Works in the PCSX2 emulator; not yet confirmed on a real PS2. A fork of RiptOPL, itself based on Open PS2 Loader",
+  "features": [
+    "Adds one tab per console to the RiptOPL game list",
+    "Shows box art in the list and in a larger cover view",
+    "Keeps cartridge battery saves; there are no save states",
+    "Returns to RiptOPL when you leave a game"
+  ],
+  "reviewed": "2026-12-26"
+}

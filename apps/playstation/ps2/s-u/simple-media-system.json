@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "simple-media-system",
+  "name": "Simple Media System",
+  "summary": "Plays video and music files on the PlayStation 2",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 74839887,
+    "name": "ps2homebrew/SMS"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "SMS.Version.*.elf.zip",
+      "kind": "ee"
+    }
+  ],
+  "features": [
+    "Plays DivX and XviD videos",
+    "Plays MP3 sound"
+  ],
+  "reviewed": "2026-12-26"
+}

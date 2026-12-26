@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "super-mario-war-ps2",
+  "name": "Super Mario War",
+  "summary": "Pits players against each other in a Mario-themed platform deathmatch",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 668575317,
+    "name": "obiot/SMW-PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "smw_elf_ps2_*.zip",
+      "kind": "ee"
+    }
+  ],
+  "know": "Based on version 1.10 of the original fan game, and last updated in 2006",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "quake1-ps2",
+  "name": "Quake for PlayStation 2",
+  "summary": "Plays Quake, updating an older PS2 port of the game",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1315869918,
+    "name": "alekszverr-jpg/quake1-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "quake-a321r-gameplay.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own Quake game data files, a FAT32 USB drive and a homebrew launcher",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental alpha whose development is paused; sound is unfinished and it is not validated on a real PS2",
+  "features": [
+    "Draws the game with the PS2's graphics chip, with a software fallback",
+    "Uses the DualShock 2 sticks to move and look",
+    "Has crosshair and diagnostic options in the menu"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "240p-test-suite-ps2",
+  "name": "240p Test Suite",
+  "summary": "Shows test patterns and runs video and audio tests to adjust a screen",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1466656245,
+    "name": "Telvin7632/240pTestSuite-PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "240pSuite.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start programs, such as uLaunchELF or Free McBoot",
+  "know": "480p and 576p need a component cable",
+  "features": [
+    "Offers PAL and NTSC video modes, including 240p",
+    "Has lag, scroll and audio sync tests",
+    "Tests the DualShock 2, pressure and rumble included",
+    "Shows details of the console and its graphics chip"
+  ],
+  "reviewed": "2026-12-26"
+}

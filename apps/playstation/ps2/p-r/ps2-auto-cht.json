@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps2-auto-cht",
+  "name": "PS2 Auto-CHT",
+  "summary": "Creates cheat files for Open PS2 Loader from the games found on a USB drive",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 1494494724,
+    "name": "celebweb/ps2-auto-cht"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "auto_cht_english.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A FAT32 USB drive with game images, and Open PS2 Loader to use the cheat files",
+  "know": "Looks only in the DVD and CD folders of the drive",
+  "features": [
+    "Reads each game's ID and writes its cheat or widescreen file",
+    "Carries a database of more than 3,600 games, so no computer is needed"
+  ],
+  "reviewed": "2026-12-26"
+}

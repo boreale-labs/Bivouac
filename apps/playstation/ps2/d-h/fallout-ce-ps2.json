@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "fallout-ce-ps2",
+  "name": "Fallout 1 CE for PS2",
+  "summary": "Plays the role-playing game Fallout on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1423780767,
+    "name": "Naru97-Hue/Fallout-1-CE-PS2-Port"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "fallout1-ce-ps2-v*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own copy of Fallout, for its game data",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental: tested only in the PCSX2 emulator, not yet on a real PS2; expect bugs, slowdowns and missing features",
+  "reviewed": "2026-12-26"
+}

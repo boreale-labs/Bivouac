@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps2-title-loader",
+  "name": "PS2 Splash Screen Launcher",
+  "summary": "Shows your own start-up picture from a disc, then runs the program on it at a button press",
+  "category": "launchers",
+  "repository": {
+    "id": 1153167466,
+    "name": "shikeyu/PS2-Title-Loader"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "main.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A 24-bit TITLE.BMP picture and a GAME.ELF program at the root of a disc or disc image",
+  "know": "The file names are fixed in the program, and the picture mode is NTSC by default",
+  "features": [
+    "Shows a still picture at start-up",
+    "Fades out when a button is pressed",
+    "Starts GAME.ELF from the disc"
+  ],
+  "reviewed": "2026-12-26"
+}

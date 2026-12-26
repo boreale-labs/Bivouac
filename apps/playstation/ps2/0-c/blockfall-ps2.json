@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "blockfall-ps2",
+  "name": "BLOCKFALL-PS2",
+  "summary": "Plays a falling-block puzzle game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1429067854,
+    "name": "calcario-math/BLOCKFALL-PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "BLOCKFALL-PS2.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "uLaunchELF, and a USB drive or hard drive",
+  "know": "Still in development with some bugs; the instructions are in Portuguese",
+  "features": [
+    "Rotates blocks and speeds up or instantly drops them",
+    "Can be paused and restarted"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -111,6 +111,7 @@ class Reading(unittest.TestCase):
             "sprx": ("a.sprx", b"SCE\0\0\0\0\x02" + bytes(20)), "skprx": ("a.skprx", b"SCE\0\x03\0\0\0" + bytes(20)), "pbp": ("a", b"\0PBP" + bytes(20)), "xbe": ("a", b"XBEH" + bytes(20)),
             "xex": ("a.xex", b"XEX2\0\0\0\x01" + bytes(20)), "xex-plugin": ("a.xex", b"XEX2\0\0\0\x08" + bytes(20)), "stfs": ("0A1B", b"LIVE" + bytes(20)),
             "iso": ("a.iso", at(0x10000, b"MICROSOFT*XBOX*MEDIA", 0x10100)), "vpk": ("a.vpk", archive("eboot.bin")), "wgt": ("a.wgt", archive("config.xml")), "ipk": ("a.ipk", b"!<arch>\n" + bytes(20)),
+            "iso-gc": ("a.iso", at(0x1C, bytes.fromhex("c2339f3d"), 0x40)), "ee": ("a.elf", elf(1, 1, 2, 8)), "iso-ps2": ("a.iso", at(0x8000, b"\x01CD001", 0x8100)),
         }
         for name, one in zip(cases, self.read(*cases.values())):
             self.assertEqual(one, {"found": [name], "inside": []}, name)

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps2temps",
+  "name": "PS2Temps",
+  "summary": "Shows the temperature of a PlayStation 2",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 239665730,
+    "name": "requeijaum/PS2Temps"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2Temps.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "For models SCPH-50004 and later",
+  "reviewed": "2026-12-26"
+}

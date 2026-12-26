@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "jellyfish-ps2",
+  "name": "Jellyfish PS2",
+  "summary": "Plays the music of your Jellyfin server on the PlayStation 2",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1234977863,
+    "name": "sammwyy/jellyfish"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "jellyfish.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A Jellyfin server and a network connection, preferably wired",
+  "know": "Needs a settings.ini file and four driver files (IRX) beside the program. No album art",
+  "features": [
+    "Streams music as MP3",
+    "Signs in once and keeps the session",
+    "Reads the server settings from a text file"
+  ],
+  "reviewed": "2026-12-26"
+}

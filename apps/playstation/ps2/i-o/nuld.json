@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "nuld",
+  "name": "NULD",
+  "summary": "Lists your games with their covers and starts them through Neutrino",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1401068325,
+    "name": "danielnuld/nuld"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "NULD-v*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start homebrew, such as Free McBoot, and a USB drive or another supported source",
+  "warns": [
+    "copies",
+    "fetches"
+  ],
+  "know": "Formerly ORBIT. Online covers need a wired network; achievements need a xeRAbora client on your network",
+  "features": [
+    "Shows the library as a carousel, grid or list, with favourites",
+    "Downloads cover pictures to the drive",
+    "Creates a virtual memory card per game, or one shared",
+    "Adds an in-game menu to restart or power off",
+    "Shows RetroAchievements and changes settings from a phone or computer"
+  ],
+  "reviewed": "2026-12-26"
+}

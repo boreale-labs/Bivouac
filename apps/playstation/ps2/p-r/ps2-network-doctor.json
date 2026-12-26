@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps2-network-doctor",
+  "name": "PS2 Network Doctor",
+  "summary": "Checks the Network Adaptor's memory chip and can restore its missing checksum word",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1484495553,
+    "name": "zerosdk/ps2-network-doctor"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2_NETWORK_DOCTOR.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A fat PS2 with a Network Adaptor, and a USB drive for the reports",
+  "know": "Its author says the repair write has not yet run on a damaged chip: treat a first repair as an experiment. Only the 93C46 chip is supported",
+  "features": [
+    "Reads the chip and explains the fault it finds",
+    "Writes a single word, only after checks and your confirmation",
+    "Reads back after writing and says if it does not match",
+    "Saves a report to a USB drive"
+  ],
+  "reviewed": "2026-12-26"
+}

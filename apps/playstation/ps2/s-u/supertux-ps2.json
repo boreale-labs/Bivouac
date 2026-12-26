@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "supertux-ps2",
+  "name": "SuperTux",
+  "summary": "Plays SuperTux, a platform game where a penguin crosses worlds to free a captured friend",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 465535148,
+    "name": "headshot2017/supertux-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "supertux-ps2-cd.zip",
+      "kind": "iso"
+    }
+  ],
+  "know": "A port of SuperTux Milestone 1, an early version of the game",
+  "reviewed": "2026-12-26"
+}

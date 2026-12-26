@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps2-launcher-irfanlesnar",
+  "name": "PS2 Launcher",
+  "summary": "Lists the games of all your storage devices in one place and starts them",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1248507878,
+    "name": "Irfanlesnar/PS2-Launcher"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2-Launcher-v*[0-9].ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "Based on Open PS2 Loader",
+  "features": [
+    "Shows cover art and can download covers",
+    "Has a file manager to copy and delete files",
+    "Lets up to four players join with PlayStation 2 and USB controllers",
+    "Starts programs and PlayStation 1 games from an Apps tab"
+  ],
+  "reviewed": "2026-12-26"
+}

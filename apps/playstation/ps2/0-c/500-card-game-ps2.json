@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "500-card-game-ps2",
+  "name": "500 Card Game",
+  "summary": "Plays the card game 500 (Five Hundred) against a computer opponent",
+  "category": "games",
+  "repository": {
+    "id": 1400777758,
+    "name": "khant735/500-Card-Game-PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "500_Card_Game_PS2_*.ELF",
+      "kind": "ee"
+    }
+  ],
+  "know": "The picture is output in 1080i",
+  "features": [
+    "Bidding, tricks, kitty, scoring and match progression",
+    "Rulesets with 52, 53, 54 or 24 cards, and custom rules",
+    "Separate volume and mute settings for sound and music",
+    "Shows how much video memory is in use"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps2bbl",
+  "name": "PlayStation 2 Basic BootLoader (PS2BBL)",
+  "summary": "Starts the console and runs ELF programs on PS2 and PSX DESR",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 547609917,
+    "name": "israpps/PlayStation2-Basic-BootLoader"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2BBL_OpenTuna_Installer.7z",
+      "kind": "ee"
+    }
+  ],
+  "unlocks": true,
+  "features": [
+    "Handles the system's start-up",
+    "Runs ELF programs"
+  ],
+  "reviewed": "2026-12-26"
+}

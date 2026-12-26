@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps2me",
+  "name": "PS2ME",
+  "summary": "Plays Java games made for older mobile phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1295500577,
+    "name": "Wellinator/PS2ME"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2ME-*.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A USB drive with your own .jar games, a memory card and a way to start homebrew",
+  "features": [
+    "Lists games with their icons, with favorites and recent games",
+    "Sets screen size and orientation for each game",
+    "Keeps saves on the memory card",
+    "Plays phone tones and MIDI music"
+  ],
+  "reviewed": "2026-12-26"
+}

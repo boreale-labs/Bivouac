@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "fceumm-ps2",
+  "name": "FCEUmm-PS2",
+  "summary": "Plays NES and Famicom games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 13358897,
+    "name": "ps2homebrew/Fceumm-PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "fceu.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own game files and a way to start homebrew",
+  "features": [
+    "Runs game files from a USB drive, hard drive or memory card",
+    "Is controlled with the DualShock 2"
+  ],
+  "reviewed": "2026-12-26"
+}

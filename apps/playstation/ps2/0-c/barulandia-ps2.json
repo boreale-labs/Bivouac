@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "barulandia-ps2",
+  "name": "BARULANDIA",
+  "summary": "Plays Barulandia, a game also made for Android, on the PlayStation 2",
+  "category": "games",
+  "repository": {
+    "id": 318612563,
+    "name": "jmgk77/BARULANDIA.PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "BARULAND.ELF",
+      "kind": "ee"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
