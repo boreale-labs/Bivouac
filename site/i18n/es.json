@@ -23,7 +23,7 @@
   "fact_same": "Ningún puesto en venta",
   "fact_same_text": "Nuestras propias apps siguen las mismas reglas.",
   "new_title": "Publicado o actualizado hace poco",
-  "new_text": "Los últimos de cada dispositivo. Lo que aparece junto a un nombre se lee en el propio archivo, no se ha probado en un dispositivo.",
+  "new_text": "Los más seguidos entre los que acaban de salir. Lo que aparece junto a un nombre se lee en el propio archivo, no se ha probado en un dispositivo.",
   "state_up": "Al día",
   "state_risk": "Puede fallar",
   "state_unknown": "No verificable",
@@ -458,7 +458,7 @@
   "start_go_text": "Elige tu dispositivo y luego una necesidad. Antes de la descarga, cada ficha dice qué cambia el homebrew y qué riesgos se conocen.",
   "start_how": "Los más descargados para cada necesidad, entre los que se mantienen y tratan bien el dispositivo.",
   "news_all": "Ver todas las novedades",
-  "news_lede": "Lo que ha cambiado en los últimos {n} días: los recién llegados, las versiones con las palabras de sus autores, las precauciones que conviene conocer.",
+  "news_lede": "Lo que ha cambiado últimamente: los recién llegados, las versiones con las palabras de sus autores, las precauciones que conviene conocer.",
   "news_mine": "Solo mi campamento",
   "news_none": "Aquí no ha salido nada últimamente.",
   "news_before": "Justo antes: {versions}",
@@ -771,5 +771,10 @@
   "kind_skprx": "Plugin del núcleo (SKPRX)",
   "kind_skprx_text": "Un complemento que taiHEN carga en el corazón del sistema al encender la consola. Si no conviene a tu sistema, puede impedir que arranque: su autor dice dónde ponerlo.",
   "kind_suprx": "Plugin para añadir (SUPRX)",
-  "kind_suprx_text": "Un complemento que taiHEN carga en una aplicación, un juego o la pantalla de inicio. Su autor dice dónde ponerlo."
+  "kind_suprx_text": "Un complemento que taiHEN carga en una aplicación, un juego o la pantalla de inicio. Su autor dice dónde ponerlo.",
+  "find_title": "El hallazgo del día",
+  "find_text": "Un homebrew menos conocido, otro cada día.",
+  "find_next": "Ver otro",
+  "family_tv": "Televisores",
+  "family_other": "Otros"
 }

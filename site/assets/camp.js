@@ -98,15 +98,15 @@
     button.type = "button";
     button.setAttribute("aria-label", keep.replace("{name}", () => row.querySelector("h2, h3, h4").textContent));
     button.append(tent(""));
-    row.append(button);
+    (row.querySelector(".trove-to") ?? row).append(button);
     row.classList.add("with-pitch");
     toggle(button, [key], [version], () => button.setAttribute("aria-pressed", String(has(key))));
   };
   if (usable && page !== "camp") {
-    for (const row of all(".app[data-key]")) pitchable(row);
+    for (const row of all(":is(.app, .trove)[data-key]")) pitchable(row);
     // Those that come after the page: a list's other rows, the rest of a sheet (once.js).
     document.addEventListener("rows", ({ detail }) => {
-      for (const row of detail.matches?.(".app[data-key]") ? [detail] : all(".app[data-key]", detail)) pitchable(row);
+      for (const row of detail.matches?.(".app[data-key]") ? [detail] : all(":is(.app, .trove)[data-key]", detail)) pitchable(row);
       const own = all(".keep", detail);
       for (const button of own) keeping(button);
       if (own.length) signal(own);

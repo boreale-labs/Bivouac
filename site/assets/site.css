@@ -54,6 +54,37 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .own .own-known { margin-top: 0; }
 #ways .rows .button { margin-top: 14px; }
 
+/* ---- The devices (tools/devices.py): each its silhouette, on one line that a finger moves. The one chosen is at night, its screen lit. */
+.dv { flex: none; display: block; width: 64px; height: 42px; --dv-body: #6f88b5; --dv-back: #4c628d; --dv-screen: #14203a; --dv-part: #c6d5ee; }
+@media (prefers-color-scheme: light) { .dv { --dv-body: #5d76a3; --dv-back: #40567f; --dv-screen: #dfe9f7; --dv-part: #c9d7ec; } }
+.devices { min-width: 0; max-width: 100%; margin: 0; padding: 0; border: 0; }
+.devices-row { position: relative; display: flex; gap: 4px; margin-inline: calc(var(--gutter-l) * -1) calc(var(--gutter-r) * -1); padding: 4px var(--gutter-r) 6px var(--gutter-l); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; mask-image: linear-gradient(to right, transparent, #000 var(--gutter-l), #000 calc(100% - 40px), transparent); }
+.devices-row::-webkit-scrollbar { display: none; }
+.devices :is(label, a) { position: relative; flex: none; display: block; border-radius: 20px; color: var(--text); text-decoration: none; cursor: pointer; }
+.devices input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.devices span { display: grid; justify-items: center; gap: 8px; min-width: 84px; padding: 12px 10px 10px; border-radius: 20px; font-weight: 500; font-size: 0.9375rem; line-height: 1.25; white-space: nowrap; transition: background-color 0.2s, color 0.2s; }
+.devices .dv { width: 58px; height: 38px; transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
+.dv symbol *, .dv path { transition: fill 0.25s; }
+.devices :is(input:checked + span, [aria-current] span), .chosen-one { background: #14233f; color: #eef3fb; box-shadow: inset 0 0 0 1px rgb(232 238 247 / 0.16); }
+.devices :is(input:checked + span, [aria-current] span) .dv, .chosen-one .dv { --dv-body: #7f9ac9; --dv-back: #566f9d; --dv-screen: #ffc983; --dv-part: #dbe6f8; }
+.devices :is(input:focus-visible + span, a:focus-visible span) { outline: 2px solid var(--link); outline-offset: 2px; }
+.devices a:focus-visible { outline: none; }
+@media (hover: hover) { .devices :is(input:not(:checked) + span, a:not([aria-current]) span):hover { background: var(--hover); } .devices :is(label, a):hover .dv { translate: 0 -2px; } }
+.hero-inner .devices { justify-self: stretch; margin-top: 14px; }
+.finder .devices { justify-self: center; }
+@media (max-width: 30em) { .devices span { min-width: 76px; padding: 10px 8px 9px; border-radius: 18px; } .devices .dv { width: 52px; height: 34px; } }
+@media (forced-colors: active) { .dv { --dv-body: CanvasText; --dv-back: GrayText; --dv-screen: Canvas; --dv-part: Canvas; } .devices :is(input:checked + span, [aria-current] span) { outline: 2px solid Highlight; } }
+/* The device chosen, said above what depends on it, and changed there (site.js). */
+.section-head:has(> .on-device) { grid-template-columns: minmax(0, 1fr) auto; }
+.section-head > .on-device { grid-area: 1 / 2 / span 2; align-self: end; } .section-head:has(> .on-device) > :is(h2, p) { grid-column: 1; }
+@media (max-width: 47.5em) { .section-head > .on-device { grid-area: auto / 1; justify-self: start; margin-top: 4px; } }
+.on-device { position: relative; justify-self: start; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px 0 8px; border-radius: 999px; font-weight: 600; cursor: pointer; }
+.on-device .dv { width: 40px; height: 26px; }
+.on-device::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0 2px; border: solid currentcolor; border-width: 0 1.8px 1.8px 0; rotate: 45deg; }
+.on-device select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font-size: 1rem; cursor: pointer; }
+.on-device select option { color: #0e1a33; background: #fff; }
+.on-device:focus-within { outline: 2px solid var(--link); outline-offset: 2px; }
+
 /* A choice of one: the console. */
 .pick { display: inline-flex; flex-wrap: wrap; min-width: 0; margin: 0; padding: 4px; border: 1px solid var(--edge); border-radius: 27px; background: color-mix(in srgb, var(--menu) 82%, transparent); }
 .pick label { position: relative; cursor: pointer; }
@@ -62,8 +93,9 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .pick a[aria-current] { background: var(--action); color: var(--action-text); }
 @media (hover: hover) { .pick a:not([aria-current]):hover { background: var(--hover); } }
 .hero-inner .pick { margin-top: 20px; }
-.finder .pick { justify-content: center; }
 @media (max-width: 30em) { .pick :is(span, a) { padding-inline: 14px; } }
+/* One line on a phone, which a finger moves: a dozen devices would take the screen. */
+@media (max-width: 47.5em) { .pick { flex-wrap: nowrap; max-width: 100%; padding-inline-end: 28px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); } .pick::-webkit-scrollbar { display: none; } .pick > * { flex: none; } }
 :is(.pick, .chip, .only) input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .pick input:checked + span { background: var(--action); color: var(--action-text); }
 :is(.pick, .chip, .only) input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
@@ -77,6 +109,13 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .c-controllers { --hue: 300; } .c-emulators { --hue: 275; } .c-files { --hue: 85; } .c-games { --hue: 20; } .c-launchers { --hue: 200; }
 .c-media { --hue: 340; } .c-mods { --hue: 145; } .c-network { --hue: 230; } .c-overlays { --hue: 185; } .c-saves { --hue: 165; }
 .c-stores { --hue: 55; } .c-streaming { --hue: 320; } .c-system { --hue: 250; } .c-themes { --hue: 35; }
+
+/* A homebrew's own colour: its icon's hue, one of these classes, as the page's policy allows no style of its own. */
+.h-0 { --hue: 0; } .h-10 { --hue: 10; } .h-20 { --hue: 20; } .h-30 { --hue: 30; } .h-40 { --hue: 40; } .h-50 { --hue: 50; } .h-60 { --hue: 60; } .h-70 { --hue: 70; } .h-80 { --hue: 80; }
+.h-90 { --hue: 90; } .h-100 { --hue: 100; } .h-110 { --hue: 110; } .h-120 { --hue: 120; } .h-130 { --hue: 130; } .h-140 { --hue: 140; } .h-150 { --hue: 150; } .h-160 { --hue: 160; } .h-170 { --hue: 170; }
+.h-180 { --hue: 180; } .h-190 { --hue: 190; } .h-200 { --hue: 200; } .h-210 { --hue: 210; } .h-220 { --hue: 220; } .h-230 { --hue: 230; } .h-240 { --hue: 240; } .h-250 { --hue: 250; } .h-260 { --hue: 260; }
+.h-270 { --hue: 270; } .h-280 { --hue: 280; } .h-290 { --hue: 290; } .h-300 { --hue: 300; } .h-310 { --hue: 310; } .h-320 { --hue: 320; } .h-330 { --hue: 330; } .h-340 { --hue: 340; } .h-350 { --hue: 350; }
+.h-grey { --hue: 250; --soft: 0.15; }
 
 /* The answer: a shape as well as a colour. */
 .state { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; }
@@ -353,7 +392,10 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .needs a { height: 100%; }
 .more-of { display: flex; justify-content: center; margin-top: 28px; }
 .more-of[hidden] { display: none; }
-@media (max-width: 47.5em) { .console.other { display: none; } }
+.console.other { display: none; }
+/* The chosen one alone: its name is above, and its homebrews on two columns. */
+.consoles-all.one { display: block; } .consoles-all.one h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (min-width: 60em) { .consoles-all.one .apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(40px, 5vw, 80px); } .consoles-all.one .app:nth-last-child(2):nth-child(odd) { border-bottom: 1px solid var(--line); } }
 
 .read-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .read-card span { flex: 1 1 280px; max-width: 56ch; color: var(--muted); }

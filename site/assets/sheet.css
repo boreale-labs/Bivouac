@@ -2,12 +2,6 @@
    site.css and only there. Its colour is its icon's hue: a class, as the page's
    policy allows no style of its own. */
 
-.h-0 { --hue: 0; } .h-10 { --hue: 10; } .h-20 { --hue: 20; } .h-30 { --hue: 30; } .h-40 { --hue: 40; } .h-50 { --hue: 50; } .h-60 { --hue: 60; } .h-70 { --hue: 70; } .h-80 { --hue: 80; }
-.h-90 { --hue: 90; } .h-100 { --hue: 100; } .h-110 { --hue: 110; } .h-120 { --hue: 120; } .h-130 { --hue: 130; } .h-140 { --hue: 140; } .h-150 { --hue: 150; } .h-160 { --hue: 160; } .h-170 { --hue: 170; }
-.h-180 { --hue: 180; } .h-190 { --hue: 190; } .h-200 { --hue: 200; } .h-210 { --hue: 210; } .h-220 { --hue: 220; } .h-230 { --hue: 230; } .h-240 { --hue: 240; } .h-250 { --hue: 250; } .h-260 { --hue: 260; }
-.h-270 { --hue: 270; } .h-280 { --hue: 280; } .h-290 { --hue: 290; } .h-300 { --hue: 300; } .h-310 { --hue: 310; } .h-320 { --hue: 320; } .h-330 { --hue: 330; } .h-340 { --hue: 340; } .h-350 { --hue: 350; }
-.h-grey { --hue: 250; --soft: 0.15; }
-
 /* ---- The sky and the mountains of its camp. The ground is the page itself. */
 .sky.sky-own { --land-h: 372px; background: none; }
 .sky.sky-own::before { inset: 0 0 auto; height: var(--land-h); opacity: 1; background: linear-gradient(var(--own-1), var(--own-2) 78%) !important; -webkit-mask-image: none; mask-image: none; }

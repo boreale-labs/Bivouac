@@ -110,8 +110,18 @@
   // What comes after the page: a row of a list, the rest of a sheet (once.js).
   document.addEventListener("rows", (event) => ready(event.detail));
 
+  // The device chosen, in sight on its line, without moving the page.
+  const inSight = (row, smooth = false) => {
+    const one = row?.querySelector("input:checked, [aria-current]")?.parentElement.closest("label") ?? row?.querySelector("[aria-current]");
+    if (one) row.scrollTo({ left: one.offsetLeft - (row.clientWidth - one.offsetWidth) / 2, behavior: smooth && !still.matches ? "smooth" : "instant" });
+  };
+  for (const row of all(".devices-row, .pick")) inSight(row);
+
+  // The catalogue lights the device of the last visit.
+  if (page === "apps" && kept.get()) document.getElementById(kept.get())?.querySelector("a")?.classList.add("chosen-one");
+
   // A console's list is the console chosen, from there too.
-  for (const link of all("nav.pick a")) link.addEventListener("click", () => kept.set(link.dataset.console));
+  for (const link of all("nav.devices a")) link.addEventListener("click", () => kept.set(link.dataset.console));
 
   // The address of a console's list, with only what was asked: from the search, or from an older link to the whole catalogue.
   const listOf = (base, fields) => {
@@ -139,20 +149,80 @@
   // The home page's search: the last console, and an address without what was not chosen.
   const finder = document.querySelector(".finder:not(.own)");
   if (finder) {
-    // The console chosen is the whole page's: the needs it can answer, and on a phone its news alone.
+    // The console chosen is the whole page's: the day's find, the needs it can answer, its news. Each says it, and changes it.
+    const names = new Map(all("input[name=console]", finder).map((input) => [input.value, input.nextElementSibling.textContent]));
+    const badges = all("#trove .section-head, #needs .section-head, #new .section-head").map((head) => {
+      const badge = document.createElement("label");
+      const select = document.createElement("select");
+      const name = document.createElement("b");
+      badge.className = "on-device chosen-one";
+      select.setAttribute("aria-label", finder.querySelector("legend").textContent);
+      for (const [value, text] of names) select.add(new Option(text, value));
+      select.addEventListener("change", () => { choose(finder, "console", select.value); chosen(); });
+      badge.append(finder.querySelector(".dv").cloneNode(true), name, select);
+      head.append(badge);
+      return { badge, select, name };
+    });
+    document.querySelector(".consoles-all")?.classList.add("one");
     const follow = () => {
       const console = finder.elements.console.value;
+      for (const { badge, select, name } of badges) {
+        select.value = console;
+        name.textContent = names.get(console);
+        badge.querySelector("use").setAttribute("href", `#dv-${console}`);
+      }
       for (const need of all(".needs li")) {
         const number = JSON.parse(need.dataset.counts)[console] ?? 0;
         need.hidden = !number;
         need.querySelector("small").textContent = number;
         need.querySelector("a").href = `${finder.action}${console}/?category=${need.dataset.category}`;
       }
-      for (const one of all(".consoles-all .console")) one.classList.toggle("other", one.id !== console);
+      for (const one of all(".consoles-all .console")) one.classList.toggle("other", one.dataset.console !== console);
+      finding?.(console);
     };
+    const chosen = () => {
+      kept.set(finder.elements.console.value);
+      follow();
+      inSight(finder.querySelector(".devices-row"), true);
+    };
+    // The day's find: another one at each press, from the console's file, and round again.
+    const find = document.getElementById("trove");
+    const next = find?.querySelector(".trove-next");
+    let finding = null;
+    if (find) {
+      const turns = new Map();
+      const of = (console) => find.querySelector(`.trove-of[data-console="${console}"]`);
+      finding = (console) => {
+        const own = of(console);
+        for (const one of all(".trove-of", find)) one.hidden = one !== own;
+        find.hidden = !own;
+        next.hidden = !(own?.dataset.more > 1);
+      };
+      next.addEventListener("click", async () => {
+        const console = finder.elements.console.value;
+        let finds;
+        try { ({ finds } = await window.once.read(`${find.dataset.finds}${console}.json`)); } catch { return; }
+        const at = ((turns.get(console) ?? 0) + 1) % finds.length;
+        turns.set(console, at);
+        window.borealeCount?.("more", "find");
+        const card = window.once.made(finds[at]);
+        // Its picture is there before it is: nothing opens empty.
+        const picture = card.querySelector(".trove-shot img");
+        if (picture) { picture.loading = "eager"; await Promise.race([picture.decode().catch(() => {}), new Promise((done) => { setTimeout(done, 700); })]); }
+        const put = () => {
+          const own = of(console);
+          own.replaceChildren(card);
+          document.dispatchEvent(new CustomEvent("rows", { detail: own }));
+        };
+        if (!document.startViewTransition || still.matches) { put(); return; }
+        document.documentElement.classList.add("troving");
+        document.startViewTransition(put).finished.finally(() => document.documentElement.classList.remove("troving"));
+      });
+    }
     choose(finder, "console", kept.get());
     follow();
-    finder.addEventListener("change", () => { kept.set(finder.elements.console.value); follow(); });
+    inSight(finder.querySelector(".devices-row"));
+    finder.addEventListener("change", chosen);
     finder.addEventListener("submit", (event) => {
       event.preventDefault();
       kept.set(finder.elements.console.value);

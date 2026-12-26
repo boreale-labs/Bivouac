@@ -1,0 +1,70 @@
+/* The home page's find (tools/finds.py) and the catalogue's shelves of devices
+   (tools/devices.py), loaded after site.css and only there. */
+
+/* ---- Today's find: its capture before its own mountains, at the hue of its icon, night or dawn like the page. */
+.trove-of[hidden] { display: none; }
+.trove {
+  --c: var(--soft, 1);
+  --own-1: oklch(0.21 calc(0.05 * var(--c)) var(--hue)); --own-2: oklch(0.4 calc(0.095 * var(--c)) var(--hue));
+  --own-far: oklch(0.32 calc(0.075 * var(--c)) var(--hue)); --own-near: oklch(0.235 calc(0.055 * var(--c)) var(--hue)); --own-sun: oklch(0.93 0.03 var(--hue));
+  position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); min-height: 440px; overflow: hidden; border-radius: var(--round); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line);
+}
+@media (prefers-color-scheme: light) {
+  .trove { --own-1: oklch(0.87 calc(0.06 * var(--c)) var(--hue)); --own-2: oklch(0.96 calc(0.028 * var(--c)) var(--hue)); --own-far: oklch(0.79 calc(0.075 * var(--c)) var(--hue)); --own-near: oklch(0.64 calc(0.1 * var(--c)) var(--hue)); --own-sun: #fff; }
+}
+.trove-land { grid-area: 1 / 1; z-index: -1; width: 100%; height: 100%; min-height: 0; background: linear-gradient(var(--own-1), var(--own-2)); }
+.trove-land .l-far { fill: var(--own-far); } .trove-land .l-near { fill: var(--own-near); } .l-sun { fill: var(--own-sun); opacity: 0.75; }
+.trove-shot { grid-area: 1 / 1; place-self: center; display: block; width: min(80%, 560px); margin: 40px 0; }
+.trove-shot img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: contain; border-radius: 14px; box-shadow: var(--shot-shadow); transition: scale 0.35s cubic-bezier(0.3, 0, 0.1, 1); }
+.trove-shot.tall { width: auto; } .trove-shot.tall img { width: auto; max-width: 100%; height: 360px; }
+.trove-shot.none-of { width: auto; } .trove-shot .tile { width: 148px; height: 148px; padding: 14px; border-radius: 34px; box-shadow: var(--shot-shadow); } .trove-shot .tile.logo { padding: 0; background: #eef3fb; }
+@media (hover: hover) { .trove:hover .trove-shot :is(img, svg) { scale: 1.02; } }
+.trove-said { position: relative; grid-area: 1 / 2; display: grid; grid-template-columns: 56px minmax(0, 1fr); align-content: center; align-items: center; gap: 16px 18px; padding: clamp(24px, 3vw, 44px); }
+.trove-said > :not(.tile, .tile + div) { grid-column: 1 / -1; }
+.trove h3 { font-size: clamp(1.5rem, 2.2vw, 1.875rem); line-height: 1.15; letter-spacing: -0.03em; hyphens: manual; overflow-wrap: anywhere; }
+.trove h3 a { color: inherit; text-decoration: none; }
+.trove-by { color: var(--muted); } .trove-what { font-size: 1.1875rem; line-height: 1.45; text-wrap: pretty; }
+.trove-state { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.trove-to { display: flex; align-items: center; gap: 14px; margin-top: 8px; }
+.trove-to .pitch { flex: none; width: 48px; height: 48px; border-color: var(--edge); }
+#trove .trove.with-pitch { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+#trove > .actions { margin-top: 20px; }
+@media (max-width: 47.5em) {
+  .trove, #trove .trove.with-pitch { grid-template-columns: minmax(0, 1fr); grid-template-rows: 268px auto; min-height: 0; border-radius: 28px; }
+  .trove-said { grid-area: 2 / 1; padding: 22px 20px 22px; gap: 14px 16px; }
+  .trove-shot { width: 84%; margin: 0; } .trove-shot img { max-height: 212px; } .trove-shot.tall img { height: 226px; } .trove-shot .tile { width: 116px; height: 116px; border-radius: 28px; }
+  .trove-to .button { flex: 1; }
+}
+/* Another one takes its place: only the card moves. */
+@media (prefers-reduced-motion: no-preference) {
+  .troving .finds { view-transition-name: find; }
+  ::view-transition-old(find) { animation: find-out 0.2s ease-in both; } ::view-transition-new(find) { animation: find-in 0.38s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes find-out { to { opacity: 0; transform: translateX(-28px); } }
+  @keyframes find-in { from { opacity: 0; transform: translateX(44px); } }
+}
+
+/* ---- The catalogue: the devices by family, with the icons most people know there. */
+.family + .family { margin-top: clamp(40px, 5vw, 64px); }
+.family h2 { margin-bottom: 18px; font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.device-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.device-cards a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; align-content: start; height: 100%; padding: 22px 22px 20px; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-decoration: none; }
+.device-cards .dv { width: 88px; height: 58px; margin-bottom: 14px; transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
+.device-cards h3 { font-size: 1.3125rem; } .device-cards h3 small { margin-left: 4px; color: var(--muted); font: 500 1rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.device-cards p { overflow: hidden; color: var(--muted); font-size: 0.9375rem; text-overflow: ellipsis; white-space: nowrap; }
+.device-cards .icons { margin-top: 14px; }
+.device-cards .icons .tile { width: 36px; height: 36px; border-radius: 10px; }
+.device-cards .chosen-one { background: #14233f; color: #eef3fb; box-shadow: inset 0 0 0 1px rgb(232 238 247 / 0.16); }
+.device-cards .chosen-one small, .device-cards .chosen-one p { color: #a9b8d0; }
+@media (hover: hover) { .device-cards a:hover { box-shadow: inset 0 0 0 1px var(--muted); } .device-cards a:hover .dv { translate: 0 -3px; } }
+@media (max-width: 37.5em) {
+  .device-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .device-cards a { padding: 16px 14px 14px; } .device-cards .dv { width: 70px; height: 46px; margin-bottom: 10px; } .device-cards h3 { font-size: 1.125rem; } .device-cards p { display: none; }
+  .device-cards .icons { gap: 4px; margin-top: 10px; } .device-cards .icons .tile { width: 30px; height: 30px; border-radius: 8px; }
+}
+.beside { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 0 40px; margin: 0; padding: 0; list-style: none; }
+.beside a { display: grid; gap: 4px; height: 100%; padding: 20px 0; border-top: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.beside strong { font: 600 1.25rem/1.3 var(--display); letter-spacing: -0.02em; } .beside span { color: var(--muted); }
+@media (hover: hover) { .beside a:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
+
+/* The devices stand in the middle of a wide screen, all of them. */
+@media (min-width: 60em) { .hero .finder { width: min(100%, 1160px); } .hero .devices-row { flex-wrap: wrap; justify-content: center; overflow: visible; mask-image: none; } }

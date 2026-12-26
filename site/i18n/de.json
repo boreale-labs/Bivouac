@@ -23,7 +23,7 @@
   "fact_same": "Kein Platz ist käuflich",
   "fact_same_text": "Für unsere eigenen Apps gelten dieselben Regeln.",
   "new_title": "Kürzlich erschienen oder aktualisiert",
-  "new_text": "Die neuesten für jedes Gerät. Was neben einem Namen steht, ist aus der Datei selbst gelesen, nicht auf einem Gerät ausprobiert.",
+  "new_text": "Die beliebtesten unter den gerade erschienenen. Was neben einem Namen steht, ist aus der Datei selbst gelesen, nicht auf einem Gerät ausprobiert.",
   "state_up": "Aktuell",
   "state_risk": "Kann abstürzen",
   "state_unknown": "Nicht prüfbar",
@@ -458,7 +458,7 @@
   "start_go_text": "Wählen Sie Ihr Gerät, dann einen Bedarf. Vor dem Download sagt jede Seite, was das Homebrew verändert und welche Risiken bekannt sind.",
   "start_how": "Das Meistgeladene für jeden Bedarf, sofern es gepflegt wird und das Gerät schont.",
   "news_all": "Alle Neuigkeiten ansehen",
-  "news_lede": "Was sich in den letzten {n} Tagen geändert hat: die Neuen, die Versionen mit den Worten ihrer Autoren, die Vorsichtsmaßnahmen.",
+  "news_lede": "Was sich zuletzt geändert hat: die Neuen, die Versionen mit den Worten ihrer Autoren, die Vorsichtsmaßnahmen.",
   "news_mine": "Nur mein Camp",
   "news_none": "Hier ist zuletzt nichts erschienen.",
   "news_before": "Kurz davor: {versions}",
@@ -771,5 +771,10 @@
   "kind_skprx": "Kernel-Plugin (SKPRX)",
   "kind_skprx_text": "Eine Erweiterung, die taiHEN beim Start der Konsole in den Kern des Systems lädt. Passt sie nicht zu deinem System, startet es womöglich nicht mehr: Der Autor sagt, wohin sie gehört.",
   "kind_suprx": "Plugin zum Hinzufügen (SUPRX)",
-  "kind_suprx_text": "Eine Erweiterung, die taiHEN in einer App, einem Spiel oder dem Startbildschirm lädt. Der Autor sagt, wohin sie gehört."
+  "kind_suprx_text": "Eine Erweiterung, die taiHEN in einer App, einem Spiel oder dem Startbildschirm lädt. Der Autor sagt, wohin sie gehört.",
+  "find_title": "Der Fund des Tages",
+  "find_text": "Eine weniger bekannte Homebrew, jeden Tag eine andere.",
+  "find_next": "Eine andere zeigen",
+  "family_tv": "Fernseher",
+  "family_other": "Weitere"
 }
