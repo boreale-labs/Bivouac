@@ -22,6 +22,8 @@ const newer = async (root) => {
   return found ? (await found.json()).schema > SCHEMA : false;
 };
 
+// Where the pictures are served (docs/assets.md).
+const PICTURES = `${document.body.dataset.assets}pictures/`;
 const ask = async (address, options) => {
   const answer = await fetch(address, options);
   if (!answer.ok || !answer.url.startsWith(location.origin)) throw new Error(address);
@@ -83,6 +85,15 @@ export const keep = async ({ root, home, sheets = home, keys, link, again = fals
   await cache.put(noteOf(root), written(JSON.stringify(camp), "application/json"));
   const wanted = new Set([...parts, main, noteOf(root)]);
   for (const { url } of await cache.keys()) if (!(ids.has(idOf(url)) || wanted.has(url))) await cache.delete(url);
+  // Before 2026-12-27 the icons were the site's own: those a copy holds are kept under their new address too, so that
+  // the camp just written shows them. The old ones stay for the sheets kept before. In April 2027 this goes, with
+  // `pictures` in sw.js's PARTS, and what is still under `old` is removed.
+  const old = whole(`${root}pictures/`);
+  for (const { url } of await cache.keys()) {
+    if (!url.startsWith(old)) continue;
+    const moved = PICTURES + url.slice(old.length);
+    if (!await cache.match(moved)) await cache.put(moved, await cache.match(url));
+  }
   return camp;
 };
 
@@ -98,18 +109,18 @@ export const keepSheet = async (root, id) => {
   await cache.put(location.origin + location.pathname, written(aged(text, camp.date), "text/html; charset=utf-8"));
 };
 
-/** The icons shown, of the homebrews of the camp. */
+/** The icons shown, of the homebrews of the camp. They are served apart, where the pages' policy lets a page show a
+ * picture and read none: sw.js, which that policy does not bind, takes them from the browser's cache and keeps them. */
 export const keepIcons = async (root) => {
   const camp = await read(root);
   if (!camp) return;
   const ids = new Set(camp.keys.map((key) => key.split("@")[0]));
-  const shown = new Set([...document.querySelectorAll("img.tile.logo")].filter((one) => one.complete && one.naturalWidth && ids.has(idOf(one.src))).map(({ src }) => src));
+  const shown = new Set([...document.querySelectorAll("img.tile.logo")].filter((one) => one.complete && one.naturalWidth && one.src.startsWith(PICTURES) && ids.has(idOf(one.src))).map(({ src }) => src));
   const cache = await caches.open(NAME);
-  for (const src of shown) {
-    if (await cache.match(src)) continue;
-    const answer = await ask(src, { cache: "force-cache" });
-    await cache.put(src, written(await answer.blob(), "image/webp"));
-  }
+  const wanted = [];
+  for (const src of shown) if (!await cache.match(src)) wanted.push(src);
+  const own = wanted.length ? await navigator.serviceWorker.getRegistration(whole(root)) : null;
+  own?.active?.postMessage({ keep: wanted });
 };
 
 /** What the copy weighs, and how many sheets it holds. */

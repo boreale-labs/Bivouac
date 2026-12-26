@@ -7,7 +7,7 @@ from datetime import date
 
 import site_art as art
 import starting
-from site_parts import CONSOLES, by_popularity, kept, left, level_mark, lit, on, rank, row_author, said, sheets_home, site_root, states, text, tile, tint
+from site_parts import CONSOLES, by_popularity, kept, left, level_mark, lit, on, pictured, rank, row_author, said, sheets_home, site_root, states, text, tile, tint
 
 KNOWN = 10                  # the most popular of a console, already at the top of its list
 HELD = 16                   # homebrews in a console's file
@@ -38,7 +38,7 @@ def picture(app: dict, root: str, link: str) -> str:
     """Its first capture, or its icon by its tent."""
     if shots := app["pictures"].get("shots"):
         shot = shots[0]
-        file, small = root + text(shot["file"]), root + text(shot["small"])
+        file, small = pictured(shot["file"]), pictured(shot["small"])
         sizes = f' srcset="{small} 640w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 520px"' if small != file else ""
         tall = " tall" if shot["height"] > shot["width"] else ""
         return f'<a class="trove-shot{tall}" href="{link}" tabindex="-1" aria-hidden="true"><img src="{small}"{sizes} width="{shot["width"]}" height="{shot["height"]}" alt="" loading="lazy" decoding="async"></a>'

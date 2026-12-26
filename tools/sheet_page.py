@@ -18,7 +18,7 @@ import relations_page
 import site_art as art
 import threads
 from boreale_site import attribute, html_lang, landscape
-from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, for_one, form, kept, left, level_mark, link, marked, model, newest, number, on, percent, said, said_of, site_root, size,
+from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, for_one, form, kept, left, level_mark, link, marked, model, newest, number, on, percent, pictured, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, named for who has no script
@@ -176,7 +176,7 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
     lines = []
     for at, shot in enumerate(found, 1):
         label = catalog["s_shot"].replace("{name}", text(app["name"])).replace("{n}", str(at))
-        file, small = root + text(shot["file"]), root + text(shot["small"])
+        file, small = pictured(shot["file"]), pictured(shot["small"])
         sizes = f'srcset="{small} 640w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" ' if small != file else ""
         # The first is on the phone's first screen; the others come as one swipes.
         late = "" if at == 1 else ' loading="lazy"'

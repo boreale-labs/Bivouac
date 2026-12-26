@@ -16,7 +16,7 @@ if LIBRARY:
     import check_site
     import open_data
     import releases
-    import share
+    import whole
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 RISK = {"kind": "security", "what": "Its page has <no> password", "protect": "Use it at home", "quote": "There is no password",
@@ -40,7 +40,7 @@ class OpenData(test_site.Building):
     def test_its_icon_has_a_whole_address(self):
         pictures = {"icon": {"file": "pictures/lamp/icon.webp", "source": None, "hue": 10}, "shots": []}
         out = self.build(app(pictures=pictures), pictures=["pictures/lamp/icon.webp"])
-        self.assertEqual(self.data(out, "apps.json")["apps"][0]["icon"], "https://bivouac.example.org/pictures/lamp/icon.webp")
+        self.assertEqual(self.data(out, "apps.json")["apps"][0]["icon"], "https://assets.bivouac.boreale.dev/pictures/lamp/icon.webp")
 
     def test_the_checker_sees_what_is_wrong(self):
         schema = {"type": "object", "required": ["a"], "properties": {"a": {"type": "integer"}, "b": {"$ref": "#/$defs/b"}, "c": {"type": "array", "items": {"enum": ["x"]}}},
@@ -85,9 +85,9 @@ class OpenData(test_site.Building):
         self.assertEqual(facts["@graph"][0]["description"], "</script><b>")
         self.assertNotIn("aggregateRating", facts["@graph"][0])
 
-    def test_without_pillow_a_sheet_shares_the_sites_picture(self):
-        with mock.patch.object(share, "Image", None):
-            page = self.sheet(app())
+    def test_its_shared_link_shows_its_picture_or_the_sites(self):
+        self.assertIn('<meta property="og:image" content="https://assets.bivouac.boreale.dev/share/lamp.jpg">', self.sheet(app()))
+        page = whole.page(self.build(app(), held={"schema": 1, "pictures": {}, "share": []}), "app/lamp/")
         self.assertNotIn("share/lamp.jpg", page)
         self.assertIn('property="og:image"', page)
 

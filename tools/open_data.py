@@ -13,7 +13,7 @@ import quality
 import site_art as art
 from boreale_site import html_lang
 from colours import GROUND, LIGHT, SOFT, TEXT, night, written
-from site_parts import CONSOLES, STATES, followed, lit, marked, rank, text
+from site_parts import ASSETS, CONSOLES, STATES, followed, lit, marked, rank, text
 
 SCHEMA = 1
 CHANGES = 90                # days of the journal in changes.json
@@ -43,7 +43,7 @@ def light(app: dict, url: str) -> dict:
         "author": app["repository"]["name"].split("/")[0], "repository": app["repository"]["name"],
         "files": [{key: file.get(key) for key in ("console", "kind", "version", "date", "prerelease", "status", "url", "size", "sha256")} for file in app["files"]],
         "level": (app.get("quality") or {}).get("level"), "grade": quality.grade(app), "deep": quality.deep(app), "risks": list(dict.fromkeys(risk["kind"] for risk in app.get("risks") or [])),
-        "icon": f'{url}{icon["file"]}' if icon else None, "addresses": addresses(app, url),
+        "icon": f'{ASSETS}{icon["file"]}' if icon else None, "addresses": addresses(app, url),
     }
 
 
@@ -164,7 +164,7 @@ def program(app: dict, summary: str, language: str, catalog: dict, site) -> str:
              "softwareVersion": file["version"], "dateModified": file["date"], "sameAs": repository["url"],
              "author": {**({"@type": "Organization"} if app.get("ours") else {}), "name": repository["name"].split("/")[0], "url": f"https://github.com/{repository['name'].split('/')[0]}"}}
     if icon:
-        about["image"] = f"{site.url}{icon['file']}"
+        about["image"] = f"{ASSETS}{icon['file']}"
     if repository["license"] and repository["license"] != "other":
         about["license"] = f"https://spdx.org/licenses/{repository['license']}.html"
     first = app["files"][0]["console"]

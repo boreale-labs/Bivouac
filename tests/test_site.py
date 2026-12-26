@@ -40,7 +40,7 @@ def app(name="lamp", *files, **more) -> dict:
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
 class Building(unittest.TestCase):
-    def build(self, *apps, pictures=(), **more) -> Path:
+    def build(self, *apps, pictures=(), held=None, **more) -> Path:
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         data, out = Path(folder.name) / "data", Path(folder.name) / "out"
@@ -50,7 +50,7 @@ class Building(unittest.TestCase):
             (data / path).parent.mkdir(parents=True, exist_ok=True)
             (data / path).write_bytes(b"webp")
         with mock.patch.dict(os.environ, {"SITE_OFFLINE": "1", "SITE_URL": "https://bivouac.example.org/"}):
-            build_site.build(out, build_site.read(data), data)
+            build_site.build(out, build_site.read(data), data, held=held)
         return out
 
     def sheet(self, one: dict, language="en-US") -> str:
@@ -655,16 +655,47 @@ class Site(Building):
         self.assertRegex(page, r'Not together with</span></dt><dd><ul class="mates"><li><a class="mate" href="../../app/torch/">')
         self.assertIn("the console only keeps one", page)
 
-    def test_pictures_are_the_sites_own(self):
+    def test_pictures_are_served_apart(self):
         icon, shot = "pictures/lamp/icon.webp", {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630}
         lamp = app(pictures={"icon": {"file": icon, "source": None, "hue": 40}, "shots": [shot, {**shot, "file": "../secret.webp"}]})
         out = self.build(lamp, pictures=(icon, shot["file"], shot["small"]))
         page = whole.page(out, "app/lamp/", "fr")
-        self.assertTrue((out / icon).is_file())
         self.assertIn('class="sky sky-own h-40"', page)
-        self.assertIn('src="../../../pictures/lamp/icon.webp"', page)
+        self.assertIn('src="https://assets.bivouac.boreale.dev/pictures/lamp/icon.webp"', page)
+        self.assertIn('href="https://assets.bivouac.boreale.dev/pictures/lamp/1.webp?utm_source=bivouac&amp;utm_medium=link"', page)
+        self.assertIn('content="https://assets.bivouac.boreale.dev/share/lamp.jpg"', page)
         self.assertEqual(page.count('alt="Lamp, capture'), 1)                    # Not the one from elsewhere.
         self.assertIn("retirées dès qu’il le demande", page)
+        # The pages may show a picture from there, and read nothing there: sw.js keeps the camp's icons (offline.js).
+        for path in ("app/lamp/index.html", "index.html", "camp/index.html"):
+            policy = re.search(r'Content-Security-Policy" content="([^"]+)"', (out / path).read_text(encoding="utf-8"))[1]
+            self.assertIn("img-src 'self' data: assets.bivouac.boreale.dev;", policy, path)
+            self.assertIn("connect-src 'self' https://gateway.umami.is;", policy, path)
+        self.assertIn('data-assets="https://assets.bivouac.boreale.dev/"', (out / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('"assets":"https://assets.bivouac.boreale.dev/"', (out / "frame.js").read_text(encoding="utf-8"))
+        for script in ("sw.js", "assets/offline.js"):
+            self.assertIn("assets.bivouac.boreale.dev/pictures/" if script == "sw.js" else "dataset.assets", (out / script).read_text(encoding="utf-8"), script)
+        self.assertFalse((out / "share").exists())
+        # Until source.json says the new address: a copy beside it, for the Bridges that read them there (build_site.KEPT).
+        self.assertTrue((out / icon).is_file())
+
+    def test_a_picture_that_is_not_published_is_not_shown(self):
+        icon, shot = "pictures/lamp/icon.webp", {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630}
+        lamp = app(pictures={"icon": {"file": icon, "source": None, "hue": 40}, "shots": [shot]})
+        files, held = (icon, shot["file"], shot["small"]), {"schema": 1, "pictures": {"lamp": ["icon.webp", "1.webp"]}, "share": []}
+        out = self.build(lamp, pictures=files, held=held)
+        page = whole.page(out, "app/lamp/")
+        self.assertIn("pictures/lamp/icon.webp", page)
+        self.assertNotIn("pictures/lamp/1", page)                                # Its small one is not there: neither is shown.
+        self.assertNotIn("share/lamp.jpg", page)
+        self.assertIn('property="og:image"', page)                               # The site's own picture, then.
+        self.assertEqual(json.loads((out / "api" / "1" / "app" / "lamp.json").read_text(encoding="utf-8"))["pictures"]["shots"], [])
+        self.assertFalse((out / shot["file"]).exists())
+        self.assertIn("share/lamp.jpg", whole.page(self.build(lamp, pictures=files, held={**held, "share": ["lamp"], "later": 1}), "app/lamp/"))
+        # A have.json of a later schema is not read: it names nothing, and nothing is shown.
+        page = whole.page(self.build(lamp, pictures=files, held={**held, "schema": 2, "share": ["lamp"]}), "app/lamp/")
+        self.assertNotIn("assets.bivouac.boreale.dev/pictures/", page)
+        self.assertNotIn("share/lamp.jpg", page)
 
     def test_a_capture_says_who_made_it_and_of_which_version(self):
         shot = {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630,

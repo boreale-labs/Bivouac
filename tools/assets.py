@@ -39,12 +39,13 @@ def read(data: Path) -> dict:
     return index
 
 
-def pictures(index: dict, data: Path) -> list[str]:
-    """Each homebrew's pictures cut down to those that are in `data`: one that is not there is not shown. Their paths."""
+def pictures(index: dict, data: Path, online=lambda path: True) -> list[str]:
+    """Each homebrew's pictures cut down to those that are in `data`, and `online`: one that is not there is not shown.
+    Their paths."""
     paths = []
     for app in index["apps"]:
         found = app.get("pictures") or {}
-        there = lambda one: one and all(re.fullmatch(NAME, one[key]) and (data / one[key]).is_file()   # noqa: E731
+        there = lambda one: one and all(re.fullmatch(NAME, one[key]) and (data / one[key]).is_file() and online(one[key])   # noqa: E731
                                         for key in ("file", "small") if key in one)
         kept = {"icon": found.get("icon") if there(found.get("icon")) else None, "shots": [shot for shot in found.get("shots") or [] if there(shot)],
                 "elsewhere": found.get("elsewhere")}
@@ -52,6 +53,24 @@ def pictures(index: dict, data: Path) -> list[str]:
         for one in filter(None, [kept["icon"], *kept["shots"]]):
             paths += sorted({one["file"], one.get("small", one["file"])})
     return paths
+
+
+def named(held: dict) -> set:
+    """The pictures a have.json names. One of a later schema is not read: it names none."""
+    if held.get("schema") != SCHEMA:
+        return set()
+    return {f"pictures/{name}/{file}" for name, files in (held.get("pictures") or {}).items() for file in files}
+
+
+def shared(held: dict) -> set:
+    """The ids of the homebrews whose shared link has its picture, by the same rule."""
+    return set(held.get("share") or ()) if held.get("schema") == SCHEMA else set()
+
+
+def published(index: dict, data: Path, held: dict | None) -> list[str]:
+    """pictures(), cut down again to what `held` names when there is one: a picture that is not online is not shown."""
+    there = None if held is None else named(held)
+    return pictures(index, data, lambda path: there is None or path in there)
 
 
 def copy(out: Path, paths: list[str], data: Path) -> None:
@@ -112,7 +131,7 @@ def build(out: Path, index: dict, data: Path) -> dict:
 
 def missing(held: dict, index: dict, data: Path) -> list[str]:
     """The pictures of the data that are not published yet. A have.json of a later schema names none: all are missing."""
-    there = {f"pictures/{name}/{file}" for name, files in held.get("pictures", {}).items() for file in files} if held.get("schema") == SCHEMA else set()
+    there = named(held)
     return [path for path in pictures(dict(index, apps=[dict(app) for app in index["apps"]]), data) if path not in there]
 
 
@@ -128,7 +147,7 @@ def main() -> None:
         print(stamp(index, pictures(index, data), data))
     elif len(sys.argv) == 4 and sys.argv[1] == "missing":
         data = Path(sys.argv[3])
-        print("\n".join(missing(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")), read(data), data)))
+        sys.stdout.write("".join(f"{path}\n" for path in missing(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")), read(data), data)))
     else:
         sys.exit(__doc__)
 

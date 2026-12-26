@@ -3,7 +3,7 @@
 // compared is in the address after the #: it can be shared, and neither a server nor the audience counter gets it from there.
 import { MOST, address, apart, asked, between, facts } from "./compare-facts.js";
 
-const { root, home, sheets, lang } = document.body.dataset;
+const { root, home, sheets, lang, assets } = document.body.dataset;
 const one = (selector, inside = document) => inside.querySelector(selector);
 const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
 const element = (name, css = "", ...inside) => { const made = Object.assign(document.createElement(name), css && { className: css }); made.append(...inside.filter((part) => part !== null)); return made; };
@@ -70,7 +70,7 @@ const stack = (...lines) => { const group = document.createDocumentFragment(); g
 const joined = (items, between_) => items.flatMap((item, at) => (at ? [between_, item] : [item]));
 const tile = (app) => {
   if (!app.icon) return drawing(`tile-${app.category}`);
-  const picture = Object.assign(new Image(56, 56), { className: "tile logo", alt: "", decoding: "async", src: root + app.icon });
+  const picture = Object.assign(new Image(56, 56), { className: "tile logo", alt: "", decoding: "async", src: assets + app.icon });
   return picture;
 };
 const spoken = (code) => {

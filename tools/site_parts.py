@@ -11,6 +11,7 @@ import boreale_site as boreale
 import quality
 import site_art as art
 from boreale_site import folder
+from assets import ADDRESS as ASSETS
 from once import EVERY, ROOT, Mark
 from sheets import MODELS
 
@@ -294,13 +295,18 @@ def tint(app: dict) -> str:
     return "h-grey" if icon["hue"] is None else f"h-{icon['hue']}"
 
 
+def pictured(path: str) -> str:
+    """Where a picture is: they are served apart from the site (docs/assets.md)."""
+    return ASSETS + text(path)
+
+
 def tile(app: dict, root: str, css: str = "") -> str:
     """A homebrew's icon, or its category's drawing when it has none to show."""
     icon = (app.get("pictures") or {}).get("icon")
     if not icon:
         return art.tile(app["category"], css)
     side, late = (128, "") if css else (56, ' loading="lazy"')
-    return f'<img class="tile logo{" " + css if css else ""}" src="{root}{text(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
+    return f'<img class="tile logo{" " + css if css else ""}" src="{pictured(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
 
 
 def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "") -> str:
