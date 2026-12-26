@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dmc-psp",
+  "name": "Devil May Cry for PSP",
+  "summary": "New engine for Devil May Cry, from the user's own disc",
+  "category": "games",
+  "repository": {
+    "id": 1474826286,
+    "name": "gustavxb/dmc_psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The American PS2 disc of Devil May Cry",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

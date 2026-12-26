@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gambit-psp",
+  "name": "Gambit PSP",
+  "summary": "Poker against the computer, in pixel art",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1493236106,
+    "name": "xJacobv/gambit-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tsundoku-psp",
+  "name": "tsundoku",
+  "summary": "Reads manga",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1340923535,
+    "name": "hash-asterisk/tsundoku-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "tsundoku*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

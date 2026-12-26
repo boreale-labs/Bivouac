@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ip-text-ps3",
+  "name": "ip text",
+  "summary": "Writes a line of the user's own on the home menu",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 557431243,
+    "name": "jordywastaken/ip_text"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ip_text.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "smb-hybrid-ps3",
+  "name": "Super Meat Boy for PS3",
+  "summary": "Port of the Xbox 360's Super Meat Boy, at an early stage",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1484054940,
+    "name": "lolznoboz/SMB_Hybrid"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SMB_Hybrid.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Xbox 360 version of Super Meat Boy",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

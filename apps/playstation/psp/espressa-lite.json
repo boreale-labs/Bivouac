@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "espressa-lite",
+  "name": "Espressa Lite",
+  "summary": "Draws and paints",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1180615810,
+    "name": "Devloaf/Espressa-Lite-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EspressaLitePSP_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

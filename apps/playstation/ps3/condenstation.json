@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "condenstation",
+  "name": "condenstation",
+  "summary": "Brings back Steam and its shared levels in Portal 2",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 916359813,
+    "name": "InvoxiPlayGames/condenstation"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "condenstation_*.zip",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "The PS3 version of Portal 2",
+  "reviewed": "2026-12-25"
+}

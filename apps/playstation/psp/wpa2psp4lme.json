@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wpa2psp4lme",
+  "name": "wpa2psp4lme",
+  "summary": "Joins Wi-Fi networks protected with WPA2, with the LME custom firmware",
+  "category": "network",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1262726937,
+    "name": "aethiopicuschan/wpa2psp4lme"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "wpa2psp4lme.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The LME custom firmware 6.61",
+  "reviewed": "2026-12-25"
+}

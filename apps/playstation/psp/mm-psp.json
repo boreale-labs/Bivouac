@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mm-psp",
+  "name": "Majora's Mask for PSP",
+  "summary": "Port of The Legend of Zelda: Majora's Mask, at an early stage",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1357421221,
+    "name": "z2442/mm-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mm-psp-n64-us.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The American Nintendo 64 game The Legend of Zelda: Majora's Mask",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

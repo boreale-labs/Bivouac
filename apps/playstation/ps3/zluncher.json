@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "zluncher",
+  "name": "ZLuncher",
+  "summary": "Starts the user's own copies of games, from PS1 to PS3",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1506092005,
+    "name": "z330/zluncher"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ZLuncher-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "webMAN MOD",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpsemu",
+  "name": "GPSemu",
+  "summary": "Imitates the GPS receiver, for the games and maps that ask for it",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1254667366,
+    "name": "RegularRabbit05/GPSemu"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GPSemu.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

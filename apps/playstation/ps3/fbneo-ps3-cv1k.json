@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fbneo-ps3-cv1k",
+  "name": "FinalBurn Neo for PS3",
+  "summary": "Arcade emulator, made faster for Cave's shooting games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1359598202,
+    "name": "liujiny/fbneo-libretro-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CV1K_Universal_JIT_Release_PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

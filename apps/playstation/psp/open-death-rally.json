@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "open-death-rally",
+  "name": "Open Death Rally",
+  "summary": "Port of Death Rally, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1477518991,
+    "name": "sergiou87/open-death-rally"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "open-death-rally-v*-psp.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "vita",
+      "file": "open-death-rally-v*-vita.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "switch",
+      "file": "open-death-rally-v*-switch.nro"
+    }
+  ],
+  "needs": "The files of Death Rally, DOS version 1.1",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

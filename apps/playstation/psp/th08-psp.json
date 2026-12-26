@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th08-psp",
+  "name": "Imperishable Night for PSP",
+  "summary": "Port of Touhou 8, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1356175155,
+    "name": "kan8223-dotcom/th08-psp-native"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Touhou 8: Imperishable Night",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

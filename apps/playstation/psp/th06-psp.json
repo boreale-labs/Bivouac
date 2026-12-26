@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th06-psp",
+  "name": "Embodiment of Scarlet Devil for PSP",
+  "summary": "Port of Touhou 6, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1322410603,
+    "name": "kan8223-dotcom/th06-psp-native"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "th06-psp-native-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Touhou 6: the Embodiment of Scarlet Devil",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

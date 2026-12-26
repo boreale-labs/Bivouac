@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "memnashki-psp",
+  "name": "Memnashki",
+  "summary": "Sliding puzzle with internet pictures instead of numbers",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 980693767,
+    "name": "dntrnk/Memnashki-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Memnashki.PSP.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

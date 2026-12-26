@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3-kara",
+  "name": "Kara",
+  "summary": "Karaoke with the user's own videos and a USB microphone",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 264642923,
+    "name": "lmirel/ps3_kara"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "UP0001-KARA0*-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A USB microphone",
+  "reviewed": "2026-12-25"
+}

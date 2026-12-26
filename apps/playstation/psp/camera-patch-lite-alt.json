@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "camera-patch-lite-alt",
+  "name": "Camera Patch Lite Alt",
+  "summary": "Adds a second stick to some PSP games played on a PS Vita",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 90096840,
+    "name": "bosshunter/camera-patch-lite-alt"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "camera_patch_lite_alt.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline",
+  "reviewed": "2026-12-25"
+}

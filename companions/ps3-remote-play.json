@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps3-remote-play",
+  "name": "PS3 Remote Play",
+  "summary": "Plays the PS3 from a Mac, over the network",
+  "repository": {
+    "id": 1495444295,
+    "name": "jamiejones85/ps3-remote-play"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "PS3-Remote-Play-*-macOS-arm64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

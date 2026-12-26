@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psp-packer",
+  "name": "psp-packer",
+  "summary": "Compresses the programs and plugins of the PSP",
+  "repository": {
+    "id": 340353837,
+    "name": "Yoti/psp-packer"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "psp-packer.exe"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

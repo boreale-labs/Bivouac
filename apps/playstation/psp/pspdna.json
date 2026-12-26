@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspdna",
+  "name": "PSP DNA",
+  "summary": "Runs small .NET programs",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 367365301,
+    "name": "memsom/PSPDNA"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPDNA-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

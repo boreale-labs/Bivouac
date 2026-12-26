@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qdnsm",
+  "name": "qDNSm",
+  "summary": "Changes the DNS server from the console's menu",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1416206308,
+    "name": "Tha14/qDNSm"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "qDNSm-Installer.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

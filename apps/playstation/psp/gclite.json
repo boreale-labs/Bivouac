@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gclite",
+  "name": "Game Categories Lite",
+  "summary": "Sorts the games of the home menu into folders",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1969090,
+    "name": "codestation/gclite"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "categories_lite-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

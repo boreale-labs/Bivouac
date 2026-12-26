@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "mw2-ps3-server",
+  "name": "MW2 PS3 Server",
+  "summary": "Hosts online matches of Call of Duty: Modern Warfare 2 again",
+  "repository": {
+    "id": 1406584096,
+    "name": "elliot1377/mw2-ps3-server"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "mw2-ps3-server-*-windows.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

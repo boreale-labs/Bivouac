@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pocketwave",
+  "name": "PocketWave",
+  "summary": "Makes music from samples, drums and a synthesiser",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1498318845,
+    "name": "yti89/pocketwave"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "POCKETWAVE-v*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lsw1-psp",
+  "name": "LSW1 PSP",
+  "summary": "Builds a PSP version of LEGO Star Wars from the user's own discs",
+  "repository": {
+    "id": 1483927584,
+    "name": "Wheels56/LSW1-PSP"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "LSW1-PSP-Setup-*.zip"
+    }
+  ],
+  "needs": "The PS2 disc of LEGO Star Wars and the PSP disc of LEGO Star Wars II",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

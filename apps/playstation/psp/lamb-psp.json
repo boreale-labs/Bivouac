@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lamb-psp",
+  "name": "Lamb",
+  "summary": "Saves the 3D models that a game is drawing",
+  "category": "mods",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 355322528,
+    "name": "PSP-Archive/Lamb-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "lamb.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

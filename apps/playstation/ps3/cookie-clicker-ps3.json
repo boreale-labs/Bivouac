@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cookie-clicker-ps3",
+  "name": "Cookie Clicker PS3",
+  "summary": "Bakes more and more cookies, one press at a time",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1407022056,
+    "name": "IvanPashaev/Cookie-Clicker-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "cookie-clicker-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

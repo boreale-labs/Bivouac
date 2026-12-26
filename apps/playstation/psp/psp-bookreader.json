@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-bookreader",
+  "name": "PSP BookReader",
+  "summary": "Reads EPUB books, with covers and saved progress",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1130543126,
+    "name": "sabraman/psp-book-reader"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-BookReader-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gridsiege-ps3",
+  "name": "Grid Siege",
+  "summary": "Holds off waves of zombies, alone or with others",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1443953589,
+    "name": "daedra000/gridsiege-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "gridsiege.v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sonic-advance-2-launcher",
+  "name": "Sonic Advance 2 launcher",
+  "summary": "Opens Sonic Advance 2 alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1487504529,
+    "name": "kitrift/sonic-advance-2-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SonicAdvance2-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game Sonic Advance 2",
+  "reviewed": "2026-12-25"
+}

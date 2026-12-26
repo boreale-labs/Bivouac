@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "koishis-eye-sample",
+  "name": "Koishi's Eye Sample",
+  "summary": "Shows the picture of the PlayStation Eye",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1437389738,
+    "name": "AcidGunner/KoishisEyeSample"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "KoishisEyeSample.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A PlayStation Eye",
+  "reviewed": "2026-12-25"
+}

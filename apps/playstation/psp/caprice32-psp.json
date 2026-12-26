@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "caprice32-psp",
+  "name": "Caprice32",
+  "summary": "Amstrad CPC emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 194479354,
+    "name": "8bitpsp/caprice32"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "caprice32-?.?.?.?.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

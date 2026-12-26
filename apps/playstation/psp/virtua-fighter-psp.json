@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "virtua-fighter-psp",
+  "name": "Virtua Fighter for PSP",
+  "summary": "Port of the arcade game Virtua Fighter, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1508912088,
+    "name": "fraaaaa4/virtua-fighter-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of the arcade game Virtua Fighter, and a PSP with 64 MB of memory",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

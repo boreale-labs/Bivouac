@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "uqm-psp",
+  "name": "UQM PSP",
+  "summary": "Port of The Ur-Quan Masters, the free version of Star Control II",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 789906603,
+    "name": "delipunch/UQM-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The game's free content files",
+  "reviewed": "2026-12-25"
+}

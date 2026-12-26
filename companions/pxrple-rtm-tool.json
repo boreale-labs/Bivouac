@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "pxrple-rtm-tool",
+  "name": "Pxrple RTM Tool",
+  "summary": "Changes Minecraft while it runs on the PS3",
+  "repository": {
+    "id": 653425933,
+    "name": "EternalModz/Pxrple-RTM-Tool"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Pxrple-RTM-Tool-Release.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

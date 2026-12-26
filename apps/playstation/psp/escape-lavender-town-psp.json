@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "escape-lavender-town-psp",
+  "name": "Escape From Lavender Town",
+  "summary": "Port of a frightening Pokémon fan game",
+  "category": "games",
+  "repository": {
+    "id": 1486969381,
+    "name": "robbngood/Escape-From-Lavender-Town-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EscapeFromLavenderTown.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

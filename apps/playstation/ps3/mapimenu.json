@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mapimenu",
+  "name": "MAPIMenu",
+  "summary": "Connects cheat and mod tools of a computer to the PS3",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "programming"
+  ],
+  "repository": {
+    "id": 555472709,
+    "name": "jordywastaken/MAPIMenu"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "MAPIMenu.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

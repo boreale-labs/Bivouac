@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pocketamp",
+  "name": "PocketAmp",
+  "summary": "Plays music with looks to change, in the style of Winamp",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1471605291,
+    "name": "VizhTheGod/PocketAmp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PocketAmp*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

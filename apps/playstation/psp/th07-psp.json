@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th07-psp",
+  "name": "Perfect Cherry Blossom for PSP",
+  "summary": "Port of Touhou 7, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1327305940,
+    "name": "kan8223-dotcom/th07-psp-native"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "th07-psp-native-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Touhou 7: Perfect Cherry Blossom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

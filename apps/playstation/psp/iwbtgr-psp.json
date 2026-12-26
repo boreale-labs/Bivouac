@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "iwbtgr-psp",
+  "name": "I Wanna Be The Guy: Remastered",
+  "summary": "Unofficial port of the remake of a free and very hard game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1505779014,
+    "name": "melowmolly2/iwbtgr-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "IWBTGR-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "homebrew-sorter-ultimate",
+  "name": "Homebrew Sorter Ultimate",
+  "summary": "Sorts the games of the home menu in any order",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 994561558,
+    "name": "wad11656/Homebrew-Sorter-Ultimate"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Homebrew.Sorter*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

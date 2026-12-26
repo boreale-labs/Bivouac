@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "puse-psp",
+  "name": "PUSE PSP",
+  "summary": "Changes the saves of Pokémon Unbound, a fan game",
+  "category": "saves",
+  "purposes": [
+    "save-editor",
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1423275541,
+    "name": "caesarium25/PUSE-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PUSE-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

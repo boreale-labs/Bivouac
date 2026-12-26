@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-blue-light-filter",
+  "name": "Blue Light Filter",
+  "summary": "Takes the blue light out of the screen, for the evening",
+  "category": "overlays",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 615060280,
+    "name": "jcn509/PSP-Blue-Light-Filter"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BlueLightFilter.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

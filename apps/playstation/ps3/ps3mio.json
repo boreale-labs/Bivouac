@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps3mio",
+  "name": "ps3mio",
+  "summary": "Watches films and series through a Stremio account and its addons",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1460967838,
+    "name": "akram-vzx/ps3mio"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3mio.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Stremio account",
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

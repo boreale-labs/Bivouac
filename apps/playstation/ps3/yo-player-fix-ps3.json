@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yo-player-fix-ps3",
+  "name": "Yo! Player, fixed",
+  "summary": "Yo! Player corrected to play videos longer than a minute",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1351836372,
+    "name": "TheErsysEnding/TEE-Yo-Player-Fix"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "yo-player-fixed-by-TheErsysEnding.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

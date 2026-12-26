@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pop-fe",
+  "name": "pop-fe",
+  "summary": "Turns the user's own PS1 discs into packages for the PSP, the PS3 and the PS Vita",
+  "repository": {
+    "id": 356785422,
+    "name": "sahlberg/pop-fe"
+  },
+  "serves": [
+    "psp",
+    "ps3",
+    "vita"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "pop-fe-ui.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

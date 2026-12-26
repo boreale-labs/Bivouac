@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "irisman",
+  "name": "IRISMAN",
+  "summary": "Manages the copies of the user's own games, and the console's files",
+  "category": "files",
+  "purposes": [
+    "game-mounter",
+    "file-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 207123205,
+    "name": "aldostools/IRISMAN"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "IRISMAN_4.91.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

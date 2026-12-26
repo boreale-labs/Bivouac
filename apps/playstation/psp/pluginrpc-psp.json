@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pluginrpc-psp",
+  "name": "PluginRPC",
+  "summary": "Shows the game being played on the user's Discord profile",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1263463949,
+    "name": "RegularRabbit05/PluginRPC-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PluginRPC.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A computer with its program",
+  "reviewed": "2026-12-25"
+}

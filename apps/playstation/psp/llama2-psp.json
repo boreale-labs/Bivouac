@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llama2-psp",
+  "name": "llama2 for PSP",
+  "summary": "Writes small stories with a language model kept on the console",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1030651376,
+    "name": "caiomadeira/llama2-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "llama2pspv*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

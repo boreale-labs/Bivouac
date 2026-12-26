@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brainfuck-psp",
+  "name": "Brainfuck for PSP",
+  "summary": "Runs programs written in Brainfuck",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 244997465,
+    "name": "noche-x/brainfuck-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

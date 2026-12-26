@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps3center",
+  "name": "PS3 Center",
+  "summary": "Sends games, installs homebrew and saves backups from a Mac",
+  "repository": {
+    "id": 1432516744,
+    "name": "melker-asp/ps3center"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "PS3-Center.dmg"
+    }
+  ],
+  "needs": "webMAN MOD on the console",
+  "reviewed": "2026-12-25"
+}

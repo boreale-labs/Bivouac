@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spotify-ps3",
+  "name": "Spotify PS3",
+  "summary": "Plays the music chosen on a phone with Spotify",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1425011072,
+    "name": "vortigauntlet/Spotify-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Spotify-PS3-5b4442a.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "reviewed": "2026-12-25"
+}

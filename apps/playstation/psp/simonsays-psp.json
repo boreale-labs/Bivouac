@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "simonsays-psp",
+  "name": "Simon Says",
+  "summary": "Repeats longer and longer series of buttons",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 180622773,
+    "name": "sharkwouter/simonsays-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "simonsays-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

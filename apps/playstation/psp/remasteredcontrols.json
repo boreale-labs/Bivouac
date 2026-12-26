@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "remasteredcontrols",
+  "name": "Remastered Controls",
+  "summary": "Adds a second stick to PSP games played on a PS Vita",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 142563236,
+    "name": "TheOfficialFloW/RemasteredControls"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "tonyhawk_remastered.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline",
+  "reviewed": "2026-12-25"
+}

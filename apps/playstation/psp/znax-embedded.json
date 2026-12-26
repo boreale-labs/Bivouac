@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "znax-embedded",
+  "name": "Znax",
+  "summary": "Picks four blocks of one colour to clear the largest area",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1372466293,
+    "name": "joyrider3774/znax_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_Znax.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_Znax.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "Vita_Znax.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_Znax.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_Znax.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "WiiU_Znax.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "Wii_Znax.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

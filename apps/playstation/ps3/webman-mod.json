@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "webman-mod",
+  "name": "webMAN MOD",
+  "summary": "Manages the games, the fan and the files, from the console or a browser",
+  "category": "system",
+  "purposes": [
+    "file-server",
+    "ftp-server",
+    "game-mounter",
+    "fan-control"
+  ],
+  "repository": {
+    "id": 52849620,
+    "name": "aldostools/webMAN-MOD"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "webMAN_MOD_*_Installer.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

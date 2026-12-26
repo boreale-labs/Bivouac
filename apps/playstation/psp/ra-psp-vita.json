@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ra-psp-vita",
+  "name": "ra-psp",
+  "summary": "Earns RetroAchievements trophies in PSP games played on a PS Vita",
+  "category": "mods",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1350783995,
+    "name": "Bakkerrrs/Retroachievements-PSP-on-PSVITA"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RetroAchievements_PSP_V*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline",
+  "reviewed": "2026-12-25"
+}

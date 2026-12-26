@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bookr-plus",
+  "name": "Bookr+",
+  "summary": "Reads books and PDF documents",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1432478622,
+    "name": "salcocer/bookr-plus"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Bookr*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

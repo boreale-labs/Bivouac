@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "darksiders2-reborn",
+  "name": "Darksiders 2 Reborn",
+  "summary": "Brings back the online letters of Darksiders 2 on the PS3",
+  "repository": {
+    "id": 1407628202,
+    "name": "adamstark1/Darksiders2-Reborn-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Darksiders2-Reborn-Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Darksiders2-Reborn-Mac-Silicon.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

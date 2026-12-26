@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "paprium-genesis-plus-gx-ps3",
+  "name": "Genesis Plus GX for Paprium",
+  "summary": "Mega Drive emulator that also reads the user's copy of Paprium",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1435736654,
+    "name": "DeepDarkDaddy/Paprium-PS3-Genesis-Plus-GX"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "genesis_plus_gx_libretro_ps3.self",
+      "kind": "self"
+    }
+  ],
+  "needs": "RetroArch",
+  "reviewed": "2026-12-25"
+}

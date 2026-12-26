@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspcap",
+  "name": "pspcap",
+  "summary": "Sends the console's picture and sound to a computer over USB",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1414189498,
+    "name": "AfinaLoves/psp-usb-capture"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspcap.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The project's program on a Windows computer",
+  "reviewed": "2026-12-25"
+}

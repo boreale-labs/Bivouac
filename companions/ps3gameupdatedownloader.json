@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3gameupdatedownloader",
+  "name": "PS3GameUpdateDownloader",
+  "summary": "Downloads the updates of PS3 games from the maker's own servers",
+  "repository": {
+    "id": 204550980,
+    "name": "shinrax2/PS3GameUpdateDownloader"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3GameUpdateDownloader-v*-win64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PS3GameUpdateDownloader-v*-linux64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

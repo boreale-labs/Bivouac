@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "raven-client",
+  "name": "Raven Client",
+  "summary": "Early client for Minecraft",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 265289325,
+    "name": "IridescentRose/Raven-Client"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Raven-Client-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

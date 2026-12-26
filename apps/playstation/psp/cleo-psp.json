@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cleo-psp",
+  "name": "CLEO for PSP",
+  "summary": "Adds scripts to the two Grand Theft Auto Stories games",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 865502966,
+    "name": "cleolibrary/GTALCS.GTAVCS.PSP.CLEO"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "cleopsp.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "Grand Theft Auto: Liberty City Stories or Vice City Stories",
+  "reviewed": "2026-12-25"
+}

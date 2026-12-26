@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "pspcolem",
+  "name": "PSPColem",
+  "summary": "ColecoVision emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 325691326,
+    "name": "PSP-Archive/PSPColem"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspcolem-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

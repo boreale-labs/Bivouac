@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-proxy",
+  "name": "PS3 Proxy",
+  "summary": "Lets a PS3 with an older system sign in to PlayStation Network",
+  "repository": {
+    "id": 153573722,
+    "name": "mondul/PS3-Proxy"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3-proxy-win64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps3-proxy-macos.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

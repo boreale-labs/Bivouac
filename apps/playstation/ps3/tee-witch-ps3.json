@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tee-witch-ps3",
+  "name": "TEE-Witch",
+  "summary": "Watches Twitch's live streams, replays and clips",
+  "category": "media",
+  "purposes": [
+    "live-broadcast",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1467829738,
+    "name": "TheErsysEnding/TEE-Witch-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "TEE-Witch-PS3-V*-HEN-CFW.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

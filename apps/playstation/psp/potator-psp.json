@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "potator-psp",
+  "name": "Potator for PSP",
+  "summary": "Watara Supervision emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 155775388,
+    "name": "infval/potator-psp-akop"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Potator-PSP-Akop-*.7z",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

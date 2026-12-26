@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3ntp",
+  "name": "PS3NTP",
+  "summary": "Sets the console's clock from the Internet",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1467956819,
+    "name": "tbwcjw/ps3ntp"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3ntp.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

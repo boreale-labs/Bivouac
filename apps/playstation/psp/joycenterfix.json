@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "joycenterfix",
+  "name": "joycenterfix",
+  "summary": "Corrects a stick that is off its centre",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1146362612,
+    "name": "vladimir-cucu/joycenterfix"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "joycenterfix.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

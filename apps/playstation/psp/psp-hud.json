@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-hud",
+  "name": "PSP HUD",
+  "summary": "Shows the frame rate, the battery and the memory over a game",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 90482336,
+    "name": "ErikPshat/PSP-HUD"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-HUD.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspbird",
+  "name": "pspbird",
+  "summary": "Names a bird from its song, with a small model on the console",
+  "category": "system",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 1152567788,
+    "name": "saifk00/psp-ml"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspbird-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

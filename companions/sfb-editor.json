@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "sfb-editor",
+  "name": "sfb-editor",
+  "summary": "Changes the small file that names a PS3 disc",
+  "repository": {
+    "id": 1303171353,
+    "name": "LegacySDK/sfb-editor"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "sfb-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

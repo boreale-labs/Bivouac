@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "simplebatteryviewer",
+  "name": "SimpleBatteryViewer",
+  "summary": "Shows the battery over PSP and PlayStation games",
+  "category": "overlays",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 665652553,
+    "name": "Gamefreak130/SimpleBatteryViewer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SimpleBatteryViewer.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

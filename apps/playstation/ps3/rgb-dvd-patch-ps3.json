@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rgb-dvd-patch-ps3",
+  "name": "RGB DVD Patch",
+  "summary": "Keeps the right colours of discs on an old television's RGB cable",
+  "category": "system",
+  "purposes": [
+    "kernel-patches",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1420047937,
+    "name": "WeebLabs/RGB-DVD-Patch-for-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "disc_rgb_fix.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "An RGB cable and a system 4.92 with Cobra",
+  "reviewed": "2026-12-25"
+}

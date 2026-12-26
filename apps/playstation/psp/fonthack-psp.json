@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fonthack-psp",
+  "name": "FontHack PSP",
+  "summary": "Replaces the letters a game draws, for its translations",
+  "category": "mods",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 812979636,
+    "name": "xeonliu/FontHack_PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "libfont.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

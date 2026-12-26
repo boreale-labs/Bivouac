@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pkgi-psp",
+  "name": "PKGi PSP",
+  "summary": "Downloads and installs packages, from lists the user adds",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 691279323,
+    "name": "bucanero/pkgi-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pkgi-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

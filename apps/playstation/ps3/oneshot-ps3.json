@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "oneshot-ps3",
+  "name": "OneShot for PS3",
+  "summary": "Port of OneShot: World Machine Edition, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1431866154,
+    "name": "alexconsole04/OneShot-World-Machine-Edition-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "oneshot-ps3-*.zip",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Steam version of OneShot: World Machine Edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

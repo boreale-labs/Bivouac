@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "craft-server",
+  "name": "Craft Server",
+  "summary": "Hosts a small Minecraft world from the console",
+  "category": "network",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 262940872,
+    "name": "IridescentRose/Craft-Server"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-Craft-Server.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

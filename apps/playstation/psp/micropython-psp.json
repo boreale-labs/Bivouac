@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "micropython-psp",
+  "name": "MicroPython for PSP",
+  "summary": "Writes and runs Python scripts on the console",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1398302543,
+    "name": "thirdr/micropython-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "micropython-psp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

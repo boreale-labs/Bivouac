@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tee-ps3-benchmark",
+  "name": "TEE PS3 Benchmark",
+  "summary": "Measures the console's speed, and works it hard to check it holds",
+  "category": "system",
+  "purposes": [
+    "benchmark",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1448535813,
+    "name": "TheErsysEnding/TEE-PS3-Benchmark"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "TEE-PS3-Benchmark-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

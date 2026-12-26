@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "managunz",
+  "name": "ManaGunZ",
+  "summary": "Manages the copies of the user's own games, for PS1 to PS3",
+  "category": "files",
+  "purposes": [
+    "game-mounter",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 76070852,
+    "name": "Zarh/ManaGunZ"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ManaGunZ_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

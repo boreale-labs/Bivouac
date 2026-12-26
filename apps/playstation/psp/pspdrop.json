@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspdrop",
+  "name": "PSPDrop",
+  "summary": "Shares files over Wi-Fi",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1477190119,
+    "name": "RT-Online/PSPDrop"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPDrop_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cartwheel-jetski-psp",
+  "name": "Jetski",
+  "summary": "Jet ski game, adapted from the Cartwheel engine",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1506025123,
+    "name": "monteslu/cartwheel-psp-demos"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Jetski.pbp",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fpkgi-plus-ps3",
+  "name": "FPKGi+ for PS3",
+  "summary": "Downloads and installs packages, from lists the user writes",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1476837997,
+    "name": "jw-notes/FPKGiPLUS-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "UP0001-FPKP3*-FPKGIPLUSPS30000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

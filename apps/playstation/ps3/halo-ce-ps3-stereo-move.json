@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "halo-ce-ps3-stereo-move",
+  "name": "Halo CE with PS Move",
+  "summary": "Port of Halo with PS Move aiming and a 3D picture",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1438515485,
+    "name": "kevums/halo-ce-ps3-stereo-move-patch"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Halo-CE-Stereo-Move-Fix-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Halo: Combat Evolved",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

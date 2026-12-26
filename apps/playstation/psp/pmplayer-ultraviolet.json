@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pmplayer-ultraviolet",
+  "name": "PMPlayer Ultraviolet",
+  "summary": "Plays videos with subtitles",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1407150531,
+    "name": "LiamJSP/psp-pmplayer-ultraviolet"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PPU-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

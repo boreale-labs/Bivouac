@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cosmos-lunar",
+  "name": "Cosmos Lunar",
+  "summary": "Gathers air and avoids rocks in space",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 189895204,
+    "name": "team-zenyth/Cosmos-Lunar"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Cosmos.Lunar.EN.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

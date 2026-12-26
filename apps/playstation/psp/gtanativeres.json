@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gtanativeres",
+  "name": "GTA Native Resolution",
+  "summary": "Shows the PSP's Grand Theft Auto games at the full resolution of a PS Vita",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 175987487,
+    "name": "TheOfficialFloW/GTANativeRes"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "gta_native.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline",
+  "reviewed": "2026-12-25"
+}

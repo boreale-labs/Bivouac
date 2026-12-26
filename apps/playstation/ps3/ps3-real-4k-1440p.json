@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3-real-4k-1440p",
+  "name": "PS3 Real 4K",
+  "summary": "Sends a picture in 4K or 1440p to the television",
+  "category": "system",
+  "purposes": [
+    "docked-mode",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1498567648,
+    "name": "TheErsysEnding/ps3-real-4k-1440p"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "TEE-4K-1440p-Patcher.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

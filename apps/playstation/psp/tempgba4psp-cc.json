@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tempgba4psp-cc",
+  "name": "TempGBA4PSP-cc",
+  "summary": "Game Boy Advance emulator, with colours closer to the original screen",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 875292670,
+    "name": "lakent/TempGBA4PSP-cc"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "TempGBA4PSP_cc_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

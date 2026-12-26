@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "smw-ps3",
+  "name": "Super Mario War",
+  "summary": "Up to four players jump on each other",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 226151310,
+    "name": "blckbearx/SMW-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Super_Mario_War-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

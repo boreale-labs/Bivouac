@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "salsa64",
+  "name": "Salsa64",
+  "summary": "Nintendo 64 emulator written for the PS3's processor",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1415036179,
+    "name": "ricowp81/Salsa64"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "salsa64.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

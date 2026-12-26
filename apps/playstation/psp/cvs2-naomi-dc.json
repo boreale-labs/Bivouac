@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cvs2-naomi-dc",
+  "name": "Capcom vs. SNK 2",
+  "summary": "Rebuilt version of Capcom vs. SNK 2, which plays from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1470696768,
+    "name": "gibletto/cvs2-naomi-dc"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "cvs2-psp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Dreamcast disc of Capcom vs. SNK 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

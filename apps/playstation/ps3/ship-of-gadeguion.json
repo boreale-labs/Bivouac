@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ship-of-gadeguion",
+  "name": "Ship of Gadeguion",
+  "summary": "Port of Ocarina of Time, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1450513785,
+    "name": "Gadega/ship-of-gadeguion"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Ship.of.Gadeguion.v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Nintendo 64 game The Legend of Zelda: Ocarina of Time",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

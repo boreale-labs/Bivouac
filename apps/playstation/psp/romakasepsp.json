@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "romakasepsp",
+  "name": "RomakasePSP",
+  "summary": "Shows every game of the console by system, with covers",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1509962830,
+    "name": "EngineeringDN/RomakasePSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RomakasePSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

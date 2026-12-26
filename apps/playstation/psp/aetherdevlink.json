@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "aetherdevlink",
+  "name": "AetherDevLink",
+  "summary": "Sends programs to the PSP and shows its screen, over USB",
+  "category": "network",
+  "purposes": [
+    "programming",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1509962718,
+    "name": "EngineeringDN/AetherDevLink"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "AetherDevLink-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A Linux computer",
+  "reviewed": "2026-12-25"
+}

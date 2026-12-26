@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-vlf-interface-test",
+  "name": "VLF Interface Test",
+  "summary": "Example of an app that looks like the PSP's own menus",
+  "category": "system",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 1071374556,
+    "name": "JoseVarelaP/PSP-VLF-Interface-Test"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPInterfaceTest.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

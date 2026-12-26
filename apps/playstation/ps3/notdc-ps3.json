@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "notdc-ps3",
+  "name": "NotDC",
+  "summary": "Dreamcast emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast"
+  ],
+  "repository": {
+    "id": 1377539304,
+    "name": "Mayo1970/NotDC-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "notdc_ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

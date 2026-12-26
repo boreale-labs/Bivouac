@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "revc-ps3",
+  "name": "reVC PS3",
+  "summary": "Port of GTA: Vice City, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1405042560,
+    "name": "stingziz0u/reVC-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "revc-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The PC files of GTA: Vice City",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

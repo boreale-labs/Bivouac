@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prxshotmodern",
+  "name": "PRXShotModern",
+  "summary": "Takes pictures of the screen, in games too",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1497141683,
+    "name": "Lolight2/PRXShotModern"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PRXShotModern-*-startup.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

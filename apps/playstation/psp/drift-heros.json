@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drift-heros",
+  "name": "Drift Heros",
+  "summary": "Slides small cars along clean tracks seen from above",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1477113207,
+    "name": "Tixul/drift_heros_psp_homebrew"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DriftHeros_v*_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neopspfetch",
+  "name": "NeoPspFetch",
+  "summary": "Shows the console's details, in the style of NeoFetch",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1031576239,
+    "name": "Wyped/NeoPspFetch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "NeoPspFetch-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

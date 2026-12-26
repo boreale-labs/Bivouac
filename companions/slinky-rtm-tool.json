@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "slinky-rtm-tool",
+  "name": "Slinky RTM Tool",
+  "summary": "Changes Minecraft while it runs on the PS3",
+  "repository": {
+    "id": 785048817,
+    "name": "EternalModz/Slinky-RTM-Tool"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Slinky-RTM-Tool-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

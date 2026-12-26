@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doom64-ps3",
+  "name": "Doom 64 for PS3",
+  "summary": "Port of Doom 64, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1384593738,
+    "name": "stingziz0u/doom64-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "doom64-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Doom 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

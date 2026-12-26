@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "heretic-hexen-ps3",
+  "name": "Heretic and Hexen",
+  "summary": "Ports of Heretic and Hexen, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 428297360,
+    "name": "bucanero/heretic-hexen-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "hheretic.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files HERETIC.WAD or HEXEN.WAD",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

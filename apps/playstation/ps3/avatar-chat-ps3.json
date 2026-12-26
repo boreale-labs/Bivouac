@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "avatar-chat-ps3",
+  "name": "avatar chat",
+  "summary": "Chats on old-style message boards, with small drawn figures",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1442176523,
+    "name": "hmderdoc/avatar_chat_ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "avatar_chat_ps3_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

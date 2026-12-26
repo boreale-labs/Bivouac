@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "teamforever-psp",
+  "name": "Sonic 1 Forever and Sonic 2 Absolute",
+  "summary": "Improved versions of Sonic 1 and 2, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1442421210,
+    "name": "MDashK/TeamForever-v4-1.3-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "s1f.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Data.rsdk file of Sonic 1 or Sonic 2 for phones",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

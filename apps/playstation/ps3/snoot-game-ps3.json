@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "snoot-game-ps3",
+  "name": "Snoot Game for PS3",
+  "summary": "Spanish port of a free visual novel with dinosaurs at school",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1486116755,
+    "name": "FranciscoCV2707/snoot-game-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SnootGame-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psp-save",
+  "name": "psp-save",
+  "summary": "Decrypts and encrypts the PSP's saves",
+  "repository": {
+    "id": 122466429,
+    "name": "vita8328/psp-save"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "psp-save-windows.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

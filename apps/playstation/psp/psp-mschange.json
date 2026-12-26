@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-mschange",
+  "name": "MS Change",
+  "summary": "Imitates taking out the Memory Stick, for the games that check it",
+  "category": "system",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 730691115,
+    "name": "YuriSizuku/psp-MSChange"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mschange.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

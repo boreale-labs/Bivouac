@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "agario-psp",
+  "name": "Agario for PSP",
+  "summary": "Eats smaller cells and flees bigger ones",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 390436352,
+    "name": "SJRNoodles/AgarioPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "agar.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

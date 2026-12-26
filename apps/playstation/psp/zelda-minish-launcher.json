@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zelda-minish-launcher",
+  "name": "The Minish Cap launcher",
+  "summary": "Opens The Minish Cap alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1484841293,
+    "name": "kitrift/zelda-minish-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ZeldaMinishCap-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game The Legend of Zelda: The Minish Cap",
+  "reviewed": "2026-12-25"
+}

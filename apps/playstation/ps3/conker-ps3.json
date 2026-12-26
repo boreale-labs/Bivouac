@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "conker-ps3",
+  "name": "Conker's Bad Fur Day for PS3",
+  "summary": "Port of Conker's Bad Fur Day, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1454493500,
+    "name": "MattyKen619/Conker-PS3-Port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ConkersBadFurDay_PS3_*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Nintendo 64 game Conker's Bad Fur Day",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

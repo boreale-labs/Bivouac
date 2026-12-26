@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sorr-psp",
+  "name": "SoRR PSP",
+  "summary": "Port of the free fan game Streets of Rage Remake",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1429865518,
+    "name": "FarvetHest/Prototype"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SoRR-PSP-Lite-v*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

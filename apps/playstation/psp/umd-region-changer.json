@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "umd-region-changer",
+  "name": "UMD Region Changer",
+  "summary": "Plays film discs from other regions",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 707231217,
+    "name": "PSP-Archive/UMD_Region_Changer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "UMD_Region_Changer.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

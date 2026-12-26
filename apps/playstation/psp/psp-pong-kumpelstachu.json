@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-pong-kumpelstachu",
+  "name": "PSP Pong",
+  "summary": "Remake of Pong",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 708242512,
+    "name": "kumpelstachu/psp-pong"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

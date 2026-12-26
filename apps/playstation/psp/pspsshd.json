@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspsshd",
+  "name": "PSP SSH Server",
+  "summary": "Lets a computer open a session on the console over SSH",
+  "category": "network",
+  "purposes": [
+    "remote-shell",
+    "file-server"
+  ],
+  "repository": {
+    "id": 1281755627,
+    "name": "tuckerwales/pspsshd"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-ssh-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

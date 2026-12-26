@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "elpaudio-psp",
+  "name": "elpAudio PSP",
+  "summary": "Music player, still in progress",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 848500825,
+    "name": "elpaudio/elpAudio-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "elpAudio-psp-01.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

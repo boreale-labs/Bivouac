@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nfs3-psp",
+  "name": "NFS3 PSP",
+  "summary": "Builds a PSP version of Need for Speed III from the user's own disc",
+  "repository": {
+    "id": 1474828495,
+    "name": "gutster95/nfs3-psp-recomp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nfs3-psp-converter-*.zip"
+    }
+  ],
+  "needs": "The PlayStation disc of Need for Speed III: Hot Pursuit",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

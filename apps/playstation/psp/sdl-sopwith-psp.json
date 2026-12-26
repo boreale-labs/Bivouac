@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdl-sopwith-psp",
+  "name": "SDL Sopwith",
+  "summary": "Plane game of 1984",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1436418532,
+    "name": "pierrelouys/sdl-sopwith-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SDL_SOPWITH_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

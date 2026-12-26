@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-dock",
+  "name": "PSP Dock",
+  "summary": "Shows the PSP on a computer's screen, over USB",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1441781484,
+    "name": "jalinhabrava/Psp-dock"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-Dock-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Windows computer",
+  "reviewed": "2026-12-25"
+}

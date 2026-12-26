@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tee-remote-play-ps3",
+  "name": "TEE PS3 Remoteplay",
+  "summary": "Plays the games of a computer on the PS3",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1349513368,
+    "name": "TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "TEE-Remote-Play-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A computer with Linux and its server",
+  "reviewed": "2026-12-25"
+}

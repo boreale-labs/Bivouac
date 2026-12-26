@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gaspsp",
+  "name": "gasPSP",
+  "summary": "First steps to write programs for the console",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 881110214,
+    "name": "shir0tetsuo/gasPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

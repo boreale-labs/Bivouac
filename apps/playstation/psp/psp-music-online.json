@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psp-music-online",
+  "name": "PSP Music Online",
+  "summary": "Plays the music kept on a computer, over Wi-Fi",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1335626310,
+    "name": "milkyhack/psp-music-online"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-music-online-*-eboot.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-25"
+}

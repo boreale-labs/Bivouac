@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "celljoker",
+  "name": "CellJoker",
+  "summary": "Builds a PS3 version of Balatro from the user's own copy",
+  "repository": {
+    "id": 1441991730,
+    "name": "meister973/CellJoker"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "make_pkg-*.zip"
+    }
+  ],
+  "needs": "The computer version of Balatro",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

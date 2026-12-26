@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gepatch-tafazzolian",
+  "name": "GePatch, development fork",
+  "summary": "Shows more PSP games at the full resolution of a PS Vita",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1503399750,
+    "name": "Tafazzolian/GePatch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ge_patch_dev.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline 8",
+  "reviewed": "2026-12-25"
+}

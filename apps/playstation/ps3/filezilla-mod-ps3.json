@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "filezilla-mod-ps3",
+  "name": "FileZilla Mod",
+  "summary": "Sends files between a computer and the PS3",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1454661864,
+    "name": "WindowsFan-Dev/filezilla-mod"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "FileZillaMod_v*_PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

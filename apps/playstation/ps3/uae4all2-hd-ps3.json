@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "uae4all2-hd-ps3",
+  "name": "UAE4ALL2 HD",
+  "summary": "Amiga emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 1423684464,
+    "name": "theheroGAC/UAE4ALL2-HD-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "uae4all2hd_PS3_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

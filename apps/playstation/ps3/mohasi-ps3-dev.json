@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mohasi-ps3-dev",
+  "name": "ps3-dev",
+  "summary": "File manager, with other apps and plugins to pick from its page",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "torrent-client",
+    "pc-streaming",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1323455873,
+    "name": "mohasi/ps3-dev"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "file-manager.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

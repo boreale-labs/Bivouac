@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "roadtrip-homebrew",
+  "name": "Roadtrip",
+  "summary": "Arenas, board games and card games to play without a network",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "puzzle-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1483686742,
+    "name": "jorgechavezxyz/RoadTrip"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Roadtrip-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

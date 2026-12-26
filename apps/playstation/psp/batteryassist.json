@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "batteryassist",
+  "name": "BatteryAssist",
+  "summary": "Blinks the power light when the battery is nearly empty",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1287274486,
+    "name": "dragonbeardzephyr/BatteryAssist"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BatteryAssist.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

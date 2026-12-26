@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "popswide",
+  "name": "POPSWide",
+  "summary": "Makes PlayStation games fill the PSP's wide screen",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1495578688,
+    "name": "Lolight2/POPSWide"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "POPSWide-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

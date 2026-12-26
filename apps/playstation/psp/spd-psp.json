@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spd-psp",
+  "name": "Shattered Pixel Dungeon for PSP",
+  "summary": "Explores a dungeon that is never twice the same",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1445410852,
+    "name": "YottaImoto/SPD_PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SPD_PSP_v*-psp2.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

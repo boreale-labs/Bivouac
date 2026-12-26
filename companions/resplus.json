@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "resplus",
+  "name": "RESPlus",
+  "summary": "Loads changed files in God Eater 2",
+  "repository": {
+    "id": 1065666021,
+    "name": "nachotacos69/RESPlus"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "RESPlus.7z"
+    }
+  ],
+  "needs": "The PSP game God Eater 2",
+  "reviewed": "2026-12-25"
+}

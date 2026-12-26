@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "autoenabler-hen",
+  "name": "AutoHEN Settings",
+  "summary": "Starts HEN by itself when the console is switched on",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1248296356,
+    "name": "RetroHackLab/AutoEnablerHEN"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "AutoHEN_Settings_v*_Untethered.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "codpatch-ps3",
+  "name": "CODPatch",
+  "summary": "Lets new accounts play old Call of Duty games online",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1161903462,
+    "name": "alone2007/CODPatch-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CODPatch.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

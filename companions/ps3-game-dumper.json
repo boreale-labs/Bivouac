@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps3-game-dumper",
+  "name": "PS3 Game Dumper",
+  "summary": "Saves the user's own PS3 discs, on a computer",
+  "repository": {
+    "id": 1186203114,
+    "name": "dash-dash-dev/PS3-Game-Dumper"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3-Game-Dumper_windows_v*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PS3-Game-Dumper_macos_v*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PS3-Game-Dumper_linux_v*.zip"
+    }
+  ],
+  "needs": "A disc drive that reads PS3 discs",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

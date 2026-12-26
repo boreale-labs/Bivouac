@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "awaria-psp",
+  "name": "Awaria PSP",
+  "summary": "Fan version of Awaria, a game of ghosts and machines",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1406069844,
+    "name": "surelynotvain/awaria-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Awaria-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

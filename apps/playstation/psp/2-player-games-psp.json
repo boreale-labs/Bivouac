@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "2-player-games-psp",
+  "name": "2 Player Games",
+  "summary": "Several small games for two people on one console",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1431726989,
+    "name": "MBuTT3178/2-Player-Games-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "2PlayerGames_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

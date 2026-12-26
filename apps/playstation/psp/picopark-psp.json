@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "picopark-psp",
+  "name": "PICO PARK PSP",
+  "summary": "Fan remake of PICO PARK for two players on one console",
+  "category": "games",
+  "purposes": [
+    "puzzle-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1483637359,
+    "name": "surelynotvain/picopark-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PICO-PARK-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

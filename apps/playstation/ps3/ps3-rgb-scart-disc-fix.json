@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-rgb-scart-disc-fix",
+  "name": "PS3 RGB SCART disc fix",
+  "summary": "Removes the green picture of discs on an old television's SCART cable",
+  "category": "system",
+  "purposes": [
+    "kernel-patches",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1436218602,
+    "name": "74zw7bz777-bit/ps3-rgb-scart-disc-fix"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "disc_rgb_three.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "System 4.93 with Cobra",
+  "reviewed": "2026-12-25"
+}

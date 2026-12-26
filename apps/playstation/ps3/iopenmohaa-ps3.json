@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "iopenmohaa-ps3",
+  "name": "iOpenMOHAA PS3",
+  "summary": "Port of Medal of Honor: Allied Assault, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1423395083,
+    "name": "kadorna1/iopenmohaa-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "iOpenMOHAA-PS3-OMOHAA020.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Medal of Honor: Allied Assault",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psx-ripper",
+  "name": "PSX RiPPER",
+  "summary": "Saves the user's own PlayStation discs as exact copies",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1443573821,
+    "name": "bjornwiberg/psx-ripper"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "psxripper.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

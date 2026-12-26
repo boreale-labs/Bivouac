@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nano-machines",
+  "name": "Nano Machines",
+  "summary": "Drives a tiny car around, sample of the Xenity engine",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 894714393,
+    "name": "Fewnity/Nano-Machines"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Nano.Machines.PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

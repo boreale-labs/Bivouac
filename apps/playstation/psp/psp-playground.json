@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-playground",
+  "name": "PSP Playground",
+  "summary": "Snake, a race, Pong and small tests of the console",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "programming"
+  ],
+  "repository": {
+    "id": 1451957358,
+    "name": "konqiDAM/psp-playground"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "snake-EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

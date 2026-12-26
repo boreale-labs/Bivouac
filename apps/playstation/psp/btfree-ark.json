@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "btfree-ark",
+  "name": "btfree for ARK",
+  "summary": "Shows every Bluetooth device to the PSP Go, with the ARK custom firmware",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1307000727,
+    "name": "Hirador/btfree-ark"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "btfree.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP Go with ARK-4 or ARK-5",
+  "reviewed": "2026-12-25"
+}

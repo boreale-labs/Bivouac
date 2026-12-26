@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "notvkcube",
+  "name": "NOTVKCUBE",
+  "summary": "Turns a cube to test the console's drawing",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1299638469,
+    "name": "Cruslan/PS3-NotVKCube"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "notvkcube_*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jellyfin-ps-jw",
+  "name": "JellyFin [PS]",
+  "summary": "Plays the films and series of a Jellyfin server, with another interface",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1427478715,
+    "name": "jw-notes/JellyFin-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "JellyFin-PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

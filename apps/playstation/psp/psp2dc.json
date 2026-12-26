@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp2dc",
+  "name": "PSP2DC",
+  "summary": "Turns the console into a Dreamcast controller, memory card and keyboard",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1466783785,
+    "name": "pleft/PSP2DC"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP2DC-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A small USB adapter, described by the project",
+  "reviewed": "2026-12-25"
+}

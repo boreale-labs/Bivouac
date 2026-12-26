@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3ezdns",
+  "name": "ezDNS",
+  "summary": "Keeps several DNS servers and switches between them",
+  "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
+  "repository": {
+    "id": 1079514493,
+    "name": "tbwcjw/ps3ezDNS"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ezDNS_*.zip",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

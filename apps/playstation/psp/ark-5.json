@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ark-5",
+  "name": "ARK-5",
+  "summary": "Custom firmware for the PSP, and for the PSP inside a PS Vita",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1045014235,
+    "name": "PSP-Arkfive/ARK-5"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ARK-5.zip",
+      "kind": "data"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

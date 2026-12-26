@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-test-ps3",
+  "name": "GamePad Test",
+  "summary": "Shows each button and stick of a controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 336452420,
+    "name": "ErikPshat/GamePad-Test"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "gamepadtest.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yo-player-psl1ght",
+  "name": "Yo! Player",
+  "summary": "Plays videos and music",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1340765729,
+    "name": "RSX-CAT/yo-player-psl1ght"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "yo-player-psl1ght.gnpdrm.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "play-ps3-port",
+  "name": "Play! for PS3",
+  "summary": "PlayStation 2 emulator, at an early stage",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps2"
+  ],
+  "repository": {
+    "id": 1456990125,
+    "name": "reset012oficial/play-ps3-port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "play_ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

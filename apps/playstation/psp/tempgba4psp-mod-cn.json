@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tempgba4psp-mod-cn",
+  "name": "TempGBA4PSP-mod in Chinese",
+  "summary": "Game Boy Advance emulator, with better Chinese text",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1345193432,
+    "name": "coolcoolbibo/TempGBA4PSP-mod-cn"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "TempGBA4PSP-mod-cn-v*-cn.1.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

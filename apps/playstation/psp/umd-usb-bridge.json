@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "umd-usb-bridge",
+  "name": "UMD USB Bridge",
+  "summary": "Lets a computer read the disc in the console, over USB",
+  "category": "files",
+  "purposes": [
+    "game-dumper",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1484358542,
+    "name": "slastrina/psp-umd-streamer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "umdusb-v*-eboot.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

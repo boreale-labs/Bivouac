@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3iso-tools",
+  "name": "PS3iso Tools",
+  "summary": "Opens the images of the user's own PS3 discs",
+  "repository": {
+    "id": 1496488077,
+    "name": "NGF76/ps3iso_tools"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3iso_tools.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

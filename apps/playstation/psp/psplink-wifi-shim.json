@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psplink-wifi-shim",
+  "name": "psplink_wifi_shim",
+  "summary": "Lets PSPLINK work inside games, over Wi-Fi",
+  "category": "system",
+  "purposes": [
+    "debugger",
+    "programming"
+  ],
+  "repository": {
+    "id": 1224567799,
+    "name": "Kethen/psplink_wifi_shim"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psplink_wifi_shim_*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "PSPLINK",
+  "reviewed": "2026-12-25"
+}

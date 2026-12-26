@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hangon-psp",
+  "name": "Super Hang-On for PSP",
+  "summary": "Port of the arcade game Super Hang-On, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1508948247,
+    "name": "fraaaaa4/hangon-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of the arcade game Super Hang-On",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

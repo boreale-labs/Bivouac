@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pspalatro",
+  "name": "pspalatro",
+  "summary": "Early version of Balatro, the poker game, for PSP",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1234969160,
+    "name": "Luxotick/pspalatro"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspalatro-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The computer version of Balatro",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

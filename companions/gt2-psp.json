@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gt2-psp",
+  "name": "GT2 PSP",
+  "summary": "Builds a PSP version of Gran Turismo 2 from the user's own discs",
+  "repository": {
+    "id": 1462011099,
+    "name": "gutster95/gt2-psp-recomp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "gt2-psp-converter-v*.zip"
+    }
+  ],
+  "needs": "The discs of Gran Turismo 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "langpatch-psp",
+  "name": "langPatch",
+  "summary": "Starts a game in another language than the console's",
+  "category": "mods",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 1123618820,
+    "name": "zSamyMan/langPatch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "langPatch.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

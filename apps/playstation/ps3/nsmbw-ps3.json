@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nsmbw-ps3",
+  "name": "New Super Mario Bros. Wii for PS3",
+  "summary": "Port of New Super Mario Bros. Wii, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1507982398,
+    "name": "jpolo1224/nsmbw-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "nsmbw.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Wii disc of New Super Mario Bros. Wii",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

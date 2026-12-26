@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3butler",
+  "name": "PS3 Butler",
+  "summary": "Prepares the user's own disc images and sends them to the PS3",
+  "repository": {
+    "id": 1355548138,
+    "name": "victimofreality/PS3Butler"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3Butler-*-win-x64*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

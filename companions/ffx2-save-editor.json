@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ffx2-save-editor",
+  "name": "FFX-2 Save Editor",
+  "summary": "Changes the PS3 saves of Final Fantasy X-2",
+  "repository": {
+    "id": 210735814,
+    "name": "Meth962/FFX2SaveEditor"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "FFX2SaveEditor*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

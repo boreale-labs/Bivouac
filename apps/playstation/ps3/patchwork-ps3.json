@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "patchwork-ps3",
+  "name": "Patchwork",
+  "summary": "Connects LittleBigPlanet to servers kept by its players",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 988002811,
+    "name": "HugeSpaceship/Patchwork"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "patchwork-signed.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "LittleBigPlanet",
+  "reviewed": "2026-12-25"
+}

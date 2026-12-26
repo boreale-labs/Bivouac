@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "froggba-psp1000",
+  "name": "FrogGBA PSP-1000 Edition",
+  "summary": "Game Boy Advance emulator, set for the first PSP",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1433653775,
+    "name": "picodesign/FrogGBA-PSP1000"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FrogGBA-PSP1000-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP-1000",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "neighbours-from-hell-psp",
+  "name": "Neighbours from Hell PSP",
+  "summary": "Fan remake of Neighbours from Hell",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 913747502,
+    "name": "dntrnk/Neighbours-from-Hell-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "NFH.PSP.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

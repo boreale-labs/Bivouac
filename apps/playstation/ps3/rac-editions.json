@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rac-editions",
+  "name": "rac-editions",
+  "summary": "Builds an improved version of a Ratchet & Clank from the user's own disc",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1426046397,
+    "name": "stephen-cli/rac-editions"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "EditionsBuilder.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The European PS2 disc of Ratchet & Clank",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

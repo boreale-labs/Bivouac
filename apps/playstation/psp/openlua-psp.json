@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openlua-psp",
+  "name": "OpenLua",
+  "summary": "Runs the Lua programs made for OneLua",
+  "category": "games",
+  "purposes": [
+    "programming",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1424829615,
+    "name": "epr-ds/openlua"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "openlua-v*.EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-wifi-controller",
+  "name": "PSP WiFi Controller",
+  "summary": "Turns the console into a wireless controller for a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1367407914,
+    "name": "Danyele360/PSP-WiFi-Controller"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPWiFiController-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a Windows computer",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pkgp",
+  "name": "pkgp",
+  "summary": "Shows the games of the memory card in a list to search",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1500602794,
+    "name": "Uinelj/pspkgj"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pkgp-v*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mp3p",
+  "name": "mp3p",
+  "summary": "Plays MP3 music",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1016830666,
+    "name": "RegularRabbit05/mp3p"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mp3p.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

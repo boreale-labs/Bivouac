@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "betterbright",
+  "name": "BetterBright",
+  "summary": "Sets the screen's brightness more finely",
+  "category": "system",
+  "purposes": [
+    "screen-colours",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1279375469,
+    "name": "hobbo91/BetterBright"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BetterBright_v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

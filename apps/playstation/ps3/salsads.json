@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "salsads",
+  "name": "SalsaDS",
+  "summary": "Nintendo DS emulator, still a trial",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1425852533,
+    "name": "ricowp81/SalsaDS"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "salsads-v*-preview.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llama2psp",
+  "name": "llama2psp",
+  "summary": "Runs a small language model that writes stories",
+  "category": "media",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 866215887,
+    "name": "sixf0ur/llama2psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "llama2psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

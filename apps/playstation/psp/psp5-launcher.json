@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp5-launcher",
+  "name": "psp5",
+  "summary": "Game launcher in the style of the PS5, which can replace the one of ARK",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1413462032,
+    "name": "08Weber/psp5"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp5-v?.?.?-ARK5.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The ARK-5 custom firmware",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bigmoney-ps3",
+  "name": "Big Money for PS3",
+  "summary": "Remake of Big Money! Deluxe, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1464236772,
+    "name": "AcidGunner/BigMoney-PS3Recreation"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "BigMoneyPS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Big Money! Deluxe",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

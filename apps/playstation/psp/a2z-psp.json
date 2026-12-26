@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "a2z-psp",
+  "name": "A2Z PSP",
+  "summary": "Sorts the Game menu by name, or as you like",
+  "category": "launchers",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1477304671,
+    "name": "RT-Online/A2Z-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "A2Z_PSP_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

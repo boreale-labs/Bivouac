@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mvc2-naomi-dc",
+  "name": "Marvel vs. Capcom 2",
+  "summary": "Rebuilt version of Marvel vs. Capcom 2, which plays from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1452554082,
+    "name": "gibletto/mvc2-naomi-dc"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mvc2-psp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The user's own copy of Marvel vs. Capcom 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

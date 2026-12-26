@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspgo-remote",
+  "name": "PSPGo Remote",
+  "summary": "Moves the pointer of a Mac and types shortcuts, over Wi-Fi",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1484866111,
+    "name": "gnlca/pspgo-remote"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspgo-remote-v*-macos.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a Mac",
+  "reviewed": "2026-12-25"
+}

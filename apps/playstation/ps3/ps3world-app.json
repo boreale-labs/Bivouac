@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3world-app",
+  "name": "PS3 World",
+  "summary": "Downloads homebrew, themes and pictures from the PS3 World site",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1442649315,
+    "name": "daedra000/ps3world-app"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3WorldApp-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

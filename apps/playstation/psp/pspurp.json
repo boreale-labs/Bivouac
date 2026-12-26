@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspurp",
+  "name": "PSPURP",
+  "summary": "Plays itch.io games made with common engines, once prepared on a computer",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1475560093,
+    "name": "cosh03/pspurp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "syobonaction-ps3",
+  "name": "SyobonAction PS3",
+  "summary": "Another port of a platform game full of traps",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 629690173,
+    "name": "dron-3/SyobonAction_PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SyobonAction_PS3_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

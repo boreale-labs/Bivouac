@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "eboot-studio",
+  "name": "EBOOT Studio",
+  "summary": "Changes the pictures of PSP games, and turns PS1 discs into PSP files",
+  "repository": {
+    "id": 1335472809,
+    "name": "beckerd/EBOOT-Studio"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "EBOOT-Studio-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "psp-media-suite",
+  "name": "PSP Media Suite",
+  "summary": "Converts music and videos and copies them to the console",
+  "repository": {
+    "id": 1215375408,
+    "name": "vmg265/PSP-Media-Suite"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSP-Media-Suite-Win*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PSP-Media-Suite-Mac.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PSP-Media-Suite-Linux.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psp-cex2dex",
+  "name": "Cex2Dex Converter",
+  "summary": "Turns a normal PSP into a test console, and back",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "programming"
+  ],
+  "repository": {
+    "id": 553621236,
+    "name": "Yoti/psp_cex2dex"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Cex2DexConverter.7z",
+      "kind": "pbp"
+    }
+  ],
+  "know": "A failed change can leave the console unable to start.",
+  "reviewed": "2026-12-25"
+}

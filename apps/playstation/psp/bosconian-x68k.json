@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bosconian-x68k",
+  "name": "Bosconian X68k",
+  "summary": "New engine for Bosconian on the X68000, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1492391415,
+    "name": "pierrelouys/bosconian_x68k"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "bosconian_x68k_psp_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Bosconian for the X68000",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

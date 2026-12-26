@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "e-uae-ps3",
+  "name": "E-UAE PS3",
+  "summary": "Amiga emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-amiga"
+  ],
+  "repository": {
+    "id": 101576519,
+    "name": "theheroGAC/E-UAE-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "e-uae-*-ps3_r*.zip",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The user's own Amiga Kickstart",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3manager",
+  "name": "PS3 Manager",
+  "summary": "Sends files to the PS3 and manages its games, from a computer",
+  "repository": {
+    "id": 1157660212,
+    "name": "ImYoBread/PS3Manager"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3Manager.V*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

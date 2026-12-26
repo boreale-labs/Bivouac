@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "appelpsp",
+  "name": "AppelPSP",
+  "summary": "Fan version of Appel, a platform game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 490091903,
+    "name": "SJRNoodles/AppelPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "eDev_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

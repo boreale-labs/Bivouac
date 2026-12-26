@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-rightanalogueenabler",
+  "name": "Right Analogue Enabler",
+  "summary": "Lets games and plugins read a second stick",
+  "category": "system",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1077706486,
+    "name": "crozone/PSP-RightAnalogueEnabler"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "right_analogue_enabler.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

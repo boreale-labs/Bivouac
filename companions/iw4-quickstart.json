@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "iw4-quickstart",
+  "name": "IW4 QuickStart",
+  "summary": "Unlocks everything in Modern Warfare 2 on the PS3",
+  "repository": {
+    "id": 411250037,
+    "name": "inthecatsdreams/IW4-QuickStart"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "IW4-QuickStart.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

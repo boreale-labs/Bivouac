@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-kodi-remote",
+  "name": "Kodi Remote for PSP",
+  "summary": "Controls a Kodi media center over Wi-Fi",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1471003402,
+    "name": "liquidtrains/psp-kodi-remote"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "KodiRemote-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A device that runs Kodi",
+  "reviewed": "2026-12-25"
+}

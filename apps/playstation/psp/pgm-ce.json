@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pgm-ce",
+  "name": "PGM CE",
+  "summary": "Runs small games written in Lua",
+  "category": "games",
+  "purposes": [
+    "game-engine",
+    "programming"
+  ],
+  "repository": {
+    "id": 442958836,
+    "name": "History-exe/PGM_CE"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PGM_CE.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

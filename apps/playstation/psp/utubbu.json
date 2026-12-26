@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "utubbu",
+  "name": "UTUBBU",
+  "summary": "Plays YouTube videos over Wi-Fi",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1308251283,
+    "name": "XayroWhite/UTUBBU"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "know": "It writes a lot to the memory card, which wears it, says its author.",
+  "reviewed": "2026-12-25"
+}

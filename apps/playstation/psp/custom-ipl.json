@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "custom-ipl",
+  "name": "Custom IPL",
+  "summary": "Starts a custom system as soon as the PSP is switched on",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1062877751,
+    "name": "PSP-Arkfive/CustomIPL"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CustomIPL.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "A failed installation can leave the console unable to start.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

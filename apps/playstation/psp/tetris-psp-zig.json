@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tetris-psp-zig",
+  "name": "Tetris PSP",
+  "summary": "A falling blocks game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 301563448,
+    "name": "zPSP-Dev/tetris-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "battlegrounds2",
+  "name": "Battlegrounds 2",
+  "summary": "Tank battles in 3D, before Battlegrounds 3",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 86209249,
+    "name": "xfacter/battlegrounds2"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "bg2-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

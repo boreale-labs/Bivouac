@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llmpsp",
+  "name": "LLMPSP",
+  "summary": "Answers with a small language model kept on the console",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1348917435,
+    "name": "thatblend/LLMPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "LLMPSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

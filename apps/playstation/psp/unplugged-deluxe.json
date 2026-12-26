@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "unplugged-deluxe",
+  "name": "Unplugged Deluxe",
+  "summary": "Adds the user's songs to Rock Band Unplugged",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1010453353,
+    "name": "maodus/UnpluggedDeluxe"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-UnpluggedDeluxe.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "Rock Band Unplugged",
+  "reviewed": "2026-12-25"
+}

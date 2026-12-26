@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "th06-ps3",
+  "name": "Touhou 6 for PS3",
+  "summary": "Port of The Embodiment of Scarlet Devil, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1314645397,
+    "name": "kan8223-dotcom/th06_ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "th06_eosd_for_ps3_cd.gnpdrm.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The CD of Touhou 6, The Embodiment of Scarlet Devil",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

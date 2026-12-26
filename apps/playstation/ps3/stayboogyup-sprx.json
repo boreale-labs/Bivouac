@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stayboogyup-sprx",
+  "name": "stayboogyUP",
+  "summary": "Adds modes to Modern Warfare 3's special missions",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 803065757,
+    "name": "stayboogy/stayboogyUP-MW3-SpecOps-SPRX-CEX"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "stayboogyUP-sprx.v*.zip",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "Call of Duty: Modern Warfare 3",
+  "reviewed": "2026-12-25"
+}

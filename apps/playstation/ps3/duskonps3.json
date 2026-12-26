@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "duskonps3",
+  "name": "DuskOnPS3",
+  "summary": "Port of Twilight Princess at an early stage, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1474854239,
+    "name": "DeLuca92/DuskOnPS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "DuskOnPS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The GameCube disc of The Legend of Zelda: Twilight Princess",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

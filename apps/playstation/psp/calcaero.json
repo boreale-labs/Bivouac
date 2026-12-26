@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "calcaero",
+  "name": "CalcAero",
+  "summary": "Scientific calculator with many looks",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 1412977821,
+    "name": "Kpavel325-404/CalcAero"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CalcAero.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspgo-youtube-music",
+  "name": "YouTube Music for PSP Go",
+  "summary": "Plays music sent by a server of the user's own",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1313061908,
+    "name": "hayato0259/pspgo"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A computer with its server",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "tmenu-skate3",
+  "name": "TMenu",
+  "summary": "Changes Skate 3 while it runs on the PS3",
+  "repository": {
+    "id": 1362243918,
+    "name": "TyDubayGamez/TMenu"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Tmenu.v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

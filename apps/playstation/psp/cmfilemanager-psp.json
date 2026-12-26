@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cmfilemanager-psp",
+  "name": "CMFileManager PSP",
+  "summary": "File manager with an image viewer, a music player and FTP",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 150509732,
+    "name": "joel16/CMFileManager-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CMFileManager-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

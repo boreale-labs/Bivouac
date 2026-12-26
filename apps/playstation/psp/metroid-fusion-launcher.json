@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "metroid-fusion-launcher",
+  "name": "Metroid Fusion launcher",
+  "summary": "Opens Metroid Fusion alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1487452666,
+    "name": "kitrift/metroid-fusion-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MetroidFusion-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game Metroid Fusion",
+  "reviewed": "2026-12-25"
+}

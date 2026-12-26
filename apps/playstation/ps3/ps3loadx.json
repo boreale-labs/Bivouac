@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3loadx",
+  "name": "PS3LoadX",
+  "summary": "Starts homebrew sent from a computer or kept on a USB drive",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 284559633,
+    "name": "bucanero/ps3loadx"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

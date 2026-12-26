@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spukit",
+  "name": "spukit",
+  "summary": "Shows what a library for the PS3's small processors can do",
+  "category": "media",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 1421123876,
+    "name": "ricowp81/spukit"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "spukit-demo-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

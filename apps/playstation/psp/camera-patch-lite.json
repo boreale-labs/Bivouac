@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "camera-patch-lite",
+  "name": "Camera Patch Lite",
+  "summary": "Turns the camera of many games with a second stick",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 100887554,
+    "name": "Freakler/psp-camera_patch_lite"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "camera_patch_lite_*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A console with a second stick, such as a PS Vita",
+  "reviewed": "2026-12-25"
+}

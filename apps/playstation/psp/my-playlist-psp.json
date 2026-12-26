@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "my-playlist-psp",
+  "name": "My Playlist",
+  "summary": "Player of internet radios",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 74166315,
+    "name": "Vasniktel/My-Playlist"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MyPlaylist_*.zip",
+      "kind": "data"
+    }
+  ],
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

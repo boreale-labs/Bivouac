@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "top-tennis",
+  "name": "Top Tennis",
+  "summary": "New engine for the DOS game Top Tennis, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1399782780,
+    "name": "figarocool/Top-Tennis-game-Factory"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "TopTennis-PSP.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "vita",
+      "file": "TopTennis.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of the DOS game Top Tennis",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

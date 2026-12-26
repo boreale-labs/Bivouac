@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lovepsp",
+  "name": "LovePSP",
+  "summary": "Runs games written for LÖVE",
+  "category": "games",
+  "purposes": [
+    "game-engine",
+    "programming"
+  ],
+  "repository": {
+    "id": 1509962587,
+    "name": "EngineeringDN/LovePSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "LovePSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

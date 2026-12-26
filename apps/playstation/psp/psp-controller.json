@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-controller",
+  "name": "psp-controller",
+  "summary": "Controls a small Wi-Fi board from the console",
+  "category": "controllers",
+  "purposes": [
+    "remote-control",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 497807448,
+    "name": "diamant3/psp-controller"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

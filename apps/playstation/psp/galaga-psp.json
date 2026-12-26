@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "galaga-psp",
+  "name": "Galaga PSP",
+  "summary": "Remake of Galaga for one player",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1432756496,
+    "name": "MBuTT3178/Galaga-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GalagaPSP_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

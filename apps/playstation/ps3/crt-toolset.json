@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "crt-toolset",
+  "name": "CRT Toolset",
+  "summary": "Sends old televisions the picture that suits them",
+  "category": "system",
+  "purposes": [
+    "docked-mode",
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1441998039,
+    "name": "Gabarsolon/ps3-240p"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CRT-Toolset-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A cathode-ray television and a system with Cobra",
+  "reviewed": "2026-12-25"
+}

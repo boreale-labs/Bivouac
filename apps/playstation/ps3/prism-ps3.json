@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prism-ps3",
+  "name": "Prism",
+  "summary": "Copies the user's own discs and starts the games, from PS1 to PS3",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1469725577,
+    "name": "Bananafuzzbuddy/prism-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Prism_*.zip",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "flow-go",
+  "name": "Flow Go",
+  "summary": "Finds and downloads homebrew, in Russian",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1450159650,
+    "name": "opyatiy/flow-go"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FlowGo-*-public.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP Go with ARK-4",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp-terraria-mastermen",
+  "name": "Terraria for PSP",
+  "summary": "Early fan version of Terraria",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 347345055,
+    "name": "MasterMenSilver/PSP-Terraria"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Terraria.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

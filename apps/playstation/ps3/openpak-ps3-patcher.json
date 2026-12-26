@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openpak-ps3-patcher",
+  "name": "OpenPak PS3 Patcher",
+  "summary": "Connects the console to OpenPak's servers instead of Sony's, and back",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1431907033,
+    "name": "openpak/ps3-patcher"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "OpenPak-PS3-Patcher-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "System 4.93",
+  "reviewed": "2026-12-25"
+}

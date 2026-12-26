@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-ezremote-client",
+  "name": "ezRemote Client",
+  "summary": "Exchanges files with servers of many kinds, and installs packages",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "file-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 771789443,
+    "name": "cy33hc/ps3-ezremote-client"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3-ezremote-client.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

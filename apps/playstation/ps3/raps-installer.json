@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "raps-installer",
+  "name": "raps installer",
+  "summary": "Installs the licences of the user's own games, kept on a USB drive",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 958064548,
+    "name": "Zhaxxy/raps_installer"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "raps_installer.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

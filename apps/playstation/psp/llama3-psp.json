@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llama3-psp",
+  "name": "Llama 3 PSP",
+  "summary": "Runs a small language model on the console itself",
+  "category": "media",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1047651424,
+    "name": "caiomadeira/llama3.psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "llama3psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

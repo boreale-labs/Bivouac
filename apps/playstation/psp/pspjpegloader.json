@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspjpegloader",
+  "name": "pspjpegloader",
+  "summary": "Shows a JPEG picture opened by the console's media chip",
+  "category": "media",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1014483031,
+    "name": "RegularRabbit05/pspjpegloader"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

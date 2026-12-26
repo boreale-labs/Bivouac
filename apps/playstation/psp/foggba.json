@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "foggba",
+  "name": "FogGBA",
+  "summary": "Game Boy Advance emulator, a corrected FrogGBA",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1305202843,
+    "name": "masorub/FogGBA"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FogGBA_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

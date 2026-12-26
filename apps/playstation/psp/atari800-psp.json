@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "atari800-psp",
+  "name": "Atari800",
+  "summary": "Emulator of Atari's 8-bit computers and of the 5200",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 194478950,
+    "name": "8bitpsp/atari800"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "atari800-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "musify-psp",
+  "name": "musify.",
+  "summary": "Plays the music of the memory card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1484738363,
+    "name": "avaricego/PSP-Musify"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Musify-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "colditz-escape",
+  "name": "Colditz Escape",
+  "summary": "Rewritten engine for the Amiga game Escape From Colditz",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 32637422,
+    "name": "aperture-software/colditz-escape"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Colditz_Escape_PSP.7z",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "procfw",
+  "name": "PRO CFW",
+  "summary": "Opens the PSP to homebrew",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 39779151,
+    "name": "jomkingal/procfw"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "6.61.PRO-C.zip",
+      "kind": "pbp"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

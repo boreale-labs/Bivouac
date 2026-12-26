@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "video2psp",
+  "name": "video2psp",
+  "summary": "Converts videos to a format the console plays",
+  "repository": {
+    "id": 923955397,
+    "name": "ghurone/video2psp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "video2psp-gui-v*-windows.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dopagaki-portable",
+  "name": "dopagaki portable",
+  "summary": "Plays YouTube's short videos, with the PSP held upright",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1385415844,
+    "name": "kouminiku-9900/dopagaki-portable"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "dopagaki-portable.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

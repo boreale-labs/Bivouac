@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wowee-psp",
+  "name": "WoWee for PSP",
+  "summary": "Walks in World of Warcraft, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1418395575,
+    "name": "SandstoneDev/WoWee-psp-port"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "WoWeePSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of World of Warcraft and a server of one's own",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

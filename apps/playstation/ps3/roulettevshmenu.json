@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "roulettevshmenu",
+  "name": "RouLette Vsh Menu",
+  "summary": "Shows a menu over games, with the frame rate",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 428211810,
+    "name": "TheRouletteBoi/RouLetteVshMenu"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "VshFpsCounter.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

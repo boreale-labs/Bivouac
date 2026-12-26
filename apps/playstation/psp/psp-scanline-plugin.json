@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-scanline-plugin",
+  "name": "PSP Scanline plugin",
+  "summary": "Draws the lines of an old television over PlayStation games",
+  "category": "overlays",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1452234106,
+    "name": "Sickpip8/PSP-Scanline-plugin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "scanline_ark4.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-graphicsdemo",
+  "name": "PSP Graphics Demo",
+  "summary": "Shows what the console's graphics chip can do, one scene at a time",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1364937355,
+    "name": "chriopter/psp-graphicsdemo"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-graphicsdemo.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

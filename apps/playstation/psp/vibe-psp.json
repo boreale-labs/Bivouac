@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vibe-psp",
+  "name": "Vibe",
+  "summary": "Rhythm game: press the buttons to the music",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 893581653,
+    "name": "GAMINGNOOBdev/Vibe"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Vibe-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

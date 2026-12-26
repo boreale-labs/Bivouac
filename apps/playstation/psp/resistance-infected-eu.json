@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "resistance-infected-eu",
+  "name": "Resistance: Infected Mode",
+  "summary": "Opens the Infected Mode of Resistance: Retribution without a PS3",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1313048688,
+    "name": "thedooberdude/resistance-retribution-infected-mode-eu"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "resistance_retribution_infected_eu.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The European version of Resistance: Retribution",
+  "reviewed": "2026-12-25"
+}

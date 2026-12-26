@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psxpackager",
+  "name": "PSXPackager",
+  "summary": "Turns the user's own PlayStation discs into PSP games, and back",
+  "repository": {
+    "id": 233335440,
+    "name": "RupertAvery/PSXPackager"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PsxPackagerGUI.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

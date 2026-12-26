@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "orange4ps3",
+  "name": "Orange Roulette for PS3",
+  "summary": "Remake of a Flash game where oranges take their chances",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1424650105,
+    "name": "AcidPS3-Project/Orange4PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "OrangeRoulette.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

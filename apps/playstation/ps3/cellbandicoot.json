@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cellbandicoot",
+  "name": "CellBandicoot",
+  "summary": "Port of Crash Bandicoot, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1487457749,
+    "name": "stingziz0u/CellBandicoot"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "cellbandicoot-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The American PlayStation disc of Crash Bandicoot",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

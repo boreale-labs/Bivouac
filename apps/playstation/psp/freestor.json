@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "freestor",
+  "name": "FREESTOR",
+  "summary": "Downloads and installs packages over Wi-Fi",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 602792676,
+    "name": "GorGylka/FREESTOR"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FREESTOR.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "Its author no longer updates it, and advises PKGi PSP Browser Installer.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "broforce-psp",
+  "name": "Broforce for PSP",
+  "summary": "Builds a PSP version of Broforce from the user's own files",
+  "repository": {
+    "id": 1510358629,
+    "name": "georgio4eva/Broforce-PSP"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BroforcePSP-Converter.zip"
+    }
+  ],
+  "needs": "The computer version of Broforce",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

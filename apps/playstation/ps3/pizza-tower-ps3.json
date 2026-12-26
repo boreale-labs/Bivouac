@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pizza-tower-ps3",
+  "name": "Pizza Tower for PS3",
+  "summary": "Port of Pizza Tower, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1479857194,
+    "name": "pkgmaster/Pizza-Tower-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PizzaTowerPS3-runtime.zip",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Steam version of Pizza Tower, and a computer to prepare it",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

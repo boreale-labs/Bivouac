@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-rust-raytracer",
+  "name": "Rust Raytracer",
+  "summary": "Draws reflecting spheres by following each ray of light",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1362615871,
+    "name": "chriopter/psp-rust-raytracer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-rust-raytracer.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

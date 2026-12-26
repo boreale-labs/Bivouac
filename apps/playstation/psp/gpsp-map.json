@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gpsp-map",
+  "name": "GPSP",
+  "summary": "Shows maps without the Internet",
+  "category": "network",
+  "repository": {
+    "id": 1462722632,
+    "name": "CozyCoffin/GPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GPSP-main.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

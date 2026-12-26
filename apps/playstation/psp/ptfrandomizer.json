@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ptfrandomizer",
+  "name": "PTFRandomizer",
+  "summary": "Changes the theme at each start",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1495852209,
+    "name": "Lolight2/PTFRandomizer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PTFRandomizer-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspong",
+  "name": "PSPong",
+  "summary": "Remake of Pong",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1085125734,
+    "name": "whokilledsen/PSPong"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

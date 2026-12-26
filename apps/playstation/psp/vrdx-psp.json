@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vrdx-psp",
+  "name": "Virtua Racing Deluxe for PSP",
+  "summary": "Port of Virtua Racing Deluxe, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1507308290,
+    "name": "fraaaaa4/VRDX_PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Mega Drive 32X game Virtua Racing Deluxe",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

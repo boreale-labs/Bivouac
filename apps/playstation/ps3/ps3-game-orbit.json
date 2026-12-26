@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps3-game-orbit",
+  "name": "PS3 Game Orbit",
+  "summary": "Shows the user's own copies of games as boxes in 3D",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1403462043,
+    "name": "SpeedVash/PS3-Game-Orbit"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3_GAME_ORBIT_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "webMAN MOD",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

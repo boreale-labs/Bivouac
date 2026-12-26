@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "buzz-bridge",
+  "name": "Buzz! Bridge",
+  "summary": "Plays the Buzz! quiz games with phones or DualShock controllers",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1433407853,
+    "name": "Gabarsolon/buzz-bridge"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "BuzzBridge.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Buzz! game",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fx-powerspoof",
+  "name": "Fake battery percentage",
+  "summary": "Lets the PSP run on when a tired battery reads too low",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 441734456,
+    "name": "nikp123/psp-fake-battery-percentage"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "fx_powerspoof.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

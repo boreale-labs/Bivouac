@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3-archive-manager",
+  "name": "PS3 Archive Manager",
+  "summary": "Opens archives and manages files",
+  "category": "files",
+  "purposes": [
+    "archive-extractor",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1400526112,
+    "name": "ferelking242/ps3-archive-manager"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3-Archive-Manager.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

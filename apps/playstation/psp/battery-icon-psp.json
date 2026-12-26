@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "battery-icon-psp",
+  "name": "Battery_icon",
+  "summary": "Shows a sign on the screen when the battery is low",
+  "category": "overlays",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 871393011,
+    "name": "nuxa17/battery_icon"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "battery_icon*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

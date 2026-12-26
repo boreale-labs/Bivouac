@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vectra-storage-ps3",
+  "name": "Vectra Storage",
+  "summary": "Shows what fills the disk, cleans it and checks its health",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1496594338,
+    "name": "nopeman321/vectra-storage-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "VECT000009.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

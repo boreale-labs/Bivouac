@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "r3patch",
+  "name": "r3patch",
+  "summary": "Loads changed files instead of a game's own, from a folder",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1478493173,
+    "name": "nyirsh/r3patch"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "r3patch-installer.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

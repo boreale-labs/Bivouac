@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fenix-send-to-ps",
+  "name": "Fenix Send to PS",
+  "summary": "Sends files to the console from a web browser",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1497473565,
+    "name": "rhntn/FenixSendToPS"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Fenix-Send-to-PS-PS3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

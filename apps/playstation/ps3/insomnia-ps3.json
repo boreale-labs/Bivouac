@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "insomnia-ps3",
+  "name": "Insomnia for PS3",
+  "summary": "Port of the first chapter of a frightening visual novel",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1375137313,
+    "name": "HuziadOnTop/imsonia_ps3_port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Insomnia-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

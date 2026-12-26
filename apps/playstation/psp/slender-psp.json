@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "slender-psp",
+  "name": "Slender for PSP",
+  "summary": "Fan version of the frightening Slender game",
+  "category": "games",
+  "repository": {
+    "id": 236084802,
+    "name": "IridescentRose/Slender-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Slender*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

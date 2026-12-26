@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "opensyobonaction-ps3",
+  "name": "Syobon Action for PS3",
+  "summary": "Platform game full of traps, and unfair on purpose",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1423699696,
+    "name": "CX-HoK/OpenSyobonAction-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SyobonAction.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

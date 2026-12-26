@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hornet-psp",
+  "name": "Daytona USA for PSP",
+  "summary": "Port of Daytona USA, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1507278462,
+    "name": "fraaaaa4/hornetPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Saturn disc of Daytona USA",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

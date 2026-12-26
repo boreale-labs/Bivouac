@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-torque",
+  "name": "PSP Torque",
+  "summary": "Shows what a car's computer measures while driving",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1457967135,
+    "name": "autografia/psp-torque"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "An ELM327 Wi-Fi adapter plugged in the car",
+  "reviewed": "2026-12-25"
+}

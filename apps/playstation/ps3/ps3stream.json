@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3stream",
+  "name": "PS3Stream",
+  "summary": "Plays a computer's games on the console, over the network",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1486148583,
+    "name": "Aaron-Sauter/ps3stream"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-25"
+}

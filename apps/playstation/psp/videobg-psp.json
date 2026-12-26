@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "videobg-psp",
+  "name": "VideoBG",
+  "summary": "Plays a video behind the home menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1433535544,
+    "name": "Wyped/PSP-VideoBG"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "VideoBG-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

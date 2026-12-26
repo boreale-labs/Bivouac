@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "p-spot-extractor",
+  "name": "P-SPot Extractor",
+  "summary": "Opens a ZIP archive into the folder written in its settings",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 388514413,
+    "name": "PSP-Archive/P-SPot_Extractor"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

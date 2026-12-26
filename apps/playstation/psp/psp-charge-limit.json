@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-charge-limit",
+  "name": "PSP Charge Limit",
+  "summary": "Stops charging the battery at the level you choose",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1497224428,
+    "name": "Lolight2/PSPChargeLimit"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-Charge-Limit-1.2.0-rc1.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

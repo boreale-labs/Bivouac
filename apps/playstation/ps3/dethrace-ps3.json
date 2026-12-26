@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dethrace-ps3",
+  "name": "Dethrace PS3",
+  "summary": "Port of Carmageddon, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1471897455,
+    "name": "CarmaDan914/dethracecarmaps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Dethrace_PS3_v*_PUBLIC.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Carmageddon, 3dfx version",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

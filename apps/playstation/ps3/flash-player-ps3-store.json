@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "flash-player-ps3-store",
+  "name": "Flash Player PS3 Store",
+  "summary": "Adds Flash games to the home menu",
+  "category": "stores",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 628053340,
+    "name": "DropSonic0/Flash-Player-PS3-Store"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "HEN*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "webMAN MOD",
+  "reviewed": "2026-12-25"
+}

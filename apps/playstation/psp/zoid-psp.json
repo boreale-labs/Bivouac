@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "zoid-psp",
+  "name": "ZOID",
+  "summary": "Plays music, videos, radios and podcasts, and opens comics",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "video-player",
+    "internet-radio",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1461695561,
+    "name": "jacobversus/zoid-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ZOID-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps3netsrv-go",
+  "name": "ps3netsrv-go",
+  "summary": "Shares the user's own games with the PS3 over the network",
+  "repository": {
+    "id": 334612705,
+    "name": "xakep666/ps3netsrv-go"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3netsrv-go_*_Windows_x8*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps3netsrv-go_*_MacOS_arm64.tar.gz"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ps3netsrv-go_*_Linux_x86_64.tar.gz"
+    }
+  ],
+  "needs": "webMAN MOD on the console",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

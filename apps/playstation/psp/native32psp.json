@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "native32psp",
+  "name": "Native32PSP",
+  "summary": "Plays the games of small Native32 consoles",
+  "category": "emulators",
+  "repository": {
+    "id": 1376949818,
+    "name": "wxwxwz/Native32PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Native32PSP-cmaster-fix-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
