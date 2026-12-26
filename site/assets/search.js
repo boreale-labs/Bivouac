@@ -97,7 +97,7 @@
     if (event.isComposing || event.metaKey || event.ctrlKey || event.altKey) return;
     const inside = document.activeElement;
     if (picks.contains(inside)) return;
-    const links = [...body.querySelectorAll(".hit a, .need, .find-more, .find-add")];
+    const links = [...body.querySelectorAll(".find-mean button, .find-elsewhere button, .hit a, .need, .find-more, .find-add")];
     const at = links.indexOf(inside);
     const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];
     if (step && links.length) {
@@ -117,6 +117,7 @@
     icon.src = root + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon);
     return icon;
   };
+  const device = (key) => drawing(`viewBox="0 0 64 42">${facts.devices?.[key] ?? ""}`, "dv");
   const row = (app, words, console) => {
     const item = element("li", "hit"), what = element("div", "hit-what"), name = element("a"), marks = element("div", "hit-marks");
     name.href = `${home}app/${app.id}/`;
@@ -135,13 +136,16 @@
       marks.append(level);
     }
     if (app.deep) { const deep = element("span", "deep"); deep.append(drawing(DEEP, "deep-sign"), told.deep); marks.append(deep); }
-    marks.append(element("small", "hit-consoles", Object.keys(app.consoles).map((key) => facts.consoles[key] ?? key).join(", ")));
+    const on = element("small", "hit-consoles");
+    for (const key of Object.keys(app.consoles)) { const one = element("span"); one.append(device(key), facts.consoles[key] ?? key); on.append(one); }
+    marks.append(on);
     item.append(tile(app), what, marks);
     return item;
   };
-  const needs = () => {
+  const needs = (few = Object.keys(told.needs)) => {
     const list = element("ul", "find-needs");
-    for (const [key, [need, name]] of Object.entries(told.needs)) {
+    for (const key of few) {
+      const [need, name] = told.needs[key];
       const item = element("li"), button = Object.assign(element("button", "need"), { type: "button" });
       button.append(drawing(`viewBox="0 0 56 56">${facts.categories[key]}`, `tile c-${key}`), element("span", "", need || name));
       button.addEventListener("click", () => {
@@ -155,6 +159,25 @@
     }
     return list;
   };
+  // Nothing has every word: the same query as the index spells it, with its first answers.
+  const mean = (found) => {
+    const line = element("p", "find-mean", `${told.words.find_mean} `);
+    for (const said of found.words) {
+      const button = Object.assign(element("button", "button", said), { type: "button" });
+      button.addEventListener("click", () => { field.value = said; shown = STEP; if (!touch.matches) field.focus(); show(); });
+      line.append(button);
+    }
+    return line;
+  };
+  // The needs nearest to what was asked, or the first ones; the others behind a button.
+  const start = (near) => {
+    const every = Object.keys(told.needs), few = near.length ? near : every.slice(0, 4);
+    const part = element("section", "find-start"), list = needs(few);
+    const rest = Object.assign(element("button", "button find-more", told.words.find_all_needs), { type: "button" });
+    rest.addEventListener("click", () => { list.replaceWith(needs([...few, ...every.filter((key) => !few.includes(key))])); rest.remove(); part.querySelectorAll(".need")[few.length]?.focus(); });
+    part.append(element("h2", "", near.length ? told.words.find_near : told.words.needs_title), list, ...(few.length < every.length ? [rest] : []));
+    return part;
+  };
   const propose = () => { const link = element("a", "find-add", told.words.find_missing); link.href = `${home}yours/`; return link; };
   const hints = () => {
     const line = element("p", "find-keys");
@@ -166,7 +189,8 @@
     if (!picks.childElementCount) {
       picks.append(element("legend", "sr", told.words.find_consoles));
       for (const [key, name] of [["", told.words.console_all], ...Object.entries(facts.consoles)]) {
-        const label = element("label", "chip"), inside = element("span", "", `${name} `);
+        const label = element("label", "chip"), inside = element("span");
+        inside.append(device(key), `${name} `);
         label.append(Object.assign(element("input"), { type: "radio", name: "find-console", value: key, checked: key === box.wanted }), inside);
         inside.append(element("small"));
         picks.append(label);
@@ -176,7 +200,8 @@
     for (const label of picks.querySelectorAll("label")) {
       const { value } = label.querySelector("input"), number = value ? counts?.[value] : total;
       label.querySelector("small").textContent = counts ? number : "";
-      label.classList.toggle("empty", counts !== null && !number);
+      // One with no answer leaves the line, but for the one chosen.
+      label.hidden = counts !== null && Boolean(value) && !number && !label.querySelector("input").checked;
     }
   };
   const say = (count) => { status.replaceChildren(...told.words.found.split("{n}").flatMap((words, at) => (at ? [element("b", "", String(count)), words] : [words]))); };
@@ -196,27 +221,46 @@
     field.dataset.audienceFound = apps.length;
     consoles(counts, total);
     const list = element("ul", "hits");
-    list.append(...apps.slice(0, shown).map((app) => row(app, words, console)));
+    // So few that a slip is likely, or none with every word: the other spelling, when it leads elsewhere.
+    const found = close || apps.length < 4 ? engine.rescue(ready, query, console) : null;
+    const slip = apps.length && found?.words.length && (close || !apps.some((app) => app.id === found.apps[0].id));
+    // What that spelling finds goes before what only holds one of the words.
+    const first = slip && close ? found.apps.slice(0, 3) : [];
+    list.append(...first.map((app) => row(app, found.lit, console)), ...apps.filter((app) => !first.includes(app)).slice(0, shown).map((app) => row(app, words, console)));
     const after = [];
     if (apps.length > shown) {
       const more = Object.assign(element("button", "button find-more", told.words.s_rest), { type: "button" });
-      more.addEventListener("click", () => { const at = shown; shown += STEP * 2; show(true); body.querySelectorAll(".hit a")[at]?.focus(); });
+      more.addEventListener("click", () => { const at = shown + first.length; shown += STEP * 2; show(true); body.querySelectorAll(".hit a")[at]?.focus(); });
       after.push(more);
     }
     if (apps.length) {
       if (close) status.replaceChildren(told.words.find_close); else { say(apps.length); status.append(element("span", "find-order", told.words.find_order)); }
-      body.replaceChildren(list, ...after, propose());
+      body.replaceChildren(...(slip ? [mean(found)] : []), list, ...after, propose());
       return;
     }
     status.replaceChildren(told.words.none_title);
+    // On another device, the words are right: which one, by its drawing.
+    if (total) {
+      picks.querySelector("input:checked").closest("label").scrollIntoView({ block: "nearest", inline: "center" });
+      const others = element("div", "find-elsewhere");
+      for (const [key, number] of Object.entries(counts).filter(([, many]) => many).sort((a, b) => b[1] - a[1])) {
+        const button = Object.assign(element("button"), { type: "button" });
+        button.append(device(key), element("strong", "", facts.consoles[key]), element("small", "", String(number)));
+        button.addEventListener("click", () => { for (const one of picks.querySelectorAll("input")) one.checked = one.value === key; if (!touch.matches) field.focus(); show(); });
+        others.append(button);
+      }
+      body.replaceChildren(element("p", "find-mean", told.words.find_other.replace("{n}", total)), others, propose());
+      return;
+    }
+    if (found.words.length) {
+      const first = element("ul", "hits");
+      first.append(...found.apps.slice(0, 3).map((app) => row(app, found.lit, console)));
+      body.replaceChildren(mean(found), first, start(found.needs), propose());
+      return;
+    }
     const none = element("div", "find-none");
     none.append(drawing(TENT, "tent dark"), element("p", "", told.words.find_none));
-    if (total) {
-      const other = Object.assign(element("button", "button", told.words.find_other.replace("{n}", total)), { type: "button" });
-      other.addEventListener("click", () => { picks.querySelector("input").checked = true; if (!touch.matches) field.focus(); show(); });
-      none.append(other);
-    }
-    body.replaceChildren(none, needs(), propose());
+    body.replaceChildren(none, start(found.needs), propose());
   }
 
   function open(query = "", console = "") {
@@ -257,8 +301,20 @@
     if (slash || k) { event.preventDefault(); open(); }
   });
   // The home page's field answers as one types, on the console chosen if one was.
-  const first = page === "home" && document.querySelector(".finder input[type=search]");
-  if (first) {
+  const first = (page === "home" || page === "lost") && document.querySelector(".finder input[type=search]");
+  if (first && page === "lost") {
+    // The address asked for, before lang.js changed it (lost.js): its last word that is not one of the site's own.
+    let path = location.pathname;
+    try { path = sessionStorage.getItem("bivouac-lost") || path; } catch { /* None kept. */ }
+    try { path = decodeURIComponent(path); } catch { /* As it is. */ }
+    const base = new URL(root, location.href).pathname, own = /^(?:app|apps|author|authors|companions|lab|news|sky|camp|card|compare|how|quality|data|yours|index|404|all|deck)$/i;
+    const said = path.replace(base, "/").split("/").filter(Boolean).map((one) => one.replace(/\.\w{2,5}$/, "")).filter((one, at) => !own.test(one) && !(at === 0 && /^[a-z]{2}(?:-[a-z0-9]{2,4})?$/i.test(one)));
+    first.value = (said.at(-1) ?? "").replace(/[^\p{L}\p{N}\p{M}]+/gu, " ").trim().slice(0, 60);
+    const go = () => open(first.value);
+    first.form.addEventListener("submit", (event) => { event.preventDefault(); go(); });
+    first.addEventListener("input", (event) => { if (!event.isComposing) go(); });
+    first.addEventListener("compositionend", go);
+  } else if (first) {
     let picked = false;
     try { picked = Boolean(localStorage.getItem("bivouac-console")); } catch { /* None kept. */ }
     first.form.addEventListener("change", (event) => { if (event.target.name === "console") picked = true; });

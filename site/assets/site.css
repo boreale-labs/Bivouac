@@ -443,6 +443,92 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .badge img { width: 100%; max-width: 400px; height: auto; }
 #badges .rows img { display: block; max-width: 100%; height: auto; }
 
+/* ---- A part of a page as one line, its name and what it comes to; it opens on the rest (fold() in tools/site_parts.py). */
+/* Not "fold": the shared chrome.js makes its own buttons on a phone of what has that class. */
+.leaf { border-top: 1px solid var(--line); }
+.leaf:last-child { border-bottom: 1px solid var(--line); }
+.section .leaf + .leaf, .section .leaf:first-child { margin-top: 0; }
+.leaf.leaf > summary { display: grid; position: relative; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4px clamp(40px, 6vw, 88px); align-items: center; min-height: 72px; padding: 14px 0; font-weight: 400; cursor: pointer; list-style: none; }
+.leaf.leaf > summary :is(h2, h3) { max-width: none; font: 600 1.25rem/1.25 var(--display); letter-spacing: -0.025em; }
+.leaf.leaf > summary::-webkit-details-marker { display: none; }
+.leaf.leaf > summary::after { content: ""; position: absolute; top: calc(50% - 4px); right: 6px; width: 7px; height: 7px; margin-top: -4px; border: solid var(--muted); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate 0.2s; }
+.leaf.leaf[open] > summary::after { rotate: 225deg; margin-top: 4px; }
+.gist { min-width: 0; padding-right: 40px; overflow: hidden; color: var(--muted); font-size: 1.0625rem; line-height: 1.4; text-overflow: ellipsis; white-space: nowrap; }
+.gist .crests { margin-block: 2px; }
+@media (hover: hover) { .leaf > summary:hover :is(h2, h3) { text-decoration: underline; text-decoration-color: var(--edge); text-decoration-thickness: 2px; text-underline-offset: 0.2em; } }
+.fold-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(40px, 6vw, 88px); padding: 10px 0 48px; }
+.fold-lede { display: grid; gap: 14px; align-content: start; }
+.fold-lede p { max-width: 48ch; color: var(--muted); font-size: 1.0625rem; }
+.fold-lede strong { color: var(--text); font-weight: 600; }
+.fold-lede a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.fold-body { grid-column: 2; min-width: 0; }
+.fold-body > * + * { margin-top: 20px; }
+.fold-in.wide { grid-template-columns: minmax(0, 1fr); }
+.wide > .fold-body { grid-column: 1; }
+.leaf .rows > div:first-child { border-top: 0; padding-top: 0; }
+.leaf .rows > div:last-child { border-bottom: 0; }
+@media (max-width: 47.5em) {
+  .leaf.leaf > summary { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 2px; min-height: 68px; padding: 11px 32px 11px 0; }
+  .leaf.leaf > summary :is(h2, h3) { font-size: 1.125rem; }
+  .gist { padding: 0; font-size: 1rem; }
+  .fold-in { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 6px 0 36px; }
+  .fold-body { grid-column: 1; }
+}
+/* It opens as a drawer does, where the browser knows how. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) {
+    .leaf { interpolate-size: allow-keywords; }
+    .leaf::details-content { block-size: 0; overflow: clip; transition: block-size 0.3s cubic-bezier(0.3, 0, 0.1, 1), content-visibility 0.3s allow-discrete; }
+    .leaf[open]::details-content { block-size: auto; }
+  }
+}
+
+.beside .folds { margin-top: 28px; }
+/* Folds beside what they explain: their line has half the width, so one column. */
+.beside .leaf.leaf > summary, .beside .fold-in { grid-template-columns: minmax(0, 1fr); } .beside .fold-body { grid-column: 1; } .beside .fold-in { gap: 18px; padding: 2px 0 32px; }
+.beside .leaf.leaf > summary { gap: 2px; min-height: 68px; padding: 11px 32px 11px 0; } .beside .gist { padding: 0; font-size: 1rem; }
+.leaf .gives { margin: 0; } .leaf .asks { margin-top: 0; }
+.fold-in p { color: var(--muted); } .fold-in .actions { margin-top: 20px; }
+
+/* ---- The sheet of the page that says how we check (tools/how_page.py): each of its marks is numbered, and leads to what it means. */
+.specimen { position: sticky; top: calc(var(--top) + 20px); overflow: hidden; border-radius: 32px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--card-shadow); }
+.specimen > svg { display: block; width: 100%; height: 96px; }
+.specimen-land { background: linear-gradient(oklch(0.34 0.05 var(--hue, 250)), oklch(0.5 0.07 var(--hue, 250))); } .specimen-land .l-sun { fill: oklch(0.86 0.07 var(--hue, 250)); } .specimen-land .l-far { fill: oklch(0.44 0.06 var(--hue, 250)); } .specimen-land .l-near { fill: oklch(0.3 0.05 var(--hue, 250)); }
+@media (prefers-color-scheme: light) { .specimen-land { background: linear-gradient(oklch(0.88 0.05 var(--hue, 250)), oklch(0.94 0.03 var(--hue, 250))); } .specimen-land .l-sun { fill: #fff; } .specimen-land .l-far { fill: oklch(0.79 0.06 var(--hue, 250)); } .specimen-land .l-near { fill: oklch(0.62 0.08 var(--hue, 250)); } }
+.specimen-who { display: flex; gap: 16px; padding: 0 22px; } .specimen-who .tile { width: 76px; height: 76px; margin-top: -26px; border-radius: 20px; box-shadow: 0 0 0 4px var(--surface); } .specimen-who .tile:not(.logo) { background: oklch(var(--tile) var(--hue, 250)); }
+.specimen-who div { min-width: 0; padding-top: 10px; } .specimen-who a { display: inline-block; min-height: 24px; color: var(--text); font: 600 1.375rem/1.2 var(--display); letter-spacing: -0.03em; text-decoration: none; overflow-wrap: anywhere; } .specimen-who small { display: block; color: var(--muted); font-size: 0.9375rem; }
+@media (hover: hover) { .specimen-who a:hover { text-decoration: underline; text-underline-offset: 0.18em; } }
+.specimen > p { padding: 12px 22px 0; }
+.marks { display: grid; margin: 12px 0 0; padding: 0 10px 12px; list-style: none; }
+.marks a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 48px; padding: 4px 12px; border-radius: 16px; color: var(--text); text-decoration: none; transition: background-color 0.2s; }
+.marks a > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; } .marks code { white-space: nowrap; font: 500 0.9375rem var(--mono); } .marks .file { display: flex; align-items: baseline; gap: 8px; } .marks .file code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .marks small { flex: none; color: var(--muted); font-size: 0.9375rem; }
+.pin { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--muted); color: var(--muted); font: 600 0.875rem/1 var(--display); letter-spacing: 0; font-variant-numeric: tabular-nums; transition: background-color 0.2s, color 0.2s; }
+.leaf h3:has(.pin) { display: flex; align-items: flex-start; gap: 12px; } .leaf h3 .pin { flex: none; } .beside:has(.pin) :is(.gist, .fold-in) { padding-left: 38px; }
+:is(.leaf[open] > summary, .marks a.on) .pin { background: var(--action); box-shadow: none; color: var(--action-text); } .marks a.on { background: var(--hover); }
+@media (hover: hover) { .marks a:hover { background: var(--hover); } }
+.signs, .camp-gist { display: inline-flex; align-items: center; gap: 10px; } .signs .sign { display: block; } .camp-gist .tent { width: 28px; height: 21px; }
+.grades { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+@media (max-width: 56.25em) { .specimen { position: static; } }
+
+/* ---- The four levels on one mountain (tools/site_art.py, climb()): each is a place on it, lit up to the one that is open. */
+.climb { position: sticky; top: calc(var(--top) + 20px); overflow: hidden; border-radius: 32px; background: linear-gradient(#0d1f42, #27457a); --k-far: #2c4a7c; --k-1: #35517f; --k-2: #46659a; --k-3: #7391c4; --k-ground: #0f1f3b; --k-line: #dfe9f7; --k-on: #2fb497; }
+.climb svg { display: block; width: 100%; height: auto; }
+.k-far { fill: var(--k-far); } .k-ground { fill: var(--k-ground); } .k-star { fill: #fff; opacity: 0.6; } .k-shade { fill: #04102a; opacity: 0.16; }
+.k-1, .k-2, .k-3 { transition: fill 0.35s; } .k-1 { fill: var(--k-1); } .k-2 { fill: var(--k-2); } .k-3 { fill: var(--k-3); }
+.k-trail { fill: none; stroke: var(--k-line); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1 11; opacity: 0.85; }
+.climb .s-pine { fill: #081528; } .k-tent { fill: #0a1830; } .k-light { fill: #5b7199; transition: fill 0.35s; } .k-flag { fill: #ffc983; } .k-pole { stroke: #dfe9f7; stroke-width: 3; }
+@media (prefers-color-scheme: light) { .climb { background: linear-gradient(#bcd5f2, #e9f1fb); --k-far: #b4c8e6; --k-1: #8ea9d0; --k-2: #7593c0; --k-3: #eef4fc; --k-ground: #33507f; --k-line: #14233f; --k-on: #1d8c74; } .k-star { display: none; } .climb .s-pine { fill: #1f3760; } .k-tent { fill: #14233f; } .k-pole { stroke: #14233f; } .k-flag { fill: #d0471f; } }
+#levels:has(#summit[open]) .k-3, #levels:has(#summit[open], #ridge[open]) .k-2, #levels:has(#summit[open], #ridge[open], #trail[open]) .k-1 { fill: var(--k-on); }
+#levels:has(#summit[open]) .t-3, #levels:has(#ridge[open]) .t-2, #levels:has(#trail[open]) .t-1, #levels:has(#valley[open]) .t-0 { fill: #ffc983; }
+.climb a { position: absolute; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: 999px; background: var(--menu); box-shadow: 0 8px 22px -8px rgb(4 9 22 / 0.55); color: var(--text); font: 600 1rem/1.2 var(--display); letter-spacing: -0.015em; text-decoration: none; white-space: nowrap; }
+.climb a small { color: var(--muted); font: 400 0.9375rem var(--body); font-variant-numeric: tabular-nums; }
+.climb a.on { background: #ffc983; color: #0e1a33; } .climb a.on small { color: #3c3420; }
+@media (hover: hover) { .climb a:not(.on):hover { background: var(--menu-over, var(--surface)); text-decoration: underline; text-underline-offset: 0.2em; } }
+.at-summit { top: 7%; left: 62%; } .at-ridge { top: 35%; left: 4%; } .at-trail { top: 54%; right: 4%; } .at-valley { bottom: 5%; left: 38%; }
+@media (max-width: 56.25em) { .climb { position: relative; top: 0; } }
+@media (max-width: 30em) { .climb a { min-height: 38px; padding: 0 13px; font-size: 0.9375rem; } .climb svg { width: 118%; margin-inline: -9%; } }
+@media (forced-colors: active) { .climb a.on, .marks a.on { outline: 2px solid Highlight; } .climb :is(.k-1, .k-2, .k-3) { stroke: CanvasText; } }
+
 /* ---- A page that comes from the copy this device keeps (camp.js): it says of which day, before anything else. */
 .section.kept { padding-block: 24px 20px; } .sheet .kept { grid-column: 1 / -1; margin-top: 24px; }
 .kept-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 22px; border: 1px solid var(--risk); border-radius: 22px; }

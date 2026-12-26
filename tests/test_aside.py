@@ -7,9 +7,10 @@ import unittest
 from pathlib import Path
 
 from tests import builders  # noqa: F401  (puts tools/ on the path)
-from tests.test_site import LIBRARY, Building, app
+from tests.test_site import LIBRARY, Building, app, file
 
 import aside
+import aside_page
 import expected
 
 COMMON = {"schema": 1, "name": "Lantern", "summary": "Lights a lamp from afar", "reviewed": "2026-12-20"}
@@ -162,6 +163,18 @@ class Pages(Building):
         for one in ('id="lamp-deck"', "Depuis le magasin de Decky", "Administrateur (root)", "releases/download/v1/lamp-1.zip"):
             self.assertIn(one, page)
         self.assertIn("companions/deck/system/", "".join(gzip.decompress(path.read_bytes()).decode() for path in self.out.glob("sitemap-*.xml.gz")))
+
+    def test_the_first_devices_are_shown_and_the_others_lead_to_theirs(self):
+        kinds = {"n3ds": "cia", "wiiu": "wuhb", "wii": "dol", "psp": "pbp", "vita": "vpk", "ps5": "elf"}
+        keys = ("switch", *kinds)
+        self.assertGreater(len(keys), aside_page.FEW)
+        apps = [app("lamp-switch"), *(app(f"lamp-{key}", file(key, None, kind=kind, programs=[], opened=True)) for key, kind in kinds.items())]
+        mates = [aside.facts("companions", {**MATE, "id": f"mate-{key}", "name": f"Mate {key}", "serves": [key]}, answer(MATE, release()))[0] for key in keys]
+        page = (self.build(*apps, companions=mates) / "companions" / "index.html").read_text(encoding="utf-8")
+        shown, more = [key for key in keys if f'id="mate-{key}"' in page], page.split('class="aside-devices"')[1].split("</ul>")[0]
+        self.assertEqual(len(shown), aside_page.FEW)
+        for key in set(keys) - set(shown):
+            self.assertIn(f'companions/{key}/"', more)
 
     def test_the_lab_downloads_nothing(self):
         page = self.read("lab/index.html")

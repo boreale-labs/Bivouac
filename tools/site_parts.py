@@ -102,6 +102,14 @@ def lately(apps: list, console: str = "") -> list:
     return by_popularity(recent) + latest[len(recent):]
 
 
+def categories(apps: list, catalog: dict) -> list:
+    """[(category, its homebrews)] in the order of their names in the page's language."""
+    found = {}
+    for app in sorted(apps, key=lambda app: app["name"].lower()):
+        found.setdefault(app["category"], []).append(app)
+    return sorted(found.items(), key=lambda one: catalog.get(f"cat_{one[0]}", one[0]).lower())
+
+
 def downloads(app: dict) -> int:
     return (app.get("life") or {}).get("downloads") or 0
 
@@ -172,10 +180,10 @@ def limits(file: dict, catalog: dict) -> str:
     return catalog["fw_short"].replace("{range}", f"{low} – {high}" if low and high else f"≥\u00a0{low}" if low else f"≤\u00a0{high}")
 
 
-def fold(name: str, title: str, body: str, gist: str = "", lede: str = "", wide: bool = False, opened: bool = False) -> str:
-    """A part of a sheet: one line, its name and `gist`, what it comes to; it opens on the rest."""
+def fold(name: str, title: str, body: str, gist: str = "", lede: str = "", wide: bool = False, opened: bool = False, level: int = 2, among: str = "") -> str:
+    """A part of a page: one line, its name and `gist`, what it comes to; it opens on the rest. Of those with the same `among`, one is open at a time."""
     said_first = f'<div class="fold-lede">{lede}</div>' if lede else ""
-    return (f'<details class="fold" id="{name}"{" open" if opened else ""}><summary><h2>{title}</h2>{f"""<span class="gist">{gist}</span>""" if gist else ""}</summary>'
+    return (f'<details class="leaf" id="{name}"{f' name="{among}"' if among else ""}{" open" if opened else ""}><summary><h{level}>{title}</h{level}>{f"""<span class="gist">{gist}</span>""" if gist else ""}</summary>'
             f'<div class="fold-in{" wide" if wide else ""}">{said_first}<div class="fold-body">{body}</div></div></details>')
 
 

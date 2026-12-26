@@ -51,7 +51,7 @@ class Shown(Building):
         page = self.sheet(app(threads=[NAMED, {**NAMED, "url": "https://example.org/x"}]))
         self.assertIn(f'<a href="{URL}" lang="und" rel="noreferrer">Lamp &lt;a light&gt;</a>', page)
         self.assertIn("The author's thread", page)
-        self.assertRegex(page, r'<details class="fold" id="threads"><summary><h2>[^<]+</h2><span class="gist">GBAtemp</span></summary>')
+        self.assertRegex(page, r'<details class="leaf" id="threads"><summary><h2>[^<]+</h2><span class="gist">GBAtemp</span></summary>')
         self.assertNotIn("example.org/x", page)
 
     def test_nothing_without_one(self):

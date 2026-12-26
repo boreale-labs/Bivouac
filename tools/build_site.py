@@ -31,6 +31,7 @@ import card_page  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
+import how_page  # noqa: E402
 import open_data  # noqa: E402
 import own_source  # noqa: E402
 import quality  # noqa: E402
@@ -49,13 +50,12 @@ import sheet_page  # noqa: E402
 import sky_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, STATES, by_popularity, day, form, lately, listing, lit, on, state, text  # noqa: E402
+from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, by_popularity, categories, day, form, lately, listing, lit, on, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
 FIRST = 40                  # rows a console's list has in the page; the rest is in rows.json (lists.py)
 BEGIN = 5                   # rows before "where to begin", which a list gives way to once something is asked of it
-TENTS = 24                  # at most, for a category of the camp
 MANY = 60                   # homebrews from which the languages are built side by side
 PATHS = 1500                # in one sitemap, each in every language
 NEW = 4                     # homebrews of each console on the home page
@@ -97,14 +97,6 @@ def read(data: Path) -> dict:
 
 # ---- The lists.
 
-def categories(apps: list, catalog: dict) -> list:
-    """[(category, its homebrews)] in the order of their names in the page's language."""
-    found = {}
-    for app in sorted(apps, key=lambda app: app["name"].lower()):
-        found.setdefault(app["category"], []).append(app)
-    return sorted(found.items(), key=lambda one: catalog.get(f"cat_{one[0]}", one[0]).lower())
-
-
 def needs(apps: list, catalog: dict, home: str) -> str:
     """What a newcomer may want to do. Each leads to its category on the console chosen (site.js), the first one here."""
     first, lines = next(iter(CONSOLES)), []
@@ -114,17 +106,6 @@ def needs(apps: list, catalog: dict, home: str) -> str:
             lines.append(f'<li data-category="{category}" data-counts="{attribute(json.dumps(counts))}"{"" if counts[first] else " hidden"}><a href="{home}apps/?category={category}">'
                          f'{art.tile(category)}<span>{catalog[f"need_{category}"]}</span><small>{counts[first]}</small></a></li>')
     return f'<ul class="needs">{"".join(lines)}</ul>'
-
-
-def rows_of_tents(apps: list, console: str, catalog: dict, home: str) -> str:
-    """A console's camp: a place on the shore for each category, a tent for each homebrew."""
-    places = []
-    for category, inside in categories(apps, catalog):
-        tents = "".join(art.small(lit(app, console), sum(map(ord, app["id"])) % 3) for app in inside[:TENTS])
-        bright = catalog["camp_lit"].replace("{n}", str(sum(lit(app, console) for app in inside)))
-        places.append(f'<li class="place n-{min(len(inside), 12)}"><a href="{home}apps/{console}/?category={category}"><span class="tents">{tents}</span>'
-                      f'<strong>{catalog.get(f"cat_{category}", category)}</strong> <span class="count">{len(inside)}<span class="sr">, {bright}</span></span></a></li>')
-    return f'<h3 class="camp-name">{CONSOLES[console]}</h3><ul class="camp">{"".join(places)}</ul>'
 
 
 def by_console(apps: list, language: str, catalog: dict, known: dict, home: str) -> str:
@@ -159,13 +140,8 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
         "new": by_console(apps, language, catalog, known, home),
         "needs": needs(apps, catalog, home), "mine": attribute(catalog["mine_new"]),
         "start": landscape.rows((catalog[f"start_{key}"], catalog[f"start_{key}_text"]) for key in ("open", "cost", "go")),
-        "answers": answers(catalog),
+        "answers": how_page.answers(catalog),
     }
-
-
-def answers(catalog: dict) -> str:
-    """The three words, each with its mark."""
-    return landscape.rows((state(status, catalog), catalog[f"state_{kind}_text"]) for status, kind in STATES.items())
 
 
 def apps_page(index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
@@ -215,20 +191,6 @@ def all_page(index: dict, console: str, catalog: dict, home: str) -> dict:
     }
 
 
-def how_page(index: dict, catalog: dict, home: str) -> dict:
-    apps = index["apps"]
-    camps = [(console, on(apps, console)) for console in MARKED if on(apps, console)]
-    tents = [lit(app, console) for console, inside in camps for app in inside]
-    return {
-        "camp_words": catalog["camp_text"].replace("{n}", f"<b>{sum(tents)}</b>").replace("{total}", str(len(tents))),
-        "camp": art.symbols() + "".join(rows_of_tents(inside, console, catalog, home) for console, inside in camps),
-        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_how"]}</h1>\n    <p class="lede">{catalog["how_lede"]}</p>\n  </section>',
-        "steps": landscape.steps((catalog[f"step_{key}"], catalog[f"step_{key}_text"]) for key in ("take", "open", "compare", "again")),
-        "answers": answers(catalog),
-        "rules": landscape.rows((catalog[f"rule_{key}"], catalog[f"rule_{key}_text"]) for key in ("in", "out", "same")),
-    }
-
-
 def yours_page(index: dict, catalog: dict, home: str) -> dict:
     """For authors: the three requests, and how we know them. The field finds the sheet already there (site.js)."""
     label = attribute(catalog["own_label"])
@@ -267,8 +229,10 @@ def data_page(index: dict, catalog: dict, site: boreale.Site, home: str, root: s
 
 
 def lost_page(catalog: dict, home: str) -> dict:
-    return {"hero": f'<section class="hero hero-inner">\n    <h1>{catalog["lost_title"]}</h1>\n    <p class="lede">{catalog["lost_text"]}</p>\n'
-                    f'    <div class="actions"><a class="button primary" href="{home}">{catalog["lost_back"]}</a><button class="button" type="button" data-find>{catalog["find_all"]}</button></div>\n  </section>'}
+    """The search at hand: search.js puts the address's own word in it. Without a script, it leads to the catalogue."""
+    return {"hero": f'<section class="hero">\n    <h1>{catalog["lost_title"]}</h1>\n    <p class="lede">{catalog["lost_text"]} {catalog["lost_find"]}</p>\n'
+                    f'    <form class="finder lost" role="search" action="{home}apps/"><div class="finder-words">{search_field(catalog)}<button class="button primary" type="submit">{catalog["find_button"]}</button></div></form>\n'
+                    f'    <p class="hero-note"><a class="early" href="{home}">{catalog["lost_back"]}</a></p>\n  </section>\n  ' + landscape.scene(art.lost(), catalog["lost_scene"])}
 
 
 # ---- What they share.
@@ -327,9 +291,11 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         **values, "lang": html_lang(language), "root": root, "home": home, "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": image,
-        "indexing": indexing, "theme": landscape.theme(root if page == "home" else None),
-        "skip": site.skip(catalog), "hero": values["hero"], "sky": values.get("sky") or (landscape.sky() if page == "home" else site.sky()), "audience": site.audience(root),
+        "indexing": indexing, "theme": landscape.theme(root if page in ("home", "lost") else None),
+        "skip": site.skip(catalog), "hero": values["hero"], "sky": values.get("sky") or (landscape.sky() if page in ("home", "lost") else site.sky()), "audience": site.audience(root),
         "styles": "".join(f'<link rel="stylesheet" href="{root}assets/{name}.css">' for name in STYLES.get(page, ())),
+        # What was asked for, before lang.js leads to the same page in the visitor's language.
+        "before": f'<script src="{root}assets/lost.js"></script>\n' if lost and not folder(language) else "",
         "extra": values.get("extra", ""), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
@@ -457,7 +423,7 @@ def in_language(language: str) -> None:
     write("compare", "compare/", lambda home: compare_page.page(index, language, catalog), f'{catalog["cmp_title"]} · Bivouac', catalog["cmp_lede"])
     write("camp", "camp/", lambda home: camp_page.page(index, catalog), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"],
           extra=f'<link rel="manifest" href="{up("camp/")}camp.webmanifest">')
-    write("how", "how/", lambda home: how_page(index, catalog, home), catalog["title_how"], catalog["how_lede"])
+    write("how", "how/", lambda home: how_page.page(index, language, catalog, words, home), catalog["title_how"], catalog["how_lede"])
     write("quality", "quality/", lambda home: quality_page.page(index, catalog, home), catalog["qual_page_title"], catalog["qual_lede"])
     write("data", "data/", lambda home: data_page(index, catalog, site, home, site_parts.site_root(home, language)), f'{catalog["data_title"]} · Bivouac', catalog["open_lede"],
           extra=open_data.dataset(index, language, catalog, site))

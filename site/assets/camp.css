@@ -47,7 +47,7 @@
 [data-page="news"] #choose { padding-bottom: 0; }
 #choose + .section { padding-top: clamp(36px, 4vw, 56px); }
 .news-filters.ready { display: flex; }
-.news-filters .pick { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.news-filters .devices { flex: 1 1 100%; }
 .news-filters .only[hidden] { display: none; }
 .days { display: grid; margin: 28px 0 0; padding: 0; list-style: none; }
 .day { position: relative; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 40px; padding-bottom: 32px; }
@@ -109,7 +109,18 @@
 .arrived { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 2px 20px; margin: 10px 0 0; padding: 0; list-style: none; }
 .tucked > .arrived { margin-top: 0; }
 .arrived a { display: flex; align-items: center; gap: 12px; min-height: 52px; color: var(--text); font-weight: 500; line-height: 1.25; text-decoration: none; }
-.arrived-lists { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 12px 0 0; padding: 0; list-style: none; } .arrived-lists [hidden] { display: none; }
+/* Many on one day: one line, with the devices they are for; then a line for each, its most used and its needs. */
+.wave summary { display: flex; align-items: center; cursor: pointer; list-style: none; } .wave summary::-webkit-details-marker { display: none; }
+.wave summary::after { content: ""; flex: none; width: 8px; height: 8px; margin: -4px 6px 0 auto; border: solid var(--muted); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate 0.2s; }
+.wave [open] > summary::after, .wave[open] > summary::after { margin-top: 4px; rotate: 225deg; }
+.wave > summary { flex-wrap: wrap; gap: 6px 24px; min-height: 52px; padding-right: 28px; position: relative; } .wave > summary::after { position: absolute; top: 24px; right: 0; }
+.wave-on { display: inline-flex; align-items: center; gap: 12px; } .wave-on .dv { width: 36px; height: 24px; } .wave-on small { color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.wave-devices { margin: 8px 0 0; padding: 0; list-style: none; } .wave-devices > li { border-top: 1px solid var(--line); } :is(.wave-devices > li, .wave-needs)[hidden] { display: none; }
+.wave-devices summary { gap: 14px; min-height: 60px; font-weight: 600; } .wave-devices summary .dv { width: 46px; height: 30px; } .wave-devices summary small { color: var(--muted); font-weight: 400; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.wave-in { padding: 0 0 22px 60px; } .wave-in .arrived { margin-top: 0; } .wave-in .button { margin-top: 18px; }
+.wave-needs { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 10px 0 0; padding: 0; list-style: none; } .wave-needs a { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; color: var(--link); font-weight: 500; text-decoration: none; } .wave-needs small { color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+@media (hover: hover) { .wave-needs a:hover, .wave > summary:hover h4, .wave-devices summary:hover > span { text-decoration: underline; text-underline-offset: 0.2em; } }
+@media (max-width: 37.5em) { .wave-in { padding-left: 0; } }
 .arrived span { min-width: 0; overflow-wrap: anywhere; }
 :is(.arrived, .turns) .tile { width: 36px; height: 36px; padding: 3px; border-radius: 10px; } :is(.arrived, .turns) .tile.logo { padding: 0; }
 @media (hover: hover) { .arrived a:hover span, .turns a:hover { text-decoration: underline; text-underline-offset: 0.2em; } }
@@ -122,6 +133,8 @@
 .turn-what { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
 .turn-what .level { color: var(--text); }
 @media (max-width: 30em) { .arrived { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; } }
+@media (max-width: 23em) { .wave-on.wave-on { gap: 6px; } .wave-on .dv { width: 28px; height: 18px; } }
+@media (max-width: 30em) { .wave-in .arrived { gap: 2px 10px; font-size: 0.9375rem; } .wave-in .arrived a { gap: 9px; } }
 .news-notes { position: relative; }
 .news-notes summary { position: relative; display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; cursor: pointer; }
 .news-notes .notes { margin: 4px 0 10px; padding-left: 18px; border-left: 2px solid var(--line); color: var(--text); overflow-wrap: anywhere; }

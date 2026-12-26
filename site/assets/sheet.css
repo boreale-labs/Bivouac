@@ -168,45 +168,9 @@ html:has(.at-hand) { scroll-padding-top: calc(var(--top) + 76px); }
 @media (prefers-reduced-motion: reduce) { .at-hand { transition: none; } }
 @media print { .at-hand { display: none; } }
 
-/* ---- Its parts: a line for each, its name and what it comes to; it opens on the rest. */
-.fold { border-top: 1px solid var(--line); }
-.fold:last-child { border-bottom: 1px solid var(--line); }
-.section .fold + .fold, .section .fold:first-child { margin-top: 0; }
-[data-page="sheet"] .fold > summary { display: grid; position: relative; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4px clamp(40px, 6vw, 88px); align-items: center; min-height: 72px; padding: 14px 0; font-weight: 400; }
-[data-page="sheet"] .fold > summary h2 { max-width: none; font: 600 1.25rem/1.25 var(--display); letter-spacing: -0.025em; }
-[data-page="sheet"] .fold > summary::after { position: absolute; top: calc(50% - 4px); right: 6px; }
-.gist { min-width: 0; padding-right: 40px; overflow: hidden; color: var(--muted); font-size: 1.0625rem; line-height: 1.4; text-overflow: ellipsis; white-space: nowrap; }
-.gist .crests { margin-block: 2px; }
-@media (hover: hover) { .fold > summary:hover h2 { text-decoration: underline; text-decoration-color: var(--edge); text-decoration-thickness: 2px; text-underline-offset: 0.2em; } }
-.fold-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(40px, 6vw, 88px); padding: 10px 0 48px; }
-.fold-lede { display: grid; gap: 14px; align-content: start; }
-.fold-lede p { max-width: 48ch; color: var(--muted); font-size: 1.0625rem; }
-.fold-lede strong { color: var(--text); font-weight: 600; }
-.fold-lede a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
-.fold-body { grid-column: 2; min-width: 0; }
-.fold-body > * + * { margin-top: 20px; }
-.fold-in.wide { grid-template-columns: minmax(0, 1fr); }
-.wide > .fold-body { grid-column: 1; }
 .wide .life + .life-facts { margin-top: 36px; }
-.fold .rows > div:first-child { border-top: 0; padding-top: 0; }
-.fold .rows > div:last-child { border-bottom: 0; }
 .reaches { display: grid; gap: 8px; padding-top: 16px; }
 .reaches .touch { margin-top: 20px; }
-@media (max-width: 47.5em) {
-  [data-page="sheet"] .fold > summary { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 2px; min-height: 68px; padding: 11px 32px 11px 0; }
-  [data-page="sheet"] .fold > summary h2 { font-size: 1.125rem; }
-  .gist { padding: 0; font-size: 1rem; }
-  .fold-in { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 6px 0 36px; }
-  .fold-body { grid-column: 1; }
-}
-/* It opens as a drawer does, where the browser knows how. */
-@media (prefers-reduced-motion: no-preference) {
-  @supports (interpolate-size: allow-keywords) {
-    .fold { interpolate-size: allow-keywords; }
-    .fold::details-content { block-size: 0; overflow: clip; transition: block-size 0.3s cubic-bezier(0.3, 0, 0.1, 1), content-visibility 0.3s allow-discrete; }
-    .fold[open]::details-content { block-size: auto; }
-  }
-}
 
 /* The first block, when there is no capture before it. */
 [data-page="sheet"] main > .section:first-child:not(.shots) { padding-top: clamp(44px, 5vw, 72px); }

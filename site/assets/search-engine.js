@@ -249,3 +249,71 @@ export function reason(app, words) {
   const has = (text) => marked(text, words).some(([, found]) => found);
   return has(app.name) || has(app.author) || has(app.summary) ? "" : app.features.find(has) ?? "";
 }
+
+/** The two letters of each pair in a word: how near two words are when more than a slip parts them. */
+const pairs = (word) => new Set(Array.from({ length: word.length - 1 }, (_, at) => word.slice(at, at + 2)));
+const alike = (a, b) => { const one = pairs(a), other = pairs(b); return one.size + other.size ? 2 * [...one].filter((pair) => other.has(pair)).length / (one.size + other.size) : 0; };
+
+/** The index's words nearest to one it does not have, as their authors write them: the closest first, then the most used. */
+function nearest(ready, term) {
+  if (CJK.test(term) || term.length < 3) return [];
+  const most = Math.min(3, Math.max(1, Math.round(term.length / 3)));
+  const found = [];
+  for (const [word, places] of ready.vocabulary) {
+    if (word.length < 3 || word === term) continue;
+    const far = apart(term, word, most);
+    if (far > most || (far > 1 && alike(term, word) < 0.4)) continue;
+    let same = 0;
+    while (same < term.length && word[same] === term[same]) same++;
+    // One name used by millions, or a word that many share.
+    const use = Math.log10(places.reduce((sum, place) => sum + 1 + ((place & 3) === NAME ? ready.apps[place >> 2].downloads : 0), 0));
+    found.push({ word, places, cost: far * 2 + (same ? -same / 2 : 1.5) - use / 4 });
+  }
+  return found.sort((a, b) => a.cost - b.cost).filter((one, _, [best]) => one.cost <= best.cost + 1.5).slice(0, 6).map(({ word, places }) => {
+    const whole = places.map((place) => ready.apps[place >> 2]).filter((app) => app.plain === word).sort((a, b) => b.downloads - a.downloads)[0];
+    if (whole) return whole.name;
+    for (const place of places) {
+      const app = ready.apps[place >> 2];
+      const written = `${app.summary} ${app.features.join(" ")} ${app.name}`.match(/[\p{L}\p{N}\p{M}]+/gu)?.find((one) => plain(one) === word);
+      if (written) return written === written.toUpperCase() ? written : written.toLowerCase();
+    }
+    return word;
+  });
+}
+
+/**
+ * What to try when nothing has every word asked. `words`: the same query spelled as the index does, up to three, each with
+ * an answer. `needs`: the categories nearest to it, by their own words, else by what those answers are for.
+ */
+export function rescue(ready, query, console = "") {
+  const asked = terms(query);
+  const right = asked.filter((term) => ready.vocabulary.has(term) || (term.length > 3 && [...ready.vocabulary.keys()].some((word) => word.startsWith(term))));
+  const wrong = asked.filter((term) => !right.includes(term)), tried = new Map();
+  if (wrong.length) {
+    const near = wrong.map((term) => nearest(ready, term));
+    for (let at = 0; at < 6 && tried.size < 3; at++) {
+      // The next spelling of the first wrong word, with the best of the others. One that nothing is like is left out.
+      const first = near.findIndex((one) => one.length);
+      if (first < 0 || !near[first][at]) break;
+      const said = [...asked].map((term) => (right.includes(term) ? term : near[wrong.indexOf(term)][wrong.indexOf(term) === first ? at : 0])).filter(Boolean).join(" ");
+      const answer = search(ready, said, console);
+      if (answer.apps.length && !answer.close && plain(said) !== plain(query) && ![...tried.keys()].some((one) => plain(one) === plain(said))) tried.set(said, answer);
+    }
+  }
+  // The words are right but nothing has them all: each one alone.
+  if (!tried.size && asked.length > 1) {
+    for (const term of asked) {
+      const said = right.includes(term) ? term : nearest(ready, term)[0], answer = said && !EMPTY.has(plain(said)) && search(ready, said, console);
+      if (answer?.apps.length && !answer.close && tried.size < 3) tried.set(said, answer);
+    }
+  }
+  const scores = new Map();
+  for (const need of ready.near) {
+    const held = [...new Set([...parts(need.about), ...parts(need.more)])].filter((word) => word.length > 2 && !EMPTY.has(word));
+    const score = Math.max(0, ...asked.filter((term) => term.length > 2).flatMap((term) => held.map((word) => (word.startsWith(term) || (word.length > 3 && term.startsWith(word)) ? 1 : alike(term, word)))));
+    if (score >= 0.6) scores.set(need.key, score);
+  }
+  const [best] = tried.values();
+  if (!scores.size && best) for (const app of best.apps.slice(0, 5)) scores.set(app.category, (scores.get(app.category) ?? 0) + 1);
+  return { words: [...tried.keys()], apps: best?.apps ?? [], lit: best?.words ?? new Set(), needs: [...scores].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([key]) => key) };
+}

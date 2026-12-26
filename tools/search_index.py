@@ -13,6 +13,7 @@ import json
 import re
 from pathlib import Path
 
+import devices
 import quality
 import site_art as art
 from boreale_site import attribute, html_lang
@@ -22,7 +23,7 @@ from starting import STARTS
 SCHEMA = 1
 PURPOSES = Path(__file__).resolve().parent.parent / "site" / "purposes"
 # What the search says, besides the names and the grades.
-WORDS = ("find_consoles", "find_other", "find_close", "find_none", "find_order", "find_missing",
+WORDS = ("find_consoles", "find_other", "find_close", "find_none", "find_order", "find_missing", "find_mean", "find_near", "find_all_needs",
          "find_move", "find_open", "find_leave", "found", "needs_title", "none_title", "s_rest", "console_all", "qual_word")
 
 # What a homebrew changes on the console (a sheet's `touches`), where people ask for it by a word its author does not write: seek_<what>.
@@ -62,6 +63,7 @@ def facts(index: dict) -> dict:
     uses = sorted({one for app in apps for one in app.get("purposes") or []})
     kept = sorted({app["category"] for app in apps})
     return {"schema": SCHEMA, "stamp": stamp(apps), "consoles": {key: name for key, name in CONSOLES.items() if on(apps, key)},
+            "devices": {"": devices.ALL, **{key: devices.DRAWN.get(key, devices.OTHER) for key in CONSOLES if on(apps, key)}},
             "categories": {key: art.TILES.get(key, art.TILES["system"]) for key in kept}, "purposes": uses,
             "apps": [[app["id"], app["name"], app["repository"]["name"].split("/")[0], app["category"], picture(app),
                       {file["console"]: STATES.get(file["status"], "") for file in app["files"]}, quality.grade(app), int(bool(quality.deep(app))), order(app) % 10,
