@@ -40,7 +40,9 @@ jobs:
       # The sheets are one page, and the authors another, drawn as many times as
       # there are of them: a few, one for each answer, rather than all in fifteen languages.
       skip: '["app", "author"]'
-      extra: '["app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/", "compare/#switch=jksv,checkpoint,edizon", "de/compare/#switch=horizon-oc,sys-clk"]'
+      # The companions' pages, one for each device and purpose, are drawn as one too.
+      skip_page: '["companions/*/", "*/companions/*/"]'
+      extra: '["companions/xbox360/", "companions/deck/", "companions/deck/system/", "ru/companions/ps3/", "ja/companions/deck/", "app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/", "compare/#switch=jksv,checkpoint,edizon", "de/compare/#switch=horizon-oc,sys-clk"]'
       wide: '["", "apps/"]'
       axe_english: true
       browsers: '["chromium", "webkit"]'
