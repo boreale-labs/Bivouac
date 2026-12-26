@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kameo-nx",
+  "name": "Kameo",
+  "summary": "Plays Kameo: Elements of Power with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1445599174,
+    "name": "ChanseyIsTheBest/kameo-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kameo-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Kameo: Elements of Power (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

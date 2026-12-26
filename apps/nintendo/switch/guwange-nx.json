@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "guwange-nx",
+  "name": "Guwange",
+  "summary": "Plays Guwange with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1429469799,
+    "name": "ChanseyIsTheBest/guwange-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "guwange.nro"
+    }
+  ],
+  "needs": "Your own copy of Guwange (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

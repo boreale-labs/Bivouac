@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cvhd-nx",
+  "name": "Castlevania: Harmony of Despair",
+  "summary": "Plays Castlevania: Harmony of Despair with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1428010334,
+    "name": "rashevskyv/cvhd-recomp"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cvhd-*-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of Castlevania: Harmony of Despair (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

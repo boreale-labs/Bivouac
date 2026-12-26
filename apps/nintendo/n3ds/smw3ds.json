@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "smw3ds",
+  "name": "smw3ds",
+  "summary": "Plays Super Mario World with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1473484840,
+    "name": "VibeMonkey999/smw3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "kind": "cia",
+      "file": "smw3ds.cia"
+    }
+  ],
+  "needs": "Your own copy of Super Mario World (Super Nintendo)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

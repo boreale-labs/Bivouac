@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "hexichd-nx",
+  "name": "Hexic HD",
+  "summary": "Plays Hexic HD with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1445249779,
+    "name": "ChanseyIsTheBest/hexichd-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hexichd-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Hexic HD (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

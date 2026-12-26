@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "masseffect-nx",
+  "name": "Mass Effect",
+  "summary": "Plays Mass Effect with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1404469615,
+    "name": "nebadasSwifty/masseffect-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "masseffect-nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "masseffect-nx-switch2.nro"
+    }
+  ],
+  "needs": "Your own copy of Mass Effect (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

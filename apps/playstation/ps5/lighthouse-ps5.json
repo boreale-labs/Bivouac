@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lighthouse-ps5",
+  "name": "Lighthouse for PS5",
+  "summary": "Plays Banjo-Kazooie with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1492822764,
+    "name": "feliperugai/lighthouse-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "lighthouse-ps5-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Banjo-Kazooie (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

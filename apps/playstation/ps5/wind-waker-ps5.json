@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wind-waker-ps5",
+  "name": "The Wind Waker",
+  "summary": "Plays The Legend of Zelda: The Wind Waker with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1415749885,
+    "name": "griches/PS5_SwitchWaker"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "WindWaker-PS5-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: The Wind Waker (GameCube)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

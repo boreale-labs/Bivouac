@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cbfd-ps5",
+  "name": "Conker's Bad Fur Day",
+  "summary": "Plays Conker's Bad Fur Day with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1451312054,
+    "name": "Samclay8/CBFD-Recompiled-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "PPSA64065.zip"
+    }
+  ],
+  "needs": "Your own copy of Conker's Bad Fur Day (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wolfenstein-nx",
+  "name": "Wolfenstein",
+  "summary": "Plays Wolfenstein (2009) with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1452347821,
+    "name": "ipungsx/wolfensteinX360-Port-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "wolfenstein_v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Wolfenstein (2009) (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

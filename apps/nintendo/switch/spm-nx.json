@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "spm-nx",
+  "name": "Super Paper Mario",
+  "summary": "Plays Super Paper Mario with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1440377260,
+    "name": "Eladerino/spm-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "spm-nx-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Super Paper Mario (Wii)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

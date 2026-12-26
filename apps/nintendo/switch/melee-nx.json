@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "melee-nx",
+  "name": "Melee NX",
+  "summary": "Plays Super Smash Bros. Melee with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1374728380,
+    "name": "KawaiiBunga/Melee-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "melee-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Super Smash Bros. Melee (GameCube)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

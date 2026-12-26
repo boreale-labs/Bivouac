@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ctr-3d",
+  "name": "CTR-3D",
+  "summary": "Plays Crash Team Racing with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1373315987,
+    "name": "zando95/CTR-3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "kind": "cia",
+      "file": "ctr_native-*.cia"
+    }
+  ],
+  "needs": "Your own copy of Crash Team Racing (PlayStation)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

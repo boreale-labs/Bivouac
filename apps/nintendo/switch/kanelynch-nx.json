@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kanelynch-nx",
+  "name": "Kane & Lynch: Dead Men",
+  "summary": "Plays Kane & Lynch: Dead Men with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1488151739,
+    "name": "iqbalriz/kanelynch-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kanelynch-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Kane & Lynch: Dead Men (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

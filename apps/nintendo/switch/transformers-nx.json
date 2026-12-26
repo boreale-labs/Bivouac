@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "transformers-nx",
+  "name": "Transformers: The Game",
+  "summary": "Plays Transformers: The Game with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1503297204,
+    "name": "iqbalriz/transformers-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "transformers-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Transformers: The Game (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

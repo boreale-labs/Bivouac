@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "roadrash-jailbreak-nx",
+  "name": "Road Rash: Jailbreak",
+  "summary": "Plays Road Rash: Jailbreak with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1497031512,
+    "name": "toxicUnicorn/roadrash-jailbreak-decomp"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "RoadRashJailbreak-Switch-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Road Rash: Jailbreak (PlayStation)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

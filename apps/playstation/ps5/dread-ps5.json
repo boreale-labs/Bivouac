@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "dread-ps5",
+  "name": "Metroid Dread",
+  "summary": "Plays Metroid Dread with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1509582105,
+    "name": "ayanemran/dread-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "Dread-PS5-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Metroid Dread (Switch)",
+  "warns": [
+    "game",
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

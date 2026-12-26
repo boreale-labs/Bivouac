@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sc5p2-nx",
+  "name": "Space Channel 5 Part 2",
+  "summary": "Plays Space Channel 5 Part 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1424334751,
+    "name": "TopTools69/sc5p2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sc5p2.nro"
+    }
+  ],
+  "needs": "Your own copy of Space Channel 5 Part 2 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cod1-nx",
+  "name": "Call of Duty",
+  "summary": "Plays Call of Duty (2003) with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1436372098,
+    "name": "cznn999/cod-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cod1.nro"
+    }
+  ],
+  "needs": "Your own copy of Call of Duty (2003) (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

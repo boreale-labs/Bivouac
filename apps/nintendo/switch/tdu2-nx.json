@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tdu2-nx",
+  "name": "Test Drive Unlimited 2",
+  "summary": "Plays Test Drive Unlimited 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1510798548,
+    "name": "YottaImoto/TDU2-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TDU2-NX-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Test Drive Unlimited 2 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

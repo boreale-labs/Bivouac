@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rondo-nx",
+  "name": "Rondo of Blood",
+  "summary": "Plays Castlevania: Rondo of Blood with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1432667121,
+    "name": "FurryLilManChild/rondo-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "rondo-nx-v*-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of Castlevania: Rondo of Blood (PC Engine)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

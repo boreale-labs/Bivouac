@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crimsonskies-ps5",
+  "name": "Crimson Skies",
+  "summary": "Plays Crimson Skies: High Road to Revenge with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1507651529,
+    "name": "thesmokesession-bit/crimsonskies-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "CrimsonSkies-PS5-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Crimson Skies: High Road to Revenge (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

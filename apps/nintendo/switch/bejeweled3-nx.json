@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bejeweled3-nx",
+  "name": "Bejeweled 3",
+  "summary": "Plays Bejeweled 3 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1429162224,
+    "name": "ChanseyIsTheBest/bejeweled3-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bejeweled3.nro"
+    }
+  ],
+  "needs": "Your own copy of Bejeweled 3 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "peggle2-nx",
+  "name": "Peggle 2",
+  "summary": "Plays Peggle 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1418678740,
+    "name": "ChanseyIsTheBest/peggle2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "peggle2.nro"
+    }
+  ],
+  "needs": "Your own copy of Peggle 2 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

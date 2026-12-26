@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "feedingfrenzy-nx",
+  "name": "Feeding Frenzy",
+  "summary": "Plays Feeding Frenzy with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1434282595,
+    "name": "ChanseyIsTheBest/feedingfrenzy-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "feedingfrenzy.nro"
+    }
+  ],
+  "needs": "Your own copy of Feeding Frenzy (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

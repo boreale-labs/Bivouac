@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "conker-3ds",
+  "name": "Conker3DSRecomp",
+  "summary": "Plays Conker's Bad Fur Day with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1456625444,
+    "name": "Raihwy3/Conker3DSRecomp"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "kind": "cia",
+      "file": "conker-3ds-recomp-v*.cia"
+    }
+  ],
+  "needs": "Your own copy of Conker's Bad Fur Day (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

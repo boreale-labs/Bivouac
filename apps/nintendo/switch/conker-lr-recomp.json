@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "conker-lr-recomp",
+  "name": "Conker: Live & Reloaded",
+  "summary": "Plays Conker: Live & Reloaded with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1431324263,
+    "name": "rashevskyv/conker-lr-recomp"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "conker-lr-recomp-switch-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Conker: Live & Reloaded (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

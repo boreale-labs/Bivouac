@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dod3-ps5",
+  "name": "Drakengard 3",
+  "summary": "Plays Drakengard 3 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1402608128,
+    "name": "soyjxck/dod3-recomp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "dod3-recomp-v*-ps5.zip"
+    }
+  ],
+  "needs": "Your own copy of Drakengard 3 (PlayStation 3)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

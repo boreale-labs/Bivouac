@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sunshine-ps5",
+  "name": "Super Mario Sunshine",
+  "summary": "Plays Super Mario Sunshine with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1418001242,
+    "name": "griches/PS5_Sunshine"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "Sunshine-PS5-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Super Mario Sunshine (GameCube)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

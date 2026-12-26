@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "katamari-nx",
+  "name": "Beautiful Katamari",
+  "summary": "Plays Beautiful Katamari with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1442331545,
+    "name": "ChanseyIsTheBest/katamari-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "katamari-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Beautiful Katamari (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

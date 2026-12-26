@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sleeping-dogs-x360-nx",
+  "name": "Sleeping Dogs (Xbox 360)",
+  "summary": "Plays Sleeping Dogs with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1475369021,
+    "name": "BanhMi93P/sleeping-dogs-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sleeping-dogs-nx-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Sleeping Dogs (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

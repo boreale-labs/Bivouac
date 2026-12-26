@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "babel-recomp",
+  "name": "Babel Recomp",
+  "summary": "Plays Illusion of Gaia with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1422604862,
+    "name": "mrOt4/babel-recomp"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "babel-recomp-*-switch.zip"
+    },
+    {
+      "console": "n3ds",
+      "kind": "cia",
+      "file": "babel-recomp-*-3ds.zip"
+    },
+    {
+      "console": "vita",
+      "kind": "vpk",
+      "file": "babel-recomp-*-vita.vpk"
+    }
+  ],
+  "needs": "Your own copy of Illusion of Gaia (Super Nintendo)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

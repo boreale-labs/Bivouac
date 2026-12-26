@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "daytona-usa-ps5",
+  "name": "Daytona USA",
+  "summary": "Plays Daytona USA with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1487692763,
+    "name": "JJBurtenshaw/DaytonaUSA-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "daytona-installer-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Daytona USA (arcade)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

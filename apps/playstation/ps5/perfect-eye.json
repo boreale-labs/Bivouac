@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "perfect-eye",
+  "name": "Perfect Eye",
+  "summary": "Plays Perfect Dark, GoldenEye 007 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1424987326,
+    "name": "thesmokesession-bit/perfect-eye"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "PerfectEye-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Perfect Dark, GoldenEye 007 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

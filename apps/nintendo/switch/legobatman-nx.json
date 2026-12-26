@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "legobatman-nx",
+  "name": "LEGO Batman",
+  "summary": "Plays LEGO Batman: The Videogame with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1453118829,
+    "name": "surblazer/legobatman-recomp"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "legobatman-*-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of LEGO Batman: The Videogame (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

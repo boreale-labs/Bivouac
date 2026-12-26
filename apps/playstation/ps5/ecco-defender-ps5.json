@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ecco-defender-ps5",
+  "name": "Ecco the Dolphin",
+  "summary": "Plays Ecco the Dolphin: Defender of the Future with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1422250097,
+    "name": "cherryduck/PS5_EccoDefender"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "kind": "app",
+      "file": "PS5_EccoDefender-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Ecco the Dolphin: Defender of the Future (Dreamcast)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

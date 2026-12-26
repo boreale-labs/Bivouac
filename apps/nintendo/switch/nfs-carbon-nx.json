@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nfs-carbon-nx",
+  "name": "NFS Carbon NX",
+  "summary": "Plays Need for Speed: Carbon with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1424278377,
+    "name": "zofo007/NFS-Carbon-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nfscarbon-[0-9]*[0-9].zip"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed: Carbon (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

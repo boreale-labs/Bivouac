@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "scarface-nx",
+  "name": "Scarface",
+  "summary": "Plays Scarface: The World Is Yours with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1499141720,
+    "name": "VadimVF2312/scarface-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "scarfacenx.nro"
+    }
+  ],
+  "needs": "Your own copy of Scarface: The World Is Yours (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

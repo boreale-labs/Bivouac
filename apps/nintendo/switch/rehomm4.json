@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "rehomm4",
+  "name": "ReHoMM4",
+  "summary": "Plays Heroes of Might and Magic IV with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1463284407,
+    "name": "evilHazzarD/ReHoMM4"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "reHoMM4-v*-switch.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "reHoMM4-v*-switch2.nro"
+    }
+  ],
+  "needs": "Your own copy of Heroes of Might and Magic IV (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

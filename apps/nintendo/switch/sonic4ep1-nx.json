@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sonic4ep1-nx",
+  "name": "Sonic 4: Episode I",
+  "summary": "Plays Sonic the Hedgehog 4: Episode I with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1458207108,
+    "name": "FurryLilManChild/S4ep1-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "S4ep1-nx-*-switch.zip"
+    }
+  ],
+  "needs": "Your own copy of Sonic the Hedgehog 4: Episode I (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

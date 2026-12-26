@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nier-nx",
+  "name": "NieR",
+  "summary": "Plays NieR (2010) with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1471614909,
+    "name": "LoLrD/nier-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nier-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of NieR (2010) (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

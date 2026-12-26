@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fh1-nx",
+  "name": "Forza Horizon",
+  "summary": "Plays Forza Horizon with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1435752503,
+    "name": "KazekiKitten/fh1-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "fh1-nx-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Forza Horizon (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

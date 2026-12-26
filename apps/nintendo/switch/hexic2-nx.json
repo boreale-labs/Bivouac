@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "hexic2-nx",
+  "name": "Hexic 2",
+  "summary": "Plays Hexic 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1445259553,
+    "name": "ChanseyIsTheBest/hexic2-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hexic2-nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Hexic 2 (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

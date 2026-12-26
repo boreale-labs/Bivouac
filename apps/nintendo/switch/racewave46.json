@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "racewave46",
+  "name": "RaceWave46",
+  "summary": "Plays Wave Race 64 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1379514562,
+    "name": "1weell/RaceWave46-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "WaveRace64Recompiled.nro"
+    }
+  ],
+  "needs": "Your own copy of Wave Race 64 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}
