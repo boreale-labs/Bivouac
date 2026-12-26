@@ -305,25 +305,19 @@ def letter(name: str) -> str:
     return first if "A" <= first <= "Z" else "0 – 9"
 
 
-def by_letter(names: list, catalog: dict, looking: str, count: str, sorts: str = "") -> str:
+def by_letter(names: list, catalog: dict, looking: str, count: str, choice: str = "", facts: str = "") -> str:
     """Many names, [(name, its line)] in their order: a field that looks among them (names.js), then a tile for each letter,
     which opens on its own. Each line is in the page: it reads without a script. `looking` is what the field asks for,
-    `count` how what it finds is counted, `sorts` the other orders they can be put in (sorts_of())."""
+    `count` how what it finds is counted. `choice`: the devices to keep the names of one of them, which `facts` says
+    (<facts><console>.json, written once for every language)."""
     letters = {}
     for name, line in names:
         letters.setdefault(letter(name), []).append(line)
     tiles = "".join(f'<details><summary>{key} <small>{len(lines)}</small></summary><ul class="names">{"".join(lines)}</ul></details>' for key, lines in sorted(letters.items()))
     label = html.escape(looking, quote=True)
-    return (f'<div class="by-letter"><form class="names-find" role="search" hidden><div class="filters-words"><input type="search" name="q" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
-            f'spellcheck="false" enterkeyhint="search"></div>{sorts}</form><p class="names-said" role="status" data-found="{html.escape(count, quote=True)}" data-none="{html.escape(catalog["names_none"], quote=True)}"></p>'
+    return (f'<div class="by-letter"{f' data-facts="{facts}"' if facts else ""}><form class="names-find" role="search" hidden>{choice}<div class="filters-words"><input type="search" name="q" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
+            f'spellcheck="false" enterkeyhint="search"></div></form><p class="names-said" role="status" data-found="{html.escape(count, quote=True)}" data-none="{html.escape(catalog["names_none"], quote=True)}"></p>'
             f'<ol class="names names-found" hidden></ol><p class="more-of" hidden><button class="button" type="button">{catalog["s_rest"]}</button></p><div class="letters">{tiles}</div></div>')
-
-
-def sorts_of(catalog: dict, facts: str, orders: dict) -> str:
-    """The orders of names put by letter, as a console's list offers its own: from A to Z first, as the page is written.
-    `orders` is {its name in the address: its words}, `facts` the file that says what each is sorted by."""
-    options = "".join(f'<option value="{key}">{words}</option>' for key, words in orders.items())
-    return f'<label class="sort"><span>{catalog["sort_label"]}</span><select name="sort" data-facts="{facts}"><option value="">{catalog["sort_name"]}</option>{options}</select></label>'
 
 
 def form(template: str, **fields) -> str:
