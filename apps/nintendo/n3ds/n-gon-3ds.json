@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "n-gon-3ds",
+  "name": "n-gon 3DS",
+  "summary": "Platform shooter ruled by physics",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1483025935,
+    "name": "creator1116/n-gon-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "n-gon.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "samorost1-3ds",
+  "name": "Samorost 1 3DS",
+  "summary": "Plays Samorost 1 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1432570805,
+    "name": "Reqrefusion/samorost1-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "samorost1.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Samorost 1 (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openui-3ds",
+  "name": "OpenUI 3DS",
+  "summary": "Shows a language model's answers as screens to touch",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1491496945,
+    "name": "spjoes/openui-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "openui3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-26"
+}

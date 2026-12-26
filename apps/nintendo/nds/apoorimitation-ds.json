@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "apoorimitation-ds",
+  "name": "A Poor Imitation DS",
+  "summary": "Plays one song, to try the Haxe language",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1106330146,
+    "name": "Slushi-Github/APoorImitiation-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "APoorImitationNDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

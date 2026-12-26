@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "nds-bootstrap-dusknight4",
+  "name": "nds-bootstrap (Dusknight4)",
+  "summary": "Runs DS games, with their local play carried over Wi-Fi",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1426313567,
+    "name": "Dusknight4/nds-bootstrap"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-bootstrap-v*.zip",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nds-bootstrap"
+      ],
+      "adds": "Local play carried over Wi-Fi",
+      "quote": "This is a fork for WiFi multiplayer with",
+      "source": "https://github.com/Dusknight4/nds-bootstrap/blob/73672e924126a0ee5c82a4ce8f30db2065f7a285/README.md?plain=1#L2"
+    }
+  ]
+}

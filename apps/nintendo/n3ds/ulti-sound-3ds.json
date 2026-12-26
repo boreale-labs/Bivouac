@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ulti-sound-3ds",
+  "name": "Ulti Sound 3DS",
+  "summary": "Plays music and videos, with an equalizer and covers",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1334515553,
+    "name": "kiingniick/ulti-sound-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ulti-sound-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

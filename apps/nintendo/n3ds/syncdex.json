@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "syncdex",
+  "name": "SyncDex",
+  "summary": "Sends the play history to a phone with a QR code",
+  "category": "games",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1496992764,
+    "name": "luizdanielt/Syncdex"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "syncdex.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Portuguese.",
+  "reviewed": "2026-12-26"
+}

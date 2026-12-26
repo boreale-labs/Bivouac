@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "chatnow-3ds",
+  "name": "ChatNow 3DS",
+  "summary": "Talks with a language model, by text or voice",
+  "category": "network",
+  "purposes": [
+    "language-model",
+    "chat"
+  ],
+  "repository": {
+    "id": 1490380053,
+    "name": "some-3ds-guy/ChatNow-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ChatNow.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "luajit-nds",
+  "name": "LuaJIT REPL for DS",
+  "summary": "Runs lines of Lua typed on the console",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 971013949,
+    "name": "Microeinstein/LuaJIT-NDS-ROM"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "luajit_nitrofs.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

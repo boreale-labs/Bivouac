@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cinedsi",
+  "name": "CineDSi",
+  "summary": "Plays the films and series of a Jellyfin server",
+  "category": "streaming",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1511767119,
+    "name": "Yagami-Murakami/CineDSi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "CineDSi.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

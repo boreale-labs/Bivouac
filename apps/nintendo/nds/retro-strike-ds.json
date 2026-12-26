@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retro-strike-ds",
+  "name": "Retro Strike DS",
+  "summary": "Tactical shooting game between two teams, against bots",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1467016916,
+    "name": "HenriVSL/Retro-Strike-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "retrostrike.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

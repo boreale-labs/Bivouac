@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "soundcloud-ds",
+  "name": "SoundCloud DS",
+  "summary": "Plays the music of SoundCloud",
+  "category": "streaming",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1433506993,
+    "name": "ivnis/soundcloud-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "soundcloud-ds-v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-26"
+}

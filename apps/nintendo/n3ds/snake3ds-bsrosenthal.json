@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snake3ds-bsrosenthal",
+  "name": "Snake3DS",
+  "summary": "The classic snake game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 855433604,
+    "name": "bsrosenthal/Snake3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Snake3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

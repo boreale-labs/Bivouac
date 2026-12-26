@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "checkpoint-erase",
+  "name": "Checkpoint (Akoi89)",
+  "summary": "Backs up and restores saves, and can erase them",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1360695833,
+    "name": "Akoi89/Checkpoint"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Checkpoint.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "checkpoint"
+      ],
+      "adds": "Erasing a save",
+      "quote": "keeps only the 3DS build and adds one feature",
+      "source": "https://github.com/Akoi89/Checkpoint/blob/51ff642580a117ca24bdedc5d8cd380756ad0d66/README.md?plain=1#L3"
+    }
+  ]
+}

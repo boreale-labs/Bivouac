@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-touchcentre",
+  "name": "3DS TouchCentre",
+  "summary": "Trackpad, shortcuts and controller for the computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1484821952,
+    "name": "Aniwyhy/3DS-TouchCentre"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-touchcentre.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

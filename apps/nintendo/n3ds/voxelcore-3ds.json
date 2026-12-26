@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "voxelcore-3ds",
+  "name": "VoxelCore 3DS",
+  "summary": "Builds and digs in a world of blocks",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1312934046,
+    "name": "niazlv/voxelcore-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "voxelcore3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

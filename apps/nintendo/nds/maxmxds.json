@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "maxmxds",
+  "name": "MAXMXDS",
+  "summary": "Mixes music modules on two decks",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1203728619,
+    "name": "merumerutho/MAXMXDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "MAXMXDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

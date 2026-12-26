@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "agent-run-ds",
+  "name": "Agent Run",
+  "summary": "Spy car game seen from above",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1424719764,
+    "name": "williammorgansgrokbot/agent-run"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "agentrun.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

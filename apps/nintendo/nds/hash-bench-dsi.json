@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hash-bench-dsi",
+  "name": "hash-bench-dsi",
+  "summary": "Measures how fast the console computes checksums",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1237326003,
+    "name": "dmang-dev/hash-bench-dsi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "hash-bench-dsi.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

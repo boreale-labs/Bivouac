@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsi-desktop",
+  "name": "DSi Desktop",
+  "summary": "Small desktop with files, notes, games and music",
+  "category": "system",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1478421054,
+    "name": "masonostie-oss/dsi-desktop"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-desktop.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

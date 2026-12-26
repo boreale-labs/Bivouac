@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pandaflow-en",
+  "name": "PandaFlow (English)",
+  "summary": "Plays music with covers and lyrics, lid closed too",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1400292995,
+    "name": "gezawatt/PandaFlow"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pandaflow.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tempad-3ds",
+  "name": "TemPad 3DS",
+  "summary": "The time device of the Loki series, as a toy",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1426340523,
+    "name": "Zanchizz/tempad-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tempad-3ds_*.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

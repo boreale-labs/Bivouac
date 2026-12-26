@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "candles3ds",
+  "name": "Candles 3DS",
+  "summary": "Lights a candle that also shows on a website",
+  "category": "network",
+  "repository": {
+    "id": 1485969324,
+    "name": "lucasAnni/candles3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "candles3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

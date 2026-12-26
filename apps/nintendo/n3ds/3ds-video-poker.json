@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "3ds-video-poker",
+  "name": "3DS Video Poker",
+  "summary": "Video poker",
+  "category": "games",
+  "repository": {
+    "id": 965385409,
+    "name": "mpgiii/3ds-video-poker"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-video-poker.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

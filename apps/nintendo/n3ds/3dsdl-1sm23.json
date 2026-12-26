@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dsdl-1sm23",
+  "name": "3dsDL (1sm23)",
+  "summary": "Downloads files from a link, a QR code or a phone",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1430548445,
+    "name": "1sm23/3dsDL"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsDL.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

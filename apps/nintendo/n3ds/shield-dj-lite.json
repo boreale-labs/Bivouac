@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shield-dj-lite",
+  "name": "Shield DJ Lite",
+  "summary": "Plays MP3 music, with its speed, pitch and bass to adjust",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1420422696,
+    "name": "Shield-77/Shield-DJ-Lite"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ShieldDJLite.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in French.",
+  "reviewed": "2026-12-26"
+}

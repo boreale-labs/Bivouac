@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "neonvalley3ds",
+  "name": "NeonValley3DS",
+  "summary": "Port of the phone game Neon Valley",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1343973262,
+    "name": "Cracko298/NeonValley3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "NeonValley3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

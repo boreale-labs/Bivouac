@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "spotify3ds-gokhancode",
+  "name": "Spotify3DS (gokhancode)",
+  "summary": "Controls Spotify, with covers and your library",
+  "category": "streaming",
+  "purposes": [
+    "music-player",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1333169525,
+    "name": "gokhancode/spotify3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Spotify3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "spotify3ds"
+      ],
+      "adds": "Lyrics in time with the music",
+      "quote": "This fork adds",
+      "source": "https://github.com/gokhancode/spotify3ds/blob/7ae7e7f3339cf6d41b2ad87cf96d80dbfe9faa88/README.md?plain=1#L28"
+    }
+  ]
+}

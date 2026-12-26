@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gba-bgm-player",
+  "name": "GBA BGM Player",
+  "summary": "Plays the music of the GBA cartridge in the console",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1498574685,
+    "name": "soraxiom-source/gba-bgm-player"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gbabgm.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its interface is in Japanese.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

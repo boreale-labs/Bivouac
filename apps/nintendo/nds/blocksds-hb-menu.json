@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blocksds-hb-menu",
+  "name": "Homebrew Menu (BlocksDS)",
+  "summary": "Homebrew menu for flashcards",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 631149675,
+    "name": "lifehackerhansol/blocksds-hb-menu"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "hbmenu.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

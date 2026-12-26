@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dslibris-eonaho",
+  "name": "3dslibris (eoNaho)",
+  "summary": "Reads books and manga",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1447105832,
+    "name": "eoNaho/3dslibris"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dslibris.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

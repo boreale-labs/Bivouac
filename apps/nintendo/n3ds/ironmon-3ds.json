@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ironmon-3ds",
+  "name": "Ironmon 3DS",
+  "summary": "Plays Pokémon by the Ironmon rules, with its tracker",
+  "category": "games",
+  "purposes": [
+    "pokemon-tools",
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1505126420,
+    "name": "Jotunn-Kol/ironmon-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ironmon-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

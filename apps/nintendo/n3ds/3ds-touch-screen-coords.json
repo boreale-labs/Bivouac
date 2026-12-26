@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-touch-screen-coords",
+  "name": "Touch Screen Coords",
+  "summary": "Shows where the stylus touches the screen",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 893559632,
+    "name": "Dunvantkai/3DS-Homebrew-development"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Touch_Screen_Coords.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

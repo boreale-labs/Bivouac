@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "godmode9-gruetzig",
+  "name": "GodMode9 (Gruetzig)",
+  "summary": "File manager for a console whose START button is broken",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 556895179,
+    "name": "Gruetzig/GodMode9"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GodMode9_dev.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

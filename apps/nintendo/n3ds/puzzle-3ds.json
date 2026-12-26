@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "puzzle-3ds",
+  "name": "Puzzle 3DS",
+  "summary": "Puzzle game with a level editor",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1456224186,
+    "name": "BYIYI/puzzle-3ds-homebrew"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "puzzle_3ds_v07f_fix01.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its interface is in Spanish.",
+  "reviewed": "2026-12-26"
+}

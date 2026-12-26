@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "viewport-origin-test",
+  "name": "Viewport origin test",
+  "summary": "Tests how the 3DS places a picture on its screens",
+  "category": "system",
+  "repository": {
+    "id": 1468810347,
+    "name": "onnie81/3ds-viewport-origin-test"
+  },
+  "reviewed": "2026-12-26",
+  "consoles": [
+    "n3ds"
+  ],
+  "missing": [
+    "Any use beyond the demonstration"
+  ],
+  "quote": "A 3DS homebrew with three tests of what the console does with the origin",
+  "source": "https://github.com/onnie81/3ds-viewport-origin-test#readme"
+}

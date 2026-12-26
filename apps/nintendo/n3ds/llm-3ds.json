@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llm-3ds",
+  "name": "llm-3ds",
+  "summary": "Runs a small language model on the console itself",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1439066340,
+    "name": "StepanMudra/llm-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LLM3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

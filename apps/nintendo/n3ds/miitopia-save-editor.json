@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "miitopia-save-editor",
+  "name": "Miitopia 3DS Save Editor",
+  "summary": "Edits the saves of Miitopia",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1498515899,
+    "name": "kiyoshithekidd/Miitopia-3DS-Save-Editor"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Miitopia_3DS_SaveEditor.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

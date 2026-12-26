@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "aethershell",
+  "name": "AetherShell",
+  "summary": "Draws an animation that a phone shows in the room",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1134593891,
+    "name": "das-bhaskar/AetherShell"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "aethershell.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

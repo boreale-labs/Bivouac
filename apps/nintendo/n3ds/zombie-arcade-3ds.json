@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zombie-arcade-3ds",
+  "name": "Zombie Arcade",
+  "summary": "Shooting game against zombies, seen from above",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1499698566,
+    "name": "Foxyplays610/-Zombie-Arcade-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "zombiearcade-v81.0.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

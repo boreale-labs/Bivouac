@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "simple-decompress",
+  "name": "simple-decompress",
+  "summary": "Opens ZIP archives on the SD card",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1322035745,
+    "name": "loganturner/simple-decompress"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "simple-decompress.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "connect-four-3ds",
+  "name": "Connect Four 3DS",
+  "summary": "Lines up four counters",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1206823026,
+    "name": "PineEdits/Connect-four-for-the-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ConnectFour.*x",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

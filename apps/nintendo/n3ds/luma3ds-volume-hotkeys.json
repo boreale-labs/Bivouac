@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "luma3ds-volume-hotkeys",
+  "name": "Luma3DS Volume Hotkey Edition",
+  "summary": "Custom firmware that sets the volume with buttons",
+  "category": "system",
+  "purposes": [
+    "custom-firmware",
+    "volume"
+  ],
+  "repository": {
+    "id": 1478021732,
+    "name": "Perillahub/Luma3DS-13.5-Volume-Hotkeys"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

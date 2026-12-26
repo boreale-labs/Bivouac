@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-remote-terminal",
+  "name": "3DS Remote Terminal",
+  "summary": "SSH client with a full terminal",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1350994382,
+    "name": "robodude0395/3ds-remote-ssh-terminal"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_remote_client.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It needs a computer to connect to.",
+  "reviewed": "2026-12-26"
+}

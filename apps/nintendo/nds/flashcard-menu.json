@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flashcard-menu",
+  "name": "Flashcard Menu",
+  "summary": "Menu of covers for an R4 flashcard",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1509433355,
+    "name": "kamisou/flashcard-menu"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "BOOT-pt.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs an R4 SDHC Gold Pro flashcard.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

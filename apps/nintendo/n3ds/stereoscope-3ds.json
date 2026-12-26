@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stereoscope-3ds",
+  "name": "Stereoscope",
+  "summary": "Shows photos in stereoscopic 3D",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1482350725,
+    "name": "sbd1017/stereoscope"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "stereoscope.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

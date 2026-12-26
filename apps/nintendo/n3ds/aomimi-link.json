@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "aomimi-link",
+  "name": "AOMIMI Link",
+  "summary": "Switches the console between Nintendo's network and two others",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1453479343,
+    "name": "AOMIMIGAME/AOMIMI-Link"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "aomimi-link.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nimbus"
+      ],
+      "adds": "A third network",
+      "quote": "AOMIMI Link is a modified version of",
+      "source": "https://github.com/AOMIMIGAME/AOMIMI-Link/blob/d7ac95c49f9df9afb852af325052cb7f8f195a6c/README.md?plain=1#L4"
+    }
+  ]
+}

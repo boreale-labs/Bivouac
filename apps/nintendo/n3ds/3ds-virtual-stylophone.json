@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-virtual-stylophone",
+  "name": "3DS Virtual Stylophone",
+  "summary": "Small organ to play with the stylus",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 898770732,
+    "name": "MaxxBMD/3ds-virtual-stylophone"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS-virtual-stylophone.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

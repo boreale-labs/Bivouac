@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "olbds",
+  "name": "One Last Bite DS",
+  "summary": "Port of a mod of Friday Night Funkin'",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1459071270,
+    "name": "RonyxDumb/olbDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "WWCD_DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

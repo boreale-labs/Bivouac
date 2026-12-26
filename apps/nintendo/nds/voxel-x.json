@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "voxel-x",
+  "name": "Voxel X",
+  "summary": "Builds and digs in a world of blocks",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1497767270,
+    "name": "masonostie-oss/Voxel-X"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Voxel-X-*-DSi.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

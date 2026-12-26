@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hash-bench-3ds",
+  "name": "hash-bench-3ds",
+  "summary": "Measures how fast the console computes checksums",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1237326039,
+    "name": "dmang-dev/hash-bench-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "hash-bench-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

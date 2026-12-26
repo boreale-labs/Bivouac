@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mm-3ds",
+  "name": "2 Ship 2 Harkinian 3DS",
+  "summary": "Plays The Legend of Zelda: Majora's Mask with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1444351262,
+    "name": "jonatasfernandespimenta/mm-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mm_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: Majora's Mask (Nintendo 64)",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

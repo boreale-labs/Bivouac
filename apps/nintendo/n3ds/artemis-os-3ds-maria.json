@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "artemis-os-3ds-maria",
+  "name": "Artemis OS 3DS",
+  "summary": "Desktop in the style of Windows 95",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1438636012,
+    "name": "MariaWasNotAvailable/artemis-os-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "artemis-os-3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

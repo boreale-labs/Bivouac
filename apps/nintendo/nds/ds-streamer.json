@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ds-streamer",
+  "name": "DS Streamer",
+  "summary": "Shows a computer's screen",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1319421948,
+    "name": "Raphaolit2er/1_DSstream"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ds-stream-client.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ssb-strike",
+  "name": "Super Smash Bros. Strike",
+  "summary": "Fan game around Super Smash Bros",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 815351055,
+    "name": "MasherZN/SSB-STRIKE"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ssbds.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

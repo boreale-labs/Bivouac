@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cambridge3ds",
+  "name": "Cambridge3DS",
+  "summary": "Falling blocks to line up, with many sets of rules",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 518557151,
+    "name": "terpyderp/Cambridge3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Cambridge_3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

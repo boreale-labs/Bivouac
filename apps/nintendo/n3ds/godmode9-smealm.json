@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "godmode9-smealm",
+  "name": "GodMode9 (Smealm)",
+  "summary": "File manager for a console with broken buttons",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1443595551,
+    "name": "Smealm/GodMode9"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GodMode9.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "godmode9"
+      ],
+      "adds": "Other buttons, for broken ones",
+      "quote": "This is a personal fork of GodMode9 made for a console whose",
+      "source": "https://github.com/Smealm/GodMode9/blob/c4897149e687e4e716c9182d782fce2170ad6841/README.md?plain=1#L5"
+    }
+  ]
+}

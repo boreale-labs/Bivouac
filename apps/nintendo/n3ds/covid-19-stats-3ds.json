@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "covid-19-stats-3ds",
+  "name": "COVID-19 Statistics 3DS",
+  "summary": "Shows the figures of the COVID-19 epidemic",
+  "category": "network",
+  "repository": {
+    "id": 253308218,
+    "name": "dharmin/covid-19-stats-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "covid-19-stats.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author no longer works on it.",
+  "reviewed": "2026-12-26"
+}

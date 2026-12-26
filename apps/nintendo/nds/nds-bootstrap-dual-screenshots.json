@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nds-bootstrap-dual-screenshots",
+  "name": "nds-bootstrap dual screenshots",
+  "summary": "Runs DS games, and takes screenshots of both screens",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1491124226,
+    "name": "pav1388/nds-bootstrap-dual-screenshots"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-bootstrap-dual-screenshots-v*.7z",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dslibris-modern",
+  "name": "DSLibris Modern",
+  "summary": "EPUB book reader, with themes and pages that turn",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1466124662,
+    "name": "jaonasc/dslibris"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dslibris-modern.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its page is in Portuguese.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snake-3ds-kettlovahr",
+  "name": "snake-3ds",
+  "summary": "The classic snake game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 965826423,
+    "name": "KettLovahr/snake-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snake.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

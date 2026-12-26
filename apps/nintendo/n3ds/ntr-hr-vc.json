@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ntr-hr-vc",
+  "name": "NTR-HR (Xenon-Hacks)",
+  "summary": "Shows the console's screens on a computer, with the sound",
+  "category": "streaming",
+  "purposes": [
+    "live-broadcast"
+  ],
+  "repository": {
+    "id": 1432553377,
+    "name": "Xenon-Hacks/NTR-HR-VC"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "NTR-HR-VC-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

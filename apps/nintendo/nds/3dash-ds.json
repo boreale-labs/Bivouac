@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3dash-ds",
+  "name": "3Dash DS",
+  "summary": "Jumps over obstacles in time with the music",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1505929191,
+    "name": "XamixGd/3Dash-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "3Dash.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

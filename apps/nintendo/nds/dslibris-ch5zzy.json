@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dslibris-ch5zzy",
+  "name": "dslibris (ch5zzy)",
+  "summary": "EPUB book reader",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1471404691,
+    "name": "ch5zzy/dslibris"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dslibris-*.zip",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

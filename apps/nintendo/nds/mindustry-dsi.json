@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mindustry-dsi",
+  "name": "Mindustry DSi",
+  "summary": "Defends a base with factories and turrets",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1482943575,
+    "name": "GtmanQXt/mindustry-DSI"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "mindustry-dsi-torretas-reposo.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

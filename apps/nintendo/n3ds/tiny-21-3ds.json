@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tiny-21-3ds",
+  "name": "TINY 2.1",
+  "summary": "Runs a small language model on the console itself",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1461881278,
+    "name": "paige-morningstar/Tiny-2.1"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tiny21.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

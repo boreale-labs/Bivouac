@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "exult-3ds",
+  "name": "Exult 3DS",
+  "summary": "Plays Ultima VII with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1510800291,
+    "name": "Rrhapsod/Exult-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "exult.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Ultima VII (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

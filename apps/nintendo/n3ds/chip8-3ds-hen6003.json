@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chip8-3ds-hen6003",
+  "name": "CHIP8 3DS (hen6003)",
+  "summary": "Plays CHIP-8 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 504896236,
+    "name": "hen6003/CHIP8-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CHIP8-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

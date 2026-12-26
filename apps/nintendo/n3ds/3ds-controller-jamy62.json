@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-controller-jamy62",
+  "name": "3DS Controller (Jamy62)",
+  "summary": "Wireless controller for the computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1268650203,
+    "name": "Jamy62/3ds-Controller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "IcicleBuild.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

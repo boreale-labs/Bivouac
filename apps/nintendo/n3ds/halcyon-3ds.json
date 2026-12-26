@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "halcyon-3ds",
+  "name": "Halcyon",
+  "summary": "Its own desktop system, started before the console's",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1506233912,
+    "name": "ethangregk-ops/halcyon-the-Windows-remake-for-the-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "halcyon.firm",
+      "kind": "firm"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

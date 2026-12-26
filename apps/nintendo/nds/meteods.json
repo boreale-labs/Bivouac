@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "meteods",
+  "name": "MeteoDS",
+  "summary": "Shows the weather, the air quality and the pollen",
+  "category": "system",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1277522049,
+    "name": "xPsycho999/MeteoDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "MeteoDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

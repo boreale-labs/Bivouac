@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-hbmenu-themed",
+  "name": "Homebrew Launcher Themed Edition",
+  "summary": "Homebrew menu with themes to choose",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1138940672,
+    "name": "deathbygin/3ds-hbmenu-themed"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

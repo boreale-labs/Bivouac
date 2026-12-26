@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hotswap-3ds",
+  "name": "Hotswap",
+  "summary": "Switches a game between its mods, then starts it",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1338846377,
+    "name": "stevenjc2009-byte/Hotswap"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "hotswap*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

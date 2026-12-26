@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wondergba-rtc",
+  "name": "WonderGBA-RTC",
+  "summary": "Sets the clock of a GBA cartridge",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1240550712,
+    "name": "WonderfulCat/WonderGBA-RTC"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "WonderGBA-RTC.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs a GBA cartridge with a clock.",
+  "reviewed": "2026-12-26"
+}

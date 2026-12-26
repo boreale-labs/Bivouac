@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "gd3ds-qol",
+  "name": "gd3ds QoL",
+  "summary": "Remake of Geometry Dash, with more options",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1372276280,
+    "name": "Jamesdabrains/gd3ds-QoL"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GeometryDash3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

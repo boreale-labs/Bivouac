@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "td2dr-3ds",
+  "name": "TD2DR 3DS",
+  "summary": "Port of the fan game Sonic.exe The Disaster 2D Remake",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1394053490,
+    "name": "Penguinehis/TD2DR-3DS-Port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sonic3dsV*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

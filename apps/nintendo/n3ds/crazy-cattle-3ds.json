@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crazy-cattle-3ds",
+  "name": "Crazy Cattle 3DS",
+  "summary": "Sheep that knock each other over",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1473272158,
+    "name": "KorvusDev/Crazy-Cattle-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CrazyCattle3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

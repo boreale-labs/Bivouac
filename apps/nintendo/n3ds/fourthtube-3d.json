@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "fourthtube-3d",
+  "name": "FourthTube 3D Stereoscopic",
+  "summary": "YouTube client that shows videos in stereoscopic 3D",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1486928979,
+    "name": "robsonbmartins/FourthTube-3D-Stereoscopic"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FourthTube.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "fourthtube"
+      ],
+      "adds": "Videos in 3D",
+      "quote": "enhanced with native stereoscopic 3D video playback",
+      "source": "https://github.com/robsonbmartins/FourthTube-3D-Stereoscopic/blob/1185b6a8f2ec8769a8b155567499f1d45cfb9832/README.md?plain=1#L3"
+    }
+  ]
+}

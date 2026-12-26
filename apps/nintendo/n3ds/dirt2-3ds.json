@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dirt2-3ds",
+  "name": "dirt2",
+  "summary": "Rally game with its own physics",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1358075265,
+    "name": "stevenjc2009-byte/dirt2-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "dirt2.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

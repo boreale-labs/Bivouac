@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "anki-3ds",
+  "name": "Anki 3DS",
+  "summary": "Studies Anki flashcards, in step with AnkiWeb",
+  "category": "system",
+  "repository": {
+    "id": 1431314373,
+    "name": "viiu-dev/anki-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "anki-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

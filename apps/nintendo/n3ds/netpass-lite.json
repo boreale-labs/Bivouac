@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "netpass-lite",
+  "name": "NetPass Lite",
+  "summary": "Exchanges StreetPass data over the internet",
+  "category": "network",
+  "repository": {
+    "id": 1219276349,
+    "name": "sdhEmily/netpass-lite"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "netpass-lite.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

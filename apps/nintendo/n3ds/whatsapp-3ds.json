@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "whatsapp-3ds",
+  "name": "WA3DS",
+  "summary": "WhatsApp client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1450249613,
+    "name": "leanderkuehnel0/whatsapp-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "wa3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

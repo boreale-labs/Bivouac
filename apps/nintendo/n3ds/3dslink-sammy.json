@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "3dslink-sammy",
+  "name": "3DSLink Sammy",
+  "summary": "Sends files between the console, a phone and a computer",
+  "category": "files",
+  "purposes": [
+    "file-server",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1475424319,
+    "name": "XDeadzX/3DSLink-Sammy"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSLink.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "3dslink"
+      ],
+      "adds": "Deleting files",
+      "quote": "adding file and empty-folder deletion",
+      "source": "https://github.com/XDeadzX/3DSLink-Sammy/blob/21d8cc6aed960259105973fa2538b242aeb65e0c/README.md?plain=1#L3"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "layerforge",
+  "name": "LayerForge",
+  "summary": "Turns the mods of games on and off",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1490339521,
+    "name": "pinkythegawd/LayerForge"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LayerForge.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

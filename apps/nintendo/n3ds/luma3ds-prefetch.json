@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "luma3ds-prefetch",
+  "name": "Luma3DS Prefetch",
+  "summary": "Custom firmware that adjusts how the processor reads memory",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1471829663,
+    "name": "ponuno/Luma3DS-PrefetchPatch"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.firm",
+      "kind": "firm"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "unlocks": true,
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "luma3ds"
+      ],
+      "adds": "How the processor reads memory, adjusted",
+      "quote": "An experimental fork of",
+      "source": "https://github.com/ponuno/Luma3DS-PrefetchPatch/blob/e573ae2d78bf0316953889f2d6cafd6d221a4620/README.md?plain=1#L3"
+    }
+  ]
+}

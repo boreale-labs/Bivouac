@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "slimevr-3ds",
+  "name": "SlimeVR 3DS",
+  "summary": "Turns the console into a body tracker for virtual reality",
+  "category": "controllers",
+  "purposes": [
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 1417516212,
+    "name": "nicolas-riera/SlimeVR-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SlimeVR-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

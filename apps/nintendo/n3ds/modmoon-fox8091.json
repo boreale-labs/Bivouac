@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "modmoon-fox8091",
+  "name": "ModMoon (fox8091)",
+  "summary": "Turns the mods of games on and off",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 781039606,
+    "name": "fox8091/ModMoon"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ModMoon.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

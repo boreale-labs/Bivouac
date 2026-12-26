@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "3ds-pocket-recon",
+  "name": "3DS Pocket Recon",
+  "summary": "Shows the devices and open ports of a network",
+  "category": "network",
+  "repository": {
+    "id": 1360749425,
+    "name": "eugepolo/3ds-pocket-recon"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pocket-recon.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

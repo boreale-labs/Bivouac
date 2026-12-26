@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mc-poggers-3ds",
+  "name": "mc poggers 3ds",
+  "summary": "Small game around Minecraft",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 730083719,
+    "name": "DogeDoge17/mc-poggers-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mc-poggers-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

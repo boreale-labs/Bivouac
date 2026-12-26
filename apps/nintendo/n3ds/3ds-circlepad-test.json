@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-circlepad-test",
+  "name": "3DS Circle Pad Test",
+  "summary": "Shows the position of the Circle Pad",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 913807782,
+    "name": "shinyautumn/3ds-circlepad-test"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-circlepad-test.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

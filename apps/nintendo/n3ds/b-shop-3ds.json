@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "b-shop-3ds",
+  "name": "B.Shop",
+  "summary": "Downloads and updates homebrew",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1207431906,
+    "name": "guidibernardinho-svg/B.Shop"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Bshop.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in Portuguese. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

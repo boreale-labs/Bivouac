@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rgx-os-3ds",
+  "name": "RGX OS 3DS",
+  "summary": "Small system with typed commands",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1164067492,
+    "name": "monsterm0dsx/RGX-OS-3DS_port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RGX-OS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsitorch",
+  "name": "DSiTorch",
+  "summary": "Turns on the light on the back of the console",
+  "category": "system",
+  "purposes": [
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 533929503,
+    "name": "oscie57/DSiTorch"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSiTorch.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

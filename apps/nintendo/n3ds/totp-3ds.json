@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "totp-3ds",
+  "name": "totp-3ds",
+  "summary": "Gives the six-digit codes that sign-ins ask for",
+  "category": "system",
+  "repository": {
+    "id": 1243299637,
+    "name": "dmang-dev/totp-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "totp-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

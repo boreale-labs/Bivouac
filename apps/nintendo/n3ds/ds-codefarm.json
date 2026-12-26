@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ds-codefarm",
+  "name": "ds-codefarm",
+  "summary": "Shows coding assistants as the plots of a farm",
+  "category": "network",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1425470099,
+    "name": "c3ll256/ds-codefarm"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "codefarm.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ds-controller-raphaolit2er",
+  "name": "DS Controller",
+  "summary": "Wireless controller and mouse for the computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1319477421,
+    "name": "Raphaolit2er/4_DScontroller"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ds-controller-client.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

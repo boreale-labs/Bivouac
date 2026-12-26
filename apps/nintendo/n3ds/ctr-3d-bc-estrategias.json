@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ctr-3d-bc-estrategias",
+  "name": "CTR 3D (BC-Estrategias)",
+  "summary": "Plays Crash Team Racing with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1420914764,
+    "name": "BC-Estrategias/CTR-3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctr3d-beta-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Crash Team Racing (PlayStation)",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ctr-3d"
+      ],
+      "adds": "A file to install",
+      "quote": "The fork also includes",
+      "source": "https://github.com/BC-Estrategias/CTR-3D/blob/d68fe554824331f004f42419eec3d7a5a2b349c7/README.md?plain=1#L101"
+    }
+  ]
+}

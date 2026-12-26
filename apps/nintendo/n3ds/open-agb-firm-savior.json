@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "open-agb-firm-savior",
+  "name": "open_agb_firm savior",
+  "summary": "Plays Game Boy Advance games, and writes the save when you ask",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1377882054,
+    "name": "zeuzmakessoftware/open_agb_firm_savior"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "open_agb_firm_savior.firm",
+      "kind": "firm"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "open-agb-firm"
+      ],
+      "adds": "The save written when you ask",
+      "quote": "with a manual",
+      "source": "https://github.com/zeuzmakessoftware/open_agb_firm_savior/blob/c589221657885b21250e801e9b59175aca4625dd/README.md?plain=1#L3"
+    }
+  ]
+}

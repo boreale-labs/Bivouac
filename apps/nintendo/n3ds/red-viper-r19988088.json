@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "red-viper-r19988088",
+  "name": "Red Viper (R19988088)",
+  "summary": "Plays Virtual Boy games in colour",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 1329658779,
+    "name": "R19988088/red-viper"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "red-viper.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "red-viper"
+      ],
+      "adds": "More colours",
+      "quote": "This project has added new color modes",
+      "source": "https://github.com/R19988088/red-viper/blob/5318df4a4fb3c4cc48b902d45a25e97ec0c7b19d/README.md?plain=1#L5"
+    }
+  ]
+}

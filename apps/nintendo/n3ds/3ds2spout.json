@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "3ds2spout",
+  "name": "3DS2SPOUT",
+  "summary": "Sends the console's camera to a Windows computer",
+  "category": "media",
+  "repository": {
+    "id": 1287677271,
+    "name": "elisalien/3DS2Spout"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS2SPOUT-*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

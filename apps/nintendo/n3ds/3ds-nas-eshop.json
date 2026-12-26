@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "3ds-nas-eshop",
+  "name": "3DS NAS eShop",
+  "summary": "Installs the titles kept on your own server",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1311383522,
+    "name": "Ecparterhacs/3ds-nas-eshop"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-eshop-client.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}
