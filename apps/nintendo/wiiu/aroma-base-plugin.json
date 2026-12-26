@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "aroma-base-plugin",
+  "name": "Aroma Base Plugin",
+  "summary": "Small fixes to the Wii U Menu, and a check for new versions of Aroma",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 593683834,
+    "name": "wiiu-env/AromaBasePlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AromaBasePlugin_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

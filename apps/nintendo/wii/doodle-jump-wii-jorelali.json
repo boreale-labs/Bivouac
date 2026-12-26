@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "doodle-jump-wii-jorelali",
+  "name": "Doodle Jump Wii",
+  "summary": "Jump from platform to platform, always higher",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 127670537,
+    "name": "JorelAli/Doodle-Jump-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "doodlejumpwii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

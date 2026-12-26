@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "foxploitu-updater",
+  "name": "FoxPloitU Updater",
+  "summary": "Sets up Aroma on the SD card and keeps it up to date",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1331178770,
+    "name": "SlabyLol/FoxPloitU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "FoxPloitU-Updater.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

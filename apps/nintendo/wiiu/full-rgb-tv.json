@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "full-rgb-tv",
+  "name": "Full RGB TV",
+  "summary": "Forces full range colours and changes the resolution",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1335465203,
+    "name": "Masana1/full-rgb-tv-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Full.RGB.TV.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

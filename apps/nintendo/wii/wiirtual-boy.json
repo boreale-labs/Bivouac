@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiirtual-boy",
+  "name": "Wiirtual Boy",
+  "summary": "Plays Virtual Boy games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 37552408,
+    "name": "raz0red/wiirtual-boy"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiirtualboy-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "Its author now points to WiiMednafen, a much improved version.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "2048-wii",
+  "name": "2048 Wii",
+  "summary": "Slide the numbers together until 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1342257965,
+    "name": "azet5/2048-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "2048-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

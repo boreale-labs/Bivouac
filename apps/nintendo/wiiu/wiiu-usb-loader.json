@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wiiu-usb-loader",
+  "name": "Wii U USB Loader",
+  "summary": "Starts Wii U games kept on an ordinary USB drive",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1498523807,
+    "name": "sw684/WiiU-USB-Loader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUUSBLoader.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

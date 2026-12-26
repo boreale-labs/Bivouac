@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blockout-ii-wii",
+  "name": "BlockOut II Wii",
+  "summary": "Drops blocks into a well seen from above",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 701716457,
+    "name": "bomblik/BlockOut_II_Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "BlockOut_II_Wii_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

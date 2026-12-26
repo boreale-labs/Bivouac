@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "utag",
+  "name": "UTag",
+  "summary": "Shows the games you play on your RiiTag card",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 247768784,
+    "name": "RiiConnect24/UTag"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "UTag-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

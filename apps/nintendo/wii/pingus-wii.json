@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pingus-wii",
+  "name": "Pingus Wii",
+  "summary": "Guide a group of penguins to the exit of each level",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1125487204,
+    "name": "DeltaResero/Pingus-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Pingus-Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

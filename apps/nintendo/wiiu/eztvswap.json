@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "eztvswap",
+  "name": "EZTVSwap",
+  "summary": "Switches between HDMI and analogue video with a few buttons",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1343980539,
+    "name": "Ignachobb/EZTVSwap"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "EZTVSwap.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-gamepad-tester",
+  "name": "Wii U GamePad Tester",
+  "summary": "Tests the screen, buttons, sticks and sensors of the GamePad",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1354452800,
+    "name": "WalkingBunnyLab/WiiU-GamePad-Tester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUDrcTest.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

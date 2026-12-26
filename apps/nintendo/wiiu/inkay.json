@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "inkay",
+  "name": "Inkay",
+  "summary": "Connects the Wii U to Pretendo Network, in place of Nintendo Network",
+  "category": "network",
+  "repository": {
+    "id": 402237819,
+    "name": "PretendoNetwork/Inkay"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Inkay-pretendo.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It turns off the check of the servers' certificates in most cases",
+  "reviewed": "2026-12-25"
+}

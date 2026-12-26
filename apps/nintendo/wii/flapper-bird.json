@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "flapper-bird",
+  "name": "Flapper Bird",
+  "summary": "Fly a bird between the pipes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1271695183,
+    "name": "PhantomPorter/flapperbird"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiHomebrewApp.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

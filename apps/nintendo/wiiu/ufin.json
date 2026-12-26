@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ufin",
+  "name": "Ufin",
+  "summary": "Plays videos, music and live TV from a Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1341048416,
+    "name": "antu2010/Ufin-A-Wii-U-Jellyfin-client"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Ufin.*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

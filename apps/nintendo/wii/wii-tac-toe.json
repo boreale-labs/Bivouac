@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-tac-toe",
+  "name": "Wii-Tac-Toe",
+  "summary": "Tic-tac-toe for one or two players",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 32825393,
+    "name": "Crayon2000/Wii-Tac-Toe"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-tac-toe.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

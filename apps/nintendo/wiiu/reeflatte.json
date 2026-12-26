@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "reeflatte",
+  "name": "ReefLatte",
+  "summary": "Shows the game being played on Discord, without a computer",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1446755294,
+    "name": "Bentheminernz/ReefLatte"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ReefLatte.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

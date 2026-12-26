@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "mini-vmac",
+  "name": "Mini vMac",
+  "summary": "Runs the early black and white Macintosh computers",
+  "category": "emulators",
+  "repository": {
+    "id": 1461772508,
+    "name": "quatric/minivmac-wii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MinivMacWiiU-*-wiiu.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The ROM of the computer",
+  "reviewed": "2026-12-25"
+}

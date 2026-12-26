@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "disc2app",
+  "name": "disc2app",
+  "summary": "Copies a Wii U disc in a form that can be installed",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 494185759,
+    "name": "Xpl0itU/disc2app"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "disc2app.zip",
+      "kind": "rpx"
+    }
+  ],
+  "needs": "23.3 GB free on a card or a drive",
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

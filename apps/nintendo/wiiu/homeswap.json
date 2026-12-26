@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "homeswap",
+  "name": "HomeSwap",
+  "summary": "Shows the Wii U Menu on the television and the plaza on the GamePad",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1446186161,
+    "name": "orenatobr/homeswap"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "homeswap.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

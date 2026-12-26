@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii64",
+  "name": "Wii64",
+  "summary": "Nintendo 64 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 110473829,
+    "name": "emukidid/Wii64"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii64-*.7z",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

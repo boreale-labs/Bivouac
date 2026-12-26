@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nextendo-patches",
+  "name": "Nextendo Patches",
+  "summary": "Connects the Wii U to the online service of Nextendo",
+  "category": "network",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 904560341,
+    "name": "nex-tendo/NextendoPatchesPlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu_patches.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-motion-synth",
+  "name": "Wii Motion Synth",
+  "summary": "Plays a synthesizer by moving the Wii Remote",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1428797290,
+    "name": "Wiirizon/Wii-Motion-Synth"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiMotionSynth-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

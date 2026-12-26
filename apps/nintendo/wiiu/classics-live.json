@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "classics-live",
+  "name": "Classics Live",
+  "summary": "Earns achievements and sends scores to Classics Live",
+  "category": "games",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 691873604,
+    "name": "classicslive/classicslive-wups-plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "classicslive.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

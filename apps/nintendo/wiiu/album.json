@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "album",
+  "name": "Album",
+  "summary": "Shows captures and sends them to a phone",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1499991444,
+    "name": "ImperioYoshi363/Album"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "album.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

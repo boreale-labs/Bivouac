@@ -18,14 +18,18 @@ ZIP, SEVEN = b"PK\x03\x04", b"7z\xbc\xaf\x27\x1c"
 SMDH, SMDH_SIZE, SMDH_ICON = b"SMDH", 0x36C0, 0x24C0
 CIA_HEADER, CIA_META, CIA_META_ICON = 0x2020, 0x3AC0, 0x400
 NDS_HEADER, NDS_BANNER = 0x160, 0x240                    # bytes: a header up to its checksum; a banner up to its palette's end
-MOST, LARGEST = 40, 256 * 1024 * 1024                    # files looked at in one archive; bytes of one
+MOST, LARGEST = 40, 400 * 1024 * 1024                    # files looked at in one archive; bytes of one
 
 
 def png(side: int, pixels: list[tuple[int, int, int, int]], scale: int) -> bytes:
     """A square picture, each point drawn `scale` times: these icons are small, and stay sharp."""
-    rows = b"".join((b"\0" + b"".join(bytes(pixels[y * side + x]) * scale for x in range(side))) * scale for y in range(side))
+    return packed(side * scale, [b"".join(bytes(pixels[y * side + x]) * scale for x in range(side)) for y in range(side) for _ in range(scale)])
+
+
+def packed(side: int, rows: list[bytes]) -> bytes:
+    """A square picture as a PNG, from its rows of red, green, blue and how solid each point is."""
     part = lambda name, data: struct.pack(">I", len(data)) + name + data + struct.pack(">I", zlib.crc32(name + data))   # noqa: E731
-    return b"\x89PNG\r\n\x1a\n" + part(b"IHDR", struct.pack(">IIBBBBB", side * scale, side * scale, 8, 6, 0, 0, 0)) + part(b"IDAT", zlib.compress(rows)) + part(b"IEND", b"")
+    return b"\x89PNG\r\n\x1a\n" + part(b"IHDR", struct.pack(">IIBBBBB", side, side, 8, 6, 0, 0, 0)) + part(b"IDAT", zlib.compress(b"".join(b"\0" + row for row in rows))) + part(b"IEND", b"")
 
 
 def smdh_icon(data: bytes) -> bytes | None:

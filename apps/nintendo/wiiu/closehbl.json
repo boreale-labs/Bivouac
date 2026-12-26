@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "closehbl",
+  "name": "CloseHBL",
+  "summary": "Goes from the Homebrew Launcher back to the Wii U menu",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 445597371,
+    "name": "Fangal-Airbag/CloseHBL"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CloseHBL.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

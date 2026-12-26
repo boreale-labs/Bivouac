@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cafe-xplorer",
+  "name": "Café-Xplorer",
+  "summary": "File manager for the SD card, USB drives and the system, with ZIP and RAR",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1173159303,
+    "name": "Sudachi-E/Cafe-Xplorer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Cafe-Xplorer.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiispin",
+  "name": "WiiSpin",
+  "summary": "Makes the Wii a speaker in a synchronised home audio group",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1460789405,
+    "name": "Old-Tech3465/WiiSpin"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiSpin-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Sendspin server",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hide-menu-tiles",
+  "name": "Hide Menu Tiles",
+  "summary": "Hides games and homebrews from the Wii U menu",
+  "category": "system",
+  "purposes": [
+    "game-hiding"
+  ],
+  "repository": {
+    "id": 1330041022,
+    "name": "Sudachi-E/HideMenuTiles"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "HideMenuTiles.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

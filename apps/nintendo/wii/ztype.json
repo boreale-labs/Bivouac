@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ztype",
+  "name": "ZType",
+  "summary": "Type the words to shoot down the ships",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1416459168,
+    "name": "quatric/ZType"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "typeshot-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A USB keyboard",
+  "reviewed": "2026-12-25"
+}

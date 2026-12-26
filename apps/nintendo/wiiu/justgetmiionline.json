@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "justgetmiionline",
+  "name": "JustGetMiiOnline",
+  "summary": "Chooses which online service the Wii U connects to",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1373611362,
+    "name": "handyandy87/JustGetMiiOnline"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "JustGetMiiOnline.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spotify-wiiu",
+  "name": "Spotify for Wii U",
+  "summary": "Plays Spotify, commanded from the console or a phone",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1265507734,
+    "name": "Happynico7504/spotify-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "spotify-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "reviewed": "2026-12-25"
+}

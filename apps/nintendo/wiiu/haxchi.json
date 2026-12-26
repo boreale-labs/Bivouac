@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "haxchi",
+  "name": "Haxchi",
+  "summary": "Starts homebrew from a DS game bought on the Wii U",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 73130757,
+    "name": "FIX94/haxchi"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Haxchi_*u2.zip",
+      "kind": "hbl"
+    }
+  ],
+  "needs": "One of the DS games listed on its page",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "crispy-doom-u-aroma",
+  "name": "Crispy Doom U for Aroma",
+  "summary": "Doom on a rebuilt engine, in Aroma's format",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1034497731,
+    "name": "strejf79/crispy-doom-u-aroma"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "crispy-doom-u.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

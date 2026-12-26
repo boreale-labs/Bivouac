@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sdgeckiine",
+  "name": "SDGeckiine",
+  "summary": "Loads cheats and modified files, for consoles without Aroma",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 247877144,
+    "name": "Sheldon10095/SDGeckiine"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SDGeckiine_*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

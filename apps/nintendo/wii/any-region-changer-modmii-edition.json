@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "any-region-changer-modmii-edition",
+  "name": "Any Region Changer, ModMii Edition",
+  "summary": "Changes the region settings of the Wii",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 483847148,
+    "name": "modmii/Any-Region-Changer-ModMii-Edition"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ARCME.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "Its author warns that a region other than the menu's stops part of the Wii from working.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

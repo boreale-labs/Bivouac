@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mvsid",
+  "name": "mvSID",
+  "summary": "Plays Commodore 64 music",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1131757895,
+    "name": "movievertigo/Nintendo-WiiU-mvSID"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "mvSID.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

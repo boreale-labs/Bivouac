@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "toribio-radio",
+  "name": "Toribio Radio",
+  "summary": "Plays online radio",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1322231583,
+    "name": "TOROsCAPO/toribio-radio-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Toribio-Radio-*.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

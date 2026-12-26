@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "initial-d3-wii",
+  "name": "Initial D3 Wii",
+  "summary": "Plays the arcade game Initial D 3, as an experiment",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1438791563,
+    "name": "BenoitAdam/InitialD3-wii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "INITIAL.D3.FOR.WII.U.000500029421INI8.zip",
+      "kind": "wup"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "reviewed": "2026-12-25"
+}

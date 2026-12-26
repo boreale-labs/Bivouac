@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-donut",
+  "name": "Wii Donut",
+  "summary": "A turning donut made of text, with music",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 653592096,
+    "name": "GabubuAvailable/Wii-Donut"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiidonut.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

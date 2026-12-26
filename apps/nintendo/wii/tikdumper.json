@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tikdumper",
+  "name": "Tikdumper",
+  "summary": "Copies the tickets of your own Wii to a file",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1079484942,
+    "name": "Aeplet/tikdumper"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "tikdumper.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

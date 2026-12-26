@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "seta-gx",
+  "name": "Seta GX",
+  "summary": "Saturn emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-saturn"
+  ],
+  "repository": {
+    "id": 828378090,
+    "name": "fadedled/seta-gx"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "setagx-*-wiiu.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The Saturn's BIOS, from your own console",
+  "know": "Experimental",
+  "reviewed": "2026-12-25"
+}

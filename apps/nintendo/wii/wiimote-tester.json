@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiimote-tester",
+  "name": "Wiimote Tester",
+  "summary": "Shows the buttons, rumble, battery and motion of a Wii Remote",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1339807320,
+    "name": "AstroGab/wiimote-tester"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiimote-tester-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

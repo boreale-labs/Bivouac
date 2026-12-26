@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "miisendu",
+  "name": "MiisendU",
+  "summary": "Sends the buttons of the GamePad and the controllers to the computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 86997253,
+    "name": "Crayon2000/MiisendU-Wii-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "miisendu-wii-u-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "UsendMii on the computer",
+  "reviewed": "2026-12-25"
+}

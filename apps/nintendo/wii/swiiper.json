@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swiiper",
+  "name": "swiiper",
+  "summary": "Minesweeper with the Wii Remote",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1264488408,
+    "name": "myswang/swiiper"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "swiiper-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fake-meter",
+  "name": "Fake Meter",
+  "summary": "A phone stands in for the Fit Meter of Wii Fit U",
+  "category": "controllers",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 1487864875,
+    "name": "Neverends4/FakeMeter"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "FakeMeter.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An Android phone",
+  "reviewed": "2026-12-25"
+}

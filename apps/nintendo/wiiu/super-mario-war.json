@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "super-mario-war",
+  "name": "Super Mario War",
+  "summary": "Up to four players stomp on each other in small arenas",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 37751320,
+    "name": "dborth/supermariowar-wii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SuperMarioWar-WiiU.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "SuperMarioWar-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

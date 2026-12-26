@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nzportable-wii",
+  "name": "NZPortable Wii",
+  "summary": "Hold out against waves of zombies",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1438647056,
+    "name": "txmbrs/nzportable-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "NZPortable-Wii-*-full.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cobalt",
+  "name": "Cobalt",
+  "summary": "Bluesky client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1312042568,
+    "name": "ewanc26/cobalt"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "cobalt-*.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpiiu-mod",
+  "name": "FTPiiU MOD",
+  "summary": "FTP server that only runs in the Wii U menu, not during games",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1502878848,
+    "name": "supermafari007/FTPiiU-MOD"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ftpiiu.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

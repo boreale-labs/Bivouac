@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiirps",
+  "name": "wiiRPS",
+  "summary": "Rock paper scissors against the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 833256776,
+    "name": "sctech-tr/wiiRPS"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

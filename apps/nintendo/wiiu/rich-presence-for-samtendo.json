@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rich-presence-for-samtendo",
+  "name": "Rich Presence for Samtendo",
+  "summary": "Shows on Discord the game you are playing",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1255151535,
+    "name": "SamtendoNetwork/RichPresenceWUPS"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RichPresence.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

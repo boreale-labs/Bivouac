@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiirc",
+  "name": "wiirc",
+  "summary": "IRC client, with a USB keyboard or the Wii Remote",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1485847899,
+    "name": "taiguls67/wiirc"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiirc-*-beta.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

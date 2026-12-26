@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lbreakoutu",
+  "name": "LBreakoutU",
+  "summary": "Break every brick with a ball and a paddle",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1372500544,
+    "name": "the-dharex/LBreakoutU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "lbreakouthd.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

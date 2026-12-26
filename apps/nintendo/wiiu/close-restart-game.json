@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "close-restart-game",
+  "name": "Close/Restart Game",
+  "summary": "Closes or restarts the game from a menu or a button",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 702189862,
+    "name": "Lynx64/CloseRestartGamePlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CloseRestartGamePlugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

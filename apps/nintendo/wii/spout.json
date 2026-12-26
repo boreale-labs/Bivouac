@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spout",
+  "name": "Spout",
+  "summary": "Shows the details of the console",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1271639135,
+    "name": "RedBeesRGD/spout"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "main.wii.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

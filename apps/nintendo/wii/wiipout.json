@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wiipout",
+  "name": "Wiipout",
+  "summary": "Plays the futuristic races of wipEout",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1449784411,
+    "name": "Mayo1970/Wiipout"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiipout.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of wipEout",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

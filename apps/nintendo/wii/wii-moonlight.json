@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wii-moonlight",
+  "name": "Wii Moonlight",
+  "summary": "Streams the computer's games to the Wii",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1454626403,
+    "name": "NerdPupX3/wii-moonlight"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-moonlight-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Sunshine on the computer",
+  "know": "An early version",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neverball-wii",
+  "name": "Neverball Wii",
+  "summary": "Tilt the floor to roll a ball to the goal, still slow",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 107822918,
+    "name": "camthesaxman/neverball-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "neverball-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

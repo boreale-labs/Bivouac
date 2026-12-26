@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-tester",
+  "name": "Gamepad Tester",
+  "summary": "Tests the buttons, sticks, motion and speaker of every controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1499483980,
+    "name": "jbdemonte/wii-u-gamepad-tester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "gamepad-tester.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

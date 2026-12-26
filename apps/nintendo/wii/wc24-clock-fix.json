@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wc24-clock-fix",
+  "name": "WC24 Clock Fix",
+  "summary": "Repairs the clock used by the news and weather channels",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1347594884,
+    "name": "aniolpages/WC24-Clock-Fix"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WC24-Clock-Fix.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiirremote",
+  "name": "WiiRremote",
+  "summary": "Turns the sensor bar into an infrared remote control",
+  "category": "system",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1112507757,
+    "name": "abdelali221/WiiRremote"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiRremote.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A file of remote codes made with the project's tool",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dominiius",
+  "name": "dominiius",
+  "summary": "Gives the Wii U a name on the home network",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1326746133,
+    "name": "fengb/dominiius"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "dominiius.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

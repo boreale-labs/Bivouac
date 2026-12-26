@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "homebrew-launcher",
+  "name": "Wii U Homebrew Launcher",
+  "summary": "Menu for the homebrews on the SD card, for consoles without Aroma",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 52826020,
+    "name": "dimok789/homebrew_launcher"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "homebrew_launcher.*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

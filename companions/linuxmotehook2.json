@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "linuxmotehook2",
+  "name": "Linuxmotehook2",
+  "summary": "Gives emulators the motion of a Wii Remote, on Linux",
+  "repository": {
+    "id": 444882898,
+    "name": "v1993/linuxmotehook2"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "linuxmotehook2-*-x86_64.AppImage"
+    },
+    {
+      "runs_on": "linux",
+      "file": "linuxmotehook2-*-aarch64.AppImage"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

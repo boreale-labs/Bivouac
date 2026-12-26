@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fortbrew",
+  "name": "Fortbrew",
+  "summary": "Battle royale on a small island, for up to eight players",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1504083910,
+    "name": "wgsgmilo-bit/fortbrew"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "fortbrew-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bubble-universe-wii",
+  "name": "Bubble Universe Wii",
+  "summary": "Draws a moving universe of bubbles from one short formula",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 893552586,
+    "name": "movievertigo/Nintendo-Wii-BubbleUniverse"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gcc-test-suite",
+  "name": "GCC Test Suite",
+  "summary": "Tests the sticks and buttons of a GameCube controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 718238755,
+    "name": "greenwave-1/GTS"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

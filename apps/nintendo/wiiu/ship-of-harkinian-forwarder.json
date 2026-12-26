@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ship-of-harkinian-forwarder",
+  "name": "Ship of Harkinian Forwarder",
+  "summary": "A Wii U Menu icon that opens Ship of Harkinian",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 522063894,
+    "name": "V10lator/sohwf"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sohfw.zip",
+      "kind": "wup"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

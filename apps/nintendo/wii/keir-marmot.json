@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "keir-marmot",
+  "name": "Keir Marmot",
+  "summary": "A demo with music, made for the Skrolli Party 2024",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 848391060,
+    "name": "MuffinTrap/wii-skrolli24"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "keir_marmot_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

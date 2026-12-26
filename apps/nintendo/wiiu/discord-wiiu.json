@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "discord-wiiu",
+  "name": "Discord for Wii U",
+  "summary": "Discord with voice, cameras and live streams",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1469443145,
+    "name": "Cuppaxx/Discord-For-The-Nintendo-Wii-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DiscordWiiU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Discord does not allow other people's clients: an account may be closed",
+  "reviewed": "2026-12-25"
+}

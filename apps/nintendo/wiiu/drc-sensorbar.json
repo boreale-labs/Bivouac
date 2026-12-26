@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drc-sensorbar",
+  "name": "DRC Sensorbar",
+  "summary": "Keeps the GamePad's sensor bar on, to point with a Wii Remote",
+  "category": "controllers",
+  "purposes": [
+    "motion-aiming"
+  ],
+  "repository": {
+    "id": 154579835,
+    "name": "WiiDatabase/DRC-Sensorbar"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "drc-sensorbar-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

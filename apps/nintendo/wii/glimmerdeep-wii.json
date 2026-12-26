@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "glimmerdeep-wii",
+  "name": "Glimmerdeep Wii",
+  "summary": "Go down a dungeon that changes each time, alone or online",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1482105384,
+    "name": "faqro/glimmerdeep-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "glimmerdeep-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

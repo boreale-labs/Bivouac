@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiilink-mail-patcher",
+  "name": "WiiLink Mail Patcher",
+  "summary": "Sets up the Wii's mail for WiiLink",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 651675524,
+    "name": "WiiLink24/Mail-Patcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Mail-Patcher.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

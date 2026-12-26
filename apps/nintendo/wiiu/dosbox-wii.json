@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dosbox-wii",
+  "name": "DOSBox Wii",
+  "summary": "Plays MS-DOS games",
+  "category": "emulators",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 37751336,
+    "name": "dborth/dosbox-wii"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DOSBox-WiiU.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "DOSBox-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

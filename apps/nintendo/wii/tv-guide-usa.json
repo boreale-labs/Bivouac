@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tv-guide-usa",
+  "name": "TV Guide USA",
+  "summary": "Shows the television listings of the United States",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1411898688,
+    "name": "nvd123-YT/TV-Guide-Channel-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "TV-Guide-USA.wad",
+      "kind": "wad"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

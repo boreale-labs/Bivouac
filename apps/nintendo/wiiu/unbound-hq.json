@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "unbound-hq",
+  "name": "Unbound HQ",
+  "summary": "Installs and updates mods for Black Ops II and Ghosts",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1373167868,
+    "name": "tonytrawl/bo2-unbound"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Unbound-HQ.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

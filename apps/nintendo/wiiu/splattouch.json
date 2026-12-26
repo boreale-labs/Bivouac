@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "splattouch",
+  "name": "SplatTouch",
+  "summary": "Plays Splatoon with a Pro Controller and no GamePad in hand",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1490627273,
+    "name": "inakisalc/SplatTouch"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SplatTouch.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

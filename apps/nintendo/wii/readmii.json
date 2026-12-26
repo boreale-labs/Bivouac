@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "readmii",
+  "name": "readmii",
+  "summary": "Reads text files from the SD card",
+  "category": "files",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 844675020,
+    "name": "sctech-tr/readmii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

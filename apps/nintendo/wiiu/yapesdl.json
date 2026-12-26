@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yapesdl",
+  "name": "yapeSDL",
+  "summary": "Commodore 64 and Plus/4 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 207567267,
+    "name": "xhp-creations/yapesdl"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "yapesdl.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

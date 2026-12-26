@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-hid-tester",
+  "name": "Wii U HID Tester",
+  "summary": "Shows what a USB controller or keyboard sends",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 280863365,
+    "name": "Pokes303/WiiU-HID-Tester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiU-HID-Tester.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

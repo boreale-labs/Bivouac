@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fluctus",
+  "name": "Fluctus",
+  "summary": "Small arcade game, for consoles without Aroma",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 254187501,
+    "name": "kianbennett/fluctus-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "fluctus-wiiu-*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

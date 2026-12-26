@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autoboot-module",
+  "name": "Autoboot Module",
+  "summary": "Chooses what starts first: a menu, the Wii mode or homebrews",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 442827494,
+    "name": "wiiu-env/AutobootModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AutobootModule_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

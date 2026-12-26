@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ioquake3-wii",
+  "name": "ioQuake3 Wii",
+  "summary": "Plays Quake III Arena, against bots or online",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1218314730,
+    "name": "Mayo1970/ioQuake3-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ioQuake3-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

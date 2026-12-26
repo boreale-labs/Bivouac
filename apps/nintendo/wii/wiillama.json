@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiillama",
+  "name": "WiiLlama",
+  "summary": "Talks with a tiny language model that runs on the Wii",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1475371685,
+    "name": "ved1j/WiiLlama"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiillama-sd.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wudd",
+  "name": "WUDD",
+  "summary": "Copies a Wii U disc to an SD card or a USB drive",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 320371217,
+    "name": "wiiu-env/wudd"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wuud_*_wuhb.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

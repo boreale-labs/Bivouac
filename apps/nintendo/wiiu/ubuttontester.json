@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ubuttontester",
+  "name": "UButtonTester",
+  "summary": "Tests the GamePad's buttons",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 389685524,
+    "name": "hdfsyu/UButtonTester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "buttontest.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "launchiine",
+  "name": "Launchiine",
+  "summary": "A simple replacement for the Wii U Menu, not finished",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 241702863,
+    "name": "wiiu-env/launchiine"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "launchiine_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

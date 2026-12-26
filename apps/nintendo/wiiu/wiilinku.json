@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiilinku",
+  "name": "WiiLinkU",
+  "summary": "Turns the GamePad and the Wii Remotes into controllers for Windows",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 279079057,
+    "name": "dhustkoder/wiilinku"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu_release_build.zip",
+      "kind": "rpx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

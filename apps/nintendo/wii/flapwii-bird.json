@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flapwii-bird",
+  "name": "Flapwii Bird",
+  "summary": "Fly a bird between the pipes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 360208040,
+    "name": "TheBlueOompaLoompa/flapwii-bird"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "flapwii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

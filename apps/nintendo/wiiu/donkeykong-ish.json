@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "donkeykong-ish",
+  "name": "DonkeyKong-ish",
+  "summary": "A variation on Donkey Kong",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1029601366,
+    "name": "MartinButlerAAA/DonkeyKong-ish"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DonkeyKong-ish.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

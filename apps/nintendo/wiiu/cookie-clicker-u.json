@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cookie-clicker-u",
+  "name": "Cookie Clicker U",
+  "summary": "Click a cookie to bake more and more of them",
+  "category": "games",
+  "repository": {
+    "id": 1504640168,
+    "name": "isabellewastaken/cookie-clicker-u"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CookieClickerWiiU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "richpresencewups",
+  "name": "Wii U Rich Presence",
+  "summary": "Shows the game being played on Discord",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 964103784,
+    "name": "FlamingNineteen/RichPresenceWUPS"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RichPresence.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nreader",
+  "name": "nReader",
+  "summary": "Tells what was installed and removed on a Wii over time",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1115093413,
+    "name": "hediibl/nReader"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "nReader_wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "The report is sent to a public page.",
+  "reviewed": "2026-12-25"
+}

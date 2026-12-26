@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiredx",
+  "name": "WiiredX",
+  "summary": "Uses a wired Xbox One controller on the Wii U",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1382601952,
+    "name": "ssnoots/WiiredX"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiredx.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

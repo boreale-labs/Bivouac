@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wiinusoft",
+  "name": "WiinUSoft",
+  "summary": "Uses the controllers of the Wii and the Wii U on a computer",
+  "repository": {
+    "id": 95417766,
+    "name": "KeyPuncher/WiinUPro"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WiinUSoft*.zip"
+    }
+  ],
+  "serves": [
+    "wii",
+    "wiiu"
+  ]
+}

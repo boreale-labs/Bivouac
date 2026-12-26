@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiilightcontroller",
+  "name": "WiiLightController",
+  "summary": "Sets the brightness of the disc slot's blue light",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 95773661,
+    "name": "HunterStanton/WiiLightController"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiLightController_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

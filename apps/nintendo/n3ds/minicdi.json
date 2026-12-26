@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "minicdi",
+  "name": "miniCDi",
+  "summary": "Plays Philips CD-i games, still an experiment",
+  "category": "emulators",
+  "repository": {
+    "id": 1221687753,
+    "name": "CatmanFan/miniCDi"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "miniCDi_3ds.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wiiu",
+      "file": "miniCDi_wiiu-wuhb.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "miniCDi_wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

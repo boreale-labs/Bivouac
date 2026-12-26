@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps1wiiu",
+  "name": "PS1WiiU",
+  "summary": "Plays PlayStation games, still an experiment",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1437185627,
+    "name": "nvd123-YT/PS1WiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PS1WiiU-SD.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

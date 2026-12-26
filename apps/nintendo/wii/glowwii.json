@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glowwii",
+  "name": "GlowWii",
+  "summary": "Lights up the disc slot with the patterns of the Wii",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 484167311,
+    "name": "larsenv/GlowWii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GlowWii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

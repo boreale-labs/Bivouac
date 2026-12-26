@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wums-loader",
+  "name": "WUMS Loader",
+  "summary": "Loads the modules of Aroma",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 259622511,
+    "name": "wiiu-env/WUMSLoader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WUMSLoader_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

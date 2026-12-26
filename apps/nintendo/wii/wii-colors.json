@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-colors",
+  "name": "Wii Colors",
+  "summary": "Fills the TV with colours",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1301645157,
+    "name": "AmineTheJurk/Wii-Colors"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Colors-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "advent-of-homebrew",
+  "name": "Advent of Homebrew",
+  "summary": "Answers to the Advent of Code puzzles, worked out by the Wii",
+  "category": "games",
+  "purposes": [
+    "programming",
+    "demo"
+  ],
+  "repository": {
+    "id": 1076942005,
+    "name": "jolleyjames/advent-of-homebrew"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "advhb.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

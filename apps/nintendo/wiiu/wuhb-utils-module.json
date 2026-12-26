@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wuhb-utils-module",
+  "name": "WUHB Utils Module",
+  "summary": "Lets programs open the bundles of Aroma",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 482014338,
+    "name": "wiiu-env/WUHBUtilsModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WUHBUtilsModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

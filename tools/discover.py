@@ -43,6 +43,8 @@ TOPICS = {
     "switch2": ("nintendo-switch-2", "switch2-homebrew", "switch-2-homebrew"),
     "n3ds": ("3ds-homebrew", "3ds", "nintendo-3ds", "nintendo-3ds-homebrew", "citro2d", "citro3d", "libctru", "3ds-hacking", "luma3ds", "3dsx", "3gx", "ctrpluginframework", "devkitarm"),
     "nds": ("nds", "nds-homebrew", "nintendo-ds", "nintendo-ds-homebrew", "ds-homebrew", "libnds", "blocksds", "dsi-homebrew", "dsiware", "nintendo-dsi"),
+    "wiiu": ("wiiu", "wii-u", "wiiu-homebrew", "wii-u-homebrew", "nintendo-wii-u", "wut", "wiiu-aroma", "wups", "wuhb"),
+    "wii": ("wii", "wii-homebrew", "wiibrew", "nintendo-wii", "homebrew-channel", "libogc", "devkitppc", "wiilink", "vwii"),
     "ps4": ("ps4-homebrew", "ps4-payload", "ps4-jailbreak", "orbisdev", "openorbis", "goldhen"),
     "ps5": ("ps5-homebrew", "ps5-payload", "ps5-jailbreak", "ps5-payload-sdk", "etahen"),
     "vita": ("psvita", "ps-vita", "playstation-vita", "vita-homebrew", "psvita-homebrew", "ps-vita-homebrew", "vitasdk", "taihen", "henkaku", "vitagl", "pstv"),
@@ -54,6 +56,8 @@ WORDS = {
     "switch2": ("switch 2 homebrew", "ns2 homebrew"),
     "n3ds": ("3ds homebrew", "nintendo 3ds", "3ds port", "for the 3ds", "libctru", "citro2d", "luma3ds plugin"),
     "nds": ("nintendo ds homebrew", "nds homebrew", "nintendo ds port", "dsi homebrew", "nintendo dsi", "libnds", "blocksds"),
+    "wiiu": ("wii u homebrew", "wiiu homebrew", "wii u port", "wii u", "aroma plugin", "wii u plugin"),
+    "wii": ("wii homebrew", "nintendo wii", "wii port", "libogc", "homebrew channel", "devkitppc"),
     "ps4": ("ps4 homebrew", "ps4 payload", "ps4 port", "openorbis", "goldhen plugin"),
     "ps5": ("ps5 homebrew", "ps5 payload", "ps5 port", "ps5 elf"),
     "vita": ("psvita", "ps vita", "playstation vita", "vitasdk", "taihen", "henkaku", "vita homebrew", "vita port", "vita plugin"),
@@ -65,6 +69,8 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
          "n3ds": re.compile(r"\.(cia|3dsx|3gx|firm)$|(?<![a-z])(n?3ds|ctr|luma).*\.(zip|7z)$", re.IGNORECASE),
          "nds": re.compile(r"\.(nds|dsi|srl)$|(?<![a-z0-9])(nds|dsi?|twl)(?![a-z]).*\.(zip|7z)$", re.IGNORECASE),
+         "wiiu": re.compile(r"\.(wuhb|rpx|wps|wms)$|(?<![a-z])(wii.?u|wut|aroma|cafe)(?![a-z]).*\.(zip|7z)$", re.IGNORECASE),
+         "wii": re.compile(r"\.(dol|wad)$|(?<![a-z])v?wii(?!.?u(?![a-z])).*\.(zip|7z)$", re.IGNORECASE),
          "ps4": re.compile(r"\.(pkg|prx)$|ps4.*\.(elf|bin|zip|7z)$|\.bin$", re.IGNORECASE),
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE),
          "vita": re.compile(r"\.(vpk|skprx|suprx)$|vita.*\.(zip|7z)$", re.IGNORECASE),
@@ -189,7 +195,7 @@ def named(names: list[str], known: set[int], listed: dict[int, set[str]] | None 
 def told(about: dict, consoles: set[str], like: str = "") -> dict:
     """What is said of one project, with its files for these consoles."""
     return {"repository": {"id": about["databaseId"], "name": about["nameWithOwner"]}, "about": about["description"], "consoles": sorted(consoles),
-            "stars": about["stargazerCount"], "pushed": about["pushedAt"][:10], "archived": about["isArchived"], "fork": about["isFork"],
+            "stars": about["stargazerCount"], "pushed": (about["pushedAt"] or "")[:10], "archived": about["isArchived"], "fork": about["isFork"],
             "license": (about["licenseInfo"] or {}).get("spdxId"), "downloads": downloads(about), "files": files(about, consoles, like)}
 
 

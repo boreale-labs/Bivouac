@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "linktag-app",
+  "name": "LinkTag App",
+  "summary": "Shows your LinkTag card, with the games you play",
+  "category": "network",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 837836091,
+    "name": "emilydaemon/linktag-app"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "linktag-app.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ds-wifi-assistant",
+  "name": "DS WiFi Assistant",
+  "summary": "Makes a wireless network that a Nintendo DS can join",
+  "category": "network",
+  "repository": {
+    "id": 1482978210,
+    "name": "quatric/DS-WiFi-Assistant"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "DS-WiFi-Assistant-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

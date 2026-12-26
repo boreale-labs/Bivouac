@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "simple-aspect-ratio-toggler",
+  "name": "Simple Aspect Ratio Toggler",
+  "summary": "Switches the Wii between the 4:3 and 16:9 formats",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 847913898,
+    "name": "Quadraxis-v2/SimpleAspectRatioToggler"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SART_Forwarder.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

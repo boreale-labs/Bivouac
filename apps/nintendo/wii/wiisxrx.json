@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiisxrx",
+  "name": "WiiSXRX",
+  "summary": "PlayStation emulator, based on WiiSXR",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 278255648,
+    "name": "niuus/WiiSXRX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiSXRX-*-FS.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

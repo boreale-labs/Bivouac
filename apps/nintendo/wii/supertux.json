@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "supertux",
+  "name": "SuperTux",
+  "summary": "Free platform game with a penguin, first chapter",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 83003698,
+    "name": "DeltaResero/SuperTux-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SuperTux-Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

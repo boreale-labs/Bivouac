@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ggm-wiifi-manager",
+  "name": "GGM WiiFi Manager",
+  "summary": "Sets the network from a file, without the Wii menu",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 855694070,
+    "name": "Good-Games-Munich/ggm-wiifi-manager"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ggm-wiifi-manager-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

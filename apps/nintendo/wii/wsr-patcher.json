@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wsr-patcher",
+  "name": "WSR Patcher",
+  "summary": "Lets Wii Sports Resort receive the Miis of WiiLink",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1133799532,
+    "name": "WiiLink24/WSR-Patcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WSR-Patcher.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own disc of the game",
+  "reviewed": "2026-12-25"
+}

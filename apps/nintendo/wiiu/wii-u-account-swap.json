@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-u-account-swap",
+  "name": "Wii U Account Swap",
+  "summary": "Backs up and changes the account file of a user, to go from one network to another",
+  "category": "system",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 784892352,
+    "name": "Nightkingale/Wii-U-Account-Swap"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Wii_U_Account_Swap.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

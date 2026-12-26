@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neocd-rx",
+  "name": "NeoCD RX",
+  "summary": "Plays Neo Geo CD games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 623112804,
+    "name": "niuus/NeoCDRX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "NeoCDRX-*-Wii.7z",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

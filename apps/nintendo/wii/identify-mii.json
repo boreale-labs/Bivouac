@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "identify-mii",
+  "name": "identify-mii",
+  "summary": "Tells the console's Bluetooth address",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 285733338,
+    "name": "ThatsJustCheesy/identify-mii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "identify-mii.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "argecko",
+  "name": "arGecko",
+  "summary": "Reads and changes the memory of a game",
+  "category": "mods",
+  "purposes": [
+    "memory-editor"
+  ],
+  "repository": {
+    "id": 1285444393,
+    "name": "pandypanda1234/argecko"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "arGecko.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

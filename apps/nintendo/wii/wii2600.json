@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii2600",
+  "name": "Wii2600",
+  "summary": "Plays Atari 2600 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 37560588,
+    "name": "raz0red/wii2600"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii2600-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

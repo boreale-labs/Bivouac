@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wiipout3",
+  "name": "Wiipout3",
+  "summary": "Plays the futuristic races of WipEout 3, alone or against a friend",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1499739903,
+    "name": "Mayo1970/Wiipout3-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiipout3.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of WipEout 3: Special Edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

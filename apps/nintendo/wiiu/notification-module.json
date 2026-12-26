@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "notification-module",
+  "name": "Notification Module",
+  "summary": "Lets homebrews show notifications",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 593623821,
+    "name": "wiiu-env/NotificationModule"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "NotificationModule_*.zip",
+      "kind": "wms"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

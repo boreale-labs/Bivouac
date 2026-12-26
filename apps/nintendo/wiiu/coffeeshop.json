@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "coffeeshop",
+  "name": "CoffeeShop",
+  "summary": "Browses, installs and manages game mods from the lists you give it",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1163327716,
+    "name": "timkicker/coffeeshop"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiu_mod_store.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nowhere-to-go",
+  "name": "Nowhere to Go",
+  "summary": "A short music video, played by the Wii",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 945354694,
+    "name": "xOx-Liy-Codez-XD-oXo/nowhere"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

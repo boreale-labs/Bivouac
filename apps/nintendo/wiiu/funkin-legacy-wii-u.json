@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "funkin-legacy-wii-u",
+  "name": "Funkin' Legacy Wii U",
+  "summary": "Plays Friday Night Funkin', arrow by arrow",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1488635618,
+    "name": "Slushi-Github/FunkinLegacyWiiU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Funkin.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The files of the game",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

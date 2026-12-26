@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wup-homebrew",
+  "name": "wup-homebrew",
+  "summary": "Custom firmware for the GamePad itself, beside Nintendo's, with its own menu",
+  "category": "system",
+  "purposes": [
+    "custom-firmware",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1463068187,
+    "name": "ravensclawx/wup-homebrew"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "homebrew_menu_installer.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "Hold A as the GamePad turns on to start it",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

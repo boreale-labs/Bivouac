@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "relic",
+  "name": "Relic",
+  "summary": "A small coding assistant for very old machines",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1259606129,
+    "name": "felixrieseberg/relic"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "relic-*-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

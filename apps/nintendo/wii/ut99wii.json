@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ut99wii",
+  "name": "UT99Wii",
+  "summary": "Plays Unreal Tournament, still in progress",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1476883761,
+    "name": "Mayo1970/UT99Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ut99wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of Unreal Tournament",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

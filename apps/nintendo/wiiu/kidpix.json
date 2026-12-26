@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kidpix",
+  "name": "Kid Pix",
+  "summary": "Drawing for children, after Kid Pix 1.0",
+  "category": "media",
+  "purposes": [
+    "drawing",
+    "for-children"
+  ],
+  "repository": {
+    "id": 1416442047,
+    "name": "quatric/kidpix"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "kidpix-wiiu.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "kidpix-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

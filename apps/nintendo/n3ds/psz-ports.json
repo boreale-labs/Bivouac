@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "psz-ports",
+  "name": "PSZ Ports",
+  "summary": "Opens PSZ archives",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1331810997,
+    "name": "SlabyLol/psz-ports"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "psz_3ds.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wiiu",
+      "file": "psz_wiiu.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "psz_wii.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

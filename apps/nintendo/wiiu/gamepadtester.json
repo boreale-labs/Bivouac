@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepadtester",
+  "name": "GamepadTester",
+  "summary": "Tests the GamePad's buttons",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 261040134,
+    "name": "vincent-coding/GamepadTester"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "GamepadTester.rpx",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

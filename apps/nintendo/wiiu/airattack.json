@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "airattack",
+  "name": "AirAttack",
+  "summary": "Plane shooting game",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 928250519,
+    "name": "MartinButlerAAA/AirAttack"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AirAttack.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

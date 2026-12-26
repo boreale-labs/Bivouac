@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "uinjectforge-assistant",
+  "name": "UInjectForge Assistant",
+  "summary": "Receives packages over the local network and installs them",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1351820894,
+    "name": "ZestyTS/UInjectForge-Assistant"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "UInjectForge-Assistant-*-WiiU.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

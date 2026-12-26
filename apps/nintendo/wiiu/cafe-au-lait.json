@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cafe-au-lait",
+  "name": "Cafe au Lait",
+  "summary": "Copies your own Wii U's system files for the CemuX emulator",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1450467240,
+    "name": "GamesExObscura/Cafe-au-Lait"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Cafe-au-Lait-Wii-U-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

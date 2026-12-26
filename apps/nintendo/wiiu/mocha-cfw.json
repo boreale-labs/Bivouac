@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mocha-cfw",
+  "name": "Mocha CFW",
+  "summary": "Custom firmware loaded by hand, for consoles without Aroma",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 76283889,
+    "name": "dimok789/mocha"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "mocha.*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

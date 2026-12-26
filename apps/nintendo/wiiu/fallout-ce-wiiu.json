@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fallout-ce-wiiu",
+  "name": "Fallout Community Edition",
+  "summary": "Plays Fallout from the files of your own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1407911879,
+    "name": "cody4504/fallout1-ce-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Fallout-CE-WiiU-*-Aroma.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

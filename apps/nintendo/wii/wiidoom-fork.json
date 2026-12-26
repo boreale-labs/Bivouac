@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiidoom-fork",
+  "name": "WiiDoom Fork",
+  "summary": "Plays Doom with reworked controls and menus",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 29803166,
+    "name": "smitnich/WiiDoom-Fork"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Release.7z",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "reviewed": "2026-12-25"
+}

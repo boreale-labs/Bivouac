@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mplayer-ce",
+  "name": "MPlayer CE",
+  "summary": "Plays videos, music and online radio",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 38094215,
+    "name": "extremscorner/mplayer-ce"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-mplayer-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

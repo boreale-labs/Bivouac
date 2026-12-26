@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quick-resolution",
+  "name": "Quick Resolution",
+  "summary": "Changes the output resolution and the sharpness during a game",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1412402479,
+    "name": "BatMANe-Super64/-QuickResolution"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "QuickResolution.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

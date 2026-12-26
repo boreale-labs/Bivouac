@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpiiu",
+  "name": "FTPiiU",
+  "summary": "FTP server, for consoles without Aroma",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 52826445,
+    "name": "dimok789/ftpiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ftpiiu.*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiit",
+  "name": "WIIT",
+  "summary": "Shows the buttons of a Wii Remote",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1188825945,
+    "name": "BlocksumoGuys/WIIT"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WIIT.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

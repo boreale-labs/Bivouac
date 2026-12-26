@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "little-alchemy-2",
+  "name": "Little Alchemy 2",
+  "summary": "Combine elements to find 720 of them",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1424064393,
+    "name": "quatric/LittleAlchemy2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "LittleAlchemy2-switch.zip"
+    },
+    {
+      "console": "n3ds",
+      "file": "LittleAlchemy2-3ds.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "LittleAlchemy2-nds.zip",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "LittleAlchemy2-wiiu.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

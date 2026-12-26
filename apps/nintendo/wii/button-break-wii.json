@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "button-break-wii",
+  "name": "Button Break Wii",
+  "summary": "Counts the presses of each button of the Wii Remote",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1218458593,
+    "name": "StrongEnough295/ButtonBreakWiiRemote"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ButtonBreakWii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

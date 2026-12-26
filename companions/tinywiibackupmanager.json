@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tinywiibackupmanager",
+  "name": "TinyWiiBackupManager",
+  "summary": "Sorts Wii games and homebrews on a drive",
+  "repository": {
+    "id": 698333082,
+    "name": "mq1/TinyWiiBackupManager"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "TinyWiiBackupManager-*-windows-x64.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "TinyWiiBackupManager-*-macos-universal.dmg"
+    },
+    {
+      "runs_on": "linux",
+      "file": "TinyWiiBackupManager-*-linux-x86_64.AppImage"
+    },
+    {
+      "runs_on": "linux",
+      "file": "TinyWiiBackupManager-*-linux-aarch64.AppImage"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

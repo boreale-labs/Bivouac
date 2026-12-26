@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nulldc4wii",
+  "name": "NullDC4Wii",
+  "summary": "Dreamcast emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast"
+  ],
+  "repository": {
+    "id": 1138917484,
+    "name": "BenoitAdam/nullDC4Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "nulldc4wii_*_2.7z",
+      "kind": "dol"
+    }
+  ],
+  "know": "An early version: its page lists what each game does",
+  "reviewed": "2026-12-25"
+}

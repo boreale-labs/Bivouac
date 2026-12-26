@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-to-pro",
+  "name": "Gamepad To Pro",
+  "summary": "Shows the GamePad to games as a Pro Controller",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 810308206,
+    "name": "capitalistspz/gamepadtopro"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "gamepadtopro.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

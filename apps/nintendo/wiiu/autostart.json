@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autostart",
+  "name": "AutoStart",
+  "summary": "Starts the title of your choice when the console turns on",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 868461734,
+    "name": "Actuallyuki/AutoStart"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "AutoStart.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

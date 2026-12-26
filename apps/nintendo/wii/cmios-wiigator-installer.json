@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cmios-wiigator-installer",
+  "name": "cMIOS WiiGator Installer",
+  "summary": "Installs the module that starts GameCube copies and homebrews",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 901936133,
+    "name": "ForwarderFactory/cmios-wiigator-installer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "cMIOS-WiiGator-Installer-*.7z",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "firmware",
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mymenuify-mod",
+  "name": "MyMenuify Mod",
+  "summary": "Installs themes for the Wii Menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 591531495,
+    "name": "scooby7402976/mymenuifymod"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mymenuifymod.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "It changes the Wii Menu: install Priiloader first.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

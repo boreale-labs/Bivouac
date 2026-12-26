@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "papwiium",
+  "name": "PAPwiiUM",
+  "summary": "A version of Genesis Plus GX that also plays Paprium",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1327901408,
+    "name": "Genesis64X/Genesis-Plus-G64X_PAPwiiUM"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

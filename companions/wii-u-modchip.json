@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "wii-u-modchip",
+  "name": "Wii U Modchip",
+  "summary": "Firmware of a small board that repairs or starts a Wii U",
+  "repository": {
+    "id": 624159683,
+    "name": "StroopwafelCFW/wii_u_modchip"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "pico_defuse.uf2"
+    }
+  ],
+  "serves": [
+    "wiiu"
+  ]
+}

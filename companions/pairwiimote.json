@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "pairwiimote",
+  "name": "PairWiimote",
+  "summary": "Pairs a Wii Remote with an Android phone",
+  "repository": {
+    "id": 279750357,
+    "name": "timawesomeness/PairWiimote"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "pairwiimote-*.apk"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

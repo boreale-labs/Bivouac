@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "super-wii-u-jump",
+  "name": "Super Wii U Jump",
+  "summary": "Jump and shoot to repair a broken Wii U",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1437695638,
+    "name": "isaacsg2019/super-wii-u-jump-aroma-only-"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "super.wii.u.jump.*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

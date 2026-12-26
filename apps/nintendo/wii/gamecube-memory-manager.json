@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamecube-memory-manager",
+  "name": "GameCube Memory Manager",
+  "summary": "Copies the saves of GameCube memory cards",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 34213541,
+    "name": "suloku/gcmm"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gcmm_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

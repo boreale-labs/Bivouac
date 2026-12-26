@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neocd-rx-ps3-ps4",
+  "name": "NeoCD RX PS3/PS4",
+  "summary": "A version of NeoCD RX that takes wired PS3 and PS4 controllers",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1453722636,
+    "name": "gabbycat4/neocdrx-ps3-ps4"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "NeoCDRX-PS3-PS4-Wii-SD-card.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

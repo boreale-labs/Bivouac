@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiihandy",
+  "name": "WiiHandy",
+  "summary": "Plays Atari Lynx games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 37589682,
+    "name": "raz0red/wiihandy"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiihandy-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

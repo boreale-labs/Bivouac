@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "diiscordu",
+  "name": "DiiscordU",
+  "summary": "Reads, writes and talks on Discord",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1482744054,
+    "name": "antu2010/DiiscordU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DiiscordU-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Its author advises a spare account.",
+  "reviewed": "2026-12-25"
+}

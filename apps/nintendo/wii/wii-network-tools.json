@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-network-tools",
+  "name": "Wii Network Tools",
+  "summary": "Edits the network connections and tests them",
+  "category": "network",
+  "purposes": [
+    "system-settings",
+    "dns-tester"
+  ],
+  "repository": {
+    "id": 1410956706,
+    "name": "loopj/wii-network-tools"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-network-tools-trunk.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

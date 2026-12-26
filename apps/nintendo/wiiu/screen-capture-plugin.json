@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "screen-capture-plugin",
+  "name": "Screen Capture Plugin",
+  "summary": "Records the picture and sound of a game",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1269499648,
+    "name": "Sudachi-E/ScreenCapturePlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Screen_Capture.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

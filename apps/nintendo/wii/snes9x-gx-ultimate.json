@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snes9x-gx-ultimate",
+  "name": "Snes9x GX ULTIMATE",
+  "summary": "Super Nintendo emulator, based on Snes9x TX, with picture frames",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1434511782,
+    "name": "VrepliroidV/Snes9X-GX-ULTIMATE-for-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Snes9xGXUltimate-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

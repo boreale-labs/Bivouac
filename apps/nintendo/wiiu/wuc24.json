@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wuc24",
+  "name": "wuc24",
+  "summary": "Fetches the WiiConnect24 content of the Wii mode while in Wii U mode",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1329477614,
+    "name": "waffulzz/wuc24"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wuc24.wps",
+      "kind": "wps"
+    }
+  ],
+  "know": "It writes to the memory of the Wii mode.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gcmm-ex",
+  "name": "GCMM-EX",
+  "summary": "Backs up and restores GameCube memory cards",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1329428420,
+    "name": "alexishida/gcmm-ex"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gcmm_ex_WII.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

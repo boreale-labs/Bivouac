@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tank-trap",
+  "name": "Tank Trap",
+  "summary": "Drill tanks fight in a landscape of sand and lava, with several players",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 605205463,
+    "name": "Crementif/UntitledSandGame"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sand.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

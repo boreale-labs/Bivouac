@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vibratemii",
+  "name": "VibrateMii",
+  "summary": "Makes the Wii Remote rumble",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 643321394,
+    "name": "EdithDehoyos/VibrateMii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "vibratemii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

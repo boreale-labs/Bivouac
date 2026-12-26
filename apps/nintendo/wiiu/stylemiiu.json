@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stylemiiu",
+  "name": "StyleMiiU",
+  "summary": "Shows themes in the Wii U menu without changing the system's files",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 861002871,
+    "name": "ThemeCafe/StyleMiiU-Plugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "stylemiiu.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

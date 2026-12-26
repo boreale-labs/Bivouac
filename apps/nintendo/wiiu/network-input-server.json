@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "network-input-server",
+  "name": "Network Input Server",
+  "summary": "Sends the buttons being pressed to a viewer on the computer",
+  "category": "controllers",
+  "purposes": [
+    "input-display"
+  ],
+  "repository": {
+    "id": 916784390,
+    "name": "Teotia444/Network-Input-Server"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "NetworkInputServer.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "Open Joystick Display on the computer",
+  "know": "Experimental",
+  "reviewed": "2026-12-25"
+}

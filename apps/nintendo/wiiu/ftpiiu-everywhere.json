@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpiiu-everywhere",
+  "name": "ftpiiu everywhere",
+  "summary": "FTP server for the files of the Wii U",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 256632651,
+    "name": "wiiu-controller-mods/ftpiiu-everywhere"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ftpiiu.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

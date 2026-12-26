@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snakes-and-ladders",
+  "name": "Snakes and Ladders",
+  "summary": "The board game, for the Wii",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 842592717,
+    "name": "sctech-tr/snakes-and-ladders-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

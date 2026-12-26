@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiscreenoff",
+  "name": "WiiScreenOff",
+  "summary": "Turns the GamePad's screen off during Wii games",
+  "category": "system",
+  "purposes": [
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 1446131316,
+    "name": "orenatobr/wiiscreenoff"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wiiscreenoff.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dvd-logo-demo",
+  "name": "DVD Logo Demo",
+  "summary": "The logo that bounces from edge to edge",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 562019384,
+    "name": "PablosCorner/DVD-Logo-Demo-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "DVD.Logo.Demo.*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

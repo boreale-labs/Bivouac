@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wiiflow-kids",
+  "name": "WiiFlow Kids",
+  "summary": "One simple screen where a child picks and starts a game",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "for-children"
+  ],
+  "repository": {
+    "id": 1357636560,
+    "name": "gmaxpwnage/WiiFlow-Kids"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiFlow-Kids-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

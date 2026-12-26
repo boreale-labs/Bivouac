@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-tube-channel-installer",
+  "name": "Wii Tube Channel Installer",
+  "summary": "Adds or removes the channel that opens Wii Tube",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1507745603,
+    "name": "aidaninvents/WiiTube-Channel-Installer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiTubeChannelInstaller.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

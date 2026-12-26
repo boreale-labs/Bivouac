@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kronos-wii-u",
+  "name": "Kronos Wii U",
+  "summary": "Plays Saturn games, still an experiment",
+  "category": "emulators",
+  "purposes": [
+    "emulator-saturn"
+  ],
+  "repository": {
+    "id": 1491954921,
+    "name": "perfcrash26/kronos_wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "kronos_player.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

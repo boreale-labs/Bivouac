@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "menu-reload-plugin",
+  "name": "Menu Reload Plugin",
+  "summary": "Reloads the Wii U Menu with a few buttons",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 537960356,
+    "name": "SuperDude88/MenuReloadPlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MenuReloadPlugin_*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

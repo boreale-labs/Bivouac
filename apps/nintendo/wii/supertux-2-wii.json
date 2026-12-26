@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "supertux-2-wii",
+  "name": "SuperTux 2 Wii",
+  "summary": "A penguin runs and jumps through icy worlds",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1099393368,
+    "name": "DeltaResero/SuperTux2-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "SuperTux2-Wii-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

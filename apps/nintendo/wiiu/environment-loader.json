@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "environment-loader",
+  "name": "Environment Loader",
+  "summary": "Starts Aroma or another environment from the SD card",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 441742098,
+    "name": "wiiu-env/EnvironmentLoader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "EnvironmentLoader_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "miiviewer",
+  "name": "MiiViewer",
+  "summary": "Shows Miis in 3D",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1450683397,
+    "name": "DonPaloPuppeteer/MiiViewer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "miiviewer.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "litenesu",
+  "name": "LiteNESU",
+  "summary": "Plays NES games, as an early experiment",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 53281473,
+    "name": "ashquarky/LiteNESU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "boot.elf",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

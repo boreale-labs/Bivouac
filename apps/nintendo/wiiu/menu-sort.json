@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "menu-sort",
+  "name": "Wii U Menu Sort",
+  "summary": "Sorts the Wii U Menu by name",
+  "category": "system",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 77718962,
+    "name": "Yardape8000/menu_sort"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "menu_sort.*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "know": "Its author advises trying it on a copy of the system first.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "not64",
+  "name": "Not64",
+  "summary": "Nintendo 64 emulator, based on Wii64",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 30281461,
+    "name": "extremscorner/not64"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "mupen64-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

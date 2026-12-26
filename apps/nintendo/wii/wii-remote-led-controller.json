@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-remote-led-controller",
+  "name": "Wii Remote LED Controller",
+  "summary": "Lights up the Wii Remote's four lamps, one by one or in patterns",
+  "category": "controllers",
+  "purposes": [
+    "controller-lights"
+  ],
+  "repository": {
+    "id": 1500336267,
+    "name": "JhonnyRivers/wiimote-led-controller"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiimote_led_controller.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiucamera",
+  "name": "WiiUCamera",
+  "summary": "Takes photos and videos with the GamePad's camera",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1129359012,
+    "name": "ClaudiWolf2056/WiiUCamera"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiUCamera.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "title-uninstaller",
+  "name": "Title Uninstaller",
+  "summary": "Deletes several installed games and apps at once",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1227577067,
+    "name": "Sudachi-E/TitleUninstaller"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TitleUninstaller.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

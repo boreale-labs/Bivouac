@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brickengine-gx",
+  "name": "BrickEngine GX",
+  "summary": "Makes small 3D games out of blocks",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1419457183,
+    "name": "WiiDev-Team/BrickEngine-GX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "BrickEngine.GX.-.BEGX.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

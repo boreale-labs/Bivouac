@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-vc-launch",
+  "name": "Wii VC Launch",
+  "summary": "Chooses the screen for Wii games of the Virtual Console, with any controller",
+  "category": "mods",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 649903923,
+    "name": "Lynx64/WiiVCLaunch"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiVCLaunch.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

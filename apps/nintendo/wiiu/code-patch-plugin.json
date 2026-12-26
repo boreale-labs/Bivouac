@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "code-patch-plugin",
+  "name": "Code Patch Plugin",
+  "summary": "Applies your code patches to games as they start",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 692840476,
+    "name": "theawesomecoder61/CodePatchPlugin"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "CodePatchPlugin.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

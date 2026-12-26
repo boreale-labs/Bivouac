@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-ra-adapter",
+  "name": "Wii RA Adapter",
+  "summary": "RetroAchievements for Wii and GameCube games, through a small board",
+  "category": "games",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1255724307,
+    "name": "odelot/wii-ra-adapter"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-ra-adapter-*-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An ESP32-S3 board on a USB port",
+  "reviewed": "2026-12-25"
+}

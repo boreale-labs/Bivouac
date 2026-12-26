@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "genesis-plus-gx-ultimate",
+  "name": "Genesis Plus GX ULTIMATE",
+  "summary": "Mega Drive, Mega-CD and 32X emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1434512648,
+    "name": "VrepliroidV/Genesis-Plus-GX-ULTIMATE-for-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "GenesisPlusGXUltimate-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

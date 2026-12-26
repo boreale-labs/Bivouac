@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "elfloader",
+  "name": "ELFloader",
+  "summary": "Starts ELF programs from Aroma",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1455784685,
+    "name": "terese-i-kassan/ELFloader"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "ELFLoader.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

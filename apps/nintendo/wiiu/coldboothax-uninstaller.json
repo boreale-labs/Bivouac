@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "coldboothax-uninstaller",
+  "name": "Coldboothax Uninstaller",
+  "summary": "Gives the Wii U its normal start back",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 75876853,
+    "name": "marco-calautti/coldboothax-uninstaller"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "coldboothax-uninstaller.elf",
+      "kind": "hbl"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

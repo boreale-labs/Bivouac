@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yoshi-woolly-remap",
+  "name": "Yoshi Woolly Remap",
+  "summary": "Makes the B trigger act as A in Yoshi's Woolly World",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1454139751,
+    "name": "Fredhoob/YoshiWoollyRemap"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "yoshi_woollyworld_wiimote_b_as_a.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

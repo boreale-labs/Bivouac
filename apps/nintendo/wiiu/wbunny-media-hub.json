@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wbunny-media-hub",
+  "name": "WBunny Media Hub",
+  "summary": "Plays the videos of Bilibili",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1452307729,
+    "name": "WalkingBunnyLab/WBunny-Media-Hub"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wbunny-media-hub-*[0-9].zip",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

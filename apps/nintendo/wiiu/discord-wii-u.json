@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "discord-wii-u",
+  "name": "Discord Wii U",
+  "summary": "Reads and writes on Discord",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1245923836,
+    "name": "Happynico7504/discord-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "discord-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wii-driveless-loader",
+  "name": "Wii Driveless Loader",
+  "summary": "Plays Wii games from a USB drive when the disc drive is broken",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1433261367,
+    "name": "malaiesun/wii-driveless-loader"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "HiidraLauncher-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

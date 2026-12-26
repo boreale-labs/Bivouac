@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-balance-board-monitor",
+  "name": "Wii Balance Board Monitor",
+  "summary": "Shows the weight and the raw values of a Wii Balance Board",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1494684885,
+    "name": "JhonnyRivers/Wii-Balance-Board-Monitor"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii.Balance.board.Monitor.*z",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Wii Balance Board",
+  "reviewed": "2026-12-25"
+}

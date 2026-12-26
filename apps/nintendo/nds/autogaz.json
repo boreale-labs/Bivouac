@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "autogaz",
+  "name": "Autogaz",
+  "summary": "Small driving game, on many consoles",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 373898260,
+    "name": "egemenkus0/autogaz"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "autogaz-nintendo_ds.zip",
+      "kind": "nds"
+    },
+    {
+      "console": "wii",
+      "file": "autogaz-wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

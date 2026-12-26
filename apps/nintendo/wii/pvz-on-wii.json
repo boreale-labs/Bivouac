@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pvz-on-wii",
+  "name": "Pvz on Wii",
+  "summary": "Defend a lawn with plants, in a game made by a fan",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1300409926,
+    "name": "martinlepro/Pvz-On-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "pvz_wii-homebrew.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

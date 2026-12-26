@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "payloadfromrpx",
+  "name": "PayloadFromRPX",
+  "summary": "Starts a payload from the SD card",
+  "category": "system",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 259015791,
+    "name": "wiiu-env/PayloadFromRPX"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "PayloadFromRPX_*.zip",
+      "kind": "rpx"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

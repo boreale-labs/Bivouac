@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "uflow",
+  "name": "uFlow",
+  "summary": "Shows Wii U, Wii and GameCube games by their covers",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1360373339,
+    "name": "haimbilia/uFlow"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "uFlow.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

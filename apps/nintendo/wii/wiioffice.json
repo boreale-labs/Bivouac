@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiioffice",
+  "name": "WiiOffice",
+  "summary": "Writes documents, spreadsheets and slides",
+  "category": "files",
+  "purposes": [
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1490239437,
+    "name": "quatric/WiiOffice"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiOffice-hbc.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

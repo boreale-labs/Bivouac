@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "murmur",
+  "name": "Murmur",
+  "summary": "Client for the Colibri group chat",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1481953933,
+    "name": "ewanc26/murmur"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "murmur-*.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swapdrc",
+  "name": "SwapDRC",
+  "summary": "Shows on the GamePad the games that only use the TV",
+  "category": "system",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 93982424,
+    "name": "OatmealDome/SwapDRC"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SwapDRC_[0-9]*.zip",
+      "kind": "hbl"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wwhd-deadzone-tool",
+  "name": "WWHD Deadzone Tool",
+  "summary": "Keeps stick settings for The Wind Waker HD",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1433891346,
+    "name": "TotSpeedRuns/WWHD-Deadzone-Tool"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WWHD-Deadzone-Tool-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "The game",
+  "reviewed": "2026-12-25"
+}

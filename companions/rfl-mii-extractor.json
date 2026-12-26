@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "rfl-mii-extractor",
+  "name": "RFL Mii Extractor",
+  "summary": "Takes the Miis out of a Wii backup",
+  "repository": {
+    "id": 818746728,
+    "name": "SuperFromND/rfl_mii_extractor"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "rfl_mii_extractor-windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "rfl_mii_extractor-mac.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "rfl_mii_extractor-linux.zip"
+    }
+  ],
+  "serves": [
+    "wii"
+  ]
+}

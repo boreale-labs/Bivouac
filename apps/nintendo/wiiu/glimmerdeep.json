@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glimmerdeep",
+  "name": "Glimmerdeep",
+  "summary": "Action game in dungeons, alone or with others online",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1495732952,
+    "name": "faqro/glimmerdeep-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "glimmerdeep-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "doodle-jump-wii",
+  "name": "Doodle Jump for Wii",
+  "summary": "Endless jumping game, in the spirit of Doodle Jump",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1440354758,
+    "name": "TechAlberto/doodle-jump-wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "doodle-wii.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

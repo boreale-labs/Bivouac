@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "quick-signin-wiiu",
+  "name": "Quick Sign-in for Wii U",
+  "summary": "Removes the wait for Nintendo Network in the Wii U menu",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1505437232,
+    "name": "hamsterb0t/quick-signin-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "quick-signin-wiiu-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

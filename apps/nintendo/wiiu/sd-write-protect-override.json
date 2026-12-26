@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sd-write-protect-override",
+  "name": "SD Write-Protect Override",
+  "summary": "Lets a Wii U whose card sensor is stuck write to the SD card",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1479127825,
+    "name": "TinBane/wiiu-sd-wp-override"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sd_wp_override.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

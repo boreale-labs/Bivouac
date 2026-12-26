@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "botw-save-manager",
+  "name": "BotW Save Manager",
+  "summary": "Moves the saves of Breath of the Wild between the Switch and the Wii U",
+  "repository": {
+    "id": 132380590,
+    "name": "DeltaJordan/BotW-Save-Manager"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BotwSaveManager-v*.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "BotwSaveManager-v*-linux"
+    }
+  ],
+  "serves": [
+    "switch",
+    "wiiu"
+  ]
+}

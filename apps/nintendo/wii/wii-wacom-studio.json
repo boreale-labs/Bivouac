@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-wacom-studio",
+  "name": "Wii Wacom Studio",
+  "summary": "Draws with a Wacom Graphire4 tablet",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1492899607,
+    "name": "KostyaTheSon/wii-wacom-cte440"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A Wacom CTE-440 tablet",
+  "reviewed": "2026-12-25"
+}

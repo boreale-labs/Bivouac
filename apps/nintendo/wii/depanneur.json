@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "depanneur",
+  "name": "Depanneur",
+  "summary": "Finds, installs and updates homebrews, and mods for Riivolution",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1506410671,
+    "name": "giggles848/Depanneur"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Depanneur.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

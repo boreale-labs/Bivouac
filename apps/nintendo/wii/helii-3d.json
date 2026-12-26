@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "helii-3d",
+  "name": "Helii 3D",
+  "summary": "Fly a helicopter through a tunnel",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 13006996,
+    "name": "BHSPitMonkey/Helii3D"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "helii3d-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

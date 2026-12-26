@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "network-switcher",
+  "name": "Network Switcher",
+  "summary": "Goes from one network connection to another without the system settings",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 863947885,
+    "name": "dkosmari/Network-Switcher"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "network-switcher.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

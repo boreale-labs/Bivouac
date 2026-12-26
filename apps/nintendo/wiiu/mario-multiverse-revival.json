@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "mario-multiverse-revival",
+  "name": "Mario Multiverse Revival",
+  "summary": "Fan game and level editor inspired by Mario, with levels to share",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1428153418,
+    "name": "antonretro/MultiverseRevival"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "MultiverseRevival-*-WiiU.zip",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "MultiverseRevival-*-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

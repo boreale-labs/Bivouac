@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wiimedic",
+  "name": "WiiMedic",
+  "summary": "Checks the Wii's system, memory, storage, controllers and network",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1156669634,
+    "name": "PowFPS1/WiiMedic"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiMedic_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

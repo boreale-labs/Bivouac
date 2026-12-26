@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "naviwu",
+  "name": "NaviWU",
+  "summary": "Plays music from a Navidrome or Subsonic server, with lyrics",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1507774093,
+    "name": "jrodriiguezg/naviwu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "naviwu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "A Navidrome or Subsonic server",
+  "reviewed": "2026-12-25"
+}

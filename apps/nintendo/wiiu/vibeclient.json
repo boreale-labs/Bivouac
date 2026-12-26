@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vibeclient",
+  "name": "VibeClient",
+  "summary": "Adds menus, tools and small games to Minecraft on the Wii U",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1510156815,
+    "name": "leSlowly/VibeClient"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "VibeClient*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

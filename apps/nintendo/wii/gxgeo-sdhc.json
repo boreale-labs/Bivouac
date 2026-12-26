@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gxgeo-sdhc",
+  "name": "GXGeo SDHC",
+  "summary": "Plays Neo Geo games kept on a large SD card",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 716880801,
+    "name": "wikiblog0/gxgeo"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "gxgeo.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

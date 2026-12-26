@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "patchbay",
+  "name": "PatchBay",
+  "summary": "Finds and installs mods for Wii U games",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1457073265,
+    "name": "JacksonHoggard/patchbay"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "patchbay.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wii-ntp",
+  "name": "Wii NTP",
+  "summary": "Sets the clock of the Wii from the internet",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 443450231,
+    "name": "galaxymaster2007/wii-ntp"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wii-ntp.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

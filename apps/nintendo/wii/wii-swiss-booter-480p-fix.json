@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii-swiss-booter-480p-fix",
+  "name": "Wii Swiss Booter 480p Fix",
+  "summary": "A version of Wii Swiss Booter with a sharper 480p picture",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 571361022,
+    "name": "RibShark/Wii-Swiss-Booter-480pFix"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiSwissBooter_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "open-shop-channel-forwarder",
+  "name": "Open Shop Channel Forwarder",
+  "summary": "A Wii channel that opens the Open Shop Channel",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 399732184,
+    "name": "OpenShopChannel/osc-forwarder"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "oscforwarder.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

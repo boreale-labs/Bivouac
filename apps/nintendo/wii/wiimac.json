@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wiimac",
+  "name": "wiiMac",
+  "summary": "Starts Mac OS X on a Wii",
+  "category": "system",
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 975722410,
+    "name": "bryankeller/wiiMac"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "wiiMac.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of Mac OS X",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

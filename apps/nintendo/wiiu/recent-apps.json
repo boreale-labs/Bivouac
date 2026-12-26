@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "recent-apps",
+  "name": "Recent App Menu",
+  "summary": "Goes to one of the last games used, from a menu over the screen",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1412712441,
+    "name": "BatMANe-Super64/Recent-Apps"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RecentAppMenu.wps",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

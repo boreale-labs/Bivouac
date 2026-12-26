@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "inkay-protarium",
+  "name": "Inkay Protarium",
+  "summary": "Connects the Wii U to the online service of Protarium",
+  "category": "network",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1327563216,
+    "name": "Protarium-Network/Inkay-GitHub-Release"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Inkay-protarium.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-25"
+}

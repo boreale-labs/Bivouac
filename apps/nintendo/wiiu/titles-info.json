@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "titles-info",
+  "name": "Titles Info",
+  "summary": "Lists the installed games and compares their versions",
+  "category": "system",
+  "purposes": [
+    "title-manager",
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1441692223,
+    "name": "Apache811/Wii-U-TitlesInfo"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "TitlesInfo-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

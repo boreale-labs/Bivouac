@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cursed-physx-demo",
+  "name": "Cursed PhysX Demo",
+  "summary": "Pours a fluid in real time",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1502310690,
+    "name": "KostyaTheSon/cursed_physx_wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "cursed_physx_wii_*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

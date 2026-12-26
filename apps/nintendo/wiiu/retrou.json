@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "retrou",
+  "name": "RetroU",
+  "summary": "A set of emulators for older consoles, one program each",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade",
+    "emulator-atari",
+    "emulator-game-boy",
+    "emulator-n64",
+    "emulator-nes",
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1449067942,
+    "name": "xoloDev-games/RetroU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "RetroFBNeoU.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "The page of the project offers one program for each console.",
+  "reviewed": "2026-12-25"
+}

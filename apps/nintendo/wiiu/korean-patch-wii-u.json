@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "korean-patch-wii-u",
+  "name": "Korean Patch Wii U",
+  "summary": "Puts the system of the Wii U in Korean, from its own files",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1505558070,
+    "name": "hamsterb0t/korean-patch-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "korean-patch-wiiu-*.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

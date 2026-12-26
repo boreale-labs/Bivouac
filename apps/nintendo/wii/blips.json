@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blips",
+  "name": "Blips",
+  "summary": "Push boxes and dynamite to collect every coin",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1372431936,
+    "name": "joyrider3774/blips_embedded"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Wii_Blips.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

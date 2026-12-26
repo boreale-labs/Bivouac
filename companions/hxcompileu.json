@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "hxcompileu",
+  "name": "HxCompileU",
+  "summary": "Builds Wii U homebrews from programs written in Haxe",
+  "repository": {
+    "id": 913662472,
+    "name": "Slushi-Github/hxCompileU"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Win64_HxCompileU.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Mac64_HxCompileU.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Linux64_HxCompileU.zip"
+    }
+  ],
+  "serves": [
+    "wiiu"
+  ]
+}

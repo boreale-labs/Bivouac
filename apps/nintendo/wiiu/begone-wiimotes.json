@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "begone-wiimotes",
+  "name": "Begone Wiimotes!",
+  "summary": "Disconnects the Wii Remotes with a button combination",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 154664849,
+    "name": "WiiDatabase/Begone-Wiimotes"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "Begone.Wiimotes.v*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

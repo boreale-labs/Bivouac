@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sd-background-music",
+  "name": "SD Background Music",
+  "summary": "Plays the music of the SD card while you play",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1508468623,
+    "name": "antu2010/SD-BGM"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "SD-BGM-*.zip",
+      "kind": "wps"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

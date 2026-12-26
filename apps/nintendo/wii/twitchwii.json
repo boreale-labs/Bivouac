@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "twitchwii",
+  "name": "TwitchWii",
+  "summary": "Watches Twitch, with the chat",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1449877582,
+    "name": "tobais200/twitchwii-project"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "twitchwii.wad",
+      "kind": "wad"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

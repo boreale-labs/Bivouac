@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lingobrew",
+  "name": "LingoBrew",
+  "summary": "Changes the language files of the Wii U",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1087721373,
+    "name": "Xziip/LingoBrew"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "LingoBrew.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "know": "It writes to the system memory: make a backup first.",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

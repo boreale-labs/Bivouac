@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiitrans",
+  "name": "WiiTrans",
+  "summary": "Shows the transgender flag, from a file of 512 bytes",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 717413409,
+    "name": "InvoxiPlayGames/WiiTrans"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "transflag.dol",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

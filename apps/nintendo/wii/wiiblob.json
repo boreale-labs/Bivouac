@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wiiblob",
+  "name": "WiiBlob",
+  "summary": "Blobby Volley 2, where two blobs play volleyball",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 188229332,
+    "name": "goebish/WiiBlob"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "WiiBlob.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "soundu",
+  "name": "SoundU",
+  "summary": "Plays the music of SoundCloud",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1494146706,
+    "name": "xxmayki23/SoundU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "soundcloud-wiiu.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-25"
+}

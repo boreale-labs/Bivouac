@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "drc-test",
+  "name": "DRC Test",
+  "summary": "Tests the GamePad and shows its hidden values",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 190269897,
+    "name": "Pokes303/drc-test"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "drctest-hbl.zip",
+      "kind": "rpx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

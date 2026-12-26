@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dpad-color-changer",
+  "name": "Dpad Color Changer",
+  "summary": "Fills the GamePad and the television with one colour",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1235114465,
+    "name": "hugbot1/dpad-color-changer-wiiu"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "DpadColorChanger.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

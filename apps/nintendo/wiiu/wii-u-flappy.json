@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "wii-u-flappy",
+  "name": "Wii U Flappy",
+  "summary": "Fly a bird between the pipes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 880599318,
+    "name": "KarvinJ/wii-u-flappy"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wii-u-flappy.zip",
+      "kind": "rpx"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

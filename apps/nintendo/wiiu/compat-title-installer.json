@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "compat-title-installer",
+  "name": "Compat Title Installer",
+  "summary": "Installs the Homebrew Channel in the Wii mode, for consoles without Aroma",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 352492117,
+    "name": "mkwcat/vwii-compat-installer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "compat_installer.elf",
+      "kind": "hbl"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

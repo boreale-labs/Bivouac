@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wafel-installer",
+  "name": "Wafel Installer",
+  "summary": "Prepares an SD card or a USB drive and installs Aroma, Stroopwafel and ISFShax",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1158551133,
+    "name": "zer00p/wafel_installer"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "wafel_installer.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

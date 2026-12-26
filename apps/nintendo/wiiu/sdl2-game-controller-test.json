@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdl2-game-controller-test",
+  "name": "SDL2 Game Controller Test",
+  "summary": "Tests controllers and shows what each button sends",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1200097747,
+    "name": "dkosmari/SDL2-Game-Controller-Test"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "sdl2-game-controller-test.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

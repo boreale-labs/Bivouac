@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "mh3u-revival",
+  "name": "MH3U Revival",
+  "summary": "Online play for Monster Hunter 3 Ultimate, after the end of its servers",
+  "category": "games",
+  "repository": {
+    "id": 1278347224,
+    "name": "Matt-Wood-23/mh3u-revival"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "mh3u_revival.wps",
+      "kind": "wps"
+    }
+  ],
+  "needs": "The game",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "olive",
+  "name": "olive",
+  "summary": "Tries to play games of the first Xbox: only two run",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1491987756,
+    "name": "perfcrash26/olive"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "olive.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

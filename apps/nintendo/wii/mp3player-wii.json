@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mp3player-wii",
+  "name": "Mp3Player Wii",
+  "summary": "Plays MP3 files",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1304362941,
+    "name": "AmineTheJurk/Mp3Player-Wii"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Mp3Player-Wii.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
