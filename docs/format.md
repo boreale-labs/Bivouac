@@ -63,19 +63,19 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 
 ### Its folder
 
-| Family | Folders |
+`apps/<family>/<console>/<range>/<id>.json`, such as `apps/nintendo/switch/i-o/lamp.json`.
+
+| Family | Consoles |
 |---|---|
-| `nintendo` | `apps/nintendo/switch/<range>/`, `apps/nintendo/switch2/`, `apps/nintendo/n3ds/<range>/`, `apps/nintendo/nds/`, `apps/nintendo/wiiu/`, `apps/nintendo/wii/` |
-| `playstation` | `apps/playstation/ps3/`, `apps/playstation/ps4/`, `apps/playstation/ps5/`, `apps/playstation/psp/`, `apps/playstation/vita/<range>/` |
-| `microsoft` | `apps/microsoft/xbox/`, `apps/microsoft/xbox360/`, `apps/microsoft/xboxone/` |
-| `lg` | `apps/lg/webos/` |
-| `samsung` | `apps/samsung/tizen/` |
+| `nintendo` | `switch`, `switch2`, `n3ds`, `nds`, `wiiu`, `wii` |
+| `playstation` | `ps3`, `ps4`, `ps5`, `psp`, `vita` |
+| `microsoft` | `xbox`, `xbox360`, `xboxone` |
+| `lg` | `webos` |
+| `samsung` | `tizen` |
 
 A homebrew has one sheet, even for several consoles or two families: it goes in the folder of **the first console of its `files`**, and the site lists it under each of them. Adding a console after the first does not move it. An `id` is used once, whatever the folder: it makes the page's address, which does not depend on where the sheet is.
 
-**A long console is sorted by ranges of first letters.** GitHub lists the first 1,000 files of a folder and hides the others, so the sheets of the Switch, of the 3DS and of the PS Vita go one folder deeper, in the range that holds the first character of their `id`: `0-c` (digits come first), `d-h`, `i-o`, `p-r`, `s-u` or `v-z`. So `apps/nintendo/switch/i-o/lamp.json` and `apps/playstation/vita/0-c/3d-lamp.json`. The ranges are the same for every console sorted this way, and were cut so that each folder holds a few hundred sheets. Nothing else changes: the sheet, its `id`, its page's address and the API are the same.
-
-A console is sorted this way before its folder reaches 1,000 sheets, in a pull request of its own that only moves files: `tools/check.py` warns from 900 sheets in one folder and refuses more than 1,000. To do it, add the console to `LETTERED` in `tools/sheets.py`, run `python3 tools/check.py --move`, and add `<range>/` to its folder in the table above. A console that will not get there keeps one folder.
+**Then the range of its first character.** GitHub lists the first 1,000 files of a folder and hides the others, so on every console a sheet goes one folder deeper, in the range that holds the first character of its `id`: `0-c` (digits come first), `d-h`, `i-o`, `p-r`, `s-u` or `v-z`. So `apps/nintendo/switch/i-o/lamp.json` and `apps/playstation/vita/0-c/3d-lamp.json`. The ranges are the same for every console, a new one included, and do not change as the catalogue grows: a sheet does not move. `tools/check.py` warns from 900 sheets in one folder and refuses more than 1,000: a range is then cut in `RANGES` of `tools/sheets.py`, for every console.
 
 `tools/check.py` refuses a sheet in another folder, and `tools/check.py --move` puts each one in its place. One more family is a line in `FAMILIES` of `tools/sheets.py`.
 

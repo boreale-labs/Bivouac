@@ -1,0 +1,44 @@
+# The pictures, served apart
+
+The icons, the captures and the picture of each sheet's shared link are not part of Bivouac's website: they are
+served at `https://assets.bivouac.boreale.dev/`, the GitHub Pages of
+[boreale-labs/bivouac-assets](https://github.com/boreale-labs/bivouac-assets). GitHub Pages stops at 1 GB for a site,
+and these files grow with every homebrew: apart, they have their own.
+
+| Address | What it is |
+|---|---|
+| `pictures/<id>/icon.webp` | a homebrew's icon |
+| `pictures/<id>/<n>.webp`, `<n>-small.webp`, `own-<n>.webp` | its captures, whole and 640 pixels wide |
+| `share/<id>.jpg` | the picture shown for a link to its sheet |
+| `have.json` | what is published: the site names nothing else |
+
+The paths are those of [index.json](format.md) (`pictures`), which stays whole on the `data` branch with its pictures.
+They belong to the authors of each homebrew: [the rules](rules.md#pictures) say which are taken, and each sheet credits
+its own.
+
+## How it is published
+
+That repository holds no picture and no history of them. Its workflow checks out this one and the `data` branch,
+runs `tools/assets.py build`, and publishes the folder as a GitHub Pages artifact: each publication replaces the last.
+It starts on a schedule and when Bivouac's website asks for it, and stops at once when `have.json` already carries
+the `stamp` that `tools/assets.py stamp` works out: the pictures themselves, what each shared link's picture shows
+(name, consoles, author, colours, whether it is up to date) and the files that draw it. The day and the stars change
+every day and publish nothing.
+
+```
+python3 tools/assets.py build <out-dir> <data-dir>
+python3 tools/assets.py stamp <data-dir>
+python3 tools/assets.py missing <have.json> <data-dir>
+```
+
+## have.json
+
+| Field | What it is |
+|---|---|
+| `schema` | `1`. A reader that finds a later one reads nothing of it: every picture is missing for it |
+| `date` | the day of the index it was made from |
+| `stamp` | what says that nothing is to be published again |
+| `pictures` | for each homebrew that has some, the names of its files in `pictures/<id>/` |
+| `share` | the ids of the homebrews whose shared link has its picture |
+
+A field may be added; one that changes its meaning takes `schema` 2.
