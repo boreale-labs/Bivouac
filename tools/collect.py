@@ -53,6 +53,7 @@ import television
 import threads
 import vita
 import wii
+import xbox
 from github import API, ask, room
 
 SCHEMA = 1
@@ -71,7 +72,7 @@ SHEETS = 1500                       # the most a run reads: with their lives, so
 AGED = 20                           # hours after which one is read again by the day's runs
 SECONDS = 35 * 60                   # after which a run stops reading and writes what it has (daily.yml is stopped at 60 minutes)
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
-UNMARKED = ("bin", "data")           # the kinds nothing in a file tells: the sheet says so
+UNMARKED = ("bin", "data", "flash")  # the kinds nothing in a file tells: the sheet says so
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
 QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner owner{__typename login ... on User{databaseId} ... on Organization{databaseId}} url isArchived pushedAt stargazerCount
@@ -228,6 +229,8 @@ def opener(entry: dict, name: str):
             return lambda data: reader.read(data, entry["kind"])
     if entry["console"] in vita.CONSOLES:
         return lambda data: vita.read(data, name)
+    if entry["console"] in xbox.CONSOLES:
+        return lambda data: xbox.read(data, entry["console"], entry["kind"])
     return television.read if entry["console"] in television.CONSOLES else playstation.read
 
 
@@ -269,7 +272,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
         return {**before, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
                 "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
-    if entry["console"] in handheld.CONSOLES + playstation.CONSOLES + ps3.CONSOLES + psp.CONSOLES + vita.CONSOLES + television.CONSOLES + wii.CONSOLES:
+    if entry["console"] in handheld.CONSOLES + playstation.CONSOLES + ps3.CONSOLES + psp.CONSOLES + vita.CONSOLES + television.CONSOLES + wii.CONSOLES + xbox.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
     if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
         if not published:

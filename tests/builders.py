@@ -182,3 +182,54 @@ def ps3_package(files: dict[str, bytes], revision=0, console=1) -> bytes:
         hidden += bytes(one ^ other for one, other in zip(clear[block:block + 16], mask, strict=False))
     header = b"\x7fPKG" + struct.pack(">HHIIIIQQQ", revision, console, 0xC0, 0, 0x80, len(files), 0x80 + len(clear), 0x80, len(clear)) + bytes(0x30) + digest + bytes(16)
     return header + hidden
+
+
+def xpr(side=64) -> bytes:
+    """A title's picture for the first Xbox: red, but for its first block, which is green."""
+    red, green = struct.pack("<HHI", 0xF800, 0, 0), struct.pack("<HHI", 0x07E0, 0, 0)
+    said = 0x0C << 8 | (side.bit_length() - 1) << 20 | (side.bit_length() - 1) << 24
+    held = green + red * (side * side // 16 - 1)
+    return b"XPR0" + struct.pack("<7I", 2048 + len(held), 2048, 0x40001, 0, 0, said, 0) + bytes(2048 - 32) + held
+
+
+def xbe(icon: bytes = b"") -> bytes:
+    """A program for the first Xbox, with the part that holds its picture."""
+    base, header = 0x10000, bytearray(0x200)
+    header[:4] = b"XBEH"
+    struct.pack_into("<I", header, 0x104, base)
+    struct.pack_into("<II", header, 0x11C, 1, base + 0x178)
+    struct.pack_into("<6I", header, 0x178, 0, 0, len(icon), 0x200, len(icon), base + 0x1C0)
+    header[0x1C0:0x1CB] = b"$$XTIMAGE\0\0"
+    return bytes(header) + icon
+
+
+def disc(program: bytes, name=b"default.xbe") -> bytes:
+    """A disc's image for the first Xbox, with a file before its program."""
+    entry = lambda at, size, said: (struct.pack("<HHIIBB", 0, 0, at, size, 0x20, len(said)) + said).ljust(-(14 + len(said)) % 4 + 14 + len(said), b"\xff")   # noqa: E731
+    folder = entry(40, 1, b"a.txt") + entry(34, len(program), name)
+    return bytes(32 * 2048) + (b"MICROSOFT*XBOX*MEDIA" + struct.pack("<II", 33, 2048)).ljust(2048, b"\0") + folder.ljust(2048, b"\xff") + program
+
+
+def xex(flags=1) -> bytes:
+    """A program for the Xbox 360, or one that others load."""
+    return b"XEX2" + struct.pack(">5I", flags, 0x1000, 0, 0x80, 0) + bytes(64)
+
+
+def container(icon: bytes = b"") -> bytes:
+    """What an Xbox 360 installs, with its title's picture."""
+    data = bytearray(0x971A)
+    data[:4] = b"LIVE"
+    struct.pack_into(">II", data, 0x1712, 0, len(icon))
+    data[0x571A:0x571A + len(icon)] = icon
+    return bytes(data)
+
+
+def xbox_app(family="Universal", machine="x64", icon: bytes = b"") -> bytes:
+    """An app for Windows' devices, the later Xboxes among them."""
+    said = (f'<Package><Identity Name="Lamp" ProcessorArchitecture="{machine}" /><Properties><Logo>Assets\\Store.png</Logo></Properties>'
+            f'<Dependencies><TargetDeviceFamily Name="Windows.{family}" MinVersion="10.0.0.0" /></Dependencies></Package>')
+    return archive({"AppxManifest.xml": said.encode(), "Assets/Store.scale-100.png": icon, "Assets/StoreLarge.png": b"x" * 999})
+
+
+def windows_program(machine=0x8664) -> bytes:
+    return b"MZ" + bytes(0x3A) + struct.pack("<I", 0x40) + b"PE\0\0" + struct.pack("<H", machine) + bytes(64)

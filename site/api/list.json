@@ -16,7 +16,7 @@
   "console": {
    "type": "string",
    "pattern": "^[a-z][a-z0-9]{1,15}$",
-   "description": "switch, switch2, n3ds, nds, wiiu, wii, ps3, ps4, ps5, psp, vita, webos, tizen; another one may come"
+   "description": "switch, switch2, n3ds, nds, wiiu, wii, ps3, ps4, ps5, psp, vita, xbox, xbox360, xboxone, webos, tizen; another one may come"
   },
   "apps": {
    "type": "array",

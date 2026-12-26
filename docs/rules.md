@@ -96,6 +96,15 @@ Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise
 - **GameCube.** A homebrew for both consoles is listed when it has a file that a Wii opens. One for the GameCube alone waits.
 - A channel or a forwarder that holds a console maker's title, and a loader that offers copied games, are refused as everywhere. A loader that opens the copies its user made is accepted, with its warning.
 
+## On an Xbox
+
+Three devices, as their files differ: the first Xbox (2001), the Xbox 360, and the Xbox One with the Xbox Series, which open the same files.
+
+- **Xbox and Xbox 360.** Nothing here runs on a console as it is sold: it needs to be unlocked first, by its user. A sheet says in `needs` what its author asks for besides. A homebrew for the first Xbox that a 360 can open is listed for the first alone.
+- **Xbox One and Series.** An app is installed on a console in Developer Mode, which Microsoft offers. Only one its author offers for the Xbox is listed, or one whose project says that it runs there: an app for Windows alone is not a homebrew for a console.
+- The files of the maker's own kits (XDK, GDK) are refused, in the repository as in the published file. A program built with them is judged like any other.
+- A console's system, its boot code and a dump of its memory hold the maker's code: they are refused, alone or beside a program. A tool that works on the user's own copy is accepted.
+
 ## On a television
 
 LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns on Developer Mode, which the maker offers. Some homebrew asks for more: a *rooted* television, whose system lets a program do anything. A sheet names which of the two it needs, in `needs`.
@@ -128,7 +137,7 @@ Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
 
-These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii U, a Wii, a PSP, a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
+These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii U, a Wii, a PSP, a PlayStation, an Xbox or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
 
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 

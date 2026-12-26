@@ -33,8 +33,8 @@ HOMEBREW, WHO, REPOSITORY = "Which homebrew", "You are", "Its repository on GitH
 CONSOLE, CATEGORY, SUMMARY, FILE = "Console", "Category", "What it does, in one line", "Which release file to read"
 RIGHTS = "A rights holder"
 READ = (".nro", ".ovl", ".nsp", ".zip", ".7z")          # the files tools/programs.py opens, the plainest first
-ASKED = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"], "Nintendo 3DS": ["n3ds"], "Nintendo DS": ["nds"], "Nintendo Wii U": ["wiiu"], "Nintendo Wii": ["wii"], "PlayStation 3": ["ps3"], "PlayStation 4": ["ps4"], "PlayStation 5": ["ps5"], "PlayStation Portable": ["psp"], "PlayStation Vita": ["vita"], "webOS": ["webos"], "Tizen": ["tizen"]}
-OPENED = {"n3ds": (".cia", ".3dsx", ".3gx", ".firm", ".zip", ".7z"), "nds": (".nds", ".dsi", ".zip", ".7z"), "wiiu": (".wuhb", ".rpx", ".wps", ".wms", ".elf", ".zip", ".7z"), "wii": (".dol", ".elf", ".wad", ".zip", ".7z"), "ps3": (".pkg", ".self", ".sprx", ".bin", ".zip", ".7z"), "ps4": (".pkg", ".elf", ".bin", ".zip"), "ps5": (".zip", ".elf", ".pkg", ".bin"), "psp": (".pbp", ".prx", ".zip", ".7z"), "vita": (".vpk", ".skprx", ".suprx", ".zip"), "webos": (".ipk",), "tizen": (".wgt", ".tpk")}      # and tools/handheld.py's, tools/playstation.py's, tools/ps3.py's, tools/psp.py's, tools/vita.py's, tools/television.py's, tools/wii.py's
+ASKED = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"], "Nintendo 3DS": ["n3ds"], "Nintendo DS": ["nds"], "Nintendo Wii U": ["wiiu"], "Nintendo Wii": ["wii"], "PlayStation 3": ["ps3"], "PlayStation 4": ["ps4"], "PlayStation 5": ["ps5"], "PlayStation Portable": ["psp"], "PlayStation Vita": ["vita"], "Xbox": ["xbox"], "Xbox 360": ["xbox360"], "Xbox One or Series": ["xboxone"], "webOS": ["webos"], "Tizen": ["tizen"]}
+OPENED = {"n3ds": (".cia", ".3dsx", ".3gx", ".firm", ".zip", ".7z"), "nds": (".nds", ".dsi", ".zip", ".7z"), "wiiu": (".wuhb", ".rpx", ".wps", ".wms", ".elf", ".zip", ".7z"), "wii": (".dol", ".elf", ".wad", ".zip", ".7z"), "ps3": (".pkg", ".self", ".sprx", ".bin", ".zip", ".7z"), "ps4": (".pkg", ".elf", ".bin", ".zip"), "ps5": (".zip", ".elf", ".pkg", ".bin"), "psp": (".pbp", ".prx", ".zip", ".7z"), "vita": (".vpk", ".skprx", ".suprx", ".zip"), "xbox": (".xbe", ".iso", ".zip", ".7z"), "xbox360": (".xex", ".elf32", ".zip", ".7z"), "xboxone": (".msixbundle", ".msix", ".appxbundle", ".appx", ".zip", ".7z"), "webos": (".ipk",), "tizen": (".wgt", ".tpk")}      # and tools/handheld.py's, tools/playstation.py's, tools/ps3.py's, tools/psp.py's, tools/vita.py's, tools/television.py's, tools/wii.py's
 ADDRESS = re.compile(r"(?:https?://)?(?:www\.)?(?:github\.com/)?([A-Za-z0-9-]+)/([A-Za-z0-9._-]+?)(?:\.git)?/?(?:[/?#]\S*)?")
 
 
@@ -188,7 +188,7 @@ def said_kind(console: str, name: str) -> dict:
         return {}
     end = name.lower().rsplit(".", 1)[-1]
     # An archive does not say: the most common of what comes in one.
-    return {"kind": end if end in kinds else {"n3ds": "3dsx", "nds": "nds", "wiiu": "hbl" if end == "elf" else "rpx", "wii": "dol", "ps3": "pkg", "ps5": "app", "psp": "pbp"}.get(console, "prx")}
+    return {"kind": end if end in kinds else {"n3ds": "3dsx", "nds": "nds", "wiiu": "hbl" if end == "elf" else "rpx", "wii": "dol", "ps3": "pkg", "ps5": "app", "psp": "pbp", "xbox": "xbe", "xbox360": "xenon" if end == "elf32" else "xex", "xboxone": "msix"}.get(console, "prx")}
 
 
 def draft(said: dict, repository: dict, release: dict, asset: dict, known: list[dict]) -> dict:
