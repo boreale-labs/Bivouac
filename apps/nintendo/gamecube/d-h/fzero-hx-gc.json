@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fzero-hx-gc",
+  "name": "fzero_hx_gc",
+  "summary": "Starts homebrew from a memory card through a saved game of F-Zero GX",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 139370422,
+    "name": "FIX94/fzero-hx-gc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "F-Zero_HX_v*.zip",
+      "kind": "gci"
+    }
+  ],
+  "needs": "The game F-Zero GX, and a way to copy the save file onto a memory card",
+  "unlocks": true,
+  "know": "There must be no saved replay yet. The boot.dol to start must be turned into a .gci file with dol2gci and put on the memory card",
+  "reviewed": "2026-12-26"
+}

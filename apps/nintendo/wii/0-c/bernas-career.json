@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "bernas-career",
+  "name": "Bernas Career",
+  "summary": "Follows a football player's career, with training, simulated matches and transfers",
+  "category": "games",
+  "repository": {
+    "id": 1454454848,
+    "name": "BernasPL3/Bernas-Carrer"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "game*.zip",
+      "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "bernas-career-gc.dol",
+      "kind": "cube"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Matches are simulated, not played; the console versions were not tested on a real console or in Dolphin; saving does not work on memory cards",
+  "features": [
+    "Creates a player with a name, a club and a position",
+    "Trains the player each matchday and simulates the matches",
+    "Brings transfer offers and keeps a history of past seasons",
+    "Shares its save file between the web, Wii and GameCube versions"
+  ],
+  "reviewed": "2026-12-26"
+}

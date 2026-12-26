@@ -25,8 +25,8 @@ class Format(NamedTuple):
 
 
 # The devices whose files are the same stand together.
-GROUPS = (("switch", "switch2"), ("n3ds",), ("nds",), ("wiiu",), ("wii",), ("ps5", "ps4"), ("ps3",), ("psp",), ("vita",), ("xboxone",), ("xbox360",), ("xbox",), ("webos",), ("tizen",), ())
-_SWITCH, _PS = GROUPS[0], GROUPS[5]
+GROUPS = (("switch", "switch2"), ("n3ds",), ("nds",), ("wiiu",), ("wii",), ("gamecube",), ("ps5", "ps4"), ("ps3",), ("psp",), ("vita",), ("xboxone",), ("xbox360",), ("xbox",), ("webos",), ("tizen",), ())
+_SWITCH, _PS = GROUPS[0], GROUPS[6]
 FORMATS = (
     Format("nro", ".nro", "open", _SWITCH, "open_nro", "/switch/", ("nx-hbmenu", "sphaira"), ("homebrew", "launcher")),
     Format("ovl", ".ovl", "open", _SWITCH, "open_ovl", "/switch/.overlays/", ("tesla-menu", "ultrahand-overlay", "nx-ovlloader"), ("overlay",)),
@@ -46,6 +46,9 @@ FORMATS = (
     Format("wup", "WUP", "install", ("wiiu",), "kind_wup_text", "", ("wup-installer-gx2",), ("cfw",), (".app", ".tik", ".tmd")),
     Format("dol", ".dol", "open", ("wii",), "kind_dol_text", "/apps/", (), ("launcher",)),
     Format("wad", ".wad", "install", ("wii",), "kind_wad_text", "", (), ("brick", "backup")),
+    Format("cube", ".dol", "open", ("gamecube",), "kind_cube_text", "", ("swiss",), ("launcher", "modchip"), (".elf",)),
+    Format("gci", ".gci", "copy", ("gamecube",), "kind_gci_text", "", ("gamecube-memory-manager",), ("memcard", "exploit")),
+    Format("iso-gc", ".iso", "copy", ("gamecube",), "kind_iso_text", "", ("swiss",), ("modchip",), (".gcm",)),
     Format("pkg-ps4", ".pkg", "install", ("ps4",), "kind_pkg_text", "", (), ("jailbreak",)),
     Format("elf", ".elf", "send", _PS, "kind_elf_text", "", ("elfldr", "websrv", "elfldr-ps4"), ("payload", "exploit")),
     Format("bin-ps4", ".bin", "send", ("ps4",), "kind_elf_text", "", ("elfldr-ps4",), ("payload", "exploit")),
@@ -77,14 +80,14 @@ FORMATS = (
 WORDS = {
     "base": ("homebrew", "firmware", "cfw", "exploit", "jailbreak", "launcher", "devmode", "root"),
     "parts": ("payload", "bootloader", "overlay", "sysmodule", "plugin", "forwarder", "emulator", "port", "mod", "flashcard", "titleid"),
-    "care": ("backup", "emummc", "brick", "ban", "modchip", "sigpatch", "keys"),
+    "care": ("backup", "emummc", "brick", "ban", "modchip", "memcard", "sigpatch", "keys"),
     "sheet": ("release", "prerelease", "repository", "opensource", "licence", "fork", "fingerprint", "libnx"),
 }
 
 # What the words of a sheet come to here: what its file is, by the index's `kind`.
-KINDS = {("wiiu", "hbl"): "elf-wiiu", ("ps4", "pkg"): "pkg-ps4", ("ps4", "bin"): "bin-ps4", ("ps4", "prx"): "prx-ps4", ("ps5", "app"): "folder", ("xbox360", "plugin"): "xex-plugin", ("xbox360", "xenon"): "elf-360"}
+KINDS = {("wiiu", "hbl"): "elf-wiiu", ("gamecube", "iso"): "iso-gc", ("ps4", "pkg"): "pkg-ps4", ("ps4", "bin"): "bin-ps4", ("ps4", "prx"): "prx-ps4", ("ps5", "app"): "folder", ("xbox360", "plugin"): "xex-plugin", ("xbox360", "xenon"): "elf-360"}
 BY_NAME = {one.name: one for one in FORMATS}
-TEXT = {"elf-wiiu": "hbl", "pkg-ps4": "pkg4", "bin-ps4": "bin4", "prx-ps4": "prx4", "folder": "app5", "pkg": "pkg3", "xex-plugin": "plugin", "elf-360": "xenon"}
+TEXT = {"elf-wiiu": "hbl", "iso-gc": "isogc", "pkg-ps4": "pkg4", "bin-ps4": "bin4", "prx-ps4": "prx4", "folder": "app5", "pkg": "pkg3", "xex-plugin": "plugin", "elf-360": "xenon"}
 SHOWN = 4                   # links a sheet gives at most
 
 

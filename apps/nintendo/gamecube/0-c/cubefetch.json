@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "cubefetch",
+  "name": "CubeFetch",
+  "summary": "Downloads homebrew and backups of your own games from your own server to the SD card",
+  "category": "network",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1455693219,
+    "name": "konsolenschatz/cubefetch"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "cubefetch-sd.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A network adapter, an SD card adapter, and your own server holding the files",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Does not support exFAT cards; download speed depends mainly on how far away the server is",
+  "features": [
+    "Searches and sorts the list of files on your server",
+    "Queues up to 32 titles and resumes after a restart",
+    "Checks downloads and survives a power cut",
+    "Shows covers and game details from GameTDB",
+    "Available in seven languages"
+  ],
+  "reviewed": "2026-12-26"
+}

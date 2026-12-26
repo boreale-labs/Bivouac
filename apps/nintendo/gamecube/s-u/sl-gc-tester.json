@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "sl-gc-tester",
+  "name": "sl_gc_tester",
+  "summary": "Tests the basic hardware of a GameCube",
+  "category": "system",
+  "repository": {
+    "id": 296480125,
+    "name": "migsantiago/sl_gc_tester"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "gctester_v*.dol",
+      "kind": "cube"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

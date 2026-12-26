@@ -15,7 +15,7 @@ SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 # The folders of apps/: a family, then a console.
-FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
+FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
 # GitHub lists the first 1,000 files of a folder and hides the rest. So on every console, a sheet goes in the folder
 # of RANGES that holds the first character of its id, and `tools/check.py --move` puts it there. The ranges are the
@@ -25,8 +25,8 @@ RANGES = ("0-c", "d-h", "i-o", "p-r", "s-u", "v-z")
 NEAR, MOST = 900, 1000
 # The models of a console a file can be for alone. One is added here when a sheet needs it.
 MODELS = {"xboxone": {"one": "Xbox One", "series": "Xbox Series"}}
-# What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py, tools/wii.py and tools/xbox.py check it).
-KINDS = {"n3ds": ("cia", "3dsx", "3gx", "firm"), "nds": ("nds",), "wiiu": ("wuhb", "rpx", "hbl", "wps", "wms", "wup"), "wii": ("dol", "wad"),
+# What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py, tools/wii.py, tools/gamecube.py and tools/xbox.py check it).
+KINDS = {"n3ds": ("cia", "3dsx", "3gx", "firm"), "nds": ("nds",), "wiiu": ("wuhb", "rpx", "hbl", "wps", "wms", "wup"), "wii": ("dol", "wad"), "gamecube": ("cube", "gci", "iso", "data"),
          "ps3": ("pkg", "self", "sprx", "app", "bin", "data"), "psp": ("pbp", "prx", "data"),
          "ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"), "vita": ("vpk", "app", "skprx", "suprx"),
          "xbox": ("xbe", "iso", "flash", "data"), "xbox360": ("xex", "plugin", "stfs", "xenon", "flash", "data"), "xboxone": ("msix", "exe", "data"),

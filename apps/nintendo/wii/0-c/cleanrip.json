@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "cleanrip",
+  "name": "CleanRip",
+  "summary": "Copies GameCube and Wii discs to a USB drive or an SD card",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 32430803,
+    "name": "emukidid/cleanrip"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "CleanRip-v*[0-9].zip",
+      "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "CleanRip-v*-gc.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A USB drive or SD card with 1.35 to 8 GB free, and a way to start homebrew",
+  "warns": [
+    "discs"
+  ],
+  "know": "USB 2.0 and the front SD slot work on Wii only. NR discs can be copied on a GameCube only",
+  "features": [
+    "Makes 1:1 copies of GameCube and Wii discs, without custom IOS",
+    "Writes to NTFS and exFAT drives",
+    "Checks a copy against lists of known discs",
+    "Saves the disc's BCA data"
+  ],
+  "reviewed": "2026-12-26"
+}

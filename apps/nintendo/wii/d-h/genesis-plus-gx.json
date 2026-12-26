@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "genesis-plus-gx",
+  "name": "Genesis Plus GX",
+  "summary": "Emulates the Mega Drive, Mega-CD, Master System, Game Gear and SG-1000",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 4196421,
+    "name": "ekeeke/Genesis-Plus-GX"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "genplus-gx-*.7z",
+      "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "genplus-gx-*.7z",
+      "kind": "cube"
+    }
+  ],
+  "docs": "https://github.com/ekeeke/Genesis-Plus-GX/blob/master/gx/docs/README.pdf",
+  "reviewed": "2026-12-26"
+}

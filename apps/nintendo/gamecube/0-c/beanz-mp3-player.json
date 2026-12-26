@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "beanz-mp3-player",
+  "name": "BEANZ MP3 Player",
+  "summary": "Plays MP3 files from an SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1466918271,
+    "name": "nxs8739/beanz-mp3-player"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "beanz_mp3_player.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "An SD card adapter (SD2SP2 or SD Gecko) with a FAT-formatted card",
+  "know": "Plays one song at a time: no seeking, track skipping, playlists, repeat or shuffle",
+  "features": [
+    "Browses folders and MP3 files on the SD card",
+    "Pauses, resumes and stops a song",
+    "Shows the track number, elapsed time and total length"
+  ],
+  "reviewed": "2026-12-26"
+}

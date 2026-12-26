@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "cubebrowser",
+  "name": "CubeBrowser",
+  "summary": "Browses web pages on a GameCube with its controller, and saves files from them to the SD card",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1422393361,
+    "name": "spencernorton/cubebrowser"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "cubebrowser.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Swiss or Indigo, a network adapter with a wired connection, an SD card and a controller",
+  "warns": [
+    "fetches"
+  ],
+  "know": "No JavaScript, video or audio. It cannot read a FlippyDrive card. Its author advises against banking or other sensitive accounts",
+  "features": [
+    "Opens HTTP and HTTPS pages with images, tables and forms",
+    "Keeps bookmarks and settings on the SD card",
+    "Downloads files with resume and zip extraction",
+    "Has an on-screen keyboard and remappable buttons"
+  ],
+  "reviewed": "2026-12-26"
+}

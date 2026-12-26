@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "dkr-gc",
+  "name": "DKR-GC",
+  "summary": "Plays Diddy Kong Racing natively on the GameCube from your own copy of the game",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1357161767,
+    "name": "RyoSaeba89/DKR-GC"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "dkr.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "Your own Diddy Kong Racing (U) V1.0 ROM, and Swiss on an SD adapter or a modchip",
+  "warns": [
+    "game"
+  ],
+  "know": "Tested on a PAL console only; NTSC has not been run on real hardware",
+  "features": [
+    "Adventure mode, races, challenges and bosses",
+    "Sound and saving work",
+    "Writes a log and crash report to the SD card"
+  ],
+  "reviewed": "2026-12-26"
+}

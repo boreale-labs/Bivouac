@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "beanz-avi-player",
+  "name": "BEANZ AVI Player",
+  "summary": "Plays AVI (MJPEG) videos from an SD card",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1462187514,
+    "name": "nxs8739/beanz-avi-player"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "beanz_avi_player.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "An SD card adapter (SD2SP2 or SD Gecko)",
+  "know": "Only plays AVI with MJPEG video 320 pixels wide at 20 frames per second and 16-bit 32 kHz PCM sound: other videos must be converted first; no seeking or subtitles",
+  "features": [
+    "Plays video with stereo or mono sound, or without sound",
+    "Pauses and resumes playback",
+    "Gives a conversion command for a computer with FFmpeg"
+  ],
+  "reviewed": "2026-12-26"
+}

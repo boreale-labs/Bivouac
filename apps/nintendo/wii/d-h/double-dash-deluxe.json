@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "double-dash-deluxe",
+  "name": "Double Dash Deluxe",
+  "summary": "Changes Mario Kart: Double Dash to add features and improvements, including online play",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 669847070,
+    "name": "doubledashdeluxe/ddd"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "ddd-*.zip",
+      "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "ddd-*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "The game Mario Kart: Double Dash",
+  "warns": [
+    "game"
+  ],
+  "know": "Open beta: back up the SD card and expect bugs",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "gc-chiptune",
+  "name": "GC-Chiptune",
+  "summary": "Plays MIDI files and tracker music modules from an SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1322994702,
+    "name": "RyoSaeba89/gc-chiptune"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "gc-chiptune-card.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "An SD card adapter (SD Gecko or SD2SP2)",
+  "know": "MIDI files are skipped unless the soundfont from the release is next to the program",
+  "features": [
+    "Plays MOD, XM, IT, S3M and many other module formats",
+    "Browses folders and can play a whole folder tree",
+    "Shuffle and repeat modes",
+    "Remembers where you stopped",
+    "Reads FAT16, FAT32 and exFAT cards"
+  ],
+  "reviewed": "2026-12-26"
+}

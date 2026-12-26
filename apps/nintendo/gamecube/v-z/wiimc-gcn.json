@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "wiimc-gcn",
+  "name": "WiiMC for GameCube",
+  "summary": "Plays music files on a GameCube",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1059665386,
+    "name": "SuperrSonic/WiiMC-GCN"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "WiiMC-GCN.7z",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A GC Loader, CUBEODE, SD2SP2 adapter or SD card in a memory card slot",
+  "know": "Music only, with no broadband adapter support. Only tested with a CUBEODE. Mixing file formats can sometimes crash it",
+  "features": [
+    "Reworks WiiMC into a music player for the GameCube",
+    "Has volume levelling, karaoke, radio and mono filters",
+    "Shows cover art and a banner screen saver",
+    "Controls playback with the GameCube controller"
+  ],
+  "reviewed": "2026-12-26"
+}

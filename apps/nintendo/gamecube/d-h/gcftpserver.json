@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "gcftpserver",
+  "name": "GC FTP Server",
+  "summary": "Lets a computer read and change the files on the GameCube's cards over the network (FTP)",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1427387068,
+    "name": "BigChat88/GCFTPServer"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "gcftpserver.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A network adapter, and an SD card adapter or GC Loader",
+  "know": "No encryption and any password is accepted: use it on your home network only. ETH2GC adapters are untested",
+  "features": [
+    "Shows each card or drive as a folder",
+    "Accepts up to 3 connections at once",
+    "User, password, port and fixed IP address can be set in a file"
+  ],
+  "reviewed": "2026-12-26"
+}

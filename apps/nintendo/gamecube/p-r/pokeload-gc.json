@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pokeload-gc",
+  "name": "PokéLoad",
+  "summary": "Starts homebrew from a memory card through a saved game of Pokémon Colosseum or XD",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 52543507,
+    "name": "FIX94/pokeload-gc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "PokeLoad-v*.zip",
+      "kind": "gci"
+    }
+  ],
+  "needs": "The game Pokémon Colosseum or Pokémon XD, and a way to copy the save file onto a memory card",
+  "unlocks": true,
+  "know": "Loads a boot.dol that must first be turned into a .gci file with dol2gci and put on the memory card",
+  "reviewed": "2026-12-26"
+}

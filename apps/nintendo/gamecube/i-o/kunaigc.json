@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "kunaigc",
+  "name": "KunaiGC",
+  "summary": "Starts homebrew at power-on on a GameCube fitted with the KunaiGC modchip",
+  "category": "system",
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 508216210,
+    "name": "KunaiGC/KunaiGC"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "sdcard.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A KunaiGC modchip, soldered into the console",
+  "unlocks": true,
+  "features": [
+    "Starts a chosen program according to the button held",
+    "Starts discs from all regions through the built-in Swiss",
+    "Updates its firmware and built-in programs from an SD card"
+  ],
+  "docs": "https://github.com/KunaiGC/KunaiGC/wiki",
+  "reviewed": "2026-12-26"
+}

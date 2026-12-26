@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "cubeboot",
+  "name": "cubeboot",
+  "summary": "Plays the GameCube start-up animation again on modded consoles, with custom colours and logo text",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 505606924,
+    "name": "OffBroadway/cubeboot"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "cubeboot.dol",
+      "kind": "cube"
+    }
+  ],
+  "needs": "An SD card, and for its main use an IPL replacement such as PicoBoot",
+  "unlocks": true,
+  "features": [
+    "Restores the start-up animation that some modchips skip",
+    "Sets custom colours and replacement logo text",
+    "Loads settings from an SD card",
+    "Supports NTSC and PAL console revisions"
+  ],
+  "reviewed": "2026-12-26"
+}

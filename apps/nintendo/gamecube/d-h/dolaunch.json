@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dolaunch",
+  "name": "Dolaunch",
+  "summary": "Starts GameCube programs from an SD card or a memory card",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 41590758,
+    "name": "suloku/dolaunch"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "DoLaunchers.*_dolxz.zip",
+      "kind": "cube"
+    }
+  ],
+  "features": [
+    "Brosexec starts autoexec.dol from an SD card, for use with the Home Bros. exploit",
+    "Brosexecconf assigns a program to each button, with an optional timer for a default one",
+    "McLoader starts programs stored on a memory card with dol2gci"
+  ],
+  "reviewed": "2026-12-26"
+}

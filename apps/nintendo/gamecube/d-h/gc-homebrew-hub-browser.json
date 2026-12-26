@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "gc-homebrew-hub-browser",
+  "name": "GC Homebrew Hub Browser",
+  "summary": "Downloads, installs, updates and starts GameCube homebrew on the SD card",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1433749395,
+    "name": "gc-homebrew-hub/gc-homebrew-hub-browser"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "gc-homebrew-hub-browser-v*.zip",
+      "kind": "cube"
+    }
+  ],
+  "needs": "A network adapter, a network with DHCP, and a FAT32 SD card in an SD adapter",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Tested on an NTSC console; PAL video and updating or removing other apps have not been tried",
+  "features": [
+    "Lists apps by category and shows which have an update",
+    "Installs, updates, removes and starts apps",
+    "Adds other catalogs by their address",
+    "Keeps a copy of the lists to browse them offline"
+  ],
+  "reviewed": "2026-12-26"
+}

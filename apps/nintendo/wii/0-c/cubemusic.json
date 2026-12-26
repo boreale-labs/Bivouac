@@ -16,6 +16,11 @@
       "console": "wii",
       "file": "cubemusic-wii-*.zip",
       "kind": "dol"
+    },
+    {
+      "console": "gamecube",
+      "file": "cubemusic-v*.zip",
+      "kind": "cube"
     }
   ],
   "needs": "Your own disc of the game",

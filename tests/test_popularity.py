@@ -24,7 +24,7 @@ def add(facts: dict, days=None, before=None, today=TODAY, downloads=0) -> dict:
 
 class Counting(unittest.TestCase):
     def test_a_project_for_computers_too_counts_in_proportion(self):
-        for name in ("lamp-win64.zip", "Lamp.AppImage", "lamp-gamecube.7z", "lamp_android.apk", "lamp-macos.tar.gz"):
+        for name in ("lamp-win64.zip", "Lamp.AppImage", "lamp-dreamcast.7z", "lamp_android.apk", "lamp-macos.tar.gz"):
             self.assertEqual(popularity.share(repository(("lamp-1.nro", 10), (name, 90)), ["lamp-*.nro"]), .1, name)
         for name in ("lamp-sd.zip", "lamp-1.nro.sha256", "darwinia.ovl", "windowed.nro", "lamp-ps5.elf", "lamp-3ds.7z", "lamp.cia", "lamp-wii.7z", "lamp-psp.7z", "lamp-xbox.7z", "lamp.xex", "lamp.pbp", "lamp.wuhb", "linux-1gb.elf"):
             self.assertEqual(popularity.share(repository(("lamp-1.nro", 10), (name, 90)), ["lamp-*.nro"]), 1, name)
