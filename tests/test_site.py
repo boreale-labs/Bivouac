@@ -344,6 +344,33 @@ class Site(Building):
         self.assertIn('author/example/"', page)
         self.assertRegex(page, r'<li data-find="Lamp Torch"><a href="[^"]*author/friend/">Friend</a>')    # Found by what they made too.
 
+    def test_the_authors_of_one_device(self):
+        out = self.build(app(authors=[{"login": "Friend"}]), app("torch", file("switch2")), app("candle"))
+        page = (out / "authors/index.html").read_text(encoding="utf-8")
+        # The devices, as everywhere, and where what is for each of them is.
+        self.assertIn('<div class="by-letter" data-facts="../authors/">', page)
+        self.assertRegex(page, r'<input type="radio" name="console" value="" checked>.*<input type="radio" name="console" value="switch2">')
+        # How many each has for it, those they had a hand in too; and the cards of those with several.
+        switch = json.loads((out / "authors/switch.json").read_text(encoding="utf-8"))
+        self.assertEqual((switch["schema"], switch["authors"]), (1, {"example": 2, "friend": 1}))
+        self.assertRegex(switch["cards"], r'^<li><a href="[^"]*author/example/">.*</li>$')
+        self.assertEqual(switch["cards"].count("<li>"), 1)
+        other = json.loads((out / "authors/switch2.json").read_text(encoding="utf-8"))
+        self.assertEqual((other["authors"], other["cards"]), ({"example": 1}, ""))
+        # A console's names have the field alone.
+        self.assertNotIn('name="console"', (out / "apps/switch/all/index.html").read_text(encoding="utf-8"))
+
+    def test_an_author_s_homebrews_can_be_put_in_a_list_s_orders(self):
+        out = self.build(app(), app("torch"), app("candle"), app("wick", authors=[{"login": "Friend"}]), app("match", authors=[{"login": "Friend"}]))
+        page = whole.page(out, "author/example/")
+        self.assertRegex(page, r'<form class="author-sort"><label class="sort"><span>Sort</span><select name="sort"><option value="">[^<]+</option><option value="popularity">Most popular</option>'
+                               r'<option value="date">Latest release</option><option value="name">Name</option></select></label></form><ul class="apps">')
+        self.assertEqual(page.count('class="author-sort"'), 1)
+        self.assertIn('data-points="0"', page)
+        # With a few, there is nothing to sort.
+        self.assertNotIn("author-sort", whole.page(out, "author/friend/"))
+
+
     def test_what_is_written_once_reads_as_each_language_would_write_it(self):
         lamp = app("lamp", file(inside=self.INSIDE, notes_blocks=[{"kind": "text", "spans": [{"text": "50 % \x91of\x94 {n}"}]}]), file("switch2", "may-crash"), life=self.LIFE, authors=[{"login": "Friend"}],
                    **{key: value for key, value in self.rated(risks=[self.RISK], read="abc", reach="storage", changes=[]).items() if key in ("quality", "risks", "reviewed", "touches")})

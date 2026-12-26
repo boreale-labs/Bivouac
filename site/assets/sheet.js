@@ -70,6 +70,20 @@
     document.dispatchEvent(new CustomEvent("rows", { detail: inside }));
     place.replaceWith(inside);
     for (const one of others) one.remove();
+    // An author's homebrews in the orders a list has, each part in its own; the address says which.
+    const sort = document.querySelector(".author-sort select");
+    if (sort) {
+      const lists = [...document.querySelectorAll("#main ul.apps")].map((list) => ({ list, rows: [...list.children] }));
+      const day = (row) => row.querySelector("time")?.dateTime ?? "", name = (row) => row.querySelector("a").textContent;
+      const orders = { popularity: (a, b) => b.dataset.points - a.dataset.points, date: (a, b) => day(b).localeCompare(day(a)), name: (a, b) => name(a).localeCompare(name(b), lang) };
+      const put = () => {
+        for (const { list, rows } of lists) list.replaceChildren(...(orders[sort.value] ? [...rows].sort(orders[sort.value]) : rows));
+        history.replaceState(history.state, "", location.pathname + (sort.value ? `?sort=${sort.value}` : "") + location.hash);
+      };
+      sort.addEventListener("change", put);
+      const asked = new URLSearchParams(location.search).get("sort");
+      if (Object.hasOwn(orders, asked)) { sort.value = asked; put(); }
+    }
     const level = document.querySelector(".own-level a");
     if (level && document.querySelector("#quality")) level.href = "#quality";
     neighbours();

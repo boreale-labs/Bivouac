@@ -315,6 +315,8 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .trail-line a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); }
 .author .lede b { font-weight: 600; }
 .author .was { margin-top: 6px; color: var(--muted); }
+.author-sort { display: flex; margin: 14px 0 6px; }
+@media (min-width: 48em) { .author-sort { justify-content: flex-end; margin: -50px 0 14px; pointer-events: none; } .author-sort .sort { pointer-events: auto; } }
 .author-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 20px; padding: 0; list-style: none; }
 .author-cards a { display: grid; gap: 2px; height: 100%; padding: 22px; border-radius: var(--round-card); background: var(--surface); color: var(--text); text-decoration: none; }
 .author-cards strong { margin-top: 14px; overflow-wrap: anywhere; font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; }
@@ -329,8 +331,9 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 }
 /* Many names (names.js): a field, then a tile for each letter; the one opened takes the whole width under it. */
 .by-letter { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-.names-find { width: min(100%, 560px); } .names-find[hidden], .names-found[hidden], .letters[hidden] { display: none; }
-@media (scripting: enabled) { .names-find.names-find[hidden] { display: flex; visibility: hidden; } }
+.names-find { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; } .names-find .filters-words { width: min(100%, 560px); } .names :is(li, summary)[hidden], .letters details[hidden], #many[hidden] { display: none; }
+.names-find[hidden], .names-found[hidden], .letters[hidden] { display: none; }
+@media (scripting: enabled) { .names-find.names-find[hidden] { display: grid; visibility: hidden; } }
 .names-said { color: var(--muted); } .names-said:empty { display: none; }
 .letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
 .letters > details[open] { grid-column: 1 / -1; }

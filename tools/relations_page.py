@@ -9,11 +9,12 @@ import re
 from pathlib import Path
 
 import aside_page
+import devices
 import compare_page
 import relations
 import site_art as art
 from boreale_site import attribute, landscape
-from site_parts import CONSOLES, by_letter, day, fold, kept, left, level_mark, link, listing, marks, on, site_root, said, states, text, tile
+from site_parts import CONSOLES, by_letter, day, fold, kept, left, level_mark, link, listing, marks, on, row, site_root, said, states, text, tile
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
@@ -262,14 +263,21 @@ def co_authors(app: dict, index: dict, catalog: dict, home: str) -> str:
     return f' <span class="with">{catalog["rel_with"].replace("{names}", ", ".join(named))}</span>' if named else ""
 
 
+SORTED = 4                  # homebrews from which an author's page can be put in another order
+
+
 def author_lists(one: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    """An author's homebrews as a list shows them; written once for every language (once.py)."""
+    """An author's homebrews as a list shows them; written once for every language (once.py). With enough of them, the orders
+    a console's list has (sheet.js): each row says its points for that."""
+    orders = "".join(f'<option value="{value}">{catalog[words]}</option>' for value, words in (("", "sort_level"), ("popularity", "s_sort"), ("date", "sort_date"), ("name", "sort_name")))
+    sort = f'<form class="author-sort"><label class="sort"><span>{catalog["sort_label"]}</span><select name="sort">{orders}</select></label></form>' if len(all_of(one)) >= SORTED else ""
     parts = []
     for key in ("own", "others", "shared"):
         if one[key]:
             lede = f'<p>{catalog[f"aut_{key}_text"]}</p>' if key != "own" else ""
+            rows = "\n".join(row(app, language, catalog, known, home, data={"points": (app.get("popularity") or {}).get("points", 0)}) for app in one[key])
             parts.append(f'<section class="section" id="{key}">\n    <div class="section-head"><h2>{catalog[f"aut_{key}"]}</h2>{lede}</div>\n    '
-                         f'{listing(one[key], language, catalog, known, home)}\n  </section>')
+                         f'{sort if not parts else ""}<ul class="apps">{rows}</ul>\n  </section>')
     return "\n  ".join(parts)
 
 
@@ -303,17 +311,32 @@ def author_line(one: dict, page: bool, home: str) -> str:
     return f'<li data-find="{words}"><a href="{home}author/{slug(one["login"])}/">{text(one["login"])}</a> <small>{len(all_of(one))}</small></li>'
 
 
+def cards(those: list, catalog: dict, home: str, root: str, console: str = "") -> str:
+    """Those with the most homebrews, for a console when one is named: their icons, their name, how many."""
+    made = [(one, on(all_of(one), console) if console else all_of(one)) for one in those]
+    many = sorted(((one, apps) for one, apps in made if len(apps) > 1), key=lambda pair: (-len(pair[1]), pair[0]["login"].lower()))[:MANY]
+    return "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in apps[:CARD])}</span>'
+                   f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(apps)))}</span></a></li>' for one, apps in many)
+
+
+def authors_on(index: dict, console: str, catalog: dict, home: str, root: str) -> dict:
+    """What the authors' page shows of one console, written once for every language (authors/<console>.json): how many
+    homebrews each author has for it, and the cards of those with the most."""
+    found = {name: len(on(all_of(one), console)) for name, one in authors(index).items()}
+    return {"authors": {name: many for name, many in found.items() if many}, "cards": cards(list(paged(index).values()), catalog, home, root, console)}
+
+
 def authors_page(index: dict, language: str, catalog: dict, home: str) -> dict:
-    """Everyone by letter, with a field to find one; and those with the most homebrews, with their icons."""
+    """Everyone by letter, with a field to find one and the devices to keep those of one; and those with the most homebrews,
+    with their icons."""
     everyone, root, own = authors(index), site_root(home, language), paged(index)
-    many = sorted(own.values(), key=lambda one: (-len(all_of(one)), one["login"].lower()))[:MANY]
-    cards = "".join(f'<li><a href="{home}author/{slug(one["login"])}/"><span class="icons">{"".join(tile(app, root) for app in all_of(one)[:CARD])}</span>'
-                    f'<strong>{text(one["login"])}</strong> <span>{catalog["found"].replace("{n}", str(len(all_of(one))))}</span></a></li>' for one in many)
+    shown = cards(list(own.values()), catalog, home, root)
     lines = [(one["login"], author_line(one, name in own, home)) for name, one in everyone.items()]
+    choice = devices.symbols("all") + devices.choice(index["apps"], catalog, every=True)
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["aut_title"]}</h1>\n    <p class="lede">{catalog["aut_lede"]}</p>\n  </section>',
-        "all": f'<section class="section" id="all">\n    <div class="section-head"><h2>{catalog["aut_all"]}</h2></div>\n    {by_letter(lines, catalog, catalog["aut_find"], catalog["aut_found"])}\n  </section>',
-        "many": f'<section class="section" id="many">\n    <div class="section-head"><h2>{catalog["aut_many"]}</h2></div>\n    <ul class="author-cards">{cards}</ul>\n  </section>' if cards else "",
+        "all": f'<section class="section" id="all">\n    <div class="section-head"><h2>{catalog["aut_all"]}</h2></div>\n    {by_letter(lines, catalog, catalog["aut_find"], catalog["aut_found"], choice, f"{root}authors/")}\n  </section>',
+        "many": f'<section class="section" id="many">\n    <div class="section-head"><h2>{catalog["aut_many"]}</h2></div>\n    <ul class="author-cards">{shown}</ul>\n  </section>' if shown else "",
     }
 
 

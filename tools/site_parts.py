@@ -305,18 +305,19 @@ def letter(name: str) -> str:
     return first if "A" <= first <= "Z" else "0 – 9"
 
 
-def by_letter(names: list, catalog: dict, looking: str, count: str) -> str:
+def by_letter(names: list, catalog: dict, looking: str, count: str, choice: str = "", facts: str = "") -> str:
     """Many names, [(name, its line)] in their order: a field that looks among them (names.js), then a tile for each letter,
     which opens on its own. Each line is in the page: it reads without a script. `looking` is what the field asks for,
-    `count` how what it finds is counted."""
+    `count` how what it finds is counted. `choice`: the devices to keep the names of one of them, which `facts` says
+    (<facts><console>.json, written once for every language)."""
     letters = {}
     for name, line in names:
         letters.setdefault(letter(name), []).append(line)
     tiles = "".join(f'<details><summary>{key} <small>{len(lines)}</small></summary><ul class="names">{"".join(lines)}</ul></details>' for key, lines in sorted(letters.items()))
     label = html.escape(looking, quote=True)
-    return (f'<div class="by-letter"><form class="filters-words names-find" role="search" hidden><input type="search" name="q" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
-            f'spellcheck="false" enterkeyhint="search"></form><p class="names-said" role="status" data-found="{html.escape(count, quote=True)}" data-none="{html.escape(catalog["names_none"], quote=True)}"></p>'
-            f'<ul class="names names-found" hidden></ul><div class="letters">{tiles}</div></div>')
+    return (f'<div class="by-letter"{f' data-facts="{facts}"' if facts else ""}><form class="names-find" role="search" hidden>{choice}<div class="filters-words"><input type="search" name="q" data-audience="search" aria-label="{label}" placeholder="{label}" autocomplete="off" autocapitalize="off" '
+            f'spellcheck="false" enterkeyhint="search"></div></form><p class="names-said" role="status" data-found="{html.escape(count, quote=True)}" data-none="{html.escape(catalog["names_none"], quote=True)}"></p>'
+            f'<ol class="names names-found" hidden></ol><p class="more-of" hidden><button class="button" type="button">{catalog["s_rest"]}</button></p><div class="letters">{tiles}</div></div>')
 
 
 def form(template: str, **fields) -> str:
