@@ -239,7 +239,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)}{early} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span></p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}</div>
     <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{read_on(app, index, language, catalog)}</div>{after}
   </section>'''
 
@@ -566,13 +566,12 @@ def likes(app: dict, index: dict) -> list:
 
 
 def games(app: dict, catalog: dict) -> str:
-    """The games it was made for, each to its page in Atlas (tools/atlas.py), by what it does for them."""
+    """The games it was made for, each to its sheet in Atlas (tools/atlas.py): a line at the top, read without opening anything."""
     found = app.get("games") or []
     if not found:
         return ""
-    line = lambda those: f'<ul class="mates games">{"".join(f"""<li><a href="{text(one["url"])}">{text(one["name"])}</a></li>""" for one in those)}</ul>'   # noqa: E731
-    rows = [(catalog[f"game_{kind}"], line(those)) for kind, those in groupby(found, key=lambda one: one["kind"])]
-    return fold("games", catalog["game_one" if len(found) == 1 else "game_many"], landscape.rows(rows), ", ".join(text(one["name"]) for one in found[:relations_page.NAMED]), f'<p>{catalog["game_text"]}</p>')
+    links = ", ".join(f'<a href="{text(one["url"])}">{text(one["name"])}</a>' for one in found)
+    return f'<p class="wanted games">{catalog["game_one" if len(found) == 1 else "game_many"].replace("{games}", links)}</p>'
 
 
 def talk(app: dict, language: str, catalog: dict) -> str:
@@ -660,7 +659,6 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "popularity": popularity(app, index, language, catalog),
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
-        "games": games(app, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),
