@@ -107,6 +107,21 @@ class Site(Building):
         self.assertNotIn('class="starts"', (few / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
         self.assertNotIn('class="starts"', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
+    def test_a_list_can_leave_out_what_another_model_needs(self):
+        def xbox(name: str, **more) -> dict:
+            return app(name, file("xboxone", None, kind="msix", **more))
+        said_so = {"name": "series", "how": "only", "source": "Series consoles <only>."}
+        out = self.build(xbox("lamp"), xbox("torch", model=said_so), xbox("candle", model={**said_so, "how": "made"}))
+        page = (out / "apps" / "xboxone" / "index.html").read_text(encoding="utf-8")
+        choices = re.search(r'<select name="model">.*?</select>', page)[0]
+        self.assertEqual(re.findall(r'value="([^"]*)">([^<]*)', choices), [("", "All"), ("one", "For Xbox One"), ("made-series", "Made for Xbox Series")])
+        facts = {one["id"]: (one.get("model"), one.get("only")) for one in whole.read(out / "apps" / "xboxone" / "rows.json")["apps"]}
+        self.assertEqual(facts, {"lamp": (None, None), "torch": ("series", True), "candle": ("series", None)})
+        sheet = (out / "app" / "torch" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("<b>Xbox Series only</b>", sheet)
+        self.assertIn("“Series consoles &lt;only&gt;.”", sheet)
+        self.assertNotIn('name="model"', (self.build(xbox("lamp")) / "apps" / "xboxone" / "index.html").read_text(encoding="utf-8"))
+
     def test_a_list_starts_with_homebrews_then_says_where_to_begin(self):
         many = [app(f"app{at}", category="saves" if at % 2 else "media", purposes=["save-manager" if at % 2 else "video-player"], quality={"level": "ridge", "rules": []},
                     life={**self.LIFE, "downloads": 9000 - at}) for at in range(12)]

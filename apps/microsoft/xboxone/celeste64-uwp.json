@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "celeste64_uwp_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "This build is targeted only for Xbox Series devices, for regular Windows builds please visit upstream"
+      }
     }
   ],
   "reviewed": "2026-12-26",

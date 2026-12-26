@@ -16,7 +16,12 @@
     {
       "console": "xboxone",
       "file": "IsroTaxo_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "An Xbox Series X|S in Developer Mode (Dev Mode), with access to its Device Portal from your PC."
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and the files of a Ren'Py 8 visual novel",

@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "ymir-uwp_*_x64.zip",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "The current x64 package targets AVX2, which is unsupported on Xbox One's Jaguar CPU."
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and the Saturn's system file",

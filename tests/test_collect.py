@@ -119,6 +119,12 @@ class App(unittest.TestCase):
         self.assertEqual(again["files"], first["files"])
         self.assertEqual(again["repository"]["stars"], 9)
 
+    def test_the_model_follows_its_sheet(self):
+        model = {"name": "series", "how": "only", "source": "Series consoles only."}
+        first = self.look(nro(), sheet={**SHEET, "files": [{**SHEET["files"][0], "model": model}]})
+        self.assertEqual(first["files"][0]["model"], model)
+        self.assertNotIn("model", self.look(nro(), before=first)["files"][0])      # Taken out of the sheet, it leaves the index.
+
     def test_what_the_author_wrote_of_the_release(self):
         file = self.look(nro())["files"][0]
         self.assertEqual((file["notes"], len(file["versions"])), ("New\n\u2022 A lamp", 1))

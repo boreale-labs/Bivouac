@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "xbox_bitcoind_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "Xbox Series S|X in Developer Mode, free space on Dev storage (~90 GB typical)"
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

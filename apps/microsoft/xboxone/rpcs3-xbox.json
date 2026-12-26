@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "RPCS3Xbox-*.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "You need an Xbox Series X|S in Developer Mode"
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and the PS3's system software",

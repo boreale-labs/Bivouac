@@ -15,10 +15,15 @@
     {
       "console": "xboxone",
       "file": "WebForGameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "The web browser for Game Vault on Xbox Series X|S in Dev Mode"
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and Game Vault",
+  "needs": "Game Vault",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "fc2a114721056b3f6be67b2acb3142851f35374a",

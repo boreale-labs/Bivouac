@@ -15,10 +15,16 @@
     {
       "console": "xboxone",
       "file": "XBSX2_*_AVX2.msixbundle",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "AVX2 builds will crash on Xbox One consoles."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S is recommended, and the PlayStation 2's system file",
+  "needs": "The PlayStation 2's system file",
+  "know": "For an Xbox One, take the file with SSE4 in its name, in the same release.",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "642344eb2ec5c55ed507ada7c121de5a2ebd40a4",

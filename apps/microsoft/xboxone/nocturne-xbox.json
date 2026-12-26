@@ -15,10 +15,15 @@
     {
       "console": "xboxone",
       "file": "NocturneDecomp.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Nocturne for Xbox Series X|S"
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and the computer version of Nocturne",
+  "needs": "The computer version of Nocturne",
   "warns": [
     "game"
   ],

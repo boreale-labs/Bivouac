@@ -185,7 +185,7 @@
   };
   if (page === "apps" && location.search) {
     const asked = new URLSearchParams(location.search);
-    if (["console", "category", "q", "state", "level", "does", "sort"].some((name) => asked.has(name))) {
+    if (["console", "category", "q", "state", "model", "level", "does", "sort"].some((name) => asked.has(name))) {
       if (!document.getElementById(asked.get("console"))) asked.delete("console");
       location.replace(listOf("", asked));
       return;
@@ -341,12 +341,14 @@
 
   const read = () => ({
     q: filters.elements.q.value.trim(), state: filters.elements.state?.checked ? "up" : "",
-    level: filters.elements.level?.value ?? "", does: filters.elements.does?.value ?? "",
+    model: filters.elements.model?.value ?? "", level: filters.elements.level?.value ?? "", does: filters.elements.does?.value ?? "",
     category: filters.elements.category.value, sort: filters.elements.sort.value,
   });
   // What goes deep weighs 10 or more (site_parts.py, order).
   const does = { files: (app) => app.depth < 10 && app.reach === "files", deep: (app) => app.depth >= 10 };
-  const fits = (app, now) => (!now.state || app.state === "up") && app.level >= Number(now.level) && (does[now.does]?.(app) ?? true);
+  // "one": all but what is only for another model; "made-one": what is for that one.
+  const suits = (app, model) => (model.startsWith("made-") ? app.model === model.slice(5) : !model || !app.only || app.model === model);
+  const fits = (app, now) => (!now.state || app.state === "up") && suits(app, now.model) && app.level >= Number(now.level) && (does[now.does]?.(app) ?? true);
 
   const more = document.querySelector(".more-of");
   // Where to begin, among the first rows until something is asked.
@@ -404,7 +406,7 @@
       list.insertBefore(begin, list.children[Number(list.dataset.begin)] ?? null);
     }
     // How many of these choices are made, on the button that hides them.
-    const chosen = [now.level, now.does, now.sort, now.state].filter(Boolean).length;
+    const chosen = [now.model, now.level, now.does, now.sort, now.state].filter(Boolean).length;
     refine.querySelector("b").textContent = chosen || "";
     list.hidden = !shown.size;
     none.hidden = Boolean(shown.size);
@@ -417,7 +419,7 @@
     filters.elements.q.value = query.get("q") || "";
     if (filters.elements.state) filters.elements.state.checked = query.get("state") === "up";
     if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
-    for (const name of ["level", "does", "sort"]) {
+    for (const name of ["model", "level", "does", "sort"]) {
       const field = filters.elements[name];
       if (field) field.value = [...field.options].some((one) => one.value === query.get(name)) ? query.get(name) : "";
     }

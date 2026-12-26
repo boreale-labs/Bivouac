@@ -15,10 +15,15 @@
     {
       "console": "xboxone",
       "file": "xbasedForGameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "built for Game Vault on Xbox Series X|S in Dev Mode."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and Game Vault",
+  "needs": "Game Vault",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "2fe1ddd19657153d5f663859513a186dc8f30120",

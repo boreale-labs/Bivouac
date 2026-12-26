@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "bbxbox-XboxSeriesXS-UWP.zip",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "Xbox Series X|S runs custom AMD Zen 2 silicon (AVX2, FMA, BMI2)"
+      }
     }
   ],
   "needs": "An Xbox Series X or S, and the PlayStation 4 game Bloodborne in its version 1.09",

@@ -17,10 +17,14 @@
     {
       "console": "xboxone",
       "file": "GameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "Xbox One family: Not recommended. Untested; likely too slow for the newer systems."
+      }
     }
   ],
-  "needs": "An Xbox Series X or S",
   "reviewed": "2026-12-26",
   "touches": {
     "read": "a44a557627c2352f4e04f3a22a11b1f6c56df5ae",

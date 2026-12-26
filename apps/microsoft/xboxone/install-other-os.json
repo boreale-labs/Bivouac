@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "XboxVmHost_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "An Xbox Series X|S with Developer Mode turned on and the Device Portal enabled"
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

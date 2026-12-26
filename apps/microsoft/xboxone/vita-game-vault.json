@@ -15,10 +15,15 @@
     {
       "console": "xboxone",
       "file": "VitaForGameVault_*_x64.appx",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "PlayStation Vita games on Xbox Series X|S in Developer Mode"
+      }
     }
   ],
-  "needs": "An Xbox Series X or S, and Game Vault",
+  "needs": "Game Vault",
   "warns": [
     "firmware"
   ],

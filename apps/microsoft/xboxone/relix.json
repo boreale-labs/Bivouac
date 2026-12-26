@@ -17,7 +17,12 @@
     {
       "console": "xboxone",
       "file": "Relix_*_x64.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "only",
+        "source": "You need an Xbox Series X|S in Developer Mode, a USB drive and a PC on the same network."
+      }
     }
   ],
   "needs": "An Xbox Series X or S",

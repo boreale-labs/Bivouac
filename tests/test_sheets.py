@@ -51,6 +51,15 @@ class Problems(unittest.TestCase):
                       {**file, "firmware": {}}, {**file, "firmware": {"source": ""}}, {**file, "firmware": {"min": "any"}}):
             self.assertTrue(sheets.problems("lamp", {**GOOD, "files": [wrong]}), wrong)
 
+    def test_a_file_for_one_model_has_its_proof(self):
+        model = {"name": "series", "how": "only", "source": "Xbox Series consoles only."}
+        file = {"console": "xboxone", "file": "lamp.msix", "kind": "msix"}
+        for good in (model, {**model, "name": "one", "how": "made"}):
+            self.assertEqual(sheets.problems("lamp", {**GOOD, "files": [{**file, "model": good}]}), [], good)
+        for wrong in ({}, {"name": "series", "how": "only"}, {**model, "name": "new"}, {**model, "how": "best"}, {**model, "source": ""}):
+            self.assertTrue(sheets.problems("lamp", {**GOOD, "files": [{**file, "model": wrong}]}), wrong)
+        self.assertTrue(sheets.problems("lamp", {**GOOD, "files": [{"console": "ps4", "file": "lamp.pkg", "kind": "pkg", "model": model}]}))
+
     def test_what_it_touches_has_its_proof(self):
         read, line = "a" * 40, {"what": "clocks", "where": "source/main.cpp#L12"}
         for good in ({"read": read, "changes": []}, {"read": read, "changes": [line]}, {"read": read, "listens": {"how": "no"}},

@@ -15,7 +15,12 @@
     {
       "console": "xboxone",
       "file": "SMWR_Plus_*_UWP.msix",
-      "kind": "msix"
+      "kind": "msix",
+      "model": {
+        "name": "series",
+        "how": "made",
+        "source": "This project has been reopened to bring this to Xbox Series X/S."
+      }
     }
   ],
   "needs": "The Super Nintendo game Super Mario World",
