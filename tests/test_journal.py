@@ -188,8 +188,8 @@ class Told(Building):
         page = self.sheet(app(games=[{"game": "Q42", "name": "Dawn & <co>", "kind": "engine", "url": atlas.address("Q42")}]), "fr")
         self.assertIn('href="https://atlas.boreale.dev/open/?wikidata=Q42&amp;', page)
         self.assertIn(">Dawn &amp; &lt;co&gt;</a>", page)
-        self.assertIn(build_site.texts()["fr"]["game_one"], page)
-        self.assertNotIn('id="games"', self.sheet(app()))
+        self.assertIn(build_site.texts()["fr"]["game_one"].split("{")[0] + "<a ", page.split("</section>")[0])          # at the top, nothing to open
+        self.assertNotIn("atlas.boreale.dev/open/", self.sheet(app()))
 
 
 if __name__ == "__main__":
