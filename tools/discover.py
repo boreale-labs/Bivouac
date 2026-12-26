@@ -36,6 +36,7 @@ PAUSE = 2.1                         # seconds between two searches: GitHub takes
 BATCH = 25                          # repositories in one request
 SHOWN = 60                          # those named in the issue
 FORKS, FORKS_SHOWN = 20, 40         # of one homebrew, the last that moved; those named in the issue
+WEEK = 7                            # the daily run looks at the forks of a seventh of the homebrews: for all of them, GitHub takes over twenty minutes
 FORKED_BATCH = 10                   # homebrews in one request for their forks
 TOPICS = {
     "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
@@ -142,6 +143,11 @@ def releases(names: list[str]) -> dict[str, dict]:
     return {name: about for (name,), about in together(QUERY, [(name,) for name in names], BATCH)}
 
 
+def turn(listed: list[dict], today: datetime.date) -> list[dict]:
+    """The homebrews whose forks are looked at that day: each has its day of the week."""
+    return [sheet for sheet in listed if sheet["repository"]["id"] % WEEK == today.weekday()]
+
+
 def forks(listed: list[dict], known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> tuple[list[dict], set[int]]:
     """The forks of the homebrews with a sheet (`listed`) that publish a file for a console, with their original and how many
     commits of their own their release has; and the numbers of those with none: they add nothing. A person judges the rest."""
@@ -243,7 +249,7 @@ def page(found: list[dict], today: str) -> str:
     if not apart:
         return text
     rows = [f"| `{one['repository']['name']}` | `{one['fork_of']}` | {'?' if one['ahead'] is None else one['ahead']} | {one['downloads']} | {one['pushed']} | {cell(one['about'])} |" for one in apart[:FORKS_SHOWN]]
-    return text + (f"\n## Forks\n\n{len(apart)} forks of a homebrew in Bivouac publish a file of their own. One gets a sheet when it adds something, with its author's sentence or a commit "
+    return text + (f"\n## Forks\n\n{len(apart)} forks of a homebrew in Bivouac publish a file of their own; each day looks at a seventh of the homebrews. One gets a sheet when it adds something, with its author's sentence or a commit "
                    "that shows it ([`fork_of`](docs/relations.md)); the others go to `left-out.json` as `duplicate`.\n\n") + "\n".join(
         ["| Fork | Of | Commits of its own | Downloads | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
 
@@ -263,7 +269,7 @@ def main() -> int:
         found = named(options.names, known, listed)
     else:
         start = time.monotonic()
-        apart, empty = forks(sheets.load(), known, since, options.consoles)
+        apart, empty = forks(turn(sheets.load(), today) if since and options.days > WEEK else sheets.load(), known, since, options.consoles)
         print(f"{len(apart)} forks, after {time.monotonic() - start:.0f} s", flush=True)
         found = ranked([*apart, *discover(known | empty, since, options.consoles)], known)
         print(f"{len(found)} with the searches, after {time.monotonic() - start:.0f} s")

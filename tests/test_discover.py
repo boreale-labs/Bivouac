@@ -83,6 +83,11 @@ class Discover(unittest.TestCase):
     def test_a_search_can_ask_for_what_moved(self):
         self.assertTrue(all(text.endswith(" pushed:>=2026-12-17") for _, text in discover.searches(datetime.date(2026, 12, 17))))
 
+    def test_a_week_looks_at_the_forks_of_every_homebrew(self):
+        listed = [{"repository": {"id": number, "name": f"a/{number}"}} for number in range(100, 130)]
+        days = [discover.turn(listed, datetime.date(2026, 12, 21) + datetime.timedelta(days=day)) for day in range(discover.WEEK)]
+        self.assertEqual(sorted(sheet["repository"]["id"] for day in days for sheet in day), list(range(100, 130)))
+
     def test_a_search_for_some_consoles_only(self):
         self.assertEqual({console for console, _ in discover.searches(None, ("n3ds", "nds"))}, {"n3ds", "nds"})
         listed = [{"repository": {"id": at, "name": name}, "files": [{"console": console, "file": "*"}]} for at, (name, console) in enumerate((("a/lamp", "switch"), ("a/cup", "nds")))]
