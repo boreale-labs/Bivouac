@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e08971c64b22e09d4ec42a2ba2eb9a99bb0c2b93",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/main.cpp#L267"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

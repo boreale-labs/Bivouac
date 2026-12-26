@@ -24,5 +24,17 @@
     "Up to four cameras, with sound",
     "Started by Home Assistant or any other system"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7682de3c4c4c3555a88cf26a6fdd94eb261d9b4a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "app/main.js#L737"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

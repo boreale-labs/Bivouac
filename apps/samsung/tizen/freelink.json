@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Its page is in Korean.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e221f8b2d935255c02867830dffa98976b63f32c",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "wasm/platform/remote_controller.js#L43"
+      }
+    ]
+  }
 }

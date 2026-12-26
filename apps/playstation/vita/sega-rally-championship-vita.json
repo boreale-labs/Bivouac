@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "sega-rally-championship-vita",
+  "name": "Sega Rally Championship",
+  "summary": "Runs the PC version of Sega Rally Championship, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1483852956,
+    "name": "MDashK/SegaRallyChampionshipPC"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SegaRallyChPC_Vita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Sega Rally Championship, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "9553981dd93988e673048dfa7dbfca4aef6db3fb",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

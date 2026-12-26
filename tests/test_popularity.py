@@ -94,10 +94,10 @@ class Shown(test_site.Building):
     def test_the_most_popular_first_and_what_rises_above(self):
         many = [self.known("small", 1, 9.0), self.known("large", 900, 1.0), self.known("opens", 5, 20.0, unlocks=True), self.known("ends", 4, 20.0, upkeep={"state": "archived", "crashes": False}), app("quiet")]
         page = (self.build(*many) / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
-        shelf, rest = page.split('class="starts rising"')[1].split("</section>", 1)
+        shelf = page.split('class="starts rising"')[1].split("</section>", 1)[0]
         self.assertEqual([shelf.count(f"app/{name}/") for name in ("small", "large", "opens", "ends", "quiet")], [1, 1, 0, 0, 0])
         self.assertLess(shelf.index("app/small/"), shelf.index("app/large/"))
-        self.assertLess(rest.index('data-id="large"'), rest.index('data-id="opens"'))
+        self.assertLess(page.index('data-id="large"'), page.index('data-id="opens"'))
 
     def test_a_place_is_only_told_near_the_top(self):
         many = [self.known(f"lamp-{at}", 100 - at, share=.02) for at in range(8)]

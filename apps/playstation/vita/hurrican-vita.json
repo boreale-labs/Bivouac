@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "hurrican-vita",
+  "name": "Hurrican for Vita",
+  "summary": "Jump and shoot game in the style of Turrican, with nine levels",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 336531010,
+    "name": "ammeir/hurrican"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "hurrican_v*.zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "8e4e543d11e466678eeac5d8533e29b530240920",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pvr-psp2",
+  "name": "PVR_PSP2",
+  "summary": "Graphics libraries that some ported games need",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 375338122,
+    "name": "GrapheneCt/PVR_PSP2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PSVita_Release.zip",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "ae4df4b723f3f1aa629b1f3b276b9cca6d663891",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

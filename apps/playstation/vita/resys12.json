@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "resys12",
+  "name": "ReSys12",
+  "summary": "Emulator of the Namco System 12 arcade board",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1425023407,
+    "name": "Reyanon/ReSys12"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ReSys12_v*_vita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

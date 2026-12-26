@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rest-v",
+  "name": "ReST-V",
+  "summary": "Emulator of Sega's ST-V and System C arcade boards",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1423373681,
+    "name": "Reyanon/ReST-V"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ReST-V_v*_vita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

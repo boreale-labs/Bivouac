@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A USB network adapter",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "949b031fbbbc2dd529eafe9a8284f91005b474d7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "aroma_module/iosu_patch.c#L54"
+      }
+    ]
+  }
 }

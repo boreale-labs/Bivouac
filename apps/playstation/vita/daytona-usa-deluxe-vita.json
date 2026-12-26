@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "daytona-usa-deluxe-vita",
+  "name": "Daytona USA Deluxe",
+  "summary": "Runs the PC version of Daytona USA Deluxe, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1458486920,
+    "name": "MDashK/Daytona-USA-Deluxe-Recomp"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DaytonaUSADX_Vita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Daytona USA Deluxe, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "737c6daf4b10db502a68a7cb681b008a31615973",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

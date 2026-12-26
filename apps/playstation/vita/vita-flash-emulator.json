@@ -22,5 +22,17 @@
     "Plays with buttons and touch",
     "Lets you choose what each button does"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "16a847956c3cbfda4d3e43c5f9f35949db963cec",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "emulator/installer/installer.c#L117"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

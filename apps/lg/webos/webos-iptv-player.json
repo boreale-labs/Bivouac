@@ -32,5 +32,14 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "59ea6f275d6c3f757055e3ddb753077f95035272",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "bundled-service/src/aspect/service.ts#L121"
+      }
+    ]
+  }
 }

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "vitacheat-overlay",
+  "name": "VitaCheat Overlay",
+  "summary": "Cheat menu over the game, for files made for VitaCheat",
+  "category": "overlays",
+  "purposes": [
+    "cheats",
+    "overlay-menu"
+  ],
+  "repository": {
+    "id": 1413135921,
+    "name": "Finalcheat/vitacheat-overlay"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCheatOverlay-*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "faf20def086dd5644de42ffa40394231d9393a63",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/agent/vita_memory.c#L416"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

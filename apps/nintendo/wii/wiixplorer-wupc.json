@@ -18,5 +18,14 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db2e7799f6ee90e9ea8b0d8c100af9ba3d24b200",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/System/isfs.c#L410"
+      }
+    ]
+  }
 }

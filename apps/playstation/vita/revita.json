@@ -24,5 +24,17 @@
     "Supports turbo, macros and motion",
     "Reads a DualShock 3 or 4 controller"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f35adc5e0efe6ebfa3eb14f86a97b9e8f3e770b3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "reVita/src/main.c#L72"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

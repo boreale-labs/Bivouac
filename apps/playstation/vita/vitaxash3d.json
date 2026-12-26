@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "vitaxash3d",
+  "name": "vitaXash3D",
+  "summary": "Plays Half-Life on an open engine, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 122270436,
+    "name": "fgsfdsfgs/vitaXash3D"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitaXash3D-mpfix.zip",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author no longer updates it, and points to Xash3D FWGS instead.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "37ec148715d8aa9b9e116bc71175106853d02390",
+    "changes": []
+  }
+}

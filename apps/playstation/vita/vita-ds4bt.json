@@ -24,5 +24,17 @@
       }
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "486e0bc72f365b99a3e6163008c2398430644764",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/ds4bt.c#L3044"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

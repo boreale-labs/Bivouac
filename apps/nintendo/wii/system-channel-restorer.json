@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8a273e3b4a59bf7d6359255019045d8ecb69b33f",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/nus.c#L198"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

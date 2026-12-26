@@ -29,5 +29,14 @@
     "Videos decoded by the TV itself"
   ],
   "shots_elsewhere": "https://github.com/danzig666/ytnative#screenshots",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d53b604618fe3c36b936661af5413c39708424b5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "crates/app/src/voice.rs#L118"
+      }
+    ]
+  }
 }

@@ -21,5 +21,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5b5eac054070b5f9999af25ce044acd0cb7f5e04",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/aoc_hooks.cpp#L125"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

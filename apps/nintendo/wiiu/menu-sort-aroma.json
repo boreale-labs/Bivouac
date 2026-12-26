@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e486e830bc06279bb8d3fbe9e2e96d8619991831",
+    "changes": [
+      {
+        "what": "home",
+        "where": "src/main.c#L894"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

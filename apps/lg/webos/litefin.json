@@ -30,5 +30,14 @@
     "Does more with the Litefin plugin on your server"
   ],
   "shots_elsewhere": "https://github.com/MoazSalem/litefin#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b033f39c7b96ba1ef5d5d3cd12b00a312797f285",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/pages/PlayerPage.js#L738"
+      }
+    ]
+  }
 }

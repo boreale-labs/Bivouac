@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "livearea-search",
+  "name": "LiveArea Search",
+  "summary": "Searches the installed games and apps from the home screen",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1451996505,
+    "name": "devnoname120/livearea-search"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "livearea-search-v*.zip",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An internet connection",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c61988d8326d1d2aeb7b7b845a318cc4ee6c845e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/kernel.hpp#L16"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

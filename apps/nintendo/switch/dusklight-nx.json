@@ -18,5 +18,14 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f222c36da8e14ddf65c294b6419ec4014ff4051a",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/dusk/four_cores.cpp#L136"
+      }
+    ]
+  }
 }

@@ -20,5 +20,14 @@
   ],
   "needs": "Open Joystick Display on the computer",
   "know": "Experimental",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cc5000a86d82c00343eb19a63d0511b9e745577b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.cpp#L455"
+      }
+    ]
+  }
 }

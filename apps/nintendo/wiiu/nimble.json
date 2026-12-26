@@ -18,5 +18,17 @@
       "kind": "rpx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "066009c4217dcc066675db98c6fa083b4b784960",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.c#L36"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

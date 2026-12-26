@@ -18,5 +18,17 @@
       "kind": "wms"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fe4085b5b722455a611882cc0eda4f6883fa0a3b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.cpp#L198"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

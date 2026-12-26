@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "vitashade",
+  "name": "VitaShade",
+  "summary": "Opens quick settings with a swipe from the top of the screen",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "volume"
+  ],
+  "repository": {
+    "id": 1493182166,
+    "name": "ToastedFrog2/VitaShade"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaShade-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "750fbb04058a5160190a369f81f00047d0627d4f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/kernel.c#L312"
+      },
+      {
+        "what": "memory",
+        "where": "src/extras.h#L263"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

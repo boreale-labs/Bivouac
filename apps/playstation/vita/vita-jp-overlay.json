@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "vita-jp-overlay",
+  "name": "Vita JP Overlay",
+  "summary": "Reads the Japanese text on the screen, and gives its meaning",
+  "category": "overlays",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1403655181,
+    "name": "Dartv/vita-jp-overlay"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaJPOverlay-*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "Wi-Fi, and a jiten.moe or jpdb.io key",
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "0b5fa950c8dc1e8477934634214d4a9ffd1ab010",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/display.c#L146"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

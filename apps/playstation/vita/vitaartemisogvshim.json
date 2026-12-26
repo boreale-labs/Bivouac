@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "vitaartemisogvshim",
+  "name": "ArtemisOGVShim",
+  "summary": "Plays video effects in the visual novels made with the Artemis engine",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1323761893,
+    "name": "SpriteLisen/VitaArtemisOGVShim"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dist-*.zip",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "24165f37a15dce165486d3474498c9d0fd834258",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

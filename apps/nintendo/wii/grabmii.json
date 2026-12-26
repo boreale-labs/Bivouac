@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1074b6c572cd6add93cd14bef0ca44120e04b996",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/source.c#L416"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

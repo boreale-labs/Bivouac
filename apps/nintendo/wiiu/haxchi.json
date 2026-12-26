@@ -21,5 +21,18 @@
   ],
   "needs": "One of the DS games listed on its page",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c42ae327911cfdda983cfad48e00d5a13806681b",
+    "changes": [
+      {
+        "what": "system",
+        "where": "installer/src/main.c#L477"
+      },
+      {
+        "what": "memory",
+        "where": "dsrom/hbl_loader/kexploit.c#L147"
+      }
+    ]
+  }
 }

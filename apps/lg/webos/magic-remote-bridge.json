@@ -20,5 +20,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs its app on the Android box.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "aac2c89aa5f365698e8b72dc1863610d8c89a0df",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "deploy.py#L98"
+      },
+      {
+        "what": "services",
+        "where": "webos-tv/service/voice-start.sh#L7"
+      }
+    ]
+  }
 }

@@ -23,5 +23,22 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "32a44e24d55bac4efe82280937aec1d1e9b8c6fd",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/assets/usb-audio.sh#L631"
+      },
+      {
+        "what": "services",
+        "where": "app/assets/usb-audio.sh#L279"
+      },
+      {
+        "what": "settings",
+        "where": "app/assets/usb-audio.sh#L422"
+      }
+    ]
+  }
 }

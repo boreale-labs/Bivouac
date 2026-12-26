@@ -18,5 +18,21 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a20823ccc53ea1986a1b4925485bfeb3d04a6952",
+    "changes": [
+      {
+        "what": "system",
+        "where": "engine/src/install.c#L299"
+      },
+      {
+        "what": "memory",
+        "where": "sdfont/src/main.cpp#L161"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

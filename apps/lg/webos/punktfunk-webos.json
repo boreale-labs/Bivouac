@@ -29,5 +29,17 @@
     "Adjusts the bitrate to the network"
   ],
   "shots_elsewhere": "https://github.com/punktfunk/client-webos#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b9c6e74ec1dbe6c2e5fb91e8e65270e57e462d43",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/platform/webos/game_picture.rs#L97"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

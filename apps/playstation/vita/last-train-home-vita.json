@@ -19,5 +19,12 @@
     }
   ],
   "needs": "libshacccg.suprx",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d35554351d40b48f720156fe7f3809cb5dbdb389",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

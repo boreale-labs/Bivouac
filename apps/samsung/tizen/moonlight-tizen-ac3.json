@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "If the TV does not go into its game mode, the release has another file, Moonlight-ForceGM.wgt.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6e847511c01597599b244e8c78253119bd5a3b50",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "wasm/platform/remote_controller.js#L85"
+      }
+    ]
+  }
 }

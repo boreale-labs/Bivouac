@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rebox",
+  "name": "ReBOX",
+  "summary": "Arcade emulator, with games from many makers",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1450168771,
+    "name": "Reyanon/ReBOX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ReBOX_v*_vita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -18,5 +18,17 @@
       "kind": "wms"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1a294db7eab9c87d561fbbd3ab08a71a565b1ef2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/function_patcher.cpp#L48"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A Wii Balance Board",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "685357ed8d8ca55454583e4d08f79e470a2ce575",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/devices.c#L81"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

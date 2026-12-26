@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "vita-rxcheat",
+  "name": "VITA RxCheat",
+  "summary": "Applies cheat codes and unlocks trophies, on the console or from a computer",
+  "category": "mods",
+  "purposes": [
+    "cheats",
+    "memory-editor",
+    "achievements"
+  ],
+  "repository": {
+    "id": 128626008,
+    "name": "soarqin/vita-rxcheat"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rxcheat_v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "c4240e84bd19069567ca9a1f63178a76e9b4452f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vita/kernel/main.c#L115"
+      }
+    ]
+  }
+}

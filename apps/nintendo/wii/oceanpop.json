@@ -16,7 +16,19 @@
       "console": "wii",
       "file": "oceanpop-wii.zip",
       "kind": "dol"
+    },
+    {
+      "console": "vita",
+      "file": "oceanpop-vita.zip",
+      "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b90d9520b590366e90095d9a10c38ad4f255e592",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

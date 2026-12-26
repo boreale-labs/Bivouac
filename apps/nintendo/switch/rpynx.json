@@ -17,5 +17,17 @@
       "file": "renpy-loader.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ff6c3e0821458c9da87961613b57bff25b696097",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "platform/forwarder/forwarder.c#L1061"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

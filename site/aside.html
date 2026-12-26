@@ -1,3 +1,12 @@
-
-  {{note}}
-  {{all}}
+  {{drawings}}
+  <section class="section" id="projects">
+    {{note}}
+    {{filters}}
+    <div class="aside-found" hidden>
+      <ul class="asides"></ul>
+      <p class="more-of" hidden><button class="button" type="button">{{s_rest}}</button></p>
+      <div class="none" hidden><svg class="tent dark" viewBox="0 0 40 30" aria-hidden="true"><path class="b-tent" d="M1 30Q14 19 20 4Q26 19 39 30Z"/><path class="b-pole" d="M19.2 0h1.6v6h-1.6z"/></svg><h2>{{none_title}}</h2><div class="actions"><button class="button" type="button">{{none_reset}}</button></div></div>
+    </div>
+    <div class="aside-all">{{all}}</div>
+  </section>
+  <script src="{{root}}assets/aside.js" defer></script>

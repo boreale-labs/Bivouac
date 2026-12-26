@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "93adfbdd4af5873d91074b494e5408b80adc5fca",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "buttonswap.c#L51"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

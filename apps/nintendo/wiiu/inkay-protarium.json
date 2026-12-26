@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An account with the service",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "298b910b67656215efc4955d83ce31e83455e5fc",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/src/lost_reavers.cpp#L193"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

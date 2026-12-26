@@ -21,7 +21,19 @@
       "console": "wii",
       "file": "autogaz-wii.zip",
       "kind": "dol"
+    },
+    {
+      "console": "vita",
+      "file": "autogaz-vita.zip",
+      "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "98f00d2a95c55d21d0af3befaaebf7c130b7d7e7",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

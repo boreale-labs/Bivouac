@@ -21,5 +21,17 @@
     }
   ],
   "know": "Its author no longer maintains it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3047e026e6687c1e451a7579a470734356a055db",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/utils.c#L13"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ccf6dfcf79e3415c6f7787d7f6e80e1a4c8abfd9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "pstv_ds4_enabler.c#L101"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

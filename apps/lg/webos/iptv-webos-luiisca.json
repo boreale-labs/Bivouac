@@ -22,5 +22,17 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4c1c8a5b2e7d0897f410ec80b36a939d70b3bcfa",
+    "changes": [
+      {
+        "what": "services",
+        "where": "src/autostart-setup/index.js#L155"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

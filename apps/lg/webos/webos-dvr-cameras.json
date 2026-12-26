@@ -20,5 +20,17 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Tested on a single TV.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fa964202a2687ce7e2e5cb21473120f51ee33037",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/bin/dvrcam.sh#L378"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

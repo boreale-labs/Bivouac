@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "vita-auto",
+  "name": "Vita Auto",
+  "summary": "Shows Android Auto, or wireless CarPlay, on the console",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1393748719,
+    "name": "Gavwalsh15/Vita_Auto"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-auto-v*-quiet.zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A powered USB cable, for Android Auto",
+  "know": "Wireless CarPlay needs an accessory identity that you supply.",
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "faa7fb159489a232b4cb1ec045238c5dda931e54",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "kernel/vita_auto_bt.inc#L231"
+      },
+      {
+        "what": "memory",
+        "where": "kernel/vita_auto_bt.inc#L408"
+      }
+    ]
+  }
+}

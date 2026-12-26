@@ -20,5 +20,17 @@
     }
   ],
   "know": "The console then passes for a PS TV.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6df5b78a98bb0eee9413639c03a89ff1d6066753",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel.c#L132"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

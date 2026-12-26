@@ -81,13 +81,13 @@ A plugin of the Steam Deck is a companion whose file is in `companions/deck/`: G
 
 | Field | In | Content |
 |---|---|---|
+| `category` | both | what it is for, one of [the catalogue's categories](#a-sheet-appsfamilyconsoleidjson); without it, the page finds it by its device only. A plugin of the Steam Deck must have it |
 | `serves` | companion | the consoles it is for, the main one first; `deck` alone for a plugin of the Steam Deck |
 | `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web`, `board` or `deck`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
 | `needs` | companion | what it needs besides, in 120 characters |
 | `features` | companion | up to five things it does |
 | `docs` | companion | its manual, on GitHub |
 | `goes_with` | companion | the ids of the homebrews it works with; their sheets then name it |
-| `category` | plugin | what it is for, one of the [homebrews' categories](../tools/sheets.py); required |
 | `root` | plugin | `true` when its `plugin.json` asks for administrator rights |
 | `store` | plugin | `true` when Decky's store has it |
 | `consoles` | lab | the consoles it is meant for |

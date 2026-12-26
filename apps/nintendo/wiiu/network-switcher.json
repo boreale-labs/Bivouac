@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "71baa5f38fe06913d00972ecd6b8fad98a717c1e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/main.cpp#L265"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -26,5 +26,17 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e644b5b816302637efe6743844de94c85f93c961",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "js/platform/tizen.js#L72"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

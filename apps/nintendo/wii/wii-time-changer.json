@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "07e3ff19c0423f4507e5afef075b63be5268bae3",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L435"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

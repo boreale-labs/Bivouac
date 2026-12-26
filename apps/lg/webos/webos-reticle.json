@@ -20,5 +20,14 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Tested on a single TV.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "291c56874531e1c4e86b63ec731a25435c7855bc",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/reticle-setup.sh#L22"
+      }
+    ]
+  }
 }

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "sysident",
+  "name": "Sysident",
+  "summary": "Shows more about the console in its settings",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 267995605,
+    "name": "Princess-of-Sleeping/sysident"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sysident-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "d2180bea7e9455155e57dcca74fa1083ee99b1d5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "SysidentKernel/src/main.c#L26"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

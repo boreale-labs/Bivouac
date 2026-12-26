@@ -19,5 +19,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "af2519d275c3c77ffb9368449385edf49d5d1130",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/plat_vita.c#L197"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1ac8b3a0ba402cde38f7f24149cc56a2a75156cf",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/src/main.cpp#L1773"
+      }
+    ]
+  }
 }

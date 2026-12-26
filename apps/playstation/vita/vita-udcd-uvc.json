@@ -20,5 +20,17 @@
     }
   ],
   "know": "The computer sees the console as a webcam.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "973fb652bb2d1cf89b7df97839df6635b9e2bab0",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L987"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

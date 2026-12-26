@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "star-fox-adventures-vita",
+  "name": "Star Fox Adventures",
+  "summary": "Runs the GameCube version of Star Fox Adventures, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1437203711,
+    "name": "tchisholm20/starfox-adventures-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "StarFoxAdventures-Vita-*.zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Star Fox Adventures",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "5fc405f12aa619a157669e0ea51e9854aade7c49",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

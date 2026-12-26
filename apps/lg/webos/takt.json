@@ -20,5 +20,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 4.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6e3de72f199bba39e76560cb58e7c8422652fd15",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "packaging/setup.sh#L68"
+      },
+      {
+        "what": "settings",
+        "where": "daemon/src/luna/mod.rs#L390"
+      }
+    ]
+  }
 }

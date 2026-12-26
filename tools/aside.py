@@ -19,7 +19,7 @@ SYSTEMS = ("windows", "macos", "linux", "android", "ios", "web", "board", DECK)
 FOR = {"companions": (*sheets.CONSOLES, DECK), "lab": sheets.CONSOLES}
 COMMON = {"schema", "id", "name", "summary", "repository", "reviewed"}
 REQUIRED = {"companions": COMMON | {"serves", "files"}, "lab": COMMON | {"consoles", "missing", "quote", "source"}}
-FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns", "category", "root", "store"}, "lab": REQUIRED["lab"] | {"works", "know", "warns"}}
+FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns", "category", "root", "store"}, "lab": REQUIRED["lab"] | {"works", "know", "warns", "category"}}
 LINES = {"features": 5, "works": 5, "missing": 5}      # at most, each a text to translate
 QUOTE = 200
 RELEASES, BATCH = 10, 10        # what is asked of each repository at GitHub, and how many of them at once
@@ -72,6 +72,8 @@ def problems(part: str, name: str, sheet: object) -> list[str]:
         wrong.append("`goes_with` is a list of ids of homebrews")
     if "warns" in sheet and not sheets.warned(sheet["warns"]):
         wrong.append(f"`warns` is a list of {', '.join(sheets.WARNS)}, each once")
+    if "category" in sheet and sheet["category"] not in sheets.CATEGORIES:
+        wrong.append(f"`category` is one of {', '.join(sheets.CATEGORIES)}")
     if part == "companions" and (not isinstance(sheet["files"], list) or not sheet["files"] or not all(good(file) for file in sheet["files"])):
         wrong.append(f"`files` is a list of {{runs_on, file}}: `runs_on` is {', '.join(SYSTEMS)}; `file`, a pattern, is left out when no file is published")
     return wrong
@@ -80,12 +82,12 @@ def problems(part: str, name: str, sheet: object) -> list[str]:
 def plugin(sheet: dict) -> list[str]:
     """What is wrong with what only a plugin of the Steam Deck says: what it is for, its rights and where it is installed from."""
     if not isinstance(sheet["serves"], list) or DECK not in sheet["serves"]:
-        return [f"`{field}` is for the Steam Deck's plugins" for field in ("category", "root", "store") if field in sheet]
+        return [f"`{field}` is for the Steam Deck's plugins" for field in ("root", "store") if field in sheet]
     wrong = [f"`{field}` is `true`, or is left out" for field in ("root", "store") if sheet.get(field, True) is not True]
     if sheet["serves"] != [DECK]:
         wrong.append(f"`serves` names `{DECK}` alone")
-    if sheet.get("category") not in sheets.CATEGORIES:
-        wrong.append(f"`category` is one of {', '.join(sheets.CATEGORIES)}")
+    if "category" not in sheet:
+        wrong.append("`category` is needed: its page is made by it")
     return wrong
 
 

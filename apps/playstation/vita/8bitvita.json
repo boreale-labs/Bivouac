@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "996fab74c8bd27f3c79281bcca22da099bc1f67b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/bluetooth.c#L78"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

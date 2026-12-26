@@ -22,5 +22,17 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f1572f590f30eccb11858f83c291fa5f56919c0c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vita/core3/core3.c#L32"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

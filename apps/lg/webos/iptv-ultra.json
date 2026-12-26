@@ -22,5 +22,17 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ae2cc0ef6a735907cb3ff18cf7e64af942ef5f75",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "IPTVUltra/js/live-engine.js#L1758"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

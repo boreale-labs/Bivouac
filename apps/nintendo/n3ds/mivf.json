@@ -20,5 +20,17 @@
   ],
   "needs": "A program of the project on the computer",
   "know": "Its author presents it as an early version.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4360e9507d860561669fd070b163447b785b326f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L3124"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

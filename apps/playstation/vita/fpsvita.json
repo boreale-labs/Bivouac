@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "fpsvita",
+  "name": "fpsvita",
+  "summary": "Cuts input lag and evens out frames, with a profile for each game",
+  "category": "system",
+  "purposes": [
+    "frame-rate",
+    "input-display",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1423530771,
+    "name": "esp1esp1/fpsvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fpsvita-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "859a420082b6199d8d7a40c2c216907b6a5c6723",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/main.c#L433"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

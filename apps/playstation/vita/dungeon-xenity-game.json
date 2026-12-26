@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "dungeon-xenity-game",
+  "name": "Dungeon Xenity Game",
+  "summary": "Small platform game in a dungeon, a sample of the Xenity engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 705515074,
+    "name": "Fewnity/Dungeon_Xenity_Game"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Dungeon.PsVita.zip",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "71a6eba637d5deed525984657c64ffe286eeb6e9",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

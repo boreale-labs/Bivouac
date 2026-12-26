@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "dd-touchonvita",
+  "name": "TouchOnVita for Darkest Dungeon",
+  "summary": "Adds touch controls to Darkest Dungeon",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1463575014,
+    "name": "WolffsRoom/DD-TouchOnVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DDTouchUI-v*.zip",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "Darkest Dungeon, version PCSE00919",
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "28fabbb71e5f2ad42f22cbf4cfbfc22dce224125",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/plugin.c#L1589"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

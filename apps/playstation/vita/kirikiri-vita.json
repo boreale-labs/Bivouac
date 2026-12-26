@@ -23,5 +23,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8497d89ef825e84029ffae6f4aa45cdcc3b0fc9e",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/vita/bubble.cpp#L37"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

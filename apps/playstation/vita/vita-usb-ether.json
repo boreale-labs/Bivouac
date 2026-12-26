@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "vita-usb-ether",
+  "name": "Vita USB Ether",
+  "summary": "Connects the console to a wired network, through a USB adapter",
+  "category": "network",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 536713143,
+    "name": "isage/vita-usb-ether"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "modules.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A USB network adapter with an RTL8152 chip",
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "ee688105c0e68b3cf359c8b289ee418edcc04e56",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ether-enabler.c#L58"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

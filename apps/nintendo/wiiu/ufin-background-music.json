@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A Jellyfin server",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d7e9f04a1762d3848fc6cf7b50b7cac808f1cfc1",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ufin-bgm/src/main.cpp#L165"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

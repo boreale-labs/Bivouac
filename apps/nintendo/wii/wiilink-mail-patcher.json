@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An internet connection",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "17784c26d1488f631d084d8abd43bf0060bc4f75",
+    "changes": [
+      {
+        "what": "system",
+        "where": "nwc24dl.cpp#L36"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

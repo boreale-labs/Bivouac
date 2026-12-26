@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "worminator-vita",
+  "name": "Worminator",
+  "summary": "Side-scrolling action game, with nine weapons and bullet time",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 361373204,
+    "name": "ammeir/worminator"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "worminator_v*.zip",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "f22be3f52c4f6bd2faf1e6bec8ddb02924e43490",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
+}

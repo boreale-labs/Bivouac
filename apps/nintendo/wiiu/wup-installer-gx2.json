@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0dce0a96818cae3c4a4aea0f9b722e2cfda2b5ac",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/menu/InstallWindow.cpp#L267"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

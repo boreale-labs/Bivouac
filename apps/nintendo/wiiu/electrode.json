@@ -17,5 +17,17 @@
   ],
   "needs": "An account with the service",
   "know": "It turns off the check of the servers' certificates in most cases",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1493dc7148a5878e28893c73fd97650b14cb0c5f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.cpp#L77"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

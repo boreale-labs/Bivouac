@@ -23,5 +23,21 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cb51cbead5a931cf14b6b4404523f374456f778a",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/main.c#L526"
+      },
+      {
+        "what": "memory",
+        "where": "source/libpatcher/libpatcher.c#L55"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
