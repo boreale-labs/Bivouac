@@ -119,6 +119,12 @@ class Reading(unittest.TestCase):
         found = self.one({"SD/switch/.overlays/anchor.ovl": said("Anchor"), "SD/switch/.overlays/pack.ovl": said("Pack", version="2.6.2")}, pack)
         self.assertEqual((found["state"], found["version"], found["paths"][0]), ("late", "2.6.2", "switch/.overlays/pack.ovl"))
 
+    def test_a_tool_that_comes_along_does_not_speak_for_the_homebrew(self):
+        loader = entry("loader", of(nsp(), MODULE), of(said("Reload", version="1.0.1"), "reload.nro", "Reload", "1.0.1", follows=0))
+        main = f"atmosphere/contents/{MODULE}/exefs.nsp"
+        found = self.one({"SD/switch/reload.nro": said("Reload", version="1.0.1"), f"SD/{main}": nsp()}, loader)
+        self.assertEqual((found["state"], found["version"], found["paths"]), ("same", "", [main, "switch/reload.nro"]))
+
     def test_a_fork_nothing_tells_apart(self):
         """The card holds the one the other comes from, and the page says it may be the other."""
         lamp = entry("lamp", of(said(), "lamp.nro", "Lamp", "1.2.0"))

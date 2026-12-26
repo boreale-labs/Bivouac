@@ -523,7 +523,7 @@ export async function look(picked, known, told = () => {}) {
       if (!homebrews.has(hit.key)) homebrews.set(hit.key, { key: hit.key, id: hit.id, on: hit.on, maybe, files: [] });
       const app = homebrews.get(hit.key);
       app.maybe = app.maybe.filter((id) => maybe.includes(id));
-      app.files.push({ at: hit.at, path: one.path, version: one.version, mark: one.mark, state });
+      app.files.push({ at: hit.at, path: one.path, version: one.version, follows: hit.follows, mark: one.mark, state });
       told_({ state, latest: [hit.version, hit.size, hit.digest, hit.follows] });
     }
   }
@@ -535,7 +535,9 @@ export async function look(picked, known, told = () => {}) {
       const each = Map.groupBy ? Map.groupBy(files, (one) => one.at) : files.reduce((all, one) => all.set(one.at, [...(all.get(one.at) ?? []), one]), new Map());
       const best = [...each.values()].map((copies) => [...copies].sort((a, b) => BEST.indexOf(a.state) - BEST.indexOf(b.state))[0]);
       const state = sum(best.map((one) => one.state));
-      const main = best.find((one) => one.state === state && one.version) ?? best.find((one) => one.version);
+      // A tool that comes along has a version of its own: when all is up to date, it does not speak for the homebrew.
+      const main = best.find((one) => one.state === state && one.version && one.follows)
+        ?? (state === "same" ? [...best].sort((a, b) => a.at - b.at)[0] : best.find((one) => one.state === state && one.version) ?? best.find((one) => one.version));
       // Some menus put a copy of themselves at the card's root, where the console starts it.
       const twice = [...each.values()].filter((copies) => copies.length > 1 && !(copies.some((one) => one.path === "hbmenu.nro") && new Set(copies.map((one) => `${one.state} ${one.version}`)).size === 1));
       return { ...app, state, version: main?.version ?? "", risk: best.some((one) => one.mark === "old"),
