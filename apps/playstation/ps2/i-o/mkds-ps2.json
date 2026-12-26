@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "mkds-ps2",
+  "name": "MKDS-PS2",
+  "summary": "Plays a native PS2 port of Mario Kart DS",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1504322214,
+    "name": "ADSprojetos/mkds-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "MKDSPS2.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own European Mario Kart DS ROM, and a computer to make the asset files from it",
+  "warns": [
+    "game"
+  ],
+  "know": "Advanced alpha; only the European release of the game works; single player, offline",
+  "features": [
+    "Has Grand Prix, Time Trial, VS, Battle and Missions modes",
+    "Merges the two DS screens into one 4:3 picture",
+    "Saves to the PS2 memory card"
+  ],
+  "reviewed": "2026-12-26"
+}
