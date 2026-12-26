@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dmr-vita",
+  "name": "DMR",
+  "summary": "Gives games more memory than the system allows",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1446445698,
+    "name": "GrapheneCt/DMR"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DMR.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

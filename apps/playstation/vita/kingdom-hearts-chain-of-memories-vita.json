@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kingdom-hearts-chain-of-memories-vita",
+  "name": "Kingdom Hearts: Chain of Memories",
+  "summary": "Runs the GBA version of Kingdom Hearts: Chain of Memories, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1394062054,
+    "name": "ggdrn/KH_COM_VITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "khcom_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Kingdom Hearts: Chain of Memories, and kubridge",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

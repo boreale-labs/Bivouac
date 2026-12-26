@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "abuse-vita",
+  "name": "Abuse for Vita",
+  "summary": "Runs, jumps and shoots in the dark, on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 356960190,
+    "name": "isage/abuse-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "abuse.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

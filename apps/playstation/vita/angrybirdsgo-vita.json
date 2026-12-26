@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "angrybirdsgo-vita",
+  "name": "Angry Birds Go!",
+  "summary": "Runs the Android version of Angry Birds Go!, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1481329619,
+    "name": "Masturbeto/Angry-Birds-Go-Psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AngryBirdsGo_Vita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

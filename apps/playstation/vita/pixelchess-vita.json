@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pixelchess-vita",
+  "name": "PixelChess",
+  "summary": "Chess for two players on one console",
+  "category": "games",
+  "purposes": [
+    "strategy-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1177238002,
+    "name": "Macperek/PixelChess"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PixelChess.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

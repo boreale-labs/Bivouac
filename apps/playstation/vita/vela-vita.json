@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vela-vita",
+  "name": "Vela",
+  "summary": "Client for language models, on your own server or online",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1006324798,
+    "name": "callbacked/vela"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vela.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A server or an account for a language model",
+  "reviewed": "2026-12-25"
+}

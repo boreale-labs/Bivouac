@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cse2-vita",
+  "name": "CSE2 for Vita",
+  "summary": "Cave Story on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 785806345,
+    "name": "IruzzArcana/CSE2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CSE2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

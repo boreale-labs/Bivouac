@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vita-vpk-direct",
+  "name": "Vita VPK Direct",
+  "summary": "Downloads a VPK file from its address and installs it",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1326949945,
+    "name": "theheroGAC/Vita-VPKInstaller-Direct"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaVPKDirect.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-25"
+}

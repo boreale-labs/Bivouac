@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitafy",
+  "name": "Vitafy",
+  "summary": "Plays Spotify on the console, chosen from any device",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1439605629,
+    "name": "Pietro00x/vitafy"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitafy.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "reviewed": "2026-12-25"
+}

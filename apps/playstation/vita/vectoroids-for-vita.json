@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vectoroids-for-vita",
+  "name": "Vectoroids for Vita",
+  "summary": "Shoots asteroids in lines, like the arcade game",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 234173905,
+    "name": "dots-tb/Vectoroids-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vectoroids.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

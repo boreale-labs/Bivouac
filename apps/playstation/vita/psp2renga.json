@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2renga",
+  "name": "psp2renga",
+  "summary": "Runs code on the console's security processor, for developers",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 205511727,
+    "name": "SKGleba/psp2renga"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "lv0_loader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

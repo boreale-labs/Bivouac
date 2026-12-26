@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitasocketcontroller",
+  "name": "Vita Socket Controller",
+  "summary": "Sends the buttons and sticks to a computer, for developers",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 161042219,
+    "name": "k0tayan/VitaSocketController"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "socket_controller.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "The computer's address is written in the code.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "hardrpg",
+  "name": "HardRPG",
+  "summary": "Plays games made with RPG Maker, from your own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1400262917,
+    "name": "Asukate/mkxp-z-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "HardRPG-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Plays RPG Maker XP, VX, VX Ace, MV, MZ, 2000 and 2003 games",
+    "Reads the PC-98's RPG Maker games too"
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

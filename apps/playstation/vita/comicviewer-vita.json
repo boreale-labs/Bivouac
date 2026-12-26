@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "comicviewer-vita",
+  "name": "ComicViewer",
+  "summary": "Shows pictures and comics",
+  "category": "media",
+  "purposes": [
+    "book-reader",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 155301155,
+    "name": "dejavulife/bmjpngViewer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ComicViewer_V092.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

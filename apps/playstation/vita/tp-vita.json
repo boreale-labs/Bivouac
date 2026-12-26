@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tp-vita",
+  "name": "tp-vita",
+  "summary": "Runs the GameCube version of The Legend of Zelda: Twilight Princess, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1442762267,
+    "name": "Yannis100/tp-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tpv_vita-timing.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Legend of Zelda: Twilight Princess",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

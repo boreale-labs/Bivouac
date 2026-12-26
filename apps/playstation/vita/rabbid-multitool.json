@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rabbid-multitool",
+  "name": "Rabbid MultiTool",
+  "summary": "Toolbox: plugins, files, system settings and clean-up",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "file-manager",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 834822171,
+    "name": "HarommelRabbid/RabbidMultiToolVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Rabbid.MultiTool.*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on this version.",
+  "reviewed": "2026-12-25"
+}

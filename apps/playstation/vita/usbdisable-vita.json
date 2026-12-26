@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "usbdisable-vita",
+  "name": "USBDisable",
+  "summary": "Hides the message shown when a USB cable is connected",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 370668595,
+    "name": "Ibrahim778/USBDisable"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "USBDisable.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

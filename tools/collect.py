@@ -62,6 +62,8 @@ VERSIONS = 5                        # the last ones named, for each console
 LIVES = 200                         # repositories whose life is asked for in one run (life.py)
 FRESH = 3                           # days before it is asked for again
 AGAIN = 150                         # files read before their programs were told apart, opened again in one run
+REREAD = (120, 300)                    # seconds waited before each new reading of the sheets that failed in a pull request
+FEW = 30                               # above so many that failed, the fault is elsewhere: they are not read again
 SLICE = 100                         # sheets whose repositories are asked for before the clock is looked at
 SHEETS = 1500                       # the most a run reads: with their lives, some 560 of the thousand points GitHub gives in an hour
 AGED = 20                           # hours after which one is read again by the day's runs
@@ -475,6 +477,21 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     return found, wrong
 
 
+def reread(wanted: list[dict], found: list[dict], wrong: list[dict], again) -> tuple[list[dict], list[dict]]:
+    """What a pull request's reading becomes once the few sheets that failed were read `again`, some minutes later: an author
+    may have been replacing a file just then. One that is truly missing still fails."""
+    for wait in REREAD:
+        failed = {problem["id"] for problem in wrong}
+        if not 0 < len(failed) <= FEW:
+            break
+        print(f"read again in {wait} s: {', '.join(sorted(failed))}", flush=True)
+        time.sleep(wait)
+        more, wrong = again([sheet for sheet in wanted if sheet["id"] in failed])
+        found = [one for one in found if one["id"] not in failed] + more
+    place = {sheet["id"]: at for at, sheet in enumerate(wanted)}
+    return sorted(found, key=lambda one: place[one["id"]]), wrong
+
+
 def complete(found: list[dict], wanted: list[dict], before: dict[str, dict], today: str) -> None:
     """What is only known once every homebrew is: written again in each, the last run's included."""
     relations.add(found, {sheet["id"]: sheet for sheet in wanted}, today)
@@ -528,7 +545,9 @@ def main() -> int:
     last = previous(options.last)
     found, wrong = collect(asked_for, last, made, options.last, options.captures, seconds=None if options.only else SECONDS, waiting=waiting)
     tried = {sheet["id"] for sheet in asked_for} - set(waiting)
-    if options.only:                            # A pull request: what would stop the site is said before the merge.
+    if options.only:
+        found, wrong = reread(asked_for, found, wrong, lambda some: collect(some, last, made, options.last, options.captures))
+        # A pull request: what would stop the site is said before the merge.
         wrong += [{"id": entry["id"], "problem": problem, "shown": True} for entry in found for problem in own_source.wrong(entry)]
     for entry in found:
         for file in entry["files"]:

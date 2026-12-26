@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rallymayhem",
+  "name": "Rally Mayhem",
+  "summary": "Car races seen from above, for one to five players",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1453261000,
+    "name": "rsn8887/RallyMayhem"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RallyMayhem-*-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

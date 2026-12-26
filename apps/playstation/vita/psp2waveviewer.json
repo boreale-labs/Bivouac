@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2waveviewer",
+  "name": "psp2waveviewer",
+  "summary": "Shows the home screen's waves on their own",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 619459334,
+    "name": "Princess-of-Sleeping/psp2waveviewer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psp2waveviewer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

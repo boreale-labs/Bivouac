@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "reboot-psv",
+  "name": "Reboot PSV",
+  "summary": "Restarts or turns off the console",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 132034927,
+    "name": "firedom/Reboot-PSV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Restart-Halt-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

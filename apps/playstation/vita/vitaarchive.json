@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaarchive",
+  "name": "VitaArchive",
+  "summary": "Opens and makes archives",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1282996295,
+    "name": "theheroGAC/VitaArchive"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaArchive.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

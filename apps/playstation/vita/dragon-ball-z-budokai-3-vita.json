@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dragon-ball-z-budokai-3-vita",
+  "name": "Dragon Ball Z: Budokai 3",
+  "summary": "Runs the PS2 version of Dragon Ball Z: Budokai 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1493616260,
+    "name": "arielxflores/DBZ-Budokai-3-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DBZ_Budokai_3_Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Dragon Ball Z: Budokai 3, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

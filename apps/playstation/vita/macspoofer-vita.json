@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "macspoofer-vita",
+  "name": "MAC Spoofer",
+  "summary": "Hides the network card's address in the console's settings",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 205255606,
+    "name": "Freakler/vita-macspoofer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "macspoofer.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

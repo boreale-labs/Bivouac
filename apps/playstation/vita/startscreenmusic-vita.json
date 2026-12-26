@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "startscreenmusic-vita",
+  "name": "Start Screen Music",
+  "summary": "Puts the music's buttons on the lock screen",
+  "category": "system",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1453763361,
+    "name": "rodingley/startscreenmusic_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "startscreenmusic.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tony-hawk-slop-skater-vita",
+  "name": "Tony Hawk Slop Skater",
+  "summary": "Runs the PS1 version of Tony Hawk's Pro Skater, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1444689628,
+    "name": "DarthSully/Tony-Hawk-Slop-Skater"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "thps.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Tony Hawk's Pro Skater, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lain-vita",
+  "name": "Serial Experiments Lain",
+  "summary": "Plays Serial Experiments Lain with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1509342385,
+    "name": "VirtuaInsanity/lain-to-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Serial-Experiments-Lain-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

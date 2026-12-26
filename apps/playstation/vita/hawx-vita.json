@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hawx-vita",
+  "name": "Tom Clancy's H.A.W.X",
+  "summary": "Runs the iPhone version of Tom Clancy's H.A.W.X, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1452884264,
+    "name": "MetalSyntax/HAWX-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "hawx.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zork-vita",
+  "name": "Zork for Vita",
+  "summary": "The first text adventure, Dungeon, typed on the console",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 203065511,
+    "name": "robDevs/zork"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "zork.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

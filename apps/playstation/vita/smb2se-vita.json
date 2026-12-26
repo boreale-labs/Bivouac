@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "smb2se-vita",
+  "name": "Super Monkey Ball 2: Sakura Edition",
+  "summary": "Runs the Android version of Super Monkey Ball 2: Sakura Edition, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 627973796,
+    "name": "Rinnegatamante/smb2se-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "smb2se.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

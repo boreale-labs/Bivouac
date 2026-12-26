@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-pong",
+  "name": "Vita Pong",
+  "summary": "Pong",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 501782664,
+    "name": "hammerill/vita-pong"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-pong.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

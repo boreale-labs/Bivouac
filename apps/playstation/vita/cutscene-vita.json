@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cutscene-vita",
+  "name": "Cutscene",
+  "summary": "Video player driven by touch, which resumes where you stopped",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1482848789,
+    "name": "dadcapgamer/Cutscene"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Cutscene.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

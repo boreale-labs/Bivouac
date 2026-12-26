@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "verdant-vita",
+  "name": "Verdant",
+  "summary": "A small desktop, with Linux programs",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1407160271,
+    "name": "stevenjc2009-byte/verdant-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "verdant.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "reviewed": "2026-12-25"
+}

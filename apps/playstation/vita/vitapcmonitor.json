@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitapcmonitor",
+  "name": "VitaPCMonitor",
+  "summary": "Shows the load and temperature of a Windows computer",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1453164701,
+    "name": "MrWhite2312-IS/VitaPCMonitor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaMon.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Its helper program on the computer",
+  "reviewed": "2026-12-25"
+}

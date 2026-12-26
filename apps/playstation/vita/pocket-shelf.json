@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pocket-shelf",
+  "name": "Pocket Shelf",
+  "summary": "Lists every app and game of the console, and the games of emulators",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1400557557,
+    "name": "fthdgn-gh/pocket-shelf"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pocket-shelf.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

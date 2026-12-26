@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitawave",
+  "name": "VitaWave",
+  "summary": "Plays all the music of the console, and radio stations",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1477743465,
+    "name": "SadXresto/VitaWave"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaWave.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

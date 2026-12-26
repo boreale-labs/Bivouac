@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "colorfuldebug",
+  "name": "ColorfulDebug",
+  "summary": "Opens the hidden test menu of IA/VT Colorful",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 737571050,
+    "name": "Avellea/ColorfulDebug"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ColorfulDebug.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

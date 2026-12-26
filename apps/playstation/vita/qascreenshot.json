@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qascreenshot",
+  "name": "QAscreenshot",
+  "summary": "Takes full-quality screenshots, in every game",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 234599744,
+    "name": "GrapheneCt/QAscreenshot"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "QAscreenshot.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

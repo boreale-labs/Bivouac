@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "easyswitchvita",
+  "name": "EasySwitchVita",
+  "summary": "Turns on the plugins needed to play on a television, and off again",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 145775100,
+    "name": "Kirezar/EasySwitchVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EasySwitchVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

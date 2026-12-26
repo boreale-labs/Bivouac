@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "custombootsplash-image-changer",
+  "name": "Boot Splash Image Changer",
+  "summary": "Changes the picture shown by Custom Boot Splash",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 155794257,
+    "name": "Princess-of-Sleeping/CustomBootSplash-Image-Changer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CustomBootSplash_Image_Changer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

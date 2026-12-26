@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gunbros-vita",
+  "name": "Gun Bros",
+  "summary": "Runs the Android version of Gun Bros, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1362019460,
+    "name": "Rocroverss/Gun-Bros-Psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Gun.Bros.v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

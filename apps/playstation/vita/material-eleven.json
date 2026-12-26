@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "material-eleven",
+  "name": "Material Eleven",
+  "summary": "Music player with a library and coloured themes",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1391429651,
+    "name": "Perroabuelo/Material-Eleven"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Material-Eleven-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "elevenmpv"
+      ],
+      "adds": "Adds a library, more formats and a new look",
+      "quote": "Material-Eleven is a modified fork of",
+      "source": "https://github.com/Perroabuelo/Material-Eleven/blob/9b8aa5d7d1674de7f692e112ca835e5c6484fb49/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

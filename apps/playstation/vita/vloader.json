@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vloader",
+  "name": "VLoader",
+  "summary": "Runs Android games, each described by a small text file, from the user's own copies",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1455671980,
+    "name": "Risaro/vloader"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VLoader.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its guide is in Russian.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

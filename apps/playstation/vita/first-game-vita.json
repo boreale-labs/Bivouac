@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "first-game-vita",
+  "name": "First Game",
+  "summary": "A small survival game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 144889452,
+    "name": "TomBerri/first_game"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "first_game.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "repad",
+  "name": "RePad",
+  "summary": "Uses the controllers of the PS4, the PS5 and the Switch",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1439620855,
+    "name": "Reyanon/RePad"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "repad.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

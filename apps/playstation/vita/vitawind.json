@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitawind",
+  "name": "VitaWind",
+  "summary": "Plays The Elder Scrolls III: Morrowind with an engine written for the console",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1501132654,
+    "name": "TheLostPantheon/vita-wind"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitawind.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of your copy of Morrowind",
+  "reviewed": "2026-12-25"
+}

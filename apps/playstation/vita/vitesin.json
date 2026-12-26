@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitesin",
+  "name": "vitesin",
+  "summary": "Tests the buttons of the console and of up to four controllers",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 645326694,
+    "name": "isage/vitesin"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitesin.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

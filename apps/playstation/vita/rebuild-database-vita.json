@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rebuild-database-vita",
+  "name": "Rebuild Database",
+  "summary": "Rebuilds the home screen's list of games",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 98033692,
+    "name": "theheroGAC/rebuild_database"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Rebuild_Database.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

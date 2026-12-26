@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "naoh-arcade",
+  "name": "NAOH Arcade Collection",
+  "summary": "Arcade emulator with its own menu",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1335570832,
+    "name": "KiddRwxSsj/naoh-ac"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "naoh_arcade_collection*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

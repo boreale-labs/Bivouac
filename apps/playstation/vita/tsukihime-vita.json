@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tsukihime-vita",
+  "name": "Tsukihime for Vita",
+  "summary": "Plays the first Tsukihime with an open engine, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1434612422,
+    "name": "OZZ0AB/tsukihime-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TsukihimeVita-0*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

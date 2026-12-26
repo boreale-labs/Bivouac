@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flowit-vita",
+  "name": "Flowit for Vita",
+  "summary": "Fills grids with colour, in the right order",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 443485294,
+    "name": "Flowit-Game/flowit-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Flowit_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

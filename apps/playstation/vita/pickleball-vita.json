@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pickleball-vita",
+  "name": "Pickleball Pro",
+  "summary": "Runs the Android version of Pickleball Pro, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 843093072,
+    "name": "Rinnegatamante/pickleball_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pickleball.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

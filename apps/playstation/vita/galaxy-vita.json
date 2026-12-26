@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "galaxy-vita",
+  "name": "Galaxy Vita",
+  "summary": "Runs the Wii version of Super Mario Galaxy, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1424321863,
+    "name": "CBOC-Vita-Lab/galaxy-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Galaxy-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Super Mario Galaxy, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

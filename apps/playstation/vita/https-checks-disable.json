@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "https-checks-disable",
+  "name": "HTTPS Checks Disable",
+  "summary": "Stops the check of certificates, for those who change games",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 952152539,
+    "name": "Zhaxxy/https_checks_disable"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "https_checks_disable.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

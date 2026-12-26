@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "septerra-core-vita",
+  "name": "Septerra Core",
+  "summary": "Runs the PC version of Septerra Core, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 470308248,
+    "name": "isage/septerra-core-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sc.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Septerra Core",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

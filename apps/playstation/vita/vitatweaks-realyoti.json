@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitatweaks-realyoti",
+  "name": "VitaTweaks by RealYoti",
+  "summary": "Small changes to the system: lock screen, downloads, trophy messages",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 509054333,
+    "name": "RealYoti/VitaTweaks"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "download_enabler.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

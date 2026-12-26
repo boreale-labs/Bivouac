@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mushihimesama-vita",
+  "name": "Mushihimesama",
+  "summary": "Runs the iPhone version of Mushihimesama, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1475118279,
+    "name": "nahucirujano/mushihimesama-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Mushihimesama_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

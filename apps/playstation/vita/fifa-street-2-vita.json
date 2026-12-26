@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fifa-street-2-vita",
+  "name": "FIFA Street 2",
+  "summary": "Runs the PSP version of FIFA Street 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1505994350,
+    "name": "vitarchy/fifa-street-2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "fifa-street-2-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of FIFA Street 2, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

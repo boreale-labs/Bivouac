@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "aoe-gold-vita",
+  "name": "Age of Empires: Gold Edition for Vita",
+  "summary": "Runs the PC version of Age of Empires: Gold Edition, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1503817345,
+    "name": "RasterKid/aoe-gold-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "aoe.ror.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "emustation-vita",
+  "name": "EmuStation",
+  "summary": "Emulates many old consoles, in one menu",
+  "category": "emulators",
+  "purposes": [
+    "rom-library",
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive",
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1482848887,
+    "name": "dadcapgamer/EmuStation"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "EmuStation.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Saves a game's state, with a picture",
+    "Resumes where you stopped"
+  ],
+  "reviewed": "2026-12-25"
+}

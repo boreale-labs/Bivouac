@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bg2v",
+  "name": "Baldur's Gate II: Enhanced Edition",
+  "summary": "Runs the Android version of Baldur's Gate II: Enhanced Edition, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1325896934,
+    "name": "Calligula87/BG2V"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BG2v0_beta.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

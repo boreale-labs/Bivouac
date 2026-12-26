@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "shadowfight2-vita",
+  "name": "Shadow Fight 2",
+  "summary": "Runs the Android version of Shadow Fight 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1441804762,
+    "name": "franciscoclou/shadowfight2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ShadowFight2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

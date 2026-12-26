@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-noautoavls",
+  "name": "NoAutoAvls",
+  "summary": "Turns the automatic limit of the volume on or off, for good",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 218564515,
+    "name": "SKGleba/VITA-NoAutoAvls"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "naavls.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

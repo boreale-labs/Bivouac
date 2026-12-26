@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vvnzrunner",
+  "name": "VVNZRunner",
+  "summary": "Lets homebrew run code on one of the console's helper processors",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 398110742,
+    "name": "GrapheneCt/VVNZRunner"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VVNZRunner.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "forcelang",
+  "name": "forcelang",
+  "summary": "Starts a game in another language than the console's",
+  "category": "mods",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 143045284,
+    "name": "xdanieldzd/forcelang"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "forcelang.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "know": "Its author no longer maintains it.",
+  "reviewed": "2026-12-25"
+}

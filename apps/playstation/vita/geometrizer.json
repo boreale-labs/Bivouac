@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "geometrizer",
+  "name": "Geometrizer",
+  "summary": "Emulates the arcade board of Virtua Racing",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1269201248,
+    "name": "frangarcj/geometrizer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "geometrizer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

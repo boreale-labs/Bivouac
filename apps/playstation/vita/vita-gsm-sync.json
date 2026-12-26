@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-gsm-sync",
+  "name": "Vita GSM Sync",
+  "summary": "Sends what you read in games to GameSentenceMiner, for those who learn Japanese",
+  "category": "system",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1490482203,
+    "name": "kanjieater/vita-gsm-sync"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_gsm_sync.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "GameSentenceMiner on a computer",
+  "reviewed": "2026-12-25"
+}

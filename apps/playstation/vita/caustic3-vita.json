@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "caustic3-vita",
+  "name": "Caustic 3 for Vita",
+  "summary": "Runs the Android version of Caustic 3, a music studio, from the user's own copy",
+  "category": "media",
+  "purposes": [
+    "music-maker",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1299850639,
+    "name": "trappunk/caustic3-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Caustic3Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

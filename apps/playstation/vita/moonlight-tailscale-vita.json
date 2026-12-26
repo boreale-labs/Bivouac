@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-tailscale-vita",
+  "name": "Moonlight Tailscale for Vita",
+  "summary": "Plays a computer's games away from home, through a private tunnel",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "vpn"
+  ],
+  "repository": {
+    "id": 1347382515,
+    "name": "polarco/moonlight-tailscale-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Moonlight-Tailscale-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

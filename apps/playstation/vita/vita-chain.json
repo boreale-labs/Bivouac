@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-chain",
+  "name": "Vita Chain",
+  "summary": "Starts chain reactions between dots",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 106373908,
+    "name": "svennd/vita-chain"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "chain.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has stopped working on it.",
+  "reviewed": "2026-12-25"
+}

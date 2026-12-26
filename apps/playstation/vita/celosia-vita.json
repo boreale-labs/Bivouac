@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "celosia-vita",
+  "name": "Celosia",
+  "summary": "Runs the PS2 version of Shadow of the Colossus, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1402120014,
+    "name": "HenryKun55/celosia"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "celosia.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Shadow of the Colossus",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "track-racing-pursuit-vita",
+  "name": "Track Racing Pursuit",
+  "summary": "Car races online, with police chases",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1488848699,
+    "name": "jnavesnow/Track-Racing-Pursuit-PS-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TrackRacingOnline_Vita_lobbyfix.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

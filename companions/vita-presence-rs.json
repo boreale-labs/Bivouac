@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-presence-rs",
+  "name": "vita-presence-rs",
+  "summary": "Shows on Discord the game played on the Vita",
+  "repository": {
+    "id": 1208823463,
+    "name": "krypt0graphy/vita-presence-rs"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "vita-presence-rs-windows.exe"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "The VitaPresence plugin on the Vita",
+  "goes_with": [
+    "vitapresence"
+  ]
+}

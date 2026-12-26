@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "castleofnoescape2-vita",
+  "name": "Castle of No Escape 2",
+  "summary": "Plays Castle of No Escape 2 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1508861083,
+    "name": "Botarguirix/CastleofNOEscape2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CastleOfNoEscape2Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

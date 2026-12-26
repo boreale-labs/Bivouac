@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bejeweled-3-vita",
+  "name": "Bejeweled 3",
+  "summary": "Runs the Xbox 360 version of Bejeweled 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1499082045,
+    "name": "creeperhat4-del/bejeweled3-xbox360ver-vita-port"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "bejeweled3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Bejeweled 3, prepared on a computer, kubridge, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

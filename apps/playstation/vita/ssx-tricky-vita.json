@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ssx-tricky-vita",
+  "name": "SSX Tricky",
+  "summary": "Runs the Xbox version of SSX Tricky, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1507913273,
+    "name": "aspartam3/SSX-Tricky-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SSX-Tricky-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of SSX Tricky, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

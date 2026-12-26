@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "reavplayer",
+  "name": "ReAvPlayer",
+  "summary": "Lets apps play videos up to 1080p",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 355079799,
+    "name": "SonicMastr/ReAvPlayer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reAvPlayer.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

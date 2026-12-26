@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "red-msg-delete",
+  "name": "Red Msg Delete",
+  "summary": "Removes the warning about the console's activation",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 122695511,
+    "name": "Princess-of-Sleeping/Red-Msg-Delete"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "red_msg_del.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

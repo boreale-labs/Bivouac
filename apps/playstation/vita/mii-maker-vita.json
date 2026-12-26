@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mii-maker-vita",
+  "name": "Mii Maker Vita",
+  "summary": "Makes Miis, and sends them to other consoles with a QR code",
+  "category": "games",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 1454376186,
+    "name": "karaoke112/mii-maker-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mii-maker-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamesandconsoles-vita",
+  "name": "GamesAndConsoles",
+  "summary": "Reads the news of the site gamesandconsoles.net",
+  "category": "network",
+  "purposes": [
+    "game-news"
+  ],
+  "repository": {
+    "id": 109577223,
+    "name": "theheroGAC/GamesAndConsoles-app"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GamesandConsoles.App.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "riptidegp-vita",
+  "name": "Riptide GP",
+  "summary": "Runs the Android version of Riptide GP, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1399172442,
+    "name": "MetalSyntax/Riptide-GP-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "riptidegp.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

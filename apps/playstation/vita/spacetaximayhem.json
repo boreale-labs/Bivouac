@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spacetaximayhem",
+  "name": "Space Taxi Mayhem",
+  "summary": "Drives a flying taxi, for one to five players",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1440212451,
+    "name": "rsn8887/SpaceTaxiMayhem"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SpaceTaxiMayhem-*-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

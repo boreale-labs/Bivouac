@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitadrop-iphone",
+  "name": "VitaDrop for iPhone",
+  "summary": "Receives files from an iPhone, over Wi-Fi",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1504887637,
+    "name": "pcriscouto/VitaDrop"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDrop.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Its app on the iPhone",
+  "reviewed": "2026-12-25"
+}

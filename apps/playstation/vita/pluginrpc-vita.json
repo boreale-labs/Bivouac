@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pluginrpc-vita",
+  "name": "PluginRPC for Vita",
+  "summary": "Shows on Discord the game you play",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1188747429,
+    "name": "RegularRabbit05/PluginRPC-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PluginRPC.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

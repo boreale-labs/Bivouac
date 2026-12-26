@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snapcast-vita",
+  "name": "Snapcast for Vita",
+  "summary": "Plays the same music as the other rooms, at the same time",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1172064238,
+    "name": "delacor/snapcast-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "snapcast_vita_v*-release.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Snapcast server",
+  "reviewed": "2026-12-25"
+}

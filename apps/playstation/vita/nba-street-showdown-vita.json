@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nba-street-showdown-vita",
+  "name": "NBA Street Showdown",
+  "summary": "Runs the PSP version of NBA Street Showdown, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1508972308,
+    "name": "vitarchy/nba-street-showdown-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "nba-street-showdown-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of NBA Street Showdown, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

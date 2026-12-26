@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "apple-tv-remote-vita",
+  "name": "Apple TV Remote",
+  "summary": "Remote control for an Apple TV",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1479856586,
+    "name": "withLogic/apple-tv-remote"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "apple-tv-remote.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "vitaiptv",
+  "name": "VitaIPTV",
+  "summary": "Watches live television and listens to radio, from your own lists",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1404569110,
+    "name": "emrhky/VitaIPTV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaIPTV.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "features": [
+    "Reads M3U lists and Xtream accounts",
+    "Plays live channels, films and series"
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

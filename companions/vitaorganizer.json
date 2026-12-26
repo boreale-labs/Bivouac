@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vitaorganizer",
+  "name": "VitaOrganizer",
+  "summary": "Lists the homebrews of a computer, and sends them to a Vita",
+  "repository": {
+    "id": 67310443,
+    "name": "soywiz-archive/vitaorganizer"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "vitaorganizer-*.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "vitaorganizer-*.app.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "vitaorganizer-*.jar"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

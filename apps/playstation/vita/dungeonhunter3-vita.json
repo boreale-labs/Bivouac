@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dungeonhunter3-vita",
+  "name": "Dungeon Hunter 3",
+  "summary": "Runs the Android version of Dungeon Hunter 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1406607400,
+    "name": "MetalSyntax/Dungeon-Hunter-3-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dungeonhunter3.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

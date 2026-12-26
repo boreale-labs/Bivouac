@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "zombieinfection-vita",
+  "name": "Zombie Infection",
+  "summary": "Runs the iPhone version of Zombie Infection, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1425098398,
+    "name": "MetalSyntax/Zombie-Infection-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "zombieinfection.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

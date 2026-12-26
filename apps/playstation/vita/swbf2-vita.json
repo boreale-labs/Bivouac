@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "swbf2-vita",
+  "name": "Star Wars: Battlefront II",
+  "summary": "Plays Star Wars: Battlefront II with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1425919546,
+    "name": "tezla55/swbf2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "swbf2-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

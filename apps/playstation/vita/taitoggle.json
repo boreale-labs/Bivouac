@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "taitoggle",
+  "name": "taiToggle",
+  "summary": "Turns plugins on and off",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1491395821,
+    "name": "jimbob4000/taiToggle-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "taiToggle-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

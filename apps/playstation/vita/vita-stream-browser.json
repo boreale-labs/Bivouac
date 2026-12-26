@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vita-stream-browser",
+  "name": "Vita Stream Browser",
+  "summary": "Web browser that plays live streams",
+  "category": "network",
+  "purposes": [
+    "web-browser",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1399804787,
+    "name": "ArchUserDesu/vita-stream-browser"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-stream-browser.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "reviewed": "2026-12-25"
+}

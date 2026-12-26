@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gof2-vita",
+  "name": "Galaxy on Fire 2",
+  "summary": "Runs the Android version of Galaxy on Fire 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 602074033,
+    "name": "v-atamanenko/gof2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GalaxyOnFire2_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

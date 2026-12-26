@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autoplugin-light",
+  "name": "Autoplugin Light",
+  "summary": "Installs a few plugins, one button each",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 138213305,
+    "name": "theheroGAC/Autopluginlight"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Autoplugin.Light.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

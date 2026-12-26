@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "custom-boot-splash-bmp",
+  "name": "Custom Boot Splash BMP",
+  "summary": "Shows your own BMP picture when the console starts",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 264696967,
+    "name": "teakhanirons/Vita-CustomBootSplashBMP"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "custom_boot_splash.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "Ensō",
+  "reviewed": "2026-12-25"
+}

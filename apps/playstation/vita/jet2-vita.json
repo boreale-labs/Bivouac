@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "jet2-vita",
+  "name": "jet2-vita",
+  "summary": "Runs the Xbox version of Jet Set Radio Future, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1506990746,
+    "name": "AngeloGalav/jet2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Jet2-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Jet Set Radio Future, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

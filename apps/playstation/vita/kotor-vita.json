@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kotor-vita",
+  "name": "Star Wars: Knights of the Old Republic",
+  "summary": "Runs the Android version of Star Wars: Knights of the Old Republic, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1318872370,
+    "name": "ScoobyDouche/VitaKotor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "KOTOR.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

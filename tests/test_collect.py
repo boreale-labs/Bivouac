@@ -186,6 +186,22 @@ class Collect(unittest.TestCase):
             found, wrong = collect.collect([SHEET], last)
         self.assertEqual((found, wrong[0]["shown"]), ([], False))
 
+    def test_a_sheet_that_failed_in_a_pull_request_is_read_again(self):
+        lamp, torch = SHEET, {**SHEET, "id": "torch"}
+        gone = {"id": "lamp", "problem": "a file could not be downloaded", "shown": False}
+        with mock.patch.object(collect.time, "sleep") as sleep, mock.patch("builtins.print"):
+            again = mock.Mock(return_value=([{"id": "lamp"}], []))
+            self.assertEqual(collect.reread([lamp, torch], [{"id": "torch"}], [gone], again), ([{"id": "lamp"}, {"id": "torch"}], []))
+            again.assert_called_once_with([lamp])                       # The others are not read a second time.
+            again = mock.Mock(return_value=([], [gone]))                # Truly missing: it still fails.
+            self.assertEqual(collect.reread([lamp, torch], [{"id": "torch"}], [gone], again), ([{"id": "torch"}], [gone]))
+            self.assertEqual(again.call_count, len(collect.REREAD))
+            sleep.reset_mock()
+            collect.reread([lamp, torch], [lamp, torch], [], again)
+            with mock.patch.object(collect, "FEW", 0):                  # So many: the fault is elsewhere.
+                collect.reread([lamp, torch], [], [gone], again)
+            sleep.assert_not_called()
+
     def test_the_lives_read_the_longest_ago_come_first(self):
         today = collect.datetime.date(2026, 12, 25)
         wanted = [{"id": name, "repository": {"name": f"someone/{name}"}} for name in ("today", "recent", "old", "new", "older", "undated")]

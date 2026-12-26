@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sound-edge-video",
+  "name": "Sound Edge Video",
+  "summary": "Plays, converts and cuts music and videos",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1511502602,
+    "name": "beckettzero/Sound-Edge-Video-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SOUNDEDGEVIDEO.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

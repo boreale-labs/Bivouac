@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "noboru-update",
+  "name": "Noboru Update",
+  "summary": "Reads manga and comics, from the memory card or from many sites",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1434528672,
+    "name": "limeking614-dev/NOBORU-UPDATE"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Noboru.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "noboru"
+      ],
+      "adds": "Repairs the sites that no longer answered",
+      "quote": "An updated version of NOBORU for PlayStation Vita and PS TV.",
+      "source": "https://github.com/limeking614-dev/NOBORU-UPDATE/blob/31c57f53ef8771d45c513f72cb9d07d2a40c1008/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

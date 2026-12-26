@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "opencma",
+  "name": "OpenCMA",
+  "summary": "Copies games, saves and media to a Vita, from the command line",
+  "repository": {
+    "id": 3496760,
+    "name": "yifanlu/VitaMTP"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "opencma-*-win.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

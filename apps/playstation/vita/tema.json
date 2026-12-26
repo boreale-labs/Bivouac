@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tema",
+  "name": "TEMA",
+  "summary": "Installs themes for the home screen and for VitaShell",
+  "category": "system",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 70751125,
+    "name": "Mithrenes/TEMA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TEMA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "anomaly-korea-vita",
+  "name": "Anomaly Korea",
+  "summary": "Runs the Android version of Anomaly Korea, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 607336546,
+    "name": "Rinnegatamante/anomaly-korea_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "anomaly_korea.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

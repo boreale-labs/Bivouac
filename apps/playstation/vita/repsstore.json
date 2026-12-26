@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "repsstore",
+  "name": "RePSStore",
+  "summary": "Opens the PlayStation Store on test consoles",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 562304005,
+    "name": "symbuzzer/ps-vita-repsstore"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RePSStore.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its repository is archived.",
+  "reviewed": "2026-12-25"
+}

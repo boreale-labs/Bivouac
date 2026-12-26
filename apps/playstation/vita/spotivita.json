@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "spotivita",
+  "name": "Spotivita",
+  "summary": "Spotify player with your playlists and search",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1389774888,
+    "name": "klNuno/spotivita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "spotivita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "cspot-for-vita"
+      ],
+      "adds": "Shows your playlists, and searches from the console",
+      "quote": "A Spotify player for the PS Vita. Open your playlists, search, browse artists",
+      "source": "https://github.com/klNuno/spotivita/blob/e563f19873997854847b1d8f34b3f927e6de969a/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

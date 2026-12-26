@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "buttonswap-vita",
+  "name": "Button Swap",
+  "summary": "Swaps the cross and circle buttons",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 76635651,
+    "name": "Scorpeg/Button-Swap"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "buttonswap.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

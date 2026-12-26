@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "adventuretime-vita",
+  "name": "ATVITA",
+  "summary": "Runs the Android version of Adventure Time: Heroes of Ooo, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1423810506,
+    "name": "BM-Hicham19/ATVITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AdventureTimeVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

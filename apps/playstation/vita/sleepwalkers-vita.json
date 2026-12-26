@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sleepwalkers-vita",
+  "name": "Sleepwalker's Journey",
+  "summary": "Runs the Android version of Sleepwalker's Journey, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 607603716,
+    "name": "Rinnegatamante/sleepwalkers-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sleepwalkers.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ultimate-mortal-kombat-3-vita",
+  "name": "Ultimate Mortal Kombat 3",
+  "summary": "Runs the iPhone version of Ultimate Mortal Kombat 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1458167272,
+    "name": "gmejia11/UMK3-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "UMK3-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Ultimate Mortal Kombat 3, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

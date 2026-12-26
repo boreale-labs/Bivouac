@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "destroy-all-humans-2-vita",
+  "name": "Destroy All Humans! 2",
+  "summary": "Runs the Xbox version of Destroy All Humans! 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1483661626,
+    "name": "arielxflores/DestroyAllHumans2-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DestroyAllHumans2-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Destroy All Humans! 2, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

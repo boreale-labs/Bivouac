@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "timemachine-vita",
+  "name": "TimeMachine",
+  "summary": "Sets the console's clocks to any date",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 263936508,
+    "name": "BalisticksMain/TimeMachine"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TimeMachine.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

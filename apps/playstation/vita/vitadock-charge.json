@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitadock-charge",
+  "name": "VitaDock",
+  "summary": "Shows the charge while the console sits on its dock",
+  "category": "system",
+  "purposes": [
+    "battery",
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1121841115,
+    "name": "KushagraSingh78/vitadock"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DockMode.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

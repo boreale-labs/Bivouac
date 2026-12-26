@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "vhbb-android-revived",
+  "name": "VHBB Android Revived",
+  "summary": "Browses and downloads Vita homebrews and plugins on a phone, in a newer version",
+  "repository": {
+    "id": 980359581,
+    "name": "Hexadecinull/VHBB-Android-Revived"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "vhbb-android*.apk"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

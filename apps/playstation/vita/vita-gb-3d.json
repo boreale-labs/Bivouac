@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-gb-3d",
+  "name": "Vita-GB 3D",
+  "summary": "Game Boy emulator that shows games in relief",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1507739758,
+    "name": "Blobhead89/Vita-GB-3D"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_gb.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

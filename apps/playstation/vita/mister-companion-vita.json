@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mister-companion-vita",
+  "name": "MiSTer Companion Vita",
+  "summary": "Controls a MiSTer from the console",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1257553710,
+    "name": "Anime0t4ku/mister-companion-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mister-companion-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its repository is archived.",
+  "reviewed": "2026-12-25"
+}

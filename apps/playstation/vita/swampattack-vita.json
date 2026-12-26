@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "swampattack-vita",
+  "name": "Swamp Attack",
+  "summary": "Runs the Android version of Swamp Attack, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1504166503,
+    "name": "Lukemcpe/Swamp_Attack_to_Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SwampAttack.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

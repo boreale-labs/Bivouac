@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "badland2-vita",
+  "name": "Badland 2",
+  "summary": "Runs the Android version of Badland 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1419957660,
+    "name": "MetalSyntax/Badland-2-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "badland2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

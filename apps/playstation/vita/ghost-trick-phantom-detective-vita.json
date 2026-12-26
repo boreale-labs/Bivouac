@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ghost-trick-phantom-detective-vita",
+  "name": "Ghost Trick: Phantom Detective",
+  "summary": "Runs the DS version of Ghost Trick: Phantom Detective, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1437240877,
+    "name": "liambsulliva/ghost-trick-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ghosttrick-v0.9.2-beta.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Ghost Trick: Phantom Detective",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

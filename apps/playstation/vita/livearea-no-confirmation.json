@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "livearea-no-confirmation",
+  "name": "LiveArea No Confirmation",
+  "summary": "Closes the running app without asking first",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1451705823,
+    "name": "devnoname120/livearea-no-confirmation"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "livearea_no_confirmation.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaflux-davisdev",
+  "name": "VitaFlux",
+  "summary": "Tints the screen, for the night",
+  "category": "overlays",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 87130697,
+    "name": "DavisDev/VitaFlux"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vflux.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

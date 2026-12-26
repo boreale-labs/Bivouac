@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bounce-evolution-vita",
+  "name": "Bounce Evolution for Vita",
+  "summary": "Runs the Nokia N900 version of Bounce Evolution, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1411823378,
+    "name": "myname24/rebounce-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BounceEvolution.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

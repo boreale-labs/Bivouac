@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sceds3ext",
+  "name": "SceDs3Ext",
+  "summary": "Connects a PS3 controller to a PS Vita",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 573822054,
+    "name": "Princess-of-Sleeping/SceDs3Ext"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ds3ext.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

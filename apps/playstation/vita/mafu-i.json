@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mafu-i",
+  "name": "MAFU-I",
+  "summary": "Records what you press, and plays it back",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 270280783,
+    "name": "Rufis01/MAFU-I"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MAFUinput.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

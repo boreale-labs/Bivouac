@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prince-of-persia-2-the-shadow-and-the-flame-vita",
+  "name": "Prince of Persia 2: The Shadow and the Flame for Vita",
+  "summary": "Runs the PC version of Prince of Persia 2: The Shadow and the Flame, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1412485175,
+    "name": "Cardas26/psp2-pop2"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pop2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Prince of Persia 2: The Shadow and the Flame",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

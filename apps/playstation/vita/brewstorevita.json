@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brewstorevita",
+  "name": "BrewStoreVita",
+  "summary": "Browses and installs the homebrew of the Brewology catalogue",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1478153895,
+    "name": "theheroGAC/BrewStoreVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BrewStoreVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

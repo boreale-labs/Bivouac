@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "brawlvita",
+  "name": "Brawl Stars",
+  "summary": "Runs the Android version of Brawl Stars, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1466758929,
+    "name": "SnackyOfficial/BrawlVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BrawlVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

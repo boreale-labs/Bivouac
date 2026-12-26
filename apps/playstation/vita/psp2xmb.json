@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp2xmb",
+  "name": "psp2xmb",
+  "summary": "Turns the home screen into the PS3's menu",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1485970790,
+    "name": "originalflava/psp2xmb"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "psp2xmb.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "Ensō on firmware 3.65",
+  "reviewed": "2026-12-25"
+}

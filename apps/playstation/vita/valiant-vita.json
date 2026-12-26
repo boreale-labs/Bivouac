@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "valiant-vita",
+  "name": "Valiant Hearts: The Great War",
+  "summary": "Runs the Android version of Valiant Hearts: The Great War, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1030931724,
+    "name": "Rinnegatamante/valiant-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "valiant.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

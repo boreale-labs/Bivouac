@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "meteorllm",
+  "name": "MeteorLLM",
+  "summary": "Chats with a language model that runs on the console, without a network",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1445768396,
+    "name": "daivarsi/MeteorLLM"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MeteorLLM-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author calls it experimental.",
+  "reviewed": "2026-12-25"
+}

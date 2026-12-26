@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rayman-3-hoodlum-havoc-vita",
+  "name": "Rayman 3: Hoodlum Havoc",
+  "summary": "Runs the GameCube version of Rayman 3: Hoodlum Havoc, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1477218874,
+    "name": "MEGAgameBoy/Rayman-3-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Rayman3Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Rayman 3: Hoodlum Havoc, prepared on a computer, kubridge, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

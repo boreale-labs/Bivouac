@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "procameravitaex",
+  "name": "ProCamera Vita EX",
+  "summary": "Camera with manual settings, which reads QR codes too",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1338296677,
+    "name": "Zushikina-kun/ProCameraVitaEX"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ProCameraVitaEX.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

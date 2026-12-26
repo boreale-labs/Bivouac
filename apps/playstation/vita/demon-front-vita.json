@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "demon-front-vita",
+  "name": "Demon Front",
+  "summary": "Runs the arcade version of Demon Front, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1438734894,
+    "name": "Tobic-99/demonfront-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "demonfront.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Demon Front",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

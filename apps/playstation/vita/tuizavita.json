@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tuizavita",
+  "name": "TuizaVita",
+  "summary": "3DS emulator, still slow",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1372356361,
+    "name": "TutuiFC/TuizaVita-3ds-emu"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TuizaVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "An experimental port of Azahar. Its guide is in Spanish.",
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-25"
+}

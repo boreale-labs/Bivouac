@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "vitastream",
+  "name": "VitaStream",
+  "summary": "Shows the console's picture and sound on a computer, by USB",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "live-broadcast"
+  ],
+  "repository": {
+    "id": 1372157659,
+    "name": "devnoname120/vitastream"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitastream.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "vita-udcd-uvc"
+      ],
+      "adds": "Also sends the sound",
+      "quote": "USB video and audio streaming for PS Vita, based on",
+      "source": "https://github.com/devnoname120/vitastream/blob/e77a34f1eaef6c5874c36e693356f74bba32b553/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xerox-vita",
+  "name": "Xerox",
+  "summary": "Repeats a growing sequence of colours, like Simon",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 111955907,
+    "name": "dragaron/Xerox"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Xerox.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

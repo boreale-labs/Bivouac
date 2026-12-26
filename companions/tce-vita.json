@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tce-vita",
+  "name": "TCE Vita",
+  "summary": "Edits the characters and the inventory of Terraria saves",
+  "repository": {
+    "id": 98458315,
+    "name": "valentinbreiz/TerrariaVita-Editor"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "TCEVita*.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "The save, copied to the computer with a save manager",
+  "goes_with": [
+    "vita-savemgr"
+  ]
+}

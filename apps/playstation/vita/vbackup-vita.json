@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vbackup-vita",
+  "name": "VBackup",
+  "summary": "Backs up apps and saves to one file, on any storage device",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 461002295,
+    "name": "GrapheneCt/VBackup"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VBackup.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

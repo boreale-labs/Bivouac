@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "vitavault",
+  "name": "VitaVault",
+  "summary": "Backs up saves, plugins and settings in one place",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1243382221,
+    "name": "theheroGAC/VitaVault-Backup-utility"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaVault.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Changing or restoring system files can stop the console",
+      "protect": "Copy your data elsewhere first, and restore only what you know",
+      "quote": "Modifying or restoring system files carries a risk of bricking your console or losing sensitive data.",
+      "source": "https://github.com/theheroGAC/VitaVault-Backup-utility/blob/f980c56f945b7cdb31235666bd385e40211e6812/README.md?plain=1#L9",
+      "date": "2026-12-25"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

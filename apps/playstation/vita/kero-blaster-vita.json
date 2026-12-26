@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kero-blaster-vita",
+  "name": "Kero Blaster",
+  "summary": "Runs the Android version of Kero Blaster, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 494337799,
+    "name": "kaaass/Kero-Blaster-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Kero-Blaster.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

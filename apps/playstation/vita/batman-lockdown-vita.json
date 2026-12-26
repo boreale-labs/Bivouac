@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "batman-lockdown-vita",
+  "name": "Batman: Arkham City Lockdown",
+  "summary": "Runs the Android version of Batman: Arkham City Lockdown, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1438742297,
+    "name": "KiddRwxSsj/batman-acl-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "aclockdownvita*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

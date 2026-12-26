@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitauae-hd",
+  "name": "VitaUAE HD",
+  "summary": "Amiga emulator, from games to the desktop, with a library",
+  "category": "emulators",
+  "purposes": [
+    "emulator-amiga"
+  ],
+  "repository": {
+    "id": 1496513850,
+    "name": "radi7777/VitaUAE-HD"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaUAE-HD.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

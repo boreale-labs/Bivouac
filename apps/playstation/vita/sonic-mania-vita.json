@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sonic-mania-vita",
+  "name": "Sonic Mania for Vita",
+  "summary": "Runs the PC version of Sonic Mania, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 525206625,
+    "name": "SonicMastr/Sonic-Mania-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "SonicMania.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Sonic Mania",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

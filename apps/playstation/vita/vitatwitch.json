@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitatwitch",
+  "name": "VitaTwitch",
+  "summary": "Watches Twitch live, with the chat",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1465115785,
+    "name": "Dexlei/VitaTwitch"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaTwitch.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

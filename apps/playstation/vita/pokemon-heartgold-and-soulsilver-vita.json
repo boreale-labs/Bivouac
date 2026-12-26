@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pokemon-heartgold-and-soulsilver-vita",
+  "name": "Pokémon HeartGold and SoulSilver for Vita",
+  "summary": "Runs the DS version of Pokémon HeartGold and SoulSilver, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1472742337,
+    "name": "Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Pokemon-HeartGold-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Pokémon HeartGold and SoulSilver, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

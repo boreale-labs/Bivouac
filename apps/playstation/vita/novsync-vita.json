@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "novsync-vita",
+  "name": "novsync",
+  "summary": "Turns vertical sync off, for the games you choose",
+  "category": "mods",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1197804625,
+    "name": "junminlee2004/novsync"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "novsync.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

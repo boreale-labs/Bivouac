@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "volume-control-pack",
+  "name": "Volume Control Pack",
+  "summary": "Sets the volume on screen, over a game too",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 232867016,
+    "name": "GrapheneCt/Volume-Control-Pack"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VolumeControl.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

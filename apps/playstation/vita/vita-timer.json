@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-timer",
+  "name": "vita-timer",
+  "summary": "Stopwatch and timer",
+  "category": "system",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 212130505,
+    "name": "sinusinu/vita-timer"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-timer.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

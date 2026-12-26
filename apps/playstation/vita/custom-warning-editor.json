@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "custom-warning-editor",
+  "name": "Custom Warning Editor",
+  "summary": "Changes the message shown when the console starts",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 979952261,
+    "name": "bulatorr/custom_warning_editor"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "custom_warning.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

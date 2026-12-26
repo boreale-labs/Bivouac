@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vollightbarctrlwithds4",
+  "name": "VolLightbarCtrlWithDS4",
+  "summary": "Sets the volume from a DualShock 4, whose light shows its battery",
+  "category": "controllers",
+  "purposes": [
+    "volume",
+    "controller-lights"
+  ],
+  "repository": {
+    "id": 298154583,
+    "name": "CallmeBK/VolLightbarCtrlWithDS4"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VolLightbarCtrlWithDS4.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

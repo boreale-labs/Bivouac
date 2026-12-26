@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gxmdbg-r",
+  "name": "GXM Debug Loader",
+  "summary": "Loads the system's graphics debugger on a shop console, for developers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 348165415,
+    "name": "GrapheneCt/gxmdbg_r"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "gxmdbg_r.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

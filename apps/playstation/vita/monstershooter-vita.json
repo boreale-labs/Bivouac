@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "monstershooter-vita",
+  "name": "Monster Shooter",
+  "summary": "Runs the Android version of Monster Shooter, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1382281409,
+    "name": "Federicoilgrandebardo/MonsterShooter-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "monstershooter.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-nearest-neighbour",
+  "name": "Vita Nearest Neighbour",
+  "summary": "Makes blurry textures sharp, pixel by pixel",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 352378490,
+    "name": "MuxaJlbl4/Vita-Nearest-Neighbour"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaNearestNeighbour.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

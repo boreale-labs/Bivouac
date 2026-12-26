@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "vitatheme",
+  "name": "VitaTheme",
+  "summary": "Creates, previews and checks themes for the Vita",
+  "repository": {
+    "id": 1374886261,
+    "name": "jotadev27/VitaTheme"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "VitaTheme-*-Windows-x64-Setup.exe"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

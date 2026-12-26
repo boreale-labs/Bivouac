@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitaj2me",
+  "name": "VitaJ2ME",
+  "summary": "Plays the Java games of old phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1440254477,
+    "name": "MetalSyntax/vita-j2me-emulator"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaJ2ME-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "brothersinarmshoh-vita",
+  "name": "Brothers in Arms: Hour of Heroes",
+  "summary": "Runs the iPhone version of Brothers in Arms: Hour of Heroes, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1471855507,
+    "name": "MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "brothersinarmshourofheroes.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

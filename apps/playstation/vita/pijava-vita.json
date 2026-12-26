@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pijava-vita",
+  "name": "PiJava Vita",
+  "summary": "Plays the Java games of old phones, 3D ones too",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1486581855,
+    "name": "KoWming/PiJava-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PiJava-Vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

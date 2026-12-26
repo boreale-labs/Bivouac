@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lzdoom-vita",
+  "name": "LZDoom for Vita",
+  "summary": "Doom and its mods on the LZDoom engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1477817023,
+    "name": "ha3ng/LZDoomVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "lzdoom_*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Doom, and libshacccg.suprx",
+  "reviewed": "2026-12-25"
+}

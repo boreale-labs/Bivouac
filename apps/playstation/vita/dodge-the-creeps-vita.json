@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dodge-the-creeps-vita",
+  "name": "Dodge the Creeps for Vita",
+  "summary": "The first game of Godot's lessons: avoid the monsters",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1416541170,
+    "name": "WolffsRoom/DodgeTheCreeps-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "dodge_the_creeps_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

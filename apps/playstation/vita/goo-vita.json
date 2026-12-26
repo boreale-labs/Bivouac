@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "goo-vita",
+  "name": "World of Goo",
+  "summary": "Runs the Android version of World of Goo, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 477138390,
+    "name": "Rinnegatamante/goo_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GOO.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

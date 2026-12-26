@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vita-lsusb",
+  "name": "lsusb for Vita",
+  "summary": "Lists the USB devices plugged into the console",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 547244106,
+    "name": "isage/vita-lsusb"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "lsusb.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

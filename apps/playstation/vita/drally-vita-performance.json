@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "drally-vita-performance",
+  "name": "Death Rally for Vita",
+  "summary": "Plays Death Rally with a smoother engine, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1341172837,
+    "name": "martin26765/dRally-vita-performance"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Death_rally.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

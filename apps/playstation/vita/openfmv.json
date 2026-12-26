@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openfmv",
+  "name": "OpenFMV",
+  "summary": "Plays the interactive films of Wales Interactive, such as Late Shift, from your own files",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 677706478,
+    "name": "Rinnegatamante/OpenFMV"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "lateshift.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

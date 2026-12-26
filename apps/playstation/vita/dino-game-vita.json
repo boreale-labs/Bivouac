@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dino-game-vita",
+  "name": "Dino Game for Vita",
+  "summary": "The dinosaur that jumps over cactuses, from Chrome",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 943359916,
+    "name": "theheroGAC/Dino-Game"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Dino.Game.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

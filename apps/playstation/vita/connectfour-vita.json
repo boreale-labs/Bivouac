@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "connectfour-vita",
+  "name": "Connect Four",
+  "summary": "Connect Four against the console",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 260938106,
+    "name": "Dane64/ConnectFour"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "C4.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

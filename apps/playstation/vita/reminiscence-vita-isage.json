@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "reminiscence-vita-isage",
+  "name": "REminiscence for Vita by isage",
+  "summary": "Flashback on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 318897112,
+    "name": "isage/REminiscence-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "REminiscence-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The data files of Flashback",
+  "reviewed": "2026-12-25"
+}

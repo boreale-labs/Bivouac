@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "esphaku",
+  "name": "ESPhaku",
+  "summary": "Starts HENkaku from a small board that opens its own Wi-Fi network",
+  "repository": {
+    "id": 137735657,
+    "name": "Yoti/psv_esphaku"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "esphaku.full.bin"
+    }
+  ],
+  "serves": [
+    "vita"
+  ],
+  "needs": "Firmware 3.55 to 3.60, or 3.63 to 3.74"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pwaat-vita",
+  "name": "Phoenix Wright: Ace Attorney Trilogy for Vita",
+  "summary": "Runs the PC version of Phoenix Wright: Ace Attorney Trilogy, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1460389227,
+    "name": "BekaLife08/Phoenix-Wright-Ace-Attorney-Trilogy-Port-to-PS-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "pwaatvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

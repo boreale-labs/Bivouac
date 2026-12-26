@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cybershot-vita",
+  "name": "Cybershot",
+  "summary": "Shooter inspired by the Atari games",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 357894906,
+    "name": "SemvdH/cybershot-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "cybershot.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its author has moved the project elsewhere.",
+  "reviewed": "2026-12-25"
+}

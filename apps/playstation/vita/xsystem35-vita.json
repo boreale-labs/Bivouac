@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xsystem35-vita",
+  "name": "xsystem35 for Vita",
+  "summary": "Plays games made with AliceSoft's System 3.x, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 202245817,
+    "name": "nunuhara/xsystem35-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "xsystem35.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

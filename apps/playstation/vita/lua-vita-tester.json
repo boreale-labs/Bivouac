@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lua-vita-tester",
+  "name": "Lua Vita Tester",
+  "summary": "Tests the buttons, sticks and touchpads",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 207918503,
+    "name": "Keinta15/Lua-Vita-Tester"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Lua.Vita.Tester.v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

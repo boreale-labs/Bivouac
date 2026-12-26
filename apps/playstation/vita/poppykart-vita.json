@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "poppykart-vita",
+  "name": "Poppy Kart",
+  "summary": "Runs the Android version of Poppy Kart, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 590537698,
+    "name": "Rinnegatamante/Poppy-Kart-Collection"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PoppyKart.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

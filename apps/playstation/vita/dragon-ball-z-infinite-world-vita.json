@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dragon-ball-z-infinite-world-vita",
+  "name": "Dragon Ball Z: Infinite World",
+  "summary": "Runs the PS2 version of Dragon Ball Z: Infinite World, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1482943402,
+    "name": "arielxflores/DBZ-Infinite-World-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DBZ_Infinite_World_Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Dragon Ball Z: Infinite World, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

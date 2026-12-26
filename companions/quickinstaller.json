@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "quickinstaller",
+  "name": "QuickInstaller",
+  "summary": "Installs several VPK files at once, through QCMA",
+  "repository": {
+    "id": 67998498,
+    "name": "Nunatica/QuickInstaller"
+  },
+  "reviewed": "2026-12-25",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "QuickInstaller_*.zip"
+    }
+  ],
+  "serves": [
+    "vita"
+  ]
+}

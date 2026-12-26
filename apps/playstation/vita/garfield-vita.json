@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "garfield-vita",
+  "name": "Garfield's Wild Ride",
+  "summary": "Runs the Android version of Garfield's Wild Ride, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1298644679,
+    "name": "memory-hunter/garfield-wild-ride-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "garfield.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}
