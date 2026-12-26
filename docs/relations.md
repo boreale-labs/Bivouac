@@ -63,7 +63,7 @@ Shown near the top of a sheet when it is `archived` or `unmaintained`, or when i
 3. `stand_in`: the author of the other one says that it takes its place;
 4. `alternative`: a different project, with at least a third of their purposes in common, still maintained. Up to four in all.
 
-Each shows its own state, its level and its documented risks. When it is itself archived or no longer maintained, the sheet says so beside it, and so do the camp and the page that reads an SD card: a successor may have ended too.
+Each shows its own state, its level and its documented risks. When it is itself archived or no longer maintained, the sheet says so beside it, and so do the camp and the page that reads a memory card: a successor may have ended too.
 
 When we know of none, the sheet says that too.
 

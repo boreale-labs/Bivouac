@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "nx-remote-play-oqb",
+  "name": "OQB Remote Play",
+  "summary": "Plays your Switch from a computer, a phone or another Switch",
+  "category": "streaming",
+  "purposes": [
+    "remote-play",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1510817398,
+    "name": "ohquebacan/NX-Remote-Play"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NX-Remote-Play-Switch.zip"
+    }
+  ],
+  "needs": "Atmosphère",
+  "know": "A beta. Back up the microSD card first, as its author asks.",
+  "features": [
+    "With sound and controllers, HOME menu included",
+    "From Windows, Android, Android TV or a browser"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx-remote-play"
+      ],
+      "adds": "Works on system 23.6, and has an app for Mac",
+      "quote": "funciona en el **firmware 23.6**, tiene **app para Mac** y un diseño nuevo en español e inglés",
+      "source": "https://github.com/ohquebacan/NX-Remote-Play/blob/fad0a96cfa00b0d659bdffecc41859467338a5c1/README.md?plain=1#L3"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "crash",
+      "what": "With many background programs, the console can crash when a game opens",
+      "protect": "Turn off the background programs you do not use",
+      "quote": "Con muchos módulos encendidos, la consola puede cerrarse al abrir un juego: apaga los que no uses.",
+      "source": "https://github.com/ohquebacan/NX-Remote-Play/blob/fad0a96cfa00b0d659bdffecc41859467338a5c1/README.md?plain=1#L25",
+      "date": "2026-12-26"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

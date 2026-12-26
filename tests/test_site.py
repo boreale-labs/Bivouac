@@ -314,7 +314,7 @@ class Site(Building):
 
     def test_the_card_page_asks_for_nothing_by_itself(self):
         page = (self.build(app()) / "card" / "index.html").read_text(encoding="utf-8")
-        for path in ("known.json", "icons.webp", "rows.json", "versions.json"):
+        for path in ("known.json", "icons-", "rows.json", "versions.json"):
             self.assertNotRegex(page, rf'<link[^>]*{re.escape(path)}')
         script = (ROOT / "site" / "assets" / "card.js").read_text(encoding="utf-8")
         calls = [line for line in script.splitlines() if re.match(r"(load|prepare)\(\)", line)]
