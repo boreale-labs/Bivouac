@@ -55,7 +55,7 @@ import sheet_page  # noqa: E402
 import sky_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, SHARED, by_popularity, categories, day, followed, form, lately, listing, lit, number, on, text  # noqa: E402
+from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, SHARED, VARIANTS, by_popularity, categories, day, followed, form, lately, listing, lit, number, on, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
@@ -275,10 +275,6 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
-# A browser's language that is a variant's, among those of its closest language (lang.js chooses the same way).
-VARIANTS = {"fr-CA": "^fr-ca\\b", "es-419": "^es-(?!es\\b)"}
-
-
 # The looks a page has of its own, after the site's.
 STYLES = {"home": ("home",), "apps": ("home",), "camp": ("camp",), "news": ("camp",), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare",), "sheet": ("sheet",), "aside": ("aside",), "plugins": ("aside",), "sky": ("sky",)}
 
@@ -312,7 +308,8 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "skip": site.skip(catalog), "hero": values["hero"], "sky": values.get("sky") or (landscape.sky() if page in ("home", "lost") else site.sky()), "audience": site.audience(root),
         "styles": "".join(f'<link rel="stylesheet" href="{root}assets/{name}.css">' for name in STYLES.get(page, ())),
         # What was asked for, before lang.js leads to the same page in the visitor's language.
-        "before": f'<script src="{root}assets/lost.js"></script>\n' if lost and not folder(language) else "",
+        # lost.js is told which variants read another language's sheets (SHARED), by their folders.
+        "before": f'<script src="{root}assets/lost.js" data-shared="{" ".join(f"{folder(code)[:-1]}={folder(near)[:-1]}" for code, near in SHARED.items())}"></script>\n' if lost and not folder(language) else "",
         "extra": values.get("extra", ""), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
@@ -555,6 +552,8 @@ WORK = {}                   # what the processes of the languages share, read on
 def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None = None) -> list:
     """The whole site in `out`, from the index and the pictures of `data`; the paths of its pages, in each language.
     `held` is the have.json of the pictures served apart."""
+    if unfit := site_parts.unfit():
+        sys.exit(f"build_site: {', '.join(unfit)} cannot read another language's sheets: only a regional variant reads its closest language's (SHARED in tools/site_parts.py)")
     index = dict(index)              # An index of its own: what is worked out from it is kept (site_parts.kept).
     site, catalogs, known = site_of(url), texts(), summaries()
     versions = boreale.latest_versions(sites=site.groups)

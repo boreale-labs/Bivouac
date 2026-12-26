@@ -446,7 +446,7 @@ class Site(Building):
     @unittest.skipUnless(shutil.which("node"), "Node.js is not there")
     def test_the_old_feed_of_a_homebrew_leads_to_its_sheet(self):
         """lost.js, as the page runs it: the address of a feed that is gone goes to the sheet, in its language, and no other does."""
-        run = ("const went = []; globalThis.sessionStorage = { setItem() {} }; globalThis.document = { documentElement: { removeAttribute: (name) => went.push(name) } };"
+        run = ("const went = []; globalThis.sessionStorage = { setItem() {} }; globalThis.document = { currentScript: { dataset: { shared: 'fr-ca=fr es-419=es' } }, documentElement: { removeAttribute: (name) => went.push(name) } };"
                "globalThis.location = { pathname: process.argv[2], search: process.argv[3] ?? '', hash: '', replace: (where) => went.push(where) };"
                "(0, eval)(require('node:fs').readFileSync(process.argv[1], 'utf8')); console.log(JSON.stringify(went));")
         went = lambda path, *more: json.loads(subprocess.run(["node", "-e", run, str(ROOT / "site" / "assets" / "lost.js"), path, *more], capture_output=True, text=True, check=True).stdout)   # noqa: E731
@@ -460,8 +460,34 @@ class Site(Building):
         self.assertEqual(went("/fr-ca/app/lamp/feed.xml"), ["data-lost", "/fr/app/lamp/"])
         for path in ("/fr/app/lamp/", "/pt-br/app/lamp/", "/fr-ca/apps/switch/", "/fr-ca/app/", "/fr-ca/authors/", "/fr-ca/app/lamp/sheet.json.gz"):
             self.assertEqual(went(path), [], path)
-        named = dict(re.findall(r'"([a-z0-9-]+)": "([a-z0-9-]+)"', re.search(r"const SHARED = \{(.*?)\};", (ROOT / "site" / "assets" / "lost.js").read_text(encoding="utf-8"))[1]))
-        self.assertEqual(named, {build_site.folder(code)[:-1]: build_site.folder(near)[:-1] for code, near in build_site.SHARED.items()})
+        # The build tells it which variants read which language: its setting, and nothing written twice.
+        self.assertIn('<script src="/assets/lost.js" data-shared="fr-ca=fr es-419=es"></script>', (self.build(app()) / "404.html").read_text(encoding="utf-8"))
+
+    def test_how_many_languages_have_sheets_is_one_setting(self):
+        """SHARED alone says which variants read their closest language's sheets: none, those of today, or all three."""
+        self.assertEqual(set(build_site.VARIANTS), set(build_site.CLOSEST))
+        self.assertEqual(dict(build_site.SHARED), {"fr-CA": "fr", "es-419": "es"})          # Changing it is a choice: say so here too.
+        said = {code: {"Lights the <lamp>": f"A lamp, {code}"} for code in build_site.CODES}
+        for shared in ({}, {"pt-BR": "pt"}, {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}):
+            with mock.patch.dict(build_site.SHARED, shared, clear=True), mock.patch.object(build_site, "summaries", return_value=said):
+                out = self.build(app(), app("torch"))
+                self.assertEqual(len(list(out.rglob("app/*/index.html"))), 2 * (len(build_site.CODES) - len(shared)), shared)
+                told = " ".join(f"{build_site.folder(code)[:-1]}={build_site.folder(near)[:-1]}" for code, near in shared.items())
+                self.assertIn(f'lost.js" data-shared="{told}"></script>', (out / "404.html").read_text(encoding="utf-8"))
+                self.assertEqual(sorted(whole.read(out / "app/lamp/sheet.json.gz").get("near", {})), sorted(build_site.html_lang(code) for code in shared))
+                for code, near in build_site.CLOSEST.items():
+                    own, read = build_site.folder(code), build_site.folder(near)
+                    self.assertEqual((out / own / "app/lamp/index.html").exists(), code not in shared, (code, shared))
+                    self.assertEqual(f'"near":{{"folder":"{own}"' in (out / read / "frame.js").read_text(encoding="utf-8"), code in shared, (code, shared))
+                    page = whole.page(out, "app/lamp/", code)
+                    self.assertIn(f'<html lang="{build_site.html_lang(code)}"', page)
+                    self.assertIn(f"A lamp, {code}", page)
+                self.assertEqual(check_site.together(out, build_site.site_of("https://bivouac.example.org/")), [], shared)
+        # A whole language read in another's pages is not something the site does: the build says so and stops.
+        for shared in ({"nl": "en-US"}, {"fr-CA": "es"}):
+            with mock.patch.dict(build_site.SHARED, shared, clear=True), self.assertRaises(SystemExit) as stopped:
+                self.build(app())
+            self.assertIn(next(iter(shared)), str(stopped.exception.code))
 
     def test_a_variant_reads_the_sheets_of_its_closest_language(self):
         """fr-CA and es-419 have no sheets and no authors' pages: their lists, their feeds and the search engines lead to
