@@ -34,10 +34,13 @@ def card(address: str) -> str:
     return f'<meta property="og:image" content="{address}">\n<meta name="twitter:card" content="summary_large_image">'
 
 
+MARK = Path(__file__).resolve().parent.parent / "site" / "assets" / "icon-192.png"
+
+
 @functools.lru_cache(maxsize=None)
-def badge(out: Path):
+def badge():
     """The site's own mark."""
-    return Image.open(out / "assets" / "icon-192.png").convert("RGBA").resize((52, 52), Image.LANCZOS)
+    return Image.open(MARK).convert("RGBA").resize((52, 52), Image.LANCZOS)
 
 
 @functools.lru_cache(maxsize=None)
@@ -109,19 +112,20 @@ def picture(app: dict, icon: Path, mark):
 
 def drawn(work: tuple) -> None:
     """One homebrew's picture, share/<id>.jpg."""
-    out, app = work
+    out, app, icons = work
     icon = (app.get("pictures") or {}).get("icon")
     try:
-        found = picture(app, out / icon["file"] if icon else Path("none"), badge(out))
+        found = picture(app, icons / icon["file"] if icon else Path("none"), badge())
     except OSError:                      # An icon Pillow cannot read: the picture goes without it.
-        found = picture(app, Path("none"), badge(out))
+        found = picture(app, Path("none"), badge())
     found.resize(SHOWN, Image.LANCZOS).save(out / "share" / f"{app['id']}.jpg", quality=QUALITY, optimize=True, progressive=True)
 
 
-def draw(out: Path, index: dict, run=map) -> set:
-    """share/<id>.jpg for each homebrew; the ids of those drawn. `run` is map, or one that works side by side."""
+def draw(out: Path, index: dict, run=map, icons: Path | None = None) -> set:
+    """share/<id>.jpg for each homebrew; the ids of those drawn. `run` is map, or one that works side by side; the
+    icons' paths start from `icons`, or from `out`."""
     if Image is None:
         return set()
     (out / "share").mkdir()
-    list(run(drawn, [(out, app) for app in index["apps"]]))
+    list(run(drawn, [(out, app, icons or out) for app in index["apps"]]))
     return {app["id"] for app in index["apps"]}
