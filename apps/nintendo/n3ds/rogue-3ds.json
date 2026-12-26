@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rogue-3ds",
+  "name": "Rogue 3DS",
+  "summary": "Explores dungeons that change with each game, in 3D",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1507001960,
+    "name": "adarkerforestry/rogue3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "rogue.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

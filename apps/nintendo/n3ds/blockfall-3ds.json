@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blockfall-3ds",
+  "name": "Blockfall 3DS",
+  "summary": "Falling blocks to line up",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1375546581,
+    "name": "Swallow74/3ds-homebrew-lab"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "blockfall-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

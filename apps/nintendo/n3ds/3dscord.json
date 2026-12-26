@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dscord",
+  "name": "3DSCord",
+  "summary": "Discord client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1022492249,
+    "name": "ji8sw/3DSCord"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DSCord.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-26"
+}

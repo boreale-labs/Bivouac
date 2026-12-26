@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dvn",
+  "name": "3DVN",
+  "summary": "Plays visual novels written for it",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1451657469,
+    "name": "baxoik/3DVN"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dvn.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

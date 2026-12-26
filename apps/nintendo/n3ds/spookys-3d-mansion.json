@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spookys-3d-mansion",
+  "name": "Spooky's 3D Mansion",
+  "summary": "Remake of the horror game Spooky's Jump Scare Mansion",
+  "category": "games",
+  "repository": {
+    "id": 886966851,
+    "name": "XanderMK/spookys-3d-mansion"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "spookys-3d-mansion.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "snes9x-3d",
+  "name": "Snes9x 3D",
+  "summary": "Plays Super Nintendo games, with layers in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 287972768,
+    "name": "rcmz/snes9x-3ds-parallax-3d"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x-3ds-parallax-3d.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "snes9x-3ds-matbo87"
+      ],
+      "adds": "Layers in 3D",
+      "quote": "This project is a fork of",
+      "source": "https://github.com/rcmz/snes9x-3ds-parallax-3d/blob/9f6f2ba741eae8ebdce67ccf7252e021f3e4a2d0/README.md?plain=1#L14"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "project-weyard",
+  "name": "Project Weyard",
+  "summary": "Plays both Golden Sun games, with a live map and bestiary",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1508017871,
+    "name": "Anriadev/project-weyard"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ProjectWeyard.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Golden Sun and Golden Sun: The Lost Age (Game Boy Advance)",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

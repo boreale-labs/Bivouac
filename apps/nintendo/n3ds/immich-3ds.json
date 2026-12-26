@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "immich-3ds",
+  "name": "Immich 3DS",
+  "summary": "Shows the photos of an Immich server",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1458341959,
+    "name": "arthuregood/immich-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "immich-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

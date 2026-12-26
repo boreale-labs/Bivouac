@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "age-of-war-3ds",
+  "name": "Age of War 3DS",
+  "summary": "Defends a base through the ages",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1404572425,
+    "name": "spidychoipro/Age-of-War-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "aow3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

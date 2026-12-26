@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bin2dec",
+  "name": "bin2dec",
+  "summary": "Converts binary numbers to decimal",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 89769203,
+    "name": "SilverJolteon/bin2dec"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bin2dec.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

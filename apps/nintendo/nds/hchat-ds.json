@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hchat-ds",
+  "name": "hChat DS",
+  "summary": "Client for the Hreniuc chat",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1178541715,
+    "name": "Texula/hChat-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "hChat-DS_v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-26"
+}

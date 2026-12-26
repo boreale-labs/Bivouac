@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ctrsync",
+  "name": "CTRsync",
+  "summary": "Sends and fetches chosen files over SFTP",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 82637940,
+    "name": "smartperson/CTRsync"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CTRsync-*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

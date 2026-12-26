@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nitrooffice",
+  "name": "NitroOffice",
+  "summary": "Reads and writes Word, Excel and OpenDocument files",
+  "category": "files",
+  "purposes": [
+    "text-editor",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1338373937,
+    "name": "Warioware64/NitroOffice"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nitrooffice.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

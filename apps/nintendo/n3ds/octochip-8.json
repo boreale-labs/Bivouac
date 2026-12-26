@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "octochip-8",
+  "name": "octochip-8",
+  "summary": "Plays CHIP-8 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 375874558,
+    "name": "UnwokenOcto/octochip-8"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "octochip-8-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

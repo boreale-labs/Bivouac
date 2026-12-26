@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "missile-defender-ds",
+  "name": "Missile Defender DS",
+  "summary": "Stops missiles over two screens, with the stylus",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1466632978,
+    "name": "HenriVSL/Missile-Defender-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "missiledef.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

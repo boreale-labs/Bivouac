@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsappmanager",
+  "name": "3DS App Manager",
+  "summary": "Installs titles, saves their data and removes several at once",
+  "category": "files",
+  "purposes": [
+    "title-manager",
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1140697446,
+    "name": "Marcogn/3DSAppManager"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-app-manager.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

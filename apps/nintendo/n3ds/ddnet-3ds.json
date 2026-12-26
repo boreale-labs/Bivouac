@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ddnet-3ds",
+  "name": "DDNet 3DS",
+  "summary": "Plays the cooperative mod of Teeworlds online",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 831638257,
+    "name": "headshot2017/ddnet-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ddnet-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

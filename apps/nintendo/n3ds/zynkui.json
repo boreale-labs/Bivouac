@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "zynkui",
+  "name": "ZynkUI",
+  "summary": "Homebrew launcher over two screens, with moving backgrounds",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1511757109,
+    "name": "Luisigle97/ZynkUI"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ZynkUI.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

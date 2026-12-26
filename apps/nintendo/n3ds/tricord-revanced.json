@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tricord-revanced",
+  "name": "TriCord Revanced",
+  "summary": "Discord client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1241610851,
+    "name": "root800080/TriCord-Revanced"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TriCord.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "snes9x-3ds-msu1",
+  "name": "Snes9x 3DS (JorgeHSantana)",
+  "summary": "Plays Super Nintendo games, with the CD sound and films of MSU-1",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1328209110,
+    "name": "JorgeHSantana/snes9x_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "snes9x-3ds-matbo87"
+      ],
+      "adds": "CD sound and films of MSU-1",
+      "quote": "MSU-1 support",
+      "source": "https://github.com/JorgeHSantana/snes9x_3ds/blob/cce1ac964c7f6babe54e5ba5d8aaa7588ed11072/README.md?plain=1#L5"
+    }
+  ]
+}

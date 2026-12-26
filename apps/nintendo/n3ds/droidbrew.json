@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "droidbrew",
+  "name": "DroidBrew",
+  "summary": "Shows an Android screen and controls it with the buttons",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1492083358,
+    "name": "wgsgmilo-bit/DroidBrew"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DroidBrew.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It needs its companion app on an Android phone.",
+  "reviewed": "2026-12-26"
+}

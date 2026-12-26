@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rc-nand-cleanup",
+  "name": "RC NAND Cleanup",
+  "summary": "Removes the titles left by a change of the console's region",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 103645864,
+    "name": "ihaveamac/rc-nand-cleanup"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "rc-nand-cleanup.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

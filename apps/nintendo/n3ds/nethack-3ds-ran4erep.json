@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nethack-3ds-ran4erep",
+  "name": "NetHack 5.0 for 3DS",
+  "summary": "Explores dungeons that change with each game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1436056877,
+    "name": "ran4erep/Nethack-for-Nintendo-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "nethack.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

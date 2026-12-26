@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uxnds-deltaf1",
+  "name": "uxnds (DeltaF1)",
+  "summary": "Runs the small programs made for the Uxn virtual computer",
+  "category": "system",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 412964179,
+    "name": "DeltaF1/uxnds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "uxnds_profile.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

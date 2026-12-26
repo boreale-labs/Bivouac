@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "syrup-3ds",
+  "name": "Syrup",
+  "summary": "Synthesizer with drums, a sequencer and a tape recorder",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1466843305,
+    "name": "syrup-synth/syrup"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "syrup.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

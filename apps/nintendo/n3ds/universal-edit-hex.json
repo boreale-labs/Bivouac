@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "universal-edit-hex",
+  "name": "Universal Edit Hex",
+  "summary": "Edits any file byte by byte",
+  "category": "files",
+  "purposes": [
+    "text-editor"
+  ],
+  "repository": {
+    "id": 375195254,
+    "name": "Universal-Team/Universal-Edit-Hex"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Universal-Edit.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

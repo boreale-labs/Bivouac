@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "world-tree-companion",
+  "name": "World Tree Companion App",
+  "summary": "Reports errors in the English translation of Dragon Quest XI",
+  "category": "games",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1494966661,
+    "name": "World-Tree-Translation/World-Tree-Companion-App"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "dqxi-reporter.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

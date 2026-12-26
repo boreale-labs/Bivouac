@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cellular-automata-ds",
+  "name": "Cellular Automata DS",
+  "summary": "Simulates cells that live and die by simple rules",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 10806278,
+    "name": "aldatsa/cellular-automata-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "cellular-automata-ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

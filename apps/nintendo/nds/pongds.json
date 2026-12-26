@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pongds",
+  "name": "PongDS",
+  "summary": "The classic Pong game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 374021321,
+    "name": "Gekinzuku/PongDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Pong.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

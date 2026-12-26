@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-ai-agent-tool",
+  "name": "3DS AI Agent Tool",
+  "summary": "Talks with a language model that can act on the console",
+  "category": "network",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1430931231,
+    "name": "mgeuddlyii/3ds-ai-agent-tool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "AIConsole-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

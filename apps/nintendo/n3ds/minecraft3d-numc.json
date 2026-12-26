@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "minecraft3d-numc",
+  "name": "Minecraft 3D for NuMC",
+  "summary": "Shows Minecraft in stereoscopic 3D, beside the NuMC mod",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1490596427,
+    "name": "thetalldutchie/Minecraft3D-for-NuMC"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "minecraft3d"
+      ],
+      "adds": "Works beside the NuMC mod",
+      "quote": "This fork brings those two experiences together.",
+      "source": "https://github.com/thetalldutchie/Minecraft3D-for-NuMC/blob/52019651d2bce64608aaf3ed875ab50c0e001768/README.md?plain=1#L53"
+    }
+  ]
+}

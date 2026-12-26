@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bilibili-3ds",
+  "name": "bilibili-3ds",
+  "summary": "Plays the videos of Bilibili, and keeps them to watch offline",
+  "category": "streaming",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1322091797,
+    "name": "baldicoot123/bilibili-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bilibili.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in Chinese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

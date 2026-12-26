@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "gamemodesync",
+  "name": "GameModeSync",
+  "summary": "Keeps the same saves on the console and on other devices",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1495774111,
+    "name": "enzoleite78-svg/GameModeSync"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GameModeSync-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

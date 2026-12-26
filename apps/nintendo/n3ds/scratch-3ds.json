@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "scratch-3ds",
+  "name": "Scratch 3DS",
+  "summary": "Runs Scratch projects",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 769225544,
+    "name": "Ponali/scratch-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "scratch-*ds.*dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

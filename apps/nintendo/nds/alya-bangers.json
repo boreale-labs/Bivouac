@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "alya-bangers",
+  "name": "alya-bangers",
+  "summary": "Plays music sorted by artist, album or folder",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1465890018,
+    "name": "alya-can-eat/alya-bangers"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "alya-bangers-*.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

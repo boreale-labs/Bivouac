@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "albw-randomizer",
+  "name": "A Link Between Worlds Randomizer",
+  "summary": "Shuffles the items of A Link Between Worlds",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1445943031,
+    "name": "Faith-Branch-Software-LLC/albw-rando-archipeligo-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "albw-rando.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

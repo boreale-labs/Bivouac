@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "3ds-certificate-ripper",
+  "name": "Certificate Ripper 3DS",
+  "summary": "Reads the certificates of a website",
+  "category": "network",
+  "repository": {
+    "id": 1194920393,
+    "name": "Hakky54/3ds-certificate-ripper"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "certificate-ripper.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

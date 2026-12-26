@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "golden-balloon-3ds",
+  "name": "Golden Balloon 3DS",
+  "summary": "Plays Diddy Kong Racing with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1476160945,
+    "name": "VanarTechlab/Golden-Balloon-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Golden_Balloon_3DS_v*.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Diddy Kong Racing (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

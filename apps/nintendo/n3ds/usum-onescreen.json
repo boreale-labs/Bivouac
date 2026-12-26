@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "usum-onescreen",
+  "name": "USUM One Screen",
+  "summary": "Puts both screens of Pokémon Ultra Sun and Ultra Moon on one, for emulators",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1443074698,
+    "name": "tylergraydev/usum-onescreen"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

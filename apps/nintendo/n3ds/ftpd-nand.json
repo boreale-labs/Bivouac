@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ftpd-nand",
+  "name": "ftpd (orenatobr)",
+  "summary": "FTP server that also shows the console's own storage",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1448088568,
+    "name": "orenatobr/ftpd"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ftpd.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ftpd"
+      ],
+      "adds": "The console's own storage",
+      "quote": "ftpd (fork with 3DS internal NAND access)",
+      "source": "https://github.com/orenatobr/ftpd/blob/cb3444ba01e55b60672a1756ea95a698b8b71cd3/README.md?plain=1#L1"
+    }
+  ]
+}

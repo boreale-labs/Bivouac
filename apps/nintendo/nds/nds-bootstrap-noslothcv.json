@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nds-bootstrap-noslothcv",
+  "name": "nds-bootstrap (NoSlotHCV)",
+  "summary": "Runs DS games, with the HCV-1000 card reader over Wi-Fi",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1262577362,
+    "name": "tanpang-dev/nds-bootstrap-noslothcv"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-bootstrap-release.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

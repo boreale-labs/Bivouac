@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ctrboy",
+  "name": "CtrBoy",
+  "summary": "Plays Game Boy and Game Boy Color games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1498246770,
+    "name": "is-grass/CtrBoy"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CtrBoy.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

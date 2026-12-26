@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "shield-updater",
+  "name": "Shield Updater",
+  "summary": "Updates the apps of the Shield series",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1431538743,
+    "name": "Shield-77/Shield-Updater"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ShieldUpdater.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in French.",
+  "reviewed": "2026-12-26"
+}

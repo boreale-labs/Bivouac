@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "timesync-dsi",
+  "name": "Timesync DSi",
+  "summary": "Sets the clock over the internet",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 892044314,
+    "name": "inucat/timesync-dsi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "timesync-dsi.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

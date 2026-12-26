@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "firmsync",
+  "name": "FirmSync",
+  "summary": "Updates Luma3DS and GodMode9 on both storages",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 1489751042,
+    "name": "amt911/firmsync"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FirmSync.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Spanish. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

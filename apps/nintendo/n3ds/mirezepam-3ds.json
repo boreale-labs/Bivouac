@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mirezepam-3ds",
+  "name": "Mirezepam 3DS",
+  "summary": "Shows and controls a Windows computer, on the first 3DS too",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1479786905,
+    "name": "Mirezepam/mirezepam-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mirezepam.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

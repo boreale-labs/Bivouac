@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nds-ig-flasher",
+  "name": "NDS insideGadgets flasher",
+  "summary": "Writes a game to a GBA flash cartridge",
+  "category": "system",
+  "repository": {
+    "id": 286565659,
+    "name": "Prof9/nds-ig-flasher"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds-ig-flasher.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs an insideGadgets flash cartridge.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

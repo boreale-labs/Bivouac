@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "crystal-auto-reset",
+  "name": "Crystal Auto Reset",
+  "summary": "Restarts Pokémon Crystal until a shiny one appears",
+  "category": "mods",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1469531886,
+    "name": "ilex-labs/crystal-auto-reset"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HoOh.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "know": "The release has a file for each Pokémon.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamevault-3ds",
+  "name": "GameVault Exporter",
+  "summary": "Exports the list of the console's games",
+  "category": "games",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1462536037,
+    "name": "domhit/GameVault-Nintendo-3DS-Exporter"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GameVault-3DS-Exporter_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

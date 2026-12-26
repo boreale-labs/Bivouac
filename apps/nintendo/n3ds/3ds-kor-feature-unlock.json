@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-kor-feature-unlock",
+  "name": "3DS Korean Feature Unlock",
+  "summary": "Turns on the themes and badges these consoles hide",
+  "category": "system",
+  "purposes": [
+    "system-settings",
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1504215719,
+    "name": "hamsterb0t/3ds-kor-feature-unlock"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-kor-feature-unlock-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It is made for Korean consoles only.",
+  "reviewed": "2026-12-26"
+}

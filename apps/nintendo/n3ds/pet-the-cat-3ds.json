@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pet-the-cat-3ds",
+  "name": "Pet the cat!",
+  "summary": "Pets a cat to earn more and more",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 768853272,
+    "name": "Pet-the-cat/pet_the_cat_3ds_tui"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pet_the_cat_3ds_tui.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

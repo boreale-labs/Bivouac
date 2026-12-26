@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pvz2-3ds",
+  "name": "Plants vs. Zombies 2: 3DS Edition",
+  "summary": "Fan remake of Plants vs. Zombies 2",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1391009030,
+    "name": "SuperCatGD/Plants-vs-zombies-2---3DS-edition--demake-"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PvZ23DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

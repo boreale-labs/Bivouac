@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "terminal-tanks-ds",
+  "name": "Terminal Tanks DS",
+  "summary": "Tanks that fire at each other in turn",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1440101436,
+    "name": "ethanlabs101/TerminalTanks-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "TerminalTanksDS-v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "virtuanes-3ds-famicom-3d",
+  "name": "VirtuaNES for 3DS (Famicom 3D)",
+  "summary": "Plays NES games, with the 3D of the Famicom 3D System",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1415066573,
+    "name": "kyuweftea/emus3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "virtuanes_3ds-v*.zip",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "virtuanes-3ds"
+      ],
+      "adds": "Games in 3D",
+      "quote": "is a fork of bubble2k16's",
+      "source": "https://github.com/kyuweftea/emus3ds/blob/3b861c2a8d554c15737321f65d195db490c50c37/readme.md?plain=1#L3"
+    }
+  ]
+}

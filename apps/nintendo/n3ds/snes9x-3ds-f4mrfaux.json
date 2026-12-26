@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "snes9x-3ds-f4mrfaux",
+  "name": "Snes9x 3DS (f4mrfaux)",
+  "summary": "Plays Super Nintendo games, with layers in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1168463161,
+    "name": "f4mrfaux/snes9x_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x_3ds-stereo-edition-*.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "snes9x-3ds-matbo87"
+      ],
+      "adds": "Layers in 3D",
+      "quote": "real stereoscopic 3D",
+      "source": "https://github.com/f4mrfaux/snes9x_3ds/blob/47d2976a4b0f8e88ad15c5ba1de4fdf1f10b7d1e/README.md?plain=1#L3"
+    }
+  ]
+}

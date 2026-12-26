@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "beatpad-3ds",
+  "name": "BeatPad",
+  "summary": "Rhythm game played on your own songs",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1398616087,
+    "name": "ricozama121803/3ds-homebrew"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "beatpad.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has other games of its author. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

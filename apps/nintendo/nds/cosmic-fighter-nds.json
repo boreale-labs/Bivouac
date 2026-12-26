@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cosmic-fighter-nds",
+  "name": "Cosmic Fighter NDS",
+  "summary": "Shooting game in space",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 459525377,
+    "name": "SpartaYoshi/Cosmic-Fighter-NDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "EC302-Cosmic_Fighter.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

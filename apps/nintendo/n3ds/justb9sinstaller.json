@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "justb9sinstaller",
+  "name": "JustB9SInstaller",
+  "summary": "SafeB9SInstaller with boot9strap already inside",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 752487688,
+    "name": "ToxicAven/JustB9SInstaller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "JustB9SInstaller.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

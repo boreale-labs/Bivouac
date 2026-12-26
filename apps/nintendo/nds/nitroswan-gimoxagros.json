@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nitroswan-gimoxagros",
+  "name": "NitroSwan (gimoxagros)",
+  "summary": "Plays WonderSwan games, with cheats and more languages",
+  "category": "emulators",
+  "repository": {
+    "id": 1328873035,
+    "name": "GimoXagros/NitroSwan"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "NitroSwan-DSi-*.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nitroswan"
+      ],
+      "adds": "Cheats and faster pictures",
+      "quote": "per-game RAM cheats, and accuracy fixes",
+      "source": "https://github.com/GimoXagros/NitroSwan/blob/413988fa6a9028a7926bf8852226c072f9028c0d/README.md?plain=1#L8"
+    }
+  ]
+}

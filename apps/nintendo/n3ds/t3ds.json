@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "t3ds",
+  "name": "T3DS",
+  "summary": "Follows the coding threads of T3 Code",
+  "category": "network",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1501524756,
+    "name": "DapperMickie/T3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "T3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

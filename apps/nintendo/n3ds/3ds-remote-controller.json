@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-remote-controller",
+  "name": "3DS Remote Controller",
+  "summary": "Installs, films and drives a homebrew from a computer",
+  "category": "system",
+  "purposes": [
+    "remote-control",
+    "programming"
+  ],
+  "repository": {
+    "id": 1485636618,
+    "name": "SergioDeIscarValera/3ds-remote-controller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "rc3ds-agent.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "t-rex-nds",
+  "name": "T.Rex NDS",
+  "summary": "The dinosaur that jumps over cacti",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 86933100,
+    "name": "augarte/T.Rex-NDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "T.Rex-NDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

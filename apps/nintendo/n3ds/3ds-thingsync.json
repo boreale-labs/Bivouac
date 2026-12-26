@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "3ds-thingsync",
+  "name": "3ds-thingsync",
+  "summary": "Keeps emulator saves in step with other devices, through Syncthing",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1475551650,
+    "name": "CosmoKnot-Billy/3ds-thingsync"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS-ThingSync.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

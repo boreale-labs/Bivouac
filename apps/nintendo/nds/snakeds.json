@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snakeds",
+  "name": "SnakeDS",
+  "summary": "The classic snake game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1195583043,
+    "name": "Farmer-Markus/SnakeDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "snake.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3ds-fallout-terminal",
+  "name": "3DS Fallout Terminal",
+  "summary": "The terminals of Fallout, with their password game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 603897192,
+    "name": "TheHighTide/3DS-Fallout-Terminal"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FalloutTerminal.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

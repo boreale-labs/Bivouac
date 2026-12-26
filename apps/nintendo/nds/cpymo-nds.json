@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cpymo-nds",
+  "name": "CPyMO (DS)",
+  "summary": "Plays visual novels made for PyMO",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1413351135,
+    "name": "Blueteemo/CPyMO"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "cpymo-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "The files of the game",
+  "reviewed": "2026-12-26"
+}

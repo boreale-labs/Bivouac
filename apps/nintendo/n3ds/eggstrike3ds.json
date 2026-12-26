@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "eggstrike3ds",
+  "name": "EggStrike 3DS",
+  "summary": "Shooting game between eggs, alone or in local play",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1471279415,
+    "name": "PrevolveCodes/EggStrike3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "EggStrike3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

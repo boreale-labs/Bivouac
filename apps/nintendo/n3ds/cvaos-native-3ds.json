@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cvaos-native-3ds",
+  "name": "Castlevania: Aria of Sorrow 3DS",
+  "summary": "Plays Castlevania: Aria of Sorrow with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1507424822,
+    "name": "LoadsOfBytes/cvaos-native-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "cvaos.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Castlevania: Aria of Sorrow (Game Boy Advance)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

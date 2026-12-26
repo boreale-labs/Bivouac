@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "minecraft-dsi-edition",
+  "name": "Minecraft Nintendo DSi Edition",
+  "summary": "Builds and digs in a world of blocks",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1441064207,
+    "name": "THolyTorchPorts/Minecraft-Nintendo-DSi-Edition-1.7.10-"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Minecraft_DSi.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kaizo-ironmon-3ds",
+  "name": "Kaizo Ironmon 3DS",
+  "summary": "Shuffles Pokémon FireRed and follows a run by the Ironmon rules",
+  "category": "games",
+  "purposes": [
+    "pokemon-tools",
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1358514900,
+    "name": "SJTButler/kaizo-ironmon-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "KaizoIronmon3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Pokémon FireRed (Game Boy Advance)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

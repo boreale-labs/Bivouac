@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "homepad-3ds",
+  "name": "HomePad 3DS",
+  "summary": "Controls the home through Home Assistant",
+  "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1183517830,
+    "name": "kylie-grace/homepad-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "homepad-v*-3dsx.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-26"
+}

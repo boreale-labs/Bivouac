@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llmpsp-3ds",
+  "name": "LLMPSP 3DS",
+  "summary": "Runs a small language model on the console itself",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1478474192,
+    "name": "pokemoreiscool/LLMPSP-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "llmpsp.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

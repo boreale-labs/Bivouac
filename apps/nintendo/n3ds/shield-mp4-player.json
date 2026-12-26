@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shield-mp4-player",
+  "name": "Shield MP4 Player",
+  "summary": "Plays the videos on the SD card",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1430234472,
+    "name": "Shield-77/Shield-MP4-Player"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MP4Player-Old3DS-v32.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in French.",
+  "reviewed": "2026-12-26"
+}

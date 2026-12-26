@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "minimalist-quest-3ds",
+  "name": "Minimalist Quest",
+  "summary": "Small adventure to escape a dungeon with friends",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 147025144,
+    "name": "Ryuzaki-MrL/MinimalistQuest3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MinimalistQuest.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

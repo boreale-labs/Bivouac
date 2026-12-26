@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pkcare-3ds",
+  "name": "pkCare 3DS",
+  "summary": "Looks after a Pokémon taken from your own save",
+  "category": "games",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1331315379,
+    "name": "platanopp/pkCare-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pkcare.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shield-photo",
+  "name": "Shield Photo",
+  "summary": "Shows pictures, flat or in 3D",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1430239804,
+    "name": "Shield-77/Shield-Lecteur-d-images-2d-3d"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ShieldPhoto-v0.*.2.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in French.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds-calc",
+  "name": "ds_calc",
+  "summary": "Calculator with powers, roots and logarithms",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 567483763,
+    "name": "sam-chami/ds_calc"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ds_calc.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

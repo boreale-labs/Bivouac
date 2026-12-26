@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ytm-3ds",
+  "name": "YTM 3DS",
+  "summary": "Plays the music of YouTube Music, and MP3 files offline",
+  "category": "streaming",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1489374017,
+    "name": "K0RG-06-CA/ytm-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ytm-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

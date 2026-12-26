@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "faketik-es",
+  "name": "FakeTik (Spanish)",
+  "summary": "Brings back installed titles that no longer show",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 897636532,
+    "name": "LopezTutoriales/FakeTik_ESP"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FakeTik_ESP.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pif3ds",
+  "name": "PIF 3DS",
+  "summary": "Plays the fan game Pokémon Infinite Fusion",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1509294834,
+    "name": "Clamshell-Labs/pif3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pif3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The data files of the game, which its page links to",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

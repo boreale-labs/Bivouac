@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pxtoneds",
+  "name": "pxtoneDS",
+  "summary": "Plays the music made with pxtone",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 452031165,
+    "name": "tilderain/pxtoneDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "pxtoneDS-nitro-dsi.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

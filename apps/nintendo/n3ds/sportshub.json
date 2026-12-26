@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sportshub",
+  "name": "sportshub",
+  "summary": "Shows the scores of sports matches",
+  "category": "network",
+  "repository": {
+    "id": 99162510,
+    "name": "sereneblue/sportshub"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sportshub.3dsx.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author no longer works on it.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tonic-3ds",
+  "name": "Tonic",
+  "summary": "Connects Minecraft on the 3DS to a Java Edition server",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1361894765,
+    "name": "yorkedegg/tonic"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

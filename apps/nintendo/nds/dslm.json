@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dslm",
+  "name": "DSLM",
+  "summary": "Writes small stories with a language model, offline",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1470626258,
+    "name": "GCarin1/DSLM"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dslm.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

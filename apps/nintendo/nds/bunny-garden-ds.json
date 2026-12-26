@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bunny-garden-ds",
+  "name": "Bunny Garden",
+  "summary": "Hops with rabbits over platforms in 3D",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 797903668,
+    "name": "kkzero241/bunnygarden"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "bunnygarden.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

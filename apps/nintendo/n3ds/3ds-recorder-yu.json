@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "3ds-recorder-yu",
+  "name": "3DS Recorder (Yu)",
+  "summary": "Films both screens with their sound, plugin menus included",
+  "category": "overlays",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1466481284,
+    "name": "Yu08083/3ds-recorder"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS-Recorder-1.5.0-Yu-y02.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Japanese.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "3ds-recorder"
+      ],
+      "adds": "Plugin menus in the film",
+      "quote": "CTRPluginFrameworkのメニューを開いたとき、上下画面の表示を録画に取り込みます。",
+      "source": "https://github.com/Yu08083/3ds-recorder/blob/d5bc11b204ddf0e1e636b908597f3847a10c4110/README.md?plain=1#L20"
+    }
+  ]
+}

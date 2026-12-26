@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pokesurvivor-3ds-pelayo",
+  "name": "PokéSurvivor 3DS",
+  "summary": "Survives waves of Pokémon",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1414841934,
+    "name": "pelayodesantiago98-ctrl/pokesurvivor-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PokeSurvivor.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

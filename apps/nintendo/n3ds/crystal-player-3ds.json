@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "crystal-player-3ds",
+  "name": "Crystal Player",
+  "summary": "Plays the music on the SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1461000891,
+    "name": "paige-morningstar/crystal-player"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MusicPlayer3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

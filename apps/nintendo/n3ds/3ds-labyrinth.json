@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-labyrinth",
+  "name": "3ds-labyrinth",
+  "summary": "Finds the way out of mazes",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 183695430,
+    "name": "Pokes303/3ds-labyrinth"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-labyrinth.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
