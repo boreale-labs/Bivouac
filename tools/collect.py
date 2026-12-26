@@ -71,6 +71,7 @@ SHEETS = 1500                       # the most a run reads: with their lives, so
 AGED = 20                           # hours after which one is read again by the day's runs
 SECONDS = 35 * 60                   # after which a run stops reading and writes what it has (daily.yml is stopped at 60 minutes)
 KEEP = 0.7                          # the share of sheets that must be read for a run to count
+UNMARKED = ("bin", "data")           # the kinds nothing in a file tells: the sheet says so
 UP_TO_DATE, MAY_CRASH, NOT_VERIFIABLE = "up-to-date", "may-crash", "not-verifiable"
 
 QUERY = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner owner{__typename login ... on User{databaseId} ... on Organization{databaseId}} url isArchived pushedAt stargazerCount
@@ -240,9 +241,9 @@ def station(entry: dict, repository: dict, asset: dict, published: str | None, i
         if published and published != digest:
             raise Problem(f"`{asset['name']}` is not the file GitHub published (its SHA-256 differs)")
         kind, icon = opener(entry, asset["name"])(data)
-        if kind and kind != entry["kind"] and entry["kind"] != "bin":
+        if kind and kind != entry["kind"] and entry["kind"] not in UNMARKED:
             raise Problem(f"`{asset['name']}` is not the kind of file the sheet says ({kind})")
-        if not kind and entry["kind"] != "bin":
+        if not kind and entry["kind"] not in UNMARKED:
             raise Problem(f"`{asset['name']}` is not the kind of file the sheet says")
         if icon:
             icons.append(icon)

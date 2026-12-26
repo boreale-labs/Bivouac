@@ -60,6 +60,10 @@ class Collect(unittest.TestCase):
         with self.assertRaisesRegex(collect.Problem, "kind of file"):
             self.look(pbp(), "psp", "prx")
 
+    def test_data_is_what_its_author_says(self):
+        for data in (archive({"SAVE/SECURE.BIN": b"x"}), archive({"flash0/kd/lamp.prx": psp_elf()})):
+            self.assertEqual(self.look(data, "psp", "data")["files"][0]["kind"], "data")
+
     def test_a_damaged_file_is_read_without_a_crash(self):
         for whole, reader in ((pbp(PNG), psp), (psp_elf(), psp), (ps3_package({"ICON0.PNG": PNG}), ps3), (signed(), ps3), (archive(APP), ps3)):
             for end in range(0, len(whole), max(1, len(whole) // 60)):
