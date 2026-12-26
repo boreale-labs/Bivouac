@@ -19,5 +19,17 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3b971aecb25bf80645a562a5ce935ec2407cafa1",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/tile.h#L169"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,21 @@
     }
   ],
   "know": "Its author has replaced it with a newer tool.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f62159c2ad3ad3188629e7ad0b9ba675f268b35b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/main.c#L152"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/user/user.c#L120"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

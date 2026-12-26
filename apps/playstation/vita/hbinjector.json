@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its author calls it obsolete.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "eef4fdc2326c541ec9b05d9b1f425776c929890d",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main.c#L274"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

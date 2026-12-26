@@ -19,5 +19,18 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a46052ae14dca679e72a0a472197cae65db27ddc",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "ipk/control/postinst#L16"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/fauxmo.js#L165"
+    }
+  }
 }

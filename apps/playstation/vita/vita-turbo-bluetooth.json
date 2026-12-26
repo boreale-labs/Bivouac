@@ -24,5 +24,17 @@
     "Shows the headset's battery",
     "Has an equaliser"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2b6e989a150f0fae461e856e87a79b9fcab97c59",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/btfix.c#L133"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

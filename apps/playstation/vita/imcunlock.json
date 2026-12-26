@@ -19,5 +19,17 @@
     }
   ],
   "know": "It changes how the storage is divided: back it up first.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5a55e68247973bb0ee5c0f281e409b02d8031300",
+    "changes": [
+      {
+        "what": "system",
+        "where": "plugin/imcunlock.c#L70"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

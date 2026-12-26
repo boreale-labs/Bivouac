@@ -18,5 +18,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b648bbae34a394e6ae3b0f5a0999dc9d38cc780f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/standby_daemon.cpp#L544"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/standby_daemon.cpp#L590"
+    }
+  }
 }

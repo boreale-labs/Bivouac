@@ -21,5 +21,26 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f900990988f50f03bf6ab82d2e69b8d128abf32f",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/fbi/files.c#L441"
+      },
+      {
+        "what": "titles",
+        "where": "source/fbi/action/installcias.c#L172"
+      },
+      {
+        "what": "saves",
+        "where": "source/fbi/action/deleteextsavedata.c#L24"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/fbi/remoteinstall.c#L232"
+    }
+  }
 }

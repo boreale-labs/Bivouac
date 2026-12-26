@@ -20,5 +20,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f88e8978e7b0b6cbbc1231d57f3ebcd9f2564215",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/appStates/mainState.cpp#L23"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7abf3db356b41085421bbbf031df16f288af04c7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "driver/main.c#L247"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

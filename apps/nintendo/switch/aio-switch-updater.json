@@ -23,5 +23,21 @@
     "fetches",
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3d38eaa8c60dbcd123838ef7d1e63a996a05a9a6",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/net_page.cpp#L167"
+      },
+      {
+        "what": "modules",
+        "where": "source/utils.cpp#L329"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

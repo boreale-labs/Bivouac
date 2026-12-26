@@ -29,5 +29,17 @@
     "firmware",
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7d382b7837d9d211d830017ba7aee982fa49a8c6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "user/main.c#L554"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
       "kind": "cia"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f16eb25412331b8502f88b75d103fced95eb22d1",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.c#L97"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

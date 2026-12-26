@@ -23,5 +23,17 @@
     "Turns the lock screen off",
     "Changes the warning shown when the console starts"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4233c546b01b09ec523b992ae63e0c053a8e9a5f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "CustomWarning/main.c#L141"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -26,5 +26,17 @@
   "warns": [
     "keys"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f3271bcd010950193cfb6e0331cae89bdb5e96e9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L166"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

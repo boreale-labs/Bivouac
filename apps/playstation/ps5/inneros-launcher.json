@@ -20,5 +20,14 @@
   ],
   "know": "Its author only publishes test versions so far.",
   "docs": "https://github.com/netham45/InnerOS-Launcher#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4b78302dd83dc50accf446cd37a8538c68a19274",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "manager/platform/ps5/platform.c#L152"
+      }
+    ]
+  }
 }

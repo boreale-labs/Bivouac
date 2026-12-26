@@ -19,5 +19,18 @@
     }
   ],
   "needs": "An internet connection and an account with the assistant's service",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "eb1d494f18a99adcedfd40cf45ba8af1eac18b61",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "launcher/platform_ps5.c#L46"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "app/gateway.c#L89"
+    }
+  }
 }

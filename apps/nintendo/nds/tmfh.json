@@ -29,5 +29,17 @@
       "quote": "This project has been superseded by NTM",
       "source": "https://github.com/JeffRuLz/TMFH/blob/55b35e10a3cafc795d14476f886bee1341817842/README.md?plain=1#L1"
     }
-  ]
+  ],
+  "touches": {
+    "read": "55b35e10a3cafc795d14476f886bee1341817842",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "arm9/src/install.c#L436"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

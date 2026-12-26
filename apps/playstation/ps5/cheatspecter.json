@@ -45,5 +45,18 @@
     "docs/screenshots/cheats.png",
     "docs/screenshots/find.png",
     "docs/screenshots/learn.png"
-  ]
+  ],
+  "touches": {
+    "read": "589c74e9065881ab0fa00a519677341d0d8d3e73",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "payload/src/dbgclient.c#L250"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "payload/src/main.c#L1816"
+    }
+  }
 }

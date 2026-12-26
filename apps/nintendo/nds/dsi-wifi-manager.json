@@ -19,5 +19,17 @@
     }
   ],
   "know": "It only runs on a DSi.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "78e38f08e50f245f77c12a16d4998ab90d2182fa",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "arm9/source/main.c#L1248"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -22,5 +22,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f2c05d857fe066322e54ecfb1c0c91dc0eccd023",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "CrystalDriver/CrystalDriver.c#L80"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

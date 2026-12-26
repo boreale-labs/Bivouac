@@ -35,5 +35,25 @@
       "quote": "Blocks LG's firmware updates",
       "source": "https://github.com/leonardpitzu/cleantv/blob/45ad789b43d1021d72a421189b5d315771396400/README.md?plain=1#L24"
     }
-  ]
+  ],
+  "touches": {
+    "read": "0cbe6941eca91ea05feef9cfb5fb3c9fd3dad4ac",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "cleantv/src/daemon/control_actions.cpp#L565"
+      },
+      {
+        "what": "modules",
+        "where": "hbc/install.sh#L58"
+      },
+      {
+        "what": "services",
+        "where": "cleantv/src/daemon/main.cpp#L247"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

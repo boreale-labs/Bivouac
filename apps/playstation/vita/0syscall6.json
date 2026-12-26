@@ -19,5 +19,17 @@
     }
   ],
   "know": "On a hybrid firmware (HFW), take the file made for it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "940257c8ce80cd64a95ead27ece2890e3f704b7a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "for_hfw/main.c#L109"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -25,5 +25,18 @@
   ],
   "needs": "An ELF loader and an account activated on the console",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ghost1372/WelcomeHubActivator#readme"
+  "shots_elsewhere": "https://github.com/ghost1372/WelcomeHubActivator#readme",
+  "touches": {
+    "read": "1dc43d8d34618d2b5fb887ca3f3f4045607867c6",
+    "changes": [
+      {
+        "what": "system",
+        "where": "dev/db.c#L316"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "dev/server.c#L420"
+    }
+  }
 }

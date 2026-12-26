@@ -19,5 +19,26 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "78d2a27cc92220bde8365caa48e3291363f2e253",
+    "changes": [
+      {
+        "what": "system",
+        "where": "arm9/source/crypto.c#L414"
+      },
+      {
+        "what": "settings",
+        "where": "sysmodules/rosalina/source/ntp.c#L174"
+      },
+      {
+        "what": "memory",
+        "where": "sysmodules/loader/source/patcher.c#L921"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sysmodules/rosalina/source/sock_util.c#L135"
+    }
+  }
 }

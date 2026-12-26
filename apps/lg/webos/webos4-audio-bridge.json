@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "For webOS 4.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6db2c5483aca0787879f2ac2f86ae8435cdba2cf",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "scripts/tv-audio.sh#L101"
+      },
+      {
+        "what": "modules",
+        "where": "scripts/tv-audio.sh#L107"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

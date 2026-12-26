@@ -20,5 +20,21 @@
   ],
   "needs": "Ensō",
   "know": "For firmware 3.60 and 3.65 only.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2eb966b6b9af6f76879abd07732c83ce174dad8b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/main.c#L100"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/user_lite/user.c#L165"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

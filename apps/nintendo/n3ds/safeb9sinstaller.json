@@ -19,5 +19,17 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "107675e006c5c90226b3a68743857fb5f4a05fff",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/installer.c#L288"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

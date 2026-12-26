@@ -23,5 +23,18 @@
       }
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cebd046999e4e62cbd09f14847e2a3db78c8ddbf",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/stage.c#L363"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "user/dispatch.c#L203"
+    }
+  }
 }

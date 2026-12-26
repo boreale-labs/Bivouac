@@ -19,5 +19,21 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "77155682bfc5c3fa6bce587fab71fb9bb54023b4",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/loginkeeper.sh#L199"
+      },
+      {
+        "what": "modules",
+        "where": "src/loginkeeper.sh#L335"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

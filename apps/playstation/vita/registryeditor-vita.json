@@ -19,5 +19,17 @@
     }
   ],
   "know": "A wrong value can stop the console from starting properly.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "85d24649d34f4176374054bde6b6085763d99ac8",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "main.c#L966"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

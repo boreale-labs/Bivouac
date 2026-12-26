@@ -26,5 +26,21 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "03c638f3edd740cc586aa46388183f4b4a4598a5",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "AUTOPLUG2/scripts/psvita/autoplugin.lua#L142"
+      },
+      {
+        "what": "modules",
+        "where": "AUTOPLUG2/scripts/tai.lua#L459"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "417ddde9a744eba98d769382c1c1372b8e119139",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/mprotect.c#L936"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

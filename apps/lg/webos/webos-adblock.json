@@ -20,5 +20,21 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0e7f850d53893823665a7cbb37b1995e16a80d83",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/lib/startup.js#L73"
+      },
+      {
+        "what": "services",
+        "where": "service/lib/mounts.js#L25"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

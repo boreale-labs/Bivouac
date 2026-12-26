@@ -19,5 +19,18 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e0dbb78b7764a3290a0bbba25653341a3196ab18",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "install.sh#L140"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "cmd/couchd/main.go#L117"
+    }
+  }
 }

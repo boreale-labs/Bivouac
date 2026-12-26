@@ -20,5 +20,17 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "df28607a8f3f46a32137ae5f0c12ec676ac8e6f2",
+    "changes": [
+      {
+        "what": "home",
+        "where": "source/core.cpp#L479"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -25,5 +25,38 @@
       "kind": "bin"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a342c8ed6b13f3da9deff66d21dbd00eea40d3dc",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/bootstrapper/source/bootstrap_filesystem.c#L53"
+      },
+      {
+        "what": "titles",
+        "where": "source/shellui/src/pkg_installer.cpp#L216"
+      },
+      {
+        "what": "accounts",
+        "where": "source/shellui/src/account_activator.cpp#L122"
+      },
+      {
+        "what": "saves",
+        "where": "source/daemon/source/game_profiles.cpp#L310"
+      },
+      {
+        "what": "settings",
+        "where": "source/daemon/source/daemon_fan.cpp#L67"
+      },
+      {
+        "what": "memory",
+        "where": "source/libmax_fps/source/fps_bc.cpp#L307"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/daemon/source/remote_pkg_http.cpp#L11111"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "3dsx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5ac7b4f3a2176f1aa69f6224d5b24490357d9383",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/main.c#L155"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

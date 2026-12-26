@@ -19,5 +19,17 @@
     }
   ],
   "know": "A wrong value can stop the console from starting properly.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "345776753708fcb8e259005ff91b841a7bd37833",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "main.cpp#L622"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -29,5 +29,13 @@
     "docs/screenshots/theremin.png",
     "docs/screenshots/3d-vision.png",
     "docs/screenshots/heart.png"
-  ]
+  ],
+  "touches": {
+    "read": "d9708d56e35ca0591a02f28542dc1b60381d9e24",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/devserver.c#L587"
+    }
+  }
 }

@@ -43,5 +43,22 @@
   "shots": [
     "docs/screenshots/dashboard.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7eed19b4c33e0f83c58f4964a4b610096d7768c5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "server/lib/lgsettings.js#L1509"
+      },
+      {
+        "what": "modules",
+        "where": "hbc/install.sh#L60"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "server/lib/util.js#L248"
+    }
+  }
 }

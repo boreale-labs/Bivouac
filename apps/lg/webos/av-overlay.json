@@ -25,5 +25,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Install the second file of the release too: the settings.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1bb3eacc3351038e329cde611fa1455f62314107",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/index.html#L25"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "runtime/watcher.js#L748"
+    }
+  }
 }

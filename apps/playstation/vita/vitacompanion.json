@@ -19,5 +19,18 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e483e1bc1621e46aeafc1cbb38e64a74cb2e74dd",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/promote.c#L544"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/cmd.c#L91"
+    }
+  }
 }

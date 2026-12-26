@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "748c4d669d884462744fc0eec05d26076566bea6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "batteryPercent.c#L111"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

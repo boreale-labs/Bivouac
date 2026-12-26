@@ -34,5 +34,13 @@
     "Comes with bash, vim and nano"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/cmdada/3DS-CLI#readme"
+  "shots_elsewhere": "https://github.com/cmdada/3DS-CLI#readme",
+  "touches": {
+    "read": "f20cd1c65b2dba1052c0d0213b5c496b7a895832",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/core/virtio_net.h#L721"
+    }
+  }
 }

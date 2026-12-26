@@ -18,5 +18,17 @@
       "file": "fps-nx-v*.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9f50078ae3726e55d08ea38e6dc61acb8601b544",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "overlay/source/main.cpp#L193"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
