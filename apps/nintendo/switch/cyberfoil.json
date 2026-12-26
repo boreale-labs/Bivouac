@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "cyberfoil",
+  "name": "CyberFoil",
+  "summary": "Installs the user's own packages from the SD card, USB or the network",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "save-manager",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1140785110,
+    "name": "luketanti/CyberFoil"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cyberfoil.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "features": [
+    "Reads NSP, NSZ, XCI and XCZ packages",
+    "Shows up on a computer over MTP, to receive the files"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "awoo-installer"
+      ],
+      "adds": "Keeps saves on the user's own server, and edits cheats",
+      "quote": "Save Data Backup manager: browse console/server saves, upload with notes, download specific own save data versions, and delete save data files from server",
+      "source": "https://github.com/luketanti/CyberFoil/blob/50445b7bedc21b79d4744e3bec95ae75d24a405d/README.md?plain=1#L11"
+    }
+  ],
+  "touches": {
+    "read": "50445b7bedc21b79d4744e3bec95ae75d24a405d",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/nx/ncm.cpp#L55"
+      },
+      {
+        "what": "saves",
+        "where": "source/util/save_sync.cpp#L1569"
+      },
+      {
+        "what": "clocks",
+        "where": "source/util/util.cpp#L341"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/netInstall.cpp#L97"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

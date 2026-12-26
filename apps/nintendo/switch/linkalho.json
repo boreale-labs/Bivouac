@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "linkalho",
+  "name": "Linkalho",
+  "summary": "Links the console's users to an account that does not exist, without internet",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 817026247,
+    "name": "impeeza/linkalho"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "linkalho-*.zip"
+    }
+  ],
+  "features": [
+    "Makes a backup before each change, and can restore it",
+    "Unlinks the accounts too"
+  ],
+  "touches": {
+    "read": "a34e7b0fc45194e3d20cb6dc905eb1d69c1050e3",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "source/core/file_operations.cpp#L192"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "Going online with such an account is a risk",
+      "protect": "Stay offline once the accounts are linked",
+      "quote": "No! You have a hacked switch. Online is always a risk.",
+      "source": "https://github.com/impeeza/linkalho/blob/a34e7b0fc45194e3d20cb6dc905eb1d69c1050e3/README.md?plain=1#L34",
+      "date": "2026-12-26"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

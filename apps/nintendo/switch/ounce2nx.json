@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "ounce2nx",
+  "name": "Ounce2NX",
+  "summary": "Runs a few Switch 2 games on a Switch, from the user's own copies",
+  "category": "games",
+  "purposes": [
+    "package-installer",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1485296570,
+    "name": "traumzip/Ounce2NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Ounce2NX.nro"
+    }
+  ],
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "needs": "A computer, your own copies of the games and your console's keys",
+  "know": "Only the games named on its page work. Its author calls it a work in progress.",
+  "touches": {
+    "read": "26325aa4f36d02e3d9458894a9d510ef5d4d7cec",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/settings/install_switch.c#L69"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/common/nsp_link.c#L399"
+    }
+  },
+  "reviewed": "2026-12-26"
+}
