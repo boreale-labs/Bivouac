@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "dsobd",
+  "name": "DSOBD",
+  "summary": "Shows a car's speed, heat and faults",
+  "category": "network",
+  "repository": {
+    "id": 1435137564,
+    "name": "brendanshen24/DSOBD"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "n3ds",
+      "file": "dsobd.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "dsobd.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A Veepeak VP01 Wi-Fi adapter in the car",
+  "reviewed": "2026-12-25"
+}

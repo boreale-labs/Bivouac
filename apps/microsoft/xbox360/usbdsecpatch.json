@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "usbdsecpatch",
+  "name": "UsbdSecPatch",
+  "summary": "Accepts wired controllers that Microsoft has not approved",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 532643867,
+    "name": "InvoxiPlayGames/UsbdSecPatch"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "UsbdSecPatch.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

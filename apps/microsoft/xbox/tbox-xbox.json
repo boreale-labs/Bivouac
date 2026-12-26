@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tbox-xbox",
+  "name": "TBox",
+  "summary": "Home screen that shows the covers of the games",
+  "category": "system",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1494654356,
+    "name": "mynameistc/TBox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "TBox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rgh-aio",
+  "name": "RGH-AIO",
+  "summary": "Moves files, converts disc images and checks the games of a modified console",
+  "category": "system",
+  "repository": {
+    "id": 1351516751,
+    "name": "PallettAi/RGH-AIO"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "RGH-AIO.exe"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

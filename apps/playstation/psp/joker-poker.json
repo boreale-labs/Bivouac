@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "joker-poker",
+  "name": "Joker Poker",
+  "summary": "Card game after Balatro",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 910553506,
+    "name": "kwerenta/joker-poker"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "joker-poker.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

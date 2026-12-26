@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "usb2xb",
+  "name": "USB2XB",
+  "summary": "Copies files between a USB drive and the hard drive, in two panes",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1373555647,
+    "name": "Darkone83/USB2XB"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "USB2XB.iso",
+      "kind": "iso"
+    }
+  ],
+  "needs": "An adapter from the controller port to USB",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nyan-cat-vs-domo-kun",
+  "name": "Nyan Cat vs Domo-kun",
+  "summary": "A flying cat shoots at waves of monsters",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1455746639,
+    "name": "McL0v1n-therealone/nyan-cat-vs-domo-kun"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

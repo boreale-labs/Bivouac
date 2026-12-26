@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-ps3",
+  "name": "Moonlight PS3",
+  "summary": "Plays the games of a computer that runs Sunshine",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1497004669,
+    "name": "v9hotend/moonlight-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "moonlight-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A computer with Sunshine",
+  "reviewed": "2026-12-25"
+}

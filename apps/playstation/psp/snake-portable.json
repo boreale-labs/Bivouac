@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snake-portable",
+  "name": "Snake Portable",
+  "summary": "The snake that grows as it eats",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1291989046,
+    "name": "endyenchik/snake_portable"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "snake_portable.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

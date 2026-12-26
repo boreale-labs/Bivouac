@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xblunblock",
+  "name": "xblunblock",
+  "summary": "Lets a modified console join Insignia, the servers that replace Xbox Live",
+  "category": "network",
+  "purposes": [
+    "message-blocker"
+  ],
+  "repository": {
+    "id": 341232611,
+    "name": "insignia-live/xblunblock"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xblunblock.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "know": "Its authors call it a prototype, to use at one's own risk.",
+  "reviewed": "2026-12-26"
+}

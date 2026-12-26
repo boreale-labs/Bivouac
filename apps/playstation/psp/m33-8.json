@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "m33-8",
+  "name": "M33-8",
+  "summary": "Opens the PSP to homebrew, after the M33 system of old",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1382355250,
+    "name": "PSP-Arkfive/M33-8"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "M33-8.zip",
+      "kind": "data"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

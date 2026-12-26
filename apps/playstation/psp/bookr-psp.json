@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bookr-psp",
+  "name": "Bookr",
+  "summary": "Reads books and PDF documents",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 946669476,
+    "name": "lewhfree/bookr"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "bookrpsp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

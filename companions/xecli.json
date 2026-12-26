@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xecli",
+  "name": "XeCLI",
+  "summary": "Moves files, reads the memory and checks the console, from a computer",
+  "category": "system",
+  "repository": {
+    "id": 1186157644,
+    "name": "xecli/xecli"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XeCLI-*-win-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

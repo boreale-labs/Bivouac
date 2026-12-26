@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "pboot-writer",
+  "name": "PBOOT.PBP Writer",
+  "summary": "Writes a PBOOT.PBP file, which a game opens before its own",
+  "category": "system",
+  "repository": {
+    "id": 50756994,
+    "name": "173210/pboot"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

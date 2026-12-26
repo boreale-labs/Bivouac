@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenon-netsurf",
+  "name": "NetSurf for Xbox 360",
+  "summary": "Early version of the NetSurf web browser, driven with the controller",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1426858352,
+    "name": "dfsf2151/xenon-netsurf"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "ns360.zip",
+      "kind": "xex"
+    }
+  ],
+  "know": "Its author had tested the current version only in an emulator.",
+  "reviewed": "2026-12-26"
+}

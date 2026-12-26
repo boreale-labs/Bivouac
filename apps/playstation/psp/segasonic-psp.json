@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "segasonic-psp",
+  "name": "SegaSonic Arcade for PSP",
+  "summary": "Port of SegaSonic the Hedgehog, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1438899714,
+    "name": "SotaSpace/SegaSonic-Arcade-for-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SegaSonic_1.6.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of the arcade game SegaSonic the Hedgehog",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

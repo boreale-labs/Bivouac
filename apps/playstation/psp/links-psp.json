@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "links-psp",
+  "name": "Links",
+  "summary": "Light web browser, with text and pictures",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 332344623,
+    "name": "PSP-Archive/Links"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "links-*_psp_r1261_stand_alone.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

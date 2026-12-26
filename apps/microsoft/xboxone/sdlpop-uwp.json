@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sdlpop-uwp",
+  "name": "SDLPoP",
+  "summary": "Port of the first Prince of Persia",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 367396140,
+    "name": "Xbox-Homebrew/SDLPoP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "sdlpop.appx",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

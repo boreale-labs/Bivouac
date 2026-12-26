@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3-airplay",
+  "name": "AIR PS3",
+  "summary": "Plays the sound of an iPhone, over AirPlay",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1449030719,
+    "name": "MKWorldWide/ps3-airplay"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3-airplay-receiver-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

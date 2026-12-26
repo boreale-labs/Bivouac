@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "galagas",
+  "name": "galagas",
+  "summary": "Small space shooter in the style of Galaga",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1396449128,
+    "name": "Shadester/galagas"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "galaga-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

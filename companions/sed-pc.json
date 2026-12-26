@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sed-pc",
+  "name": "SED-PC",
+  "summary": "Opens and closes the saves of PSP games",
+  "category": "saves",
+  "repository": {
+    "id": 16450056,
+    "name": "BrianBTB/SED-PC"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SED-PC.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

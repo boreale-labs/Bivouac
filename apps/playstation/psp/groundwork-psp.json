@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "groundwork-psp",
+  "name": "groundwork",
+  "summary": "Keeps a calendar and notes on each day",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1290770362,
+    "name": "galaxyS4fan/groundworkPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "groundworkB*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

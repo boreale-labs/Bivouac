@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-atrac3plus-toolkit",
+  "name": "ATRAC3plus to PSP",
+  "summary": "Converts music to the console's own format, with its cover",
+  "category": "media",
+  "repository": {
+    "id": 1412700453,
+    "name": "Jio0oiJ/psp-atrac3plus-toolkit"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ATRAC3plus.PSP_.exe"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

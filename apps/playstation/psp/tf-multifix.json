@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tf-multifix",
+  "name": "Tag Force MultiFix",
+  "summary": "Corrects the Japanese Yu-Gi-Oh! Tag Force games and adds options",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 726979578,
+    "name": "xan1242/TF-MultiFix"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "*MultiFix-CFW.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

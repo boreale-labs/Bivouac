@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "iw3-codjumper-ps3",
+  "name": "IW3 CodJumper",
+  "summary": "Practises long jumps in Call of Duty 4",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 784858782,
+    "name": "michaeloliverx/iw3-console-codjumper"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "cj-iw3-ps3-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "Call of Duty 4: Modern Warfare",
+  "reviewed": "2026-12-25"
+}

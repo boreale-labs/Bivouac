@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ofw-661-downloader",
+  "name": "6.61 OFW Downloader",
+  "summary": "Downloads the last official PSP system to the memory card",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1287718492,
+    "name": "PSP-Arkfive/661_OFW_Downloader"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "661OFWDownloader.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

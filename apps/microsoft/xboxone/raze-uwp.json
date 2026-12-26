@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "raze-uwp",
+  "name": "Raze for Xbox",
+  "summary": "Plays Duke Nukem 3D, Blood, Shadow Warrior and Powerslave",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 770104380,
+    "name": "aerisarn/Raze-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "raze_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of one of the games it supports",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

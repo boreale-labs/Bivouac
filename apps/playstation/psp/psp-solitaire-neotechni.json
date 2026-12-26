@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-solitaire-neotechni",
+  "name": "PSP Solitaire",
+  "summary": "The card game for one",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 280040149,
+    "name": "NeoTechni/PSP-Solitaire"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

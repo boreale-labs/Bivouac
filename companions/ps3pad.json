@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps3pad",
+  "name": "ps3pad",
+  "summary": "Plays the PS3 with the controller of a computer",
+  "category": "controllers",
+  "repository": {
+    "id": 1398795678,
+    "name": "actuallyniaxx/ps3pad"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3pad-windows-x64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps3pad-macos-arm64.tar.gz"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ps3pad-linux-x86_64.tar.gz"
+    }
+  ],
+  "needs": "webMAN MOD on the console",
+  "reviewed": "2026-12-25"
+}

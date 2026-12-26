@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "regravity-defied",
+  "name": "ReGravity Defied",
+  "summary": "Port of the motorcycle game Gravity Defied, from old phones",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1262077045,
+    "name": "antoxa2584x/regravity_defied"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ReGravity_Defied_classic_v*.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "n3ds",
+      "file": "ReGravity_Defied_classic_v*.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "ReGravity_Defied_classic_v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

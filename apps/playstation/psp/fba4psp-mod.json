@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fba4psp-mod",
+  "name": "FBA4PSP mod",
+  "summary": "Emulator of arcade machines, based on FinalBurn Alpha",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 93965920,
+    "name": "rereprep/FBA4PSPmod"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

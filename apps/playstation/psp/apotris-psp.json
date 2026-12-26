@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "apotris-psp",
+  "name": "Apotris PSP",
+  "summary": "Falling blocks game with many modes, ported from the Game Boy Advance",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1412162885,
+    "name": "dadcapgamer/apotrisPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "apotrisPSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

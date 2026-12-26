@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "purplecube-psp",
+  "name": "PurpleCube",
+  "summary": "Game written in Lua about a purple cube",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1162707035,
+    "name": "vvlasov891/PurpleCubePSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "unarchive_this_in_psp-game-purplecube.zip.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

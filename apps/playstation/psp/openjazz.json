@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openjazz",
+  "name": "OpenJazz",
+  "summary": "Rebuilt engine for Jazz Jackrabbit, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 22397655,
+    "name": "AlisterT/openjazz"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "openjazz-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Jazz Jackrabbit",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

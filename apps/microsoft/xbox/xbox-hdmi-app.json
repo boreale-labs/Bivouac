@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox-hdmi-app",
+  "name": "XboxHDMI app",
+  "summary": "Sets the XboxHDMI mod by MakeMHz, and updates it",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 288602797,
+    "name": "MakeMHz/xbox-hdmi-app"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xbox-hdmi-app.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "An XboxHDMI mod in the console",
+  "reviewed": "2026-12-26"
+}

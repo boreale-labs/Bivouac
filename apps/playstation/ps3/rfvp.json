@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rfvp",
+  "name": "rfvp",
+  "summary": "New engine for the visual novels made with FVP, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 755216910,
+    "name": "xmoezzz/rfvp"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "rfvp-ps3.self",
+      "kind": "self"
+    }
+  ],
+  "needs": "The files of a visual novel made with the FVP engine",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

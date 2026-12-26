@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "badcba",
+  "name": "BadCBA",
+  "summary": "Makes the sound that plays when the console starts",
+  "category": "themes",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 1402882327,
+    "name": "SlabyLol/BadCBA"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "BadCBA.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

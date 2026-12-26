@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "stayboogyup-rtm",
+  "name": "stayboogyUP RTM",
+  "summary": "Changes the special missions of Modern Warfare 3 while it runs on the PS3",
+  "category": "mods",
+  "repository": {
+    "id": 803061335,
+    "name": "stayboogy/stayboogyUP-PS3-MW3-SpecOps-RTM"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "stayboogyUP-rtm-last.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

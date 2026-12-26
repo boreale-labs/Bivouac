@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xemu-perf-tests",
+  "name": "xemu perf tests",
+  "summary": "Measures the work of the console, or of an emulator, always the same way",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1353156295,
+    "name": "Mainkill1/xemu-perf-tests"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xemu-perf-tests-*.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

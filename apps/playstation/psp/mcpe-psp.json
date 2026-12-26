@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mcpe-psp",
+  "name": "Minecraft PE 0.8.1 for PSP",
+  "summary": "Port of an early Minecraft for phones",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1387549910,
+    "name": "Pencea-Flavius/Minecraft-PE-0.8.1-for-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MCPSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

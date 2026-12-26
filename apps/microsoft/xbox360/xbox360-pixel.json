@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox360-pixel",
+  "name": "Xbox360 Game Maker",
+  "summary": "Small platform game that shows what the project's editor makes",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1423425326,
+    "name": "asbcorp24/xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xbox360-pixel.elf32",
+      "kind": "xenon"
+    }
+  ],
+  "needs": "The XeLL bootloader",
+  "reviewed": "2026-12-26"
+}

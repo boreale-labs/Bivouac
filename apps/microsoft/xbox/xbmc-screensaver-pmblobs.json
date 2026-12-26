@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-pmblobs",
+  "name": "PmBlobs for XBMC4Xbox",
+  "summary": "PmBlobs screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976865607,
+    "name": "xbmc4xbox/screensaver.pmblobs"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.pmblobs-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

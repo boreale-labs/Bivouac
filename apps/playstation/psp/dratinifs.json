@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dratinifs",
+  "name": "DratiniFS",
+  "summary": "Reads memory cards larger than the PSP allows",
+  "category": "files",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1213689441,
+    "name": "qberty1337/DratiniFS"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DratiniFS*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

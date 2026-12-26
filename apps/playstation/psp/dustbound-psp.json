@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dustbound-psp",
+  "name": "Dust",
+  "summary": "Lead a squad that survives in a desert",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1444717641,
+    "name": "andrewcirincione/Dustbound-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Dust-*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

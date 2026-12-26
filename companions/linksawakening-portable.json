@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "linksawakening-portable",
+  "name": "Link's Awakening DX Portable",
+  "summary": "Prepares Link's Awakening DX for many consoles, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1241195026,
+    "name": "sp00nznet/linksawakening-portable"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "LinksAwakening-Consoles-Installer-windows-x64.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "LinksAwakening-Consoles-Installer-linux-x64.tar.gz"
+    },
+    {
+      "runs_on": "macos",
+      "file": "LinksAwakening-Consoles-Installer-macos-arm64.zip"
+    }
+  ],
+  "needs": "The Game Boy Color game Link's Awakening DX",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "craftnet-psp",
+  "name": "CraftNet",
+  "summary": "Joins Minecraft: Java Edition servers",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1456706357,
+    "name": "Nerts07/CraftNet"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CraftNet.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

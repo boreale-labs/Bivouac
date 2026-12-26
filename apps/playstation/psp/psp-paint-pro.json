@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-paint-pro",
+  "name": "PSP Paint Pro",
+  "summary": "Draws and paints, at an early stage",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 307697573,
+    "name": "MasterMenSilver/PSP-Paint-Pro"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Paint.Pro.*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

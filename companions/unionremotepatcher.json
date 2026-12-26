@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "unionremotepatcher",
+  "name": "UnionRemotePatcher",
+  "summary": "Connects LittleBigPlanet on the PS3 to servers kept by its players",
+  "category": "mods",
+  "repository": {
+    "id": 438462333,
+    "name": "LBPUnion/UnionRemotePatcher"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "UnionRemotePatcher.Wpf.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

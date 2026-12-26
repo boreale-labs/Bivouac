@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox360-boot-animation-creator",
+  "name": "Xbox 360 Boot Animation Creator",
+  "summary": "Turns a video into the console's start-up animation",
+  "category": "themes",
+  "repository": {
+    "id": 323686532,
+    "name": "TheOnlyLordVirus/Xbox360BootAnimationCreator"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BootAnimationCreator.exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

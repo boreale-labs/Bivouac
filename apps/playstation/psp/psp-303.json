@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-303",
+  "name": "PSP 303",
+  "summary": "Bass synthesiser in the style of the TB-303, with MIDI over USB",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1308377877,
+    "name": "YYUUGGOO/psp303"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-303-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

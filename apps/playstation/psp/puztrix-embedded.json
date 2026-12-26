@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "puztrix-embedded",
+  "name": "Puztrix",
+  "summary": "Brings blocks of the same kind together to remove them",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1489322084,
+    "name": "joyrider3774/puztrix_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_Puztrix.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_Puztrix.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "Vita_Puztrix.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_Puztrix.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_Puztrix.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "WiiU_Puztrix.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "Wii_Puztrix.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

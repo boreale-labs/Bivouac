@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-quietvol",
+  "name": "QuietVol",
+  "summary": "Lowers the volume below the console's smallest step",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1444730137,
+    "name": "ChandlerHardy/psp-quietvol"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "quietvol.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

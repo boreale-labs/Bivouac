@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "silinium",
+  "name": "Silinium",
+  "summary": "Mod for Call of Duty: Black Ops, online and against zombies",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1441129076,
+    "name": "itacentury/silinium"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Silinium.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "Call of Duty: Black Ops",
+  "reviewed": "2026-12-25"
+}

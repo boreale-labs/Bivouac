@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flightgear-ps3",
+  "name": "FlightGear for PS3",
+  "summary": "Flight simulator steered by tilting the controller",
+  "category": "games",
+  "repository": {
+    "id": 1404298521,
+    "name": "smatkovi/flightgear-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "FlightGear-*-PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

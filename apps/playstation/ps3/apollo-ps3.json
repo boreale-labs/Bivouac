@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "apollo-ps3",
+  "name": "Apollo Save Tool",
+  "summary": "Copies, signs and changes the PS3's saves and trophies",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 235109042,
+    "name": "bucanero/apollo-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "apollo-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

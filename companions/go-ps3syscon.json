@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "go-ps3syscon",
+  "name": "go-ps3syscon",
+  "summary": "Reads the errors kept by the PS3's main board, over a serial cable",
+  "category": "system",
+  "repository": {
+    "id": 353796576,
+    "name": "MrYadro/go-ps3syscon"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "go-ps3syscon-v*-windows-amd64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

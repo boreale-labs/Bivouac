@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-asteroids",
+  "name": "Asteroids for XBMC4Xbox",
+  "summary": "Asteroids screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 975798207,
+    "name": "xbmc4xbox/screensaver.asteroids"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.asteroids-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

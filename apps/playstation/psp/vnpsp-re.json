@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vnpsp-re",
+  "name": "vnpsp-RE",
+  "summary": "Plays visual novels made for VNDS",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1408467424,
+    "name": "Hermes-Digital234/vnpsp-RE"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webvideocaster-ps3",
+  "name": "Web Video Caster Receiver",
+  "summary": "Plays on the television the video chosen on a phone",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1449229916,
+    "name": "opassoca/webvideocaster-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "WebVideoCasterReceiver-*-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The phone app Web Video Caster",
+  "reviewed": "2026-12-25"
+}

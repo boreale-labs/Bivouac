@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wurstenstein-psp",
+  "name": "Wurstenstein 3D",
+  "summary": "Small and silly shooter with sausages",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1278210171,
+    "name": "prochazkaedu/wurstenstein-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

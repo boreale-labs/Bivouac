@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2-pu",
+  "name": "PSP2 PU",
+  "summary": "Picks up items by walking over them in Phantasy Star Portable 2",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 5123347,
+    "name": "starpartyxd/PSP2_PU"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP2_PU.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

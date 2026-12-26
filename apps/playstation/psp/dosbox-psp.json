@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "dosbox-psp",
+  "name": "DOSBox PSP",
+  "summary": "Runs DOS programs and games",
+  "category": "emulators",
+  "repository": {
+    "id": 319160367,
+    "name": "PSP-Archive/dosbox_psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DOSBox-*-psp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

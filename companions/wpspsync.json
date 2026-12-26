@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wpspsync",
+  "name": "wPSPsync",
+  "summary": "Compares the saves of two PSP memory cards or folders, and brings both up to date",
+  "category": "saves",
+  "repository": {
+    "id": 1229225073,
+    "name": "Narmo/wPSPsync"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "wPSPsync-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

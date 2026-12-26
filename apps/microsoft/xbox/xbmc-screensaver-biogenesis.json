@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-biogenesis",
+  "name": "BioGenesis for XBMC4Xbox",
+  "summary": "BioGenesis screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976764969,
+    "name": "xbmc4xbox/screensaver.biogenesis"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.biogenesis-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

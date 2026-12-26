@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "magnolia-ps3",
+  "name": "Magnolia",
+  "summary": "Plays the films and series of the user's own Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1486235429,
+    "name": "kachisoft/Magnolia-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Magnolia-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Plex server",
+  "reviewed": "2026-12-25"
+}

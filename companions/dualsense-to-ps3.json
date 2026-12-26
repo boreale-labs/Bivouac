@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dualsense-to-ps3",
+  "name": "DualSense to DualShock 3",
+  "summary": "Lets a PS5 controller play on the PS3, through two small boards",
+  "category": "controllers",
+  "repository": {
+    "id": 1149507976,
+    "name": "ivveshermosilla/dualsense-to-dualshock3-sixaxis"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "DS5_to_PS3_Bluepad32_V1.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

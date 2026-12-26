@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "supercat-psp",
+  "name": "Super Cat Bros. for PSP",
+  "summary": "Port of Super Cat Tales, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1511071824,
+    "name": "OnionMastori2/supercat-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SuperCat-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Android app of Super Cat Tales, version 1.0.13",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

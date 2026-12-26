@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "burgerdoom-uwp",
+  "name": "Burger Doom for Xbox",
+  "summary": "The 3DO version of DOOM, repaired and improved, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1195509521,
+    "name": "XboxEmulationHub/BurgerDoom"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "BurgerDoom_*.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The 3DO version of DOOM",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

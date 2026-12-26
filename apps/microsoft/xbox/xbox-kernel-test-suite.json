@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-kernel-test-suite",
+  "name": "Xbox Kernel Test Suite",
+  "summary": "Checks how each function of the console's system answers",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 114298455,
+    "name": "Cxbx-Reloaded/xbox_kernel_test_suite"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "asteroids-zenyth",
+  "name": "Asteroids",
+  "summary": "Shoots at rocks in space",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 189901133,
+    "name": "team-zenyth/Asteroids"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Asteroids.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

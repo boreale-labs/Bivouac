@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-psp-k4idyn",
+  "name": "Moonlight PSP",
+  "summary": "Streams the games of a computer over Wi-Fi, with Moonlight's protocol",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1187518684,
+    "name": "k4idyn/Moonlight-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A computer with Sunshine or a GeForce Experience host",
+  "reviewed": "2026-12-25"
+}

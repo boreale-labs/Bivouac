@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "cosmic-vanguard",
+  "name": "Cosmic Vanguard",
+  "summary": "Fights waves of enemies across space, alone or with a friend",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1388176660,
+    "name": "MrPowerUp82/cosmic-vanguard"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "cosmic-vanguard-v*-psp-eboot.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "vita",
+      "file": "cosmic-vanguard-v*-vita.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "switch",
+      "file": "cosmic-vanguard-v*-switch.nro"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

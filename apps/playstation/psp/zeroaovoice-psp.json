@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zeroaovoice-psp",
+  "name": "ZeroAoVoice",
+  "summary": "Adds voices to two Trails games, Zero and Ao",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 92819232,
+    "name": "ZhenjianYang/ZeroAoVoice-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "za_voice_*.7z",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The Japanese PSP game Zero no Kiseki or Ao no Kiseki",
+  "reviewed": "2026-12-25"
+}

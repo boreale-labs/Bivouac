@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "gzdoom-uwp",
+  "name": "GZDoom for Xbox",
+  "summary": "Plays Doom and the games on its engine, with their mods",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1500614652,
+    "name": "uwp-ports/gzdoom-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "zdoom_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Doom or of a game on its engine",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

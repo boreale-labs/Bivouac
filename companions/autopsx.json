@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "autopsx",
+  "name": "AutoPSX",
+  "summary": "Turns the user's own PlayStation discs into PSP games",
+  "category": "files",
+  "repository": {
+    "id": 861925321,
+    "name": "xFN10x/AutoPSX"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "AutoPSX-*.7z"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

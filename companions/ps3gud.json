@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps3gud",
+  "name": "PS3 Game Update Downloader",
+  "summary": "Finds the official updates of PS3 games, from a computer",
+  "category": "system",
+  "repository": {
+    "id": 643407383,
+    "name": "Natboi-Loves-Hamsters/PS3GameUpdateDownloader"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3gud-bat.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PS3gud-sh.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

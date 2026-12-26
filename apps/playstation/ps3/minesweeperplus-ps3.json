@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "minesweeperplus-ps3",
+  "name": "Minesweeper Plus",
+  "summary": "Find the mines, with modes added to the classic game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1131805776,
+    "name": "AcidPS3-Project/MinesweeperPlusPS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Minesweeper-Plus-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

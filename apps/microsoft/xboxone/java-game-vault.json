@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "java-game-vault",
+  "name": "Game Vault: Java",
+  "summary": "Plays Old School RuneScape with RuneLite, from Game Vault",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1487303969,
+    "name": "skitzellez/Java-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "JavaForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and Game Vault",
+  "know": "Its author does not know how the publisher of RuneScape sees play from a console.",
+  "reviewed": "2026-12-26"
+}

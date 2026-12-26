@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "title-update-manager-360",
+  "name": "Title Update Manager",
+  "summary": "Downloads, switches on and tidies up the updates of games",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1303499303,
+    "name": "Yirr777/TitleUpdateManager"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "TitleUpdateManager.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

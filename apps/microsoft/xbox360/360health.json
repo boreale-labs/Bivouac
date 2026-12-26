@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "360health",
+  "name": "360Health",
+  "summary": "Shows the health of the hard drive and the console's temperatures",
+  "category": "system",
+  "purposes": [
+    "system-monitor",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1488584617,
+    "name": "belomaxorka/360Health"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "360Health-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

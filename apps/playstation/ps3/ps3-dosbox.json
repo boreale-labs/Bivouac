@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ps3-dosbox",
+  "name": "DOSBox for PS3",
+  "summary": "Runs the programs and games of old DOS computers",
+  "category": "emulators",
+  "repository": {
+    "id": 1510561333,
+    "name": "Gabarsolon/ps3-dosbox"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3-DOSBox.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

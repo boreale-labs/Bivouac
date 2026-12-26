@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "panel-psp",
+  "name": "Panel PSP",
+  "summary": "Shows the battery and memory, and tests the buttons",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1457356849,
+    "name": "JuanCarlosGP/panel-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Panel-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

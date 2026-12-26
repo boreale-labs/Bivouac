@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xefuspoof",
+  "name": "Xefu Spoof",
+  "summary": "Picks the version of the original Xbox emulator that suits each game",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1495445741,
+    "name": "FreshLabs-Interactive/XefuSpoof"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XefuSpoofv*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen, and the xefu files on the console's hard drive",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "r3muxtool",
+  "name": "R3muxTool",
+  "summary": "Sets the screen of an Xecuter 3 modchip and shows its switches",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1460713879,
+    "name": "Team-Resurgent/R3muxTool"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "R3muxTool.iso",
+      "kind": "iso"
+    }
+  ],
+  "needs": "An Xecuter 3 modchip, or one that imitates it",
+  "reviewed": "2026-12-26"
+}

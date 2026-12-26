@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "phosphor-deck",
+  "name": "Phosphor Deck",
+  "summary": "Music player in the style of Winamp, with an equalizer",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1491899141,
+    "name": "sharky-rol/phosphor-deck-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

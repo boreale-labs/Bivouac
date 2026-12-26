@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdk-vsh-tests",
+  "name": "nxdk vsh tests",
+  "summary": "Tests the shaders of the graphics chip, to compare the console with emulators",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 500287677,
+    "name": "abaire/nxdk_vsh_tests"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "nxdk_vsh_tests_xiso.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ixcuore-microllm",
+  "name": "IXCuore MicroLLM",
+  "summary": "Runs small language models on the console, without a network",
+  "category": "media",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1487901570,
+    "name": "AllttA/ixcuore-microllm"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ixcuore-microllm-*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

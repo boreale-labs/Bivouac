@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspotify-me",
+  "name": "PSPotify-ME",
+  "summary": "Plays the music of a Spotify account",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1406337428,
+    "name": "Luxotick/PSPotify-ME"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPotify-ME.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "reviewed": "2026-12-25"
+}

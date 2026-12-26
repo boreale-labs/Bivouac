@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gbadhoc-xmb",
+  "name": "GBAdhoc XMB",
+  "summary": "Gives each Game Boy game its own icon in the console's menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1447046960,
+    "name": "ShoshinFauteux/GBAdhoc-XMB"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GBAdhoc-XMB-*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The GBAdhoc emulator",
+  "reviewed": "2026-12-25"
+}

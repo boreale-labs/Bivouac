@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "milkytracker-psp",
+  "name": "MilkyTracker PSP",
+  "summary": "Composes music in the MOD and XM formats",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 820979769,
+    "name": "TheMorc/MilkyTrackerPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

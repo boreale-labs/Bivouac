@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lineageos-psp",
+  "name": "LineageOS-PSP",
+  "summary": "Home screen in the style of Android, drawn from CyanogenPSP",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1465793879,
+    "name": "PSPDEVtemporaryaccount/LineageOS-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "LineageOS-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

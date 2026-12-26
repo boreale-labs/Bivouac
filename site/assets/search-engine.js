@@ -18,7 +18,7 @@ const LETTERS = { ß: "ss", œ: "oe", æ: "ae", ø: "o", ł: "l", đ: "d", ı: "
 export const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[ßœæøłđı]/g, (letter) => LETTERS[letter]);
 const parts = (text) => plain(text).match(/[\p{L}\p{N}]+/gu) ?? [];
 /** The other words a device is asked for with: the name on its box, or its maker's, more known than its system's; the PS TV is a PS Vita without a screen. */
-const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], vita: ["playstation", "psvita", "pstv"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
+const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], ps3: ["playstation"], psp: ["playstation", "portable"], vita: ["playstation", "psvita", "pstv"], xbox: ["original", "microsoft"], xbox360: ["xbox", "x360", "microsoft"], xboxone: ["xbox", "series", "microsoft"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
 
 /** A name's words, whole and as its capitals part them: MissionControl, PS5Upload, sys-clk. */
 const named = (name) => {
@@ -96,9 +96,9 @@ export function prepare(facts, told) {
   return { apps, vocabulary, whole, uses, near, consoles: Object.keys(facts.consoles) };
 }
 
-/** What is asked, in words. "PS 5", "Switch 2", "3 DS" and "Wii U" are one. */
+/** What is asked, in words. "PS 5", "Switch 2", "3 DS", "Wii U" and "Xbox 360" are one. */
 export function terms(query) {
-  const said = plain(query).replace(/\b(?:playstation|ps)\s*([45])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds").replace(/\bwii\s+u\b/g, "wiiu").replace(/\b(?:playstation|ps)\s*vita\b/g, "vita").replace(/\b(?:playstation|ps)\s*tv\b/g, "pstv");
+  const said = plain(query).replace(/\b(?:playstation|ps)\s*([345])\b/g, "ps$1").replace(/\bswitch\s*2\b/g, "switch2").replace(/\b([23])\s+ds\b/g, "$1ds").replace(/\bwii\s+u\b/g, "wiiu").replace(/\bplaystation\s*portable\b/g, "psp").replace(/\b(?:original|og)\s*xbox\b/g, "xbox original").replace(/\bxbox\s*360\b/g, "xbox360").replace(/\bxbox\s*(?:one|series)\b(?:\s*[xs]\b)?/g, "xboxone").replace(/\b(?:playstation|ps)\s*vita\b/g, "vita").replace(/\b(?:playstation|ps)\s*tv\b/g, "pstv");
   const found = (said.match(/[\p{L}\p{N}]+/gu) ?? []).flatMap((word) => word.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+|[^\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+/gu));
   const useful = found.filter((word) => !EMPTY.has(word));
   return [...new Set(useful.length ? useful : found)];

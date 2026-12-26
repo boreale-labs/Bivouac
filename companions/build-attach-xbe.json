@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "build-attach-xbe",
+  "name": "build-attach-xbe",
+  "summary": "Makes the small program that starts a disc image kept on the hard drive",
+  "category": "files",
+  "repository": {
+    "id": 608265473,
+    "name": "greguz/attach-xbe-builder"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "build-attach-xbe-win.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "build-attach-xbe-linux"
+    },
+    {
+      "runs_on": "macos",
+      "file": "build-attach-xbe-macos"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

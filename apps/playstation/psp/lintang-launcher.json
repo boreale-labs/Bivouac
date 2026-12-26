@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lintang-launcher",
+  "name": "Lintang Launcher",
+  "summary": "Game launcher in the style of the PS5",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1511435040,
+    "name": "falax/lintang-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Lintang-Default-ARK4.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

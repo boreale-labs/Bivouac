@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "harissacube",
+  "name": "HarissaCube",
+  "summary": "Plays GameCube games, and some Wii games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
+  "repository": {
+    "id": 1447153378,
+    "name": "kernel64/HarissaCube"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "HarissaCube-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

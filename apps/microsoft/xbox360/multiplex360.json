@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "multiplex360",
+  "name": "Multiplex 360",
+  "summary": "Plays the films and series of a Plex server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1406743567,
+    "name": "HG-ERIK/multiplex360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Multiplex360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A Plex server",
+  "reviewed": "2026-12-26"
+}

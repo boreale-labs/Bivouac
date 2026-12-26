@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-shadeworm",
+  "name": "Shadeworm for XBMC4Xbox",
+  "summary": "Shadeworm screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976859071,
+    "name": "xbmc4xbox/screensaver.shadeworm"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.shadeworm-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

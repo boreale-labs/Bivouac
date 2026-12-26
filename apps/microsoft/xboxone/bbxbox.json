@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bbxbox",
+  "name": "bbxbox",
+  "summary": "Port of Bloodborne, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1458626558,
+    "name": "youdedend/BloodborneXbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "bbxbox-XboxSeriesXS-UWP.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the PlayStation 4 game Bloodborne in its version 1.09",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

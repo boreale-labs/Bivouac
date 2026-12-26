@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "uncanny-cat-golf-psp",
+  "name": "Uncanny Cat Golf",
+  "summary": "Unofficial port of the free game Uncanny Cat Golf",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1454861277,
+    "name": "SandstoneDev/UncannyCatGolf-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "*-EBOOT.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

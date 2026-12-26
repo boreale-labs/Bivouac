@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mafis-psp",
+  "name": "Mafis PSP Video Game",
+  "summary": "Small game made as a present for a friend",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 359014148,
+    "name": "varelam/Mafis-PSP-video-game"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

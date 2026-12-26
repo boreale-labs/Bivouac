@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "symphony-xbox-probe",
+  "name": "Symphony Xbox Probe",
+  "summary": "Measures the console's sound chip and saves what it plays",
+  "category": "system",
+  "purposes": [
+    "debugger",
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1484385191,
+    "name": "Symphonetics/Symphony-Xbox-Probe"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "symphony-xbox-probe.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

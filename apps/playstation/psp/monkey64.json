@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "monkey64",
+  "name": "Monkey64",
+  "summary": "Nintendo 64 emulator, one of the first on the PSP",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 253356674,
+    "name": "TheMrIron2/Monkey64"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

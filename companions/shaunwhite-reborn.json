@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "shaunwhite-reborn",
+  "name": "Shaun White Reborn",
+  "summary": "Brings back the online replays of Shaun White Skateboarding on the PS3",
+  "category": "mods",
+  "repository": {
+    "id": 1443404144,
+    "name": "adamstark1/ShaunWhite-Reborn-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ShaunWhite-Reborn-Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ShaunWhite-Reborn-Mac-Silicon.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "launchpass",
+  "name": "LaunchPass",
+  "summary": "Shows the user's games with their covers, and opens each in its emulator",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "game-picker"
+  ],
+  "repository": {
+    "id": 584265571,
+    "name": "Misunderstood-Wookiee/LaunchPass"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "LaunchPass_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

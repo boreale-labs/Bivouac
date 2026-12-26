@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hdd-atlas-ps3",
+  "name": "HDD Atlas",
+  "summary": "Draws what fills the console's disk and the USB drives",
+  "category": "files",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1472787890,
+    "name": "daedra000/hdd-atlas-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "HDDAtlas-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

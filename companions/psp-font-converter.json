@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp-font-converter",
+  "name": "PSP Font Converter",
+  "summary": "Converts fonts to the format of the console's themes",
+  "category": "themes",
+  "repository": {
+    "id": 1510357002,
+    "name": "Mr-Shizzy/PSP-Font-Converter"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSP_Font_Converter-1.0.0.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PSP_Font_Converter-*-mac.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

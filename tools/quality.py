@@ -20,7 +20,7 @@ RULES = {
 }
 AREAS = ("security", "compatibility", "upkeep", "openness")
 MARKED = ("switch", "switch2")
-SETTLED = ("n3ds", "nds", "wiiu", "wii")   # their system has stopped changing, or never changed: no version to ask an author for
+SETTLED = ("n3ds", "nds", "wiiu", "wii", "psp", "xbox", "xbox360")   # their system has stopped changing, or never changed: no version to ask an author for
 QUIET = 548                 # days without a change (a year and a half) before we look at what is waiting
 WAITING = 5                 # open reports that a finished project may leave
 # What a homebrew can change on the console, the deepest first, and how far each goes.

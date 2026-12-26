@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "akari-ps3",
+  "name": "Akari",
+  "summary": "Shows a menu and the console's temperatures over games",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 601741196,
+    "name": "kernaltrap8/Akari"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Akari.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

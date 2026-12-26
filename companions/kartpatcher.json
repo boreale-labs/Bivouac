@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kartpatcher",
+  "name": "KartPatcher",
+  "summary": "Connects ModNation Racers to servers kept by its players",
+  "category": "mods",
+  "repository": {
+    "id": 1459378645,
+    "name": "thegyat/KartPatcher"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "kart.zip"
+    }
+  ],
+  "needs": "The PS3 game ModNation Racers",
+  "reviewed": "2026-12-25"
+}

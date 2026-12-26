@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "downcraft-premium",
+  "name": "DownCraft Premium",
+  "summary": "Changes Minecraft while it runs on the PS3",
+  "category": "mods",
+  "repository": {
+    "id": 1484665830,
+    "name": "INF3CONxR7/DownCraft-Premium-RTM-Tool-Minecraft-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "DownCraft-Premium-RTM-Tool-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "totp-psp",
+  "name": "totp-psp",
+  "summary": "Gives the one-time codes of two-step sign-ins, on five screens",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1240464965,
+    "name": "dmang-dev/totp-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

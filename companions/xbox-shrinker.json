@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xbox-shrinker",
+  "name": "xbox_shrinker",
+  "summary": "Makes the disc images of the first Xbox smaller, without the filler",
+  "category": "files",
+  "repository": {
+    "id": 443273486,
+    "name": "Qubits01/xbox_shrinker"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xbox_shrinker.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

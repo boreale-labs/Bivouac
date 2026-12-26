@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3netsrv",
+  "name": "ps3netsrv",
+  "summary": "Shares the user's own games with the PS3, from a router or a server",
+  "category": "network",
+  "repository": {
+    "id": 244181752,
+    "name": "jhonathanc/ps3netsrv"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "ps3netsrv_x86_64*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

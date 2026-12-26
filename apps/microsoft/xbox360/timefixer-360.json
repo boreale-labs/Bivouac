@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "timefixer-360",
+  "name": "TimeFixer",
+  "summary": "Sets the console's clock past 2025",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1114220188,
+    "name": "DerfJagged/TimeFixer"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "TimeFixer_by_Derf.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

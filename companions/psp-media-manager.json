@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-media-manager",
+  "name": "PSP Media Manager",
+  "summary": "Converts videos and sends them to the PSP, in Chinese",
+  "category": "media",
+  "repository": {
+    "id": 1456494154,
+    "name": "mdg423608-cloud/PSP-Media-Manager"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSP._v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

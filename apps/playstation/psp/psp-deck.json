@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-deck",
+  "name": "PSP Deck",
+  "summary": "Pad of shortcuts and microphone for a Mac, over USB",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1421119889,
+    "name": "tanpang-dev/psp-deck"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPDeck-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP-3000 and the project's program on a Mac",
+  "reviewed": "2026-12-25"
+}

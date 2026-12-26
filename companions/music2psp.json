@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "music2psp",
+  "name": "Music2PSP",
+  "summary": "Converts music to a format the console plays",
+  "category": "media",
+  "repository": {
+    "id": 896656883,
+    "name": "purnya2/Music2PSP"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "m2psp-*-x86_64-pc-windows-gnu.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

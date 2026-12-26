@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-xmb-localizer-ark5",
+  "name": "Localizer ARK-5",
+  "summary": "Translates the console's menu, into Turkish for now",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1443518430,
+    "name": "semihnoir/PSP-XMB-Localizer-ARK5"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Localizer-ARK5-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK-5 custom firmware",
+  "reviewed": "2026-12-25"
+}

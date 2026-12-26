@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "melee-x",
+  "name": "Melee-X",
+  "summary": "Port of Super Smash Bros. Melee, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1396055701,
+    "name": "TechProGabe/Melee-X"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Melee-X-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The GameCube game Super Smash Bros. Melee",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

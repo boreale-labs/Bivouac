@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dw-strikeforce-save-editor",
+  "name": "Dynasty Warriors: Strikeforce Save Editor",
+  "summary": "Changes the saves of Dynasty Warriors: Strikeforce",
+  "category": "saves",
+  "repository": {
+    "id": 1362485546,
+    "name": "alsharfa/Dynasty-Warriors-Strikeforce-ps3-save-editor"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Dynasty_Warriors_Strikeforce_PS3_Save_Editor_v*_Windows_x64_Portable.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

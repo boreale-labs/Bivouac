@@ -15,7 +15,7 @@ body:
     attributes:
       label: Console
       description: "Both: the Switch and the Switch 2."
-      options: [Nintendo Switch, Nintendo Switch 2, Both, Nintendo 3DS, Nintendo DS, Nintendo Wii U, Nintendo Wii, PlayStation 4, PlayStation 5, PlayStation Vita, webOS, Tizen]
+      options: [Nintendo Switch, Nintendo Switch 2, Both, Nintendo 3DS, Nintendo DS, Nintendo Wii U, Nintendo Wii, PlayStation 3, PlayStation 4, PlayStation 5, PlayStation Portable, PlayStation Vita, Xbox, Xbox 360, Xbox One or Series, webOS, Tizen]
     validations:
       required: true
   - type: dropdown

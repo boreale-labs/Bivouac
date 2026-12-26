@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-rpi-car",
+  "name": "PSP Raspberry Pi Car",
+  "summary": "Drives a Raspberry Pi car and shows what its camera sees",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1062930622,
+    "name": "Brody-Clark/psp-rpi-car"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-car-client.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Raspberry Pi car, described by the project",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openmohaa-uwp",
+  "name": "OpenMoHAA for Xbox",
+  "summary": "Rebuilt engine for Medal of Honor: Allied Assault",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1328666825,
+    "name": "caorthann-celt/openmohaa-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "OpenMoHAA.UWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Medal of Honor: Allied Assault",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

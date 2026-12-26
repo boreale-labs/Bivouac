@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "dungeons-assault-run",
+  "name": "Dungeons Assault Run",
+  "summary": "Shows a game engine made for the PSP",
+  "category": "games",
+  "repository": {
+    "id": 336157832,
+    "name": "PSP-Archive/Dungeons-Engine-2"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DungeonsPSPAssaultRunV*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

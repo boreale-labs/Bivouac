@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-pwrctrl",
+  "name": "PWR Control",
+  "summary": "Switches off or restarts the PSP",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 56631320,
+    "name": "Yoti/psp_pwrctrl"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pwrctrl_v*.7z",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

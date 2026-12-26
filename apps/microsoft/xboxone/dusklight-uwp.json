@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dusklight-uwp",
+  "name": "Dusklight for Xbox",
+  "summary": "Port of Zelda: Twilight Princess, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1431222701,
+    "name": "nex86/dusklight_uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Dusklight_UWP_*_x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The GameCube game The Legend of Zelda: Twilight Princess",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

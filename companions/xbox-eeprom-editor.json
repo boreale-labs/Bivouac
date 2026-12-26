@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xbox-eeprom-editor",
+  "name": "Xbox EEPROM Editor",
+  "summary": "Makes or changes the small memory that holds the console's identity and keys",
+  "category": "system",
+  "repository": {
+    "id": 276243616,
+    "name": "Ernegien/XboxEepromEditor"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XboxEepromEditor.*.zip"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

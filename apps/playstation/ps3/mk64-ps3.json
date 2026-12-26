@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mk64-ps3",
+  "name": "Mario Kart 64 for PS3",
+  "summary": "Port of Mario Kart 64, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1452949582,
+    "name": "stingziz0u/mk64-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "mk64-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The American Nintendo 64 game Mario Kart 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

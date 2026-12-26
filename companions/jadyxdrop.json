@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "jadyxdrop",
+  "name": "JadyxDrop",
+  "summary": "Sends the user's Switch games from a Mac to the Jadyx emulator",
+  "category": "files",
+  "repository": {
+    "id": 1445862752,
+    "name": "xorica27/JadyxDrop"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "JadyxDrop-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

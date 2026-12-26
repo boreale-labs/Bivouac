@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "lumen",
+  "name": "Lumen",
+  "summary": "Home screen with games, music, photos and an FTP server",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "ftp-server",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1497152405,
+    "name": "ExtraordinaryBen/lumen"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "lumen-*-xbox360.zip",
+      "kind": "xex"
+    },
+    {
+      "console": "xbox",
+      "file": "lumen-*-original-xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "know": "Its author had tried the version for the first Xbox only in an emulator.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "retrorsx",
+  "name": "RetroRSX",
+  "summary": "RetroArch for the PS3, with covers downloaded while browsing",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive",
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1498811704,
+    "name": "HunterBowTen/retroarch-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "retrorsx-*-portable.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

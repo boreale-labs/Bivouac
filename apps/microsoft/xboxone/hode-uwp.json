@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hode-uwp",
+  "name": "hode for Xbox",
+  "summary": "Rebuilt engine for Heart of Darkness",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 254203543,
+    "name": "tuxuser/hode"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "HeartOfDarkness_*_x64.appxbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Windows version of Heart of Darkness",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

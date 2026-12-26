@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "eduke32-ps3",
+  "name": "EDuke32 PS3",
+  "summary": "Plays Duke Nukem 3D and Shadow Warrior from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1457395708,
+    "name": "stingziz0u/EDuke32-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "eduke32-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Duke Nukem 3D or of Shadow Warrior",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

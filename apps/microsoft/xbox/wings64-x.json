@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wings64-x",
+  "name": "Wings64-X",
+  "summary": "Port of Pilotwings 64, from the user's own cartridge",
+  "category": "games",
+  "repository": {
+    "id": 1421056575,
+    "name": "TechProGabe/Wings64-X"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Wings64-X-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Nintendo 64 game Pilotwings 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

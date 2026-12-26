@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "isaac360",
+  "name": "isaac360",
+  "summary": "Prepares The Binding of Isaac: Rebirth for the Xbox 360, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1416069695,
+    "name": "dougieprishpreed/isaac360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "isaac360convert.zip"
+    }
+  ],
+  "needs": "The Steam version of The Binding of Isaac: Rebirth",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

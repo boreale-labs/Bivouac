@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3netsrv-android",
+  "name": "PS3NetSrv for Android",
+  "summary": "Shares the user's own games with the PS3, from an Android phone",
+  "category": "network",
+  "repository": {
+    "id": 388449661,
+    "name": "jhonathanc/ps3netsrv-android"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "ps3netsrv-android.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

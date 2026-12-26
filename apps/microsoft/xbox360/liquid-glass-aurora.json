@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "liquid-glass-aurora",
+  "name": "Liquid Glass",
+  "summary": "Frosted glass theme for the Aurora home screen",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1431697720,
+    "name": "ammarsi274/liquid-glass-aurora-skin"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "LiquidGlass-Aurora-Skin-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen, version 0.7b",
+  "reviewed": "2026-12-26"
+}

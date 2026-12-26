@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swiver",
+  "name": "swiver",
+  "summary": "Changes the file that says the system's version",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 929382554,
+    "name": "catmagicspell/swiver"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "swiver.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

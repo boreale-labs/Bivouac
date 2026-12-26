@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "stremio360",
+  "name": "Stremio360",
+  "summary": "Plays Stremio's films and series",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1484456629,
+    "name": "Mxchievous/Stremio360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "default.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The project's app on a computer or an Android phone",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-26"
+}

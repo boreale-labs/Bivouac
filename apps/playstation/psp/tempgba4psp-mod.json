@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tempgba4psp-mod",
+  "name": "TempGBA4PSP mod",
+  "summary": "Game Boy Advance emulator, with cheats",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 57615538,
+    "name": "phoe-nix/TempGBA4PSP-mod"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "TempGBA4PSP_mod.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

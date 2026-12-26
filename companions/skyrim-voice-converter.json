@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "skyrim-voice-converter",
+  "name": "PS3 Skyrim Voice Dialog Converter",
+  "summary": "Converts the voices of Skyrim mods for the PS3",
+  "category": "mods",
+  "repository": {
+    "id": 187749970,
+    "name": "Backporter/PS3-Skyrim-Voice-Dialog-Converter"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3-Skyrim.Voice.Dialog.Converter.7z"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

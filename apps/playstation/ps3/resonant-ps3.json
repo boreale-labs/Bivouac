@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "resonant-ps3",
+  "name": "Resonant",
+  "summary": "Plays the music of the user's own Plex server",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1441214465,
+    "name": "daedra000/Resonant-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Resonant-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Plex server",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gaymaker-ps3",
+  "name": "GayMaker PS3",
+  "summary": "Turns one's own GameMaker games into PS3 packages",
+  "category": "games",
+  "repository": {
+    "id": 738365716,
+    "name": "LiEnby/GayMaker-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GayMaker-PS3.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

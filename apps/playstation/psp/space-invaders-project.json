@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "space-invaders-project",
+  "name": "Space Invaders",
+  "summary": "Remake of Space Invaders",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 105524350,
+    "name": "Memorix101/space_invaders_project"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp_space_invaders_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

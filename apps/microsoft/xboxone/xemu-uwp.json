@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xemu-uwp",
+  "name": "xemu UWP",
+  "summary": "Emulator of the first Xbox",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1154944982,
+    "name": "danprice142/xemu-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xemu_*.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The system files of a first Xbox",
+  "reviewed": "2026-12-26"
+}

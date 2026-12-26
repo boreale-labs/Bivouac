@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ogxbox-soundtrack-editor",
+  "name": "OGXbox Soundtrack Editor",
+  "summary": "Puts the user's music on the hard drive of the first Xbox",
+  "category": "media",
+  "repository": {
+    "id": 249243726,
+    "name": "dennis48309/OGXboxSoundtrackEditor"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OGXboxSoundtrackEditor.exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

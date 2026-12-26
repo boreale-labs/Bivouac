@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "redump2xiso",
+  "name": "Redump2XISO",
+  "summary": "Converts the user's disc images of the first Xbox",
+  "category": "files",
+  "repository": {
+    "id": 1085474148,
+    "name": "fornubi/redump2xisogui"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Redump2XISO.*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

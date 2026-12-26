@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdk-apu-tests",
+  "name": "nxdk APU tests",
+  "summary": "Tests the sound chip, to compare the console with emulators",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1501018699,
+    "name": "drainvers/nxdk_apu_tests"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "apu_loop_control.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

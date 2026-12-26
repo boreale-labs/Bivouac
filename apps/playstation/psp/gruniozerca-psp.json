@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gruniozerca-psp",
+  "name": "Gruniożerca for PSP",
+  "summary": "A guinea pig catches carrots of its own colour",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 441950836,
+    "name": "zbieracz2000/gruniozerca-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "gruniozerca-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

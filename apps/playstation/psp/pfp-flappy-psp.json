@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pfp-flappy-psp",
+  "name": "PlayStation Flap Portable",
+  "summary": "A small bird flies between pipes, one press at a time",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1475953059,
+    "name": "Francesco12o/PSP-PFP-Flappy"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PFP2.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-home-assistant",
+  "name": "PSP Home Assistant Controller",
+  "summary": "Controls the devices of a Home Assistant",
+  "category": "network",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1141972588,
+    "name": "marcowindt/PSP-Home-Assistant-Controller"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-HomeAssistant.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Home Assistant server",
+  "reviewed": "2026-12-25"
+}

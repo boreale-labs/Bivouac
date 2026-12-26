@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-2tb-patcher",
+  "name": "PS3 2TB+ Patcher",
+  "summary": "Changes the user's own system file so that the PS3 takes larger drives",
+  "category": "system",
+  "repository": {
+    "id": 1414875981,
+    "name": "TroyWarez/PS3-2TB-Patcher"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3.2TB*.Patcher.v*.x64.zip"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

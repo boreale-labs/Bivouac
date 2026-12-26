@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "race-psp",
+  "name": "RACE!",
+  "summary": "Neo Geo Pocket emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 194479655,
+    "name": "8bitpsp/race"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "race-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

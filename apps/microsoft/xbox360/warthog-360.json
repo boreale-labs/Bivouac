@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "warthog-360",
+  "name": "Warthog 360",
+  "summary": "Port of Halo: Combat Evolved with online matches, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1428964270,
+    "name": "ChupathingyCE/warthog-360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "chupathingy-360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The user's own copy of Halo",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

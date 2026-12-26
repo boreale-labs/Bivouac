@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "cvs2-decomp",
+  "name": "cvs2-decomp",
+  "summary": "Builds a PSP version of Capcom vs. SNK 2 from the user's own disc",
+  "category": "games",
+  "repository": {
+    "id": 1418755981,
+    "name": "mrbrainz/cvs2-decomp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "cvs2-psp-v*-windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "cvs2-psp-v*-macos.zip"
+    }
+  ],
+  "needs": "The American PS2 disc of Capcom vs. SNK 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gtremastered-psp",
+  "name": "Remastered Controls for Gran Turismo",
+  "summary": "Steers and brakes more finely in Gran Turismo",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 716908642,
+    "name": "Kethen/RemasteredControls_GTpsp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GTRemastered_*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The PSP game Gran Turismo",
+  "reviewed": "2026-12-25"
+}

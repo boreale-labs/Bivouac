@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cruyfford-ps3-file-manager",
+  "name": "PS3 File Manager",
+  "summary": "Manages the files of every drive and installs packages",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1466710743,
+    "name": "Cruyfford/PS3-FileManager"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "FileManager.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

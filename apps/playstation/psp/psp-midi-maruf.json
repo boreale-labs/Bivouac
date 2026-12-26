@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-midi-maruf",
+  "name": "PSP MIDI",
+  "summary": "Plays music files or an instrument through MIDI",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1508440492,
+    "name": "hopmaruf/psp-midi-by-maruf"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-MIDI-by-Maruf.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

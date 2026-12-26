@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "kdnet-payload-builder",
+  "name": "KDNet Payload Builder",
+  "summary": "Prepares network debugging for an Xbox 360 development kit",
+  "category": "system",
+  "repository": {
+    "id": 531722757,
+    "name": "Byrom90/KDNet_Payload_Builder"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Release-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "xvy",
+  "name": "LouveSystems' XvY",
+  "summary": "Two players shoot at each other in the air, on a split screen",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 948765323,
+    "name": "louvenarde/xvy"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "BUILD_PS3.zip",
+      "kind": "app"
+    },
+    {
+      "console": "xbox360",
+      "file": "BUILD_X360.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

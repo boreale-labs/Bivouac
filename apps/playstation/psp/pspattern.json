@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspattern",
+  "name": "PSPATTERN",
+  "summary": "Makes music, note after note",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1346185791,
+    "name": "HobbyChop/PSPATTERN"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPATTERN-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

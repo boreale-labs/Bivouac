@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openscreamer-ps3",
+  "name": "OpenScreamer for PS3",
+  "summary": "Port of Screamer and Screamer 2, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1504732351,
+    "name": "CarmaDan914/OpenScreamerps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "OpenScreamer_PS3_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Screamer or Screamer 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

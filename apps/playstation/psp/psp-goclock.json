@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-goclock",
+  "name": "PSP GoClock",
+  "summary": "Brings the clock and calendar of the PSP Go to the other models",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1486508485,
+    "name": "crozone/PSP-GoClock"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "goclock.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP-2000, PSP-3000 or PSP Street",
+  "reviewed": "2026-12-25"
+}

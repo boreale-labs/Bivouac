@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "demon-blaster-psp",
+  "name": "Demon Blaster",
+  "summary": "First-person shooter in the style of the 1990s",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1155716102,
+    "name": "AdamLovattDevOps/demon-blaster-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

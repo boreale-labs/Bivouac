@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qg-flappy-bird",
+  "name": "QG Flappy Bird",
+  "summary": "A small bird flies between pipes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 542924944,
+    "name": "IridescentRose/QG-Flappy-Bird-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "flappy.*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

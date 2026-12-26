@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fbanext360",
+  "name": "FBANext 360",
+  "summary": "Plays arcade games of Capcom, Neo Geo and others",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 860672114,
+    "name": "mLoaDs/FBANext360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "FBANext.v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "arisen-studio",
+  "name": "Arisen Studio",
+  "summary": "Finds mods for PS3 games and sends them to the console",
+  "category": "mods",
+  "repository": {
+    "id": 164172074,
+    "name": "ohhsodead/arisen-studio"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Release.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

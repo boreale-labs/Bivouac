@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "savegamedeemer",
+  "name": "SavegameDeemer",
+  "summary": "Reads and writes the open copy of a game's save",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 795611178,
+    "name": "Kethen/SavegameDeemer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SGDeemer_*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

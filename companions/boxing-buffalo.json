@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "boxing-buffalo",
+  "name": "BoxingBuffalo",
+  "summary": "Reads and fills an Xbox 360 hard drive on a Mac",
+  "category": "files",
+  "repository": {
+    "id": 1462214555,
+    "name": "xurenfei/BoxingBuffalo"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "BoxingBuffalo-*-macOS.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

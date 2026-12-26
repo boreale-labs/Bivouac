@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xiso-xbox",
+  "name": "XISO Xbox",
+  "summary": "Opens, makes and converts disc images of the first Xbox",
+  "category": "files",
+  "repository": {
+    "id": 1482354199,
+    "name": "alexdzindzik/Xiso-xbox"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xiso-xbox-windows-x86_64.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

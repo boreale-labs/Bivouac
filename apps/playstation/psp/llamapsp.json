@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "llamapsp",
+  "name": "LlamaPSP",
+  "summary": "Writes small stories with a language model kept on the console",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1509861881,
+    "name": "emiliodallatorre/LlamaPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "LlamaPSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

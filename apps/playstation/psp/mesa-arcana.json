@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mesa-arcana",
+  "name": "Mesa Arcana",
+  "summary": "Table to test Magic: The Gathering decks, alone or on the local network",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1455334311,
+    "name": "kykybalao/mesa-arcana"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MesaArcana-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

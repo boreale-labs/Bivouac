@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cspsp-client-1-94",
+  "name": "CSPSP 1.94",
+  "summary": "Continued version of CSPSP, a shooter seen from above",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 132151021,
+    "name": "MasterMenSilver/PSP-CSPSP-Client"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CSPSP.*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

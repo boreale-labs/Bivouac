@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pops-analog",
+  "name": "POPS Analog",
+  "summary": "Gives the stick of the PSP to PlayStation games, as an analog one",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1417896461,
+    "name": "ste2425/POPS-Analog"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pops_analog.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

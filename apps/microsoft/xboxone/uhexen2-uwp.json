@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "uhexen2-uwp",
+  "name": "Hammer of Thyrion for Xbox",
+  "summary": "Port of Hexen II, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1310212173,
+    "name": "caorthann-celt/uhexen2-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "uhexen2_uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Hexen II",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snes9xtyl",
+  "name": "Snes9xTYL",
+  "summary": "Super Nintendo emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 8105726,
+    "name": "173210/snes9xTYL"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "s9xTYLmecm_mod*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

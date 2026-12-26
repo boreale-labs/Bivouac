@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox-toolbox-360",
+  "name": "Xbox Toolbox",
+  "summary": "Loads plugins and calls functions on an Xbox 360, from a computer",
+  "category": "system",
+  "repository": {
+    "id": 190735272,
+    "name": "skiff/Xbox-Toolbox"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox.Toolbox.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

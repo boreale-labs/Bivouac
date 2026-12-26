@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sonic3air-uwp",
+  "name": "Sonic 3 A.I.R. for Xbox",
+  "summary": "Port of the fan version of Sonic 3 & Knuckles, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1216782349,
+    "name": "caorthann-celt/sonic3air-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "sonic3air-uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The computer version of Sonic 3 & Knuckles",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

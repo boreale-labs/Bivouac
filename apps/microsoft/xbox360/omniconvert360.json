@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "omniconvert360",
+  "name": "OmniConvert360",
+  "summary": "Converts, copies and repairs games and archives on the console",
+  "category": "files",
+  "purposes": [
+    "archive-extractor",
+    "game-dumper",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1473958378,
+    "name": "MickeeDee495/OmniConvert360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "OmniConvert360.xex",
+      "kind": "xex"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

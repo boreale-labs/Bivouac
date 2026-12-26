@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "hearth-psp",
+  "name": "Hearth",
+  "summary": "Game launcher with a video player and a book reader",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "video-player",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1504399385,
+    "name": "anirudhprashant/hearth-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "hearth-v1.0.0-ARK5.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The ARK-5 custom firmware",
+  "reviewed": "2026-12-25"
+}

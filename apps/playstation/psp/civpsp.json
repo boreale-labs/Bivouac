@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "civpsp",
+  "name": "CIVPSP",
+  "summary": "Builds a civilization, turn by turn",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1428431185,
+    "name": "ShadowinFlight/CIVPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "civpsp-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

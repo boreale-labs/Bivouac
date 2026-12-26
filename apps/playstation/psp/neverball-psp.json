@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neverball-psp",
+  "name": "Neverball for PSP",
+  "summary": "Tilts the floor to roll a ball to the goal",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1464985972,
+    "name": "DingleberryWasHere/NeverballPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "NeverballPSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

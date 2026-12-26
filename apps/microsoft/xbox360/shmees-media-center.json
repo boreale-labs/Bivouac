@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "shmees-media-center",
+  "name": "Shmees Media Center",
+  "summary": "Plays the user's films and series, with posters",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1464773892,
+    "name": "ShmeeMcgee/ShmeesMediaCenter"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "ShmeesMediaCenter-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

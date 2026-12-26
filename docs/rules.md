@@ -66,7 +66,7 @@ Custom firmware, homebrew enablers, the kernel patches that come with them, expl
 - **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
 - **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 
-Nothing runs on a PS4, a PS5 or a PS Vita before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
+Nothing runs on a PSP, a PS3, a PS4, a PS5 or a PS Vita before it is unlocked: a sheet there names what its homebrew needs, and links to it when it has a sheet. A project without public source code is named, without a link.
 
 ## On a PS Vita
 
@@ -74,6 +74,13 @@ Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise
 
 - **An app or a plugin.** An app is installed. A plugin is added to the system by hand, and changes how it works: one that loads in the kernel (`skprx`) can stop the console from starting. The sheet says which of the two it is.
 - **A port that asks for a game's own files** is accepted like any other: it holds nothing of the game, and `needs` says whose files it wants.
+
+## On a PSP or a PS3
+
+- **PSP.** An app is one file, `EBOOT.PBP`, in a folder of its own on the memory stick; a plugin is a `.prx` that a custom firmware loads. Both need a custom firmware, or a loader the console starts first. A PS Vita opens a PSP homebrew too, inside Adrenaline: it is listed for the PSP alone, and for both when its author publishes a file for each.
+- **PS3.** A package is installed, a program is opened from a file manager or sent over the network, and a plugin is loaded by a custom firmware. A sheet says in `needs` what its author asks for: a custom firmware, or PS3HEN on the consoles that take none.
+- A custom firmware's own update file (`.pup`) holds the maker's system: it is refused, as are the maker's modules beside a program. A tool that builds one on a computer from the user's file is a companion.
+- A theme alone, a pack of pictures or a list of cheats is not a homebrew.
 
 ## On a 3DS or a DS
 
@@ -88,6 +95,15 @@ Homebrew for the PS Vita also runs on the PS TV unless its author says otherwise
 - **Wii.** A program opens from the Homebrew Channel, which its user has installed; a title is installed by a WAD manager. A Wii U opens a Wii program too, in its Wii mode: such a homebrew is listed for the Wii alone, and for both when its author publishes a file for each.
 - **GameCube.** A homebrew for both consoles is listed when it has a file that a Wii opens. One for the GameCube alone waits.
 - A channel or a forwarder that holds a console maker's title, and a loader that offers copied games, are refused as everywhere. A loader that opens the copies its user made is accepted, with its warning.
+
+## On an Xbox
+
+Three devices, as their files differ: the first Xbox (2001), the Xbox 360, and the Xbox One with the Xbox Series, which open the same files.
+
+- **Xbox and Xbox 360.** Nothing here runs on a console as it is sold: it needs to be unlocked first, by its user. A sheet says in `needs` what its author asks for besides. A homebrew for the first Xbox that a 360 can open is listed for the first alone.
+- **Xbox One and Series.** An app is installed on a console in Developer Mode, which Microsoft offers. Only one its author offers for the Xbox is listed, or one whose project says that it runs there: an app for Windows alone is not a homebrew for a console.
+- The files of the maker's own kits (XDK, GDK) are refused, in the repository as in the published file. A program built with them is judged like any other.
+- A console's system, its boot code and a dump of its memory hold the maker's code: they are refused, alone or beside a program. A tool that works on the user's own copy is accepted.
 
 ## On a television
 
@@ -122,7 +138,7 @@ Never "compatible", "safe" or "virus-free": none of these checks proves it.
 
 The mark exists because system 21.0.0 started to write to memory homebrew used. [Atmosphère 1.10.0's notes](https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/changelog.md) say that any homebrew may have to be recompiled with libnx 4.10 or later, or it may crash. libnx has marked the programs it builds [since that change](https://github.com/switchbrew/libnx/commit/2779011f7d1f8b1c321d5749d23db064c38fd579). A program without the mark *can* crash; many still work. Nobody at Bivouac has run them.
 
-These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii U, a Wii, a PlayStation or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
+These words are for the Switch and the Switch 2. Homebrew for a 3DS, a DS, a Wii U, a Wii, a PSP, a PlayStation, an Xbox or a television carries no such mark, so its sheet has no answer of that kind. It says what the file is (a title, a package, an ELF program, a payload, plugins, an app's folder, or a television's package), which is checked in the file, in words that say what one does with it, and the system versions its author gives, quoted. When the author gives none, the sheet says so. What it needs to run, [`needs`](format.md), is named, and [the relations](relations.md) lead to its sheet when it has one.
 
 "What it can reach" is read from the program's code. It says that the program holds the code to use a part of the console, never that it misuses it.
 

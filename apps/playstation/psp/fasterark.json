@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fasterark",
+  "name": "FasterARK",
+  "summary": "Installs the ARK custom firmware in a few steps",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1063344247,
+    "name": "PSP-Arkfive/FasterARK"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FasterARK_psp_lite.zip",
+      "kind": "pbp"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

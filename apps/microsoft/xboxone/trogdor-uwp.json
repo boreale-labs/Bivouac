@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "trogdor-uwp",
+  "name": "Trogdor: Reburninated for Xbox",
+  "summary": "Fan version of the game where a dragon burns cottages",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 573615360,
+    "name": "Xbox-Homebrew/Trogdor-Reburninated"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Trogdor-Reburninated-UWP_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

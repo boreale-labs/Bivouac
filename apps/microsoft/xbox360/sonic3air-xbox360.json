@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sonic3air-xbox360",
+  "name": "Sonic 3 A.I.R. for Xbox 360",
+  "summary": "Port of the fan version of Sonic 3 & Knuckles, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1424528698,
+    "name": "MDashK/sonic3air-xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "sonic3air_xbox360_v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The computer version of Sonic 3 & Knuckles",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

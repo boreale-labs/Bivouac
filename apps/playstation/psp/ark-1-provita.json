@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ark-1-provita",
+  "name": "ARK-1 PROVita",
+  "summary": "First custom firmware for the PSP inside a PS Vita, kept for its history",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 446990389,
+    "name": "PSP-Archive/ARK-1-PROVita-"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ARK_MajorGas_bubble_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PS Vita on an old system",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

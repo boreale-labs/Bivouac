@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "qew-psp",
+  "name": "Qew",
+  "summary": "Mixes two songs like a DJ",
+  "category": "media",
+  "purposes": [
+    "music-maker",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1473274370,
+    "name": "boubounokefalos/qew"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Qew-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

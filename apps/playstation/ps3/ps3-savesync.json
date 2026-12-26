@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3-savesync",
+  "name": "SaveSync",
+  "summary": "Passes saves between the console and the RPCS3 emulator",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1225374299,
+    "name": "Ganitzsh/ps3-savesync"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "savesync.gnpdrm.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

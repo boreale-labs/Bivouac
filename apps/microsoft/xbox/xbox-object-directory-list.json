@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-object-directory-list",
+  "name": "Xbox Object Directory List",
+  "summary": "Writes the list of the system's internal objects to a file",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 651259517,
+    "name": "RadWolfie/xbox_object_directory_list"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xbox_object_directory_list.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

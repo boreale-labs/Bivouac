@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "elite-next",
+  "name": "ELITE: NEXT",
+  "summary": "Trades and fights across 256 star systems",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1381091049,
+    "name": "roodmilk/elite-next-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ELITE-NEXT-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

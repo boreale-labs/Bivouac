@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "second-reality-remastered",
+  "name": "Second Reality Remastered",
+  "summary": "The PC demo of 1993, every scene redrawn in high definition",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1486686675,
+    "name": "kooscode/SecondReality_Remastered"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SecondRealityRemastered_v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ghl-ps4onps3",
+  "name": "GHL PS4onPS3",
+  "summary": "Plays Guitar Hero Live with the guitar of the PS4 version",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1452248858,
+    "name": "higorhgon/GHL-PS4onPS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ghl_ps4onps3.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "Guitar Hero Live and the PS4 guitar with its receiver",
+  "reviewed": "2026-12-25"
+}

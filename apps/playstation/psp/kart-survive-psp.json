@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kart-survive-psp",
+  "name": "Kart Survive",
+  "summary": "Avoids the other karts as long as possible",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 544994095,
+    "name": "luigi2498/Kart-Survive-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Kart.Survive.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

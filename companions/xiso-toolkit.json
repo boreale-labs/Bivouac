@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xiso-toolkit",
+  "name": "XISO-Toolkit",
+  "summary": "Adds disc image tools for the first Xbox to the right-click menu",
+  "category": "files",
+  "repository": {
+    "id": 615143394,
+    "name": "MobCat/XISO-Toolkit"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XISO-Toolkit-v*.exe"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

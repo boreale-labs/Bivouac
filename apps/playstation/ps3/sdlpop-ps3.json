@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sdlpop-ps3",
+  "name": "SDLPoP for PS3",
+  "summary": "Port of the first Prince of Persia",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1458161584,
+    "name": "theheroGAC/SDLPoP-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SDLPoP.PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

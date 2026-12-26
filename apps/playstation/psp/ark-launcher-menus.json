@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ark-launcher-menus",
+  "name": "Launcher menus for ARK",
+  "summary": "Menus to choose from when the home menu does not start",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1131647642,
+    "name": "PSP-Arkfive/Launcher-Menus"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Launcher-Menus.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "ARK-4 or ARK-5",
+  "reviewed": "2026-12-25"
+}

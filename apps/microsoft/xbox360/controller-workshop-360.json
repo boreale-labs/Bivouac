@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "controller-workshop-360",
+  "name": "Controller Workshop",
+  "summary": "Tests a controller, corrects its sticks and moves its buttons, game by game",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester",
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1419708860,
+    "name": "Mr-Joshh/Xbox-360-Controller-Workshop"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "default.xex",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

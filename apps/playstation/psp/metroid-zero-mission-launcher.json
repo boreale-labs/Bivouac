@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "metroid-zero-mission-launcher",
+  "name": "Metroid: Zero Mission launcher",
+  "summary": "Opens Metroid: Zero Mission alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1502330993,
+    "name": "kitrift/metroid-zero-mission-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MetroidZeroMission-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game Metroid: Zero Mission",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wilimini",
+  "name": "WiliMini",
+  "summary": "Finds and plays the videos of Bilibili",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1436021134,
+    "name": "wilimini/WiliMini"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "WiliMini-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

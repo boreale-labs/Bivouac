@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tube360",
+  "name": "Tube360",
+  "summary": "Plays YouTube with one's own account, without a computer",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "music-player",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1467214211,
+    "name": "revive360/tube360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "tube360-v*-xbox360.zip",
+      "kind": "xex"
+    }
+  ],
+  "know": "It sends reports of its errors by default; its settings can turn that off.",
+  "reviewed": "2026-12-26"
+}

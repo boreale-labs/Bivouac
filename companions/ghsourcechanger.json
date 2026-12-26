@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ghsourcechanger",
+  "name": "Guitar Hero Source Changer",
+  "summary": "Sorts the user's Guitar Hero songs by game",
+  "category": "games",
+  "repository": {
+    "id": 1503654463,
+    "name": "jazzverso/GHSourceChanger"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GHSourceChanger.exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "zelda3-uwp",
+  "name": "Zelda3 for Xbox",
+  "summary": "Port of Zelda: A Link to the Past, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1234543368,
+    "name": "YTReviveMe/zelda3"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "zelda3_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Super Nintendo game The Legend of Zelda: A Link to the Past",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

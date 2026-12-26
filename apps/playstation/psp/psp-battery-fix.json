@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-battery-fix",
+  "name": "PSP Battery Fix",
+  "summary": "Corrects the battery level and the time left with measured values",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1495103112,
+    "name": "Exceen/psp-battery-fix"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "battfix.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

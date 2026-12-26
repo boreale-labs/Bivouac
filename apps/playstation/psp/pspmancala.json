@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspmancala",
+  "name": "PSPMancala",
+  "summary": "Old African game of seeds and holes",
+  "category": "games",
+  "purposes": [
+    "strategy-game",
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 325684666,
+    "name": "PSP-Archive/PSPMancala"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPMancala-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

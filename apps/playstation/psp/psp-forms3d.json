@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-forms3d",
+  "name": "PSP Forms3D",
+  "summary": "Turns simple 3D shapes, with sound",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1226708537,
+    "name": "OniMock/PSP-Forms3d"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Forms3D-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

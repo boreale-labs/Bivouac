@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rrxd",
+  "name": "Rich's Retro XDash",
+  "summary": "Home screen, with an Android app that prepares the console's hard drive",
+  "category": "system",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1410328430,
+    "name": "RichsRetro/RRXD"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "C.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "A console with a modchip",
+  "reviewed": "2026-12-26"
+}

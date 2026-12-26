@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "blue360",
+  "name": "Blue360",
+  "summary": "Connects Bluetooth controllers and headphones, and plays music during games",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "bluetooth-audio",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1480918753,
+    "name": "sebastian09781/Blue360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Blue360_v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A USB Bluetooth adapter",
+  "reviewed": "2026-12-26"
+}

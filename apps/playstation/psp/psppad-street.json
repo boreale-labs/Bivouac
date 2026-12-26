@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psppad-street",
+  "name": "PSP Pad",
+  "summary": "Turns the PSP into a computer's USB controller",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1502296027,
+    "name": "noco-not-found/PSP-street-controller"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPPad-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "ARK-4",
+  "reviewed": "2026-12-25"
+}

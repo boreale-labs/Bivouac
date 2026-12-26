@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "apollo-psp",
+  "name": "Apollo Save Tool",
+  "summary": "Copies, decrypts and changes the PSP's saves",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 610457123,
+    "name": "bucanero/apollo-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "apollo-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

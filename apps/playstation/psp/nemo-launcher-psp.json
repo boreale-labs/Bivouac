@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nemo-launcher-psp",
+  "name": "Nemo Launcher",
+  "summary": "Replaces the launcher of ARK-5, with covers and a library",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1433502826,
+    "name": "feer41rus/psp_nemo_launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Nemo_Launcher_*_lite_no_ark-5.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "ARK-5",
+  "reviewed": "2026-12-25"
+}

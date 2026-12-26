@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "x360-tools",
+  "name": "x360 Tools",
+  "summary": "Manages the games, profiles and drives of the Xbox 360",
+  "category": "system",
+  "repository": {
+    "id": 1194179757,
+    "name": "amplidev-apps/x360-tools-linux"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "x360Tools_Setup.exe"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

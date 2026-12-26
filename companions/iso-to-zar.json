@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "iso-to-zar",
+  "name": "ISO to ZAR",
+  "summary": "Compresses the user's Xbox 360 disc images on a Mac",
+  "category": "files",
+  "repository": {
+    "id": 1402908767,
+    "name": "Mutcholoko/ISOZAR-Mac"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "ISO.to.ZAR.app.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

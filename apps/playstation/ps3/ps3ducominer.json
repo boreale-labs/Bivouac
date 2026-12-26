@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3ducominer",
+  "name": "ps3ducominer",
+  "summary": "Mines Duino-Coin, a small currency made for learning",
+  "category": "network",
+  "purposes": [
+    "cryptocurrency"
+  ],
+  "repository": {
+    "id": 1067381616,
+    "name": "tbwcjw/ps3ducominer"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3ducominer_*.zip",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -15,6 +15,11 @@
     {
       "console": "switch",
       "file": "HeartOfDarkness_SDL-Switch-*.zip"
+    },
+    {
+      "console": "psp",
+      "file": "HeartOfDarkness_SDL-PSP-*.zip",
+      "kind": "pbp"
     }
   ],
   "needs": "The data files of the game or of its demo",

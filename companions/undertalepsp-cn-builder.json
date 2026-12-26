@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "undertalepsp-cn-builder",
+  "name": "Undertale PSP in Chinese",
+  "summary": "Builds a Chinese PSP version of Undertale from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1494114574,
+    "name": "Applepinea/UndertalePSP-CN-Builder"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "undertale_psp_cn_builder.zip"
+    }
+  ],
+  "needs": "The computer version of Undertale",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

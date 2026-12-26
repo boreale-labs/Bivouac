@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cover-flow-psp",
+  "name": "Cover Flow PSP",
+  "summary": "Shows the user's games on a shelf of 3D boxes",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1483506659,
+    "name": "Swaggheavyy/CoverFlowPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Cover-Flow-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenia-netplay-uwp",
+  "name": "Xenia Netplay",
+  "summary": "Xbox 360 emulator with games over the network and a menu of its own",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox-360",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1226426394,
+    "name": "danprice142/xenia-canary-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Xenia-Netplay-*.appx",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

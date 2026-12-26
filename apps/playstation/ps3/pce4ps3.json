@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pce4ps3",
+  "name": "PCE4PS3",
+  "summary": "PC Engine emulator, with its CD games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-engine"
+  ],
+  "repository": {
+    "id": 1449682754,
+    "name": "theheroGAC/PCE4PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PCE4PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

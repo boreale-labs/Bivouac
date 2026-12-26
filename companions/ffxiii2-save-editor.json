@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ffxiii2-save-editor",
+  "name": "Final Fantasy XIII-2 Save Editor",
+  "summary": "Changes the PS3 saves of Final Fantasy XIII-2",
+  "category": "saves",
+  "repository": {
+    "id": 1372944079,
+    "name": "alsharfa/Final-Fantasy-XIII-2-PS3-Save-Editor"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "v*-win-x64-folder.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

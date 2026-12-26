@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "phosphor-ps3",
+  "name": "Phosphor",
+  "summary": "Switches between the two old television standards, 50 and 60 Hz",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1496437182,
+    "name": "kachisoft/Phosphor-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Phosphor-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

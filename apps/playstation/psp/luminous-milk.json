@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "luminous-milk",
+  "name": "Luminous Milk",
+  "summary": "Plays Milk inside a bag of milk, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1508104246,
+    "name": "nikita-crt/LuminousMilk"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The PC version of Milk inside a bag of milk",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fatxmount",
+  "name": "FATXMount",
+  "summary": "Opens an Xbox or Xbox 360 hard drive as a drive on Windows",
+  "category": "files",
+  "repository": {
+    "id": 1429037008,
+    "name": "imdantheboxman/FATXMount"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "FATXMount.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

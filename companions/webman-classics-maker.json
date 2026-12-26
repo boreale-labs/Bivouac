@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "webman-classics-maker",
+  "name": "webMAN Classics Maker",
+  "summary": "Makes shortcuts on the PS3's home menu for the user's own copies of games",
+  "category": "launchers",
+  "repository": {
+    "id": 158070195,
+    "name": "Roet-Ivar/Webman-Classics-Maker"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "webman-classics-maker_v*_win.zip"
+    }
+  ],
+  "needs": "webMAN MOD on the console",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

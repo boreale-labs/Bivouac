@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fallout1-ce-ps3",
+  "name": "Fallout 1 for PS3",
+  "summary": "New engine for Fallout, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1323279901,
+    "name": "akinozgen/fallout1-ce-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "fallout1-ce-ps3-hen.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The PC files of Fallout",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

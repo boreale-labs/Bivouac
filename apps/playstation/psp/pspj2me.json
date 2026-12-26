@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspj2me",
+  "name": "PSPJ2ME",
+  "summary": "Plays the Java games of old mobile phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1448859769,
+    "name": "alexletho/pspj2me"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

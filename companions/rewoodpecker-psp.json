@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rewoodpecker-psp",
+  "name": "reWoodpecker",
+  "summary": "Port of a Woody Woodpecker game, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1415729984,
+    "name": "wendersondiazx/reWoodpecker"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WoodyPSP-Studio*.zip"
+    }
+  ],
+  "needs": "The files of Woody Woodpecker: Escape from Buzz Buzzard Park",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

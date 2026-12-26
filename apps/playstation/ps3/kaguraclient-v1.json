@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kaguraclient-v1",
+  "name": "KaguraClient V1",
+  "summary": "Mod menu for Minecraft on the PS3",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 871628867,
+    "name": "azeydev/KaguraClient-V1-Source"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Kagura.Client.SPRX.V1.zip",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "Minecraft: PlayStation 3 Edition",
+  "reviewed": "2026-12-25"
+}

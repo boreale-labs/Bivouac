@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pee-esque-tree",
+  "name": "Pee Esque Tree",
+  "summary": "Finds the official updates of PS3 games, from a computer",
+  "category": "system",
+  "repository": {
+    "id": 1119098388,
+    "name": "aptonline/pee-esque-tree"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "pee-esque-tree_*_x64-setup.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "pee-esque-tree_*_aarch64.dmg"
+    },
+    {
+      "runs_on": "linux",
+      "file": "pee-esque-tree_*_amd64.AppImage"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

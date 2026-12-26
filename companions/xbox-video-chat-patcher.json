@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-video-chat-patcher",
+  "name": "Xbox Video Chat Patcher",
+  "summary": "Lets the first Xbox's Video Chat program use the PS2's EyeToy camera",
+  "category": "mods",
+  "repository": {
+    "id": 710383795,
+    "name": "ChaoticWolf/Xbox-Video-Chat-Patcher"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox_Video_Chat_Patcher_v*_Windows_64-bit.zip"
+    }
+  ],
+  "needs": "The Xbox Video Chat program and an EyeToy camera with an adapter",
+  "reviewed": "2026-12-26"
+}

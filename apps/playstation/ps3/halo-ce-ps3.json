@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "halo-ce-ps3",
+  "name": "Halo: CE for PS3",
+  "summary": "Port of Halo: Combat Evolved, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1437631104,
+    "name": "Mayo1970/halo-ce-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "halo_ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Xbox disc of Halo: Combat Evolved",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

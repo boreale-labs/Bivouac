@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "conversor-ps1-psp",
+  "name": "PS1 to EBOOT.PBP Converter",
+  "summary": "Turns PS1 discs into files for the PSP, with music and pictures",
+  "category": "files",
+  "repository": {
+    "id": 1506467502,
+    "name": "Lotruros/conversor-de-ps1-para-psp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "conversor.de.ps1.para.psp.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

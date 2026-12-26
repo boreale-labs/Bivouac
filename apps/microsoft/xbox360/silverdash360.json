@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "silverdash360",
+  "name": "Silverdash360",
+  "summary": "Home screen with covers, films, music and an FTP server",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "ftp-server",
+    "video-player",
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1441237633,
+    "name": "Digiex/Silverdash360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Silverdash360-Xbox360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-tools-kit",
+  "name": "PS3 Tools Kit",
+  "summary": "Shows the console's details, manages files and tests the controllers",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "file-manager",
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1448965560,
+    "name": "Dev-TheNorthFace/Ps3-Tools-Kit"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3ToolsKit.zip",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sonic-mania-xbox-builder",
+  "name": "Sonic Mania Xbox ISO Builder",
+  "summary": "Prepares Sonic Mania for the first Xbox, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1358459242,
+    "name": "HealthyMinmo/Sonic-Mania-Xbox-ISO-Builder"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Sonic.Mania.Xbox.Builder.Win64.zip"
+    }
+  ],
+  "needs": "The user's own copy of Sonic Mania",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

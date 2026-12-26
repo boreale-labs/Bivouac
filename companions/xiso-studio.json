@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "xiso-studio",
+  "name": "XISOStudio",
+  "summary": "Converts, checks and explores Xbox and Xbox 360 disc images",
+  "category": "files",
+  "repository": {
+    "id": 970427662,
+    "name": "purelogiccode/XISOStudio"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XISOStudio-*-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "XISOStudio-*-linux-x64.AppImage"
+    },
+    {
+      "runs_on": "macos",
+      "file": "XISOStudio-*-macos-arm64.dmg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

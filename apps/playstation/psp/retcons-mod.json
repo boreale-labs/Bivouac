@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "retcons-mod",
+  "name": "Retcon's Mod",
+  "summary": "Physics sandbox in the style of Garry's Mod, from the user's own games",
+  "category": "games",
+  "purposes": [
+    "sandbox-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1414926501,
+    "name": "retcon26/retcons-mod"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Garry's Mod, or of Half-Life 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

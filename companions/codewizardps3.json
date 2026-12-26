@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "codewizardps3",
+  "name": "CodeWizard PS3",
+  "summary": "Writes and reads the cheat codes of PS3 games",
+  "category": "mods",
+  "repository": {
+    "id": 35847205,
+    "name": "Dnawrkshp/CodeWizardPS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "CodeWizardPS3.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

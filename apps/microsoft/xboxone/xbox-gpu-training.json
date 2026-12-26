@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox-gpu-training",
+  "name": "Xbox GPU training",
+  "summary": "Trains very small language models on the console's graphics chip",
+  "category": "system",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1397756311,
+    "name": "gianlucamazza/xbox-gpu-training"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "XgpuE0_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series S",
+  "reviewed": "2026-12-26"
+}

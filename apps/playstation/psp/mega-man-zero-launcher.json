@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mega-man-zero-launcher",
+  "name": "Mega Man Zero launcher",
+  "summary": "Opens Mega Man Zero alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1502330768,
+    "name": "kitrift/mega-man-zero-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MegaManZero-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game Mega Man Zero",
+  "reviewed": "2026-12-25"
+}

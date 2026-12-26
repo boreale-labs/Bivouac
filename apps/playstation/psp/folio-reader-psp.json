@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "folio-reader-psp",
+  "name": "Folio Reader",
+  "summary": "Reads books, PDF documents and manga",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1502296175,
+    "name": "noco-not-found/PSP-street-reader"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FolioReader-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

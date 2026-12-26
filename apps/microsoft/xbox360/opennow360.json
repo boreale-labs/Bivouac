@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "opennow360",
+  "name": "OpenNOW for Xbox 360",
+  "summary": "Plays the games of a GeForce NOW account over the Internet",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1355083192,
+    "name": "ArchUserDesu/opennow360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "OpenNOW-Xbox360.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A GeForce NOW account",
+  "reviewed": "2026-12-26"
+}

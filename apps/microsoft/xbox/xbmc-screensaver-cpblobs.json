@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-cpblobs",
+  "name": "CpBlobs for XBMC4Xbox",
+  "summary": "CpBlobs screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976800891,
+    "name": "xbmc4xbox/screensaver.cpblobs"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.cpblobs-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

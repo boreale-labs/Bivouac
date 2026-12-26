@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "msx4ps3",
+  "name": "MSX4PS3",
+  "summary": "MSX, MSX2 and MSX2+ emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 1441562856,
+    "name": "theheroGAC/MSX4PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "MSX4PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

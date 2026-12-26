@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pocketwatch",
+  "name": "Pocketwatch",
+  "summary": "Saves any game at any moment and comes back to it",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1404264187,
+    "name": "semiloker/pocketwatch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pocketwatch-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "ARK-4 or ARK-5",
+  "reviewed": "2026-12-25"
+}

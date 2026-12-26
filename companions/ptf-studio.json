@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ptf-studio",
+  "name": "PTF Studio",
+  "summary": "Makes themes for the PSP",
+  "category": "themes",
+  "repository": {
+    "id": 1297375303,
+    "name": "S1implyBlue/PTF-Studio"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PTF_Studio*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

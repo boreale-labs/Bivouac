@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pspfunkin",
+  "name": "PSPFunkin",
+  "summary": "Port of Friday Night Funkin', a game of songs and arrows",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 525908541,
+    "name": "UNSTOP4BLE/PSPFunkin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspfunkin.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

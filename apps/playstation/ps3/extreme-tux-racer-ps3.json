@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "extreme-tux-racer-ps3",
+  "name": "Extreme Tux Racer for PS3",
+  "summary": "Slides down snowy slopes with Tux the penguin",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1319296178,
+    "name": "tpolasek/extreme_tux_racer_ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "etr.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

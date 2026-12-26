@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-playlist-maker",
+  "name": "PSP Playlist Maker",
+  "summary": "Writes playlists for the music kept on the console",
+  "category": "media",
+  "repository": {
+    "id": 1044402118,
+    "name": "Saitolai/psp-playlist-maker"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSP_Playlist_Maker_v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ctrnativepsp",
+  "name": "Crash Team Racing for PSP",
+  "summary": "Port of Crash Team Racing, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1507750495,
+    "name": "dadcapgamer/ctrNativePSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CTRNativePSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The PlayStation disc of Crash Team Racing",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

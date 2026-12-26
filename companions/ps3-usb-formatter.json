@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps3-usb-formatter",
+  "name": "PS3 USB Formatter",
+  "summary": "Prepares USB drives and splits big packages for the PS3",
+  "category": "files",
+  "repository": {
+    "id": 1481694388,
+    "name": "HydraBoss9889/ps3-usb-formatter"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3_USB_Formatter_v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

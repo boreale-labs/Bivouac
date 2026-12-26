@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dualsense-ps3",
+  "name": "DualSense PS3",
+  "summary": "Plays the PS3 with the controllers of the PS4 and the PS5",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1414734240,
+    "name": "domyno6773/DualSense-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "DualSense-PS3-v*.zip",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

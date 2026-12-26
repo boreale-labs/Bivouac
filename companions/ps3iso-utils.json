@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps3iso-utils",
+  "name": "PS3ISO utilities",
+  "summary": "Makes, splits, patches and opens the images of the user's own discs",
+  "category": "files",
+  "repository": {
+    "id": 194434098,
+    "name": "bucanero/ps3iso-utils"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3iso-*-Win64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps3iso-*-macos.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ps3iso-*-ubuntu.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

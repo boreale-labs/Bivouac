@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "procfw-chn",
+  "name": "PRO CFW in Chinese",
+  "summary": "Opens the PSP to homebrew, with menus in Chinese",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 32254688,
+    "name": "hz86/procfw-chn"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PRO-C*.CHN.7z",
+      "kind": "pbp"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

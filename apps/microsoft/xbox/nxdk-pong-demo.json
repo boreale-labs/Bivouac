@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdk-pong-demo",
+  "name": "nxdk Pong",
+  "summary": "Very simple version of Pong",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 366673740,
+    "name": "schroffl/nxdk-pong-demo"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "nxdk-pong-demo.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

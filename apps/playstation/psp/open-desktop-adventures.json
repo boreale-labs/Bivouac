@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "open-desktop-adventures",
+  "name": "Open Desktop Adventures",
+  "summary": "New engine for the Indiana Jones and Yoda Stories desktop games",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1198258913,
+    "name": "sergiou87/open-desktop-adventures"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "open-desktop-adventures-v*-psp.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "vita",
+      "file": "open-desktop-adventures-v*-vita.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "switch",
+      "file": "open-desktop-adventures-v*-switch.nro"
+    }
+  ],
+  "needs": "The files of one of the two games",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

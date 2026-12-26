@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cube-360",
+  "name": "Cube",
+  "summary": "Small game about a cube, made while learning to make games",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 294548002,
+    "name": "joojoooo/Cube"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Cube_*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

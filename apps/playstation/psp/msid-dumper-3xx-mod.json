@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "msid-dumper-3xx-mod",
+  "name": "MSID Dumper 3.XX MOD",
+  "summary": "Saves the number of a memory card",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 265488017,
+    "name": "ErikPshat/MSID-Dumper-3.XX-MOD"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MSID.Dumper.3.XX.MOD.ENG.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

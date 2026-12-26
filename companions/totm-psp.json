@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "totm-psp",
+  "name": "Tomb of the Mask PSP",
+  "summary": "Builds a PSP version of Tomb of the Mask from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1493860860,
+    "name": "entitybtw/totm-psp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "totm-builder.exe"
+    }
+  ],
+  "needs": "The phone game Tomb of the Mask, or Tomb of the Mask: Color",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

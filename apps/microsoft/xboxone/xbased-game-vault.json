@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbased-game-vault",
+  "name": "Game Vault: xbased",
+  "summary": "Second emulator of the first Xbox for Game Vault, in test",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1483996966,
+    "name": "skitzellez/xbased-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xbasedForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and Game Vault",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspeabattle",
+  "name": "PSPeaBattle",
+  "summary": "Finds and sinks the other side's ships",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1208869004,
+    "name": "bubblechuk/PSPeaBattle"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPeaBattle.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tokyo-drift-save-editor",
+  "name": "Tokyo Drift Editor",
+  "summary": "Changes the saves of the PSP game The Fast and the Furious",
+  "category": "saves",
+  "repository": {
+    "id": 1457147291,
+    "name": "GFreddyworkz/The-Fast-and-The-Furious-Tokyo-Drift-Editor"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "web",
+      "file": "tokyo_drift_save_editor_v*.html"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "slimevolley-xbox",
+  "name": "Slime Volley",
+  "summary": "Volleyball between slimes, for up to four players",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1425914163,
+    "name": "ZacharyLeahan/slimevolley-nxdk"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "slimevolley-nxdk-test.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

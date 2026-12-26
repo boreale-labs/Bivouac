@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-video-prep",
+  "name": "PSP Video Prep",
+  "summary": "Converts videos to files the console plays, with their pictures",
+  "category": "media",
+  "repository": {
+    "id": 1467303785,
+    "name": "beckerd/PSP-Video-Prep"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "PSP.Video.Prep.v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

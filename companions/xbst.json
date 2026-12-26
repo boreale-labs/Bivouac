@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xbst",
+  "name": "XBST",
+  "summary": "Keeps the music of the first Xbox the same as on a computer",
+  "category": "media",
+  "repository": {
+    "id": 1028583746,
+    "name": "LoicBersier/xbst"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xbst.x86_64.windows.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "xbst.x86_64.linux"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

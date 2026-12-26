@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "repackinator",
+  "name": "Repackinator",
+  "summary": "Sorts, shrinks and converts the user's disc images for the first Xbox",
+  "category": "files",
+  "repository": {
+    "id": 498391861,
+    "name": "Team-Resurgent/Repackinator"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Repackinator.UI-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Repackinator.UI-linux-x64.tar"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Repackinator.UI-osx-arm64.tar"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

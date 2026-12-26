@@ -132,7 +132,11 @@ class Issues(unittest.TestCase):
         for name, asked, console, kind in (("lamp.cia", "Nintendo 3DS", "n3ds", "cia"), ("lamp.zip", "Nintendo 3DS", "n3ds", "3dsx"),
                                            ("lamp.nds", "Nintendo DS", "nds", "nds"), ("lamp.dsi", "Nintendo DS", "nds", "nds"),
                                            ("lamp.wuhb", "Nintendo Wii U", "wiiu", "wuhb"), ("lamp.elf", "Nintendo Wii U", "wiiu", "hbl"), ("lamp.zip", "Nintendo Wii U", "wiiu", "rpx"),
-                                           ("lamp.elf", "Nintendo Wii", "wii", "dol"), ("lamp.wad", "Nintendo Wii", "wii", "wad")):
+                                           ("lamp.elf", "Nintendo Wii", "wii", "dol"), ("lamp.wad", "Nintendo Wii", "wii", "wad"),
+                                           ("EBOOT.PBP", "PlayStation Portable", "psp", "pbp"), ("lamp.zip", "PlayStation Portable", "psp", "pbp"), ("lamp.prx", "PlayStation Portable", "psp", "prx"),
+                                           ("lamp.zip", "Xbox", "xbox", "xbe"), ("lamp.iso", "Xbox", "xbox", "iso"), ("lamp.xex", "Xbox 360", "xbox360", "xex"), ("lamp.elf32", "Xbox 360", "xbox360", "xenon"),
+                                           ("lamp.msixbundle", "Xbox One or Series", "xboxone", "msix"), ("lamp.zip", "Xbox One or Series", "xboxone", "msix"),
+                                           ("lamp.pkg", "PlayStation 3", "ps3", "pkg"), ("lamp.zip", "PlayStation 3", "ps3", "pkg"), ("lamp.sprx", "PlayStation 3", "ps3", "sprx")):
             self.releases = [release(name)]
             sheet = self.sheet(self.proposed(CONSOLE=asked))
             self.assertEqual(sheet["files"], [{"console": console, "file": name, "kind": kind}])

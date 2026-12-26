@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "uwpdumperxbox",
+  "name": "UWPDumperXbox",
+  "summary": "Copies the installed programs of an Xbox One or Series, without their encryption",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1466914652,
+    "name": "cornairv/UWPDumperXbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "UWPDumperXbox.xml",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Collateral Damage exploit",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

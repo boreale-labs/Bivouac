@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "littlebigpatcher",
+  "name": "LittleBigPatcher",
+  "summary": "Connects LittleBigPlanet to servers kept by its players",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 942258187,
+    "name": "LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "LittleBigPatcher-for-Custom-Servers-PS3-Homebrew.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "LittleBigPlanet, installed on the console",
+  "reviewed": "2026-12-25"
+}

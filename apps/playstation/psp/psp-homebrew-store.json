@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-homebrew-store",
+  "name": "PSP Homebrew Store",
+  "summary": "Store of free homebrew, checked by a signature",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1422409495,
+    "name": "DarkendSun/PSP-Homebrew-Store"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "HBSTORE.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

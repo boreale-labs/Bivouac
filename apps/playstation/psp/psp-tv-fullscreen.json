@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-tv-fullscreen",
+  "name": "PSP TV Fullscreen",
+  "summary": "Fills the television's screen with PSP games, without the black borders",
+  "category": "overlays",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1449234743,
+    "name": "mayuta212/PSP-TV-Fullscreen"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPTVFullscreen.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK-5 custom firmware and a video cable",
+  "reviewed": "2026-12-25"
+}

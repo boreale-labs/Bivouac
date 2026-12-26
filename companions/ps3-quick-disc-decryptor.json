@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-quick-disc-decryptor",
+  "name": "PS3 Quick Disc Decryptor",
+  "summary": "Decrypts the images of the user's own PS3 discs, in a window",
+  "category": "files",
+  "repository": {
+    "id": 854654715,
+    "name": "ElektroStudios/PS3-Quick-Disc-Decryptor"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3QDD-*-windows-x64.zip"
+    }
+  ],
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps3mca-tool",
+  "name": "ps3mca tool",
+  "summary": "Reads PS2 memory cards on a computer, with the PS3's adapter",
+  "category": "saves",
+  "repository": {
+    "id": 1032033934,
+    "name": "israpps/ps3mca_tool"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3mca.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

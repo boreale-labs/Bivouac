@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rsxkit",
+  "name": "rsxkit",
+  "summary": "Shows what a drawing library made for the PS3 can do",
+  "category": "media",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 1421123781,
+    "name": "ricowp81/rsxkit"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "rsxkit-demo-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

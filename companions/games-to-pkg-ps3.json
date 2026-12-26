@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "games-to-pkg-ps3",
+  "name": "GAMES TO PKG PS3",
+  "summary": "Turns the user's own PS1, PS2 and older games into PS3 packages",
+  "category": "files",
+  "repository": {
+    "id": 1497416668,
+    "name": "SKZEZO-KSA/GAMES-TO-PKG-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GAMES-TO-PKG-PS3-Windows.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

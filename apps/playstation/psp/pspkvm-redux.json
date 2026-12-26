@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspkvm-redux",
+  "name": "PSPKVM Redux",
+  "summary": "Plays the Java games of old mobile phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1309280918,
+    "name": "Glospers/PSPKVM_REDUX"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPKVM-REDUX-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

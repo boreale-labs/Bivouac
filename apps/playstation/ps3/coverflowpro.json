@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "coverflowpro",
+  "name": "Cover Flow Pro",
+  "summary": "Shows the user's own copies of games on a shelf in 3D",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1483522019,
+    "name": "Swaggheavyy/CoverFlowPro"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "coverflowpro.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

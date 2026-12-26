@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspsky",
+  "name": "PSPSky",
+  "summary": "Reads and writes Bluesky messages",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1313297526,
+    "name": "tohu-sand/PSPSky"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPSky-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Bluesky account",
+  "reviewed": "2026-12-25"
+}

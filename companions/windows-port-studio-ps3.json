@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "windows-port-studio-ps3",
+  "name": "Windows Port Studio to PS3",
+  "summary": "Helps programmers bring Windows programs to the PS3",
+  "category": "system",
+  "repository": {
+    "id": 1491371447,
+    "name": "Gajhsisbsi/Windows-Port-Studio-to-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "WPS3v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

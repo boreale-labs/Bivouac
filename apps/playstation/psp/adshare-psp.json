@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "adshare-psp",
+  "name": "ADShare",
+  "summary": "Sends files from a PSP to another, without the Internet",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1377648953,
+    "name": "wendersondiazx/PSP-ADShare"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ADSHARE.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "Its author stopped working on it, and advises ADShare++.",
+  "reviewed": "2026-12-25"
+}

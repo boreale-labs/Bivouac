@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vector-psp",
+  "name": "Vector-06C for PSP",
+  "summary": "Emulator of the Soviet computer Vector-06C",
+  "category": "emulators",
+  "repository": {
+    "id": 1380265822,
+    "name": "escoman/vector-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "VECTOR06C-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-symlink",
+  "name": "PSP-Symlink",
+  "summary": "Lets a file of the memory card stand for another",
+  "category": "system",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1257184011,
+    "name": "Wyped/PSP-Symlink"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-Symlink-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "komi-tube",
+  "name": "komi-tube",
+  "summary": "Finds and plays YouTube videos",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1379135804,
+    "name": "kouminiku-9900/komi-tube"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "komi-tube.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "zarmanager",
+  "name": "ZarManager",
+  "summary": "Extracts and compresses the user's Xbox 360 disc images",
+  "category": "files",
+  "repository": {
+    "id": 1337839359,
+    "name": "dfdx047/ZarManager"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ZarManager-*-Windows.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ZarManager-*.AppImage"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ZarManager-*-macOS.dmg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psptools-xfn10x",
+  "name": "PSPTools",
+  "summary": "Manages games, plugins and files of a PSP from a computer",
+  "category": "files",
+  "repository": {
+    "id": 1035035807,
+    "name": "xFN10x/PSPTools"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSPTools-windows-latest-*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PSPTools-ubuntu-latest-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

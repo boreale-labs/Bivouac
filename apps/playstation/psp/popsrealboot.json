@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "popsrealboot",
+  "name": "POPS realboot",
+  "summary": "Shows the PlayStation's own start screen before its games",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1163838338,
+    "name": "qberty1337/popsrealboot"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pops-realboot.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

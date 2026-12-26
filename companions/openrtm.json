@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openrtm",
+  "name": "OpenRTM",
+  "summary": "Manages the games, profiles and files of a modified console, over the network",
+  "category": "system",
+  "repository": {
+    "id": 1351039894,
+    "name": "Avexiis/OpenRTM"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OpenRTM_Launcher.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "openrtm"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

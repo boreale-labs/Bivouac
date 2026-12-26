@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psasps3hooks",
+  "name": "PSAS PS3 Hooks",
+  "summary": "Base to write mods for PlayStation All-Stars Battle Royale",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 875364194,
+    "name": "pschap/PsasPs3Hooks"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PsasPs3Hooks.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "PlayStation All-Stars Battle Royale",
+  "reviewed": "2026-12-25"
+}

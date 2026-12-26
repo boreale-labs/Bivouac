@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps3mca-suite",
+  "name": "PS3MCA Suite",
+  "summary": "Manages PS1 and PS2 memory cards on a computer, with the PS3's adapter",
+  "category": "saves",
+  "repository": {
+    "id": 1480136387,
+    "name": "3xHelix/ps3mca-suite"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3MCA-Suite-*-windows-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

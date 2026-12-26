@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xiso-harbor",
+  "name": "Xiso Harbor",
+  "summary": "Opens Xbox and Xbox 360 disc images on a Mac",
+  "category": "files",
+  "repository": {
+    "id": 1424052897,
+    "name": "Morteza-ap/xiso-harbor"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "Xiso-Harbor-macOS-arm64.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

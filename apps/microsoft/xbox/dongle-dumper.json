@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dongle-dumper",
+  "name": "Dongle Dumper",
+  "summary": "Copies the program held in the remote control receiver of the DVD kit",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 369154857,
+    "name": "Ryzee119/Dongle_Dumper"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Xbox DVD Movie Playback Kit",
+  "reviewed": "2026-12-26"
+}

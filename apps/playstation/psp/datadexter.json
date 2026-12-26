@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "datadexter",
+  "name": "DataDexter",
+  "summary": "Measures the speed of the memory card",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1113435769,
+    "name": "PSP-Archive/DataDexter"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DataDexter.7z",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

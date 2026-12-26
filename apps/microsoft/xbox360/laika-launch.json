@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "laika-launch",
+  "name": "LAIKA Launch",
+  "summary": "Home screen in the console's own style, with games, media and temperatures",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "game-picker"
+  ],
+  "repository": {
+    "id": 1490682049,
+    "name": "ErickaguirreD/LaikaLaunch"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "LAIKA.Launch-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

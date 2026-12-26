@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-battery",
+  "name": "psp-battery",
+  "summary": "Shows the temperature of the battery",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 342315773,
+    "name": "inthecatsdreams/psp-battery"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

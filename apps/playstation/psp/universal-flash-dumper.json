@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "universal-flash-dumper",
+  "name": "Universal Flash Dumper",
+  "summary": "Saves the system files of the user's own PSP",
+  "category": "system",
+  "repository": {
+    "id": 743708946,
+    "name": "PSP-Archive/Universal-Flash-Dumper"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "universal_flash_dumper_signed.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

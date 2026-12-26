@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lme-3",
+  "name": "LME-3",
+  "summary": "Opens the PSP to homebrew, after the LME system of old",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1382310834,
+    "name": "PSP-Arkfive/LME-3"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "LME-3.zip",
+      "kind": "pbp"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pocketfin",
+  "name": "pocketfin",
+  "summary": "Plays the films and music of the user's own Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1348510724,
+    "name": "CidVonHighwind/pocketfin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pocketfin-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

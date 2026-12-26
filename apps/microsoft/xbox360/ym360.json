@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ym360",
+  "name": "ym360",
+  "summary": "Plays the music of Yandex Music",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1498153822,
+    "name": "Akyla1337/ym360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "ym360-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A Yandex Music account",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-homebrew-shop",
+  "name": "PSP Homebrew Shop",
+  "summary": "Store of homebrew for the PSP",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 272271192,
+    "name": "noche-x/psp-homebrew-shop"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP.Homebrew.Shop.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

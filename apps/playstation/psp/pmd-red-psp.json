@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pmd-red-psp",
+  "name": "Red Rescue Team for PSP",
+  "summary": "Port of Pokémon Mystery Dungeon: Red Rescue Team, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1505466651,
+    "name": "Linkyrex/pmd-red-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pmd-red-psp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game Pokémon Mystery Dungeon: Red Rescue Team",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

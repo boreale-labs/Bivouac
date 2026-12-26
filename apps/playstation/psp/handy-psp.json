@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "handy-psp",
+  "name": "Handy",
+  "summary": "Atari Lynx emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 194479270,
+    "name": "8bitpsp/handy"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "handy-?.??.?.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rock-band-3-deluxe",
+  "name": "Rock Band 3 Deluxe",
+  "summary": "Adds options, looks and corrections to Rock Band 3",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 446135884,
+    "name": "hmxmilohax/rock-band-3-deluxe"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "RB3DX-PS3.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Rock Band 3 for the PS3",
+  "reviewed": "2026-12-25"
+}

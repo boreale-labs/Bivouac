@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dmc3psp",
+  "name": "DMC3 PSP Port",
+  "summary": "Builds a PSP version of Devil May Cry 3 from the user's own disc",
+  "category": "games",
+  "repository": {
+    "id": 1448789947,
+    "name": "tonykastaneda/dmc3psp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "dmc3psp-installer-*.zip"
+    }
+  ],
+  "needs": "The American PS2 disc of Devil May Cry 3 Special Edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

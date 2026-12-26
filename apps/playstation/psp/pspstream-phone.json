@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspstream-phone",
+  "name": "PSP Stream",
+  "summary": "Plays on the PSP a game that runs on a phone",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1494970295,
+    "name": "vanagoncafe/pspstream"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPStream-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "An Android phone with its app",
+  "reviewed": "2026-12-25"
+}

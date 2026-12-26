@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fnf-gmcell-engine",
+  "name": "FNF GMCell Engine",
+  "summary": "Early remake of Friday Night Funkin', left as it is by its author",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1107129788,
+    "name": "AcidPS3-Project/FNFPS3Engine.gmx"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "FNF-GMCell-Engine-Ver-*-FIX.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

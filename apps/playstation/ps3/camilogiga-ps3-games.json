@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "camilogiga-ps3-games",
+  "name": "PS3 games",
+  "summary": "Small games such as Pong, to pick from its page",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1458282771,
+    "name": "camilogiga/ps3-games"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "rano.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

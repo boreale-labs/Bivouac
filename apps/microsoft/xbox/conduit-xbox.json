@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "conduit-xbox",
+  "name": "Conduit",
+  "summary": "FTP server with a status screen in the console's own style",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1467058899,
+    "name": "heinrichchristopher/conduit"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Conduit.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

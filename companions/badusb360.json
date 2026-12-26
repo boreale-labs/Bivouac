@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "badusb360",
+  "name": "BadUSB360",
+  "summary": "Prepares a USB drive that puts the console in its factory mode",
+  "category": "system",
+  "repository": {
+    "id": 1074496571,
+    "name": "eh1oy/BadUSB360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BadUSB360.exe"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "niwpsptopc",
+  "name": "niwPSPtoPC",
+  "summary": "Turns the console into a controller for a computer, by cable or Wi-Fi",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1316349460,
+    "name": "zxkrizz/niwPSPtoPC"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "niwPSPtoPC-v*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a Windows computer",
+  "reviewed": "2026-12-25"
+}

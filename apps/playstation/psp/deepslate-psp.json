@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "deepslate-psp",
+  "name": "Deepslate",
+  "summary": "Minecraft for phones on PSP, with blocks of the newer versions",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1350628551,
+    "name": "0443n/Deepslate"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Deepslate-latest.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

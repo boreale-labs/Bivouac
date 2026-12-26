@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3gba",
+  "name": "ps3gba",
+  "summary": "Game Boy Advance emulator for up to four players on one television",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1443540918,
+    "name": "Khoxle21/ps3gba"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3gba-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

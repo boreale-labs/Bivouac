@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "outrunners-psp",
+  "name": "OutRunners for PSP",
+  "summary": "Port of the arcade game OutRunners, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1508935570,
+    "name": "fraaaaa4/outrunners-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of the arcade game OutRunners",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

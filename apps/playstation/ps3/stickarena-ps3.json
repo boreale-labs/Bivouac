@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stickarena-ps3",
+  "name": "Stick Arena",
+  "summary": "Four stick figures fight in small arenas",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1509522807,
+    "name": "abasyta/StickFight-PS3-Port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "StickArena-build13.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

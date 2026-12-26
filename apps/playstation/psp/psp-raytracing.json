@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-raytracing",
+  "name": "psp-raytracing",
+  "summary": "Computes pictures of spheres by following each ray of light",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1358341907,
+    "name": "Charlie-Cronin/psp-raytracing"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pxjs",
+  "name": "PXJS",
+  "summary": "Runs JavaScript programs, in very little memory",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1395765641,
+    "name": "hexplus/pxjs"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pxjs-*-psp-runner.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

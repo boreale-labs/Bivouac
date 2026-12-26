@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vlaunchself",
+  "name": "vLaunchSELF",
+  "summary": "Finds programs on the disk or a USB drive, and starts them",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1337556243,
+    "name": "VTSTech/vLaunchSELF"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "vLaunchSELF.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

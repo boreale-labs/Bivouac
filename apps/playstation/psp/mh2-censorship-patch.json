@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mh2-censorship-patch",
+  "name": "Manhunt 2 Censorship Patch",
+  "summary": "Removes the blur from the scenes of Manhunt 2",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 442509899,
+    "name": "ermaccer/Manhunt2.CensorshipPatch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MH2CensorshipPatch.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The PSP game Manhunt 2, for adults",
+  "reviewed": "2026-12-25"
+}

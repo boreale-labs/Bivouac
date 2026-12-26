@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cspsp",
+  "name": "CSPSP",
+  "summary": "Shooter seen from above, to play with others",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 6846752,
+    "name": "kevinbchen/cspsp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "cspsp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

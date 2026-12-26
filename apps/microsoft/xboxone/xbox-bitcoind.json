@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox-bitcoind",
+  "name": "xbox_bitcoind",
+  "summary": "Keeps a light copy of the Bitcoin network, and shows its progress",
+  "category": "network",
+  "purposes": [
+    "cryptocurrency"
+  ],
+  "repository": {
+    "id": 1317684389,
+    "name": "gianlucamazza/xbox_bitcoind"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xbox_bitcoind_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

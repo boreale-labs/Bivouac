@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rocketman-psp",
+  "name": "Rocketman",
+  "summary": "Small platform game about a singer in space",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 491447028,
+    "name": "JamaicaNater/RocketManPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RocketMan*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

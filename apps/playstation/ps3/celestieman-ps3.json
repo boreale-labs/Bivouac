@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "celestieman-ps3",
+  "name": "CelestieMan MOD",
+  "summary": "Installs and manages homebrew, at an early stage",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1507720637,
+    "name": "Reaccionador2Jeje/CelestieMAN-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "celestieman.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

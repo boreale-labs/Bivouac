@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xecli-xellfetch",
+  "name": "XeCLI XellFetch",
+  "summary": "Sends the console's internal memory and its key to a computer, for a backup",
+  "category": "system",
+  "repository": {
+    "id": 1191244584,
+    "name": "xecli/XeCLI-XellFetch"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XeCLI-XellFetch.zip",
+      "kind": "data"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

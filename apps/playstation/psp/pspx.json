@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspx",
+  "name": "PSPX",
+  "summary": "Runs programs written in JavaScript",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "demo"
+  ],
+  "repository": {
+    "id": 1395798298,
+    "name": "hexplus/pspx"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspx-*-examples.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

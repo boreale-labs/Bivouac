@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps3sx2",
+  "name": "PS3SX2",
+  "summary": "Starts the user's own copies of PS2 games, with covers",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1428984813,
+    "name": "akyelufukhan/PS3SX2"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3sx2.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

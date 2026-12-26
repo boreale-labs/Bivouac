@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neon-lounge-ps3",
+  "name": "Neon Lounge",
+  "summary": "Plays music with moving pictures",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1455832512,
+    "name": "richard1222/PS3-Music-Visualizers"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "NeonLounge-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

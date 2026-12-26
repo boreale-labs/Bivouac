@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "smsplus-psp",
+  "name": "SMS Plus",
+  "summary": "Master System and Game Gear emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 194478711,
+    "name": "8bitpsp/smsplus"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "smsplus-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

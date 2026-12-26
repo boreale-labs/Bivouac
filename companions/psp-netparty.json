@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-netparty",
+  "name": "PSP NetParty",
+  "summary": "Plays the PSP's local games with distant friends",
+  "category": "network",
+  "repository": {
+    "id": 1263672,
+    "name": "ryroniq/PSP-NetParty"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PspNetParty-*-win64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

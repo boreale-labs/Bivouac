@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "getkey-zefie",
+  "name": "getkey",
+  "summary": "Saves the key of the disc in the drive, to read one's own copy",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 148276084,
+    "name": "zefie/getkey_gameos_zefie"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "getkey_zefie.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-25"
+}

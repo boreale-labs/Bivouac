@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspdx",
+  "name": "PSPDX",
+  "summary": "Finds, installs and updates PSP homebrew on the console",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1371138955,
+    "name": "chriopter/pspdx-app"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspdx.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

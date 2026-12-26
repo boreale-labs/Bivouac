@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "quake2-ps3",
+  "name": "Yamagi Quake II",
+  "summary": "Port of Quake II, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 607672789,
+    "name": "bucanero/quake2-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "yq2ps3.self.zip",
+      "kind": "self"
+    }
+  ],
+  "needs": "The files of Quake II",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

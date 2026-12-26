@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspvice",
+  "name": "PSPVICE",
+  "summary": "Commodore 64 emulator, continued",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 171959956,
+    "name": "rsn8887/pspvice"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspvice_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

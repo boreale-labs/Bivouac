@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "devlink-xbox",
+  "name": "DevLink",
+  "summary": "Manages from a computer a console in Developer Mode",
+  "category": "system",
+  "repository": {
+    "id": 1486267200,
+    "name": "raze-raptor/DevLink"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "DevLink-*-win-x64-portable.zip"
+    }
+  ],
+  "needs": "A console in Developer Mode",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "storestation",
+  "name": "StoreStation",
+  "summary": "Store of apps and plugins for the PSP",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1024880370,
+    "name": "StoreStation/StoreStation"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

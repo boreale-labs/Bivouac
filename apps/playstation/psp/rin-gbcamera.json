@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rin-gbcamera",
+  "name": "RIN with Game Boy Camera",
+  "summary": "Game Boy emulator that takes Game Boy Camera pictures",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1330103888,
+    "name": "beckerd/psp_rin_gbcam"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RIN_GBCamera_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The PSP's Go!Cam camera",
+  "reviewed": "2026-12-25"
+}

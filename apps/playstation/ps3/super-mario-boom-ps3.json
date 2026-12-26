@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "super-mario-boom-ps3",
+  "name": "Super Mario Boom for PS3",
+  "summary": "Port of a fan game where Mario jumps between explosions",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 861880202,
+    "name": "DropSonic0/Super-Mario-Boom--PS3-Port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Super.Mario.Boom.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

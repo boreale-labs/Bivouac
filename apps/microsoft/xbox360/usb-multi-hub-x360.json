@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "usb-multi-hub-x360",
+  "name": "USB Multi Hub X360",
+  "summary": "Three USB plugins in one: controllers, sound and the Xbox wireless adapter",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "volume"
+  ],
+  "repository": {
+    "id": 1468627751,
+    "name": "FirmshiftLabs/USB-Multi-Hub-X360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "USB_MULTI_HUB_X360.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

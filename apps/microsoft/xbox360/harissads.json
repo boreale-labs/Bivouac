@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "harissads",
+  "name": "HarissaDS",
+  "summary": "Plays Nintendo DS games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1487472854,
+    "name": "kernel64/HarissaDS"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "HarissaDS-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

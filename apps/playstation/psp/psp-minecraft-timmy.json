@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp-minecraft-timmy",
+  "name": "Minecraft PSP",
+  "summary": "Builds with blocks in a world made for the PSP",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 313728727,
+    "name": "TimmyTurner51/PSP-Minecraft"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MCPSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

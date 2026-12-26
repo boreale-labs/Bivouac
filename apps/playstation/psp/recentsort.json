@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "recentsort",
+  "name": "RecentSort",
+  "summary": "Keeps the games played last at the top of the list",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1497153887,
+    "name": "Lolight2/RecentSort"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RecentSort-0.4.0-rc6.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

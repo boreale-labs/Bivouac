@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psx2psp-enhanced",
+  "name": "PSX2PSP Enhanced",
+  "summary": "Turns PS1 discs into files for the PSP, with their pictures",
+  "category": "files",
+  "repository": {
+    "id": 1328069899,
+    "name": "Zushikina-kun/PSX2PSP-Enhanced"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSX2PSP_Enhanced_v*_Windows_x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

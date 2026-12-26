@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "keystester-psp",
+  "name": "Keys Tester",
+  "summary": "Shows the code of every button",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 944814728,
+    "name": "PSP-Archive/keysTester"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "KeysTester_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

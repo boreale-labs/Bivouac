@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pulsedash",
+  "name": "Pulse Dash",
+  "summary": "Jumps and flies in time with the music, up to the end of each level",
+  "category": "games",
+  "purposes": [
+    "rhythm-game",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1402312200,
+    "name": "dwzg/pulsedash"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pulsedash-v*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

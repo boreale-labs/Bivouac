@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wii64-ps3",
+  "name": "wii64-ps3",
+  "summary": "First trial of a Nintendo 64 emulator on the PS3",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 261693079,
+    "name": "emukidid/wii64-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps364_gln64_basictest.7z",
+      "kind": "self"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

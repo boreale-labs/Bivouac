@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "moddeck",
+  "name": "ModDeck",
+  "summary": "Manages mods for the PS3, PS4 and Xbox 360 from a computer",
+  "category": "mods",
+  "repository": {
+    "id": 1475483823,
+    "name": "alyxdeburca/moddeck"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "moddeck-*-linux-mono.tar.gz"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "safe-exit",
+  "name": "Safe Exit",
+  "summary": "Leaves Developer Mode in one press",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 382840211,
+    "name": "Dantes-Dungeon/safe-exit"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SafeExitRelease.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-photo-organizer",
+  "name": "PSP Photo Organizer",
+  "summary": "Sorts the pictures of a folder so that the console shows them in order",
+  "category": "media",
+  "repository": {
+    "id": 1060516671,
+    "name": "CesarR70/PSP-Photo-Organizer_MacOS"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "PSP.Photo.Organizer-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

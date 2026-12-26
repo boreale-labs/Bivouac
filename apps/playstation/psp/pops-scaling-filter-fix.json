@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pops-scaling-filter-fix",
+  "name": "POPS Scaling Filter Fix",
+  "summary": "Sharpens PlayStation games on a television",
+  "category": "overlays",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1436239105,
+    "name": "mayuta212/POPS-Scaling-Filter-Fix"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PopsScaleFilter.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP-3000 with the ARK-5 custom firmware and a video cable",
+  "reviewed": "2026-12-25"
+}

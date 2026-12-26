@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "battlegrounds3",
+  "name": "Battlegrounds 3",
+  "summary": "Tank battles in 3D",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 86209264,
+    "name": "xfacter/battlegrounds3"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "bg3-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

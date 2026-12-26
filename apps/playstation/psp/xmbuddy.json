@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xmbuddy",
+  "name": "XMBuddy",
+  "summary": "Shows a small animated character over the console's menu",
+  "category": "overlays",
+  "purposes": [
+    "desktop-pets"
+  ],
+  "repository": {
+    "id": 1302726018,
+    "name": "StefanTsonev/XMBuddy"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "xmbuddy.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

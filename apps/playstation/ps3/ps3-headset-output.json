@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3-headset-output",
+  "name": "PS3 Headset Output",
+  "summary": "Plays every sound of the console in a USB headset",
+  "category": "media",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1510540035,
+    "name": "MrPrinceYL/PS3-Headset-Output"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "headset_output_v*.zip",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "A USB headset",
+  "reviewed": "2026-12-25"
+}

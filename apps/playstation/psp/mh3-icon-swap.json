@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mh3-icon-swap",
+  "name": "mh3-icon-swap",
+  "summary": "Shows the right buttons in Monster Hunter Portable 3rd when X and O are swapped",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1510109667,
+    "name": "Linkyrex/mh3-icon-swap"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mh3icons.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

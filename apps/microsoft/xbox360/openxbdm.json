@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openxbdm",
+  "name": "OpenXBDM",
+  "summary": "Lets a computer's tools look into the console and its files",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1437226463,
+    "name": "rovyn-win/OpenXBDM"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xbdm.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

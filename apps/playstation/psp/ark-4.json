@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ark-4",
+  "name": "ARK-4",
+  "summary": "Custom firmware for the PSP and the PSP inside a PS Vita, before ARK-5",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 328409372,
+    "name": "PSP-Archive/ARK-4"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ARK4.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "Its authors moved to ARK-5, and keep this one for reference.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

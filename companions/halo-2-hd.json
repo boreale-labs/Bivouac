@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "halo-2-hd",
+  "name": "Halo 2 HD",
+  "summary": "Adds high definition to the user's own copy of Halo 2",
+  "category": "mods",
+  "repository": {
+    "id": 771928699,
+    "name": "grimdoomer/Halo-2-HD"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Halo2_HD_*.zip"
+    }
+  ],
+  "needs": "The Xbox game Halo 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

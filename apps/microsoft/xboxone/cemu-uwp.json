@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cemu-uwp",
+  "name": "Cemu UWP",
+  "summary": "Wii U emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1119712987,
+    "name": "danprice142/Cemu-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Cemu_*.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

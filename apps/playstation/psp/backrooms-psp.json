@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "backrooms-psp",
+  "name": "Backrooms PSP",
+  "summary": "Finds a way out of endless empty rooms",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1330844036,
+    "name": "Zerd0n/backrooms-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Backrooms-PSP-Rebuilt-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

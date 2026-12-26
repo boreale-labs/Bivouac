@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "grannys-bloodbath",
+  "name": "Granny's Bloodbath",
+  "summary": "A grandmother fights zombies",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 74385922,
+    "name": "dsaltares/grannys-bloodbath"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "grannysbloodbath-*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

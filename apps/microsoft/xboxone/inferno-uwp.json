@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "inferno-uwp",
+  "name": "Inferno for Xbox",
+  "summary": "Another engine for the first Descent, with a finer picture",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1177221779,
+    "name": "worleydl/Inferno-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "inferno-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Descent",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

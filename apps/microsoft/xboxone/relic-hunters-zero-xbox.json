@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "relic-hunters-zero-xbox",
+  "name": "Relic Hunters Zero",
+  "summary": "Free shooter in space, alone or with a second player",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 518913806,
+    "name": "MDashK/Relic-Hunters-Zero-Xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "RelicHuntersZero.appx",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

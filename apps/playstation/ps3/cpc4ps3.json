@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "cpc4ps3",
+  "name": "CPC4PS3",
+  "summary": "Amstrad CPC emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 1457794661,
+    "name": "theheroGAC/CPC4PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CPC4PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

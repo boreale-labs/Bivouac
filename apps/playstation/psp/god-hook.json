@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "god-hook",
+  "name": "GOD HOOK",
+  "summary": "Helps to change and translate God Eater Burst",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "programming"
+  ],
+  "repository": {
+    "id": 1459657968,
+    "name": "nachotacos69/GOD_HOOK"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GEB_HOOK.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The PSP game God Eater Burst",
+  "reviewed": "2026-12-25"
+}

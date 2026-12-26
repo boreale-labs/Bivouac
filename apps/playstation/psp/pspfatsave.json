@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspfatsave",
+  "name": "PSPFatSave",
+  "summary": "Saves any game at any moment, on the first PSP",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1305992160,
+    "name": "Grunwalskii/PSPFatSave-Public"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspfatsave-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP-1000",
+  "reviewed": "2026-12-25"
+}

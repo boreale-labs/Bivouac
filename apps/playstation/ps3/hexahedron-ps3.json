@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hexahedron-ps3",
+  "name": "HEXAHEDRON",
+  "summary": "Rolls dice so that the same faces meet, and clears them",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1427596227,
+    "name": "markxma1/hexahedron"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "HEXAHEDRON-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

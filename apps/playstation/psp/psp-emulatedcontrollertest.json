@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-emulatedcontrollertest",
+  "name": "Emulated Controller Test",
+  "summary": "Shows plugin makers how to imitate an external controller",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1076280251,
+    "name": "crozone/PSP-EmulatedControllerTest"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "emu_ctrl_test.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

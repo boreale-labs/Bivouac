@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ark-4-a3",
+  "name": "ARK-4 A3",
+  "summary": "Custom firmware for the PSP and the PSP inside a PS Vita, drawn from ARK-4",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1320032588,
+    "name": "Arancia-3-Open-Services/ARK-4-A3"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ARK_30000.zip",
+      "kind": "pbp"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-tuxracer",
+  "name": "Extreme Tux Racer",
+  "summary": "Slides a penguin down snowy slopes against the clock",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1360119414,
+    "name": "chriopter/psp-tuxracer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "extremetuxracer-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

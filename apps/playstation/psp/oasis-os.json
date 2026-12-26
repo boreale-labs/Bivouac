@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "oasis-os",
+  "name": "OASIS_OS",
+  "summary": "Desktop with windows, a browser, a terminal and small apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1153383609,
+    "name": "AndrewAltimit/oasis-os"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "OASIS-OS.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

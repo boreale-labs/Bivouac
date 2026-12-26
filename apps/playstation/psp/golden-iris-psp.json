@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "golden-iris-psp",
+  "name": "Golden Iris",
+  "summary": "Rebuilt version of GoldenEye 007, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1419662630,
+    "name": "FJVERALV/Goldeniris007-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GoldenIris-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Nintendo 64 game GoldenEye 007",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

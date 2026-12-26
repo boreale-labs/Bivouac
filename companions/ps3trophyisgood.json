@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps3trophyisgood",
+  "name": "PS3TrophyIsGood",
+  "summary": "Changes the dates of the trophies saved by a PS3",
+  "category": "saves",
+  "repository": {
+    "id": 51693877,
+    "name": "darkautism/PS3TrophyIsGood"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3TrophyIsGood.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

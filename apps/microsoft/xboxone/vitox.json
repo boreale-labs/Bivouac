@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitox",
+  "name": "Vitox",
+  "summary": "Plays PS Vita games on an Xbox Series X or S",
+  "category": "emulators",
+  "purposes": [
+    "emulator-vita"
+  ],
+  "repository": {
+    "id": 1446829900,
+    "name": "nirally/Vitox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "vitox-*.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

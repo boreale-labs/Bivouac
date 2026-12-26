@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pcsx3-rearmed",
+  "name": "PCSX3-ReARMed",
+  "summary": "PlayStation emulator, still being tested",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1424816131,
+    "name": "Jayglass1/PCSX3-ReARMed-"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "wiistation_v*_lightrec_signed.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

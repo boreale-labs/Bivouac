@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "iypcwc",
+  "name": "iypcwc",
+  "summary": "Tells whether the PSP can use the Classic cIPL",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 787476007,
+    "name": "catmagicspell/iypcwc"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "iypcwc.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

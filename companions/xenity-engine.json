@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenity-engine",
+  "name": "Xenity Engine",
+  "summary": "Makes games for the PSP, the PS Vita and the PS3",
+  "category": "games",
+  "repository": {
+    "id": 552880427,
+    "name": "Fewnity/Xenity-Engine"
+  },
+  "serves": [
+    "psp",
+    "vita",
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xenity*Engine*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

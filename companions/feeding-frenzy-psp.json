@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "feeding-frenzy-psp",
+  "name": "Feeding Frenzy for PSP",
+  "summary": "Port of Feeding Frenzy, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1495519843,
+    "name": "MichaelCarpenzano/Feeding-Frenzy-PSP"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "FeedingFrenzyPSP-Builder.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "FeedingFrenzyPSP-Linux-x86_64.tar.gz"
+    },
+    {
+      "runs_on": "macos",
+      "file": "FeedingFrenzyPSP-macOS-arm64.zip"
+    }
+  ],
+  "needs": "The Windows version of Feeding Frenzy, and a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

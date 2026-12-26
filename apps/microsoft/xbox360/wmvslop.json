@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wmvslop",
+  "name": "WMVSlop",
+  "summary": "Plays a video behind the tiles of the console's home screen",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1457093533,
+    "name": "Charliebear31/xbox360-wmvslop"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "WMVSlop-[0-9]*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

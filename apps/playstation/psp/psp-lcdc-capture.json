@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-lcdc-capture",
+  "name": "PSP LCDC Capture",
+  "summary": "Shows the console's picture and sound on a computer over USB",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1409861800,
+    "name": "mayuta212/PSP-LCDC-Capture"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-LCDC-Capture.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK-5 custom firmware",
+  "reviewed": "2026-12-25"
+}

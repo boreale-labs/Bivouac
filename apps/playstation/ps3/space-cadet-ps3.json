@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "space-cadet-ps3",
+  "name": "Space Cadet Pinball for PS3",
+  "summary": "Port of the pinball of Windows XP, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1446291132,
+    "name": "meister973/space-cadet-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SpaceCadetPKG.zip",
+      "kind": "self"
+    }
+  ],
+  "needs": "The pinball files of Windows XP",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

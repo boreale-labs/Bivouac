@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-neuroball",
+  "name": "PSP Neuroball",
+  "summary": "Magic ball whose answers come from a small neural network",
+  "category": "media",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1334264146,
+    "name": "slow6r/psp-neuroball"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

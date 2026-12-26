@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "psp-psx-save-sync",
+  "name": "psp_psx_save_sync",
+  "summary": "Converts PlayStation saves between the PSP and emulators",
+  "category": "saves",
+  "repository": {
+    "id": 325879873,
+    "name": "chrisbrasington/psp_psx_save_sync"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "psp_psx_save_sync_*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

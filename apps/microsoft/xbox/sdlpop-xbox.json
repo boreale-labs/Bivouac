@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdlpop-xbox",
+  "name": "SDLPoP for Xbox",
+  "summary": "Port of the 1989 Prince of Persia",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 898212539,
+    "name": "Team-Resurgent/RXDK-SDL2POP"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "RXDK-SDLPOPTest.7z",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

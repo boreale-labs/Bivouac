@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "postal-psp",
+  "name": "Postal PSP",
+  "summary": "Port of Postal, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 911636034,
+    "name": "Memorix101/postal-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "postal-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Postal",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

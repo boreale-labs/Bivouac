@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "njemu-cps3",
+  "name": "NJEMU CPS3",
+  "summary": "Emulator of Capcom's CPS-3 arcade machines",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1493125214,
+    "name": "kiwanowski/NJEMU-CPS3"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "NJEMU-CPS3-*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

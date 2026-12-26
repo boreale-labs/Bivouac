@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "capusbpsp",
+  "name": "capusbpsp",
+  "summary": "Records what goes through the console's USB port",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 31690959,
+    "name": "173210/capusbpsp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "capusbpsp.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

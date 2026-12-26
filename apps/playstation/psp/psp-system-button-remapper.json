@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-system-button-remapper",
+  "name": "PSP System Button Remapper",
+  "summary": "Replaces the PSP's hard to reach or broken buttons",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1497308884,
+    "name": "Lolight2/PSPSystemButtonRemapper"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-System-Button-Remapper-2.0.0-rc5.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

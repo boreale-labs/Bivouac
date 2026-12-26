@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ctrlhz180",
+  "name": "CtrlHz180",
+  "summary": "Reads the buttons more often, for a shorter delay in games",
+  "category": "controllers",
+  "repository": {
+    "id": 1468549431,
+    "name": "mayuta212/PSP_CtrlHz180"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ctrlhz180.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "duinobox",
+  "name": "DuinoBoX",
+  "summary": "Reads the small memory that holds the console's keys, with an Arduino",
+  "category": "system",
+  "repository": {
+    "id": 106353484,
+    "name": "ExtraordinaryBen/DuinoBoX"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "DuinoBoX-v*-x86.zip"
+    }
+  ],
+  "needs": "An Arduino board",
+  "reviewed": "2026-12-26"
+}

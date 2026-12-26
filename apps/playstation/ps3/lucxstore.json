@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lucxstore",
+  "name": "LUCXSTORE",
+  "summary": "Store of homebrew, at an early stage",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1511816893,
+    "name": "lucasameri2508-byte/LUCXSTORE"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "LUCXSTORE.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

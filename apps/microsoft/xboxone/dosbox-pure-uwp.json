@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dosbox-pure-uwp",
+  "name": "DOSBox-Pure UWP",
+  "summary": "Runs the programs and games of MS-DOS computers",
+  "category": "emulators",
+  "purposes": [
+    "windows"
+  ],
+  "repository": {
+    "id": 1288238689,
+    "name": "marcelofrau/dosbox-pure-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "dosbox-uwp_*_x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

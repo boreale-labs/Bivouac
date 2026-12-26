@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "x360-controller",
+  "name": "x360 Controller",
+  "summary": "Plays with a phone, or with a computer's keyboard and controllers",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1249150613,
+    "name": "xecli/x360controller"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "controlleremu.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The project's app on an Android phone or a Windows computer",
+  "reviewed": "2026-12-26"
+}

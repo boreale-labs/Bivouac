@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "butter-doom-psp",
+  "name": "Butter Doom",
+  "summary": "Plays the DOOM games from the user's own files, up to 60 images a second",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1490332728,
+    "name": "light-freeze/Butter-Doom-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Butter-Doom-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of a DOOM game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

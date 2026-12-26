@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hiddriver360-peerpressure",
+  "name": "HidDriver 360 for Peer Pressure",
+  "summary": "Plays with the wired controllers of other consoles, on a console opened by Peer Pressure",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1415144616,
+    "name": "RenaeTheRaven/hiddriver360-PeerPressure"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "hiddriver360-peerpressure-v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The Peer Pressure softmod",
+  "reviewed": "2026-12-26"
+}

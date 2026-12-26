@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "digitalclock-psp",
+  "name": "Digital Clock",
+  "summary": "Shows the time in large digits",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 597822822,
+    "name": "daniemun/DigitalClock-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Digital.Clock.PSP.*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

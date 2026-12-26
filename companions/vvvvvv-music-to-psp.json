@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vvvvvv-music-to-psp",
+  "name": "VVVVVV Music to PSP",
+  "summary": "Prepares the music of VVVVVV for its PSP port",
+  "category": "games",
+  "repository": {
+    "id": 1414496674,
+    "name": "dntrnk/VVVVVV-MUSIC-TO-PSP"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "vvvvvv-music-to-psp.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

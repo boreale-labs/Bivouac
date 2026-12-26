@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gbadhoc",
+  "name": "GBAdhoc",
+  "summary": "Game Boy Advance emulator that plays with others over Wi-Fi",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1330517212,
+    "name": "ShoshinFauteux/GBAdhoc"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GBAdhoc-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

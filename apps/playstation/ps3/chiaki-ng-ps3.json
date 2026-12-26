@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chiaki-ng-ps3",
+  "name": "Chiaki-ng PS3",
+  "summary": "Plays the games of a PS4 or a PS5 from the PS3",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1461374590,
+    "name": "ThoraldM/chiaki-ng-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "chiaki-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A PS4 or a PS5",
+  "reviewed": "2026-12-25"
+}

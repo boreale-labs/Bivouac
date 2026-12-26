@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "extract-xiso",
+  "name": "extract-xiso",
+  "summary": "Opens and makes the disc images of the first Xbox",
+  "category": "files",
+  "repository": {
+    "id": 41184715,
+    "name": "XboxDev/extract-xiso"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "extract-xiso-Win64_Release.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "extract-xiso_Linux.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "extract-xiso_macOS.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

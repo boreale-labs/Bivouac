@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "god2iso-python",
+  "name": "god2iso python",
+  "summary": "Turns games from the Xbox 360's hard drive back into disc images",
+  "category": "files",
+  "repository": {
+    "id": 1361475567,
+    "name": "Setsuxue0848/god2iso-python"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "god2iso-python-v*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "god2iso-python-v*.zip"
+    }
+  ],
+  "needs": "Python",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

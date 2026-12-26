@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ultrapool-psp",
+  "name": "Ultrapool PSP",
+  "summary": "Early fan version of Ultrapool, a pool game with odd balls",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1428253356,
+    "name": "StefanTsonev/ultrapool-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Ultrapool-PSP-v*-prototype.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

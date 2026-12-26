@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hvp2",
+  "name": "HvP2",
+  "summary": "Lets test versions of programs start on an ordinary console",
+  "category": "system",
+  "purposes": [
+    "kernel-patches",
+    "debugger"
+  ],
+  "repository": {
+    "id": 926512213,
+    "name": "XeAssert/HvP2"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "HvP2.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

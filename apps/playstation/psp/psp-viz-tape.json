@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-viz-tape",
+  "name": "Viz Tape",
+  "summary": "Shows a turning cassette while the PSP plays music",
+  "category": "themes",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1420077264,
+    "name": "beckerd/psp_viz_tape"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "viz_tape-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

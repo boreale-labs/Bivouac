@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "softsonus",
+  "name": "SoftSonus",
+  "summary": "Changes the sounds of an Xbox 360 S, without soldering",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 1172229236,
+    "name": "buddyjojo/Xbox360-ISD"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xenon.elf",
+      "kind": "xenon"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

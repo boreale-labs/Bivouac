@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "anylink-360",
+  "name": "AnyLink 360",
+  "summary": "Connects modern controllers, headsets, keyboards and mice",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "usb-controllers",
+    "bluetooth-audio",
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1480506608,
+    "name": "Tupapa2712/AnyLink360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "AnyLink360_Manager_v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A USB Bluetooth adapter, for what connects without a cable",
+  "reviewed": "2026-12-26"
+}

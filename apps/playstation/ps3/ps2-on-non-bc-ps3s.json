@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps2-on-non-bc-ps3s",
+  "name": "PS2 disc on PS3",
+  "summary": "Copies the user's own PS2 disc and starts it, on every PS3",
+  "category": "files",
+  "purposes": [
+    "emulator-ps2",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1460147079,
+    "name": "Calyps0man/PS2-on-NON-BC-PS3s"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps2_disc_cache.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "webMAN MOD",
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

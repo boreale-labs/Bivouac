@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3-file-dumper",
+  "name": "PlayStation 3 File Dumper",
+  "summary": "Copies the PS3's files to a computer",
+  "category": "files",
+  "repository": {
+    "id": 833673541,
+    "name": "DeViL303/Playstation-3-File-Dumper"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Playstation.3.File.Dumper.v*.zip"
+    }
+  ],
+  "needs": "webMAN MOD on the console",
+  "reviewed": "2026-12-25"
+}

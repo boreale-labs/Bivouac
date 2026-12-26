@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "smas-xbox-360",
+  "name": "Super Mario All-Stars for Xbox 360",
+  "summary": "Port of Super Mario All-Stars, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1453352274,
+    "name": "oktanon/SMAS-Xbox-360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "SuperMarioAllStars.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Super Nintendo game Super Mario All-Stars",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

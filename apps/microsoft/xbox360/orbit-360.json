@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "orbit-360",
+  "name": "Orbit",
+  "summary": "Home screen with the console's games on 3D shelves, and a file manager",
+  "category": "system",
+  "purposes": [
+    "home-replacement",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1422302651,
+    "name": "noahjrc/Orbit"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Orbit-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

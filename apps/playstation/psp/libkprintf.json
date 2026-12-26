@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "libkprintf",
+  "name": "libkprintf",
+  "summary": "Lets a programmer read the system's messages",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "system-log"
+  ],
+  "repository": {
+    "id": 577620151,
+    "name": "Linblow/libkprintf"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "libkprintf-v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

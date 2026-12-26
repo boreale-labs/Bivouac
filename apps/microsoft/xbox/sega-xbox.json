@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sega-xbox",
+  "name": "Sega Xbox",
+  "summary": "Plays Mega Drive, Mega-CD, Master System and Game Gear games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1492303862,
+    "name": "Anubis101xy/Sega-Xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SegaXbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

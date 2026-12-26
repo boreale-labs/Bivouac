@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hx-editor-360",
+  "name": "HX-Editor 360",
+  "summary": "Shows and changes the bytes of files",
+  "category": "files",
+  "purposes": [
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1435940008,
+    "name": "kleindream/hxeditor-xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "HX-360-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

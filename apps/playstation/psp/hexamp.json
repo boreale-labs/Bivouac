@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hexamp",
+  "name": "Hexamp",
+  "summary": "Plays the music of the user's own Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1435281715,
+    "name": "hexplus/hexamp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Hexamp-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

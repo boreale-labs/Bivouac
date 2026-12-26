@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "basilisk-ii-psp",
+  "name": "Basilisk II PSP",
+  "summary": "Emulates a Macintosh of the 1990s",
+  "category": "emulators",
+  "repository": {
+    "id": 321646098,
+    "name": "PSP-Archive/Basilisk-II-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BasiliskII-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The user's own Macintosh ROM and system",
+  "reviewed": "2026-12-25"
+}

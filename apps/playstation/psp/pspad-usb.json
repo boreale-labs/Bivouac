@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspad-usb",
+  "name": "PSPad",
+  "summary": "Turns the PSP into a USB controller",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1421177679,
+    "name": "muxira/PSPad"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPad.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

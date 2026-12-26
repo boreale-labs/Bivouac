@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "homebrew-store-on-usb",
+  "name": "Homebrew Store on USB",
+  "summary": "Script for the Aurora home screen that puts homebrew on a USB drive",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1034117331,
+    "name": "Nicrayt/Homebrew-Store-On-USB-xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "With_the_Aurora_application_HSonUSB*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

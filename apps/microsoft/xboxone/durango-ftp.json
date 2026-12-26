@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "durango-ftp",
+  "name": "Durango FTP",
+  "summary": "FTP server with access to as many of the console's files as possible",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 326532503,
+    "name": "Dantes-Dungeon/DURANGO-FTP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "DurangoFTP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

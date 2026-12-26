@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "blip-blop-psp",
+  "name": "Blip & Blop",
+  "summary": "Port of the free game Blip'n Blop from 2002",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1412487472,
+    "name": "pierrelouys/blip-blop-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BLIP_BLOP_PSP_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

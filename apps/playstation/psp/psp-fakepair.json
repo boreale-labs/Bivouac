@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-fakepair",
+  "name": "PSPgo Fake-Pair Tool",
+  "summary": "Pairs a controller with the PSP Go without a PS3",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 100248826,
+    "name": "Yoti/psp_fakepair"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "fakepair*.7z",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP Go",
+  "reviewed": "2026-12-25"
+}
