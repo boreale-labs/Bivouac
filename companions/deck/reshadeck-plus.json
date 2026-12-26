@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "reshadeck-plus",
+  "name": "Reshadeck+",
+  "summary": "Applies ReShade effects to the whole screen",
+  "repository": {
+    "id": 1159619238,
+    "name": "jeanbottein/ReshadeckPlus"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "reshadeckplus-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

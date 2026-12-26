@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-easytier",
+  "name": "Decky Easytier",
+  "summary": "Joins EasyTier private networks",
+  "repository": {
+    "id": 1378199033,
+    "name": "Weicoz/decky-easytier"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-easytier.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

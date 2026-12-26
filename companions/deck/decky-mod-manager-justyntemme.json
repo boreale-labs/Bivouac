@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-mod-manager-justyntemme",
+  "name": "Decky Mod Manager",
+  "summary": "Manages game mods, also from a phone",
+  "repository": {
+    "id": 1315458949,
+    "name": "justyntemme/dmm"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-mod-manager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

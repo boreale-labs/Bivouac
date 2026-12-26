@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamcord",
+  "name": "Steamcord",
+  "summary": "Discord in game mode: voice, messages and screen sharing",
+  "repository": {
+    "id": 1280358417,
+    "name": "Necrosiak/Steamcord"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Steamcord.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

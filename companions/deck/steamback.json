@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steamback",
+  "name": "Steamback",
+  "summary": "Keeps several versions of the saves of Steam games",
+  "repository": {
+    "id": 601835569,
+    "name": "geeksville/steamback"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Steamback.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "store": true
+}

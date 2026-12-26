@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "update-now",
+  "name": "Update Now",
+  "summary": "Starts all scheduled updates at once",
+  "repository": {
+    "id": 1491191225,
+    "name": "hartmanfrost/decky-update-now"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-update-now-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

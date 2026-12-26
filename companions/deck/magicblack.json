@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "magicblack",
+  "name": "MagicBlack",
+  "summary": "Covers the screen in black to save an OLED display",
+  "repository": {
+    "id": 771420041,
+    "name": "steam3d/MagicBlackDecky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "MagicBlack_*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

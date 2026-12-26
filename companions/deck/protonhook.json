@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "protonhook",
+  "name": "ProtonHook",
+  "summary": "Starts a trainer inside a running game",
+  "repository": {
+    "id": 1221592128,
+    "name": "SitHond/ProtonHook"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ProtonHook-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Files added to a game can get its player banned in online games"
+}

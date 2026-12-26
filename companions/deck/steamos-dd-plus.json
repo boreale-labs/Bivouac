@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamos-dd-plus",
+  "name": "SteamOS DD+",
+  "summary": "Adds Dolby Digital Plus sound over HDMI",
+  "repository": {
+    "id": 1339998224,
+    "name": "enjihn/steamos-ddplus-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steamos-ddplus-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

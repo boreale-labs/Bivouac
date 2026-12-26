@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "t3-code",
+  "name": "T3 Code",
+  "summary": "Starts and stops T3 Code and its sessions",
+  "repository": {
+    "id": 1430033851,
+    "name": "PaoloDelCasale/decky-t3code"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-t3code.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

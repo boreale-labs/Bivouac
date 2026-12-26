@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "handheld-daemon",
+  "name": "Handheld Daemon",
+  "summary": "Settings of Handheld Daemon in the quick access menu",
+  "repository": {
+    "id": 736811207,
+    "name": "hhd-dev/hhd-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "hhd-decky.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its author no longer maintains it and asks not to install it",
+  "root": true
+}

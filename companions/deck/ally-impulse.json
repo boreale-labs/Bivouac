@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ally-impulse",
+  "name": "Ally Impulse",
+  "summary": "Adds vibration in the triggers of the ROG Xbox Ally X",
+  "repository": {
+    "id": 1416051899,
+    "name": "naturale0/Ally-Impulse"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ally-impulse-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

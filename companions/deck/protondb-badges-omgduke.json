@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "protondb-badges-omgduke",
+  "name": "ProtonDB Badges",
+  "summary": "Shows ProtonDB ratings on the game pages",
+  "repository": {
+    "id": 523886108,
+    "name": "OMGDuke/protondb-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "protondb-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

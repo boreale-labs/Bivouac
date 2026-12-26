@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-upscaler-manager",
+  "name": "Decky Upscaler Manager",
+  "summary": "Chooses an upscaling tool for each game",
+  "repository": {
+    "id": 1436485259,
+    "name": "supercleans/decky-upscaler-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Upscaler-Manager-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

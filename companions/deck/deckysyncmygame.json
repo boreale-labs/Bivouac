@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckysyncmygame",
+  "name": "DeckySyncMyGame",
+  "summary": "Adds games from outside Steam to the library",
+  "repository": {
+    "id": 686595333,
+    "name": "9chu/DeckySyncMyGame"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckySyncMyGame.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "know": "Its interface is in Chinese"
+}

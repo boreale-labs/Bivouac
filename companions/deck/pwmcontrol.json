@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pwmcontrol",
+  "name": "PWMControl",
+  "summary": "Dims an OLED screen without lowering its brightness, against flicker",
+  "repository": {
+    "id": 1326327933,
+    "name": "pymmog/decky-pwm-control"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PWMControl.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

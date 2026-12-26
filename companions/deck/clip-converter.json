@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "clip-converter",
+  "name": "Clip Converter",
+  "summary": "Turns Steam game recordings into video files",
+  "repository": {
+    "id": 1452390009,
+    "name": "Lexodeus/ClipConverter"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ClipConverter.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

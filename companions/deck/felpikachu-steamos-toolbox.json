@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "felpikachu-steamos-toolbox",
+  "name": "FelPikachu SteamOS Toolbox",
+  "summary": "Mounts Windows drives again after SteamOS updates",
+  "repository": {
+    "id": 1334645506,
+    "name": "FelPikachu/fel-steamos-toolbox"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-disk-fix-cn-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "know": "Its interface is in Chinese",
+  "root": true
+}

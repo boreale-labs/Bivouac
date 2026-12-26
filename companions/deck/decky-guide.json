@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-guide",
+  "name": "Decky Guide",
+  "summary": "Shows game guides from Gamersky",
+  "repository": {
+    "id": 1362076782,
+    "name": "Logic-mle/decky-guide"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyGuide-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "know": "Its interface is in Chinese"
+}

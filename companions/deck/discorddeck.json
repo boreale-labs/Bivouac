@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "discorddeck",
+  "name": "DiscordDeck",
+  "summary": "Opens Discord from the Steam menu",
+  "repository": {
+    "id": 1422995068,
+    "name": "Lexodeus/DiscordDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DiscordDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "Discord or Vesktop"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "etherdeck",
+  "name": "Etherdeck",
+  "summary": "Shares a network connection over USB",
+  "repository": {
+    "id": 1403686992,
+    "name": "philosiraptor/etherdeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "EtherDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "USB dual-role mode turned on in the BIOS"
+}

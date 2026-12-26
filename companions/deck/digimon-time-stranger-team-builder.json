@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "digimon-time-stranger-team-builder",
+  "name": "Digimon Time Stranger Team Builder",
+  "summary": "Plans Digimon evolutions for Digimon Story: Time Stranger",
+  "repository": {
+    "id": 1331261509,
+    "name": "danielcamilo1/decky-digimon-sts-team-builder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-digimon-sts-team-builder-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

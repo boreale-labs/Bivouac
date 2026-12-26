@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "twindeck",
+  "name": "Twindeck",
+  "summary": "Connects to a Twingate network",
+  "repository": {
+    "id": 1240019769,
+    "name": "Twingate-Community/twindeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "twindeck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

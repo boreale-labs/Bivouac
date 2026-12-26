@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3-pair",
+  "name": "PS3 Pair",
+  "summary": "Pairs PlayStation 3 controllers",
+  "repository": {
+    "id": 1452970493,
+    "name": "Remper1997/decky-ps3-pair"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ps3-pair-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

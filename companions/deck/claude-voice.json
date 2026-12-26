@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "claude-voice",
+  "name": "Claude Voice",
+  "summary": "Talks to Claude Code by voice",
+  "repository": {
+    "id": 1470037288,
+    "name": "o-raskin/decky-claude-voice"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "claude-voice.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

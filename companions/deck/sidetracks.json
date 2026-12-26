@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "sidetracks",
+  "name": "SideTracks",
+  "summary": "Plays Apple Music and Apple Podcasts while a game runs",
+  "repository": {
+    "id": 1484779835,
+    "name": "krozgrov/decky-sidetracks"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-sidetracks.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

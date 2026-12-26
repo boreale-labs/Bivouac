@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nordvpn",
+  "name": "NordVPN",
+  "summary": "Controls NordVPN from the quick access menu",
+  "repository": {
+    "id": 1256404433,
+    "name": "cwtechshiz/nordvpn-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "nordvpn-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

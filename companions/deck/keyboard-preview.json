@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "keyboard-preview",
+  "name": "Keyboard Preview",
+  "summary": "Shows the typed text above Steam's keyboard",
+  "repository": {
+    "id": 1494458943,
+    "name": "Theadrill/decky-keyboard-preview"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-keyboard-preview.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "achievement-customizer-ag69075",
+  "name": "Achievement Customizer",
+  "summary": "Changes the look of achievement notifications",
+  "repository": {
+    "id": 1436763172,
+    "name": "AG69075/SteamOS-plugin-achievements-customizer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "achievement-customizer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

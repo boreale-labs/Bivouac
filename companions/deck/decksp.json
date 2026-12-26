@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decksp",
+  "name": "DeckSP",
+  "summary": "Equalizer and sound effects, set for each game",
+  "repository": {
+    "id": 735401638,
+    "name": "jessebofill/DeckSP"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

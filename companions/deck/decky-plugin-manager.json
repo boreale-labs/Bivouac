@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-plugin-manager",
+  "name": "Decky Plugin Manager",
+  "summary": "Turns Decky plugins on and off",
+  "repository": {
+    "id": 1480370662,
+    "name": "wann1216/decky-plugin-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "plugin-manager-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese",
+  "root": true
+}

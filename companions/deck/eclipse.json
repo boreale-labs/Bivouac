@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "eclipse",
+  "name": "Eclipse",
+  "summary": "Streams games from a computer with Moonlight",
+  "repository": {
+    "id": 1429147219,
+    "name": "1m93/DeckyEclipse"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Eclipse-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

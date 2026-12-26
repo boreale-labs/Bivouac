@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckcompanion",
+  "name": "DeckCompanion",
+  "summary": "Applies fixes, mods and the right Proton to each game",
+  "repository": {
+    "id": 534595948,
+    "name": "rennerdo30/DeckCompanion"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckcompanion-*.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

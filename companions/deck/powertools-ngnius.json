@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "powertools-ngnius",
+  "name": "PowerTools",
+  "summary": "Sets power limits, fans and performance profiles",
+  "repository": {
+    "id": 483000858,
+    "name": "NGnius/PowerTools"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PowerTools-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

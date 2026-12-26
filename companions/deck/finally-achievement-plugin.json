@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "finally-achievement-plugin",
+  "name": "Finally Achievement Plugin",
+  "summary": "Changes the look of achievement notifications",
+  "repository": {
+    "id": 1406932033,
+    "name": "otisabiburada/finally-decky-achievements"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Finally-Achievement-Plugin-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

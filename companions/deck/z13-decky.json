@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "z13-decky",
+  "name": "z13-decky",
+  "summary": "Performance, light and battery settings for the ROG Flow Z13",
+  "repository": {
+    "id": 1319195441,
+    "name": "timshen91/z13-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "z13-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author says to use it at one's own risk. It can change the voltage of the graphics card or processor",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-unison",
+  "name": "Decky Unison",
+  "summary": "Syncs the saves of games outside Steam with Unison",
+  "repository": {
+    "id": 1466544153,
+    "name": "RhanCandia/decky-unison"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-unison.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

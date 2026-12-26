@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "syncdeck",
+  "name": "SyncDeck",
+  "summary": "Syncs game saves between devices with Syncthing",
+  "repository": {
+    "id": 1373718566,
+    "name": "infernokun/SyncDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SyncDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

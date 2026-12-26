@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-ludusavi",
+  "name": "Deck Ludusavi",
+  "summary": "Backs up and restores game saves with Ludusavi",
+  "repository": {
+    "id": 1271659443,
+    "name": "aequis/deck-ludusavi"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-ludusavi-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "needs": "Ludusavi"
+}

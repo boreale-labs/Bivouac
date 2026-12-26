@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "storage-cleaner-rust",
+  "name": "Storage Cleaner (Rust)",
+  "summary": "Finds and deletes shader caches and Proton folders",
+  "repository": {
+    "id": 1442484325,
+    "name": "beallio/decky-storage-cleaner-rust"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-storage-cleaner-rust.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zipline-uploader",
+  "name": "zipline-uploader",
+  "summary": "Sends new screenshots to a Zipline server",
+  "repository": {
+    "id": 1108092507,
+    "name": "Marshy-Madness/zipline-auto-uploader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "zipline-auto-uploader-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "needs": "A Zipline server"
+}

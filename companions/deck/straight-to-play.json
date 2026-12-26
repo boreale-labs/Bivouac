@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "straight-to-play",
+  "name": "Straight to Play",
+  "summary": "Starts a game directly from its cover",
+  "repository": {
+    "id": 1490618710,
+    "name": "pegasd/decky-straight-to-play"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-straight-to-play.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

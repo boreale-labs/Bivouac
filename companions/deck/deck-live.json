@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-live",
+  "name": "Deck Live",
+  "summary": "Streams games live to Twitch or YouTube",
+  "repository": {
+    "id": 1416472917,
+    "name": "VetTV-Studios/deck-live"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-live.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

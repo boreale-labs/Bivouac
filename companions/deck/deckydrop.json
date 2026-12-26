@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckydrop",
+  "name": "DeckyDrop",
+  "summary": "Opens the console's files in the browser of another device",
+  "repository": {
+    "id": 1490045891,
+    "name": "neuwinker/deckydrop"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyDrop.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

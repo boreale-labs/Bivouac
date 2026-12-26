@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ds5-bridge",
+  "name": "DS5 Bridge",
+  "summary": "Settings of the DS5 bridge dongle, for DualSense controllers",
+  "repository": {
+    "id": 1272288916,
+    "name": "kungaa/DS5-Linux-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DS5-Bridge.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

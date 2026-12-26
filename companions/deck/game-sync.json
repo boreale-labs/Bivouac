@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-sync",
+  "name": "Game Sync",
+  "summary": "Manages the cloud saves and mods of games",
+  "repository": {
+    "id": 707456123,
+    "name": "AkazaRenn/SDH-GameSync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDH-GameSync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "store": true
+}

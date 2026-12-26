@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cachyos-update-felitendo",
+  "name": "CachyOS Update",
+  "summary": "Updates CachyOS from game mode",
+  "repository": {
+    "id": 1312119092,
+    "name": "Felitendo/decky-cachyos-update"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CachyOSUpdate.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "CachyOS",
+  "root": true
+}

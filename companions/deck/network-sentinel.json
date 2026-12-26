@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "network-sentinel",
+  "name": "Network Sentinel",
+  "summary": "Shows network quality and delay, with charts",
+  "repository": {
+    "id": 1071545400,
+    "name": "KrishGaur1354/network-sentinel"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

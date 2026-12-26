@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckydiscordintegration",
+  "name": "DeckyDiscordIntegration",
+  "summary": "Controls Discord voice chat from the quick access menu",
+  "repository": {
+    "id": 1344609035,
+    "name": "SafetZahirovic/decky-discord-integration"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyDiscordIntegration.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

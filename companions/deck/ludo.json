@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ludo",
+  "name": "Ludo",
+  "summary": "Installs the games of a RomM server and adds them to Steam",
+  "repository": {
+    "id": 1314189345,
+    "name": "rommapp/ludo"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Ludo-v*-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "A RomM server",
+  "know": "Comes without any game: it is for copies of games the player owns"
+}

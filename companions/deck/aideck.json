@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aideck",
+  "name": "AIDeck",
+  "summary": "Answers questions about the running game with an AI",
+  "repository": {
+    "id": 1445832331,
+    "name": "roteweste-cloud/AIDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AIDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "know": "Its interface is in German",
+  "root": true
+}

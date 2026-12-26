@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-doctor",
+  "name": "Deck Doctor",
+  "summary": "Explains why a game does not start, and fixes it",
+  "repository": {
+    "id": 1433785522,
+    "name": "Forlarin/deck-doctor"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-doctor.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "imp",
+  "name": "Imp",
+  "summary": "Plays music and videos with the controller",
+  "repository": {
+    "id": 1441133946,
+    "name": "niiiitz/imp"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "imp-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

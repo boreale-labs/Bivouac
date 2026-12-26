@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "better-instant-replay",
+  "name": "Better Instant Replay",
+  "summary": "Keeps the last minutes of play, to save them as a clip",
+  "repository": {
+    "id": 1484220530,
+    "name": "TheAntVenom/BetterInstantReplay"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "better-instant-replay.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

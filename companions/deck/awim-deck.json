@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "awim-deck",
+  "name": "AWiM Deck",
+  "summary": "Uses an Android phone as a microphone",
+  "repository": {
+    "id": 1161126608,
+    "name": "ergolyam/awim-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "awim-deck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

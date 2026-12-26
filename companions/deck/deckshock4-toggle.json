@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckshock4-toggle",
+  "name": "DeckShock4 Toggle",
+  "summary": "Turns the DeckShock4 service on and off",
+  "repository": {
+    "id": 1080181322,
+    "name": "lesnuages/deckshock4-toggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckshock4-toggle-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "needs": "DeckShock4"
+}

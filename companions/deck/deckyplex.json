@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyplex",
+  "name": "DeckyPlex",
+  "summary": "Plays music, films and series from a Plex server",
+  "repository": {
+    "id": 1473729243,
+    "name": "opstormhq/DeckyPlex"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyPlex-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "needs": "A Plex server"
+}

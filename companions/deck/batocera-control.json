@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "batocera-control",
+  "name": "Batocera Control",
+  "summary": "Console controls for Batocera",
+  "repository": {
+    "id": 1298016772,
+    "name": "suckbluefrog/decky-bcc"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-bcc-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "Batocera",
+  "root": true
+}

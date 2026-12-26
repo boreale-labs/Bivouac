@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds5-haptics",
+  "name": "DS5-Haptics",
+  "summary": "DualSense vibration for Monster Hunter Wilds",
+  "repository": {
+    "id": 1466540851,
+    "name": "tangjiahui-cn/ds5-haptics"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DS5-Haptics.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its interface is in Chinese"
+}

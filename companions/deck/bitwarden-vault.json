@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bitwarden-vault",
+  "name": "Bitwarden Vault",
+  "summary": "Opens the passwords of a Bitwarden vault",
+  "repository": {
+    "id": 1292216070,
+    "name": "Bluin0/DeckyWardenVault"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-bitwarden-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

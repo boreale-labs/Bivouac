@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gsf-kedavra",
+  "name": "GSF Kedavra",
+  "summary": "Adds frame generation to games, without another program",
+  "repository": {
+    "id": 1424013946,
+    "name": "wavessevaw/GSF_Kedavra"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GSF-Kedavra-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

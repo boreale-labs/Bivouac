@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "filebrowser-quantum",
+  "name": "FileBrowser Quantum",
+  "summary": "Installs and runs the FileBrowser Quantum server",
+  "repository": {
+    "id": 1461827016,
+    "name": "BAYUNZIYUE/decky-filebrowser-quantum"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-filebrowser-quantum-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

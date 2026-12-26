@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "achievement-customizer-hector2242",
+  "name": "Achievement Customizer",
+  "summary": "Changes the look of achievement notifications",
+  "repository": {
+    "id": 1202326074,
+    "name": "Hector2242/decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "achievement-customizer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

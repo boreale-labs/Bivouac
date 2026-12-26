@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "continue",
+  "name": "Continue?",
+  "summary": "Shows where the last save stopped on the game page",
+  "repository": {
+    "id": 1407399458,
+    "name": "Alexsander720/continue"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "continue-deck-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gameyfin",
+  "name": "Gameyfin",
+  "summary": "Installs games from a Gameyfin server",
+  "repository": {
+    "id": 1448734442,
+    "name": "PlayingKarrde/gameyfin-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "gameyfin-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "A Gameyfin server"
+}

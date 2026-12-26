@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "armada-installer",
+  "name": "Armada Installer",
+  "summary": "Installs Armada OS on the internal storage of a console",
+  "repository": {
+    "id": 1378514987,
+    "name": "mydanyi/Armada-Installer-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "armada-installer-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Installing it erases the Android side of the console",
+  "root": true
+}

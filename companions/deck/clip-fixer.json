@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "clip-fixer",
+  "name": "Clip Fixer",
+  "summary": "Sharpens game recordings and videos from a phone",
+  "repository": {
+    "id": 1508982356,
+    "name": "koammudo43-star/decky-clip-fixer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ClipFixer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

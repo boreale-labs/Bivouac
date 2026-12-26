@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-instant-gaming",
+  "name": "Decky-instant-gaming",
+  "summary": "Shows Instant Gaming prices next to Steam's",
+  "repository": {
+    "id": 1477101892,
+    "name": "src893/Decky-instant-gaming"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-instant-gaming.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

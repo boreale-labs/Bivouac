@@ -247,16 +247,27 @@ class Collect(unittest.TestCase):
                 collect.main()
                 self.assertEqual(repositories.call_args.args[0], read)
 
-    def run_main(self, folder: Path, sheets: list[dict], *options: str, spent: bool = False) -> tuple[list[str], dict, dict]:
+    def test_after_a_merge_only_the_new_companion_is_asked_for(self):
+        mate = {"schema": 1, "id": "mate", "name": "Mate", "summary": "Sends files to the console.", "repository": {"id": 7, "name": "someone/mate"},
+                "serves": ["switch"], "files": [{"runs_on": "web"}], "reviewed": "2026-12-26"}
+        plugin = {**mate, "id": "plugin", "name": "Plugin", "repository": {"id": 7, "name": "someone/plugin"}}
+        with tempfile.TemporaryDirectory() as name:
+            self.assertEqual(self.run_main(Path(name), [], beside=[mate])[0], ["mate"])
+            asked, index, report = self.run_main(Path(name), [], "--changed", beside=[mate, plugin])
+            self.assertEqual((asked, [one["id"] for one in index["companions"]], sorted(report["read"])), (["plugin"], ["mate", "plugin"], ["companions/mate", "companions/plugin"]))
+            self.assertEqual(self.run_main(Path(name), [], "--changed", beside=[mate, plugin])[0], [])
+            self.assertEqual(self.run_main(Path(name), [], "--changed", beside=[{**mate, "summary": "Other words."}, plugin])[0], ["mate"])
+
+    def run_main(self, folder: Path, sheets: list[dict], *options: str, spent: bool = False, beside: list[dict] = ()) -> tuple[list[str], dict, dict]:
         """The repositories asked for, then the index and the report written. What it writes is the next run's last."""
         asked = []
 
-        def repositories(names, *_):
+        def repositories(names, *_, **__):
             asked.extend(names)
             return {name: repository(release("v1", asset("lamp-1.nro", nro())), nameWithOwner=name) for name in names}
         with mock.patch("sys.argv", ["collect.py", f"{folder}/out", "--last", f"{folder}/last", *options]), mock.patch("builtins.print"), \
                 mock.patch.object(collect.sheets, "load", return_value=copy.deepcopy(sheets)), mock.patch.object(collect.issues, "withdrawals", return_value={}), \
-                mock.patch.object(collect.aside, "load", return_value=[]), mock.patch.object(collect, "download", return_value=nro()), \
+                mock.patch.object(collect.aside, "load", side_effect=lambda part, *_: copy.deepcopy(list(beside)) if part == "companions" else []), mock.patch.object(collect, "download", return_value=nro()), \
                 mock.patch.object(collect, "attested", return_value=False), mock.patch.object(collect, "by_workflow", return_value=False), \
                 mock.patch.object(collect.atlas, "add"), mock.patch.object(collect, "SLICE", 1), mock.patch.object(collect, "room", side_effect=lambda *_: not (spent and asked)), \
                 mock.patch.object(collect, "repositories", side_effect=repositories):

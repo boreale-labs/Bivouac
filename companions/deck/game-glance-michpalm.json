@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-glance-michpalm",
+  "name": "Game Glance",
+  "summary": "Shows large pictures, play times and descriptions on game pages",
+  "repository": {
+    "id": 1401918320,
+    "name": "michpalm/game-glance"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "game-glance.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

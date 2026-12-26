@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hibernado",
+  "name": "Hibernado",
+  "summary": "Hibernates the console, so that it uses almost no battery",
+  "repository": {
+    "id": 1077910988,
+    "name": "xXJSONDeruloXx/hibernado"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Hibernado.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

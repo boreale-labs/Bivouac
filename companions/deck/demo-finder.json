@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "demo-finder",
+  "name": "Demo Finder",
+  "summary": "Finds games of the wishlist that have a demo",
+  "repository": {
+    "id": 1181733260,
+    "name": "SilvertongueRED/decky-demo-finder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-demo-finder-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

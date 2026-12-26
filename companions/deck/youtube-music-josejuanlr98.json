@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "youtube-music-josejuanlr98",
+  "name": "YouTube Music",
+  "summary": "Plays YouTube Music while a game runs",
+  "repository": {
+    "id": 1374002414,
+    "name": "josejuanlr98/youtube-music-for-steam"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "youtube-music-for-steam-*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "root": true
+}

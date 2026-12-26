@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zaparoo",
+  "name": "Zaparoo",
+  "summary": "Controls Zaparoo and writes NFC tags that start games",
+  "repository": {
+    "id": 1328200718,
+    "name": "ZaparooProject/zaparoo-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Zaparoo.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "Zaparoo Core"
+}

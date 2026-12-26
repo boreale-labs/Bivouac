@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kdeck",
+  "name": "KDEck",
+  "summary": "Exchanges files and text with KDE Connect",
+  "repository": {
+    "id": 1251670866,
+    "name": "BRiAn3274/KDEck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "KDEck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true
+}

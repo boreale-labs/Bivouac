@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "4deus-mod",
+  "name": "4deus Mod",
+  "summary": "Fixes and options for the Steam Deck, to turn on one by one",
+  "repository": {
+    "id": 1314096411,
+    "name": "ptflp/4deus-mod"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "4deusMod.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

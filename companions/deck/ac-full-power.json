@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ac-full-power",
+  "name": "AC Full Power",
+  "summary": "Raises power limits while charging",
+  "repository": {
+    "id": 1441048848,
+    "name": "braunglasrakete/steamdeck-decky-ac-full-power"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ac-full-power.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

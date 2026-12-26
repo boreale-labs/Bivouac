@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "colores",
+  "name": "Colores",
+  "summary": "Controls the lights of handheld consoles",
+  "repository": {
+    "id": 1281536110,
+    "name": "Hooandee/decky-colores"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Colores.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

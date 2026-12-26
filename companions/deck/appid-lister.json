@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "appid-lister",
+  "name": "AppID Lister",
+  "summary": "Lists the Steam numbers of installed games",
+  "repository": {
+    "id": 1429426781,
+    "name": "JDLKMR/Decky-AppID-Lister"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AppID-Lister.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

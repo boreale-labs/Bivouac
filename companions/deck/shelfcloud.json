@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "shelfcloud",
+  "name": "Shelfcloud",
+  "summary": "Adds cloud gaming services' games to the library",
+  "repository": {
+    "id": 1368536900,
+    "name": "bschelst/shelfcloud-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "shelfcloud-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

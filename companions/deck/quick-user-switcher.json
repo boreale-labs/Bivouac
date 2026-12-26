@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "quick-user-switcher",
+  "name": "Quick User Switcher",
+  "summary": "Switches between Steam accounts",
+  "repository": {
+    "id": 1139839529,
+    "name": "nikitaclicks/decky-multi-user"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-multi-user.v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

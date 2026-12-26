@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "armada-box64",
+  "name": "Armada Box64",
+  "summary": "Runs Windows games with Box64 on Armada OS consoles",
+  "repository": {
+    "id": 1412480245,
+    "name": "Ken5998/armada-box64"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ArmadaBox64-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

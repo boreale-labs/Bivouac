@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "alternator",
+  "name": "Alternator",
+  "summary": "Manages mods from Thunderstore",
+  "repository": {
+    "id": 1507004139,
+    "name": "siljelb/decky-alternator"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Alternator.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

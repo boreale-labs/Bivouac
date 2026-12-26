@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nonsteam-home-fix",
+  "name": "NonSteam Home Fix",
+  "summary": "Fixes games from outside Steam shown as to be bought",
+  "repository": {
+    "id": 1487034433,
+    "name": "Toast1zz/nonsteam-home-fix"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NonSteam-Home-Fix-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

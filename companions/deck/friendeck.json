@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "friendeck",
+  "name": "Friendeck",
+  "summary": "Sends files between the console and other devices",
+  "repository": {
+    "id": 1138868634,
+    "name": "panyiwei-home/Friendeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Friendeck-plugin.v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

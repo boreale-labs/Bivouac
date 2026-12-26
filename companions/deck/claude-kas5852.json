@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "claude-kas5852",
+  "name": "Claude",
+  "summary": "Controls Claude Code from game mode",
+  "repository": {
+    "id": 1419976108,
+    "name": "kas5852/claude-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "claude-decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "audioforge",
+  "name": "AudioForge",
+  "summary": "Equalizer and sound effects, set for each game",
+  "repository": {
+    "id": 1175797678,
+    "name": "neoseek/AudioForge"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AudioForge.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

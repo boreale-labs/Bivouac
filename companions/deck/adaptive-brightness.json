@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "adaptive-brightness",
+  "name": "Adaptive Brightness",
+  "summary": "Adapts brightness to the light around the Legion Go 2",
+  "repository": {
+    "id": 1111825282,
+    "name": "jgudec/LegionGo2AdaptiveBrightness"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionGo2AdaptiveBrightness.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

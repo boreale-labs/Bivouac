@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamu",
+  "name": "SteamU",
+  "summary": "Restyles Steam like the Wii U",
+  "repository": {
+    "id": 1421819838,
+    "name": "Vegetenks/SteamU"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamU-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

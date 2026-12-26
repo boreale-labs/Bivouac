@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "licznikgraczy",
+  "name": "LicznikGraczy",
+  "summary": "Shows how many people are playing each game",
+  "repository": {
+    "id": 1500563595,
+    "name": "Mamateusz/LicznikGraczy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LicznikGraczy-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "know": "Its interface is in Polish"
+}

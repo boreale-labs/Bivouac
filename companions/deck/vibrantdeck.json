@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vibrantdeck",
+  "name": "vibrantDeck",
+  "summary": "Sets the color saturation of the screen",
+  "repository": {
+    "id": 520862273,
+    "name": "libvibrant/vibrantDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

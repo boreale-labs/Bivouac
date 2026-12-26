@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckcast-dpacc",
+  "name": "DeckCast",
+  "summary": "Shows the screen in a browser and shares recordings",
+  "repository": {
+    "id": 1227206307,
+    "name": "dPacc/DeckCast"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckCast.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "root": true
+}

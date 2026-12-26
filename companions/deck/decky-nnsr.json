@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-nnsr",
+  "name": "Decky NNSR",
+  "summary": "Upscales games with the AI chip of the ROG Xbox Ally X",
+  "repository": {
+    "id": 1478784183,
+    "name": "nobrainmonkey/Decky-NNSR"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-NNSR-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

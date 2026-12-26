@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cheat-engine-launcher",
+  "name": "Cheat Engine Launcher",
+  "summary": "Installs Cheat Engine and starts it with games",
+  "repository": {
+    "id": 1349922911,
+    "name": "LucifersCircle/Decky-Cheat-Engine-Launcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CheatEngineLauncher-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

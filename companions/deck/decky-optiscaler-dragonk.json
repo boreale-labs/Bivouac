@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-optiscaler-dragonk",
+  "name": "Decky OptiScaler",
+  "summary": "Adds OptiScaler to games, for upscaling and frame generation",
+  "repository": {
+    "id": 1445908705,
+    "name": "Dragonk/decky-optiscaler"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-OptiScaler-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

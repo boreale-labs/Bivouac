@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mighty-mouse",
+  "name": "Mighty Mouse",
+  "summary": "Makes Steam's full-screen interface usable with a mouse",
+  "repository": {
+    "id": 1501531564,
+    "name": "SKIMMMILK/MightyMouse"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Mighty-Mouse-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

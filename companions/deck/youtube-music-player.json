@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "youtube-music-player",
+  "name": "YouTube Music Player",
+  "summary": "Plays YouTube Music while a game runs",
+  "repository": {
+    "id": 1182931413,
+    "name": "artistro08/decky-youtube-music-player"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "youtube-music-player.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckhub",
+  "name": "DeckHub",
+  "summary": "Files, emulators, saves and prices on one dashboard",
+  "repository": {
+    "id": 1438735836,
+    "name": "lnavarrocarter/deckhub"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckHub.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-gitupdater",
+  "name": "decky-gitupdater",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "repository": {
+    "id": 1408639716,
+    "name": "quentingeorgel/decky-gitupdater"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-gitupdater.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores",
+  "know": "Its interface is in French",
+  "root": true
+}

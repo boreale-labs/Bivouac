@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "booty",
+  "name": "Booty",
+  "summary": "Restarts into another system and helps to install one",
+  "repository": {
+    "id": 1435139044,
+    "name": "Tman600/Booty"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Booty.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

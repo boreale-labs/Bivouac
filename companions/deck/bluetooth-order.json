@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bluetooth-order",
+  "name": "Bluetooth Order",
+  "summary": "Changes the order of the Bluetooth devices list",
+  "repository": {
+    "id": 1414999098,
+    "name": "JediRhymeTrix/decky-bluetooth-order"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "bluetooth-order.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "phone-media-controller",
+  "name": "Phone Media Controller",
+  "summary": "Controls the music of an Android phone, with KDE Connect",
+  "repository": {
+    "id": 1510705920,
+    "name": "ShuvalovIvan/SteamDeckPhoneMediaController"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "phone-media-controller-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

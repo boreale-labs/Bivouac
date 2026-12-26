@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "16-10-fixes",
+  "name": "16:10 Fixes",
+  "summary": "Installs 16:10 screen fixes for games",
+  "repository": {
+    "id": 1216133474,
+    "name": "nucat176/decky-16x10-fixes"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "16x10-fixes.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

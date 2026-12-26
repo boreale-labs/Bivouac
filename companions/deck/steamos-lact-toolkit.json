@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steamos-lact-toolkit",
+  "name": "SteamOS LACT Toolkit",
+  "summary": "Tunes AMD graphics cards on SteamOS",
+  "repository": {
+    "id": 1289792074,
+    "name": "Twsts/steamos-lact-toolkit"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steamos-lact-toolkit.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "It can change the voltage of the graphics card or processor"
+}

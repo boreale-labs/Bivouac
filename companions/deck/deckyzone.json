@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyzone",
+  "name": "DeckyZone",
+  "summary": "Settings of the Zotac Gaming Zone",
+  "repository": {
+    "id": 1188026497,
+    "name": "DeckFilter/DeckyZone"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyZone.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

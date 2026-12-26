@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "emusync",
+  "name": "EmuSync",
+  "summary": "Checks and syncs saves with EmuSync",
+  "repository": {
+    "id": 1115826147,
+    "name": "emu-sync/EmuSync-DeckyPlugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "EmuSync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "needs": "EmuSync",
+  "root": true
+}

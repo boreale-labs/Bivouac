@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bgfx",
+  "name": "BGFX",
+  "summary": "Controls BGFX effects and frame generation",
+  "repository": {
+    "id": 1170533799,
+    "name": "andrewmd5/decky-bgfx"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "BGFX.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "flight-mode-prep",
+  "name": "Flight Mode Prep",
+  "summary": "Checks that the console is ready to go offline",
+  "repository": {
+    "id": 1301522890,
+    "name": "Sabissimo/decky-flight-mode-prep"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-flight-mode-prep.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

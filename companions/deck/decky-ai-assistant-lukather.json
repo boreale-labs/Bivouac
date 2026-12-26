@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-ai-assistant-lukather",
+  "name": "Decky AI Assistant",
+  "summary": "Answers questions about the running game with an AI",
+  "repository": {
+    "id": 1019738136,
+    "name": "Lukather/deck-ai-assistant"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-ai-assistant.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "root": true
+}

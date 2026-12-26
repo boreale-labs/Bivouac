@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decksoundpad",
+  "name": "DeckSoundpad",
+  "summary": "Soundboard that mixes sounds with the microphone",
+  "repository": {
+    "id": 1275093403,
+    "name": "chrpk/decksoundpad"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckSoundpad-v*-full.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

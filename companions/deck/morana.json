@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "morana",
+  "name": "Morana",
+  "summary": "Finds and changes values in the memory of a running game",
+  "repository": {
+    "id": 1508265431,
+    "name": "lllllll1lllllllllll/Morana_SD"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Morana.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Not for online games: changing memory there can get a player banned",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "familiar",
+  "name": "Familiar",
+  "summary": "Reads the screen of Diablo IV and gives advice by voice",
+  "repository": {
+    "id": 1495669684,
+    "name": "YDP-Chris/familiar"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "familiar.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "needs": "An Anthropic API key"
+}

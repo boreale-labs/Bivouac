@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "discordchats",
+  "name": "DiscordChats",
+  "summary": "Reads and writes in the channels of a Discord server",
+  "repository": {
+    "id": 694580981,
+    "name": "alb3rtov/SDH-DiscordChats"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DiscordChats*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "overtone",
+  "name": "OverTone",
+  "summary": "Replaces Steam's sounds and menu music",
+  "repository": {
+    "id": 1463343661,
+    "name": "SuicideFromVenus/OverTone"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "OverTone-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

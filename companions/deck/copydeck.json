@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "copydeck",
+  "name": "CopyDeck",
+  "summary": "Copies games between drives instead of moving them",
+  "repository": {
+    "id": 1434585976,
+    "name": "geecaleb/CopyDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CopyDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

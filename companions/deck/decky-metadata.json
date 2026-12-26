@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-metadata",
+  "name": "Decky Metadata",
+  "summary": "Adds descriptions, news and layouts to games from outside Steam",
+  "repository": {
+    "id": 1303624018,
+    "name": "beallio/Decky-Metadata"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Metadata.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

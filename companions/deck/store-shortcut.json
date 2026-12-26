@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "store-shortcut",
+  "name": "Store Shortcut",
+  "summary": "Opens a game's store page from the library",
+  "repository": {
+    "id": 1437449986,
+    "name": "TassaDarK-MGJ/decky-store-shortcut"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Store-Shortcut-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

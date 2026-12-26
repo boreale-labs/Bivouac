@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-localize",
+  "name": "Deck Localize",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1185635704,
+    "name": "CampbellGit/deck-localize"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-localize.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

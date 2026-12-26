@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-backup",
+  "name": "Deck Backup",
+  "summary": "Backs up Decky's plugins, themes and settings",
+  "repository": {
+    "id": 1301384292,
+    "name": "Sabissimo/decky-backup"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-backup.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "root": true
+}

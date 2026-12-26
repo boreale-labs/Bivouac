@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckpad",
+  "name": "DeckPad",
+  "summary": "Turns the console into a Bluetooth controller",
+  "repository": {
+    "id": 1406984307,
+    "name": "thedavidweng/deckpad"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckPad.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

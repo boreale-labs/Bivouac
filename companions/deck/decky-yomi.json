@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-yomi",
+  "name": "Decky Yomi",
+  "summary": "Reads Japanese text on the screen and looks it up",
+  "repository": {
+    "id": 1471864552,
+    "name": "Apex-94/decky-yomi"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-yomi-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

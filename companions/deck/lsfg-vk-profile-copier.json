@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "lsfg-vk-profile-copier",
+  "name": "LSFG-VK-Profile-Copier",
+  "summary": "Copies Lossless Scaling frame generation profiles",
+  "repository": {
+    "id": 1370444643,
+    "name": "hydroxycarbamide/decky-lsfg-vk-profile-copier"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LSFG-VK-Profile-Copier.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

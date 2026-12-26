@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyspy",
+  "name": "DeckySpy",
+  "summary": "Shows memory use and running processes",
+  "repository": {
+    "id": 662330743,
+    "name": "Seraphli/decky-spy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckySpy.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

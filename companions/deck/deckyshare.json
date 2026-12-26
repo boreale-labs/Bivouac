@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyshare",
+  "name": "DeckyShare",
+  "summary": "Sends files between the console, a phone and a computer",
+  "repository": {
+    "id": 1368178056,
+    "name": "gillrajvir950-wq/deckyshare"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyShare.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

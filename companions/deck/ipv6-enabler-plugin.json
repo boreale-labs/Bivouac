@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ipv6-enabler-plugin",
+  "name": "IPv6 Enabler Plugin",
+  "summary": "Turns IPv6 on and off",
+  "repository": {
+    "id": 1374060785,
+    "name": "spmzt/decky-ipv6"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "IPv6.Enabler.Plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

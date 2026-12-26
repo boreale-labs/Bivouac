@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "smart-game-launcher",
+  "name": "Smart Game Launcher",
+  "summary": "Starts a game's local or streamed version, depending on the network",
+  "repository": {
+    "id": 1391374687,
+    "name": "Marshy-Madness/decky-smart-launcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-smart-launcher-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

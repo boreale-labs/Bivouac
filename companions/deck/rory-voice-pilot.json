@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rory-voice-pilot",
+  "name": "Rory Voice Pilot",
+  "summary": "Controls Steam by voice, without internet",
+  "repository": {
+    "id": 1506319015,
+    "name": "Rorenheim/rory-voice-pilot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "rory-voice-pilot-*.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author says to use it at one's own risk"
+}

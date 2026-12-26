@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "override",
+  "name": "Override",
+  "summary": "Downloads cheats and changes values in games",
+  "repository": {
+    "id": 1454771467,
+    "name": "digitalgnome/override"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "override.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "root": true
+}

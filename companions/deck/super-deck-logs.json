@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "super-deck-logs",
+  "name": "Super Deck Logs",
+  "summary": "Writes play sessions into notes for Obsidian",
+  "repository": {
+    "id": 1510809093,
+    "name": "SuperSkypper/Super-Deck-Logs"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Super-Deck-Logs.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true
+}

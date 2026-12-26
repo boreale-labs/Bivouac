@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rat-radical-advanced-tools",
+  "name": "RAT (Radical Advanced Tools)",
+  "summary": "Upscaling, frame generation, HDR and picture effects for games",
+  "repository": {
+    "id": 1459081758,
+    "name": "berczeller/RAT"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RAT-*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Files added to a game can get its player banned in online games"
+}

@@ -31,7 +31,8 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
-| `aside.html`, `assets/aside.js`, `assets/aside.css` | the two pages beside the catalogue: the companions, which run on something else than a console, and the lab ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
+| `aside.html`, `assets/aside.js`, `assets/aside.css` | the pages beside the catalogue: the companions, which run on something else than a console, the lab, and the Steam Deck's plugins for one purpose ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
+| `plugins.html` | the Steam Deck's plugins, at `companions/deck/`: by purpose, then every name |
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter: the authors, a console's homebrews |
@@ -118,6 +119,8 @@ On the home page the device chosen decides what follows: the find, the needs, wh
 ## Beside the catalogue
 
 The companions and the lab ([`tools/aside_page.py`](../tools/aside_page.py)) are lines that open, under the first device each is for. A device shows its two most followed ones and keeps the others behind a button, so the page stays short whatever their number. `aside.js` adds the choice of a device and of a need, twelve lines at a time; both are in the address (`companions/?console=ps5&category=saves`), and `companions/#<id>` opens one. The need is the sheet's `category`: one without it is found by its device only, and with none at all the page does not ask. Without script, everything is there, behind `<details>`.
+
+The Steam Deck's plugins are over a thousand: `companions/` only leads to them. `companions/deck/` has their purposes, then every name with a field to find one ([`assets/names.js`](assets/names.js)); each purpose has its page, `companions/deck/<category>/`, with the same lines, the most followed first.
 
 ## The sky
 

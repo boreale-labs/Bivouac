@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dock-display",
+  "name": "Dock Display",
+  "summary": "Keeps the picture on the console's screen while docked",
+  "repository": {
+    "id": 1423073098,
+    "name": "Kernien/dock-display"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "dock-display.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

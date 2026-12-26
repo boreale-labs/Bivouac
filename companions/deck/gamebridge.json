@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamebridge",
+  "name": "GameBridge",
+  "summary": "Adds Epic and HoYoverse games to Steam",
+  "repository": {
+    "id": 1344153831,
+    "name": "FelPikachu/GameBridge"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GameBridge-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "spindeck",
+  "name": "Spindeck",
+  "summary": "Home screen where games turn on a wheel",
+  "repository": {
+    "id": 1403427446,
+    "name": "justinca92/spindeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "spindeck-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

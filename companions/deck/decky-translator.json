@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-translator",
+  "name": "Decky Translator",
+  "summary": "Translates the text on the screen",
+  "repository": {
+    "id": 1132981605,
+    "name": "cat-in-a-box/Decky-Translator"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.Translator.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "store": true
+}

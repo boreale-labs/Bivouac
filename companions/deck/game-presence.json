@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-presence",
+  "name": "Game Presence",
+  "summary": "Shows the running game on Discord",
+  "repository": {
+    "id": 1379018204,
+    "name": "YAHUkhannan/decky-game-presence"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GamePresence.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

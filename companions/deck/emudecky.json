@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "emudecky",
+  "name": "EmuDecky",
+  "summary": "Shows EmuDeck's hotkeys and settings, and updates its emulators",
+  "repository": {
+    "id": 685460683,
+    "name": "EmuDeck/EmuDecky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "EmuDecky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "EmuDeck",
+  "root": true,
+  "store": true
+}

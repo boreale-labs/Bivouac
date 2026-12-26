@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brightness-floor",
+  "name": "Brightness Floor",
+  "summary": "Sets a minimum brightness on the Steam Deck OLED",
+  "repository": {
+    "id": 1390023229,
+    "name": "wx40217/decky-brightness"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-brightness-floor-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "localsendplus",
+  "name": "LocalSendPlus",
+  "summary": "Sends and receives files with LocalSend",
+  "repository": {
+    "id": 1354330092,
+    "name": "Sudashiii/local-send-plus"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "localsendplus-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

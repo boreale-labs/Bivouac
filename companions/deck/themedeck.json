@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "themedeck",
+  "name": "ThemeDeck",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 1097378432,
+    "name": "BrenticusMaximus/ThemeDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ThemeDeck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

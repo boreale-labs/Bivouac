@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "better-keyboard",
+  "name": "Better Keyboard",
+  "summary": "Makes a physical keyboard work better with Steam",
+  "repository": {
+    "id": 1061379441,
+    "name": "chenx-dust/BetterKeyboard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Better.Keyboard.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true,
+  "store": true
+}

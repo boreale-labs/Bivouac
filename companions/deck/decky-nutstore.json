@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-nutstore",
+  "name": "decky-nutstore",
+  "summary": "Copies game saves to Nutstore",
+  "repository": {
+    "id": 1449966404,
+    "name": "jmac1990cn/decky-nutstore"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-nutstore.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

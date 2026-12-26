@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hoard",
+  "name": "Hoard",
+  "summary": "Shows how much space each game really takes",
+  "repository": {
+    "id": 1454364531,
+    "name": "godvig/decky-hoard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Hoard.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-clash",
+  "name": "Decky Clash",
+  "summary": "Runs a Clash or Mihomo proxy from game mode",
+  "repository": {
+    "id": 994150175,
+    "name": "chenx-dust/DeckyClash"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyClash.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

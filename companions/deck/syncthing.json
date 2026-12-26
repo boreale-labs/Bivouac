@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "syncthing",
+  "name": "Syncthing",
+  "summary": "Controls Syncthing from the quick access menu",
+  "repository": {
+    "id": 667409130,
+    "name": "theCapypara/steamdeck-decky-syncthing"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

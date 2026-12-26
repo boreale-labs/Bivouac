@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "clawdeck",
+  "name": "ClawDeck",
+  "summary": "Performance and upscaling settings for the MSI Claw",
+  "repository": {
+    "id": 1428609774,
+    "name": "IHulkSmashI/ClawDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ClawDeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

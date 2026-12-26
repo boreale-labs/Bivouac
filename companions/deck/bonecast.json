@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bonecast",
+  "name": "BoneCast",
+  "summary": "Streams to Twitch and YouTube, with the chat over the game",
+  "repository": {
+    "id": 1292542507,
+    "name": "Necrosiak/BoneCast"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "BoneCast.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

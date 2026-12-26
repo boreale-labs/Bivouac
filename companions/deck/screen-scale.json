@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "screen-scale",
+  "name": "Screen Scale",
+  "summary": "Shrinks the picture for video glasses, to sharpen its edges",
+  "repository": {
+    "id": 1466622911,
+    "name": "Nasenmann80/Screen-Scale"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Screen-Scale-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

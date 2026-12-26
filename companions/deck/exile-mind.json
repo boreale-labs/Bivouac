@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "exile-mind",
+  "name": "Exile Mind",
+  "summary": "Path of Exile 2 companion",
+  "repository": {
+    "id": 1499130684,
+    "name": "Morewen7/ExileMind-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ExileMind-Decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

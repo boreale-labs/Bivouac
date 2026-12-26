@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "web-browser-lexodeus",
+  "name": "Web Browser",
+  "summary": "Web browser with tabs, in game mode",
+  "repository": {
+    "id": 1282425134,
+    "name": "Lexodeus/DeckWebBrowser"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckWebBrowser.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

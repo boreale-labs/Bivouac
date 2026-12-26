@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wf-decky",
+  "name": "WF-Decky",
+  "summary": "Searches prices on Warframe Market",
+  "repository": {
+    "id": 1160946131,
+    "name": "Raanh/WF-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WF-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

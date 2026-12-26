@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckside",
+  "name": "Deckside",
+  "summary": "Controls the console from the browser of a phone",
+  "repository": {
+    "id": 1481149307,
+    "name": "AlTavares/deckside"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckside-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

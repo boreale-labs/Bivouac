@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-guides-switcher",
+  "name": "Game Guides Switcher",
+  "summary": "Shows the Game Guides app over the game with one button",
+  "repository": {
+    "id": 1501408464,
+    "name": "DuncanLevings/decky-game-guides-switcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "game-guides-switcher.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "needs": "The Game Guides app"
+}

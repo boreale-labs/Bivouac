@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "gamethememusic-ng",
+  "name": "GameThemeMusic-NG",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 1196509648,
+    "name": "cmerino01/GameThemeMusic-NG"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GameThemeMusic-NG-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

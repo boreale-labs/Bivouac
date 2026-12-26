@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-spoofdpi",
+  "name": "Decky-SpoofDPI",
+  "summary": "Gets around network censorship, with SpoofDPI",
+  "repository": {
+    "id": 883483665,
+    "name": "ohaiibuzzle/decky-spoof-dpi"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-SpoofDPI.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "store": true
+}

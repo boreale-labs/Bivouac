@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "offline-wiki-packs",
+  "name": "Offline Wiki Packs",
+  "summary": "Keeps PCGamingWiki pages to read offline",
+  "repository": {
+    "id": 1301523308,
+    "name": "Sabissimo/decky-offline-wiki-packs"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-offline-wiki-packs.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

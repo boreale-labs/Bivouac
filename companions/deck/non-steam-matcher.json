@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "non-steam-matcher",
+  "name": "Non-Steam Matcher",
+  "summary": "Finds the right names of games from outside Steam",
+  "repository": {
+    "id": 1333636411,
+    "name": "tmghd272/decky-non-steam-matcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-non-steam-matcher.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sk-box",
+  "name": "SK Box",
+  "summary": "Adds FSR 4 upscaling on SkorionOS and ChimeraOS",
+  "repository": {
+    "id": 776660257,
+    "name": "honjow/decky-sk-box"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-sk-box.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Its interface is in Chinese",
+  "root": true
+}

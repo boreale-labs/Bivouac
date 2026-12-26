@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wishlist",
+  "name": "Wishlist",
+  "summary": "Shows the Steam wishlist with its prices",
+  "repository": {
+    "id": 1351127889,
+    "name": "scatteredbra1n/decky-wishlist"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Wishlist-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

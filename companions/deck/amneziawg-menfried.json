@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "amneziawg-menfried",
+  "name": "AmneziaWG",
+  "summary": "Connects to an AmneziaWG VPN",
+  "repository": {
+    "id": 1469136000,
+    "name": "menfried/awg_decky_loader"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AmneziaWG-Decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its interface is in Russian",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wishlist-browser",
+  "name": "Wishlist Browser",
+  "summary": "Shows the wishlist with deals and release dates",
+  "repository": {
+    "id": 1476762911,
+    "name": "MatthewJohnstonDev/decky-wishlist-browser"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-wishlist-browser.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

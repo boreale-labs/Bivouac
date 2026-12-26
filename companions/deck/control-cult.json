@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "control-cult",
+  "name": "Control Cult",
+  "summary": "Controls Control Cult from game mode",
+  "repository": {
+    "id": 1443665741,
+    "name": "killdano/control-cult-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "control-cult-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "Control Cult"
+}

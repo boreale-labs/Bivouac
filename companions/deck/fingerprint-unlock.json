@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fingerprint-unlock",
+  "name": "Fingerprint Unlock",
+  "summary": "Unlocks SteamOS with a fingerprint",
+  "repository": {
+    "id": 1444484525,
+    "name": "FlightDan/FingerprintUnlock-SteamOS"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "boiler-fingerprint-unlock-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

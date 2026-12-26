@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "clash-manager",
+  "name": "Clash Manager",
+  "summary": "Runs a Clash or Mihomo proxy from game mode",
+  "repository": {
+    "id": 1449454883,
+    "name": "cycledm/decky-clash-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Clash-Manager-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

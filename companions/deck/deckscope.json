@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckscope",
+  "name": "DeckScope",
+  "summary": "Shows the history of performance and the state of the system",
+  "repository": {
+    "id": 1367130673,
+    "name": "jinzhongjia/decky-scope"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckScope-*-linux-x86_64.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

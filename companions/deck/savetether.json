@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "savetether",
+  "name": "SaveTether",
+  "summary": "Shows the state of SaveTether's save folders",
+  "repository": {
+    "id": 1471687605,
+    "name": "carlocgc/SaveTether-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "savetether-decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "needs": "SaveTether"
+}

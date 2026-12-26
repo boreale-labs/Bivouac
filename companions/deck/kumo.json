@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kumo",
+  "name": "Kumo",
+  "summary": "Restyles Steam with soft colors",
+  "repository": {
+    "id": 1503819018,
+    "name": "ludocky/kumo-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Kumo.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "know": "Its interface is in French"
+}

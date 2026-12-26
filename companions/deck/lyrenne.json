@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "lyrenne",
+  "name": "Lyrenne",
+  "summary": "Plays YouTube Music while a game runs",
+  "repository": {
+    "id": 1440191795,
+    "name": "Doctordefector/Lyrenne-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Lyrenne.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "geekcom-clash",
+  "name": "Geekcom Clash",
+  "summary": "Controls the Geekcom VPN",
+  "repository": {
+    "id": 1261502086,
+    "name": "Nospire/geekcom-clash"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GeekcomClash.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "A Geekcom subscription",
+  "know": "Its interface is in Russian",
+  "root": true
+}
