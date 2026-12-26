@@ -3,6 +3,7 @@ and the tests: what is around it from frame.js and, on a sheet, what is written 
 every language, from the built files alone.
 """
 import gzip
+import html
 import json
 import re
 from pathlib import Path
@@ -10,6 +11,7 @@ from pathlib import Path
 import build_site
 import once
 from boreale_site import folder, html_lang
+from site_parts import SHARED
 
 FRAME = re.compile(r'<script src="[^"]*frame\.js"></script>')
 
@@ -20,10 +22,20 @@ def read(path: Path) -> dict:
 
 
 def page(out: Path, path: str, language: str = "en-US") -> str:
-    """The page at `path` (app/<id>/, author/<name>/), in one language."""
+    """The page at `path` (app/<id>/, author/<name>/), in one language. A variant with no such page (SHARED) reads its
+    closest language's, as frame.js and sheet.js show it to a visitor of the variant."""
+    base = SHARED.get(language, language)
     own, up = out / folder(language), "../" * path.count("/")
-    text = (own / path / "index.html").read_text(encoding="utf-8")
-    root = f"{up}../" if folder(language) else up
+    text = (out / folder(base) / path / "index.html").read_text(encoding="utf-8")
+    root = f"{up}../" if folder(base) else up
+    home = up if base == language else f"{root}{folder(language)}"
+    if base != language:
+        near = read(out / path / "sheet.json.gz").get("near", {}).get(html_lang(language), {})
+        head, body = text.split("<body", 1)
+        parts = build_site.PARTS.split(body)
+        parts[::2] = [html.escape(near[said], quote=False) if (said := html.unescape(part)) in near else part for part in parts[::2]]
+        body = re.sub(f'href="{re.escape(up)}(?!\\.\\./|app/|author/)', f'href="{home}', "".join(parts))
+        text = head.replace(f'<html lang="{html_lang(base)}"', f'<html lang="{html_lang(language)}"') + "<body" + body
     frame = json.loads(re.search(r"const own = (\{.*\});", (own / "frame.js").read_text(encoding="utf-8"))[1])
     placed = lambda html: html.replace("@root@", root).replace("@path@", path)   # noqa: E731
     scripts = "".join(f'\n<script src="{root}assets/{name}" defer></script>' for name in frame["scripts"])
@@ -34,7 +46,7 @@ def page(out: Path, path: str, language: str = "en-US") -> str:
     text = re.sub(r'(<[^>]*data-draw="([\w-]+)"[^>]*>)', lambda match: match[1] + frame["drawn"][match[2]], text)
     sheet, words, texts = read(out / path / "sheet.json.gz"), read(own / "words.json"), read(own / "texts.json")["said"]
     texts = texts | {name: said[html_lang(language)] for name, said in sheet.get("said", {}).items() if language != "en-US"}
-    told = lambda html: once.told(html, words, texts, up, root)   # noqa: E731
+    told = lambda html: once.told(html, words, texts, home, root, up)   # noqa: E731
     # As sheet.js does, in the same places.
     top = {name: told(html) for name, html in sheet.get("top", {}).items()}
     text = text.replace('<p class="trail"></p>', f'<p class="trail">{top.get("trail", "")}</p>')

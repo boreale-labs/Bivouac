@@ -42,8 +42,8 @@ const aged = (page, date) => page.replace("<body ", `<body data-kept="${date}" `
 const idOf = (path) => /\/(?:app|pictures)\/([a-z0-9-]+)\//.exec(path)?.[1];
 
 /** Keeps the camp, or brings the copy up to date. `keys` are the camp's (jksv@switch), `link` what follows the # of its
- * address. Unless `again`, a copy that already holds them, of the same day, stays as it is. */
-export const keep = async ({ root, home, keys, link, again = false }) => {
+ * address, `sheets` the way to the sheets the language reads. Unless `again`, a copy that already holds them, of the same day, stays as it is. */
+export const keep = async ({ root, home, sheets = home, keys, link, again = false }) => {
   if (!keys.length) return forget(root);
   if (await newer(root)) return null;
   const here = whole(home);
@@ -70,7 +70,8 @@ export const keep = async ({ root, home, keys, link, again = false }) => {
     ...[...inside.querySelectorAll('link[rel="stylesheet"], link[rel="icon"], link[rel="preload"], link[rel="manifest"], script[src], .top img')]
       .map((one) => new URL(one.getAttribute("href") ?? one.getAttribute("src"), main).href),
     ...[...MORE, `assets/landscape/night${small}.webp`, `assets/landscape/dawn${small}.webp`].map((one) => whole(root + one)),
-    ...["words.json", "frame.js"].map((one) => whole(home + one)),
+    // A variant with no sheets of its own reads its closest language's, whose frame.js calls the variant's.
+    ...["words.json", "frame.js"].map((one) => whole(home + one)), whole(`${sheets}frame.js`),
   ].filter((one) => one.startsWith(location.origin) && !one.endsWith("/umami.js")));
   // All of it is here before any of it is written: a copy is never half of one day and half of another.
   const files = await Promise.all([...parts].map(async (one) => {

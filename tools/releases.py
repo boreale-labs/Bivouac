@@ -14,7 +14,7 @@ import journal
 import quality
 from boreale_site import attribute, folder, html_lang
 from sheet_page import written
-from site_parts import CONSOLES, link, on, said, text
+from site_parts import CONSOLES, link, on, said, sheet_address, text
 
 KEPT = 60                   # entries of a feed
 TAG = "tag:boreale.dev,2026:bivouac"
@@ -81,7 +81,7 @@ def change_entries(changes: list, apps: dict, console: str, site: boreale.Site, 
     """The journal's, but the documented risks (risk_entry). What comes in numbers, the arrivals and the levels, is one entry a day:
     a feed keeps the last KEPT, and a day of them would push the releases out."""
     entries, many = [], (journal.ARRIVED, journal.LEVEL)
-    sheet = lambda app: site.address(language, f"app/{app['id']}/")   # noqa: E731
+    sheet = lambda app: sheet_address(site, language, f"app/{app['id']}/")   # noqa: E731
     for one in changes:
         if one["kind"] in (journal.LEFT, journal.BACK, journal.CLEARED) or one["kind"] == journal.RISK and one.get("read"):
             app = apps[one["id"]]
@@ -101,7 +101,7 @@ def feed(site: boreale.Site, apps: list, language: str, catalog: dict, known: di
     names = {app["id"]: app for app in (on(apps, console) if console else apps)}
     entries = change_entries([one for one in changes if one["id"] in names], names, console, site, language, catalog)
     for app in apps:
-        address = site.address(language, f"app/{app['id']}/")
+        address = sheet_address(site, language, f"app/{app['id']}/")
         entries += [release_entry(app, one, address, language, catalog, known) for one in releases(app, console)]
         entries += [risk_entry(app, risk, address, language, catalog, known) for risk in risks(app)]
     entries = sorted(sorted(entries, key=lambda one: one[2].lower()), key=lambda one: one[0], reverse=True)[:KEPT]

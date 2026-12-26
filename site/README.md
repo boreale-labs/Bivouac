@@ -37,7 +37,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter (the authors, a console's homebrews), and the authors of one device |
-| `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from; the old address of a homebrew's own feed (`app/<id>/feed.xml`) goes to its sheet |
+| `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from; the old address of a homebrew's own feed (`app/<id>/feed.xml`) goes to its sheet, and a sheet's address in a variant that has none to the one it reads ([Weight](#weight)) |
 | `assets/news.js` | the news: their filters, and an author's notes when they are asked for |
 | `assets/choose.js` | on a console's list, the choice of those to compare |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself. The look is loaded there and on the news only |
@@ -228,6 +228,7 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 | `<language>/texts.json`, `<language>/found.json` | each homebrew's summary; the other words a search finds it by |
 | `<language>/risks.json` | the documented risks and how to be safe, for the camp |
 | `search/index.json`, `search/<language>.json` | the search over every console: the facts, then what each homebrew does |
+| `near` in `sheet.json.gz` | what a variant with no sheets of its own says otherwise than the page it reads: `{the page's lang: {a text: the variant's}}` |
 | `<language>/frame.js` | the header, the footer, the scripts and the audience counter of the slim pages, the part of their `<head>` that no search engine nor link preview reads, and the drawings of the categories and the grades |
 
 [`tools/once.py`](../tools/once.py) says how a text to come is marked; `assets/once.js` fills it in. The same functions make both halves, called with a language or with `EVERY`, and a test compares the two in every language. These files are the site's own, not a format to read: other programs have `api/1/`.
@@ -236,7 +237,18 @@ GitHub Pages takes a site of 1 GB. Fifteen languages multiply all that a page re
 
 The icons, the captures and the picture of each shared link are not in the site: they are [served apart](../docs/assets.md), at `https://assets.bivouac.boreale.dev/`, and `build_site.py` names only those `have.json` says are there. A homebrew whose pictures are not published yet shows its drawn tile and the site's own picture for its link, until the next build. The pages' policy lets them show a picture from there (`img-src`) and read nothing from it (`connect-src` stays the site and the audience counter). Until the Bridges read a source's pictures from another site, `pictures/` stays in this one too, for `api/1/source.json` alone (`KEPT` in `build_site.py`).
 
-`check_site.py` adds up the site's files, as GitHub counts a published site, and says what `AIM` homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. A page as long as the index (the authors, the news, every name of a console) only warns too when it loads too much. To add something to a sheet, ask first whether it must be in the page: there, it is written fifteen times.
+`check_site.py` adds up the site's files, as GitHub counts a published site, and says what `AIM` homebrews like these would weigh. It warns from 60% of the limit, or when a homebrew weighs more than `EACH`, and stops only at 95%: the index grows by itself, and a warning must not keep the site from being published. A page as long as the index (the authors, the news, every name of a console) only warns too when it loads too much. To add something to a sheet, ask first whether it must be in the page: there, it is written thirteen times.
+
+**Two variants read their closest language's sheets.** Canada's French and Latin America's Spanish (`SHARED` in [`tools/site_parts.py`](../tools/site_parts.py)) differ from France's and Spain's by a few words: they have every other page of their own, but no sheets and no authors' pages. Brazil's Portuguese differs far more, and keeps its own.
+
+- A variant's pages lead to the sheets of its closest language (`nearest()` for a page, `data-sheets` and `once.js` for what a script writes), and so do its feeds.
+- There, `fr/frame.js` gives way to `fr-ca/frame.js`, both times, for a visitor who chose the variant in the menu or, with nothing chosen, whose browser asks for it before any other French: the menus, the words written once and the links to the other pages are then the variant's. `sheet.js` puts in the page the words the variant says otherwise: `near` in `sheet.json.gz`, which `build_site.py` finds by making the variant's page and comparing it with the one read (`differing()`). Without a script, the page is the closest language's.
+- The menu of the languages names the variant on a sheet too, and leads to the same address: `lang.js` keeps the choice, and the frame follows it.
+- For search engines a variant's sheet is no page: it is neither in the sitemap nor a canonical address, and `hreflang` answers `fr-CA` and `es-419` with the sheet read. `lang.js`, which reads those lines, still sends a visitor who chose a variant from an English sheet to the variant's folder; `assets/lost.js` leads from there, as from any address of before, to the sheet read.
+- The copy of a camp kept without internet holds both `frame.js`.
+- `tools/whole.py` puts such a page together as the variant's visitor sees it, and `check_site.py` reads one in each.
+
+One more variant is a line in `SHARED`, in `VARIANTS` ([`tools/build_site.py`](../tools/build_site.py)) and in `assets/lost.js`; a test says when they disagree.
 
 ## The first address
 

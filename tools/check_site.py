@@ -25,6 +25,7 @@ from boreale_site import check
 import open_data
 import quality
 import sheets
+import site_parts
 import source
 import whole
 
@@ -51,7 +52,8 @@ def together(out: Path, site) -> list:
     wanted = [("en-US", f"app/{name}/") for name in sheets_] + [(code, f"app/{sheets_[at % len(sheets_)]}/") for at, code in enumerate(build_site.CODES)]
     wanted += [("en-US", f"author/{name}/") for name in authors if "http-equiv=\"refresh\"" not in (out / "author" / name / "index.html").read_text(encoding="utf-8")]
     for language, path in wanted:
-        name, page = f"{boreale.folder(language)}{path}", check.Page(site)
+        # A variant with no sheets of its own is read at its closest language's address.
+        name, page = f"{boreale.folder(site_parts.SHARED.get(language, language))}{path}", check.Page(site)
         page.feed(whole.page(out, path, language))
         errors += [f"{name} (whole): {problem}" for problem in (*page.problems, *check.chrome_problems(page, site, True), *([] if page.tracker else ["no Umami tracker"]))]
         for _, address in page.links:

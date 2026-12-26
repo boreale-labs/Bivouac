@@ -3,7 +3,7 @@
 // browser; a shared one is in the address after the #, which no server is sent.
 (() => {
   "use strict";
-  const { page, lang, root, home, keep, dot, dotRisk, aged, again, kept } = document.body.dataset;
+  const { page, lang, root, home, sheets, keep, dot, dotRisk, aged, again, kept } = document.body.dataset;
   const all = (selector, inside = document) => [...inside.querySelectorAll(selector)];
   const KEY = "bivouac-camp";
   const SCHEMA = 1;
@@ -204,7 +204,7 @@
       let copy = null;
       try {
         const own = await offline();
-        copy = await own.keep({ root, home, keys, link: linkOf(keys), again: page === "camp" });
+        copy = await own.keep({ root, home, sheets, keys, link: linkOf(keys), again: page === "camp" });
         const sheet = page === "sheet" && document.querySelector(".keep")?.dataset.keys.split("@")[0];
         if (copy && sheet) await own.keepSheet(root, sheet);
         if (copy) await own.keepIcons(root);
@@ -317,7 +317,7 @@
       const row = rows.get(key);
       const item = document.createElement("li");
       const link = element("a", "");
-      link.href = `${home}app/${row.id}/`;
+      link.href = `${sheets}app/${row.id}/`;
       link.append(tent(`${lit(row) ? "lit" : "dark"}${fresh.includes(key) ? " fresh" : ""} size-${(row.id.length + at) % 3}`), element("span", "", row.name));
       item.append(link);
       return item;
@@ -492,7 +492,7 @@
     // The feeds of the camp, as every feed reader takes a list of them: each project's releases, where GitHub publishes them.
     opml: () => {
       const names = new Map(Object.keys(read().apps).filter((key) => rows.has(key)).map((key) => [rows.get(key).id, rows.get(key)]));
-      const base = new URL(home, location.href).href;
+      const base = new URL(sheets, location.href).href;
       const lines = [...names].map(([id, { name, repo }]) => `<outline type="rss" text="${escape(name)}" xmlUrl="https://github.com/${escape(repo)}/releases.atom" htmlUrl="${base}app/${id}/"/>`);
       const link = document.createElement("a");
       link.href = URL.createObjectURL(new Blob([`<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0"><head><title>Bivouac</title></head><body>\n${lines.join("\n")}\n</body></opml>\n`], { type: "text/x-opml" }));

@@ -220,8 +220,11 @@ class Page(Building):
             for path in ("frame.js", "words.json", "texts.json", "risks.json", "camp.webmanifest"):
                 self.assertTrue((home / path).is_file(), f"{language}: {path}")
             # The mark of a copy goes before the first of these (offline.js), on the camp's page and on a sheet.
-            for path in ("camp", "app/lamp"):
-                self.assertEqual((home / path / "index.html").read_text(encoding="utf-8").count("<body "), 1, f"{language}: {path}")
+            # A variant with no sheets of its own keeps its closest language's, and that language's frame.js with its own.
+            sheets = out / build_site.folder(build_site.SHARED.get(language, language))
+            for page in (home / "camp", sheets / "app/lamp"):
+                self.assertEqual((page / "index.html").read_text(encoding="utf-8").count("<body "), 1, f"{language}: {page}")
+        self.assertIn("whole(`${sheets}frame.js`)", (ASSETS / "offline.js").read_text(encoding="utf-8"))
 
     def test_the_camp_as_an_app(self):
         out = self.build(app())

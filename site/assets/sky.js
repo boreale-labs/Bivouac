@@ -2,7 +2,7 @@
 // moves; what it says is in the page: the constellations' names are buttons, and a star's card has its links.
 import { magnitude, map, nearest } from "./sky-map.js";
 
-const { root, home, lang, assets } = document.body.dataset;
+const { root, home, sheets, lang, assets } = document.body.dataset;
 const stage = document.querySelector(".sky-stage");
 const canvas = stage.querySelector("canvas");
 const pen = canvas.getContext("2d");
@@ -260,7 +260,7 @@ function choose(at, keyboard = false) {
   chosen = at;
   inside = one.group;
   const head = element("div", "sky-head"), title = element("h2"), link = element("a", "", app.name), marks = element("p", "sky-marks");
-  link.href = `${home}app/${app.id}/`;
+  link.href = `${sheets}app/${app.id}/`;
   title.append(link);
   title.lang = "en";
   head.append(tile(app), title, element("p", "sky-count", words.by.replace("{author}", () => app.author)), close());

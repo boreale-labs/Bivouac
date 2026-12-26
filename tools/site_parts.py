@@ -22,6 +22,9 @@ SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.
 CLOSEST = {"fr-CA": "fr", "es-419": "es", "pt-BR": "pt"}
+# The regional variants that have no sheets and no authors' pages of their own (site/README.md, "Weight"): those of the
+# closest language stand for them, and frame.js gives them the variant's menus and words. Their other pages are their own.
+SHARED = {"fr-CA": "fr", "es-419": "es"}
 LATELY = 7                  # days in which a release is a recent one, on the home page
 STATES = {"up-to-date": "up", "may-crash": "risk", "not-verifiable": "unknown"}
 
@@ -262,6 +265,26 @@ def site_root(home: str, language: str) -> str:
         return ROOT
     own = folder(language)
     return home if not own else home.removesuffix(own) if home.endswith(own) else f"{home}../"
+
+
+def sheets_home(home: str, language: str) -> str:
+    """The way to the sheets and the authors' pages a language reads, from the way to its own pages: its closest
+    language's, for a variant that has none (SHARED)."""
+    return f"{site_root(home, language)}{folder(SHARED[language])}" if language in SHARED else home
+
+
+def nearest(page: str, home: str, language: str) -> str:
+    """A page of a variant with no sheets of its own, its links to a sheet or to an author leading to those it reads.
+    once.js does the same to what is written once."""
+    if language not in SHARED:
+        return page
+    sheets = sheets_home(home, language)
+    return page.replace(f'"{home}app/', f'"{sheets}app/').replace(f'"{home}author/', f'"{sheets}author/')
+
+
+def sheet_address(site, language: str, path: str) -> str:
+    """The address of a sheet or of an author's page as a language reads it."""
+    return site.address(SHARED.get(language, language), path)
 
 
 def tint(app: dict) -> str:

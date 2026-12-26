@@ -79,8 +79,9 @@ def words(language: str, catalog: dict, used: set, parts) -> dict:
             "months": boreale.MONTHS.get(language, []), "day": boreale.DATES.get(language, "{d} {m} {y}")}
 
 
-def told(written: str, words: dict, summaries: dict, home: str, root: str) -> str:
-    """What once.js makes of it, from the same words.json, for the checks and the tests (whole.py)."""
+def told(written: str, words: dict, summaries: dict, home: str, root: str, sheets: str = None) -> str:
+    """What once.js makes of it, from the same words.json, for the checks and the tests (whole.py). `sheets` is the way
+    to the sheets a variant reads, when it has none of its own (site_parts.SHARED)."""
     def size(value: int) -> str:
         large = value >= 1024 * 1024
         amount = value / 1024 / (1024 if large else 1)
@@ -103,4 +104,4 @@ def told(written: str, words: dict, summaries: dict, home: str, root: str) -> st
         return said
     while OPEN in written:
         written = INNER.sub(one, written)
-    return written
+    return written if sheets in (None, home) else written.replace(f'"{home}app/', f'"{sheets}app/').replace(f'"{home}author/', f'"{sheets}author/')
