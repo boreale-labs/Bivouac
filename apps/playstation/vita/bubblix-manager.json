@@ -19,5 +19,21 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "10b48453091e3f580b6a4e0c6f8761fbf6dc8f46",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/bubble_manager.cpp#L986"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/bubblix_booter.c#L544"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "GameSentenceMiner on a computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2d80278ef4203a15ab4b269b012de6169f6d54b2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/main.c#L104"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -23,5 +23,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ad3d1f628d2129907edf7114369774f314629c50",
+    "changes": [
+      {
+        "what": "system",
+        "where": "installer/kernel/kernel.c#L75"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

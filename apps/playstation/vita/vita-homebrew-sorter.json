@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "05bd0228e20c8154b84ae856cdfee9a3dc60343c",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/applist.cpp#L192"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

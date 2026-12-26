@@ -19,5 +19,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "36b9fd2bccaf9924f0b62634739501b27d13f8bd",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "build/index.lua#L400"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

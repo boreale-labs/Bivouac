@@ -18,5 +18,18 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "555752b49b07aac398132d25030c1a8aaefe8e2d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vita-gdb/src/net_fixup.rs#L47"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "vita-gdb/src/gdb/main.rs#L19"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a1f053dfe903c10e32e0854ea185c484ace3dac0",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "menu/src/main.cpp#L211"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

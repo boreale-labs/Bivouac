@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4da95913bebec0c71c619496bc8d0c956f3d0207",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "VVNZRunner/coldboot.c#L542"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

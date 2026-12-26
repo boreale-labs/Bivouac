@@ -22,5 +22,21 @@
     "Corrects the red tint of OLED screens at low brightness",
     "Has a screen filter for the night"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f1e8cba5087c08114890fc1cd0c7a1a462e893ac",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "lcd/hooks.c#L149"
+      },
+      {
+        "what": "memory",
+        "where": "lcd/hooks.c#L261"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

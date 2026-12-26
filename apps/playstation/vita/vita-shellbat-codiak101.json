@@ -29,5 +29,17 @@
       "source": "https://github.com/Codiak101/vita-shellbat/blob/a3b1d528d36b9d7f6afc334b4d81b156dde2581d/README.md?plain=1#L2"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a3b1d528d36b9d7f6afc334b4d81b156dde2581d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L185"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9f271ca703a2d6efd9930edc2c2b6357457c2dba",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "User/plugin/_settings/rengaUser.c#L72"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

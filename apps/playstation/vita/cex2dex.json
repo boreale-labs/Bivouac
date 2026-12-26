@@ -37,5 +37,17 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a40b36c13dcf0c32d24dfcd3218631e122febf32",
+    "changes": [
+      {
+        "what": "system",
+        "where": "CEX2DEX-Kernel/src/idstorage.c#L31"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

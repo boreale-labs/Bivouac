@@ -28,5 +28,17 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ee97d8b36a3a6d88c3baf88c48ea1d2b04380b1f",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "src/main.c#L1377"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

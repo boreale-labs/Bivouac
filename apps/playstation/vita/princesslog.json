@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its repository is archived.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d69144084602bf306da97f23ebcfe6903e42acf7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel_module/src/main.c#L383"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

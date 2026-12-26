@@ -22,5 +22,25 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "12ae9ff761ef14c7cd06c7fefc265de9e489b791",
+    "changes": [
+      {
+        "what": "system",
+        "where": "app/src/include/flasher.c#L284"
+      },
+      {
+        "what": "modules",
+        "where": "app/src/include/flasher/boot.c#L20"
+      },
+      {
+        "what": "memory",
+        "where": "kmspico/src/main.c#L18"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
