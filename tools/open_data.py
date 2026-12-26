@@ -145,7 +145,7 @@ def card(app: dict) -> str:
 def opensearch(site, language: str, catalog: dict) -> str:
     """Bivouac among a browser's search engines."""
     return ('<?xml version="1.0" encoding="utf-8"?>\n<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">'
-            f'<ShortName>Bivouac</ShortName><Description>{text(catalog["sites_bivouac"])}</Description><InputEncoding>UTF-8</InputEncoding><Language>{html_lang(language)}</Language>'
+            f'<ShortName>Bivouac</ShortName><Description>{text(catalog["hero_title"])}</Description><InputEncoding>UTF-8</InputEncoding><Language>{html_lang(language)}</Language>'
             f'<Image width="16" height="16" type="image/x-icon">{site.url}favicon.ico</Image>'
             f'<Url type="text/html" template="{site.address(language)}#find={{searchTerms}}"/></OpenSearchDescription>\n')
 

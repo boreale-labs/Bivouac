@@ -199,12 +199,12 @@
     }
     for (const label of picks.querySelectorAll("label")) {
       const { value } = label.querySelector("input"), number = value ? counts?.[value] : total;
-      label.querySelector("small").textContent = counts ? number : "";
+      label.querySelector("small").textContent = counts ? window.once.number(number) : "";
       // One with no answer leaves the line, but for the one chosen.
       label.hidden = counts !== null && Boolean(value) && !number && !label.querySelector("input").checked;
     }
   };
-  const say = (count) => { status.replaceChildren(...told.words.found.split("{n}").flatMap((words, at) => (at ? [element("b", "", String(count)), words] : [words]))); };
+  const say = (count) => { status.replaceChildren(...told.words.found.split("{n}").flatMap((words, at) => (at ? [element("b", "", window.once.number(count)), words] : [words]))); };
 
   function show(keep = false) {
     if (!ready) return;
@@ -245,7 +245,7 @@
       const others = element("div", "find-elsewhere");
       for (const [key, number] of Object.entries(counts).filter(([, many]) => many).sort((a, b) => b[1] - a[1])) {
         const button = Object.assign(element("button"), { type: "button" });
-        button.append(device(key), element("strong", "", facts.consoles[key]), element("small", "", String(number)));
+        button.append(device(key), element("strong", "", facts.consoles[key]), element("small", "", window.once.number(number)));
         button.addEventListener("click", () => { for (const one of picks.querySelectorAll("input")) one.checked = one.value === key; if (!touch.matches) field.focus(); show(); });
         others.append(button);
       }

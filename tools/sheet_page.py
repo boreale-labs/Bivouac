@@ -17,7 +17,7 @@ import relations_page
 import site_art as art
 import threads
 from boreale_site import attribute, html_lang, landscape
-from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, form, kept, level_mark, link, marked, newest, number, on, percent, said, said_of, site_root, size,
+from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, for_one, form, kept, left, level_mark, link, marked, newest, number, on, percent, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
 ALSO = 4                    # other homebrews of its category, named for who has no script
@@ -79,20 +79,27 @@ def keep(app: dict, catalog: dict) -> str:
             f'<span>{catalog["camp_add"]}</span></button>')
 
 
+def alike(stations: list, catalog: dict) -> bool:
+    """The same is said of each file: once is enough."""
+    return len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog)) for file in stations}) == 1
+
+
 def answer(app: dict, language: str, catalog: dict, grade: str) -> str:
     """The one answer, or each console's, with `grade` beside the first; what it means when it is not good news. On a PlayStation, what the
     file is and the system versions its author gives: there is no other answer there."""
     files, stations = marked(app), [file for file in app["files"] if file["console"] not in MARKED]
     kinds = {file["status"] for file in files}
-    lines = [(state(files[0]["status"], catalog, f'{CONSOLES[files[0]["console"]]}: ' if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
-        (state(file["status"], catalog, CONSOLES[file["console"]] + ": "), file["status"]) for file in files]
+    lines = [(state(files[0]["status"], catalog, for_one(files[0]["console"], catalog) if stations else ""), files[0]["status"])] if len(kinds) == 1 else [
+        (state(file["status"], catalog, for_one(file["console"], catalog)), file["status"]) for file in files]
     words = "".join(f'<p class="answer-state">{line}</p>' + (f'<p>{catalog[f"state_{STATES[status]}_text"]}</p>' if status != "up-to-date" else "")
                     for line, status in lines)
     # The same words once, when both consoles have them.
-    same = len(stations) > 1 and len({(file["kind"], firmware_line(file, catalog)) for file in stations}) == 1
-    for file in stations[:1] if same else stations:
-        name = f'{CONSOLES[file["console"]]}: ' if len(app["files"]) > 1 and not same else ""
+    same = alike(stations, catalog)
+    for file in stations[:1] if same else () if many(app) else stations:       # Many: each is said beside its name (file_names).
+        name = for_one(file["console"], catalog) if len(app["files"]) > 1 and not same else ""
         words += f'<p class="answer-state">{said_of(file, catalog, name)}</p>{firmware_line(file, catalog)}'
+    if not words:
+        return f'<div class="answer">{grade}</div>'
     first, end, others = words.partition("</p>")
     return f'<div class="answer">{first}{end}{grade}{others}</div>'
 
@@ -209,7 +216,12 @@ def trail(app: dict, catalog: dict, home: str) -> str:
             f'<a class="to-star" href="{star(app, home)}">{STAR}<span>{catalog["near_sky"]}</span></a>')
 
 
-def file_names(app: dict, language: str) -> str:
+def file_names(app: dict, language: str, catalog: dict) -> str:
+    """Each file, by its name; from three up, with its console and what it is, which the answer leaves to it."""
+    if many(app):
+        told = not alike([one for one in app["files"] if one["console"] not in MARKED], catalog)
+        kind = lambda one: f' · {catalog[f"kind_{one["kind"]}"]}{firmware_line(one, catalog)}' if told and one["console"] not in MARKED else ""   # noqa: E731
+        return f'<ul class="files each">{"".join(f"<li><b>{CONSOLES[one["console"]]}</b><div><code>{text(one["name"])}</code> {size(one["size"], language)}{kind(one)}</div></li>" for one in app["files"])}</ul>'
     different = {one["url"]: one for one in app["files"]}
     return f'<ul class="files">{"".join(f"<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>" for one in different.values())}</ul>'
 
@@ -220,12 +232,14 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
     needs = f'<p class="wanted">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
     instead = relations_page.instead(app, index, language, catalog, home)
+    # That nobody looks after it is said before its download; another choice for one that is, after.
+    before, after = (instead, "") if left(app) else ("", instead)
     return f'''<section class="hero hero-inner sheet">
     <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
-      <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span>{early}</p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, language, catalog, own_level(app, catalog, home))}{instead}{quality_page.before(app, language, catalog, known)}</div>
-    <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{read_on(app, index, language, catalog)}</div>
+      <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)}{early} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span></p>{relations_page.versions(app, index, catalog, home)}</div></div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}</div>
+    <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{read_on(app, index, language, catalog)}</div>{after}
   </section>'''
 
 
@@ -442,7 +456,7 @@ def firmware_line(file: dict, catalog: dict, name: str = "") -> str:
 
 
 def firmware(files: list, catalog: dict) -> str:
-    return "".join(firmware_line(file, catalog, f'{CONSOLES[file["console"]]}: ' if len(files) > 1 else "") for file in files)
+    return "".join(firmware_line(file, catalog, for_one(file["console"], catalog) if len(files) > 1 else "") for file in files)
 
 
 def kinds_of(files: list, catalog: dict) -> str:
@@ -450,7 +464,7 @@ def kinds_of(files: list, catalog: dict) -> str:
     lines = []
     for file in files:
         how = "kind_large" if not file.get("opened", True) else "kind_told" if file["kind"] in ("bin", "data", "flash") else "kind_read"
-        lines.append(f'<p>{f"{CONSOLES[file["console"]]}: " if len(files) > 1 else ""}<b>{catalog[f"kind_{file["kind"]}"]}</b>. {catalog["kind_elf_text" if file["kind"] == "bin" else f"kind_{file["kind"]}_text"]} <small>{catalog[how]}</small></p>')
+        lines.append(f'<p>{for_one(file["console"], catalog) if len(files) > 1 else ""}<b>{catalog[f"kind_{file["kind"]}"]}</b>. {catalog["kind_elf_text" if file["kind"] == "bin" else f"kind_{file["kind"]}_text"]} <small>{catalog[how]}</small></p>')
     return "".join(lines)
 
 
@@ -630,7 +644,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "trail": trail(app, catalog, home),
         "keep": keep(app, catalog),
         "hand": hand(app, catalog),
-        "numbers": file_names(app, language) + opens(app, catalog) + figures(app, index, language, catalog),
+        "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + figures(app, index, language, catalog),
         "shots": shots(app, site_root(home, language), language, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
         "device": on_device(app, language, catalog),

@@ -75,6 +75,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 @media (max-width: 30em) { .devices span { min-width: 76px; padding: 10px 8px 9px; border-radius: 18px; } .devices .dv { width: 52px; height: 34px; } }
 @media (forced-colors: active) { .dv { --dv-body: CanvasText; --dv-back: GrayText; --dv-screen: Canvas; --dv-part: Canvas; } .devices :is(input:checked + span, [aria-current] span) { outline: 2px solid Highlight; } }
 /* The device chosen, said above what depends on it, and changed there (site.js). */
+.section-head > .actions { margin-top: 6px; }
 .section-head:has(> .on-device) { grid-template-columns: minmax(0, 1fr) auto; }
 .section-head > .on-device { grid-area: 1 / 2 / span 2; align-self: end; } .section-head:has(> .on-device) > :is(h2, p) { grid-column: 1; }
 @media (max-width: 47.5em) { .section-head > .on-device { grid-area: auto / 1; justify-self: start; margin-top: 4px; } }
@@ -85,22 +86,20 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .on-device select option { color: #0e1a33; background: #fff; }
 .on-device:focus-within { outline: 2px solid var(--link); outline-offset: 2px; }
 
-/* A choice of one: the console. */
+/* The same project for other devices: each a page. */
 .pick { display: inline-flex; flex-wrap: wrap; min-width: 0; margin: 0; padding: 4px; border: 1px solid var(--edge); border-radius: 27px; background: color-mix(in srgb, var(--menu) 82%, transparent); }
-.pick label { position: relative; cursor: pointer; }
-.pick span { display: grid; place-items: center; min-height: 40px; padding: 0 20px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 1rem; white-space: nowrap; transition: background-color 0.18s, color 0.18s; }
 .pick a { display: grid; place-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 1rem; text-decoration: none; white-space: nowrap; }
 .pick a[aria-current] { background: var(--action); color: var(--action-text); }
 @media (hover: hover) { .pick a:not([aria-current]):hover { background: var(--hover); } }
-.hero-inner .pick { margin-top: 20px; }
-@media (max-width: 30em) { .pick :is(span, a) { padding-inline: 14px; } }
+@media (max-width: 30em) { .pick a { padding-inline: 14px; } }
 /* One line on a phone, which a finger moves: a dozen devices would take the screen. */
 @media (max-width: 47.5em) { .pick { flex-wrap: nowrap; max-width: 100%; padding-inline-end: 28px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); } .pick::-webkit-scrollbar { display: none; } .pick > * { flex: none; } }
-:is(.pick, .chip, .only) input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.pick input:checked + span { background: var(--action); color: var(--action-text); }
-:is(.pick, .chip, .only) input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
+:is(.chip, .only) input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+:is(.chip, .only) input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
 
 #known { padding-top: clamp(40px, 5vw, 72px); }
+/* What a script fills leaves the end of the page out of sight until then: nothing in sight moves. */
+@media (scripting: enabled) { :is([data-page="camp"], [data-page="compare"]) main { min-height: 100vh; } }
 .sky:not(.sky-scene) ~ main > .section:first-child { padding-top: clamp(16px, 2vw, 24px); }
 
 /* ---- A homebrew's category, drawn. */
@@ -222,9 +221,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 }
 
 /* ---- The three answers. */
-.answers .rows > div { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); }
-.answers .rows > div:first-child { border-top: 0; padding-top: 0; }
-@media (max-width: 37.5em) { .answers .rows > div { grid-template-columns: minmax(0, 1fr); } }
+.answers .rows > div { grid-template-columns: minmax(0, 1fr); gap: 6px; padding-block: 16px; }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px clamp(40px, 6vw, 88px); }
 .two.section > * { margin-top: 0; }
 .two h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
@@ -333,6 +330,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 /* Many names (names.js): a field, then a tile for each letter; the one opened takes the whole width under it. */
 .by-letter { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .names-find { width: min(100%, 560px); } .names-find[hidden], .names-found[hidden], .letters[hidden] { display: none; }
+@media (scripting: enabled) { .names-find.names-find[hidden] { display: flex; visibility: hidden; } }
 .names-said { color: var(--muted); } .names-said:empty { display: none; }
 .letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
 .letters > details[open] { grid-column: 1 / -1; }
@@ -341,7 +339,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .letters small { color: var(--muted); font: 500 1rem var(--body); letter-spacing: 0; font-variant-numeric: tabular-nums; }
 .letters [open] > summary { justify-content: flex-start; background: var(--action); color: var(--action-text); } .letters [open] > summary small { color: inherit; }
 @media (hover: hover) { .letters details:not([open]) > summary:hover { background: var(--hover); } }
-@media (max-width: 30em) { .letters { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; } .letters summary { min-height: 58px; padding: 15px 12px; font-size: 1.1875rem; border-radius: 16px; } .letters small { font-size: 0.875rem; } .letters details:first-child:not([open]) { grid-column: span 2; } }
+@media (max-width: 30em) { .letters { grid-template-columns: repeat(auto-fill, minmax(max(4rem, 25% - 6px), 1fr)); gap: 8px; } .letters summary { min-height: 58px; padding: 15px 12px; font-size: 1.1875rem; border-radius: 16px; } .letters small { font-size: 0.875rem; } .letters details:first-child:not([open]) { grid-column: span 2; } }
 .names { columns: 3 260px; column-gap: clamp(32px, 5vw, 72px); padding: 0; list-style: none; }
 .letters .names { margin: 6px 0 18px; }
 .names li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; min-height: 48px; border-bottom: 1px solid var(--line); break-inside: avoid; }
@@ -404,9 +402,12 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .consoles-all.one { display: block; } .consoles-all.one h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (min-width: 60em) { .consoles-all.one .apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(40px, 5vw, 80px); } .consoles-all.one .app:nth-last-child(2):nth-child(odd) { border-bottom: 1px solid var(--line); } }
 
-.read-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-.read-card span { flex: 1 1 280px; max-width: 56ch; color: var(--muted); }
-@media (max-width: 37.5em) { .read-card span { flex-basis: 100%; order: -1; } :is(.read-card, .console) > .button { width: 100%; } }
+/* Another way to the same end: one line that is a link (the visitor's card). */
+.read-card { position: relative; display: grid; gap: 4px; max-width: 44rem; margin-top: 28px; padding: 18px 52px 18px 22px; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-decoration: none; }
+.read-card strong { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -0.02em; } .read-card span { color: var(--muted); }
+.read-card::after { content: ""; position: absolute; top: calc(50% - 5px); right: 24px; width: 8px; height: 8px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
+@media (hover: hover) { .read-card:hover { box-shadow: inset 0 0 0 1px var(--muted); } .read-card:hover strong { text-decoration: underline; text-underline-offset: 0.18em; } }
+@media (max-width: 37.5em) { .console > p > .button { width: 100%; } }
 
 /* ---- What is less used, behind a button that stays with the needs. */
 .refine { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px 0 14px; border: 1px solid var(--edge); border-radius: 22px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
@@ -501,7 +502,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .specimen > p { padding: 12px 22px 0; }
 .marks { display: grid; margin: 12px 0 0; padding: 0 10px 12px; list-style: none; }
 .marks a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 48px; padding: 4px 12px; border-radius: 16px; color: var(--text); text-decoration: none; transition: background-color 0.2s; }
-.marks a > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; } .marks code { white-space: nowrap; font: 500 0.9375rem var(--mono); } .marks .file { display: flex; align-items: baseline; gap: 8px; } .marks .file code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .marks small { flex: none; color: var(--muted); font-size: 0.9375rem; }
+.marks a > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; } .marks code { overflow-wrap: anywhere; font: 500 0.9375rem var(--mono); } .marks .file { display: flex; align-items: baseline; gap: 8px; } .marks .file code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .marks small { flex: none; color: var(--muted); font-size: 0.9375rem; }
 .pin { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--muted); color: var(--muted); font: 600 0.875rem/1 var(--display); letter-spacing: 0; font-variant-numeric: tabular-nums; transition: background-color 0.2s, color 0.2s; }
 .leaf h3:has(.pin) { display: flex; align-items: flex-start; gap: 12px; } .leaf h3 .pin { flex: none; } .beside:has(.pin) :is(.gist, .fold-in) { padding-left: 38px; }
 :is(.leaf[open] > summary, .marks a.on) .pin { background: var(--action); box-shadow: none; color: var(--action-text); } .marks a.on { background: var(--hover); }
@@ -524,7 +525,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .climb a small { color: var(--muted); font: 400 0.9375rem var(--body); font-variant-numeric: tabular-nums; }
 .climb a.on { background: #ffc983; color: #0e1a33; } .climb a.on small { color: #3c3420; }
 @media (hover: hover) { .climb a:not(.on):hover { background: var(--menu-over, var(--surface)); text-decoration: underline; text-underline-offset: 0.2em; } }
-.at-summit { top: 7%; left: 62%; } .at-ridge { top: 35%; left: 4%; } .at-trail { top: 54%; right: 4%; } .at-valley { bottom: 5%; left: 38%; }
+.at-summit { top: 7%; left: min(62%, 100% - 5.6rem); } .at-ridge { top: 35%; left: 4%; } .at-trail { top: 54%; right: 4%; } .at-valley { bottom: 5%; left: 38%; }
 @media (max-width: 56.25em) { .climb { position: relative; top: 0; } }
 @media (max-width: 30em) { .climb a { min-height: 38px; padding: 0 13px; font-size: 0.9375rem; } .climb svg { width: 118%; margin-inline: -9%; } }
 @media (forced-colors: active) { .climb a.on, .marks a.on { outline: 2px solid Highlight; } .climb :is(.k-1, .k-2, .k-3) { stroke: CanvasText; } }

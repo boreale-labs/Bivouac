@@ -27,7 +27,7 @@
 
   <section class="section" id="pitch" hidden>
     <div class="section-head"><h2>{{camp_pick}}</h2><p>{{camp_pick_text}}</p></div>
-    <p class="read-card"><a class="button" href="{{home}}card/">{{nav_card}}</a> <span>{{card_invite}}</span></p>
+    <a class="read-card" href="{{home}}card/"><strong>{{nav_card}}</strong><span>{{card_invite}}</span></a>
     <div class="picker">{{picker}}</div>
     <form class="bring" novalidate><label for="bring">{{camp_bring}}</label><div class="finder-words"><input type="text" inputmode="url" id="bring" placeholder="{{camp_bring_text}}" aria-describedby="bring-said" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="button" type="submit">{{camp_bring_open}}</button></div><p id="bring-said" role="status"></p></form>
   </section>
@@ -35,6 +35,7 @@
   <section class="section split" id="carry" data-words="{{carry_words}}" hidden>
     <div class="section-head"><h2>{{camp_carry}}</h2><p>{{camp_carry_text}}</p></div>
     <dl class="rows">
+      <div class="post"><dt>{{camp_post}}</dt><dd><p>{{camp_post_text}}</p><canvas role="img" width="1500" height="1000"></canvas><p><button class="button" type="button" data-do="post" data-share="{{camp_post_share}}">{{camp_post_get}}</button></p></dd></div>
       <div><dt>{{camp_link}}</dt><dd><p>{{camp_link_text}}</p><p><button class="button" type="button" data-do="link">{{camp_link_copy}}</button> <button class="button" type="button" id="qr-show" aria-expanded="false" aria-controls="qr">{{camp_qr}}</button></p><figure class="qr" id="qr" hidden><figcaption>{{camp_qr_text}}</figcaption></figure></dd></div>
       <div><dt>{{camp_offline}}</dt><dd><p>{{camp_offline_text}}</p><p class="kept-said" role="status"></p><p class="install" hidden><button class="button" type="button">{{camp_install}}</button></p><p class="install-ios" hidden>{{camp_install_ios}}</p></dd></div>
       <div><dt>{{camp_opml}}</dt><dd><p>{{camp_opml_text}}</p><p><button class="button" type="button" data-do="opml">{{camp_opml_get}}</button></p></dd></div>

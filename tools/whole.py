@@ -38,7 +38,7 @@ def page(out: Path, path: str, language: str = "en-US") -> str:
     # As sheet.js does, in the same places.
     top = {name: told(html) for name, html in sheet.get("top", {}).items()}
     text = text.replace('<p class="trail"></p>', f'<p class="trail">{top.get("trail", "")}</p>')
-    text = re.sub(r'(<div class="sheet-get">.*?)(</div>)', lambda found: f'{found[1]}{top.get("keep", "")}{found[2]}{top.get("numbers", "")}', text, count=1, flags=re.S)
+    text = re.sub(r'(<div class="sheet-get">.*?)(</div>(?:<ul class="files each">.*?</ul>)?)', lambda found: f'{found[1]}{top.get("keep", "")}{found[2]}{top.get("numbers", "")}', text, count=1, flags=re.S)
     text = text.replace('<main id="main">', f'<main id="main">{top.get("shots", "")}')
     text = re.sub(r'<section class="section others">.*?</section>', "", text.replace('<div id="rest"></div>', told(sheet["rest"])), flags=re.S)
     if "land" in sheet:

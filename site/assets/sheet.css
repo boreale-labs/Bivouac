@@ -28,6 +28,7 @@
 .js body:not([data-whole]) .sheet-get .actions::after { content: ""; flex: 1 1 auto; width: 13rem; height: 48px; }
 .js body:not([data-whole]) .sheet-get::after { content: ""; order: 1; display: block; height: 190px; }
 @media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 230px; } }
+.js body:not([data-whole]) .sheet-get:has(> .each)::after { height: 150px; }
 .keep[hidden] { display: none; }
 .js .keep[hidden] { display: inline-flex; visibility: hidden; }
 /* Those like it, by name: what a page has of them before its rest, or without a script. */
@@ -63,6 +64,7 @@
 .who-for { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; }
 .who-for b { display: inline-flex; align-items: center; gap: 7px; color: var(--text); font-weight: 500; white-space: nowrap; }
 .who-for .dv { width: 30px; height: 20px; }
+.who em { margin-left: 6px; }
 .who em, .versions em { padding: 2px 9px; border: 1px solid var(--edge); border-radius: 999px; color: var(--text); font-style: normal; font-size: 0.875rem; white-space: nowrap; }
 .sheet-what { display: grid; gap: 18px; padding-top: 28px; }
 .sheet .lede { margin-top: 0; font-size: clamp(1.1875rem, 1.7vw, 1.4375rem); }
@@ -82,6 +84,8 @@
 .sheet-get .button { flex: 1 1 auto; }
 .get-for { margin-bottom: 10px; color: var(--muted); }
 .files { display: grid; gap: 4px; margin-top: 14px; padding: 0; color: var(--muted); font-size: 0.9375rem; list-style: none; }
+.files.each { grid-template-columns: max-content minmax(0, 1fr); gap: 8px 14px; } .files.each li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; line-height: 1.5; }
+.files b { color: var(--text); font-weight: 600; } .files p { margin: 0; }
 .files code { overflow-wrap: anywhere; color: var(--text); font: 400 0.875rem var(--mono); }
 .figures { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
 .figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; min-width: 0; }
@@ -368,6 +372,8 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .who .versions-pick { margin-top: 14px; }
 .who .versions-pick a { text-decoration: none; }
 .who .versions-pick a[aria-current] { color: var(--action-text); }
+.hero.sheet > .instead { margin-top: 22px; }
+@media (min-width: 56.3125em) { .hero.sheet:has(> .instead) { grid-template-rows: auto auto auto 1fr; } .hero.sheet > .sheet-get { grid-column: 2; grid-row: 3 / span 2; } .hero.sheet > .sheet-what { grid-row: 3; } .hero.sheet > .instead { grid-area: 4 / 1; } }
 .instead { display: grid; gap: 10px; padding: 22px 24px; border-radius: var(--round-card); background: var(--surface); }
 .instead :is(h2, h3) { max-width: none; font: 600 1.25rem/1.3 var(--display); letter-spacing: -0.02em; }
 .instead h3 { margin-top: 6px; font-size: 1.0625rem; }

@@ -234,7 +234,7 @@ const open = (number, keyboard = false) => {
   inside = number;
   chosen = -1;
   const group = sky.groups[number], [need, name] = told?.needs[group.key] ?? ["", names.children[number].dataset.name];
-  const title = element("h2", "", need || name), first = element("ul", "sky-first"), line = element("p", "sky-count", words.count.replace("{n}", group.stars.length));
+  const title = element("h2", "", need || name), first = element("ul", "sky-first"), line = element("p", "sky-count", words.count.replace("{n}", window.once.number(group.stars.length)));
   const to = element("p", "sky-to"), link = element("a", "button", words.list);
   link.href = listOf(group.key);
   for (const at of group.stars.slice(0, 3)) {
@@ -427,7 +427,7 @@ const chart = (from = null) => {
     const button = element("button", "sky-name", told?.needs[group.key]?.[1] ?? group.key);
     button.type = "button";
     button.dataset.name = button.textContent;
-    button.append(" ", element("small", "", String(group.stars.length)));
+    button.append(" ", element("small", "", window.once.number(group.stars.length)));
     button.addEventListener("click", (event) => open(number, event.detail === 0));
     return button;
   }));

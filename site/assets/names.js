@@ -16,7 +16,7 @@
     const first = ({ words }) => Number(!asked.every((word) => words.includes(` ${word}`)));
     found.sort((a, b) => first(a) - first(b));
     list.replaceChildren(...(asked.length ? found.slice(0, MOST).map(({ line }) => line.cloneNode(true)) : []));
-    said.textContent = !asked.length ? "" : found.length ? said.dataset.found.replace("{n}", found.length) : said.dataset.none;
+    said.textContent = !asked.length ? "" : found.length ? said.dataset.found.replace("{n}", window.once.number(found.length)) : said.dataset.none;
     list.hidden = !asked.length || !found.length;
     letters.hidden = asked.length > 0;
     form.elements.q.dataset.audienceFound = found.length;

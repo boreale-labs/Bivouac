@@ -12,12 +12,7 @@
   <section class="section" id="needs">
     <div class="section-head"><h2>{{needs_title}}</h2><p>{{needs_text}}</p></div>
     {{needs}}
-    <p class="read-card"><a class="button" href="{{home}}card/">{{nav_card}}</a> <span>{{card_invite}}</span></p>
-  </section>
-
-  <section class="section split" id="start">
-    <div class="section-head"><h2>{{start_title}}</h2><p>{{start_text}}</p></div>
-    {{start}}
+    <a class="read-card" href="{{home}}card/"><strong>{{nav_card}}</strong><span>{{card_invite}}</span></a>
   </section>
 
   <section class="section" id="new">
@@ -26,18 +21,15 @@
     <div class="actions"><a class="button" href="{{home}}news/">{{news_all}}</a></div>
   </section>
 
-  <section class="section split" id="answer">
-    <div class="section-head">
-      <h2>{{answer_title}}</h2>
-      <p>{{answer_text}}</p>
-      <div class="actions"><a class="button" href="{{home}}how/">{{answer_link}}</a></div>
-    </div>
-    <div class="answers">{{answers}}</div>
+  <section class="section split" id="start">
+    <div class="section-head"><h2>{{start_title}}</h2><p>{{start_text}}</p></div>
+    {{start}}
   </section>
 
   <section class="section split" id="questions">
     <div class="section-head"><h2>{{questions_title}}</h2></div>
     <div class="questions">
+      <details class="answers"><summary>{{answer_title}}</summary><p>{{answer_text}}</p>{{answers}}<p><a href="{{home}}how/">{{answer_link}}</a></p></details>
       <details><summary>{{q_safe}}</summary><p>{{q_safe_text}}</p></details>
       <details><summary>{{q_crash}}</summary><p>{{q_crash_text}}</p></details>
       <details><summary>{{q_station}}</summary><p>{{station_text}}</p></details>

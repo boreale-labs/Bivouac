@@ -62,7 +62,7 @@
     none.hidden = Boolean(matching.length);
     for (const { chip, value, count } of chips) {
       const number = counts[console]?.[value] ?? 0;
-      count.textContent = number;
+      count.textContent = window.once.number(number);
       chip.classList.toggle("empty", !number);
     }
     const query = new URLSearchParams(Object.entries({ console, category: need }).filter(([, value]) => value));

@@ -5,7 +5,7 @@
 const NAME = "bivouac-camp";
 const SCHEMA = 1;
 // Besides what the camp's page names itself: what its scripts bring, and what a sheet has of its own.
-const MORE = ["assets/slim.css", "assets/sheet.js", "assets/inflate.js", "assets/offline.js", "assets/qr.js", "assets/camp-link.js", "assets/carry.js"];
+const MORE = ["assets/slim.css", "assets/sheet.js", "assets/inflate.js", "assets/offline.js", "assets/qr.js", "assets/camp-link.js", "assets/carry.js", "assets/postcard.js"];
 
 const whole = (address) => new URL(address, location.href).href;
 const noteOf = (root) => whole(`${root}kept.json`);

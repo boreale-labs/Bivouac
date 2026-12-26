@@ -81,14 +81,14 @@ const spoken = (code) => {
   return text;
 };
 
-// ---- The lines of the table. `same` is what two homebrews must share for the line to say nothing; without it, it is always shown.
+// ---- The lines of the table. `long`: words that a third of a phone is too narrow for. `same` is what two homebrews must share for the line to say nothing; without it, it is always shown.
 const need = (any) => element("span", "", ...joined(any.map(({ id, name }) => (id && names.has(id) ? sheet(id, names.get(id)) : name ?? names.get(id) ?? id)), ` ${words.rel_or} `));
 const range = ({ min, max }) => words.fw_short.replace("{range}", () => (min && max ? `${min} – ${max}` : min ? `≥\u00a0${min}` : `≤\u00a0${max}`));
 const licence = (app) => (!app.licence ? words.licence_none : app.licence === "other" ? words.licence_other : app.licence);
 const lines = (own_) => [
   [words.questions_title, [
-    { name: words.chg_title, cell: (app) => { const said = !app.changes ? unsure(words.chg_unread) : app.changes.length ? list(app.changes.filter((what) => words[`chg_${what}`]).map((what) => words[`chg_${what}`])) : words.chg_none; return app.deep ? element("div", "", deep(), typeof said === "string" ? element("p", "", said) : said) : said; } },
-    { name: words.cmp_risks, note: (apps) => apps.some((app) => app.risks && !app.risks.length) && words.cmp_no_risk,
+    { name: words.chg_title, long: true, cell: (app) => { const said = !app.changes ? unsure(words.chg_unread) : app.changes.length ? list(app.changes.filter((what) => words[`chg_${what}`]).map((what) => words[`chg_${what}`])) : words.chg_none; return app.deep ? element("div", "", deep(), typeof said === "string" ? element("p", "", said) : said) : said; } },
+    { name: words.cmp_risks, long: true, note: (apps) => apps.some((app) => app.risks && !app.risks.length) && words.cmp_no_risk,
       cell: (app) => (!app.risks ? unsure() : app.risks.length ? list(app.risks.map((risk) => own(app, risk.what)), "risk-list") : words.flt_none) },
   ]],
   [words.qual_title, [
@@ -104,9 +104,9 @@ const lines = (own_) => [
   ]],
   [words.area_compatibility, [
     own_ ? { name: words.cmp_system, cell: (app) => (app.system ? system(app.system) : unsure(words.state_unknown)) }
-      : { name: words.kind_title, same: (app) => app.kind, cell: (app) => (app.kind && words[`kind_${app.kind}`]) || unsure() },
+      : { name: words.kind_title, long: true, same: (app) => app.kind, cell: (app) => (app.kind && words[`kind_${app.kind}`]) || unsure() },
     { name: words.fw_title, same: (app) => app.firmware && range(app.firmware), cell: (app) => (app.firmware ? range(app.firmware) : unsure(words.fw_none)) },
-    { name: words.rel_needs, same: (app) => JSON.stringify([app.needs.map((any) => any.map(({ id, name }) => id ?? name)), app.wants]),
+    { name: words.rel_needs, long: true, same: (app) => JSON.stringify([app.needs.map((any) => any.map(({ id, name }) => id ?? name)), app.wants]),
       cell: (app) => (app.needs.length ? list(app.needs.map(need)) : app.wants ? own(app, app.wants) : words.cmp_unsaid) },
     ...(own_ ? [{ name: words.cmp_behind, same: (app) => app.background, cell: (app) => (!app.background ? unsure() : app.background === "none" ? words.cmp_no : words[`s_${app.background}`]) }] : []),
   ]],
@@ -115,8 +115,8 @@ const lines = (own_) => [
     { name: words.cmp_unpacked, same: (app) => app.unpacked, cell: (app) => (app.unpacked === null ? unsure() : tell("%", app.unpacked)) },
   ]],
   [words.s_does, [
-    { name: words.s_does, cell: (app) => (app.features ? list(app.features.map((feature) => own(app, feature)), "does-list") : stack(own(app, app.summary), unsure(words.cmp_no_features))) },
-    { name: words.s_languages, same: (app) => app.languages?.join(), cell: (app) => (app.languages ? element("span", "", ...joined(app.languages.map(spoken), ", ")) : unsure()) },
+    { name: words.s_does, long: true, cell: (app) => (app.features ? list(app.features.map((feature) => own(app, feature)), "does-list") : stack(own(app, app.summary), unsure(words.cmp_no_features))) },
+    { name: words.s_languages, long: true, same: (app) => app.languages?.join(), cell: (app) => (app.languages ? element("span", "", ...joined(app.languages.map(spoken), ", ")) : unsure()) },
     { name: words.s_downloads, same: (app) => app.downloads, cell: (app) => (app.downloads === null ? unsure() : tell("#", app.downloads)) },
     { name: words.licence, same: (app) => app.licence, cell: licence },
   ]],
@@ -161,8 +161,9 @@ const table = (apps) => {
   let hidden = 0;
   const bodies = lines(marked.includes(chosen.console)).map(([title, rows]) => {
     const group = element("tr", "group", Object.assign(head([title], "rowgroup"), { colSpan: apps.length + 1 }));
-    const body = role("rowgroup", element("tbody", "", role("row", group), ...rows.map(({ name, note, same, cell }) => {
-      const line = role("row", element("tr", "", head([name, note?.(apps) ? element("small", "", note(apps)) : null], "row")));
+    const body = role("rowgroup", element("tbody", "", role("row", group), ...rows.map(({ name, long, note, same, cell }) => {
+      // A line named as its group is: said once to the eye.
+      const line = role("row", element("tr", long ? "long" : "", head([name === title ? element("span", "sr", name) : name, note?.(apps) ? element("small", "", note(apps)) : null], "row")));
       for (const app of apps) line.append(role("cell", element("td", "", Object.assign(element("span", "whose", app.name), { ariaHidden: "true" }), element("div", "", cell(app)))));
       if (same && new Set(apps.map((app) => same(app) ?? null)).size === 1) { line.classList.add("alike"); hidden += 1; }
       return line;
@@ -185,7 +186,7 @@ const table = (apps) => {
 
 const notes = (apps) => {
   const say = { clash: ({ one: a, other }) => [element("strong", "", a.name), ". ", words.camp_clash.replace("{names}", () => other.name)],
-    apart: ({ one: a, other }) => [element("strong", "", a.name), ". ", `${words.rel_conflicts}: ${other.name}`], after: ({ one: a, other }) => [element("strong", "", a.name), ". ", words.camp_after.replace("{name}", () => other.name)] };
+    apart: ({ one: a, other }) => [element("strong", "", a.name), ". ", `${words.rel_conflicts}${words.colon}${other.name}`], after: ({ one: a, other }) => [element("strong", "", a.name), ". ", words.camp_after.replace("{name}", () => other.name)] };
   one(".between").replaceChildren(...between(apps).map((link) => element("li", link.kind === "after" ? "" : "risky", ...(link.kind === "after" ? [] : [drawing("note")]), element("p", "", ...say[link.kind](link)))));
 };
 
@@ -230,7 +231,9 @@ async function offer(apps) {
   const mine = ++offered;
   if (chosen.console) for (const pick of picks) pick.checked = pick.value === chosen.console;
   // One console at a time: it is chosen with the first.
-  one(".pick", parts.choose).hidden = apps.length > 0;
+  const line = one(".devices", parts.choose);
+  line.hidden = apps.length > 0;
+  window.deviceInSight(one(".devices-row", line));
   const console = picks.find((pick) => pick.checked).value;
   const wanted = plain(find.value).split(/\s+/).filter(Boolean);
   try {

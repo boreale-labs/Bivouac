@@ -18,7 +18,7 @@ import site_art as art
 from boreale_site import attribute
 from releases import address, releases, turned
 from sheet_page import written
-from site_parts import CONSOLES, by_date, by_use, kept, link, marks, newest, on, said, site_root, state, text, tile, when
+from site_parts import CONSOLES, by_date, by_use, kept, link, marks, newest, number, on, said, site_root, state, text, tile, when
 from site_parts import day as shown_day
 
 DAYS = 60                   # how far back the page goes
@@ -123,7 +123,7 @@ def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
     before = f'<p class="news-before">{catalog["news_before"].replace("{versions}", before)}</p>' if before else ""
     own = f' data-notes="{app["id"]}"' if file.get("notes_blocks") else ""
     crash = [one["console"] for one in app["files"] if one["status"] == "may-crash"]
-    where = "" if len(crash) == len(app["files"]) else ", ".join(CONSOLES[one] for one in crash) + ": "
+    where = "" if len(crash) == len(app["files"]) else ", ".join(CONSOLES[one] for one in crash) + catalog["colon"]
     risky = marks(app, catalog) + (state("may-crash", catalog, where) if crash else "")
     consoles = "".join(f"<span>{CONSOLES[one['console']]}</span>" for one in app["files"])
     return (f'<li class="app brief" {data(app)} data-key="{app["id"]}@{file["console"]}" data-version="{text(file["version"])}">{tile(app, site_root(home, language))}'
@@ -133,12 +133,12 @@ def entry(app: dict, index: dict, language: str, catalog: dict, known: dict, hom
             f'<div>{before}<p><a href="{link(file["page"])}">{catalog["notes_link"]}</a></p></div></details></li>')
 
 
-def arrivals(apps: list, catalog: dict, home: str, root: str) -> str:
+def arrivals(apps: list, language: str, catalog: dict, home: str, root: str) -> str:
     """Those that came in that day, the most downloaded first; an icon each. Many of them are one line. The title counts
     them all, for each console too."""
     each = {key: those for key in CONSOLES if (those := on(apps, key))}
     words, counts = catalog["news_arrived"], {"": len(apps), **{key: len(those) for key, those in each.items()}}
-    title = f'<h4 data-words="{attribute(words)}" data-counts="{attribute(json.dumps(counts))}">{words.replace("{n}", str(len(apps)))}</h4>'
+    title = f'<h4 data-words="{attribute(words)}" data-counts="{attribute(json.dumps(counts))}">{words.replace("{n}", number(len(apps), language))}</h4>'
     item = lambda app: f'<li {data(app)}><a href="{home}app/{app["id"]}/">{tile(app, root)}<span>{text(app["name"])}</span></a></li>'   # noqa: E731
     if len(apps) <= BULK:
         return f'<div class="arrivals">{title}{folded([item(app) for app in apps], ARRIVALS, "arrived", catalog)}</div>'
@@ -148,7 +148,7 @@ def arrivals(apps: list, catalog: dict, home: str, root: str) -> str:
     for key in most:
         needs = Counter(app["category"] for app in each[key]).most_common()
         ways = "".join(f'<li><a href="{home}apps/{key}/?category={need}">{catalog.get(f"cat_{need}", need)} <small>{many}</small></a></li>' for need, many in needs)
-        lines.append(f'<li data-device="{key}"><details><summary>{devices.drawn(key)}<span>{CONSOLES[key]}</span> <small>{len(each[key])}</small></summary>'
+        lines.append(f'<li data-device="{key}"><details><summary>{devices.drawn(key)}<span>{devices.named(key)}</span> <small>{number(len(each[key]), language)}</small></summary>'
                      f'<div class="wave-in"><ul class="arrived">{"".join(map(item, each[key][:ARRIVED]))}</ul><ul class="wave-needs">{ways}</ul>'
                      f'<p><a class="button" href="{home}apps/{key}/">{catalog["console_see"].replace("{console}", CONSOLES[key])}</a></p></div></details></li>')
     return f'<div class="arrivals"><details class="wave"><summary>{title}<span class="wave-on" aria-hidden="true">{drawn}</span></summary><ul class="wave-devices">{"".join(lines)}</ul></details></div>'
@@ -190,7 +190,7 @@ def one_day(day: str, new: list, turns: list, out: list, index: dict, language: 
     root = site_root(home, language)
     parts = [folded([entry(app, index, language, catalog, known, home) for app in out], OUT, "apps", catalog)] if out else []
     parts += [f'<div class="turned">{folded([turn(one, app, index, catalog, home, root) for one, app in turns], TURNS, "turns", catalog)}</div>'] if turns else []
-    parts += [arrivals(new, catalog, home, root)] if new else []
+    parts += [arrivals(new, language, catalog, home, root)] if new else []
     return f'<li class="day"><h3><time datetime="{day}">{shown_day(day, language)}</time></h3><div class="day-what">{"".join(parts)}</div></li>'
 
 
@@ -209,14 +209,12 @@ def one_week(those: list, index: dict, language: str, catalog: dict, known: dict
         return f'<div class="week">{inside}</div>'
     first, last = shown_day(those[-1][0], language), shown_day(those[0][0], language)
     out = sum(len(one[3]) for one in those)
-    count = f' <small>{catalog["news_out"].replace("{n}", str(out))}</small>' if out else ""
+    count = f' <small>{catalog["news_out"].replace("{n}", number(out, language))}</small>' if out else ""
     return f'<details class="week"><summary><span>{first if first == last else f"{first} – {last}"}</span>{count}</summary>{inside}</details>'
 
 
 def page(index: dict, language: str, catalog: dict, known: dict, home: str, site: boreale.Site) -> dict:
     there = [key for key in CONSOLES if on(index["apps"], key)]
-    picks = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if key else " checked"}><span>{devices.drawn(key or "all")}{name}</span></label>'
-                    for key, name in [("", catalog["console_all"]), *((key, CONSOLES[key]) for key in there)])
     feed = lambda name, path: f'<div><dt>{name}</dt><dd>{address(site.address(language, path), catalog)}</dd></div>'   # noqa: E731
     each = "".join(feed(CONSOLES[key], f"apps/{key}/feed.xml") for key in there)
     feeds = (f'<div><dl class="rows feeds">{feed(catalog["flt_all"], "feed.xml")}</dl>'
@@ -226,7 +224,7 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str, site
     drawings, risks, days_told = art.shared(risks, days_told)   # A tile weighs 380 bytes, hundreds of times over.
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"]}</p>\n  </section>',
-        "news_picks": f'<fieldset class="devices"><legend class="sr">{catalog["console_label"]}</legend><div class="devices-row">{picks}</div></fieldset>',
+        "news_picks": devices.choice(index["apps"], catalog, every=True),
         "risks": f'<section class="section" id="risks">\n    <div class="section-head"><h2>{catalog["news_risks"]}</h2><p>{catalog["news_risks_text"]}</p></div>\n    {risks}\n  </section>' if dangers(index) else "",
         "days": days_told, "feeds": feeds, "drawings": devices.symbols("all") + drawings,
     }

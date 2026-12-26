@@ -3,7 +3,7 @@ frame and its words; site/assets/sky.js draws it from what the search already re
 who does not see the canvas, or has no script."""
 import devices
 from boreale_site import attribute
-from site_parts import CONSOLES, on
+from site_parts import CONSOLES, number, on
 
 WORDS = {"count": "found", "list": "sky_list", "sheet": "sky_sheet", "before": "sky_before", "next": "sky_next", "close": "s_close", "by": "by", "left": "rel_left"}
 LAND = ('<svg class="sky-land" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
@@ -15,13 +15,11 @@ LAND = ('<svg class="sky-land" viewBox="0 0 1200 120" preserveAspectRatio="xMidY
 def page(index: dict, language: str, catalog: dict, home: str) -> dict:
     """What the page has before anything is drawn."""
     there = [(key, name) for key, name in CONSOLES.items() if on(index["apps"], key)]
-    choice = "".join(f'<label><input type="radio" name="console" value="{key}"{"" if key else " checked"}><span>{devices.drawn(key or "all")}{name}</span></label>'
-                     for key, name in [("", catalog["console_all"]), *there])
     words = "".join(f' data-{name}="{attribute(catalog[key])}"' for name, key in WORDS.items())
-    label = attribute(catalog["sky_label"].replace("{n}", str(len(index["apps"]))))
+    label = attribute(catalog["sky_label"].replace("{n}", number(len(index["apps"]), language)))
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["sky_title"]}</h1>\n    <p class="lede">{catalog["sky_lede"]}</p>\n  </section>',
-        "drawings": devices.symbols("all"), "choice": choice, "words": words, "sky_label": label, "land": LAND,
+        "drawings": devices.symbols("all"), "choice": devices.choice(index["apps"], catalog, every=True), "words": words, "sky_label": label, "land": LAND,
         "lists": "".join(f'<a href="{home}apps/{key}/"><span>{devices.drawn(key)}{name}</span></a>' for key, name in there),
     }
 
