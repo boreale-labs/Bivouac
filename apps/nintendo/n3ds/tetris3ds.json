@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tetris3ds",
+  "name": "Tetris3DS",
+  "summary": "Falling blocks to line up",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 42955324,
+    "name": "UltiNaruto/Tetris3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Tetris3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

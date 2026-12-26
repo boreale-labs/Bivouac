@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chatgpt3ds",
+  "name": "ChatGPT3DS",
+  "summary": "Asks questions of OpenAI's models with your own key",
+  "category": "network",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 614164030,
+    "name": "CarsonKompon/ChatGPT3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ChatGPT3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-26"
+}

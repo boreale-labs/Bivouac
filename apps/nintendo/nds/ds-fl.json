@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ds-fl",
+  "name": "DS-FL",
+  "summary": "Makes music, with a piano roll, a mixer and a synthesizer",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1484036709,
+    "name": "y2krazybeats/ds-fl"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DS-FL-v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sms-3ds",
+  "name": "SMS-3DS",
+  "summary": "Plays Super Mario Sunshine with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1432812586,
+    "name": "ikevik/sms-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SMS-3DS-CIA-Builder-*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Super Mario Sunshine (GameCube)",
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

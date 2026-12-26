@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kasumi-3ds",
+  "name": "Kasumi",
+  "summary": "Plays GeForce NOW, Xbox Cloud Gaming and Steam Link",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming",
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1388213365,
+    "name": "p0mpurin/Kasumi"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Kasumi.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

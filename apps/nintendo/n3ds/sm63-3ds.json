@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sm63-3ds",
+  "name": "Super Mario 63 3DS",
+  "summary": "The fan game Super Mario 63, whole",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1493105403,
+    "name": "Rena-Studios/sm63_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sm63_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

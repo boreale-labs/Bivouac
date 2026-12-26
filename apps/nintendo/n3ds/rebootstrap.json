@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rebootstrap",
+  "name": "ReBootstrap",
+  "summary": "Updates nds-bootstrap",
+  "category": "system",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 77252146,
+    "name": "FantaHourglass/ReBootstrap"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ReBootstrap.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

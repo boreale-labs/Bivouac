@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dsbf-dump",
+  "name": "dsbf_dump",
+  "summary": "Copies the DS's own system software to the SD card",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 624159993,
+    "name": "DS-Homebrew/dsbf_dump"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsbf_dump.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-26"
+}

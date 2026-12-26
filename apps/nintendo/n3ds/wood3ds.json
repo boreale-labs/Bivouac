@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wood3ds",
+  "name": "Wood 3DS",
+  "summary": "Starts the DS games of an R4 flashcart",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 66035409,
+    "name": "ahezard/wood3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "akmenu4_r4.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It only works with an original R4 flashcart.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

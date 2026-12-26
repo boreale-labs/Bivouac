@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "desmume-3ds",
+  "name": "DeSmuME 3DS",
+  "summary": "Plays Nintendo DS games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 60941417,
+    "name": "masterfeizz/DeSmuME"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "desmume.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author warns that some games are slow. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

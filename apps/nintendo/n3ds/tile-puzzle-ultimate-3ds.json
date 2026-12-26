@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tile-puzzle-ultimate-3ds",
+  "name": "Tile Puzzle Ultimate",
+  "summary": "Sliding puzzles",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1272861471,
+    "name": "Sharper-Dev/Tile-Puzzle-Ultimate-For-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tile-puzzle.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "katawa-shoujo-3ds",
+  "name": "Katawa Shoujo 3DS",
+  "summary": "The free visual novel Katawa Shoujo",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1035124864,
+    "name": "PatrickVega18/KatawaShoujo-3DS-Port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "KatawaShoujo3DS_OLD_NEW.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

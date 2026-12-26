@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "spelunkr-3ds",
+  "name": "SPELUNKR for 3DS",
+  "summary": "Television channels made of the Internet Archive's films",
+  "category": "streaming",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1474923768,
+    "name": "Weigh13/spelunkr-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "spelunkr3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-26"
+}

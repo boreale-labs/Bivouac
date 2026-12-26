@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dino-ds",
+  "name": "DinoDS",
+  "summary": "The running dinosaur game of Chrome",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 703595650,
+    "name": "BotRandomness/DinoDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DinoDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fast-mandelbrot-zoom-3ds",
+  "name": "FastMandelbrotZoom",
+  "summary": "Draws the Mandelbrot set",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 870623443,
+    "name": "movievertigo/Nintendo-3DS-FastMandelbrotZoom"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FastMandelbrotZoom.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

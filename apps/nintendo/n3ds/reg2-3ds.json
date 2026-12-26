@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "reg2-3ds",
+  "name": "reG2-3DS",
+  "summary": "Plays Grand Theft Auto 2 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1455280929,
+    "name": "reG2-project/reG2-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "reg2.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Grand Theft Auto 2 (PC)",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

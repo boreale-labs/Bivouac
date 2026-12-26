@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "traffic-escape-ds",
+  "name": "Traffic Escape DS",
+  "summary": "Slide the vehicles to let the red car out",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1129762380,
+    "name": "Warioware64/Traffic-Escape-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Traffic_Escape_DS.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

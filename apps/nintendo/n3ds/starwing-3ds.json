@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "starwing-3ds",
+  "name": "Starwing 3DS",
+  "summary": "Plays Star Fox with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1398664082,
+    "name": "EstebanPdN/starwing-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Starwing-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Star Fox (Super Nintendo)",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

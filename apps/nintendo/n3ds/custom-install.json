@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "custom-install",
+  "name": "custom-install",
+  "summary": "Finishes the apps a computer installed straight to the SD card",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 206875988,
+    "name": "ihaveamac/custom-install"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "custom-install-finalize.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its program on the computer installs an app straight to the SD card; this one finishes the work on the console.",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

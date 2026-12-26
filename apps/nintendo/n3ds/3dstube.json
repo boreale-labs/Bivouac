@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "3dstube",
+  "name": "3dstube",
+  "summary": "YouTube client",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1484466913,
+    "name": "meerok/3dstube"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dstube.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "fourthtube"
+      ],
+      "adds": "Other ways to ask YouTube for videos, so that they play again",
+      "quote": "It started as a fork of",
+      "source": "https://github.com/meerok/3dstube/blob/2830bb902836b27f963d7eb2bd89f31c0f64a63e/README.md?plain=1#L7"
+    }
+  ]
+}

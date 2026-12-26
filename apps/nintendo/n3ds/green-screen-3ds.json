@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "green-screen-3ds",
+  "name": "Screen Color Changer",
+  "summary": "Fills the screens with one colour",
+  "category": "system",
+  "purposes": [
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 993805986,
+    "name": "Teedleyt/green-screen"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "screen-color-changer.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

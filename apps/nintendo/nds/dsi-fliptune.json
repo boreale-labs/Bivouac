@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsi-fliptune",
+  "name": "DSi Fliptune",
+  "summary": "Plays 110 kinds of sound files, with covers and words",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1505658815,
+    "name": "auseong325-design/fliptune"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSi-Music-*-SD.zip",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

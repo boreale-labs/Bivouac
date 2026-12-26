@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gameyob-custom",
+  "name": "GameYob Custom",
+  "summary": "Plays Game Boy and Game Boy Color games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1316245203,
+    "name": "GimoXagros/GameYob"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gameyob.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

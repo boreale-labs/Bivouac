@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "maxpayn3ds",
+  "name": "MaxPayn3DS",
+  "summary": "Plays Max Payne with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1473122518,
+    "name": "regularfoot/MaxPayn3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MaxPayn3DS-Mini-EN.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Max Payne (Xbox)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

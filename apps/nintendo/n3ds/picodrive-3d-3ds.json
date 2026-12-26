@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "picodrive-3d-3ds",
+  "name": "PicoDrive 3D",
+  "summary": "Plays Mega Drive and Master System games in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1448513345,
+    "name": "ayoZENIX/picodrive3D3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PicoDrive*.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "picodrive-3ds"
+      ],
+      "adds": "Games in 3D",
+      "quote": "This is a fork of bubble2k16 PicoDrive emulator port for the old 3DS and old 2DS",
+      "source": "https://github.com/ayoZENIX/picodrive3D3DS/blob/30a2ca7d560f7f002d69e185adcf02d5d4f8a7ae/readme.md?plain=1#L7"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dldi-driver-benchmark",
+  "name": "dldi-driver-benchmark",
+  "summary": "Measures the speed of the memory card",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 717768950,
+    "name": "asiekierka/dldi-driver-benchmark"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dldi_benchmark_blocksds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

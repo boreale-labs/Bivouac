@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sparstation",
+  "name": "SparStation",
+  "summary": "Plays PlayStation games on a DSi",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1444319442,
+    "name": "Sparretro/SparStation"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "SparStation.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

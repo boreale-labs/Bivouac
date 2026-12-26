@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "thenaya",
+  "name": "Thenaya",
+  "summary": "Copies and restores the data of amiibo figures",
+  "category": "files",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 95698031,
+    "name": "HiddenRamblings/Thenaya"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Thenaya.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "You supply the keys yourself.",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

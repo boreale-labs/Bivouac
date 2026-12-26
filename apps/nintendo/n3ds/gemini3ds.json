@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gemini3ds",
+  "name": "Gemini3DS",
+  "summary": "Asks questions of Google's Gemini, with the camera too",
+  "category": "network",
+  "purposes": [
+    "language-model"
+  ],
+  "repository": {
+    "id": 1105504128,
+    "name": "stefanoborra20/Gemini3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Gemini3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "reviewed": "2026-12-26"
+}

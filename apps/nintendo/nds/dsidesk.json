@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dsidesk",
+  "name": "DSiDesk",
+  "summary": "Shows the screen of a Linux computer",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1229129942,
+    "name": "MindlessLeader/DSiDesk"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-desk-client.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

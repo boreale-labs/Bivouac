@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gba-dump",
+  "name": "GBA Dump",
+  "summary": "Copies your Game Boy Advance cartridges to the SD card",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 526611304,
+    "name": "EnterpriseFreak-v2/GBA-Dump"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "GBA-Dump.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs a DS or a DS Lite, with its Game Boy Advance slot.",
+  "reviewed": "2026-12-26"
+}

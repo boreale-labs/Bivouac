@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-multi-hex",
+  "name": "3DS Multi Hex",
+  "summary": "Changes values in saves, from lists written as text files",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 59441831,
+    "name": "kenji-1996/3DS-Multi-Hex"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "install.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

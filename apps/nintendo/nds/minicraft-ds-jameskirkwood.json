@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "minicraft-ds-jameskirkwood",
+  "name": "Minicraft DS",
+  "summary": "Gather, build and fight on a small island seen from above",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 140106982,
+    "name": "jameskirkwood/minicraft-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "MinicraftDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

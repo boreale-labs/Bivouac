@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-jigsaw",
+  "name": "3DS Jigsaw",
+  "summary": "Jigsaw puzzles made from your own pictures",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1434833807,
+    "name": "randomouscrap98/3ds_jigsaw"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "jigsaw.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

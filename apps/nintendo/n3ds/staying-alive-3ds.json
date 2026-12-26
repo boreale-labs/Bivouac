@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "staying-alive-3ds",
+  "name": "Staying Alive",
+  "summary": "Gather, fight zombies and make a refuge grow",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1451709683,
+    "name": "JustGoodinc/zombie-settlement-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "StayingAlive-3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

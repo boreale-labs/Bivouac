@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pcsx-rearmed-3ds",
+  "name": "PCSX-ReARMed 3DS",
+  "summary": "Plays PlayStation games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1345752399,
+    "name": "gammermanbob-droid/pcsx-rearmed-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pcsx_rearmed_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

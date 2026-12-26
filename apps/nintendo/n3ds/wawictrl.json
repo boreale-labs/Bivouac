@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wawictrl",
+  "name": "WAWIctrl",
+  "summary": "Turns the console into a wireless controller for a computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1493164514,
+    "name": "soka575-wawa/WAWIctrl"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "WAWIctrl.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

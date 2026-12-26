@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "peamo-nimbus",
+  "name": "Peamo Nimbus",
+  "summary": "Switches between Nintendo's network and Peamo",
+  "category": "network",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 1131723978,
+    "name": "PeamoNetwork/peamo-nimbus"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "nimbus.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "netstick-3ds",
+  "name": "Netstick for 3DS",
+  "summary": "Turns the console into a wireless controller for a computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 356096555,
+    "name": "moslevin/netstick-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "netstick-3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

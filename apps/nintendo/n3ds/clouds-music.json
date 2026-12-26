@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "clouds-music",
+  "name": "ClouDS Music",
+  "summary": "Plays the music of NetEase Cloud Music",
+  "category": "streaming",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1304579659,
+    "name": "cadl/ClouDS-Music"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ClouDS-Music.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its interface is in Chinese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

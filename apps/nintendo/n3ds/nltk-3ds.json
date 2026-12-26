@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nltk-3ds",
+  "name": "NLTK",
+  "summary": "Edits the save of Animal Crossing: New Leaf",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 132379138,
+    "name": "Slattz/NLTK"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "NLTK.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

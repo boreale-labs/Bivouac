@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3dpinball-nds",
+  "name": "3D Pinball Space Cadet DS",
+  "summary": "The pinball table that came with Windows",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 812565172,
+    "name": "headshot2017/3dpinball-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "3dpinball-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "Your own copy of 3D Pinball for Windows - Space Cadet (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

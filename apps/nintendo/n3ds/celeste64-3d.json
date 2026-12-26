@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "celeste64-3d",
+  "name": "Celeste 64 3D",
+  "summary": "The free game Celeste 64, rewritten for the console",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1460543597,
+    "name": "alexroses47/Celeste64-3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "celeste64.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

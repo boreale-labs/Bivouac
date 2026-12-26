@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pocketclock-3ds",
+  "name": "PocketClock",
+  "summary": "Alarm, world clock and stopwatch",
+  "category": "system",
+  "purposes": [
+    "clocks",
+    "timer"
+  ],
+  "repository": {
+    "id": 1380955548,
+    "name": "piracyiskey/3DS-Alarm-Clock"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PocketClock.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

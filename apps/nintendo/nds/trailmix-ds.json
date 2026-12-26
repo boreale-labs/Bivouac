@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trailmix-ds",
+  "name": "Trail Mix",
+  "summary": "Gather companions and survive thirty waves of enemies",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1248463793,
+    "name": "Fabulu/trailmix"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "trailmix.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

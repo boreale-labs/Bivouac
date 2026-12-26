@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snake-assemblyscript-ds",
+  "name": "Snake AssemblyScript DS",
+  "summary": "The classic snake game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 408488513,
+    "name": "moxon6/snake-assemblyscript-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "snake_assemblyscript.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

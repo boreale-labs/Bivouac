@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "amphetamine-3ds",
+  "name": "Amphetamine",
+  "summary": "Platform and shooting game from the early days of Linux",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 96239931,
+    "name": "nop90/Amphetamine"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "amph_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

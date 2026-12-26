@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "controlmole-3ds",
+  "name": "ControlMole",
+  "summary": "A mole that ends the game when the day's play time is over",
+  "category": "system",
+  "purposes": [
+    "parental-control",
+    "play-times"
+  ],
+  "repository": {
+    "id": 1423733049,
+    "name": "skrimby1/controlmole-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ControlMole.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

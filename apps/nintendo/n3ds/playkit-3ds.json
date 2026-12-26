@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "playkit-3ds",
+  "name": "Playkit",
+  "summary": "Installs a first set of emulators, games and tools",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 93696287,
+    "name": "pillows2/3dsplaykit"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PKInstall.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gameyob-mavica",
+  "name": "GameYob mavica",
+  "summary": "Plays Game Boy games, with the Game Boy Camera and Printer",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 603619394,
+    "name": "Lana-chan/GameYob"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "gameyob.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

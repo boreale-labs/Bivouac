@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsi-backup-tool",
+  "name": "DSi NDS Save Backup Tool",
+  "summary": "Copies and restores the save of a DS cartridge",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 143546955,
+    "name": "Ziggy644/DSI-NDS-save-backup-tool"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSIBackupTool.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

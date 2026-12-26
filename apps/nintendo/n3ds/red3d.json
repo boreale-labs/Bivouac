@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "red3d",
+  "name": "Red3D",
+  "summary": "Reads Reddit, without an account",
+  "category": "network",
+  "repository": {
+    "id": 1466786062,
+    "name": "xxlplay37/Red3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Red3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

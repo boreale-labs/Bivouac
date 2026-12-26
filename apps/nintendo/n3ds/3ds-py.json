@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-py",
+  "name": "3DS.py",
+  "summary": "Runs programs written in Python",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 189421168,
+    "name": "vbe0201/3DS.py"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DS.py-*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

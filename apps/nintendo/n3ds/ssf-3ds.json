@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ssf-3ds",
+  "name": "Super Smash Flash 3DS",
+  "summary": "The fan game Super Smash Flash, with its 30 fighters",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1509471948,
+    "name": "Rena-Studios/ssf_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ssf_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "daedalusx64-3ds-bscarell",
+  "name": "DaedalusX64-3DS (bscarell)",
+  "summary": "Plays Nintendo 64 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 558623638,
+    "name": "bscarell/daedalusx643ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DaedalusX64.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author warns that some games are slow. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

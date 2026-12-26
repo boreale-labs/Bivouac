@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "propaint-3ds",
+  "name": "ProPaint",
+  "summary": "Draws on up to 12 layers",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1420987683,
+    "name": "3DS-Pro-Media-Suite/propaint"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "propaint.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

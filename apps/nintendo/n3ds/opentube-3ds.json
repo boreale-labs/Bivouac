@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "opentube-3ds",
+  "name": "OpenTube",
+  "summary": "A YouTube client, with downloads to watch later",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1392085590,
+    "name": "krsvc/OpenTube"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "OpenTube.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "fourthtube"
+      ],
+      "adds": "Downloads to watch later",
+      "quote": "It keeps the playback engine and gives the app a new interface, offline downloads",
+      "source": "https://github.com/krsvc/OpenTube/blob/b2afc2e8bd4b61e38fef1cfd1872840222e1d071/README.md?plain=1#L7"
+    }
+  ]
+}

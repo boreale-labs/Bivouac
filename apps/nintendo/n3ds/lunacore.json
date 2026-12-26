@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lunacore",
+  "name": "LunaCore",
+  "summary": "Runs scripts in Minecraft: New Nintendo 3DS Edition",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 939741126,
+    "name": "STBrian/LunaCore"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "LunaCore.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

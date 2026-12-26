@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hash-bench-nds",
+  "name": "hash-bench-nds",
+  "summary": "Measures the speed of the DS's processor",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1237325963,
+    "name": "dmang-dev/hash-bench-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "hash-bench-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

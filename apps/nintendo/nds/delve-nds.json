@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "delve-nds",
+  "name": "Delve",
+  "summary": "Room after room of fighting, with a reward to choose after each",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1432714011,
+    "name": "pandymic/delve-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "delve.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

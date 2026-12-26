@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "baldi-3ds",
+  "name": "Baldi 3DS",
+  "summary": "Collect the notebooks of a school before the teacher catches you",
+  "category": "games",
+  "repository": {
+    "id": 1476677597,
+    "name": "mgWTF/baldi-3ds-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "baldi3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

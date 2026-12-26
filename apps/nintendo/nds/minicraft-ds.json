@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "minicraft-ds",
+  "name": "Minicraft DS Edition",
+  "summary": "Gather, build and fight on a small island seen from above",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 290147914,
+    "name": "ArthurCose/Minicraft-DS-Edition"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Minicraft-DS-Edition.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

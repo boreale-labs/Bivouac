@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "3dtube-music",
+  "name": "3DTube Music",
+  "summary": "Plays the music of YouTube Music",
+  "category": "streaming",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1417555448,
+    "name": "NanoBunTV/3DTube-Music"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DTubeMusic.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "fourthtube"
+      ],
+      "adds": "YouTube Music, instead of videos",
+      "quote": "3DTube Music is based on",
+      "source": "https://github.com/NanoBunTV/3DTube-Music/blob/1ddfcf7914585e04a3b855bb19e9374d09c2784c/README.md?plain=1#L7"
+    }
+  ]
+}

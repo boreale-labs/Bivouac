@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "virtuanes-3ds-carlosefml",
+  "name": "VirtuaNES 3DS (infrared)",
+  "summary": "Plays two-player NES games on two consoles",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 514379327,
+    "name": "CarlosEFML/emus3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "virtuanes_3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cookie-clicker-3ds",
+  "name": "Cookie Clicker 3DS",
+  "summary": "Clicking game: bake cookies and buy what bakes more",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 66720633,
+    "name": "AntiMach/cookie-clicker-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "CookieClicker3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

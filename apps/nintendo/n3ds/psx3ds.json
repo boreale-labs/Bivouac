@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psx3ds",
+  "name": "psx3ds",
+  "summary": "Plays PlayStation games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1448514288,
+    "name": "codescv/psx3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "psx3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

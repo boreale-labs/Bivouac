@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "home-menu-mod-manager",
+  "name": "3DS Home Menu Mod Manager",
+  "summary": "Swaps the changes made to the HOME menu's look",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1345194762,
+    "name": "AromaKitsune/3DS-Home-Menu-Mod-Manager"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HomeMenuModManager.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

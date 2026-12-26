@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "wow3ds",
+  "name": "WoW3DS",
+  "summary": "Plays World of Warcraft 1.12.1 with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1435453074,
+    "name": "ponuno/WoW3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "w3dproto.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of World of Warcraft 1.12.1 (PC)",
+  "know": "Its author presents it as an early version.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

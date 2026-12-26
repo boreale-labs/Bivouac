@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ds-craft",
+  "name": "DS Craft",
+  "summary": "Minecraft in two dimensions",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 506946636,
+    "name": "moltony/ds-craft"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ds-craft-beta*.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author no longer works on it.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

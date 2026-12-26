@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bootntr-selector-chinese",
+  "name": "BootNTR Selector (Chinese)",
+  "summary": "Starts NTR, which adds functions to games, in the version you choose",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 945780879,
+    "name": "R-YaTian/BootNTR"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "BootNTRSelector-FONZD-Banner.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Chinese. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

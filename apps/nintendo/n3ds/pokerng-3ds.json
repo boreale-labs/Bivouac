@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pokerng-3ds",
+  "name": "PokeRNG",
+  "summary": "Works out when a shiny Pokémon will appear",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1443427802,
+    "name": "lafiabrew/3ds_rngtool"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_rngtool.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mangads-3ds",
+  "name": "MangaDS",
+  "summary": "Reads manga with the console held like a book",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1504307679,
+    "name": "NotEther/MangaDS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MangaDS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

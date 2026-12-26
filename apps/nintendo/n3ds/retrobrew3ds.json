@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "retrobrew3ds",
+  "name": "RetroBrew 3DS",
+  "summary": "Finds and downloads free games made for the Game Boy family",
+  "category": "stores",
+  "repository": {
+    "id": 1474875923,
+    "name": "yousefnajjar101/retrobrew3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "retrobrew3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

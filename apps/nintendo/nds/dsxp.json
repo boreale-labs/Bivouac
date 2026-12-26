@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsxp",
+  "name": "DSXP",
+  "summary": "Plays MP3 music, with pictures that follow it",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1425987902,
+    "name": "Farzin-Abdi/DSXP"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsxp.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

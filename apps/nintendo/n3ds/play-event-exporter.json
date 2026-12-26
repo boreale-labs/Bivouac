@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "play-event-exporter",
+  "name": "play_event_exporter",
+  "summary": "Writes what the console recorded of your play to a file",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1102760960,
+    "name": "TuxSH/3ds_play_event_exporter"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "play_event_exporter.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

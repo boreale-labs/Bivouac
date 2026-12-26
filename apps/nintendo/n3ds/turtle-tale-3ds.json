@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "turtle-tale-3ds",
+  "name": "Turtle: Tale",
+  "summary": "A turtle climbs a dangerous mountain to avenge its home",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 76300760,
+    "name": "TurtleP/TurtleTale"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TurtleTale.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

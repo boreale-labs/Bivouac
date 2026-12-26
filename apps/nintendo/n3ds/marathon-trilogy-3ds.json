@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "marathon-trilogy-3ds",
+  "name": "Marathon Trilogy 3DS",
+  "summary": "Plays Marathon / Marathon 2 / Marathon Infinity with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1343261720,
+    "name": "benny04131985-lab/MarathonTrilogy3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MarathonTrilogy3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Marathon / Marathon 2 / Marathon Infinity (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

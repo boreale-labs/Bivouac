@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "konotsu-ds",
+  "name": "Konotsu Gunner DS",
+  "summary": "Small shooting game, first made for the PC",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 242273291,
+    "name": "RocketRobz/Konotsu-Gunner-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "Konotsu-Gunner.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

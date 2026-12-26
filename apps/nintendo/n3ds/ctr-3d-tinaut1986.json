@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ctr-3d-tinaut1986",
+  "name": "CTR-3D (first 3DS)",
+  "summary": "Plays Crash Team Racing with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1438052823,
+    "name": "tinaut1986/CTR-3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctr3d-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Crash Team Racing (PlayStation)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ctr-3d"
+      ],
+      "adds": "The first 3DS and the 2DS, and races at 60 images a second",
+      "quote": "The 3DS platform layer and the renderer for the 3DS GPU come from",
+      "source": "https://github.com/tinaut1986/CTR-3D/blob/be97222bf9e38347435eb0172aa04c403a67e376/README.md?plain=1#L5"
+    }
+  ]
+}

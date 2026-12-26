@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "osus-revented",
+  "name": "osus-revented",
+  "summary": "Plays osu! songs with the stylus",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 500875838,
+    "name": "ohasanov-hbrw/osus-revented"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "osus-revented.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

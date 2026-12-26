@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "meritous-3ds",
+  "name": "Meritous",
+  "summary": "Dungeon to explore at your own pace, room after room",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 82966355,
+    "name": "nop90/Meritous-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Meritous_v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

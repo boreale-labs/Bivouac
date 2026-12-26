@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "eyes-of-gold",
+  "name": "Eyes of Gold",
+  "summary": "Plays GoldenEye 007 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1442135025,
+    "name": "Raihwy3/eyes-of-gold"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "eyes-of-gold-launcher-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of GoldenEye 007 (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

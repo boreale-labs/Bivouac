@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retrobattle",
+  "name": "Retrobattle",
+  "summary": "Arcade battles in the manner of the 8-bit years",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 67893918,
+    "name": "nop90/Retrobattle"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Retrobattle.v*.3dsx.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

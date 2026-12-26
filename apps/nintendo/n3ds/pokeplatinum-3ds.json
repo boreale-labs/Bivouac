@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pokeplatinum-3ds",
+  "name": "pokeplatinum-3ds",
+  "summary": "Plays Pokémon Platinum with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1411157171,
+    "name": "GabeSud0/pokeplatinum-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pokeplatinum.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Pokémon Platinum (DS)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

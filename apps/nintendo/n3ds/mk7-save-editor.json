@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mk7-save-editor",
+  "name": "MK7 Save Editor",
+  "summary": "Edits the Mario Kart 7 save: score, coins, characters and karts",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 73909948,
+    "name": "hax0kartik/Mk7se"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MK7SE.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

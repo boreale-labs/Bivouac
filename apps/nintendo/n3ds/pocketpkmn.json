@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pocketpkmn",
+  "name": "PocketPKMN",
+  "summary": "Sends a Pokémon from your game to a Pokéwalker, and brings it back",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1458945616,
+    "name": "Medarotter26/PocketPKMN"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pocketpkmn.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "You need a Pokéwalker. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

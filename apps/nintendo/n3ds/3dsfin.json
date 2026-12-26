@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3dsfin",
+  "name": "3DSFin",
+  "summary": "Plays the films and series of a Jellyfin server",
+  "category": "streaming",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1269435177,
+    "name": "arechawla/3DSfin"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsfin.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

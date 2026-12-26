@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mgba-3d",
+  "name": "mGBA 3D",
+  "summary": "Plays Game Boy Advance games in 3D",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1475501066,
+    "name": "persluffy-cl/GoldenSun3D-mGBA3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "GoldenSun3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Spanish. This file is made for Golden Sun; the other plays every game. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

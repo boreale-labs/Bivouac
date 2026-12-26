@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "specializemii-rboninsegna",
+  "name": "SpecializeMii",
+  "summary": "Gives your Mii the golden trousers, and opens any Mii to changes",
+  "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 100170572,
+    "name": "rboninsegna/SpecializeMii"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SpecializeMii.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

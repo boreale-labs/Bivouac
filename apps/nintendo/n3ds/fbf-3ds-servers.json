@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fbf-3ds-servers",
+  "name": "FreakyBigFoot's 3DS Community Servers",
+  "summary": "Plays 3DS games online again, on servers run by fans",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1349025350,
+    "name": "FreakyBigFoot/fbf-3ds-servers"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FreakyBigFootServers.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

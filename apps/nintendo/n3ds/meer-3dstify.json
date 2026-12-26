@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "meer-3dstify",
+  "name": "3DStify by Meer",
+  "summary": "Plays the music of the SD card, with covers and an equalizer",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1469369839,
+    "name": "meerok/Meer-3DStify"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DStify.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

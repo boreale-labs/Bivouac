@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mmap-xml-downloader",
+  "name": "Custom mmap XML Downloader",
+  "summary": "Downloads the files the Homebrew Launcher needs to start each app",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 66302383,
+    "name": "Ryuzaki-MrL/Custom-mmap-XML-Downloader"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mmapdownloader.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

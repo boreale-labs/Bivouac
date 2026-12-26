@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rob-3ds",
+  "name": "R.O.B.",
+  "summary": "Shows and records the console's motion sensors",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 121328929,
+    "name": "Swiftloke/ROB"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ROB.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

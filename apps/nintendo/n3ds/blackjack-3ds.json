@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "blackjack-3ds",
+  "name": "blackjack-3ds",
+  "summary": "The card game blackjack",
+  "category": "games",
+  "repository": {
+    "id": 43072198,
+    "name": "keanutah/blackjack-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "blackjack-3ds-*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

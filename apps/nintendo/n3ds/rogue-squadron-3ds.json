@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rogue-squadron-3ds",
+  "name": "rogue-squadron-3ds",
+  "summary": "Plays Star Wars: Rogue Squadron with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1448966387,
+    "name": "yaboimanguy-a11y/rogue-squadron-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "rs64.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Star Wars: Rogue Squadron (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

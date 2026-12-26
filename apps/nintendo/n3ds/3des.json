@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3des",
+  "name": "3DES",
+  "summary": "A simple file browser",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 83804160,
+    "name": "psidex/3DES"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DES.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author no longer works on it. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

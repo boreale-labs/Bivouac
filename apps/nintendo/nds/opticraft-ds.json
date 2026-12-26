@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "opticraft-ds",
+  "name": "OptiCraft DS",
+  "summary": "The Minecraft of 2012, rewritten for the first DS",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1426384146,
+    "name": "BwahFox/OptiCraft-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "OptiCraftDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

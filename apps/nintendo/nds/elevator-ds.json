@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "elevator-ds",
+  "name": "Elevator DS",
+  "summary": "Small game about running an elevator",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 694309383,
+    "name": "jpcerrone/elevator-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "elevator-nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

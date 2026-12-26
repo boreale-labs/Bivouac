@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "speedyftp",
+  "name": "SpeedyFTP",
+  "summary": "Opens the SD card to a computer, made for very large files",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1481331914,
+    "name": "Octoblimp/SpeedyFTP"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SpeedyFTP.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ftpd"
+      ],
+      "adds": "Speed with very large files",
+      "quote": "is a fork of",
+      "source": "https://github.com/Octoblimp/SpeedyFTP/blob/c799e98482cb00b5ee95ce28cba62d0c1372dd6c/README.md?plain=1#L4"
+    }
+  ]
+}

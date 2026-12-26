@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pokesurvivor-3ds",
+  "name": "PokéSurvivor 3DS",
+  "summary": "Survive waves of Pokémon with your own",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1424587128,
+    "name": "juanluismm521/pokesurvivor3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pokesurvivor-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "prboom-plus-3ds-iamghost",
+  "name": "PrBoom+ 3DS (iAmGhost)",
+  "summary": "Plays Doom and its mods",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 784124743,
+    "name": "iAmGhost/PrBoom-Plus-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PrBoom-Plus.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The data files of Doom",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "prboom-plus-3ds"
+      ],
+      "adds": "More buttons to choose, set for the New 3DS",
+      "quote": "This is forked version of",
+      "source": "https://github.com/iAmGhost/PrBoom-Plus-3DS/blob/c668410c6b147cf29f8f426d665ab8c9ba2876c9/README.md?plain=1#L5"
+    }
+  ]
+}

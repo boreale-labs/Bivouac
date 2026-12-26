@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "retroachievements-3ds",
+  "name": "RetroAchievements for 3DS",
+  "summary": "Shows your RetroAchievements account: points, games and badges",
+  "category": "network",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1415828013,
+    "name": "deathbygin/retroachievements-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RetroAchievements.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

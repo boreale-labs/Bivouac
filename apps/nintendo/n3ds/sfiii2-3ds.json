@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sfiii2-3ds",
+  "name": "Street Fighter III: 2nd Impact 3DS",
+  "summary": "Plays Street Fighter III: 2nd Impact with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1442060881,
+    "name": "gibletto/sfIII2-cps3-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sfiii2-3ds-v*.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Street Fighter III: 2nd Impact (arcade)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

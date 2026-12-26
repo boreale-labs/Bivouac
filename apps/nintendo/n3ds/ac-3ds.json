@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ac-3ds",
+  "name": "AC-3DS",
+  "summary": "The free game AssaultCube, against bots or online",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1456822397,
+    "name": "rzkowskii/AC3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "assaultcube.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}
