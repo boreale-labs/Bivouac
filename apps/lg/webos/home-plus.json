@@ -38,5 +38,22 @@
     }
   ],
   "shots_elsewhere": "https://github.com/pbalazaar/home-plus#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e15f8f39fdaf6cf344f7d3ac02f1c255b1eef48d",
+    "changes": [
+      {
+        "what": "services",
+        "where": "service/src/home.c#L1278"
+      },
+      {
+        "what": "settings",
+        "where": "service/src/control.c#L1623"
+      },
+      {
+        "what": "titles",
+        "where": "service/src/apps.c#L1128"
+      }
+    ]
+  }
 }

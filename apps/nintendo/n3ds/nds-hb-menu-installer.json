@@ -18,5 +18,17 @@
       "kind": "cia"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "25cd4dd134ba2eadda477c4cd22e1b7397b62e2f",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "nds-hb-menu/source/main.c#L100"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

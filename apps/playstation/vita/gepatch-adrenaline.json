@@ -20,5 +20,17 @@
   ],
   "needs": "Adrenaline",
   "know": "An experiment. Its guide is in Russian.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e6e8a9a3e2e844fd3e7004176d27dafe2eacd213",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "adrenaline/src/usbdevice/main.c#L76"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

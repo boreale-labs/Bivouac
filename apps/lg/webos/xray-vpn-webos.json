@@ -19,5 +19,18 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2216349e021b7c539a9c2ed674ba6a5d654ef53b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "tv/vpnctl#L199"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "app/addsrv.js#L101"
+    }
+  }
 }

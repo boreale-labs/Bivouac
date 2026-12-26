@@ -19,5 +19,17 @@
     }
   ],
   "know": "The release has another file for the first 3DS and the 2DS.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bc00bd86a19199633bc6889b7be8962a197caef3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/source/memory.cpp#L65"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

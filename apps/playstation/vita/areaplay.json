@@ -19,5 +19,18 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "726cc15c3fad79209ebcdf20ac96f84db260dc13",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "vita/src/parties/vf_stockage.c#L216"
+      },
+      {
+        "what": "settings",
+        "where": "vita/src/parties/vf_rapide.c#L166"
+      }
+    ]
+  }
 }

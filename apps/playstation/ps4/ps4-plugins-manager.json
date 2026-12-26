@@ -40,6 +40,12 @@
   ],
   "touches": {
     "read": "8fdd17143ece2caa6a0e7a868995f699abbcc2c9",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "PS4PluginEditor/plugins.cpp#L376"
+      }
+    ],
     "listens": {
       "how": "no"
     }

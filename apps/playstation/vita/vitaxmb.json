@@ -18,5 +18,21 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2a002214a9ad6b8358ae90d0f1c8bd4cc909fe82",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/core/uninstall.h#L54"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/nolivearea/nolivearea.c#L130"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

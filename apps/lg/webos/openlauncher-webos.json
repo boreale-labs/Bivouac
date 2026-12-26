@@ -28,5 +28,21 @@
     "On a rooted TV, replaces LG's home screen"
   ],
   "shots_elsewhere": "https://github.com/Shantil-K/OpenLauncher#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6d4f9d079d01e782ec460198c6e7a6be35607a93",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/js/poweron.js#L129"
+      },
+      {
+        "what": "titles",
+        "where": "src/js/main.js#L761"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

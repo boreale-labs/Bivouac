@@ -20,5 +20,17 @@
       "kind": "3gx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "978fb34b36dce55b187ab67736198bb040a937cc",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Includes/Helpers/Decryption.hpp#L314"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

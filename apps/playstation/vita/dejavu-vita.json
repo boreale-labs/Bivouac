@@ -19,5 +19,17 @@
     }
   ],
   "know": "Tested by its author on one model only, with firmware 3.65.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7720c3e5f2bd0a41a943d9295587ef49b1e66857",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/fs.c#L303"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

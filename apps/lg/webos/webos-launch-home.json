@@ -24,5 +24,18 @@
     "Saves its settings to a USB drive"
   ],
   "shots_elsewhere": "https://github.com/gprot42/webos-launch-home#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "acb577c6394d390d6b55dac6c762ba23f813cf9e",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "scripts/enable-home-watcher.sh#L27"
+      },
+      {
+        "what": "settings",
+        "where": "voice/daemon/tv_control.py#L1206"
+      }
+    ]
+  }
 }

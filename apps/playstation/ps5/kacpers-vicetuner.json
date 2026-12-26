@@ -30,5 +30,22 @@
       "source": "https://github.com/KacperFR/Kacpers-ViceTuner/blob/039f7194cf2467c313c4348caeef0ccf91b2b57a/README.md?plain=1#L55"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "30e91871b52331448104f1418e0d717e8d12c3c1",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/core/ps5_sys.c#L274"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/vt/vt_mediatile.c#L95"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/vt/vt_web.c#L59"
+    }
+  }
 }

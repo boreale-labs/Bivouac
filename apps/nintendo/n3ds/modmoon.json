@@ -19,5 +19,21 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a27a835417ebcac8849fbb50aa4e87c177b9e8dd",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.cpp#L252"
+      },
+      {
+        "what": "saves",
+        "where": "source/smashcontrols.cpp#L114"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

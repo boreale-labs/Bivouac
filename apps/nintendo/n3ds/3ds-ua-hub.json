@@ -24,5 +24,21 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ee3f8be2991720674d4eb4594f914f897a102ee5",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "app/source/job.c#L333"
+      },
+      {
+        "what": "modules",
+        "where": "app/source/job.c#L241"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

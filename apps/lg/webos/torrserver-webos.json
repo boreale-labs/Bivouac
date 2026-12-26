@@ -19,5 +19,14 @@
     }
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "95e5ff1497e9c0e4ae7853321bfce2096b532cef",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/torrserver-run.sh#L115"
+      }
+    ]
+  }
 }

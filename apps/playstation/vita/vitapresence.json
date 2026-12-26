@@ -19,5 +19,13 @@
     }
   ],
   "needs": "A computer with the VitaPresence client",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "121126d0a95e07b85a6db915299bbec12749747c",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "plugin/src/main.c#L164"
+    }
+  }
 }

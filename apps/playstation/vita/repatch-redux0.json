@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a3139c83fa8b5faa8e60de890e1a92481473d2ab",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "repatch.c#L217"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

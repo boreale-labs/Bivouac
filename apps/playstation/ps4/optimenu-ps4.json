@@ -19,5 +19,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "920695adad3178da5919f2259883f1593cd281f3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/rage/heap_guard.cpp#L62"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

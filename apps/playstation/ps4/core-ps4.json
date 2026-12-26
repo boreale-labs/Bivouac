@@ -21,5 +21,21 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7ea2b2aee7be2e7eafcc4017032751f0c5c98d9e",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/ps4.h#L224"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/coreps4.cpp#L58"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

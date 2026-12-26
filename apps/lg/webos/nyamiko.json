@@ -20,5 +20,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 3.5 and 4. You need your own server.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fb585505baa6b3916d096576e7ced42b1e7df81e",
+    "changes": [
+      {
+        "what": "services",
+        "where": "src/tunnelctl.sh#L112"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/tvtunnd.js#L666"
+    }
+  }
 }

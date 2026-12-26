@@ -24,5 +24,14 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs your own NordVPN subscription.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e8957d7f905f6de66c13792a7234dc450c6d7977",
+    "changes": [
+      {
+        "what": "services",
+        "where": "daemon/dns_linux.go#L136"
+      }
+    ]
+  }
 }

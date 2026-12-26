@@ -26,5 +26,30 @@
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Opening it with the Home button needs a rooted TV. The release has other files for Samsung TVs on Tizen 6 and 6.5.",
   "shots_elsewhere": "https://github.com/Knikt/APL-Launcher#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "27cdf49c21a544ed5e5e60a666ab1c0e7b2805d4",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "webos/root/install.sh#L87"
+      },
+      {
+        "what": "services",
+        "where": "webos/root/init.d/10-apl-block-updates#L16"
+      },
+      {
+        "what": "settings",
+        "where": "launcher/js/webos-system.js#L316"
+      },
+      {
+        "what": "titles",
+        "where": "webos/service/index.js#L252"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "webos/service/phone.js#L79"
+    }
+  }
 }

@@ -32,7 +32,17 @@
     }
   ],
   "touches": {
-    "read": "36de3f808bd3537f96a8a0b0f1af5796878a185b",
+    "read": "8c185de9da94f0ce750eef510abac3142c3e8c9d",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "launcher/src/main.c#L1919"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/source/main.c#L3651"
+      }
+    ],
     "listens": {
       "how": "no"
     }

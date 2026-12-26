@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its author has stopped working on it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db8ec09beea03833630385d6425bee2a56beb1ff",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/main.c#L246"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

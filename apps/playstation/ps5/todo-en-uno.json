@@ -19,5 +19,14 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6545c99c1f2613d150e89ce8805f733c9e3e0599",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/svc/radio_svc.c#L115"
+      }
+    ]
+  }
 }

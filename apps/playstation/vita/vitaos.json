@@ -26,5 +26,18 @@
     "Plays films and music",
     "Installs homebrew"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8d02762830fae8afbdbee10c3aa603534bae88a4",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/store.c#L559"
+      },
+      {
+        "what": "settings",
+        "where": "src/settings.c#L126"
+      }
+    ]
+  }
 }

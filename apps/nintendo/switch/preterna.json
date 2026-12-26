@@ -17,5 +17,17 @@
       "file": "preterna.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "93d28d92dbafdd1ce4d255bc344bb145b53bbcc6",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.c#L397"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

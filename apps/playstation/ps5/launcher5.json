@@ -23,5 +23,25 @@
     "copies",
     "emulates"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3709bb8a645aff2ae80bded0f13027bacaa1e4ef",
+    "changes": [
+      {
+        "what": "system",
+        "where": "launcher/src/bootstrap.c#L440"
+      },
+      {
+        "what": "modules",
+        "where": "launcher/src/bootstrap.c#L562"
+      },
+      {
+        "what": "memory",
+        "where": "launcher/src/racine.c#L72"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

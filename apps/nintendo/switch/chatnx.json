@@ -33,5 +33,13 @@
     "assets/screenshots/chat.png",
     "assets/screenshots/options.png",
     "assets/screenshots/usage.png"
-  ]
+  ],
+  "touches": {
+    "read": "bde14b3e5650f0e5bbff0de56272d15ac5f15afb",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "source/pairing_server.cpp#L185"
+    }
+  }
 }

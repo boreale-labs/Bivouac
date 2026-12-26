@@ -21,5 +21,18 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a9864d569130805854d75f786bfaac4844b663e4",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "crates/nova-core/src/home.rs#L223"
+      },
+      {
+        "what": "services",
+        "where": "crates/nova-core/src/home.rs#L217"
+      }
+    ]
+  }
 }

@@ -38,5 +38,18 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ErSeraph/switch-assistant#readme"
+  "shots_elsewhere": "https://github.com/ErSeraph/switch-assistant#readme",
+  "touches": {
+    "read": "fd825cab3c31765c9c08b7bf662f17c4e276b5d0",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.c#L199"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "source/screen_stream.c#L564"
+    }
+  }
 }

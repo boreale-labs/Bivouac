@@ -31,5 +31,29 @@
     }
   ],
   "shots_elsewhere": "https://github.com/ratelimits/atlauncher#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "66dc1369f7713f380d3f7e515596b2cfed5fba1d",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "scripts/setup-standalone.sh#L11"
+      },
+      {
+        "what": "services",
+        "where": "app/tools/atlauncher.sh#L110"
+      },
+      {
+        "what": "settings",
+        "where": "app/tools/atlauncher.sh#L136"
+      },
+      {
+        "what": "titles",
+        "where": "app/Home.qml#L903"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

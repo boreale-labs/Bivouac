@@ -19,5 +19,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "38bef22c304436ab975bf7a81a7bb22957d70792",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/mem_engine.cpp#L686"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/ftp_server.cpp#L180"
+    }
+  }
 }

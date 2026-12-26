@@ -25,5 +25,18 @@
     "Controls your Home Assistant devices"
   ],
   "shots_elsewhere": "https://github.com/funnymataleao/luma-webos-launcher#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "40994fc144b5af481056d14e2fb93304aa1e2c82",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/platform.rs#L369"
+      },
+      {
+        "what": "settings",
+        "where": "src/platform.rs#L374"
+      }
+    ]
+  }
 }

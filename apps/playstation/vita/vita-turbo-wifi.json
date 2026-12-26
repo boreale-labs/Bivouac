@@ -28,5 +28,18 @@
     "Uses wider channels",
     "Shows the signal's strength on screen"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6c5b25dd48d6710cfa68bad410709f28f67da2c3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "settings_app/wifiturbo_settings.c#L723"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "user/dispatch.c#L848"
+    }
+  }
 }

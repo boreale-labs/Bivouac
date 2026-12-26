@@ -40,5 +40,21 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "de918a39ca51ad90f008d9ffded7dc05691fe8b6",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "seedswap/source/plat_switch.c#L1276"
+      },
+      {
+        "what": "saves",
+        "where": "seedswap/source/plat_switch.c#L438"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -38,5 +38,18 @@
     "docs/guide/img/shot-home.png",
     "docs/guide/img/shot-autopayload.png",
     "docs/guide/img/shot-ps5-files.png"
-  ]
+  ],
+  "touches": {
+    "read": "30145be9ca8e59db06d766337b2ed464509424ff",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "host/hbinstall/main.c#L330"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "host/hbinstall/main.c#L976"
+    }
+  }
 }

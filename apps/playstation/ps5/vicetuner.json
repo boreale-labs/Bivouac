@@ -19,5 +19,22 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "afdd24ffd30f6a264ac7a23fcf55b3124b6a348f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/core/ps5_sys.c#L242"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/vt/vt_mediatile.c#L95"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/vt/vt_web.c#L59"
+    }
+  }
 }

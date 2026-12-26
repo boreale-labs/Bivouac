@@ -18,5 +18,14 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "351b65e2e0db74e4a65bca87d8778eb46c070178",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/loader/mem_rw.c#L258"
+      }
+    ]
+  }
 }

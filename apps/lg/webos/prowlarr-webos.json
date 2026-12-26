@@ -23,5 +23,14 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3c61b11a9eabbc75647af6bd914bf651f869f28a",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/prowlarr-run.sh#L141"
+      }
+    ]
+  }
 }

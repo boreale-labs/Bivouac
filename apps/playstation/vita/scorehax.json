@@ -19,5 +19,17 @@
     }
   ],
   "know": "Fake scores spoil the leaderboards of other players and can get an account banned.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c8f3198289af764c8df5cf0e9f50036e89182a54",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ScoreHax.c#L186"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

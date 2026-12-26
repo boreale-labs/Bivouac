@@ -20,5 +20,22 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Its interface is in Vietnamese.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "860ce29783327df2381e5e19016c7128e00d65b7",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/service.js#L436"
+      },
+      {
+        "what": "titles",
+        "where": "service/service.js#L318"
+      },
+      {
+        "what": "settings",
+        "where": "service/tv/home-watch.sh#L52"
+      }
+    ]
+  }
 }

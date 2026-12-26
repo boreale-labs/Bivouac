@@ -35,5 +35,17 @@
     "docs/media/payloader/repository.png",
     "docs/media/payloader/autoload.png",
     "docs/media/payloader/settings.png"
-  ]
+  ],
+  "touches": {
+    "read": "3d067ed39db317871bb269130f398f21f205d910",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/payloader/chain.cpp#L194"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

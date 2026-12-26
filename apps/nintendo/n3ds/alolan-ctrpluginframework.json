@@ -20,5 +20,17 @@
       "kind": "3gx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a8883e0b33584c71c3504fd6038c1b3dee3eb43e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Sources/PKHeX.cpp#L17"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

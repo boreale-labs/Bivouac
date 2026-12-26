@@ -29,5 +29,17 @@
       "source": "https://github.com/Bib5/dcord-ps4/blob/726eeb9f786daeecbdf4653d6a67b3b0f49fd6a6/README.md?plain=1#L5"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "726eeb9f786daeecbdf4653d6a67b3b0f49fd6a6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ps4/prx/game.c#L45"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

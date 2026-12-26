@@ -20,6 +20,12 @@
   "reviewed": "2026-12-25",
   "touches": {
     "read": "cf61726f1dec2fb5e00b4e45c7f3eb70e7e55299",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.c#L94"
+      }
+    ],
     "listens": {
       "how": "no"
     }

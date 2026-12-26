@@ -24,5 +24,18 @@
     "On a rooted TV, takes a wallpaper sent from a phone"
   ],
   "shots_elsewhere": "https://github.com/hoangvya19/lg-tv-webos-vibehack#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "28e9e4aaab14089d5ad47bde77015cbc7307d632",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "install.sh#L183"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "tv/wallpaper-server.js#L254"
+    }
+  }
 }

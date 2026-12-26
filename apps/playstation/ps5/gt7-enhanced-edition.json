@@ -19,5 +19,22 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4774eb6c07f95d7783a9af16ee94e24b93e3e814",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/engine.c#L339"
+      },
+      {
+        "what": "shortcut",
+        "where": "src/engine.c#L4501"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/main.c#L94"
+    }
+  }
 }

@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 6.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "752bfccdd75c405eeaa59d15240a5aaaf59b8ff3",
+    "changes": [
+      {
+        "what": "services",
+        "where": "hook/10-homenative#L29"
+      },
+      {
+        "what": "titles",
+        "where": "src/home.c#L2652"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

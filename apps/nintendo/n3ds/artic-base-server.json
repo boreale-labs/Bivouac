@@ -22,5 +22,22 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7a1224f2123b54e399eaa35483c120d4ef420046",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/sources/main.cpp#L83"
+      },
+      {
+        "what": "saves",
+        "where": "plugin/sources/ArticFunctions.cpp#L630"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "plugin/sources/ArticFunctions.cpp#L1601"
+    }
+  }
 }

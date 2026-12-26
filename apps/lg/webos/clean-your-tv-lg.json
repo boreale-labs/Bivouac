@@ -20,5 +20,22 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "The release has several files: the setup guide on its author's page picks the right one.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a754da3a6d295ccd5f462cb7906b5c566f0a5f08",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "root-edition/startup_hook.py#L243"
+      },
+      {
+        "what": "services",
+        "where": "root-edition/gate/gate.c#L792"
+      },
+      {
+        "what": "settings",
+        "where": "homebrew/debloat.py#L54"
+      }
+    ]
+  }
 }

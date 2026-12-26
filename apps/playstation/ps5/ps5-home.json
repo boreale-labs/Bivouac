@@ -18,5 +18,18 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9e3b026491607ab8e95a2ee801c28dde4d328725",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/launcher.c#L99"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/httpd.c#L210"
+    }
+  }
 }

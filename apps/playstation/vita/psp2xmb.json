@@ -19,5 +19,21 @@
     }
   ],
   "needs": "Ensō on firmware 3.65",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c7f86d45e4d247a2ef8aae47069c8f7b96aabc4c",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "shell/main.cpp#L4198"
+      },
+      {
+        "what": "memory",
+        "where": "probe/probe.c#L463"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

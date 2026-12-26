@@ -27,6 +27,12 @@
   "reviewed": "2026-12-25",
   "touches": {
     "read": "ebac9ffd79723d28658e9091ac55b1939ed1ee87",
+    "changes": [
+      {
+        "what": "services",
+        "where": "main.c#L137"
+      }
+    ],
     "listens": {
       "how": "no"
     }

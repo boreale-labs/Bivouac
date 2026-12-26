@@ -20,5 +20,17 @@
   ],
   "needs": "An account with the service",
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4058c73eac947a91c36b68d9de7ce5e7ef88c5b4",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.c#L558"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

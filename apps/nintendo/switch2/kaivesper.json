@@ -22,5 +22,17 @@
     "copies"
   ],
   "needs": "kaiHEN",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cfee13db634c91f5baf5f38c4aa8a33db3a00047",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/save_manager.c#L154"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
