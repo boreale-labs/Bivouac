@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "xbox-el-sena3y",
+  "name": "Xbox el sena3y",
+  "summary": "Puts the user's own games on a USB drive for the Xbox 360",
+  "category": "files",
+  "repository": {
+    "id": 1499499412,
+    "name": "zoroxide/Xbox360-elsena3y"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XboxElSena3y-windows-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "XboxElSena3y-linux-x64.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

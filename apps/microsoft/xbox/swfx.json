@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "swfx",
+  "name": "swfx",
+  "summary": "Plays old Flash games, chosen by their first letter",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1497206547,
+    "name": "JizzyRivers/swfx"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "swfx-*-xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The user's own Flash games",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ogxbrgl",
+  "name": "OGXBRGL",
+  "summary": "Starts the games of the first Xbox on an RGLoader system",
+  "category": "system",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 815648507,
+    "name": "552eden/OGXBRGL"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "OGXBRGL.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The RGLoader system",
+  "know": "Its author says RGLoader now does the same by itself.",
+  "reviewed": "2026-12-26"
+}

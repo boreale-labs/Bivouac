@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-overclock",
+  "name": "XboxOverclock",
+  "summary": "Changes the speed of the processor and the graphics chip",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 460255656,
+    "name": "GXTX/XboxOverclock"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xbox_oc.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

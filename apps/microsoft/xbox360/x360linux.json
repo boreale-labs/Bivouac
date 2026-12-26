@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "x360linux",
+  "name": "X360Linux",
+  "summary": "Starts an old Ubuntu desktop from a USB drive",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1449546444,
+    "name": "heltindev/X360Linux"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "X360Linux-v*-USB-BOOT.zip",
+      "kind": "xenon"
+    }
+  ],
+  "needs": "The XeLL bootloader",
+  "reviewed": "2026-12-26"
+}

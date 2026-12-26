@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xboxstreamer",
+  "name": "xboxstreamer",
+  "summary": "Shows a computer's screen on a television, with its sound",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1349792540,
+    "name": "MissingThePixel/xboxstreamer"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xboxstreamerv*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "A computer with Windows",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "aurora-asset-downloader",
+  "name": "Aurora Asset Downloader",
+  "summary": "Downloads the covers of all the games shown by the Aurora home screen",
+  "category": "themes",
+  "repository": {
+    "id": 1133118758,
+    "name": "grazianobolla/aurora-asset-downloader"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "aurora-asset-downloader.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "aurora-asset-downloader"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

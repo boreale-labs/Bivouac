@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xisoforge",
+  "name": "XisoForge",
+  "summary": "Extracts and makes the disc images of the first Xbox",
+  "category": "files",
+  "repository": {
+    "id": 987601888,
+    "name": "Slag32X/XisoForge"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XisoForge.Windows.*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

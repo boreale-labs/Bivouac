@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "starfox64recomp-uwp",
+  "name": "Starfox 64: Recompiled for Xbox",
+  "summary": "Port of Star Fox 64, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1226086433,
+    "name": "YTReviveMe/Starfox64Recomp-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "sf64-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game Star Fox 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xsharper",
+  "name": "XSharper",
+  "summary": "Smooths and sharpens the picture of games, with settings for each",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1508793653,
+    "name": "bobber360/XSharper"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XSharper.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

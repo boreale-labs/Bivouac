@@ -50,6 +50,9 @@ TOPICS = {
     "ps5": ("ps5-homebrew", "ps5-payload", "ps5-jailbreak", "ps5-payload-sdk", "etahen"),
     "psp": ("psp", "psp-homebrew", "pspdev", "pspsdk", "playstation-portable", "psp-game", "psp-plugin", "psp-cfw"),
     "vita": ("psvita", "ps-vita", "playstation-vita", "vita-homebrew", "psvita-homebrew", "ps-vita-homebrew", "vitasdk", "taihen", "henkaku", "vitagl", "pstv"),
+    "xbox": ("nxdk", "original-xbox", "og-xbox", "xbox-homebrew", "xbox-original", "ogxbox", "xbmc4xbox"),
+    "xbox360": ("xbox-360", "xbox360", "libxenon", "xbox-360-homebrew", "rgh", "xenon"),
+    "xboxone": ("xbox-one", "xboxone", "xbox-series-x", "xbox-dev-mode", "uwp"),
     "webos": ("webos-homebrew", "webosbrew", "webos-tv", "lg-webos", "webos-app", "lg-tv"),
     "tizen": ("tizen-tv", "tizenbrew", "samsung-tv", "tizen-app", "tizen"),
 }
@@ -65,6 +68,9 @@ WORDS = {
     "ps5": ("ps5 homebrew", "ps5 payload", "ps5 port", "ps5 elf"),
     "psp": ("psp homebrew", "playstation portable", "sony psp", "psp port", "psp game", "psp plugin", "pspsdk", "pspdev"),
     "vita": ("psvita", "ps vita", "playstation vita", "vitasdk", "taihen", "henkaku", "vita homebrew", "vita port", "vita plugin"),
+    "xbox": ("original xbox", "og xbox", "xbox homebrew", "nxdk", "xbox port", "xbox dashboard"),
+    "xbox360": ("xbox 360 homebrew", "xbox 360 port", "xbox 360 plugin", "libxenon", "dashlaunch", "rgh"),
+    "xboxone": ("xbox dev mode", "xbox one homebrew", "xbox series", "xbox uwp", "uwp port"),
     "webos": ("webos tv", "webosbrew", "lg webos", "webos homebrew"),
     "tizen": ("tizen tv", "tizenbrew", "samsung tizen", "samsung tv app"),
 }
@@ -80,6 +86,9 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "ps5": re.compile(r"\.elf$|ps5.*\.(pkg|bin|zip|7z)$|ppsa.*\.(zip|7z)$", re.IGNORECASE),
          "psp": re.compile(r"\.pbp$|(?<![a-z])psp(?![a-z]).*\.(prx|zip|7z)$", re.IGNORECASE),
          "vita": re.compile(r"\.(vpk|skprx|suprx)$|vita.*\.(zip|7z)$", re.IGNORECASE),
+         "xbox": re.compile(r"\.xbe$|(?<![a-z])(og)?xbox(?![a-z]|.?(360|one|series)).*\.(iso|zip|7z)$", re.IGNORECASE),
+         "xbox360": re.compile(r"\.(xex|elf32)$|(xbox.?|x)360.*\.(zip|7z)$", re.IGNORECASE),
+         "xboxone": re.compile(r"\.(appx|msix)(bundle)?$|(uwp|xbox.?(one|series)).*\.(zip|7z)$", re.IGNORECASE),
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),
          "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE)}
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xsyncthing",
+  "name": "xsyncthing",
+  "summary": "Keeps folders the same on the console and on computers and phones",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1469674319,
+    "name": "JuggyMcNutty/xsyncthing"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xsyncthing-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

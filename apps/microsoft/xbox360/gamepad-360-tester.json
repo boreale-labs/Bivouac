@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamepad-360-tester",
+  "name": "GamePad 360 Tester",
+  "summary": "Shows every button, stick and motor of the controllers",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 840787098,
+    "name": "Mrsuss60/GamePad-360-Tester"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "GamePad36ster_v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

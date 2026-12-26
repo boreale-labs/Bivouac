@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sbc-tester",
+  "name": "SBC Tester",
+  "summary": "Tests each button and light of the Steel Battalion controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1507880618,
+    "name": "ChrisGPlugs/XBOX-SBCTester-RXDK"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SBCTester-v*-xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Steel Battalion controller",
+  "reviewed": "2026-12-26"
+}

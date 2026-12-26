@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prime-x",
+  "name": "Prime-X",
+  "summary": "Port of Metroid Prime, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1436073646,
+    "name": "TechProGabe/Prime-X"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Prime-X-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The GameCube game Metroid Prime",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

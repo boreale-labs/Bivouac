@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pukey-xbox",
+  "name": "PUKEY Goddess Shot Trick",
+  "summary": "Port of the computer game with trick cards in a bar, made by a fan",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1505082552,
+    "name": "AstralRider04/pukey-goddess-shot-trick-xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "PUKEY_Bar_3D_*_release.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hearthisatx",
+  "name": "hearthis.at for XBMC4Xbox",
+  "summary": "Plays the music of the hearthis.at site",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 786356489,
+    "name": "faithvoid/plugin.music.hearthisatX"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "hearthisatX-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

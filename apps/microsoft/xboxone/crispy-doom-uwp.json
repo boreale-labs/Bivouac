@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crispy-doom-uwp",
+  "name": "Crispy Doom for Xbox",
+  "summary": "Doom close to the original, with a finer picture",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1501404955,
+    "name": "uwp-ports/crispy-doom-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "crispy-doom_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Doom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

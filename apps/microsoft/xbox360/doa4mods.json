@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doa4mods",
+  "name": "doa4mods",
+  "summary": "New costumes and stages, and a photo mode, for Dead or Alive 4",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1509257047,
+    "name": "sheikproject/DOA4Mods"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "doa4mods_dashlaunch.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The game Dead or Alive 4",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

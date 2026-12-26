@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "reminiscence-uwp",
+  "name": "REminiscence for Xbox",
+  "summary": "Rebuilt engine for Flashback, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1298412552,
+    "name": "caorthann-celt/REminiscence-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "REminiscenceUWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Flashback",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

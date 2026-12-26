@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hexdefrag",
+  "name": "HexDeFrag",
+  "summary": "Recovers files from an image of an Xbox 360 hard drive",
+  "category": "files",
+  "repository": {
+    "id": 1429331890,
+    "name": "5C8/HexDeFrag"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "HexDeFrag-*-win-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

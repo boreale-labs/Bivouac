@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dolphin-uwp",
+  "name": "Dolphin UWP",
+  "summary": "GameCube and Wii emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
+  "repository": {
+    "id": 1426211647,
+    "name": "danprice142/dolphin-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Dolphin_*.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "iso2god-rs",
+  "name": "iso2god-rs",
+  "summary": "Converts disc images into the format of the Xbox 360's hard drive",
+  "category": "files",
+  "repository": {
+    "id": 520098781,
+    "name": "iliazeus/iso2god-rs"
+  },
+  "serves": [
+    "xbox360",
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "iso2god-x86_64-windows.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "iso2god-x86_64-linux"
+    },
+    {
+      "runs_on": "macos",
+      "file": "iso2god-aarch64-macos"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "osu-xbox",
+  "name": "osu! Xbox",
+  "summary": "Port of osu! lazer, the rhythm game",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1440160432,
+    "name": "mareczek1113/osu-xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "UwpOsu-*-MsId.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

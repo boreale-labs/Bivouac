@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xell-reloaded",
+  "name": "XeLL Reloaded",
+  "summary": "Starts Linux and free programs from a USB drive, a disc or the network",
+  "category": "system",
+  "purposes": [
+    "homebrew-loader",
+    "linux"
+  ],
+  "repository": {
+    "id": 82411842,
+    "name": "Free60Project/xell-reloaded"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XeLL_Reloaded-*.tar.gz",
+      "kind": "flash"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

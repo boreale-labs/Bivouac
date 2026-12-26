@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "psydoomx",
+  "name": "PsyDoomX",
+  "summary": "Port of the PlayStation version of Doom, with two players on one screen",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1334662672,
+    "name": "AgitationSkeleton/PsyDoomX"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The PlayStation disc of Doom or Final Doom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

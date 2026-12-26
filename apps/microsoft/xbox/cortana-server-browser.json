@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cortana-server-browser",
+  "name": "Cortana Server Browser",
+  "summary": "Shows who is playing online on Insignia and XLink Kai",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 786570325,
+    "name": "faithvoid/script.cortanaserverbrowser"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "CortanaServerBrowser-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

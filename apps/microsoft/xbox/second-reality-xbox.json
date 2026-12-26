@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "second-reality-xbox",
+  "name": "Second Reality",
+  "summary": "Port of the famous PC demo of 1993 by Future Crew",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1446330675,
+    "name": "kooscode/SecondReality"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SecondReality-1993.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

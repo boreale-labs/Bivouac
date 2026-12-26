@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dead-entry-cleaner",
+  "name": "Dead Entry Cleaner",
+  "summary": "Takes games that are gone out of the Aurora home screen's list",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1226789034,
+    "name": "EduDicaseGameplay/Dead-Entry-Cleaner"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Dead.Entry.Cleaner.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

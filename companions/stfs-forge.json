@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "stfs-forge",
+  "name": "STFS Forge",
+  "summary": "Takes files out of Xbox 360 packages and puts others in",
+  "category": "files",
+  "repository": {
+    "id": 1188337007,
+    "name": "OAleex/STFS-Forge"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "STFS.Forge.v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

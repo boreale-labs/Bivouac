@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "og-xbox-cover-downloader",
+  "name": "OG Xbox Game Cover Downloader",
+  "summary": "Finds the covers of the games of the first Xbox",
+  "category": "themes",
+  "repository": {
+    "id": 1188528629,
+    "name": "tackableclient91/og-xbox-game-cover-downloader"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OG-Xbox-Cover-Downloader-Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "OG-Xbox-Cover-Downloader-macOS.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

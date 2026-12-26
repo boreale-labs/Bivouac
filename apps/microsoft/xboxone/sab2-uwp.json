@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sab2-uwp",
+  "name": "Sonic Adventure Blast 2",
+  "summary": "Fan game with Sonic, Tails and Knuckles in 20 levels",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 887004895,
+    "name": "worleydl/SAB2-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SAB2_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

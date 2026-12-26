@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sunrise-3",
+  "name": "Sunrise",
+  "summary": "Brings back online matches in Halo 3 and Halo: Reach, on Blam Network's servers",
+  "category": "network",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1083775979,
+    "name": "Blam-Network/sunrise_plugin"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Sunrise3.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "Halo 3 or Halo: Reach",
+  "reviewed": "2026-12-26"
+}

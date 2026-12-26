@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fce360",
+  "name": "FCE360",
+  "summary": "Plays NES games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 862584227,
+    "name": "mLoaDs/FCE360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "FCE360v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

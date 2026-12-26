@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xemu-dashboard",
+  "name": "xemu dashboard",
+  "summary": "Light home screen with an FTP server, made for the xemu emulator",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1010546589,
+    "name": "xemu-project/xemu-dashboard"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xemu-dashboard.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

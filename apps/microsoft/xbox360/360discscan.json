@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "360discscan",
+  "name": "360DiscScan",
+  "summary": "Checks if a disc can be read everywhere, and how fast",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1491089644,
+    "name": "belomaxorka/360DiscScan"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "360DiscScan-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

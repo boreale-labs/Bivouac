@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "badstick",
+  "name": "BadStick",
+  "summary": "Prepares the USB drive of the Bad Update exploit, with homebrew",
+  "category": "system",
+  "repository": {
+    "id": 1035286066,
+    "name": "LxcyDr0p/BadStick"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BadStick.V*-Stable.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

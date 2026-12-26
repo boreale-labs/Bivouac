@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "gta-sa-ps2-atmosphere",
+  "name": "San Andreas PS2 Atmosphere",
+  "summary": "Gives the Xbox version of GTA: San Andreas the colours of the PS2 version",
+  "category": "mods",
+  "repository": {
+    "id": 1385823379,
+    "name": "SalustLab/GTA_SA_XboxPS2Atmosphere"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SA-PS2Atmosphere-v*.zip"
+    }
+  ],
+  "needs": "The user's own copy of the Xbox game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

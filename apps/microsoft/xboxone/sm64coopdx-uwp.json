@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sm64coopdx-uwp",
+  "name": "sm64coopdx for Xbox",
+  "summary": "Port of Super Mario 64 for several players, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1203836011,
+    "name": "caorthann-celt/sm64coopdx-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "sm64coopdx-uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game Super Mario 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

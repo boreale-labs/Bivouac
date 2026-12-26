@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "homebrew-app-store-360",
+  "name": "Homebrew App Store",
+  "summary": "Finds, installs and updates homebrew on the console",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1432704293,
+    "name": "xenosworks/homebrew-app-store"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Homebrew-App-Store-Xbox360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

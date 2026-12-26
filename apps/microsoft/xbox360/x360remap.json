@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "x360remap",
+  "name": "X360Remap",
+  "summary": "Plays any game with a USB mouse and keyboard",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard",
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1331460367,
+    "name": "HB-Agadir/x360remap"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "X360Remap_*_console.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A USB mouse and keyboard",
+  "know": "Not together with HidDriver 360, on which it is built.",
+  "reviewed": "2026-12-26"
+}

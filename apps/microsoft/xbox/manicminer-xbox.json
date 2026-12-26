@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "manicminer-xbox",
+  "name": "Manic Miner for Xbox",
+  "summary": "Port of the 1983 Manic Miner, with its version with music",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1470919179,
+    "name": "ChrisGPlugs/ManicMiner-nxdk"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "ManicMiner-xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cromwell",
+  "name": "Cromwell",
+  "summary": "Free replacement for the console's boot program, which starts Linux",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "linux"
+  ],
+  "repository": {
+    "id": 38294903,
+    "name": "XboxDev/cromwell"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xromwell.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "know": "It cannot start any Xbox game. Written to the console's own chip, it takes the place of the original boot program.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

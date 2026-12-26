@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "metrodash",
+  "name": "Metrodash",
+  "summary": "Home screen with covers, a file manager and Bluetooth controllers",
+  "category": "system",
+  "purposes": [
+    "home-replacement",
+    "bluetooth-controllers",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1469876708,
+    "name": "xboxivity/Metrodash"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Metrodash-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

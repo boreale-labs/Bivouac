@@ -449,7 +449,7 @@ def kinds_of(files: list, catalog: dict) -> str:
     """What each file is, on a device other than a Switch, and how we know."""
     lines = []
     for file in files:
-        how = "kind_large" if not file.get("opened", True) else "kind_told" if file["kind"] in ("bin", "data") else "kind_read"
+        how = "kind_large" if not file.get("opened", True) else "kind_told" if file["kind"] in ("bin", "data", "flash") else "kind_read"
         lines.append(f'<p>{f"{CONSOLES[file["console"]]}: " if len(files) > 1 else ""}<b>{catalog[f"kind_{file["kind"]}"]}</b>. {catalog["kind_elf_text" if file["kind"] == "bin" else f"kind_{file["kind"]}_text"]} <small>{catalog[how]}</small></p>')
     return "".join(lines)
 

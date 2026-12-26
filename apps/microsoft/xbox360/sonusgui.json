@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sonusgui",
+  "name": "Sonus GUI",
+  "summary": "Changes the sounds held in the sound chip of the Xbox 360 S",
+  "category": "system",
+  "purposes": [
+    "boot-logos"
+  ],
+  "repository": {
+    "id": 1327206493,
+    "name": "Byrom90/SonusGUI"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "SonusGUI-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "An Xbox 360 S",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

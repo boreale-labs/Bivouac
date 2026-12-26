@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "collectionui-360",
+  "name": "CollectionUI",
+  "summary": "Sorts the console's games into collections and starts them",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1371902515,
+    "name": "Lucas-Tito/CollectionUi-Xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "CollectionUI-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The FreeStyle Dash home screen",
+  "reviewed": "2026-12-26"
+}

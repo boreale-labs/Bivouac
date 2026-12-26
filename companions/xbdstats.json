@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbdstats",
+  "name": "xbdStats",
+  "summary": "Shows on Discord the game played on a first Xbox or an Xbox 360",
+  "category": "network",
+  "repository": {
+    "id": 886217622,
+    "name": "MobCat/xbdStats"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XBDStats.Server.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

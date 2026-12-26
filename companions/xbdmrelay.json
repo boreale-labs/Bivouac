@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbdmrelay",
+  "name": "XBDMRelay",
+  "summary": "Shows what the console and a computer say to each other",
+  "category": "network",
+  "repository": {
+    "id": 1093072350,
+    "name": "Tom-Gal/XBDMRelay"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XBDMRelay.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

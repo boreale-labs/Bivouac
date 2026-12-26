@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xenialink",
+  "name": "XeniaLink",
+  "summary": "Plays online with people who use the Xenia Canary emulator",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1454463749,
+    "name": "Mr-Joshh/XeniaLink"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XeniaLink-*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

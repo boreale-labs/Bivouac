@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "slopdash-blades",
+  "name": "SlopDash: Blades",
+  "summary": "The console's first home screen, from 2005, made again",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "file-manager",
+    "achievements"
+  ],
+  "repository": {
+    "id": 1450495286,
+    "name": "Springheel-Dev/Slopdash-Blades"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "SlopDash.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The pictures and sounds of the 2005 home screen, brought with the project's Windows program",
+  "reviewed": "2026-12-26"
+}

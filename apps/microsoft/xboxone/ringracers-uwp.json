@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ringracers-uwp",
+  "name": "Ring Racers for Xbox",
+  "summary": "Fan-made kart races with Sonic and many others",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 807816350,
+    "name": "worleydl/ringracers-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

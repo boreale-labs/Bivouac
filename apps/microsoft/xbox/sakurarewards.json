@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sakurarewards",
+  "name": "sakuraRewards",
+  "summary": "Gives achievements for the time spent playing online on Insignia",
+  "category": "system",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1195277691,
+    "name": "faithvoid/script.sakuraRewards"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "script.sakuraRewards-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox and an Insignia account",
+  "reviewed": "2026-12-26"
+}

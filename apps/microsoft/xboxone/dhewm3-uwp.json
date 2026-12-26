@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dhewm3-uwp",
+  "name": "dhewm3 for Xbox",
+  "summary": "Port of Doom 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 753121123,
+    "name": "worleydl/dhewm3-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "dhewm3-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The computer version of Doom 3",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

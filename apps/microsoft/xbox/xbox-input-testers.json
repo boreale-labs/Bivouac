@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-input-testers",
+  "name": "Input Testers",
+  "summary": "Tests controllers, USB keyboards and mice",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1507782803,
+    "name": "ChrisGPlugs/XBOX-InputTesters-RXDK"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "InputTesters-rxdk-xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

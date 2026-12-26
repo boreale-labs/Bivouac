@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hurrican-uwp",
+  "name": "Hurrican for Xbox",
+  "summary": "Port of the free game that recalls Turrican",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1248334874,
+    "name": "caorthann-celt/Hurrican-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "hurrican-uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "spacecadetpinball-uwp",
+  "name": "Space Cadet Pinball for Xbox",
+  "summary": "Port of the pinball table that came with Windows",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1228599931,
+    "name": "YTReviveMe/SpaceCadetPinball-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SpaceCadetPinballUWP_*_x64*.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of the Windows pinball game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

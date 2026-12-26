@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "insignia-connection-test",
+  "name": "Insignia Connection Test",
+  "summary": "Checks that the console reaches Insignia, the servers that replace Xbox Live",
+  "category": "network",
+  "purposes": [
+    "dns-tester"
+  ],
+  "repository": {
+    "id": 935280178,
+    "name": "faithvoid/script.InsigniaConnectionTest"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "InsigniaConnectionTest-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

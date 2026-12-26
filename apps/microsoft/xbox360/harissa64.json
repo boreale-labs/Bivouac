@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "harissa64",
+  "name": "Harissa64",
+  "summary": "Plays Nintendo 64 games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1412414782,
+    "name": "kernel64/Harissa64"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Harissa64-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

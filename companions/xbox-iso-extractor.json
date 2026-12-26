@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xbox-iso-extractor",
+  "name": "XBOX ISO Extractor",
+  "summary": "Opens, makes and converts disc images of the first Xbox and the Xbox 360",
+  "category": "files",
+  "repository": {
+    "id": 1329172134,
+    "name": "ilukezippo/XBOX-ISO-Extractor"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox-ISO-Extractor.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

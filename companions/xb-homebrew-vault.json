@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "xb-homebrew-vault",
+  "name": "XB Homebrew Vault",
+  "summary": "Finds homebrew for the Xbox One and Series, and installs it from a computer",
+  "category": "stores",
+  "repository": {
+    "id": 1271034359,
+    "name": "marcelofrau/xb-homebrew-vault"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XBVault-v*-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "XBVault-v*-linux-x64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "XBVault-v*-osx-arm64.zip"
+    }
+  ],
+  "needs": "A console in Developer Mode",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

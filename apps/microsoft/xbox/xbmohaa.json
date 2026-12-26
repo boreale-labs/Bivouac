@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xbmohaa",
+  "name": "Medal of Honor: Allied Assault for Xbox",
+  "summary": "Port of the 2002 computer game, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1447120086,
+    "name": "BigChat88/XBMedalOfHonorAAPort"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "OGXMOHAA-*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The computer version of Medal of Honor: Allied Assault",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

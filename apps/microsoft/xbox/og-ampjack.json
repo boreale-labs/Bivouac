@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "og-ampjack",
+  "name": "OG-AmpJack",
+  "summary": "Plays Halo 2 with a wired Xbox One or Series controller and its headset",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1471379098,
+    "name": "Roasted-Codes/OG-AmpJack"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "OG-AmpJack-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC, and the game Halo 2",
+  "reviewed": "2026-12-26"
+}

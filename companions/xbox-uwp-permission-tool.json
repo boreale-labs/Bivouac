@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox-uwp-permission-tool",
+  "name": "Xbox UWP Permission Tool",
+  "summary": "Lets the console's programs read a USB drive, without erasing it",
+  "category": "system",
+  "repository": {
+    "id": 1175588276,
+    "name": "YTReviveMe/Xbox-UWP-Permission-Tool"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox.UWP.Drive.Permission.Tool.exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

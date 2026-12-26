@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbmut",
+  "name": "Xbox Memory Unit Tool",
+  "summary": "Reads and changes images of the first Xbox's memory cards",
+  "category": "saves",
+  "repository": {
+    "id": 1172995225,
+    "name": "BAD-AL/xbox_memory_unit_tool"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xbmut_release_*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "1vs100-reborn-x360",
+  "name": "1 vs 100 Reborn",
+  "summary": "Plays the quiz show 1 vs 100 online again, on a community server",
+  "category": "games",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1418303460,
+    "name": "1vs100/1vs100-reborn-x360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "1vs100Reborn-x360_testing_*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The files of the Xbox 360 game 1 vs 100",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xnet-xbox",
+  "name": "XNET",
+  "summary": "Encrypted text, voice and video chat between consoles and computers",
+  "category": "network",
+  "purposes": [
+    "chat",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1275651127,
+    "name": "TheTsarDev/XNET"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "XNET.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

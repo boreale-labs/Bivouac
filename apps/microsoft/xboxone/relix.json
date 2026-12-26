@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "relix",
+  "name": "Relix",
+  "summary": "Lists the games of a USB drive, and opens each in its emulator",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "game-picker",
+    "play-times"
+  ],
+  "repository": {
+    "id": 1423906714,
+    "name": "Snyker-fair/relix"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Relix_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

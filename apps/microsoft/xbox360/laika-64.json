@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "laika-64",
+  "name": "LAIKA 64",
+  "summary": "Nintendo 64 emulator with a game list and settings for each game",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1432895561,
+    "name": "ErickaguirreD/Laika64"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "LAIKA.64-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

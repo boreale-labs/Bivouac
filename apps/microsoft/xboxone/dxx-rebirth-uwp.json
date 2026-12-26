@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dxx-rebirth-uwp",
+  "name": "DXX-Rebirth for Xbox",
+  "summary": "Port of Descent and Descent II, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 799334124,
+    "name": "worleydl/dxx-rebirth-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "dxx-rebirth-uwp_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Descent or Descent II",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

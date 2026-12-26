@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "xbox360convert",
+  "name": "Xbox360Convert",
+  "summary": "Converts the user's disc images, one by one or by folders",
+  "category": "files",
+  "repository": {
+    "id": 669353349,
+    "name": "Team-Resurgent/Xbox360Convert"
+  },
+  "serves": [
+    "xbox360",
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox360Convert-win-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Xbox360Convert-linux-x64.tar"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Xbox360Convert-osx-arm64.tar"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

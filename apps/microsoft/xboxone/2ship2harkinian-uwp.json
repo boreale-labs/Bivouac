@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "2ship2harkinian-uwp",
+  "name": "2 Ship 2 Harkinian for Xbox",
+  "summary": "Port of Zelda: Majora's Mask, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 993969472,
+    "name": "XboxEmulationHub/2ship2harkinian-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "2ship2harkinian.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game The Legend of Zelda: Majora's Mask",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "240p-dream",
+  "name": "240p Dream",
+  "summary": "Real 240 lines on a tube television, for old consoles and Xbox 360 games",
+  "category": "emulators",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1461970923,
+    "name": "Tupapa2712/xbox360-240p-plugin"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "240p-Dream-v*-Complete-NoROMs-NoBIOS.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A tube television",
+  "reviewed": "2026-12-26"
+}

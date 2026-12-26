@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xpremap",
+  "name": "XPRemap",
+  "summary": "Moves the controller's buttons and sets the sticks",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 886827258,
+    "name": "mLoaDs/XPRemap-2.0"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xpremap_v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "know": "The published file is made for system version 12611 only.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox360-bluetooth",
+  "name": "xbox360-bluetooth",
+  "summary": "Connects the controllers of the PS4, the PS5 and recent Xbox consoles",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1470698497,
+    "name": "JoaoCarlosPereira/xbox360-bluetooth"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "BTManager.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A USB Bluetooth adapter",
+  "reviewed": "2026-12-26"
+}

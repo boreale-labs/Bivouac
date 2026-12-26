@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xefu-live",
+  "name": "Xefu Live",
+  "summary": "Shows and changes the memory of a first Xbox game running on an Xbox 360",
+  "category": "system",
+  "repository": {
+    "id": 1404022090,
+    "name": "dmonskull/xefu-live"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xefu-live-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

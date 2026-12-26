@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "velabrowser",
+  "name": "VelaBrowser",
+  "summary": "Web browser built on a recent WebKit",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1500954306,
+    "name": "devx360/VelaBrowser"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "VelaBrowser-Xbox360-Release.zip",
+      "kind": "xex"
+    }
+  ],
+  "know": "Its author stopped the project, and had tested the last version in an emulator.",
+  "reviewed": "2026-12-26"
+}

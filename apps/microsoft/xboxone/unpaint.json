@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "unpaint",
+  "name": "Unpaint",
+  "summary": "Makes pictures from a sentence, on the console itself",
+  "category": "media",
+  "purposes": [
+    "image-generator"
+  ],
+  "repository": {
+    "id": 618823461,
+    "name": "axodox/unpaint"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Unpaint_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "know": "The author's app for Windows, shown running on an Xbox.",
+  "reviewed": "2026-12-26"
+}

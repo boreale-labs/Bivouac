@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mediabrowser",
+  "name": "MediaBrowser",
+  "summary": "Shows pictures and plays music and videos, in the spirit of Windows Media Center",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 530164619,
+    "name": "v38armageddon/MediaBrowser"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "MediaBrowser.Xbox_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

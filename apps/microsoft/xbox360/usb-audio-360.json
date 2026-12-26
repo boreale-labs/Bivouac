@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "usb-audio-360",
+  "name": "USB Audio 360",
+  "summary": "Plays the sound through a USB audio adapter, and takes its microphone",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1394864277,
+    "name": "TimeoutTim/usb-audio-x360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "usb_audio360.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "A USB audio adapter",
+  "reviewed": "2026-12-26"
+}

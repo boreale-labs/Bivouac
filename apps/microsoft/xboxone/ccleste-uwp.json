@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ccleste-uwp",
+  "name": "Celeste Classic for Xbox",
+  "summary": "Port of the first Celeste, a small free game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 570869511,
+    "name": "Xbox-Homebrew/ccleste"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "CelesteClassic-UWP_*_Test.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

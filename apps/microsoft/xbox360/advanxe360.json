@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "advanxe360",
+  "name": "AdvanXe360",
+  "summary": "Plays Game Boy, Game Boy Color and Game Boy Advance games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1418205122,
+    "name": "ZenithUzu/AdvanXe360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "AdvanXe360-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "polar-glass-aurora",
+  "name": "Polar Glass",
+  "summary": "Dark theme with glass panels for the Aurora home screen",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1416174378,
+    "name": "ammarsi274/polar-glass-aurora-skin"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "PolarGlass-Aurora-Skin-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen, version 0.7b",
+  "reviewed": "2026-12-26"
+}

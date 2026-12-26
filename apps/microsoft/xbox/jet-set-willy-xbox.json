@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "jet-set-willy-xbox",
+  "name": "Jet Set Willy for Xbox",
+  "summary": "Port of the 1984 ZX Spectrum game, from the user's own tape",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1473456206,
+    "name": "ChrisGPlugs/JetSet_Willy_NXDK"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "JetSetWilly-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The original Jet Set Willy tape, as a file",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

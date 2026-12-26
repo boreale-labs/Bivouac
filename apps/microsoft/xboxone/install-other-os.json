@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "install-other-os",
+  "name": "Install Other OS",
+  "summary": "Runs a Linux desktop inside an app, slowly",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1413841983,
+    "name": "YoCanIGetUhhhh/XboxInstallOtherOS"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "XboxVmHost_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

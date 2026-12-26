@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tenkaichi3-uwp",
+  "name": "Budokai Tenkaichi 3 for Xbox",
+  "summary": "Port of Dragon Ball Z: Budokai Tenkaichi 3, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1420347268,
+    "name": "YTReviveMe/Tenkaichi3Decomp-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "bt3.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The American PlayStation 2 game Dragon Ball Z: Budokai Tenkaichi 3",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

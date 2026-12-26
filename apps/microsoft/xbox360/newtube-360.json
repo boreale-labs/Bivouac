@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "newtube-360",
+  "name": "NewTube",
+  "summary": "Watches YouTube videos",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1467392733,
+    "name": "sebbz360/NewTube"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "NewTubeBeta.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

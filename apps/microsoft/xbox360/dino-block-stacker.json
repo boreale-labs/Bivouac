@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "dino-block-stacker",
+  "name": "Dino Block Stacker",
+  "summary": "Block puzzle in the style of Tetris Attack, alone or online",
+  "category": "games",
+  "purposes": [
+    "puzzle-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1427982197,
+    "name": "sirdankz/Dino-Block-Stacker"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "DinoBlockStacker-v*-Xbox360.zip",
+      "kind": "xex"
+    },
+    {
+      "console": "xbox",
+      "file": "DinoBlockStacker-v*-Xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Super Nintendo game Tetris Attack",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

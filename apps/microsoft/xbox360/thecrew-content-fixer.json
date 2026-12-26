@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "thecrew-content-fixer",
+  "name": "The Crew Content Fixer",
+  "summary": "Repairs the dates of The Crew's extra content, so that the game accepts it",
+  "category": "games",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 771784794,
+    "name": "Byrom90/TheCrew_Content_Fixer"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "TheCrew_Content_Fixer-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The game The Crew",
+  "reviewed": "2026-12-26"
+}

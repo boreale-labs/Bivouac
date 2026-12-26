@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-pci-header-dumper",
+  "name": "Xbox PCI Header Dumper",
+  "summary": "Writes the list of the console's internal parts to a file",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 633281997,
+    "name": "RadWolfie/xbox_pci_header_dumper"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xbox_pci_header_dumper.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

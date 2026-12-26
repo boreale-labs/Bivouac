@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xbox360-full-chain",
+  "name": "Xbox 360 Full Chain",
+  "summary": "Starts free programs from a USB drive, on any Xbox 360",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1495588084,
+    "name": "kmx360/Xbox360FullChain"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Xbox360FullChain.img",
+      "kind": "data"
+    }
+  ],
+  "know": "Its author calls it a proof of concept.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doubutsu-xbox",
+  "name": "Doubutsu",
+  "summary": "Plays background music that changes with the hour",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 923213107,
+    "name": "faithvoid/script.doubutsu"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "script.doubutsu-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox and the user's own music",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

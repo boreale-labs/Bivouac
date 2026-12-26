@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3shipsty",
+  "name": "3Shipsty",
+  "summary": "Port of The Legend of Zelda: Ocarina of Time, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1388362890,
+    "name": "becaring/3Shipsty"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "3Shipsty-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Nintendo 64 game Ocarina of Time",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

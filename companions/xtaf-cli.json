@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xtaf-cli",
+  "name": "Xtaf CLI",
+  "summary": "Opens and repairs images of Xbox 360 drives and packages",
+  "category": "files",
+  "repository": {
+    "id": 1191680372,
+    "name": "xecli/Xtaf-CLI"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xtaf-CLI-v*-windows.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

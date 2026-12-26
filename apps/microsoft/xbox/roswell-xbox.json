@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "roswell-xbox",
+  "name": "Roswell",
+  "summary": "Free system for the console, made from ReactOS",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1341531658,
+    "name": "XboxDev/roswell"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "nxkrnl-*-flash.bin",
+      "kind": "flash"
+    }
+  ],
+  "needs": "A console with a modchip",
+  "know": "Its authors ask to save the console's data before using it.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

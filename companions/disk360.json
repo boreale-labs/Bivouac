@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "disk360",
+  "name": "Disk360",
+  "summary": "Reads, fills and formats an Xbox 360 hard drive",
+  "category": "files",
+  "repository": {
+    "id": 1405565881,
+    "name": "kmx360/Disk360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Disk360-*-win32.7z"
+    },
+    {
+      "runs_on": "linux",
+      "file": "disk360-gui"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

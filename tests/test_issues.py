@@ -134,6 +134,8 @@ class Issues(unittest.TestCase):
                                            ("lamp.wuhb", "Nintendo Wii U", "wiiu", "wuhb"), ("lamp.elf", "Nintendo Wii U", "wiiu", "hbl"), ("lamp.zip", "Nintendo Wii U", "wiiu", "rpx"),
                                            ("lamp.elf", "Nintendo Wii", "wii", "dol"), ("lamp.wad", "Nintendo Wii", "wii", "wad"),
                                            ("EBOOT.PBP", "PlayStation Portable", "psp", "pbp"), ("lamp.zip", "PlayStation Portable", "psp", "pbp"), ("lamp.prx", "PlayStation Portable", "psp", "prx"),
+                                           ("lamp.zip", "Xbox", "xbox", "xbe"), ("lamp.iso", "Xbox", "xbox", "iso"), ("lamp.xex", "Xbox 360", "xbox360", "xex"), ("lamp.elf32", "Xbox 360", "xbox360", "xenon"),
+                                           ("lamp.msixbundle", "Xbox One or Series", "xboxone", "msix"), ("lamp.zip", "Xbox One or Series", "xboxone", "msix"),
                                            ("lamp.pkg", "PlayStation 3", "ps3", "pkg"), ("lamp.zip", "PlayStation 3", "ps3", "pkg"), ("lamp.sprx", "PlayStation 3", "ps3", "sprx")):
             self.releases = [release(name)]
             sheet = self.sheet(self.proposed(CONSOLE=asked))

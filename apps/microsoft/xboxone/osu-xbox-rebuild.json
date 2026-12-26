@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "osu-xbox-rebuild",
+  "name": "ACTX osu! Xbox",
+  "summary": "Port of osu! lazer, the rhythm game",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1483840506,
+    "name": "alan3games/osu-xbox-rebuild"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "osu-Xbox-V*-Controller-x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

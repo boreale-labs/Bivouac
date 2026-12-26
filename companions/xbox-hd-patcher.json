@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xbox-hd-patcher",
+  "name": "Xbox HD Patcher",
+  "summary": "Adds high definition and 60 frames per second to the user's own Xbox games",
+  "category": "mods",
+  "repository": {
+    "id": 1470832072,
+    "name": "mulzoffh/xbox-hd-patcher"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XboxHDPatcher_v*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "klein-shell-dos-2",
+  "name": "Klein Shell DOS 2.0",
+  "summary": "Teaches the commands of DOS in twenty missions",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1436092483,
+    "name": "kleindream/kleinshelldos20-xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Klein.Shell.DOS.*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

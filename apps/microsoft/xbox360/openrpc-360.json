@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openrpc-360",
+  "name": "OpenRPC",
+  "summary": "Lets a computer's tools change a running game, as JRPC2 does",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1437226186,
+    "name": "rovyn-win/OpenRPC"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "OpenRPC.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The xbdm plugin, such as OpenXBDM",
+  "reviewed": "2026-12-26"
+}

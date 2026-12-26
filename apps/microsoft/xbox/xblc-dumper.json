@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xblc-dumper",
+  "name": "XBLC Dumper",
+  "summary": "Copies the program held in the Xbox Live headset adapter",
+  "category": "system",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 780234361,
+    "name": "Ryzee119/XBLC-Dumper"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "An Xbox Live Communicator",
+  "reviewed": "2026-12-26"
+}

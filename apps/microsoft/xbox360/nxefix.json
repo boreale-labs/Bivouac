@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nxefix",
+  "name": "NXEfix",
+  "summary": "Brings back the 2009 home screen, with a larger game library",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1508390743,
+    "name": "GOffrier-DEV/NXEFix"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "NXEfix-*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The user's own copy of the 2009 home screen files",
+  "reviewed": "2026-12-26"
+}

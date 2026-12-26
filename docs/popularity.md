@@ -25,7 +25,7 @@ Visits and clones are not in it: GitHub shows them only to a repository's owner.
 | a new star, of the last 28 days | 10 |
 | 100 downloads | 1, but never more points than the project has stars |
 
-- **A project that also serves other systems** has its stars from everywhere. They count in proportion to its downloads: when 2% of them are for the devices listed here, so are 2% of its stars. A file is taken for another system when its name says so (`.exe`, `.AppImage`, `android`, `xbox`, …). Its downloads here count whole.
+- **A project that also serves other systems** has its stars from everywhere. They count in proportion to its downloads: when 2% of them are for the devices listed here, so are 2% of its stars. A file is taken for another system when its name says so (`.exe`, `.AppImage`, `android`, `gamecube`, …). Its downloads here count whole.
 - **Robots download too.** Some files have thousands of downloads and not one star. That is why downloads never bring more than the stars do.
 - **An old project had more time.** New stars count ten times, and *Rising* looks at them alone.
 

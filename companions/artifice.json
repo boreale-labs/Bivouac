@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "artifice",
+  "name": "Artifice",
+  "summary": "Gives fuller access to a console in Developer Mode",
+  "category": "system",
+  "repository": {
+    "id": 689501816,
+    "name": "Kudayasu/Artifice"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Artifice.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

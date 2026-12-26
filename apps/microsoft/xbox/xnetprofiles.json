@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xnetprofiles",
+  "name": "XNetProfiles",
+  "summary": "Saves several network settings and switches between them",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1206244395,
+    "name": "Abuzzcar/XNetProfiles"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "XNetProfiles.v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Evolution X home screen",
+  "reviewed": "2026-12-26"
+}

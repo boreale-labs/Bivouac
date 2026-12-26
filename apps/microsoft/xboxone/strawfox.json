@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "strawfox",
+  "name": "Strawfox",
+  "summary": "The Firefox engine in a browser for the television",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1407510622,
+    "name": "Pedro1234-code/Strawfox-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Strawfox_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

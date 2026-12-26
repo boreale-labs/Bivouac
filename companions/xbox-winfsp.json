@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xbox-winfsp",
+  "name": "xbox-winfsp",
+  "summary": "Opens Xbox and Xbox 360 drives and packages as folders on Windows",
+  "category": "files",
+  "repository": {
+    "id": 238884830,
+    "name": "emoose/xbox-winfsp"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xbox-winfsp-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

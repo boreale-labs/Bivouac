@@ -1,9 +1,10 @@
 """The data branch's README.md: the index as a table people can read."""
 
 WORDS = {"up-to-date": "🟢 up to date", "may-crash": "🔶 may crash", "not-verifiable": "⚪ not verifiable"}
-CONSOLES = {"switch": "Nintendo Switch", "switch2": "Nintendo Switch 2", "n3ds": "Nintendo 3DS", "nds": "Nintendo DS", "wiiu": "Nintendo Wii U", "wii": "Nintendo Wii", "ps3": "PlayStation 3", "ps4": "PlayStation 4", "ps5": "PlayStation 5", "psp": "PlayStation Portable", "vita": "PlayStation Vita", "webos": "webOS", "tizen": "Tizen"}
+CONSOLES = {"switch": "Nintendo Switch", "switch2": "Nintendo Switch 2", "n3ds": "Nintendo 3DS", "nds": "Nintendo DS", "wiiu": "Nintendo Wii U", "wii": "Nintendo Wii", "ps3": "PlayStation 3", "ps4": "PlayStation 4", "ps5": "PlayStation 5", "psp": "PlayStation Portable", "vita": "PlayStation Vita", "xbox": "Xbox", "xbox360": "Xbox 360", "xboxone": "Xbox One and Xbox Series", "webos": "webOS", "tizen": "Tizen"}
 KINDS = {"pkg": "package", "elf": "ELF program", "bin": "payload", "prx": "plugin", "app": "app folder", "ipk": "webOS app", "wgt": "web app", "tpk": "native app",
-         "pbp": "app", "self": "program", "sprx": "plugin", "data": "data to copy", "vpk": "app", "skprx": "kernel plugin", "suprx": "plugin"}
+         "pbp": "app", "self": "program", "sprx": "plugin", "data": "data to copy", "vpk": "app", "skprx": "kernel plugin", "suprx": "plugin",
+         "xbe": "program", "iso": "disc image", "flash": "chip image", "xex": "program", "plugin": "plugin", "stfs": "container", "xenon": "program for XeLL", "msix": "app", "exe": "program"}
 REPOSITORY = "https://github.com/boreale-labs/Bivouac"
 
 

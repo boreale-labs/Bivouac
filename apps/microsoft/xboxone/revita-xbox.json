@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "revita-xbox",
+  "name": "ReVita",
+  "summary": "PS Vita emulator with menus for the television",
+  "category": "emulators",
+  "purposes": [
+    "emulator-vita"
+  ],
+  "repository": {
+    "id": 1432582617,
+    "name": "oledz-i/ReVita"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Vita3K.UWP_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "scrobblebox",
+  "name": "ScrobbleBox",
+  "summary": "Notes the songs played, for Last.fm and similar sites",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 886783576,
+    "name": "faithvoid/script.scrobblebox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "ScrobbleBox-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

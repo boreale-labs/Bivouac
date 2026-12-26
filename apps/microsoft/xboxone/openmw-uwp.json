@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openmw-uwp",
+  "name": "OpenMW for Xbox",
+  "summary": "New engine for The Elder Scrolls III: Morrowind",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1334378743,
+    "name": "caorthann-celt/openmw-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "openmw_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The computer version of Morrowind",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

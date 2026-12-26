@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xcp-info-dumper",
+  "name": "XCP Info Dumper",
+  "summary": "Writes down what the console downloads, to help preserve it",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 962728181,
+    "name": "Byrom90/XCP_Info_Dumper"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XCP_Info_Dumper-v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

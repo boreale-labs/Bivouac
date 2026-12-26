@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "x360-remote-to-pc",
+  "name": "x360-remote-to-pc",
+  "summary": "Plays on a computer with the console's controllers, over the network",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1085409124,
+    "name": "UncreativeXenon/x360-remote-to-pc"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XboxPlugin.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The project's program on a Windows computer",
+  "reviewed": "2026-12-26"
+}

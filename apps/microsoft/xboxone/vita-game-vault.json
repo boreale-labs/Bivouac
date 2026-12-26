@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vita-game-vault",
+  "name": "Game Vault: PS Vita",
+  "summary": "PS Vita emulator, for games started from Game Vault",
+  "category": "emulators",
+  "purposes": [
+    "emulator-vita"
+  ],
+  "repository": {
+    "id": 1457269490,
+    "name": "skitzellez/Vita-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "VitaForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and Game Vault",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-26"
+}

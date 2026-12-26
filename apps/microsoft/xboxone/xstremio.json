@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "xstremio",
+  "name": "Xstremio",
+  "summary": "Prototype of Stremio for the television, with the controller",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1401322077,
+    "name": "lukeponga-dev/stremio-xbox-app"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "StremioXboxPrototype_*_DevMode.zip",
+      "kind": "msix"
+    }
+  ],
+  "know": "Unfinished: its author calls it a prototype.",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-26"
+}

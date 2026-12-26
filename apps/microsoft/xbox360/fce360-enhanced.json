@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fce360-enhanced",
+  "name": "FCE360 Enhanced",
+  "summary": "NES emulator with rewind, a game search and Lua scripts",
+  "category": "emulators",
+  "purposes": [
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1086871936,
+    "name": "frankischilling/fce360-enhanced"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "FCE360-Enhanced-*-xex.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

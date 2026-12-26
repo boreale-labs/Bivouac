@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "xdvdfs",
+  "name": "xdvdfs",
+  "summary": "Opens, makes and checks the disc images of the first Xbox",
+  "category": "files",
+  "repository": {
+    "id": 625296336,
+    "name": "antangelo/xdvdfs"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xdvdfs-windows-*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "xdvdfs-linux-*.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

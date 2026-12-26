@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "celeste64-uwp",
+  "name": "Celeste 64 for Xbox",
+  "summary": "Short 3D adventure by the authors of Celeste, free",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1210530324,
+    "name": "worleydl/Celeste64-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "celeste64_uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

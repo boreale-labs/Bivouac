@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "opencrossing-xbox",
+  "name": "OpenCrossing",
+  "summary": "Port of the GameCube Animal Crossing, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1390931389,
+    "name": "TechProGabe/OpenCrossing-Xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "OpenCrossing-Xbox-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The GameCube game Animal Crossing",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "omos",
+  "name": "OMOS",
+  "summary": "Free program for modchips, which chooses what starts the console",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 1506399472,
+    "name": "ChrisGPlugs/omos"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "omos_flash_v*.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "An OpenXenium or Aladdin XT modchip",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

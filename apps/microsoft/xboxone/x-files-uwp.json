@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "x-files-uwp",
+  "name": "X Files",
+  "summary": "File manager that also shows pictures and plays music and films",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "picture-viewer",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1299227567,
+    "name": "marcelofrau/x-files-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xfiles_*_x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

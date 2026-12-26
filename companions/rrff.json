@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rrff",
+  "name": "Rich's Retro FATX Formatter",
+  "summary": "Prepares a new hard drive for the first Xbox, with a home screen",
+  "category": "system",
+  "repository": {
+    "id": 1423177867,
+    "name": "RichsRetro/RRFF"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "RRFF.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

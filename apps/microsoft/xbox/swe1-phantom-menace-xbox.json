@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "swe1-phantom-menace-xbox",
+  "name": "The Phantom Menace for Xbox",
+  "summary": "Runs the computer version of Star Wars: The Phantom Menace, still in test",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1509161220,
+    "name": "Prodigy488/swe1-phantom-menace-xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "swe1-phantom-menace-xbox-loader.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The computer version of Star Wars Episode I: The Phantom Menace",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

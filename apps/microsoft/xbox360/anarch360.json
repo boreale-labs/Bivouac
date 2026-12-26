@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "anarch360",
+  "name": "Anarch360",
+  "summary": "Port of Anarch, a free shooter in the style of Doom",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1132215107,
+    "name": "Fhoughton/Anarch360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "anarch360.7z",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

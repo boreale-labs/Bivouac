@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "beatles-rock-band-series-x",
+  "name": "Beatles Rock Band Launcher",
+  "summary": "Prepares The Beatles: Rock Band for the Xbox Series X, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1438846875,
+    "name": "bolander72/beatles-rock-band-series-x"
+  },
+  "serves": [
+    "xboxone"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Beatles-Setup-Tauri-*-Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Beatles-Setup-Tauri-*-Mac.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "beatles-setup_*_amd64.deb"
+    }
+  ],
+  "needs": "An Xbox Series X in Developer Mode, and the Xbox 360 version of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}
