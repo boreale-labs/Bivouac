@@ -38,5 +38,17 @@
     }
   ],
   "shots_elsewhere": "https://github.com/gprot42/webos-terminal#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2eea16bab7b2c1c4faf1f6c467da0a2b81d9ac5a",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "services/shell_service.js#L144"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

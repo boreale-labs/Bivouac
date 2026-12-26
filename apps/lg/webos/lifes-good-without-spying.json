@@ -30,5 +30,18 @@
   "shots": [
     "assets/screenshot.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ec896c3e4f39cdf796377ee8f7b133af89c3c8a7",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/init/nospy-ctl.sh#L211"
+      },
+      {
+        "what": "services",
+        "where": "app/init/nospy-apply.sh#L66"
+      }
+    ]
+  }
 }

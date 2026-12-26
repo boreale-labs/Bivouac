@@ -21,5 +21,22 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It also needs its program on a computer.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "679385516c34734a7987bcd58fbb4255381feaf8",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "tv-assets/process-audio.js#L99"
+      },
+      {
+        "what": "modules",
+        "where": "webos_foundry/install.py#L172"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "tv-server/server.js#L1231"
+    }
+  }
 }

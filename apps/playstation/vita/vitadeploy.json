@@ -29,5 +29,25 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "64808f2a90733a1919d475542074da92f2f41981",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main/main.c#L376"
+      },
+      {
+        "what": "titles",
+        "where": "main/promote.c#L171"
+      },
+      {
+        "what": "memory",
+        "where": "cfgu/user.c#L218"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

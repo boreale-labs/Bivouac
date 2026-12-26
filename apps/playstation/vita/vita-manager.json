@@ -20,5 +20,21 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bad5c227dc0dd4acfc8196a70bbbf46dcee04d2e",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L93"
+      },
+      {
+        "what": "settings",
+        "where": "src/main.c#L59"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

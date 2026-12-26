@@ -20,5 +20,12 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "It also needs the project's Home Assistant integration.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "27a596153e61aa3c0bbb22812deffe4338cfae48",
+    "listens": {
+      "how": "guarded",
+      "where": "tv-agent/service/agent.js#L926"
+    }
+  }
 }

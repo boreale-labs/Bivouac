@@ -27,5 +27,22 @@
   "shots": [
     "docs/images/tv-control-panel.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a3195d24aa7919b506abeee375b93e99893de9d5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "lib/common.sh#L754"
+      },
+      {
+        "what": "modules",
+        "where": "install.sh#L306"
+      },
+      {
+        "what": "services",
+        "where": "lib/common.sh#L245"
+      }
+    ]
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "know": "Not to be used with rePatch, which does the same.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d4689ade83edd0bdc32327796211d044c4b3cc14",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L25"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

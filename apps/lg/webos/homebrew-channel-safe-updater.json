@@ -34,5 +34,17 @@
       "source": "https://github.com/webosbrew/homebrew-channel-safe-updater/blob/076ba4cab670cc6491f74876b08596d7730967eb/README.md?plain=1#L4"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "076ba4cab670cc6491f74876b08596d7730967eb",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "frontend/index.js#L72"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

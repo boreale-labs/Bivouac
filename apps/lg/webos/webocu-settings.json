@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ad7c3800115da08c8df77b6ffab92337863a4629",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/tv.rs#L482"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

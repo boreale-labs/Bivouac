@@ -26,5 +26,22 @@
     "Removes LG's apps and background services"
   ],
   "shots_elsewhere": "https://github.com/ihtisham1211/native-tv#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "921f746fed2edc83181e432077bd6a1b382153db",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "native-tv/src/daemon/home_restore_manager.cpp#L180"
+      },
+      {
+        "what": "modules",
+        "where": "hbc/install.sh#L67"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "native-tv/src/daemon/http_server.cpp#L392"
+    }
+  }
 }

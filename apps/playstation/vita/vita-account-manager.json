@@ -24,5 +24,17 @@
     "Saves and restores the Wi-Fi settings",
     "Keeps the list of started games"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "862f370a51ba88b91858851d3e462055ee886ee3",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/registry.c#L212"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

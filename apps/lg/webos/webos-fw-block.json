@@ -38,5 +38,25 @@
     "assets/screenshots/tv-blocked.png",
     "assets/screenshots/tv-open.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "331892af53a211646efe01a7a809022053818827",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "fw-block.sh#L393"
+      },
+      {
+        "what": "modules",
+        "where": "fw-block.sh#L936"
+      },
+      {
+        "what": "services",
+        "where": "fw-block.sh#L480"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

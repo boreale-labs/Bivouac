@@ -26,5 +26,17 @@
     }
   ],
   "know": "A failed installation can stop the console for good: follow its guide.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bfedbd877994dd414a0b89e4efb8110d3a40c10a",
+    "changes": [
+      {
+        "what": "system",
+        "where": "installer/src/kernel.c#L459"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

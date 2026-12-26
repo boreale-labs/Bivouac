@@ -21,5 +21,21 @@
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It turns on an output that LG hides. The change can stay after you remove the app.",
   "shots_elsewhere": "https://github.com/ohmybahgosh/WEBOS-USB-AUDIO#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7031eb264f551ac27ec0c897230387013f1cf430",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "usb-audio.sh#L422"
+      },
+      {
+        "what": "modules",
+        "where": "usb-audio.sh#L631"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

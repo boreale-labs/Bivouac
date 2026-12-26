@@ -29,5 +29,12 @@
     "images/app-status.png",
     "images/app-packages.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6b5e9b87fae97720b6d4a439798e7fd2535b329a",
+    "listens": {
+      "how": "guarded",
+      "where": "webos-app/web/server.js#L248"
+    }
+  }
 }

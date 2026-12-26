@@ -22,5 +22,12 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f42b38196d9c08c16227960ec7218064cf5d774c",
+    "listens": {
+      "how": "open",
+      "where": "plugin/sources/main.cpp#L98"
+    }
+  }
 }

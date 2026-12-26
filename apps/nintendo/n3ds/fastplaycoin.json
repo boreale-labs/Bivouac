@@ -19,5 +19,17 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "37c2f1875ed8cedf5d03950b10a88b719aa87098",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/playcoin.c#L169"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

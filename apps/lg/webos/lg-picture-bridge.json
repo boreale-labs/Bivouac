@@ -25,5 +25,22 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for the LG G6 of 2026.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6a9d6dd2183aaa078d41f409897888c14a804ae2",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "app/bridge/lib/luna-executor.js#L26"
+      },
+      {
+        "what": "modules",
+        "where": "app/scripts/install-startup.sh#L30"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "app/bridge/lib/command-server.js#L107"
+    }
+  }
 }

@@ -23,5 +23,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6d05a1ed5e7a5afd4f95102674ec345450fa7049",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main.c#L431"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

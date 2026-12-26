@@ -18,5 +18,21 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ecf5fae7e61ccd2baec2e8b19a14785cb56d50ad",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "nopsmdrm_fixer/src/main.c#L27"
+      },
+      {
+        "what": "settings",
+        "where": "nopsmdrm_fixer/src/main.c#L23"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
