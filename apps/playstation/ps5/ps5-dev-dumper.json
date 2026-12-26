@@ -18,5 +18,12 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8d48e925d7a740e90bb01c93cbe03df307e06ce0",
+    "listens": {
+      "how": "open",
+      "where": "src/ps5_dev_dumper.c#L1113"
+    }
+  }
 }

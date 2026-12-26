@@ -73,5 +73,13 @@
     "docs/media/app/models.jpg",
     "docs/media/app/console.jpg",
     "docs/media/app/settings.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "828786fc645cec64e3fdb2673b673b740384520a",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "ps5/ps5lm/app.cpp#L616"
+    }
+  }
 }

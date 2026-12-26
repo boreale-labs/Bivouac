@@ -30,5 +30,17 @@
       "source": "https://github.com/bit2bytecle/ps4-account-activator/blob/6fd6c10f0669257039c06964c7422f910f76fbda/README.md?plain=1#L5"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6fd6c10f0669257039c06964c7422f910f76fbda",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/main.cpp#L442"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

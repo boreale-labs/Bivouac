@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "shots_elsewhere": "https://github.com/depau/webos-sound-mode-fix#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "31430dd534c7f24d72f8fb4fac949b365974e039",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "assets/soundmodectl.sh#L38"
+      },
+      {
+        "what": "modules",
+        "where": "assets/install.sh#L22"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

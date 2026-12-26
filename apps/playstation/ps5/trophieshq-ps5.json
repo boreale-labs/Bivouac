@@ -18,5 +18,21 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6c00430d1c89b35a02b720fe21e640fa219480d4",
+    "changes": [
+      {
+        "what": "system",
+        "where": "payload/instalar.c#L162"
+      },
+      {
+        "what": "shortcut",
+        "where": "payload/instalar.c#L169"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

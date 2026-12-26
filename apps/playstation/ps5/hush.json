@@ -26,6 +26,12 @@
   "reviewed": "2026-12-25",
   "touches": {
     "read": "7b197a4603c4dd1112af3d8ce1a81146d724573a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L453"
+      }
+    ],
     "listens": {
       "how": "no"
     }

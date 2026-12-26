@@ -20,5 +20,21 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "309b3800bcb8ebbd5e4f5e5e920af3da3590b829",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "hen.c#L378"
+      },
+      {
+        "what": "memory",
+        "where": "hen.c#L390"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

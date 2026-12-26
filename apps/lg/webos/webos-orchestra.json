@@ -20,5 +20,21 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a58b97095a35514a57955ac9a2ef5080e0f05494",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "tv/orchestra.js#L269"
+      },
+      {
+        "what": "modules",
+        "where": "install.sh#L246"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

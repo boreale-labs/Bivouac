@@ -28,5 +28,17 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "822556e6e4e627e5b9a444a934a82cc7f4a48db2",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "Source/Atmosphere/stratosphere/loader/source/oc/pcv/pcv_mariko.cpp#L33"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,14 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "A test version.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d185c5ac30c550587510f87b9e2414679c727c17",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/setup.py#L321"
+      }
+    ]
+  }
 }

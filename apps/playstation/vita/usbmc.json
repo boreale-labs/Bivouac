@@ -19,5 +19,25 @@
     }
   ],
   "know": "Made for the PS TV, which has a USB port.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fe38cb16a19df856dc8b732949a350f36d6b5ee2",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "main.c#L316"
+      },
+      {
+        "what": "modules",
+        "where": "main.c#L306"
+      },
+      {
+        "what": "memory",
+        "where": "plugin/main.c#L147"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

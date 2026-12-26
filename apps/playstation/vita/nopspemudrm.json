@@ -22,5 +22,17 @@
     "keys",
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cac2b8a1dcf9f8549f237a8ba981d5abbe10aa8b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kern/CompatPatch.c#L45"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

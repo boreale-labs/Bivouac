@@ -21,5 +21,21 @@
     }
   ],
   "know": "For the old Adrenaline, as a plugin. Its author advises against it with USB storage on a PS TV.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3f6a7553486c108f0c480e75eab344c7c8c626ef",
+    "changes": [
+      {
+        "what": "system",
+        "where": "main.c#L2466"
+      },
+      {
+        "what": "modules",
+        "where": "main.c#L1637"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

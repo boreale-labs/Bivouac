@@ -19,5 +19,18 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e128dddbce3d9b6d7929a0cc8599911a132ec999",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "backend/remote-setup.sh#L215"
+      },
+      {
+        "what": "services",
+        "where": "backend/native-osd.sh#L373"
+      }
+    ]
+  }
 }

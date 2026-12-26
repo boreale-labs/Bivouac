@@ -19,5 +19,25 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "172fd478fc8c15a6c3a0112fe040f868d4274038",
+    "changes": [
+      {
+        "what": "system",
+        "where": "scripts/vita_functions.lua#L144"
+      },
+      {
+        "what": "titles",
+        "where": "scripts/vita_functions.lua#L249"
+      },
+      {
+        "what": "modules",
+        "where": "scripts/main/main_functions.lua#L139"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

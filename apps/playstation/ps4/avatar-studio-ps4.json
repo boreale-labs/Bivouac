@@ -18,5 +18,17 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d541f0a81fa243484d094a2c40161b23dbecf070",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "src/core/store.cpp#L313"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

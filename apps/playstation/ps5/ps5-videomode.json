@@ -19,5 +19,26 @@
       "kind": "elf"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5a037ef0b2daedf1e310d3e0d40d3fe8929930b3",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "payloads/videomode/fixes.c#L962"
+      },
+      {
+        "what": "settings",
+        "where": "payloads/avsel/avsel.c#L933"
+      },
+      {
+        "what": "memory",
+        "where": "payloads/videomode/fixes.c#L283"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "payloads/avweb/webcore.c#L270"
+    }
+  }
 }

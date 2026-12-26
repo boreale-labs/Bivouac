@@ -21,5 +21,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for one TV, an LG G4 with webOS 11.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8494b9f73b96baa0b7263ea91f6a68d6d9a4482f",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/init/truehd-ctl.sh#L263"
+      },
+      {
+        "what": "services",
+        "where": "app/init/truehd-ctl.sh#L149"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

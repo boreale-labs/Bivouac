@@ -21,5 +21,12 @@
     }
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dc37049da5fa491ea2563e292e486167db111a1f",
+    "listens": {
+      "how": "open",
+      "where": "src/decrypt_spm.Core/Server/TvHttpServer.cs#L169"
+    }
+  }
 }

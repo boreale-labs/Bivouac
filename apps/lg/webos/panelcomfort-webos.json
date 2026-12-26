@@ -20,5 +20,22 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "eaf46dff385a20f262364cd43bfa31e017b12797",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/com.webosbrew.panelcomfort/scripts/daemon.sh#L324"
+      },
+      {
+        "what": "modules",
+        "where": "src/com.webosbrew.panelcomfort/scripts/install-root.sh#L7"
+      }
+    ],
+    "listens": {
+      "how": "guarded",
+      "where": "src/com.webosbrew.panelcomfort/scripts/panelcomfort-httpd.js#L321"
+    }
+  }
 }

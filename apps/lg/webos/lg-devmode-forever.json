@@ -24,5 +24,17 @@
     "Renews the Developer Mode session",
     "Resets the count of power-offs that turns it off"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ecee3e0893b28af7928a27f8c046f881dcb7b0af",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "service/index.js#L208"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -23,5 +23,17 @@
     "keys",
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "83722257a1e68d5eea4cb5823f203d39b19cfd84",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L438"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -30,5 +30,26 @@
       "quote": "an enhanced fork of Luma3DS that incorporates numerous community features and improvements",
       "source": "https://github.com/2b-zipper/Nexus3DS/blob/9a3fe80caedeaee0673b9c6429a7f084685360d8/README.md?plain=1#L37"
     }
-  ]
+  ],
+  "touches": {
+    "read": "9a3fe80caedeaee0673b9c6429a7f084685360d8",
+    "changes": [
+      {
+        "what": "system",
+        "where": "arm9/source/crypto.c#L414"
+      },
+      {
+        "what": "settings",
+        "where": "sysmodules/rosalina/source/ntp.c#L174"
+      },
+      {
+        "what": "memory",
+        "where": "sysmodules/loader/source/patcher.c#L930"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "sysmodules/rosalina/source/sock_util.c#L135"
+    }
+  }
 }

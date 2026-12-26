@@ -30,5 +30,21 @@
       "source": "https://github.com/evilbananas/nightlight-webos/blob/fb060fd6d4a550c927cc11078d802a0c530277d6/README.md?plain=1#L15"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fb060fd6d4a550c927cc11078d802a0c530277d6",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "service/lib/controller.js#L353"
+      },
+      {
+        "what": "modules",
+        "where": "service/lib/autostart.js#L55"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

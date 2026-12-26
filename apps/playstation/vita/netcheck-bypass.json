@@ -19,5 +19,17 @@
     }
   ],
   "know": "What the app does online can still fail.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4942dfa8ee91a47996a188fd240aab6adec48e0c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "netcheck_bypass.c#L106"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

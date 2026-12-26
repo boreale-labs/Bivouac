@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "59744709a7788c032b9ecb161a3b8ed3e66ad7eb",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L29"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

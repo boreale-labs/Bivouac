@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "432d4898d7767bb7b55e09ec55dfdc0df525bb9e",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "power.c#L13"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

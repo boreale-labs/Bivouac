@@ -31,5 +31,13 @@
     },
     "docs/media/app/library.jpg",
     "docs/media/app/webui-chat.jpg"
-  ]
+  ],
+  "touches": {
+    "read": "6729b4acbaf65e23b2e8bc8708b2acba524a7aa8",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "ps5/ps5lm/app.cpp#L616"
+    }
+  }
 }

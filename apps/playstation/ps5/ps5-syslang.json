@@ -22,6 +22,16 @@
   "reviewed": "2026-12-25",
   "touches": {
     "read": "4bb19d0c3e72ba45d2ebc3b2ea7ce334c72d9a38",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/main.cpp#L334"
+      },
+      {
+        "what": "memory",
+        "where": "src/loader.c#L70"
+      }
+    ],
     "listens": {
       "how": "no"
     }

@@ -18,5 +18,25 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b8cc1b1f9b728da6961e151d5aabc073d997c228",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L292"
+      },
+      {
+        "what": "modules",
+        "where": "src/main.c#L423"
+      },
+      {
+        "what": "memory",
+        "where": "src/plugin/user.c#L15"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

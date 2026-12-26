@@ -17,5 +17,21 @@
       "file": "Always-Online.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "770875fe0ab845ed9109c6ea9278f986f192fbc5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "module/main.c#L142"
+      },
+      {
+        "what": "modules",
+        "where": "installer/installa.c#L75"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

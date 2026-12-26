@@ -33,5 +33,21 @@
       "date": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2d175c3d2cb6618ba048aee5776acace68ac4493",
+    "changes": [
+      {
+        "what": "system",
+        "where": "installer/src/kernel.c#L682"
+      },
+      {
+        "what": "modules",
+        "where": "installer/src/kernel.c#L599"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

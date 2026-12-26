@@ -31,5 +31,26 @@
       "source": "https://github.com/nefarius/voidshell/blob/67a50e54431f8eb0cdd3cfbec9060188fbe6acba/README.md?plain=1#L19"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "67a50e54431f8eb0cdd3cfbec9060188fbe6acba",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/install.c#L239"
+      },
+      {
+        "what": "titles",
+        "where": "src/install.c#L406"
+      },
+      {
+        "what": "settings",
+        "where": "src/fan.c#L51"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "src/webserver.c#L1947"
+    }
+  }
 }

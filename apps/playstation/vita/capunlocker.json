@@ -22,5 +22,17 @@
     "Lets homebrew mount some virtual drives",
     "Lets homebrew use the fourth processor core"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5698ad6d06ab1a694702db0fd6df3927de6b1df5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L54"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

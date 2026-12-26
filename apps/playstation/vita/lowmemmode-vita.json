@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2a4b084e123439cb2432c183bf66280852500f3e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "LowMemMode.c#L59"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

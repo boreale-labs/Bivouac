@@ -19,5 +19,21 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d713e61618516e10431be3515d75becd14e54d99",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "app/bin/arcguard-watch.sh#L46"
+      },
+      {
+        "what": "modules",
+        "where": "app/app.js#L297"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

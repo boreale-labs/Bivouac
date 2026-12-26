@@ -23,5 +23,18 @@
     "From 30 to 60 frames per second, or up to 120 on a 120 Hz screen",
     "Set from the game's menu or from a phone"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d0417f5a06980b3cebbaa4f03237d4f064930f72",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "loader/inject.c#L119"
+      }
+    ],
+    "listens": {
+      "how": "open",
+      "where": "loader/web.c#L371"
+    }
+  }
 }

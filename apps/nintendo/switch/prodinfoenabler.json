@@ -17,5 +17,17 @@
       "file": "ProdInfoEnabler.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e2a2961d5cd79ad3e3e1b154ae4098b979f1f509",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/main.cpp#L625"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

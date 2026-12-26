@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its author is looking for testers.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a98434289bc851ba9bc7e85e633a1cd519b4818f",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/init/ctl.sh#L364"
+      },
+      {
+        "what": "services",
+        "where": "app/init/ctl.sh#L127"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

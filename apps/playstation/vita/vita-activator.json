@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its author has stopped working on it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bbaf3cc857ea9aa9714a2532c5f70c890fcb5b3d",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L234"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

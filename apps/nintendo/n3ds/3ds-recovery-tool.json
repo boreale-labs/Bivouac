@@ -22,5 +22,25 @@
   "warns": [
     "keys"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "531be8a812537b310043fcde380241c5f64fe115",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/main.c#L334"
+      },
+      {
+        "what": "saves",
+        "where": "source/main.c#L370"
+      },
+      {
+        "what": "settings",
+        "where": "source/main.c#L356"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
