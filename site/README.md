@@ -31,7 +31,8 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
-| `aside.html`, `assets/aside.css` | the two pages beside the catalogue: the companions, which run on something else than a console, and the lab |
+| `aside.html`, `assets/aside.js`, `assets/aside.css` | the two pages beside the catalogue: the companions, which run on something else than a console, and the lab ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
+| `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter: the authors, a console's homebrews |
 | `assets/news.js` | the news: their filters, and an author's notes when they are asked for |
@@ -67,6 +68,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
 - A camp stays in the visitor's browser: nothing of it is sent. The audience counter leaves out what follows a `#` and reads nothing in the camp's and the card's pages (`data-audience="private"`); that a homebrew was added to a camp is not counted either. One written by a newer site is neither shown nor written over.
 - A list's page has its first forty rows, and shows twenty of them on a phone; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days, and names at most 24 of a console's that came in on one day.
+- A list's own field, its needs and its filters are one line, which stays under the menu while the rows go by; quality, state and order open from it. Its first rows come before anything else: Where to begin and Rising are after the fifth, and leave once something is asked.
 - What is long starts short, and says how many more there are: a button, never a scroll that fills itself. Without script it is all in the page, behind `<details>`.
 - The news open on the latest seven days; each week before is behind its dates. A day shows its three most downloaded releases first. A risk's day there is the one it was noted on, and the page says "Noted": the risk itself is often older.
 - A sheet has a summary under its answer, made from the parts it has (`summary()` in `tools/sheet_page.py`). The risks and the download come before it. On a phone, what a sheet marks `tight` starts closed.
@@ -101,13 +103,28 @@ Among equals, the most downloaded. It counts as ten times less when nobody looks
 
 **Rising.** Under Where to begin, up to six homebrews that gain the most stars for their size (`risen()` in the same file), without what unlocks a console, touches its system software or its hardware, or is left. [How it is worked out](../docs/popularity.md).
 
-**Where to begin.** Above a list, until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded five thousand times or more, and neither unlock the console nor touch its system software or its hardware (`gentle()`). One that changes the system's files has the sign there. The same rule for all, Boréale's apps included. Better a need fewer than a poor answer: the need must come first in the sheet's `purposes`, one downloaded far less than the first is left out (`BESIDE`), a need with a single answer takes ten thousand downloads (`ALONE`), and a console with a single need has no such shelf (`LEAST`).
+**Where to begin.** After a list's fifth homebrew (`BEGIN` in `tools/build_site.py`), until something is asked: for each need, three homebrews at most ([`tools/starting.py`](../tools/starting.py)). They answer the need first of all, are looked after, up to date where a file can say so, on the Trail at least, downloaded five thousand times or more, and neither unlock the console nor touch its system software or its hardware (`gentle()`). One that changes the system's files has the sign there. The same rule for all, Boréale's apps included. Better a need fewer than a poor answer: the need must come first in the sheet's `purposes`, one downloaded far less than the first is left out (`BESIDE`), a need with a single answer takes ten thousand downloads (`ALONE`), and a console with a single need has no such shelf (`LEAST`).
 
 ## The devices
 
 [`tools/devices.py`](../tools/devices.py) draws each device: a flat silhouette, ours, with no maker's mark. One set of `<symbol>`s a page, and four colours as variables (`.dv` in `site.css`), so that the chosen one lights its screen. It makes the row of the home page and of the lists (one line that a finger moves, the chosen one in sight), and the catalogue's cards, by family. A new console in `CONSOLES` needs its drawing and its family: a test says so.
 
 On the home page the device chosen decides what follows: the find, the needs, what came out. Each of these sections names it, and changes it, through a real `<select>` that `site.js` adds.
+
+## Beside the catalogue
+
+The companions and the lab ([`tools/aside_page.py`](../tools/aside_page.py)) are lines that open, under the first device each is for. A device shows its two most followed ones and keeps the others behind a button, so the page stays short whatever their number. `aside.js` adds the choice of a device and of a need, twelve lines at a time; both are in the address (`companions/?console=ps5&category=saves`), and `companions/#<id>` opens one. The need is the sheet's `category`: one without it is found by its device only, and with none at all the page does not ask. Without script, everything is there, behind `<details>`.
+
+## The sky
+
+[`sky/`](../tools/sky_page.py) draws every homebrew of a device as a star, and each need as a constellation. The bigger the star, the more popular the homebrew ([how it is worked out](../docs/popularity.md)); a pale one is no longer maintained. It loads what the search reads, and nothing else.
+
+- `sky-map.js` places them: the most popular of a need stand on its figure (`FIGURES`, a drawing of the need: a new category needs one, a test says so), the others are a cloud around it, the more popular the nearer. The same homebrews on the same screen always give the same sky.
+- `sky.js` draws on demand, never while nothing moves. The faint stars of a colour and a strength are one path, only the bright ones have a halo: that is what keeps six thousand of them fluid on a phone.
+- A finger scrolls the page while the whole sky is in sight, and moves the sky once it is nearer. Two fingers, a trackpad's pinch, or the buttons bring it nearer, then the wheel too; in a star's card, the arrows go to the next one; Escape goes back, from the star to its constellation, then to the whole sky.
+- The canvas is an image for who does not see it. The constellations' names are buttons, a star's card is in the page and says where it is among the others, and the same homebrews are in each device's list, under the sky.
+- What is looked at is in the address: `sky/?console=ps5&category=saves#<id>`.
+- With reduced motion, nothing glides nor fades in.
 
 ## Today's find
 

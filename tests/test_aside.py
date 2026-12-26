@@ -1,5 +1,6 @@
 """What stands beside the catalogue: its sheets, what the daily run reads of them, and the site's two pages."""
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -27,13 +28,17 @@ def answer(sheet: dict, *releases) -> dict:
 
 
 class Sheets(unittest.TestCase):
+    def test_its_need_is_one_of_the_catalogues(self):
+        for part, sheet in SHEETS.items():
+            self.assertEqual(aside.problems(part, sheet["id"], {**sheet, "category": "saves"}), [], part)
+
     def test_good_ones(self):
         for part, sheet in SHEETS.items():
             self.assertEqual(aside.problems(part, sheet["id"], sheet), [], part)
 
     def test_what_is_refused(self):
         changes = {"companions": ({"schema": 2}, {"id": "Lantern"}, {"summary": "Lights."}, {"serves": []}, {"serves": ["n64"]}, {"files": []}, {"files": [{"runs_on": "ps5"}]},
-                                  {"files": [{"runs_on": "web", "url": "x"}]}, {"docs": "https://example.org/"}, {"missing": ["x"]}, {"goes_with": "lamp"}, {"needs": "a@example.org"}),
+                                  {"files": [{"runs_on": "web", "url": "x"}]}, {"docs": "https://example.org/"}, {"missing": ["x"]}, {"goes_with": "lamp"}, {"needs": "a@example.org"}, {"category": "lamps"}),
                    "lab": ({"missing": []}, {"missing": ["It ends."]}, {"quote": "x" * 201}, {"source": "https://example.org/"}, {"files": []}, {"consoles": ["pc"]}, {"reviewed": "today"})}
         for part, those in changes.items():
             for change in those:
@@ -118,6 +123,20 @@ class Pages(Building):
         for one in ("The light", "nothing works yet", 'href="https://github.com/someone/spark#readme"'):
             self.assertIn(one, page)
         self.assertNotIn("/releases/download/", page)
+
+    def test_a_device_shows_a_few_and_keeps_the_others_at_hand(self):
+        def mate(at, **more):
+            one = aside.facts("companions", {**MATE, "id": f"mate{at}", "name": f"Mate {at}", **more}, answer(MATE, release()))[0]
+            return {**one, "repository": {**one["repository"], "stars": at}}
+        page = lambda many: (self.build(app(), companions=[mate(at, category="saves") for at in range(many)]) / "companions" / "index.html").read_text(encoding="utf-8")   # noqa: E731
+        shown, kept = page(6).split('<details class="aside-rest">')
+        self.assertEqual((re.findall(r'id="mate(\d)"', shown), re.findall(r'id="mate(\d)"', kept)), (["5", "4"], ["3", "2", "1", "0"]))
+        self.assertIn('data-for="ps5" data-need="saves"', shown)
+        self.assertEqual(re.findall(r'name="(?:console|category)" value="(\w+)"', shown), ["ps5", "saves"])
+        self.assertNotIn("aside-rest", page(3))         # No button for a single one.
+
+    def test_without_a_need_there_is_no_choice_of_one(self):
+        self.assertNotIn('name="category"', self.read("companions/index.html"))
 
     def test_a_homebrew_names_its_companion(self):
         import whole

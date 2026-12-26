@@ -79,6 +79,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 | Field | In | Content |
 |---|---|---|
+| `category` | both | what it is for, one of [the catalogue's categories](#a-sheet-appsfamilyconsoleidjson); without it, the page finds it by its device only |
 | `serves` | companion | the consoles it is for, the main one first |
 | `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web` or `board`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
 | `needs` | companion | what it needs besides, in 120 characters |
