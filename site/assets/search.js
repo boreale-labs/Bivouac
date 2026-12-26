@@ -178,6 +178,15 @@
     part.append(element("h2", "", near.length ? told.words.find_near : told.words.needs_title), list, ...(few.length < every.length ? [rest] : []));
     return part;
   };
+  // The word asked is one that the page of the files and the words explains.
+  const guide = (query) => {
+    const asked = engine.plain(query), [where, name, what] = told.guide?.find(([, , , words]) => words.some((word) => engine.plain(word) === asked)) ?? [];
+    if (!where) return [];
+    const link = element("a", "find-guide");
+    link.href = `${home}formats/${where}`;
+    link.append(element("strong", "", name), element("span", "", what));
+    return [link];
+  };
   const propose = () => { const link = element("a", "find-add", told.words.find_missing); link.href = `${home}yours/`; return link; };
   const hints = () => {
     const line = element("p", "find-keys");
@@ -235,7 +244,7 @@
     }
     if (apps.length) {
       if (close) status.replaceChildren(told.words.find_close); else { say(apps.length); status.append(element("span", "find-order", told.words.find_order)); }
-      body.replaceChildren(...(slip ? [mean(found)] : []), list, ...after, propose());
+      body.replaceChildren(...guide(query), ...(slip ? [mean(found)] : []), list, ...after, propose());
       return;
     }
     status.replaceChildren(told.words.none_title);
@@ -249,18 +258,18 @@
         button.addEventListener("click", () => { for (const one of picks.querySelectorAll("input")) one.checked = one.value === key; if (!touch.matches) field.focus(); show(); });
         others.append(button);
       }
-      body.replaceChildren(element("p", "find-mean", told.words.find_other.replace("{n}", total)), others, propose());
+      body.replaceChildren(...guide(query), element("p", "find-mean", told.words.find_other.replace("{n}", total)), others, propose());
       return;
     }
     if (found.words.length) {
       const first = element("ul", "hits");
       first.append(...found.apps.slice(0, 3).map((app) => row(app, found.lit, console)));
-      body.replaceChildren(mean(found), first, start(found.needs), propose());
+      body.replaceChildren(...guide(query), mean(found), first, start(found.needs), propose());
       return;
     }
     const none = element("div", "find-none");
     none.append(drawing(TENT, "tent dark"), element("p", "", told.words.find_none));
-    body.replaceChildren(none, start(found.needs), propose());
+    body.replaceChildren(...guide(query), none, start(found.needs), propose());
   }
 
   function open(query = "", console = "") {

@@ -189,6 +189,17 @@ def card() -> str:
             '<path class="d-ground" d="M60 191h71v11H60z"/></g></svg>')
 
 
+def signpost(label: str) -> str:
+    """The post at a fork in the path, its boards holding endings: formats.js writes on the first one what was asked, and lights the lantern."""
+    boards = (("M70 66h118l18 17-18 17H70z", 78, 90, ".nro"), ("M54 114h112v32H54l-16-16z", 60, 136, ".cia"), ("M70 160h98l16 15-16 15H70z", 78, 181, ".vpk"), ("M62 204h90v28H62l-14-14z", 68, 224, ".pkg"))
+    drawn = "".join(f'<path class="s-board{" s-first" if not at else ""}" d="{shape}"/><text x="{x}" y="{y}">{ending}</text>' for at, (shape, x, y, ending) in enumerate(boards))
+    return (f'<svg class="signpost" viewBox="0 0 260 330" role="img" aria-label="{label}">'
+            '<path class="s-pine" d="M222 316v-16h-20l15-22h-10l15-23 15 23h-10l15 22h-20v16z"/><path class="s-pine" d="M16 316v-10H4l9-14H7l9-14 9 14h-6l9 14H20v10z"/>'
+            '<circle class="s-halo" cx="112" cy="36" r="34"/><path class="s-post" d="M106 48h12v270h-12z"/>'
+            '<path class="s-frame" d="M102 48h20v5h-20zM103 22h18l-4-7h-10zM111 7h2v8h-2z"/><path class="s-lamp" d="M104 24h16v22h-16z"/>'
+            f'{drawn}<path class="s-stone" d="M88 322q4-14 18-12 4-8 14-3 14-1 16 15z"/></svg>')
+
+
 # ---- What a homebrew can reach, drawn on a console.
 
 _THIN = 'fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'

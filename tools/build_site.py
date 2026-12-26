@@ -31,6 +31,7 @@ import card_page  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
+import formats_page  # noqa: E402
 import how_page  # noqa: E402
 import open_data  # noqa: E402
 import own_source  # noqa: E402
@@ -169,7 +170,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
         rows.insert(min(BEGIN, len(rows)), f'<li class="apps-break">{begin}</li>')
     only = f'<label class="only"><input type="checkbox" name="state" value="up"><span>{catalog["filter_up"]}</span></label>' if console in MARKED else ""
     return {
-        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["apps_for"].replace("{console}", CONSOLES[console])}</h1>\n    <p class="lede">{lede}</p>\n    {devices.links(console, index["apps"], catalog, home)}\n  </section>',
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["apps_for"].replace("{console}", CONSOLES[console])}</h1>\n    <p class="lede">{lede} <a class="lede-more" href="{home}formats/?console={console}">{catalog["gd_list"]}</a></p>\n    {devices.links(console, index["apps"], catalog, home)}\n  </section>',
         "console": console, "only": only, "search_field": search_field(catalog), "chips": choice,
         "quality_filters": quality_page.models(apps, console, catalog) + quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{number(len(apps), language)}</b>"),
@@ -244,9 +245,9 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
     """A page's header and footer."""
     return search_index.into(landscape.header(site, language, catalog, root, path, latest=versions, github=GITHUB,
                             links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}news/"), ("nav_camp", f"{home}camp/", {"class": "nav-camp"}), ("nav_how", f"{home}how/")],
-                            cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "compare": "nav_apps", "authors": "nav_apps", "aside": "nav_apps", "plugins": "nav_apps", "sky": "nav_apps", "news": "nav_new", "camp": "nav_camp", "card": "nav_camp", "how": "nav_how"}.get(page)), search_index.button(catalog, home)), \
+                            cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "compare": "nav_apps", "authors": "nav_apps", "aside": "nav_apps", "plugins": "nav_apps", "sky": "nav_apps", "news": "nav_new", "camp": "nav_camp", "card": "nav_camp", "how": "nav_how", "formats": "nav_how"}.get(page)), search_index.button(catalog, home)), \
         landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["nav_add"], f"{home}yours/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
                                          (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
 
@@ -263,7 +264,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
 
 
 # The looks a page has of its own, after the site's.
-STYLES = {"home": ("home",), "apps": ("home",), "camp": ("camp",), "news": ("camp",), "card": ("camp", "card"), "compare": ("camp", "compare"), "list": ("compare",), "sheet": ("sheet",), "aside": ("aside",), "plugins": ("aside",), "sky": ("sky",)}
+STYLES = {"home": ("home",), "apps": ("home",), "camp": ("camp",), "news": ("camp",), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare",), "sheet": ("sheet",), "aside": ("aside",), "plugins": ("aside",), "sky": ("sky",)}
 
 
 # What a slim page loads in one file, slim.css, in this order.
@@ -420,6 +421,7 @@ def in_language(language: str) -> None:
     write("sky", "sky/", lambda home: sky_page.page(index, language, catalog, home), f'{catalog["sky_title"]} · Bivouac', catalog["sky_invite"])
     write("news", "news/", lambda home: news_page.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"], extra=news)
     write("card", "card/", lambda home: card_page.page(catalog, home), f'{catalog["nav_card"]} · Bivouac', catalog["card_lede"])
+    write("formats", "formats/", lambda home: formats_page.page(index, language, catalog, home), f'{catalog["gd_name"]} · Bivouac', catalog["gd_lede"])
     write("compare", "compare/", lambda home: compare_page.page(index, language, catalog), f'{catalog["cmp_title"]} · Bivouac', catalog["cmp_lede"])
     write("camp", "camp/", lambda home: camp_page.page(index, catalog), f'{catalog["nav_camp"]} · Bivouac', catalog["camp_lede"],
           extra=f'<link rel="manifest" href="{up("camp/")}camp.webmanifest">')
@@ -480,7 +482,7 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
         for language in CODES:
             in_language(language)
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), *(["companions/deck/", *(f"companions/deck/{category}/" for category in kinds)] if (kinds := aside_page.plugins(index)) else []), "lab/", "sky/", "news/", "camp/", "card/", "compare/", "how/", "quality/", "data/", "yours/", "authors/",
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), *(["companions/deck/", *(f"companions/deck/{category}/" for category in kinds)] if (kinds := aside_page.plugins(index)) else []), "lab/", "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "authors/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{app['id']}/" for app in index["apps"])]
     sitemaps(out, site, paths)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")
