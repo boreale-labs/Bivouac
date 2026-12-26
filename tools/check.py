@@ -21,8 +21,8 @@ def misplaced(path: Path, sheet: dict, root: Path = sheets.ROOT) -> list[str]:
         return []
     console = sheet["files"][0]["console"]
     why = f"the first console of its `files` is {console}"
-    if console in sheets.LETTERED and here.split("/")[:3] == place.split("/")[:3]:
-        why = f"the sheets of {console} are sorted by the first character of their id, in the ranges of `RANGES` (tools/sheets.py)"
+    if here.split("/")[:3] == place.split("/")[:3]:
+        why = "the sheets of a console are sorted by the first character of their id, in the ranges of `RANGES` (tools/sheets.py)"
     return [f"is in {here.rpartition('/')[0]}/, but {why}: "
             f"it goes in {place.rpartition('/')[0]}/ (`python3 tools/check.py --move` puts it there)"]
 
@@ -34,8 +34,7 @@ def crowded(root: Path = sheets.ROOT) -> tuple[list[str], list[str]]:
         folder = path.parent.relative_to(root).as_posix()
         counts[folder] = counts.get(folder, 0) + 1
     said = lambda folder, count: (f"{folder}/ holds {count} sheets and GitHub lists {sheets.MOST} of a folder: "   # noqa: E731
-                                  + ("add its console to `LETTERED` in tools/sheets.py, then `python3 tools/check.py --move` sorts its sheets by ranges of first letters"
-                                     if folder.count("/") == 2 else "its range needs cutting in `RANGES` of tools/sheets.py, for every console sorted this way"))
+                                  "its range needs cutting in `RANGES` of tools/sheets.py, for every console, then `python3 tools/check.py --move`")
     return ([said(folder, count) for folder, count in sorted(counts.items()) if count > sheets.MOST],
             [said(folder, count) for folder, count in sorted(counts.items()) if sheets.NEAR <= count <= sheets.MOST])
 

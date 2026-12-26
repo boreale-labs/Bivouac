@@ -88,19 +88,18 @@ class Problems(unittest.TestCase):
 
     def test_each_sheet_has_one_folder(self):
         ps4, ps5 = ({"console": console, "file": "lamp.elf", "kind": "elf"} for console in ("ps4", "ps5"))
-        for files, place in ((GOOD["files"], "apps/nintendo/switch/i-o/lamp.json"), ([ps5], "apps/playstation/ps5/lamp.json"),
-                             ([ps4, ps5], "apps/playstation/ps4/lamp.json"), ([*GOOD["files"], ps4], "apps/nintendo/switch/i-o/lamp.json")):
+        for files, place in ((GOOD["files"], "apps/nintendo/switch/i-o/lamp.json"), ([ps5], "apps/playstation/ps5/i-o/lamp.json"),
+                             ([ps4, ps5], "apps/playstation/ps4/i-o/lamp.json"), ([*GOOD["files"], ps4], "apps/nintendo/switch/i-o/lamp.json")):
             self.assertEqual(sheets.place({**GOOD, "files": files}), place)
         self.assertEqual({sheets.place({**GOOD, "files": [{"console": console}]}).split("/")[2] for console in sheets.CONSOLES}, set(sheets.CONSOLES))
 
-    def test_a_long_console_is_sorted_by_ranges_of_first_letters(self):
+    def test_a_console_is_sorted_by_ranges_of_first_letters(self):
         vita = [{"console": "vita", "file": "lamp.vpk", "kind": "vpk"}]
         for name, place in (("lamp", "apps/playstation/vita/i-o/lamp.json"), ("3d-lamp", "apps/playstation/vita/0-c/3d-lamp.json"), ("candle", "apps/playstation/vita/0-c/candle.json"),
                             ("dusk", "apps/playstation/vita/d-h/dusk.json"), ("vita-lamp", "apps/playstation/vita/v-z/vita-lamp.json"), ("zest", "apps/playstation/vita/v-z/zest.json")):
             self.assertEqual(sheets.place({**GOOD, "id": name, "files": vita}), place)
         self.assertEqual(sheets.place({**GOOD, "files": [{"console": "n3ds"}, {"console": "switch"}]}), "apps/nintendo/n3ds/i-o/lamp.json")
-        self.assertEqual(sheets.place({**GOOD, "files": [{"console": "ps5"}, *vita]}), "apps/playstation/ps5/lamp.json")     # Its first console is not sorted.
-        self.assertLessEqual(set(sheets.LETTERED), set(sheets.CONSOLES))
+        self.assertEqual({sheets.place({**GOOD, "files": [{"console": console}]}).split("/")[3] for console in sheets.CONSOLES}, {"i-o"})     # On every console.
         found = [sheets.span(first) for first in "0123456789abcdefghijklmnopqrstuvwxyz"]
         self.assertEqual((found, sorted(set(found))), (sorted(found), sorted(sheets.RANGES)))            # Every first character has one range, in order.
         with tempfile.TemporaryDirectory() as folder:
@@ -118,16 +117,15 @@ class Problems(unittest.TestCase):
     def test_a_folder_github_cannot_list_is_refused(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            for place, count in (("apps/nintendo/nds", sheets.NEAR - 1), ("apps/nintendo/wii", sheets.NEAR), ("apps/nintendo/wiiu", sheets.MOST + 1), ("apps/playstation/vita/v-z", sheets.MOST + 1)):
+            for place, count in (("apps/nintendo/nds/0-c", sheets.NEAR - 1), ("apps/nintendo/wii/i-o", sheets.NEAR), ("apps/playstation/vita/v-z", sheets.MOST + 1)):
                 (root / place).mkdir(parents=True)
                 for at in range(count):
                     (root / place / f"lamp-{at}.json").write_text("{}", encoding="utf-8")
             full, near = check.crowded(root)
-            self.assertEqual([one.split("/ holds ")[0] for one in full], ["apps/nintendo/wiiu", "apps/playstation/vita/v-z"])
+            self.assertEqual([one.split("/ holds ")[0] for one in full], ["apps/playstation/vita/v-z"])
             self.assertIn(f"holds {sheets.MOST + 1} sheets", full[0])
-            self.assertIn("add its console to `LETTERED`", full[0])
-            self.assertIn("needs cutting in `RANGES`", full[1])
-            self.assertEqual([one.split("/ holds ")[0] for one in near], ["apps/nintendo/wii"])
+            self.assertIn("needs cutting in `RANGES`", full[0])
+            self.assertEqual([one.split("/ holds ")[0] for one in near], ["apps/nintendo/wii/i-o"])
         self.assertEqual(check.crowded()[0], [])
 
     def test_a_sheet_in_the_wrong_folder_is_refused_then_moved(self):
@@ -142,7 +140,7 @@ class Problems(unittest.TestCase):
             self.assertIn("goes in apps/playstation/ps5/", wrong[0])
             self.assertEqual(len(check.move(root)), 2)
             self.assertEqual([path.relative_to(root).as_posix() for path in sheets.paths(root / "apps")],
-                             ["apps/nintendo/switch/i-o/lamp.json", "apps/playstation/ps5/torch.json"])
+                             ["apps/nintendo/switch/i-o/lamp.json", "apps/playstation/ps5/s-u/torch.json"])
             self.assertEqual([sheet["id"] for sheet in sheets.load(root / "apps")], ["lamp", "torch"])
             self.assertEqual(check.move(root), [])
 
