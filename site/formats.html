@@ -1,0 +1,26 @@
+  <section class="section" id="ask">
+    <div class="campsite asker" data-inside="{{gd_inside}}" data-several="{{gd_several}}" data-none="{{gd_none}}" data-none-text="{{gd_none_text}}">{{clearing}}
+      <form class="ask-in" role="search" data-audience="private">
+        <label class="campsite-said" for="ask-field">{{gd_field}}</label>
+        <div class="ask-line"><input type="search" id="ask-field" placeholder=".nro" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-describedby="ask-said"><button class="button" type="button" data-do="file">{{gd_choose}}</button></div>
+        <p class="ask-note"><span class="with-mouse">{{gd_drop}}</span> {{gd_stays}}</p>
+        <p class="ask-said" id="ask-said" role="status"></p>
+        <ul class="ask-found"></ul>
+      </form>
+      {{signpost}}
+    </div>
+  </section>
+
+  {{symbols}}
+  <section class="section" id="files">
+    <div class="section-head"><h2>{{gd_files}}</h2><p>{{gd_files_text}}</p></div>
+    <form class="kinds-for">{{devices}}</form>
+    <div class="all-kinds">{{files}}</div>
+    <div class="kinds-note"><h3>{{gd_box}}</h3><p>{{gd_box_text}}</p></div>
+  </section>
+
+  <section class="section" id="words">
+    <div class="section-head"><h2>{{gd_words}}</h2><p>{{gd_words_text}}</p></div>
+    <div class="folds">{{words}}</div>
+  </section>
+  <script type="module" src="{{root}}assets/formats.js"></script>

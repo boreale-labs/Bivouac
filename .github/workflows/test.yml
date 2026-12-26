@@ -103,7 +103,7 @@ jobs:
           fetch-depth: 2
       - id: diff
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|companions/|lab/|tools/[a-z]+_site\.py$|tools/(aside|aside_page|camp_page|card_page|colours|expected|how_page|journal|lists|news_page|once|open_data|own_source|quality|quality_page|relations|relations_page|releases|sheet_page|share|search_index|site_art|site_parts|source|starting|whole)\.py$|\.github/workflows/site)'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|companions/|lab/|tools/[a-z]+_site\.py$|tools/(aside|aside_page|camp_page|card_page|colours|expected|formats_page|how_page|journal|lists|news_page|once|open_data|own_source|quality|quality_page|relations|relations_page|releases|sheet_page|share|search_index|site_art|site_parts|source|starting|whole)\.py$|\.github/workflows/site)'; then
             echo "site=true" >> "$GITHUB_OUTPUT"
           fi
 

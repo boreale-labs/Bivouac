@@ -79,6 +79,7 @@
 .sheet-get .read { order: 2; margin-top: 16px; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
 .opens { margin-top: 10px; font-size: 1rem; line-height: 1.5; }
 .opens b { font-weight: 600; }
+.learn { margin-top: 6px; color: var(--muted); font-size: 0.9375rem; line-height: 1.6; } .learn a { display: inline-block; min-width: 24px; min-height: 24px; color: var(--muted); } .learn a:hover { color: var(--text); }
 .sheet-get { padding-top: 28px; }
 .sheet-get .actions { margin-top: 0; }
 .sheet-get .button { flex: 1 1 auto; }

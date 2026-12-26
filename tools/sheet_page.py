@@ -11,6 +11,7 @@ import zlib
 from datetime import date
 from itertools import groupby
 
+import formats_page
 import quality
 import quality_page
 import relations_page
@@ -651,7 +652,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "trail": trail(app, catalog, home),
         "keep": keep(app, catalog),
         "hand": hand(app, catalog),
-        "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + figures(app, index, language, catalog),
+        "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + formats_page.learn(app, catalog, home) + figures(app, index, language, catalog),
         "shots": shots(app, site_root(home, language), language, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
         "device": on_device(app, language, catalog),

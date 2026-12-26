@@ -14,6 +14,7 @@ import re
 from pathlib import Path
 
 import devices
+import formats_page
 import quality
 import site_art as art
 from boreale_site import attribute, html_lang
@@ -93,7 +94,7 @@ def words(index: dict, language: str, catalog: dict, english: dict, known: dict,
             "purposes": [asked.get(key, [key.replace("-", " ")]) for key in sorted({one for app in apps for one in app.get("purposes") or []})],
             "changes": {key: near(key) for key in CHANGES},
             "grades": [catalog[f"grade_{at}"] for at in range(quality.BEST + 1)], "deep": catalog["deep_mark"], "may": catalog["state_risk"],
-            "apps": [told(app) for app in apps]}
+            "guide": formats_page.guide(catalog), "apps": [told(app) for app in apps]}
 
 
 def publish(out: Path, index: dict, catalogs: dict, known: dict, needs: tuple) -> None:
