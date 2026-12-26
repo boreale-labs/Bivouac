@@ -18,5 +18,17 @@
       "kind": "hbl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "10e760d369f760b7198a304dab148d22d015b037",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/gecko/pygecko.c#L158"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -25,5 +25,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Same file name and app as Moonlight Tizen NaCl, which it changes: install one or the other.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1febd856a1aa61976bec09411a6ba8d08ec2d063",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "static/js/controllers.js#L144"
+      }
+    ]
+  }
 }

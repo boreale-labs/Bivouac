@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A USB serial cable",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "81865c82e5da866ed76ffc0f419802538a1be701",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/patches.cpp#L36"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

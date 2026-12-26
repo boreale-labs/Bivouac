@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9be5f01ca6b00a09fcaa5f6e46ca00a429539937",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/UpdaterState.cpp#L161"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "A test version.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "978d3da67f2dd45b15e2fc016a692b7407404ee3",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "tv/ctl.sh#L492"
+      },
+      {
+        "what": "services",
+        "where": "tv/autostart.sh#L63"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

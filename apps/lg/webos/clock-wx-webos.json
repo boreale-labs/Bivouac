@@ -21,5 +21,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "For webOS 25 and 26 only.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1af6a6861542a8a00e1758d7ab96f32fb871b866",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "assets/apply.sh#L197"
+      },
+      {
+        "what": "services",
+        "where": "assets/apply.sh#L144"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

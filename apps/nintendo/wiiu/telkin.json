@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8112e39b1bda4f4d0a05adf20fd0b9246d685de7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "launcher/aroma/src/Main.cpp#L33"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

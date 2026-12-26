@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "59f858088597ad7f3bc80f7e1b6badb819e694ff",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/src/main.c#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

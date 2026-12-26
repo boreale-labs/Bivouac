@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5dd665e8a7fdef81f5441b839ec94db0c5d642c0",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.cpp#L1257"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

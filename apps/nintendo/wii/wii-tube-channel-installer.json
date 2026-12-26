@@ -18,5 +18,21 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fa4b94f00a713b93dd6be25d3965b2b460f29ddd",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "source/main.c#L348"
+      },
+      {
+        "what": "memory",
+        "where": "source/runtimeiospatch.c#L127"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An internet connection",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6033779db9dc77b5f274d49a34116729b17e460f",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "source/ntp.c#L468"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

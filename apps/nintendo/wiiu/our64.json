@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a1d9cc4ca9f06127baf4697d7e60d4cd642b5bef",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "player/source/tpak_wiiu.c#L723"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -29,5 +29,17 @@
       "source": "https://github.com/MERLev/ds34vita/blob/a82f79f6f2bdd43bcf3ce01a8f431d45eb5b4b30/README.md?plain=1#L4"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a82f79f6f2bdd43bcf3ce01a8f431d45eb5b4b30",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L60"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -34,6 +34,12 @@
   ],
   "touches": {
     "read": "1b23ab887ceb2c0a2f40ddd73f5ef9447cdcf097",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/src/installer.cpp#L104"
+      }
+    ],
     "listens": {
       "how": "no"
     }

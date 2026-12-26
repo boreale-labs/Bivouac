@@ -37,5 +37,17 @@
     "Surround sound sent as it is to a receiver that takes it"
   ],
   "shots_elsewhere": "https://github.com/Moonfin-Client/Smart-TV#readme",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "038453c581049b3578dc8bfa11910ac3f33b3aa7",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/platform/webos/volume.js#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

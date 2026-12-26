@@ -20,5 +20,14 @@
     }
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a18f489b920c97077422fdb9b72471f1811fef5b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "webos-enhanced/luma-tile/install.sh#L37"
+      }
+    ]
+  }
 }

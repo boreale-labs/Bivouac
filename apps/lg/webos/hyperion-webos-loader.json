@@ -30,5 +30,17 @@
       "source": "https://github.com/webosbrew/hyperion.ng-webos-loader/blob/93216f64ce94a0ca06893a0326844c2f1e21c262/README.md?plain=1#L1"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "93216f64ce94a0ca06893a0326844c2f1e21c262",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "frontend/views/MainPanel.js#L234"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

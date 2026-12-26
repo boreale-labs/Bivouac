@@ -18,5 +18,14 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f9801ebb7e01fd07b0213e7a48740126a498773e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/gamepad_controls.cpp#L200"
+      }
+    ]
+  }
 }

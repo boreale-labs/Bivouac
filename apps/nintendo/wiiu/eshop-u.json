@@ -21,5 +21,18 @@
   "warns": [
     "others"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7abb50b94ca2acc7ccb7eef0ed89405263fa3e75",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/local_server.cpp#L1190"
+      },
+      {
+        "what": "memory",
+        "where": "src/main.cpp#L484"
+      }
+    ]
+  }
 }

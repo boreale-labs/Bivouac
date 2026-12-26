@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c1837366c8632ab9b63969a873b4190ffe427a34",
+    "changes": [
+      {
+        "what": "home",
+        "where": "src/core/HomeMenuSaveApplyTransaction.cpp#L223"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

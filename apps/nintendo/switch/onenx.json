@@ -17,5 +17,17 @@
       "file": "OneNX-v*-SD.zip"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2fdef90280b5d5ddfe7d7fbfd4ff590800ce21a7",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/delete.cpp#L184"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

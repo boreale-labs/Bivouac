@@ -18,5 +18,14 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1e509d528c63d6c423adec0afa0530e3111b1a6f",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "nexus_vita/nexus_bubble.cpp#L1512"
+      }
+    ]
+  }
 }

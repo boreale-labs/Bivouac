@@ -18,5 +18,17 @@
       "kind": "rpx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db1a0dd32a77fbe66b0287ab853a3af0d2946ed8",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/utils.cpp#L48"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1f7984744fbfe160b45cc0a3acae92d98da78b5a",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "cpp/src/nsp.cpp#L916"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -21,5 +21,17 @@
   "warns": [
     "discs"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "24ad3768aa10c230e2da072a3faf39016f8d8ed7",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/app/filesystem.cpp#L43"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

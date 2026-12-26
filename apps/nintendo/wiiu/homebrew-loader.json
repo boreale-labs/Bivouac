@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5afaff0bf8e387d023bc13fb5f8b37d2dfce3909",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L58"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

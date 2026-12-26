@@ -19,5 +19,12 @@
     }
   ],
   "needs": "A serial adapter with an FTDI chip",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "b3bdaec74cc8bd25670b77bfe4b582765ff8374c",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

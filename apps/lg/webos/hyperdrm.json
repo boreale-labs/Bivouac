@@ -20,5 +20,21 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It works only on some TVs and firmwares: the project's page lists them.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "44a28376b9e253c972a08c4d03324ce759fb098a",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "native/autostart.h#L62"
+      },
+      {
+        "what": "settings",
+        "where": "native/input_preview.h#L108"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

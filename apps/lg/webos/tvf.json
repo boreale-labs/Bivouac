@@ -24,5 +24,14 @@
     "Programme guide, recordings and pause of live TV",
     "Radio and teletext"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "827a456f41adf507b1a1c34c42fcbf466dae3036",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/app/main.c#L790"
+      }
+    ]
+  }
 }

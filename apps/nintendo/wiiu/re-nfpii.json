@@ -20,5 +20,17 @@
   ],
   "needs": "Copies of your own figures",
   "know": "Experimental",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cbb613621c428c1e4e9b2482183d162497bb8882",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/source/nfc.cpp#L29"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

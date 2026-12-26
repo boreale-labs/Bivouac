@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A computer that runs its helper program",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "074283858c15ae2ffbac79807d7b06680ce3f9bd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "usbhostfs/hooks_io.c#L402"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

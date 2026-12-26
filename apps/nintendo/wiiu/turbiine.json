@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5fe31db94e2777179a528f34310d80ee040bda0d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/vpad.cpp#L276"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

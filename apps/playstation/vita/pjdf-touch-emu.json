@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e8c3c350b38765cc57f78fdaffd19df8cbfea196",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "divaf-touch-emu.c#L123"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

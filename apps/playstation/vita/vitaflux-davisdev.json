@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e64ea1b342ddb432f63bd864bd40615882aa59cd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vFlux/vflux.c#L111"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

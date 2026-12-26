@@ -23,5 +23,21 @@
     "firmware"
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "beb7dd3ad4284f122d309ae822940fc709c6cd12",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/regionfix.cpp#L221"
+      },
+      {
+        "what": "memory",
+        "where": "upstream/PayloadLoaderInstaller/payload/source/gx2sploit.cpp#L141"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

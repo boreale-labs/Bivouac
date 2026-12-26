@@ -19,5 +19,14 @@
       "kind": "hbl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8e46c20d34af171c70833f53d51e02897df40c6f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/gecko/game/rpx_rpl_table.c#L144"
+      }
+    ]
+  }
 }

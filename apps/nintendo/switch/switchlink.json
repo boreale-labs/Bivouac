@@ -17,5 +17,17 @@
       "file": "switchlink.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b925350670e8ce3744a37007dd707f46dc2d23e4",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "src/core/shortcut_installer.cpp#L221"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

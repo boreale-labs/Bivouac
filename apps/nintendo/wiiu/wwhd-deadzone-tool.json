@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e1d0bc66e776cae6ea8370ecfb2718c9aa17976a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.cpp#L392"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

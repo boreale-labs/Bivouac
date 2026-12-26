@@ -19,5 +19,22 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fb1242676436501cb5abf032fd5e95b2d07bfd08",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/utils/wup/TitleInstaller.cpp#L482"
+      },
+      {
+        "what": "system",
+        "where": "source/utils/fs/FilesystemManager.cpp#L65"
+      },
+      {
+        "what": "memory",
+        "where": "source/utils/fs/FilesystemManager.cpp#L377"
+      }
+    ]
+  }
 }

@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e9b1e1be3733cba07725e83fda2984f4213bab7c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/TCPGecko.cpp#L82"
+      }
+    ]
+  }
 }

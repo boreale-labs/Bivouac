@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "6dadb5c9ab8f3bb55279e8abee8218b6948d2764",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "lcd/hooks.c#L68"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

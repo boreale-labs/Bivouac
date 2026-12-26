@@ -18,5 +18,14 @@
       "kind": "hbl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d1a949aa57d7013f87595a891c3ef206141a3b62",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/kernel/syscalls.c#L223"
+      }
+    ]
+  }
 }

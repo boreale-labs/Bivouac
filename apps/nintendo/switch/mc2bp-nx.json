@@ -20,5 +20,14 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2c879c70d9f0fd2321798b1c6afed56783f7effa",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "runtime/launcher/source/main.c#L190"
+      }
+    ]
+  }
 }

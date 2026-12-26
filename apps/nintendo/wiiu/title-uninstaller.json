@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7d82fefeb425178510372d05318c58d2ece0c5d3",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/Uninstall.cpp#L124"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -17,5 +17,17 @@
       "file": "AudioRouter-NX.ovl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e2ddb98b3174500696ede7b3c2e85c09698a71bf",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/ipc_client.cpp#L552"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

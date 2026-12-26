@@ -20,5 +20,18 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "An early version.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1cb525e2d72cf60f2661333abc0bafb38157af1b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "root-cbcs/cbcs-hd-fix.sh#L150"
+      },
+      {
+        "what": "services",
+        "where": "root-cbcs/cbcs-hd-fix.sh#L107"
+      }
+    ]
+  }
 }

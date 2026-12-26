@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "27d1b61a82e7e74555ffe79d8d80b5939a575a0d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "device.c#L45"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

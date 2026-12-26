@@ -20,5 +20,14 @@
     }
   ],
   "know": "It opens a server on the home network",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "da63c5b935f34447f236bcfd9a5f4e92e7caada8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/endpoints/gamepad.cpp#L49"
+      }
+    ]
+  }
 }

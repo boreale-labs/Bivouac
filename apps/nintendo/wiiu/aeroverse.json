@@ -20,5 +20,17 @@
     }
   ],
   "needs": "An account with the service",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b581dcbae1ec2d90b609e879eccba5d30dd487dd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "wiiu-plugin/main.c#L149"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -29,5 +29,17 @@
       "quote": "based on the original Nintendo DS project",
       "source": "https://github.com/RigleGit/3dslibris/blob/110b86118abe8fc055b05aaa6cf4e74367cd2782/README.md?plain=1#L20"
     }
-  ]
+  ],
+  "touches": {
+    "read": "110b86118abe8fc055b05aaa6cf4e74367cd2782",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/app/screen_idle_lcd.cpp#L63"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

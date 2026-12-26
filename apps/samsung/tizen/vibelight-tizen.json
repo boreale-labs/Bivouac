@@ -19,5 +19,14 @@
     }
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6314e78cd805e3702ed5088c4999909267cf8815",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "wasm/platform/stream-overlay.js#L133"
+      }
+    ]
+  }
 }

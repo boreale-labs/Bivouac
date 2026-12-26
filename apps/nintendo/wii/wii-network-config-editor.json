@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "deae04071a58db1d953c7fe836ce2bc6f8641ff5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/isfs_readwrite.h#L53"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

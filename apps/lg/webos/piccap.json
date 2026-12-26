@@ -35,5 +35,17 @@
     }
   ],
   "shots_elsewhere": "https://github.com/TBSniller/piccap#screenshots",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c2008cf7e8aaeb8d7a12170a1013bb423e776013",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "servicefiles/setuplegacylogging.sh#L3"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "For webOS 5 and 6.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8ad425b872c5fbcc8ac085d033f43993038012bf",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "packaging/index.html#L495"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

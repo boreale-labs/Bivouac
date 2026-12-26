@@ -22,5 +22,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "25bcd899774fb5ef1c79b94815357b7b507e393a",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/priiloader.cpp#L987"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

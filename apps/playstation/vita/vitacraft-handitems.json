@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Minecraft: PlayStation Vita Edition",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "6e8e049781536d53176774740f2afd783ec6334e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L895"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

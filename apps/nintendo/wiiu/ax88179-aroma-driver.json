@@ -17,5 +17,14 @@
   ],
   "needs": "A USB adapter with that chip",
   "know": "Experimental",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "558f3a6a4c995590c725dce08eca009e192cff88",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "aroma_module/nsysnet_shim.c#L5127"
+      }
+    ]
+  }
 }

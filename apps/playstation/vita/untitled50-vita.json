@@ -20,5 +20,12 @@
     }
   ],
   "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a77c007345117880cd65aabfa6005bf384bf978a",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

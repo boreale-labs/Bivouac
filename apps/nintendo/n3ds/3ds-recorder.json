@@ -19,5 +19,17 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4368f70ea8cbb5539aea13edcd4abb1c7323fbab",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/source/recorder.c#L727"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

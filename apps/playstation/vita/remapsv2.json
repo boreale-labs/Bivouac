@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its author sends you to reVita, which replaces it.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f52671331b274a4ca16f607bde18a50ae48265e5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L219"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

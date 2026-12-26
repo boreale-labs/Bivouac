@@ -22,5 +22,17 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4db2f40c9dd44559a6405212e40172e3d7935fdf",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "renderer/src/platform/recomp3ds_run.cpp#L296"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

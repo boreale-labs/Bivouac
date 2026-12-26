@@ -38,5 +38,14 @@
       "quote": "AnyPad PS4 is a PS4-only port of [AnyPad PS5](https://codeberg.org/elmonomalva0/Any-Pad-ps5) by **elmonomalvad0**.",
       "source": "https://github.com/Vld439/AnyPad-PS4/blob/3d61a513e43b79af8d2443c7f2efbaa10abf08f2/README.md?plain=1#L11"
     }
-  ]
+  ],
+  "touches": {
+    "read": "3d61a513e43b79af8d2443c7f2efbaa10abf08f2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/bt_pad.c#L128"
+      }
+    ]
+  }
 }

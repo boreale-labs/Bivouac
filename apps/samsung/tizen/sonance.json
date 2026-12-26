@@ -31,5 +31,17 @@
   "shots": [
     "screenshots/grid.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db4be9e1d92a5ade78f01a9b8240575e9e3bf1a3",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "js/player.js#L1208"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

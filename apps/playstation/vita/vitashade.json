@@ -19,5 +19,21 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "750fbb04058a5160190a369f81f00047d0627d4f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/kernel.c#L312"
+      },
+      {
+        "what": "memory",
+        "where": "src/extras.h#L263"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

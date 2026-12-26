@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its page says not to use the original d2x on a Wii mini",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "33ad1eeeb8f562df99e7d7ca428fdd36e0e31be7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/es-plugin/patches.c#L50"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

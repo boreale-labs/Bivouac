@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6469ef8cd9526288f479a9c261d003685bd13628",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/ds3ext.c#L157"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

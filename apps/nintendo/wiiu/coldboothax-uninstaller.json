@@ -21,5 +21,14 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dfbd17ffb4ccfe8e7ddc410bc8a3df1d91816423",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L106"
+      }
+    ]
+  }
 }

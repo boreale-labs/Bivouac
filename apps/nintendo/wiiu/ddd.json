@@ -22,5 +22,14 @@
   "warns": [
     "discs"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ca33ad1c759a0b67db33eedcf7fc4537198aad9c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/game/rpx_rpl_table.c#L144"
+      }
+    ]
+  }
 }

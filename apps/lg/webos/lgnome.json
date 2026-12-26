@@ -20,5 +20,17 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "The computer must accept remote desktop connections (RDP).",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "15c1044efbb94ab39fd9e082609067008bb16d52",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "native/src/luna_volume.c#L170"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
