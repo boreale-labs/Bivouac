@@ -37,7 +37,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter (the authors, a console's homebrews), and the authors of one device |
-| `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from |
+| `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from; the old address of a homebrew's own feed (`app/<id>/feed.xml`) goes to its sheet |
 | `assets/news.js` | the news: their filters, and an author's notes when they are asked for |
 | `assets/choose.js` | on a console's list, the choice of those to compare |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself. The look is loaded there and on the news only |

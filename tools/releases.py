@@ -1,5 +1,6 @@
-"""The releases of a homebrew, and the feeds (Atom, RFC 4287) of the whole index, of each
-console and of each homebrew. The page of the news is news_page.py's.
+"""The releases of a homebrew, and the feeds (Atom, RFC 4287) of the whole index and of each
+console. One homebrew is followed where its author publishes, by the feed GitHub makes of its
+releases (site_parts.followed()). The page of the news is news_page.py's.
 
 A release is dated by its author, a risk by the day we wrote it down, any other change
 (journal.py) by the run that saw it. An entry's id never changes (a tag: address, RFC 4151), so that the site can move and a reader does
@@ -76,18 +77,18 @@ def turned(one: dict, catalog: dict) -> str:
     return catalog["rel_left" if one["kind"] == journal.LEFT else "news_back"]
 
 
-def change_entries(changes: list, apps: dict, console: str, site: boreale.Site, language: str, catalog: dict, alone: bool) -> list:
+def change_entries(changes: list, apps: dict, console: str, site: boreale.Site, language: str, catalog: dict) -> list:
     """The journal's, but the documented risks (risk_entry). What comes in numbers, the arrivals and the levels, is one entry a day:
-    a feed keeps the last KEPT, and a day of them would push the releases out. A homebrew's own feed tells its levels one by one."""
+    a feed keeps the last KEPT, and a day of them would push the releases out."""
     entries, many = [], (journal.ARRIVED, journal.LEVEL)
     sheet = lambda app: site.address(language, f"app/{app['id']}/")   # noqa: E731
     for one in changes:
-        if one["kind"] in (journal.LEFT, journal.BACK, journal.CLEARED) or one["kind"] == journal.RISK and one.get("read") or alone and one["kind"] == journal.LEVEL:
+        if one["kind"] in (journal.LEFT, journal.BACK, journal.CLEARED) or one["kind"] == journal.RISK and one.get("read"):
             app = apps[one["id"]]
             entries.append((one["at"], f'{TAG}/{app["id"]}/{one["kind"]}/{one["at"][:10]}{f"/{one["risk"]}" if "risk" in one else ""}', f'{app["name"]} · {turned(one, catalog)}',
                             sheet(app), sheet(app), "Bivouac", f'<p>{turned(one, catalog)}</p><p><a href="{sheet(app)}">{catalog["own_see"]}</a></p>', app["category"]))
     where = f"apps/{console}/" if console else "news/"
-    for (kind, day), those in groupby([] if alone else sorted((one for one in changes if one["kind"] in many), key=lambda one: (one["kind"], one["at"][:10])), key=lambda one: (one["kind"], one["at"][:10])):
+    for (kind, day), those in groupby(sorted((one for one in changes if one["kind"] in many), key=lambda one: (one["kind"], one["at"][:10])), key=lambda one: (one["kind"], one["at"][:10])):
         those = sorted(those, key=lambda one: apps[one["id"]]["name"].lower())
         lines = "".join(f'<li><a href="{sheet(apps[one["id"]])}">{text(apps[one["id"]]["name"])}</a>{f" · {turned(one, catalog)}" if kind == journal.LEVEL else ""}</li>' for one in those)
         entries.append((max(one["at"] for one in those), f"{TAG}/{kind}/{console or 'all'}/{day}", catalog["news_arrived" if kind == journal.ARRIVED else "news_levels"].replace("{n}", str(len(those))),
@@ -98,7 +99,7 @@ def change_entries(changes: list, apps: dict, console: str, site: boreale.Site, 
 def feed(site: boreale.Site, apps: list, language: str, catalog: dict, known: dict, path: str, page: str, title: str, console: str = "", changes: list = ()) -> str:
     """The feed of some homebrews, for the page `page` of the site; `path` is its own address, `changes` the journal's."""
     names = {app["id"]: app for app in (on(apps, console) if console else apps)}
-    entries = change_entries([one for one in changes if one["id"] in names], names, console, site, language, catalog, alone=page.startswith("app/"))
+    entries = change_entries([one for one in changes if one["id"] in names], names, console, site, language, catalog)
     for app in apps:
         address = site.address(language, f"app/{app['id']}/")
         entries += [release_entry(app, one, address, language, catalog, known) for one in releases(app, console)]

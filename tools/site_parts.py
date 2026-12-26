@@ -67,6 +67,11 @@ def when(written: str, language: str) -> str:
     return f'<time datetime="{text(written)}">{day(written, language)}</time>'
 
 
+def followed(app: dict) -> str:
+    """Where one homebrew is followed: the feed GitHub makes for every repository, of its releases or of its tags."""
+    return f'https://github.com/{app["repository"]["name"]}/releases.atom'
+
+
 def link(address: str) -> str:
     """An address of the index, only if it is GitHub's: nothing else is ever linked from a sheet."""
     if urlparse(address).scheme != "https" or urlparse(address).hostname != "github.com":

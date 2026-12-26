@@ -57,10 +57,17 @@ class OpenData(test_site.Building):
         self.assertIn("Its page has &lt;no&gt; password", feed.find(f"{ATOM}entry/{ATOM}content").text)
         self.assertEqual(len(xml.parse(out / "apps" / "ps5" / "feed.xml").getroot().findall(f"{ATOM}entry")), 1)
         self.assertEqual(xml.parse(out / "fr" / "feed.xml").getroot().get("{http://www.w3.org/XML/1998/namespace}lang"), "fr")
-        # A homebrew's own is written once: its notes are its author's words, in one language.
-        self.assertEqual(len(xml.parse(out / "app" / "lamp" / "feed.xml").getroot().findall(f"{ATOM}entry")), 2)
-        self.assertFalse((out / "fr" / "app" / "lamp" / "feed.xml").exists())
-        self.assertIn('href="../../app/lamp/feed.xml"', (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8"))
+
+    def test_one_homebrew_is_followed_where_its_author_publishes(self):
+        """No feed of its own here: the one GitHub makes of its repository, on its sheet, in the light list and for a reader that looks for it."""
+        out = self.build(app(), app("torch", file("ps5", None, kind="elf")))
+        where = f'https://github.com/{self.data(out, "app/lamp.json")["repository"]["name"]}/releases.atom'
+        self.assertEqual(list(out.rglob("app/*/feed.xml")), [])
+        self.assertEqual(self.data(out, "apps.json")["apps"][0]["addresses"]["feed"], where)
+        sheet = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertIn(f'<link rel="alternate" type="application/atom+xml" title="Lamp · GitHub" href="{where}">', sheet)
+        self.assertNotIn("feed.xml", sheet.partition("</head>")[0])
+        self.assertNotIn("releases.atom", (out / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8").partition("</head>")[0])
 
     def test_a_release_for_two_consoles_is_told_once(self):
         self.assertEqual([one["consoles"] for one in releases.releases(app("lamp", file(), file("switch2")))], [["switch", "switch2"]])

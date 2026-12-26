@@ -13,7 +13,7 @@ import quality
 import site_art as art
 from boreale_site import html_lang
 from colours import GROUND, LIGHT, SOFT, TEXT, night, written
-from site_parts import CONSOLES, STATES, lit, marked, rank, text
+from site_parts import CONSOLES, STATES, followed, lit, marked, rank, text
 
 SCHEMA = 1
 CHANGES = 90                # days of the journal in changes.json
@@ -32,7 +32,7 @@ def write(path, document) -> None:
 
 def addresses(app: dict, url: str) -> dict:
     name = app["id"]
-    return {"sheet": f"{url}app/{name}/", "json": f"{url}{API}app/{name}.json", "feed": f"{url}app/{name}/feed.xml", "badge": f"{url}badge/{name}.svg"}
+    return {"sheet": f"{url}app/{name}/", "json": f"{url}{API}app/{name}.json", "feed": followed(app), "badge": f"{url}badge/{name}.svg"}
 
 
 def light(app: dict, url: str) -> dict:
