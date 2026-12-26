@@ -108,6 +108,11 @@
    "type": "string",
    "pattern": "\\{language\\}.*\\{file\\}"
   },
+  "sheet_texts": {
+   "type": "string",
+   "pattern": "\\{language\\}.*\\{console\\}",
+   "description": "The texts of every homebrew of a console, in one file for each language"
+  },
   "pictures": {
    "type": "string",
    "description": "Where the pictures' paths start, from this file; its own folder when absent"

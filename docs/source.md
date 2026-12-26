@@ -14,7 +14,7 @@ How an app reads homebrew from Bivouac, and how anyone publishes a source the sa
 | `source.json` | who publishes, and where the rest is. **Its address is the address of the source** | 0.6 KB |
 | `apps-<console>.json` | one line for each homebrew of that console | 6 KB for 48 |
 | `app/<id>.json` | all that is known of one | 1 to 3 KB |
-| `text/<language>/…` | the translations of the two above | 0.4 to 2 KB |
+| `text/<language>/…` | the translations of the two above: a console's summaries, and the texts of its homebrew | 2 to 70 KB |
 
 Only the name of `source.json` is known in advance. It gives the paths of the others, relative to itself: a reader never makes one up.
 
@@ -31,7 +31,8 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
  "lists": [ { "console": "switch", "file": "apps-switch.json", "count": 2, "size": 627, "sha256": "ca2c…" } ],
  "sheets": "app/{id}.json",
  "languages": ["fr"],
- "texts": "text/{language}/{file}"
+ "texts": "text/{language}/{file}",
+ "sheet_texts": "text/{language}/sheets-{console}.json"
 }
 ```
 
@@ -44,6 +45,7 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
 | `lists[]` | a list for each `console` (`switch`, `switch2`, `n3ds`, `nds`, `wiiu`, `wii`, `ps3`, `ps4`, `ps5`, `psp`, `vita`, `xbox`, `xbox360`, `xboxone`, `webos`, `tizen`, others later), with its number of homebrew, its size and its SHA-256 |
 | `sheets` | the path of a homebrew, `{id}` replaced |
 | `languages`, `texts` | optional: the translations there are, and their path; `{file}` is the path of the file translated |
+| `sheet_texts` | optional: the path of the texts of every homebrew of a console, `{language}` and `{console}` replaced |
 | `pictures` | optional: where the pictures' paths start, from this file; its own folder when absent |
 | `moved` | optional: the new address of this `source.json`. An app offers the change, it does not make it alone |
 
@@ -91,17 +93,23 @@ Bivouac's files are its [`index.json`](format.md), cut in pieces, less what move
 
 ### The translations
 
-`text/<language>/apps-<console>.json` is `{schema, summaries}`, each summary by its homebrew's id. `text/<language>/app/<id>.json` is `{schema, texts}`, each translation by its English text. What is missing is shown in English, and so is a file that is not there.
+`texts` gives the path of a list's translations: `text/<language>/apps-<console>.json` is `{schema, summaries}`, each summary by its homebrew's id.
+
+`sheet_texts` gives the path of the texts of a console's homebrew, all in one file: `text/<language>/sheets-<console>.json` is `{schema, texts}`, each translation by its English text, written once however many homebrew say it. A homebrew of two consoles has its texts in both files. Read it when a first homebrew of that console is opened, and keep it as long as the list's `sha256` does not move.
+
+A source without `sheet_texts` has a file for each homebrew instead, at the path `texts` gives for the homebrew's own file: `text/<language>/app/<id>.json`, `{schema, texts}` too. A reader that finds `sheet_texts` does not ask for these. **Bivouac still publishes them for the apps installed before `sheet_texts`, and will stop**: 93,000 files, a third of all it publishes, for what 224 hold.
+
+What is missing is shown in English, and so is a file that is not there.
 
 ## Reading it cheaply
 
 1. Ask for `source.json`, with `If-None-Match` and the last `ETag`. Once a day is enough, when a person asks, and when a file is not the one described: its author may have just replaced it, and Bivouac looks for new releases [several times an hour](interoperability.md).
 2. When the `sha256` of the console's list moved, load that list, and its texts in the person's language.
-3. Load `app/<id>.json` when its page is opened, and again only when its `rev` moved.
+3. Load `app/<id>.json` when its page is opened, and again only when its `rev` moved. Its texts are in the console's file (`sheet_texts`), to load once for all its homebrew.
 
 A day without news costs a console one request and an answer without content. There is no file of differences: `rev` does that work.
 
-A reader refuses a `source.json` over 64 KiB, a list over 4 MiB and a homebrew over 256 KiB.
+A reader refuses a `source.json` over 64 KiB, a list or a file of texts over 4 MiB and a homebrew over 256 KiB.
 
 ## Trust
 

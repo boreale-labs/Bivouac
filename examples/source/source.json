@@ -18,5 +18,6 @@
  "languages": [
   "fr"
  ],
- "texts": "text/{language}/{file}"
+ "texts": "text/{language}/{file}",
+ "sheet_texts": "text/{language}/sheets-{console}.json"
 }

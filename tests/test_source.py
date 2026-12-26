@@ -156,8 +156,42 @@ class Own(unittest.TestCase):
                 own_source.publish(Path(folder), {"date": "2026-12-25", "apps": [app]}, {"fr": {"Lights": "Éclaire"}}, "https://example.org/")
                 self.assertEqual(source.Check(folder).run().wrong, [])
                 self.assertEqual(json.loads((Path(folder) / "text/fr/apps-switch.json").read_text())["summaries"], {"lamp": "Éclaire"})
+                self.assertEqual(json.loads((Path(folder) / "text/fr/sheets-switch.json").read_text()), {"schema": 1, "texts": {"Lights": "Éclaire"}})
                 return json.loads((Path(folder) / "apps-switch.json").read_text())["apps"][0]["rev"]
         self.assertEqual(rev(1), rev(2))
+
+    def sheets(self):
+        both = [{"id": "lamp", "name": "Lamp", "summary": "Lights", "features": ["Dims", "Glows"],
+                 "files": [{"console": "switch", "version": "1", "page": "https://example.org/lamp"}, {"console": "wiiu", "version": "1", "page": "https://example.org/lamp"}]},
+                {"id": "tide", "name": "Tide", "summary": "Tells the tide", "features": ["Glows"], "files": [{"console": "switch", "version": "2", "page": "https://example.org/tide"}]}]
+        return both, {"fr": {"Lights": "Éclaire", "Glows": "Luit", "Tells the tide": "Dit la marée", "Dims": "Dims"}}
+
+    def test_a_console_has_the_texts_of_its_homebrew_in_one_file(self):
+        with tempfile.TemporaryDirectory() as folder:
+            entry = source.write(Path(folder), {"id": "org.example", "name": "A", "about": "B", "home": "https://example.org/"}, *self.sheets(), "2026-12-26")
+            self.assertEqual(entry["sheet_texts"], "text/{language}/sheets-{console}.json")
+            read = lambda name: json.loads((Path(folder) / name).read_text(encoding="utf-8"))  # noqa: E731
+            # Each text once, a homebrew of two consoles in both, and nothing for a text that stays as it is.
+            self.assertEqual(read("text/fr/sheets-switch.json"), {"schema": 1, "texts": {"Lights": "Éclaire", "Glows": "Luit", "Tells the tide": "Dit la marée"}})
+            self.assertEqual(read("text/fr/sheets-wiiu.json"), {"schema": 1, "texts": {"Lights": "Éclaire", "Glows": "Luit"}})
+            self.assertEqual(read("text/fr/app/lamp.json")["texts"], read("text/fr/sheets-wiiu.json")["texts"])
+            self.assertEqual(source.Check(folder).run().wrong, [])
+
+    def test_the_texts_of_each_homebrew_can_be_left_out(self):
+        with tempfile.TemporaryDirectory() as folder:
+            source.write(Path(folder), {"id": "org.example", "name": "A", "about": "B", "home": "https://example.org/"}, *self.sheets(), "2026-12-26", each=False)
+            self.assertFalse((Path(folder) / "text/fr/app").exists())
+            self.assertTrue((Path(folder) / "text/fr/sheets-switch.json").exists())
+            self.assertEqual(source.Check(folder).run().wrong, [])
+
+    def test_texts_that_are_not_texts_are_refused(self):
+        with tempfile.TemporaryDirectory() as folder:
+            source.write(Path(folder), {"id": "org.example", "name": "A", "about": "B", "home": "https://example.org/"}, *self.sheets(), "2026-12-26")
+            (Path(folder) / "text/fr/sheets-switch.json").write_text('{"schema": 1, "summaries": {}}', encoding="utf-8")
+            self.assertTrue(any("sheets" in one or "texts" in one for one in source.Check(folder).run().wrong))
+            entry = json.loads((Path(folder) / "source.json").read_text(encoding="utf-8")) | {"sheet_texts": "text/{language}/all.json"}
+            (Path(folder) / "source.json").write_text(json.dumps(entry), encoding="utf-8")
+            self.assertTrue(any("sheet_texts" in one for one in source.Check(folder).run().wrong))
 
 
 if __name__ == "__main__":
