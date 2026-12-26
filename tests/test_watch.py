@@ -63,6 +63,43 @@ class News(unittest.TestCase):
         self.assertFalse(watch.news(SHEET, repository(self.second, nameWithOwner="other/lamp"), before))
 
 
+class Moved(unittest.TestCase):
+    """Which repositories are asked for their files, from their releases alone."""
+
+    def moved(self, *releases, version="v1", date="2026-12-01", since="2026-12-24T12:00:00Z") -> bool:
+        nodes = [{"tagName": tag, "publishedAt": at, "updatedAt": later or at} for tag, at, later in releases]
+        return watch.moved(SHEET, {"releases": {"nodes": nodes}}, {"files": [{"version": version, "date": date}]}, since)
+
+    def test_a_release_that_came_or_changed_lately_is(self):
+        old = ("v1", "2026-12-01T00:00:00Z", None)
+        self.assertFalse(self.moved(old))
+        self.assertTrue(self.moved(("v2", "2026-12-25T00:00:00Z", None), old))
+        self.assertTrue(self.moved(("v1", "2026-12-01T00:00:00Z", "2026-12-25T00:00:00Z")))
+        self.assertFalse(watch.moved(SHEET, None, {"files": []}, ""))
+
+    def test_one_taken_back_is_and_one_further_is_not(self):
+        three = [(tag, f"2026-11-0{day}T00:00:00Z", None) for tag, day in (("c", 3), ("b", 2), ("a", 1))]
+        self.assertTrue(self.moved())
+        self.assertTrue(self.moved(*three))
+        self.assertTrue(self.moved(*three[:2], date="2026-10-01"))
+        self.assertFalse(self.moved(*three, date="2026-10-01"))
+
+
+class Late(unittest.TestCase):
+    """The daily run GitHub skipped."""
+
+    def late(self, old: int, began: str) -> bool:
+        read = {str(one): {"at": f"2026-12-{24 if one < old else 25}T11:00:00Z"} for one in range(100)}
+        with mock.patch.object(collect, "reading", return_value=read), mock.patch.object(collect, "previous", return_value=read), \
+                mock.patch.object(watch, "runs", return_value=[{"created_at": f"2026-12-25T{began}:00Z", "conclusion": "success"}]):
+            return watch.late(Path("last"), NOW)
+
+    def test_it_is_started_for_many_and_an_hour_after_the_last(self):
+        self.assertTrue(self.late(60, "10:00"))
+        self.assertFalse(self.late(60, "11:00"))
+        self.assertFalse(self.late(10, "10:00"))
+
+
 class Run(unittest.TestCase):
     """Two homebrews of the index, one of which has a new release."""
 
@@ -72,7 +109,7 @@ class Run(unittest.TestCase):
         self.last, self.out = Path(folder.name, "last"), Path(folder.name, "out")
         first = release("v1", asset("lamp-1.nro", nro()))
         self.torch = repository(first, databaseId=8, nameWithOwner="someone/torch")
-        self.facts = {"someone/lamp": repository(release("v2", asset("lamp-2.nro", nro(LIBNX))), first), "someone/torch": self.torch}
+        self.facts = {"someone/lamp": repository({**release("v2", asset("lamp-2.nro", nro(LIBNX))), "updatedAt": "2026-12-25T00:00:00Z"}, first), "someone/torch": self.torch}
         apps = [read(SHEET, repository(first)), read(OTHER, self.torch)]
         for app, sheet in zip(apps, (SHEET, OTHER), strict=True):
             collect.enrich(sheet, app, None, {}, None, None, None)
@@ -98,7 +135,7 @@ class Run(unittest.TestCase):
         return json.loads((self.out / name).read_text(encoding="utf-8"))
 
     def test_only_what_changed_is_looked_for_and_read(self):
-        self.assertEqual(watch.look(self.last), ["lamp"])
+        self.assertEqual(watch.look(self.last, NOW), ["lamp"])
         self.assertTrue(self.run_read("lamp"))
         self.assertEqual(self.download.call_count, 1)
         index = self.wrote("index.json")
@@ -109,13 +146,11 @@ class Run(unittest.TestCase):
         # What the new file risks is in the journal, as after a daily run.
         self.assertIn(("lamp", "risk"), [(one["id"], one["kind"]) for one in self.wrote("history.json")["changes"]])
         # Read again, there is nothing left to see.
-        self.assertEqual(watch.look(self.out), [])
+        self.assertEqual(watch.look(self.out, NOW), [])
 
-    def test_a_large_catalogue_is_looked_at_in_turns(self):
-        with mock.patch.object(watch, "LOOKED", 2):
-            turns = [watch.turn([1, 2, 3], NOW + datetime.timedelta(minutes=15 * at)) for at in range(3)]
-        self.assertEqual(sorted(sum(turns, [])), [1, 1, 2, 2, 3, 3])
-        self.assertEqual(watch.turn([1, 2, 3], NOW), [1, 2, 3])
+    def test_the_files_are_asked_for_only_where_a_release_moved(self):
+        self.assertEqual(watch.look(self.last, NOW), ["lamp"])
+        self.assertEqual([call.args[0] for call in collect.repositories.call_args_list], [["someone/lamp", "someone/torch"], ["someone/lamp"]])
 
     def test_nothing_new_writes_nothing(self):
         self.assertFalse(self.run_read("torch"))
@@ -128,13 +163,13 @@ class Run(unittest.TestCase):
         self.assertEqual(self.wrote("index.json")["apps"][0]["files"][0]["version"], "v1")
         self.assertEqual([(one["id"], one["tried"]) for one in self.wrote("report.json")["problems"]], [("lamp", "2026-12-01T00:00:00Z")])
         self.assertIn("**lamp**", (self.out / "new.md").read_text())
-        self.assertEqual(watch.look(self.out), [])
+        self.assertEqual(watch.look(self.out, NOW), [])
 
     def test_github_silent_is_a_failure_and_a_spent_allowance_is_not(self):
         with mock.patch.object(collect, "repositories", side_effect=OSError):
-            self.assertIsNone(watch.look(self.last))
+            self.assertRaises(OSError, watch.look, self.last, NOW)
         with mock.patch.dict("github.left", {"graphql": 10}), mock.patch.object(collect, "repositories", side_effect=AssertionError):
-            self.assertEqual(watch.look(self.last), [])
+            self.assertEqual(watch.look(self.last, NOW), [])
 
 
 class Site(unittest.TestCase):

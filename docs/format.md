@@ -178,14 +178,15 @@ A change to a tool shows in the facts that need GitHub or a file with the next d
 
 ### Between two daily runs
 
-[`watch`](../.github/workflows/watch.yml) starts every fifteen minutes, or when GitHub gets to it: a schedule can be hours late. [`tools/watch.py`](../tools/watch.py) asks for the last three releases of each repository, without opening anything, and compares their files with the index.
+[`watch`](../.github/workflows/watch.yml) looks again about twenty minutes after it last did. GitHub skips most of the schedules it is given, so each run starts the next one, which waits in the environment `watch` (a wait timer of twenty minutes, in the repository's settings) without holding a machine; the schedule only starts the chain again if it breaks. [`tools/watch.py`](../tools/watch.py) asks for the last three releases of each repository, then for the files of those where one came or changed within a day, without opening anything, and compares them with the index.
 
 - **What it sees**: a new release, a file added to one or sent again, a release taken back. A pre-release only counts for a homebrew that has nothing else, as in the daily run.
 - **What it does**: those homebrews only are read, by the same code and the same checks as the daily run's, and the `data` branch is written again. The others keep their facts, and `index.json` its `date`.
 - **A file it cannot read**: for an hour, nothing is said, since its author may still be sending it. After that, it is a problem as in a daily run, said once.
 - **The site**: made again when the data has something new, thirty minutes at least after it last was. Releases close to each other go together.
-- **What waits for the daily run**: a repository renamed, gone or archived, notes rewritten, companions and the lab.
-- **What it costs**: two of the thousand points an hour GitHub gives the repository, for fifty homebrews, and 2,500 homebrews at most in one run: with more, the next run goes on with the others. It stops when less than 400 are left, and does nothing while a daily run is on its way.
+- **What waits for the daily run**: a file replaced in an old release that says nothing of it, a repository renamed, gone or archived, notes rewritten, companions and the lab.
+- **The daily run, when GitHub skips it**: started from here once fifty homebrews have not been read for a day, ninety minutes at least after the last one.
+- **What it costs**: one of the thousand points an hour GitHub gives the repository for a hundred homebrews, and two for fifty of those that moved: some 100 for 7,000 homebrews. It stops when less than 400 are left, and does nothing while a daily run is on its way.
 
 ## `captures.json`, on the `captures` branch
 
