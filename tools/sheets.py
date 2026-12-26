@@ -1,4 +1,4 @@
-"""The sheets (apps/<family>/<console>/<id>.json, or apps/<family>/<console>/<letter>/<id>.json
+"""The sheets (apps/<family>/<console>/<id>.json, or apps/<family>/<console>/<range>/<id>.json
 for a console of LETTERED): one homebrew each, accepted by a person.
 Their format is in docs/format.md; tools/check.py says what is wrong with them.
 """
@@ -19,9 +19,11 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
 FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
 # GitHub lists the first 1,000 files of a folder and hides the rest. A console is added to LETTERED before its folder
-# gets there: its sheets then go in a folder named after the first letter of their id (`0-9` for a digit), and
-# `tools/check.py --move` puts them there. tools/check.py warns from NEAR sheets in one folder and refuses more than MOST.
+# gets there: its sheets then go in the folder of RANGES that holds the first character of their id, and
+# `tools/check.py --move` puts them there. The ranges are the same for every console and do not change with the counts:
+# they were cut so that the 3DS and the PS Vita get folders of 50 to 350 sheets. tools/check.py warns from NEAR sheets in one folder and refuses more than MOST.
 LETTERED = ("n3ds", "vita")
+RANGES = ("0-c", "d-h", "i-o", "p-r", "s-u", "v-z")
 NEAR, MOST = 900, 1000
 # The models of a console a file can be for alone. One is added here when a sheet needs it.
 MODELS = {"xboxone": {"one": "Xbox One", "series": "Xbox Series"}}
@@ -74,17 +76,17 @@ ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
 def place(sheet: dict) -> str:
-    """Where a sheet goes: the folder of the first console of its `files`, then of the first letter
-    of its id when the console is one of LETTERED. A homebrew for several consoles has one sheet,
+    """Where a sheet goes: the folder of the first console of its `files`, then of the range
+    of its id's first character when the console is one of LETTERED. A homebrew for several consoles has one sheet,
     and a console added later does not move it."""
     console = sheet["files"][0]["console"]
     family = next(family for family, consoles in FAMILIES.items() if console in consoles)
-    return f"apps/{family}/{console}/{letter(sheet['id']) + '/' if console in LETTERED else ''}{sheet['id']}.json"
+    return f"apps/{family}/{console}/{span(sheet['id']) + '/' if console in LETTERED else ''}{sheet['id']}.json"
 
 
-def letter(name: str) -> str:
-    """The folder of an id among those of a console of LETTERED: its first letter, or `0-9`."""
-    return name[0] if name[0].isalpha() else "0-9"
+def span(name: str) -> str:
+    """The folder of an id among those of a console of LETTERED: the range its first character is in. Digits come before letters."""
+    return next((one for one in RANGES if name[0] <= one[-1]), RANGES[-1])
 
 
 def paths(folder: Path = ROOT / "apps") -> list[Path]:
