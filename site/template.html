@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: {{assets_host}}; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; base-uri 'none'; form-action 'self'">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 {{theme}}
@@ -36,7 +36,7 @@
 {{extra}}
 {{audience}}
 </head>
-<body class="reset-margins" data-root="{{root}}" data-lang="{{lang}}" data-page="{{page}}" data-home="{{home}}" data-keep="{{camp_toggle}}" data-dot="{{camp_dot}}" data-dot-risk="{{camp_dot_risk}}" data-aged="{{camp_kept}}" data-again="{{camp_kept_again}}" data-thousands="{{thousands}}">
+<body class="reset-margins" data-root="{{root}}" data-assets="{{assets}}" data-lang="{{lang}}" data-page="{{page}}" data-home="{{home}}" data-keep="{{camp_toggle}}" data-dot="{{camp_dot}}" data-dot-risk="{{camp_dot_risk}}" data-aged="{{camp_kept}}" data-again="{{camp_kept_again}}" data-thousands="{{thousands}}">
 {{skip}}
 {{sky}}
   {{header}}

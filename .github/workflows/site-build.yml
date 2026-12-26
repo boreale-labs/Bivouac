@@ -28,13 +28,17 @@ jobs:
       ref: ${{ inputs.ref }}
       address: url
       # A pull request is built with the companions it adds too (tools/expected.py).
-      # Pillow draws the picture of each sheet's shared link (tools/share.py).
+      # have.json says which pictures are online where they are served (docs/assets.md): the pages name no other.
+      # Pillow puts the icons a memory card is read with on one picture for each console (tools/card_page.py).
       setup: |
         git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/data"
+        # Out of reach, the site is built all the same, and names every picture of the data.
+        curl -fsS -m 60 --retry 3 "https://assets.bivouac.boreale.dev/have.json" -o "$RUNNER_TEMP/have.json" \
+          || { rm -f "$RUNNER_TEMP/have.json"; echo "::warning::have.json could not be read: the pages name every picture of the data."; }
         if [ "$GITHUB_EVENT_NAME" = pull_request ]; then python3 tools/expected.py "$RUNNER_TEMP/data"; fi
         python3 -m venv "$RUNNER_TEMP/pillow"
         "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
-      build: '"$RUNNER_TEMP/pillow/bin/python" tools/build_site.py build "$RUNNER_TEMP/data"'
+      build: '"$RUNNER_TEMP/pillow/bin/python" tools/build_site.py build "$RUNNER_TEMP/data" $(test -s "$RUNNER_TEMP/have.json" && echo "$RUNNER_TEMP/have.json")'
       layout: false
       # Kept for the jobs below, and for site.yml to publish once they have all passed.
       pages_artifact: true

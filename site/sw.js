@@ -5,6 +5,10 @@
 const NAME = "bivouac-camp";
 const ROOT = new URL("./", location.href);
 const WAIT = 4000;          // ms without an answer before a page is taken from the copy, when there is one
+// Where the pictures are served (docs/assets.md): the icons of the camp are kept from there.
+const PICTURES = "https://assets.bivouac.boreale.dev/pictures/";
+// `pictures`: the icons a copy made before 2026-12-27 names, when they were the site's own. It leaves with them, in
+// April 2027 (offline.js, keep()).
 const PARTS = /\/(?:assets|pictures)\/|\/(?:frame\.js|words\.json|sheet\.json(?:\.gz)?|camp\.webmanifest)$/;
 
 const copyOf = (address) => caches.match(address, { cacheName: NAME }).catch(() => undefined);
@@ -64,11 +68,30 @@ async function part(event) {
   try { return await fetch(event.request); } catch (error) { if (copy) return copy; throw error; }
 }
 
+// The icons a page of the camp has just shown (offline.js, keepIcons), of the camp's homebrews only: read again from
+// the browser's own cache, so that the server learns nothing more, and asked for as another site's, so that the copy
+// can be weighed and drawn on the postcard.
+async function keepIcons(addresses) {
+  const camp = await kept();
+  const ids = new Set((camp?.keys ?? []).map((key) => key.split("@")[0]));
+  const cache = await caches.open(NAME);
+  for (const address of addresses) {
+    if (typeof address !== "string" || !address.startsWith(PICTURES) || !ids.has(address.slice(PICTURES.length).split("/")[0])) continue;
+    const answer = await fetch(address, { mode: "cors", credentials: "omit", cache: "force-cache" });
+    if (answer.ok) await cache.put(address, new Response(await answer.blob(), { headers: { "Content-Type": "image/webp" } }));
+  }
+}
+
 addEventListener("install", () => skipWaiting());
 addEventListener("activate", (event) => event.waitUntil(clients.claim()));
+addEventListener("message", (event) => {
+  if (Array.isArray(event.data?.keep)) event.waitUntil(keepIcons(event.data.keep).catch(() => {}));
+});
 addEventListener("fetch", (event) => {
   const { method, mode, url } = event.request;
-  if (method !== "GET" || !url.startsWith(ROOT.href)) return;
+  if (method !== "GET") return;
+  if (url.startsWith(PICTURES)) { event.respondWith(part(event)); return; }
+  if (!url.startsWith(ROOT.href)) return;
   if (mode === "navigate") event.respondWith(page(event));
   else if (PARTS.test(new URL(url).pathname)) event.respondWith(part(event));
 });

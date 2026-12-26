@@ -127,7 +127,7 @@ def known(index: dict) -> list:
     return found
 
 
-def publish(out: Path, index: dict) -> None:
+def publish(out: Path, index: dict, data: Path) -> None:
     """card/known.json, and the pictures of the icons when Pillow is there to make them: one for each console, the Switch's two together."""
     apps, folder = known(index), out / "card"
     folder.mkdir(exist_ok=True)
@@ -136,7 +136,7 @@ def publish(out: Path, index: dict) -> None:
         there = []
         for name in dict.fromkeys(app["id"] for app in apps if (app["on"] == console or console == "switch" and app["on"] in MARKED) and pictures[app["id"]] and app["id"] not in done):
             try:
-                with Image.open(out / pictures[name]["file"]) as icon:
+                with Image.open(data / pictures[name]["file"]) as icon:
                     there.append((name, icon.convert("RGBA").resize((ICON, ICON), Image.LANCZOS)))
             except OSError:
                 continue

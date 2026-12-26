@@ -121,7 +121,9 @@
         if (!picture || picture.src) continue;
         const small = links[near].firstElementChild;
         picture.style.backgroundImage = `url("${small.currentSrc || small.src}")`;
-        picture.src = links[near].href;
+        // The address alone: a link to the pictures' site is tagged as any link to another of ours, and the tags would
+        // have the browser fetch again what the small one's srcset may have brought.
+        picture.src = links[near].href.split("?")[0];
       }
     };
     const go = (index, smooth = true) => {

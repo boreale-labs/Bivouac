@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Bivouac's website (site/README.md), made from the data branch.
 
-    tools/build_site.py <out-dir> <data-dir>
+    tools/build_site.py <out-dir> <data-dir> [<have.json>]
 
-<data-dir> holds index.json (docs/format.md). SITE_URL is where the site will be
+<data-dir> holds index.json (docs/format.md). <have.json> says which pictures are
+published where they are served (docs/assets.md): the site names no other; without
+it, all those of <data-dir>. SITE_URL is where the site will be
 served (its sites.json address by default), SITE_NOINDEX=1 keeps a preview out of
 search engines, SITE_OFFLINE=1 asks nothing of GitHub about the menu's versions.
 
@@ -257,7 +259,7 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
 def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dict) -> str:
     """frame.js, the same around every slim page of a language: site/frame.js with its header and its footer."""
     header, footer = chrome(site, versions, language, catalog, "@root@", f"@root@{folder(language)}", "@path@", "sheet")
-    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"], "thousands": number(1000, language)[1:-3]},
+    own = {"folder": folder(language), "header": header, "footer": footer, "data": {"assets": site_parts.ASSETS, "lang": html_lang(language), "keep": catalog["camp_toggle"], "dot": catalog["camp_dot"], "dotRisk": catalog["camp_dot_risk"], "aged": catalog["camp_kept"], "again": catalog["camp_kept_again"], "thousands": number(1000, language)[1:-3]},
            "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}, **{f"dv-{console}": devices.whole(console) for console in CONSOLES}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
@@ -291,7 +293,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     indexing = site.indexing(language, path, hidden) if hidden or not slim or language == "en-US" else f'<link rel="canonical" href="{site.address(language, path)}">'
     image = values.get("share_image") or (share.card(f"{site.url}assets/social/{language}.jpg") if slim else site.share_image(language, catalog["title_home"]))
     own = {
-        **values, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root, "home": home, "page": page, "first": first, "github": GITHUB,
+        **values, "assets": site_parts.ASSETS, "assets_host": urlparse(site_parts.ASSETS).netloc, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root, "home": home, "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": image,
         "indexing": indexing, "theme": landscape.theme(root if page in ("home", "lost") else None),
@@ -318,9 +320,21 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     return re.sub(r"\s*\n\s*", "\n", whole)
 
 
-def pictures(out: Path, index: dict, data: Path) -> None:
-    """The icons and captures the index names, from beside it; one that is not there is not shown."""
-    assets.copy(out, assets.pictures(index, data), data)
+KEPT = True                 # the site's own pictures/, beside source.json: see pictures()
+
+
+def pictures(out: Path, index: dict, data: Path, held: dict | None) -> set:
+    """The icons and captures the index names: only those that are in `data` and that `held`, the have.json of where
+    they are served (docs/assets.md), says are published. One that is not is not shown. The ids of the homebrews
+    whose shared link has its picture there. Without `held`, all of `data` is taken as published.
+
+    The pages take them from there. The copies in pictures/ are for the Bridges that read a source's pictures
+    beside its source.json and nowhere else: they go, with KEPT, once source.json says the new address and those
+    Bridges were updated (own_source.publish)."""
+    paths = assets.published(index, data, held)
+    if KEPT:
+        assets.copy(out, paths, data)
+    return {app["id"] for app in index["apps"]} if held is None else assets.shared(held)
 
 
 def sitemaps(out: Path, site: boreale.Site, paths: list) -> None:
@@ -449,14 +463,15 @@ def in_language(language: str) -> None:
               title, f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.",
               # Its project's feed and its facts for search engines are the same whatever the page: they are said once.
               extra="" if folder(language) else releases.discover("", followed(app), f"{app['name']} · GitHub") + open_data.program(app, summary, language, catalog, site),
-              image=share.meta(site, app) if app["id"] in shared else "")
+              image=share.meta(app) if app["id"] in shared else "")
 
 
 WORK = {}                   # what the processes of the languages share, read only
 
 
-def build(out: Path, index: dict, data: Path, url: str = None) -> list:
-    """The whole site in `out`, from the index and the pictures of `data`; the paths of its pages, in each language."""
+def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None = None) -> list:
+    """The whole site in `out`, from the index and the pictures of `data`; the paths of its pages, in each language.
+    `held` is the have.json of the pictures served apart."""
     index = dict(index)              # An index of its own: what is worked out from it is kept (site_parts.kept).
     site, catalogs, known = site_of(url), texts(), summaries()
     versions = boreale.latest_versions(sites=site.groups)
@@ -466,8 +481,8 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
     boreale.copy_assets(out)
     (out / "assets" / "slim.css").write_text("\n".join((out / "assets" / f"{name}.css").read_text(encoding="utf-8") for name in SLIM_STYLES), encoding="utf-8")
     shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
-    pictures(out, index, data)
-    card_page.publish(out, index)
+    shared = pictures(out, index, data, held)
+    card_page.publish(out, index, data)
     own_source.publish(out / "api" / "1", index, {code: words for code, words in known.items() if code != "en-US"}, site.url)
     shutil.copytree(SITE / "api", out / "api" / "1" / "schema")
     open_data.publish(out, index, site)
@@ -482,7 +497,6 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
             return step(*given, map)
         with side() as pool:
             return step(*given, pool.map)
-    shared = beside(share.draw, out, index)
     used = beside(written_once, out, index, site, catalogs["en-US"], known)
     WORK.update(out=out, index=index, site=site, versions=versions, catalogs=catalogs, known=known, shared=shared, used=used)
     if many:
@@ -515,11 +529,11 @@ def build(out: Path, index: dict, data: Path, url: str = None) -> list:
 
 
 def main() -> None:
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
-    out, data = map(Path, sys.argv[1:])
+    out, data = map(Path, sys.argv[1:3])
     index = read(data)
-    paths = build(out, index, data)
+    paths = build(out, index, data, held=json.loads(Path(sys.argv[3]).read_text(encoding="utf-8")) if len(sys.argv) == 4 else None)
     total = sum(path.stat().st_size for path in out.rglob("*") if path.is_file())
     print(f"build_site: {len(paths) * len(CODES)} pages, {len(index['apps'])} homebrews of {index['date']}, {total / 1e6:.1f} MB in {out}")
 

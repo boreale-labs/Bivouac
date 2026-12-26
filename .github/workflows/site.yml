@@ -6,7 +6,7 @@ name: site
 on:
   push:
     branches: [main]
-    paths: [ "site/**", "tools/aside.py", "tools/aside_page.py", "tools/build_site.py", "tools/camp_page.py", "tools/card_page.py", "tools/formats_page.py", "tools/check_site.py", "tools/colours.py", "tools/how_page.py", "tools/journal.py", "tools/lists.py", "tools/news_page.py", "tools/once.py", "tools/open_data.py", "tools/own_source.py", "tools/quality.py", "tools/quality_page.py", "tools/relations.py", "tools/relations_page.py", "tools/releases.py", "tools/search_index.py", "tools/share.py", "tools/sheet_page.py", "tools/site_art.py", "tools/site_parts.py", "tools/source.py", "tools/starting.py", "tools/whole.py", "authors.json", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
+    paths: [ "site/**", "tools/aside.py", "tools/aside_page.py", "tools/assets.py", "tools/build_site.py", "tools/camp_page.py", "tools/card_page.py", "tools/formats_page.py", "tools/check_site.py", "tools/colours.py", "tools/how_page.py", "tools/journal.py", "tools/lists.py", "tools/news_page.py", "tools/once.py", "tools/open_data.py", "tools/own_source.py", "tools/quality.py", "tools/quality_page.py", "tools/relations.py", "tools/relations_page.py", "tools/releases.py", "tools/search_index.py", "tools/share.py", "tools/sheet_page.py", "tools/site_art.py", "tools/site_parts.py", "tools/source.py", "tools/starting.py", "tools/whole.py", "authors.json", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
   workflow_run:
     workflows: [daily]
     types: [completed]
@@ -22,9 +22,55 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # The pictures are served apart (docs/assets.md), and the pages name only those that are online. When the data has
+  # some that are not there yet, their publication is asked for and waited for, so that this build shows them. With
+  # no token, or when it takes too long, the build goes on without them: the next one shows them.
+  pictures:
     # After a daily run, only one that succeeded on main.
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-slim
+    timeout-minutes: 20
+    # Holds the one secret, and only for main: ASSETS_PUBLISH_TOKEN, which may start a workflow of
+    # boreale-labs/bivouac-assets and nothing else.
+    environment: assets
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || '' }}
+          persist-credentials: false
+      - name: Ask for those that are not online
+        env:
+          ADDRESS: https://assets.bivouac.boreale.dev/
+          PUBLISHER: boreale-labs/bivouac-assets
+          TOKEN: ${{ secrets.ASSETS_PUBLISH_TOKEN }}
+        run: |
+          git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/data"
+          late() {
+            curl -fsS -m 30 "${ADDRESS}have.json?$(date +%s)" -o "$RUNNER_TEMP/have.json" || { echo unknown; return; }
+            python3 tools/assets.py missing "$RUNNER_TEMP/have.json" "$RUNNER_TEMP/data" | wc -l
+          }
+          many=$(late)
+          if [ "$many" = 0 ]; then echo "Every picture of the data is online."; exit 0; fi
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::$many pictures are not online yet, and there is no ASSETS_PUBLISH_TOKEN to ask for them: they come with ${PUBLISHER}'s next run."
+            exit 0
+          fi
+          if ! curl -fsS -m 30 -X POST -H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/${PUBLISHER}/actions/workflows/publish.yml/dispatches" -d '{"ref":"main"}'; then
+            echo "::warning::${PUBLISHER} refused to start its publication: ASSETS_PUBLISH_TOKEN has expired or lost its right. $many pictures come with its next run."
+            exit 0
+          fi
+          for _ in $(seq 1 40); do
+            sleep 15
+            many=$(late)
+            if [ "$many" = 0 ]; then echo "They are online."; exit 0; fi
+          done
+          echo "::warning::$many pictures are still not online after ten minutes: the site is built without them."
+
+  build:
+    needs: pictures
+    # Whatever became of the pictures. After a daily run, only one that succeeded on main.
+    if: always() && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
     permissions:
       contents: read
       pages: read
