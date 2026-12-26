@@ -20,5 +20,17 @@
     }
   ],
   "needs": "A Linux computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "820d209372a1d77447a7ed618a5c2bf0906ac3fd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "prx/main.c#L327"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

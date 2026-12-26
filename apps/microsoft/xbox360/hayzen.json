@@ -20,5 +20,17 @@
     }
   ],
   "needs": "One of the Call of Duty games it supports",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "afe45594d3d6200429d2250bc2b760c6588a025b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/Modules/DebugEnabler.cpp#L80"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

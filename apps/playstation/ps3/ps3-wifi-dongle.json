@@ -16,5 +16,17 @@
     }
   ],
   "needs": "A USB Wi-Fi key with an RT5370 or RTL8192CU chip",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5981dd49d78207aa4954c1c0684606afd84469ce",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/rt5370/loader/rtload.c#L111"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ad159ce143a1615fe869854d236a76f8cbaa30c6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/prx/cp_fix_gbk/main.c#L54"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

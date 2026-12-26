@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c4cd200bbdd67d2aeb5134d7e7c943c55b5df4bb",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "sources/Adapters/PSP/Main/PSPmain.cpp#L350"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

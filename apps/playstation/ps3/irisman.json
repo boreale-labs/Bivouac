@@ -23,5 +23,30 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "91ac4e820e76fb9c1bbf9ec0cdd7592deb35f70d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sm_monitor/main.c#L127"
+      },
+      {
+        "what": "settings",
+        "where": "sm_monitor/main.c#L272"
+      },
+      {
+        "what": "system",
+        "where": "source/file_manager.c#L1025"
+      },
+      {
+        "what": "modules",
+        "where": "source/controlfan.c#L519"
+      },
+      {
+        "what": "titles",
+        "where": "source/pkg_install.c#L382"
+      }
+    ]
+  }
 }

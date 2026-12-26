@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Red and blue 3D glasses",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fe6205b9d0d55513b560b2c85a567992147fd9c0",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp3d/hook.c#L232"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

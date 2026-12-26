@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A computer with Sunshine or a GeForce Experience host",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e5c5a0e1d2bc1d075160252ac1b3a637db2c716f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/network_connect.c#L381"
+      }
+    ]
+  }
 }

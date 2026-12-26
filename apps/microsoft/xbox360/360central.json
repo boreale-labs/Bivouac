@@ -23,5 +23,18 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "57bfd0452e3e5efb8ba6dbb88b90f61bf4087c75",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "xbox360-dash/src/services/smc_hardware.cpp#L140"
+      },
+      {
+        "what": "titles",
+        "where": "xbox360-dash/src/main.cpp#L1624"
+      }
+    ]
+  }
 }

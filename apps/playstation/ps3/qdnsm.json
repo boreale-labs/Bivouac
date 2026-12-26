@@ -18,5 +18,17 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5d35bd06fd52b637d8cbf4feab840be7c19fd616",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/Memory/Memory.cpp#L30"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

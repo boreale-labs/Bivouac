@@ -19,5 +19,12 @@
     }
   ],
   "needs": "The XeLL bootloader",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "0e0d4678bbb28afe71ce3e851abdde441e033ca3",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

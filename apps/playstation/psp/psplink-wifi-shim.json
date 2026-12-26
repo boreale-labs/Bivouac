@@ -20,5 +20,14 @@
     }
   ],
   "needs": "PSPLINK",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "54d20927edf0288df9fec0f2238a2f6c94ac8c9d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L277"
+      }
+    ]
+  }
 }

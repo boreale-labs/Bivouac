@@ -19,5 +19,14 @@
     }
   ],
   "needs": "ARK-5",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0bbc58e1023d2bb835d29901ebadfa761ab5fca0",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/psp/sysreg.c#L48"
+      }
+    ]
+  }
 }

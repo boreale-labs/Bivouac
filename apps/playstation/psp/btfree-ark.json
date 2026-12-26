@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PSP Go with ARK-4 or ARK-5",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "30c95121a2442b2ec560d512f1b6c8714e3d571b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L96"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

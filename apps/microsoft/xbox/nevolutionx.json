@@ -19,5 +19,17 @@
       "kind": "iso"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "dd90919765d3bd9565177cb92554214a4e64b15a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "Sources/audioMenu.cpp#L24"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

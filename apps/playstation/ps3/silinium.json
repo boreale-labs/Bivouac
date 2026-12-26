@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Call of Duty: Black Ops",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2954ff1ff19735a06d1f84407859428f3f25bb1f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/cshook.c#L19"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

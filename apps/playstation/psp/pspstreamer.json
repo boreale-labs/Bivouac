@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ca44abfd4983d4e209ac55d023d4db366c7cec6a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp-controller/main.c#L40"
+      }
+    ]
+  }
 }

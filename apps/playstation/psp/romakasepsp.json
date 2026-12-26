@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "72954ab8b648ec90601d875585c6d64746f8f535",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "overlay_prx/main.c#L221"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PSP-3000 and the project's program on a Mac",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8c674cad26bb29fb0d02bb24def65e564dfe3c81",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "psp/prx/driver.c#L541"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,18 @@
       "kind": "iso"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "fcb3ea83aa35f5e403ce7d70f4a895f711824980",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/XbDiag/EepromRepair.cpp#L370"
+      },
+      {
+        "what": "system",
+        "where": "src/XbDiag/EepromSettings.cpp#L385"
+      }
+    ]
+  }
 }

@@ -18,5 +18,14 @@
       "kind": "xbe"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "dde1dd7ba16257a1aafc5310aa4c9190c3ee869b",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/xsys.c#L27"
+      }
+    ]
+  }
 }

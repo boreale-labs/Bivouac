@@ -20,5 +20,21 @@
     }
   ],
   "needs": "The project's program on a Windows computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c97764f15eb7f68691580b6986507e8e99481ad5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp/plugin.c#L215"
+      },
+      {
+        "what": "settings",
+        "where": "psp/plugin.c#L976"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The Evolution X home screen",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "a0ccba3f985151597da26f00ab0818a8aeec37aa",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "backend.c#L300"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

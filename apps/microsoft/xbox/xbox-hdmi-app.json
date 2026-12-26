@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An XboxHDMI mod in the console",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "eb6a31ed19719d246bb392c1ea0907b890c26d48",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/scene2.cpp#L109"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

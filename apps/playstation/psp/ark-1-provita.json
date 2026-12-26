@@ -20,5 +20,14 @@
   ],
   "needs": "A PS Vita on an old system",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ae1af64d1f202fe0cc226f37b753fabc077ccd54",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "exitgame/main.c#L169"
+      }
+    ]
+  }
 }

@@ -21,5 +21,14 @@
     }
   ],
   "needs": "A computer with its tool",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "21503fc670e17afb753922f27a71e408ebba9f85",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/kernel/main.c#L305"
+      }
+    ]
+  }
 }

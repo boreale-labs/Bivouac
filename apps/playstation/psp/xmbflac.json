@@ -19,5 +19,17 @@
     }
   ],
   "needs": "ARK-4",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8c899cbd620f4ca535e574bfccef8580369bd055",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/xmb_patch.c#L97"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "40a7629f10bbaeee336a6dc8d4d0eaaa05e3091e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "net/wifi.c#L268"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

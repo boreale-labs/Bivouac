@@ -23,5 +23,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8b75bc6a8ac06ee276730fed10096411594480ff",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/platform/psp/backlight_psp.c#L17"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -22,5 +22,17 @@
   "needs": "The Bad Update exploit",
   "know": "Never write a modified copy of the internal memory with it: its author warns that this breaks the console.",
   "unlocks": true,
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "b36046fa013a7632e9b87ade13bea7550bb6da11",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "HVFuncs.cpp#L151"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "81676a031f3f0cd336e7c5a38324e1e4b601b22f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/adhoc.cpp#L521"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

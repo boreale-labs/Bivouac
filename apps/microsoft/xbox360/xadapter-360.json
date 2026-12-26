@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Microsoft's Xbox Wireless Adapter for Windows",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "7e533d7cff16b92d5271cea645a52d5092070864",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "xbox360/xinput_360.c#L280"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

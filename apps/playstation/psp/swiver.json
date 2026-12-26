@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a8d4a50f1659d399461bb2e3b9244a30e2b7b32a",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/fileio.c#L128"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

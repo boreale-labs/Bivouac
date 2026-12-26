@@ -19,5 +19,17 @@
       "kind": "sprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5126fe72638d1b6c1c5c32362d637c7b82c82daa",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "MAPIMenu/Misc/Syscalls.cpp#L248"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The LME custom firmware 6.61",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f28fde29b285025d9294caac49b40016da1cd17a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/wpa2.c#L69"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

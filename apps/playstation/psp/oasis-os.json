@@ -18,5 +18,14 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2d9de66645ce7ab03ea9e05fa14a7865fe251da8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "crates/oasis-plugin-psp/src/main.rs#L465"
+      }
+    ]
+  }
 }

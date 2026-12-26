@@ -19,5 +19,25 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "faa40b1ddad376a9e6fb14ea865510451f09caab",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Popcorn/main.c#L976"
+      },
+      {
+        "what": "settings",
+        "where": "Recovery/registery.c#L90"
+      },
+      {
+        "what": "system",
+        "where": "Installer/kernel.c#L210"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

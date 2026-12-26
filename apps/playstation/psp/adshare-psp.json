@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its author stopped working on it, and advises ADShare++.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e740603b5a89eca9dbd00a3f30a227b712e8f6cd",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "ADShare.c#L1980"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

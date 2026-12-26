@@ -19,5 +19,17 @@
       "kind": "sprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e8fb6520e4c1c144e38023186339a2113c29307a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/Games/GamePatching.cpp#L252"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A Raspberry Pi Pico W",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a6ab9f165d477c46e8dc9962cba4c600513f983c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp/plugin/hook.c#L124"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

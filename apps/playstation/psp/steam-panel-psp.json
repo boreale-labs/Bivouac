@@ -20,5 +20,14 @@
     }
   ],
   "needs": "The project's program on a computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "28aa912ea4cc53e60cb6ba7eeb904d77b72fe063",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "psp/panel_power_kernel.c#L160"
+      }
+    ]
+  }
 }

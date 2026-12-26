@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ea22f69fdd5eede74d259900fb77878c17f433ed",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "plugin/home.c#L105"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

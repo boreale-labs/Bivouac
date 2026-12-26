@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The early version of Manhunt 2, ULET-00726",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "73617993a270fdf6a83ccab8a792fde83342642b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L83"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

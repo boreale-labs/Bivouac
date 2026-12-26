@@ -20,5 +20,14 @@
     }
   ],
   "needs": "The ARK custom firmware 6.61",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e700d0c9d55cc453c0735c708ea5a051b01777f7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "xmbitem.c#L603"
+      }
+    ]
+  }
 }

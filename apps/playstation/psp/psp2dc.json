@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A small USB adapter, described by the project",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c801a7492546605c940d7b8944f5af3880546b9c",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "psp/usb/main.c#L697"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

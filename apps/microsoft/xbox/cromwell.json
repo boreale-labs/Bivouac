@@ -21,5 +21,17 @@
   ],
   "know": "It cannot start any Xbox game. Written to the console's own chip, it takes the place of the original boot program.",
   "unlocks": true,
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "86f547387184d1001d377cce97d3756c8acf91cc",
+    "changes": [
+      {
+        "what": "system",
+        "where": "drivers/flash/BootFlashUi.c#L107"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

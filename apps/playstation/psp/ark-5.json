@@ -19,5 +19,17 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "14555ded750776e05b5915a2da2e34586e1f7043",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Inferno/main.c#L75"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

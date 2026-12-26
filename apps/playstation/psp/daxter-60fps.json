@@ -20,5 +20,17 @@
     }
   ],
   "needs": "The PSP game Daxter, and ARK-5",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b34f4be3134e25d51c763aaa120c32a692743a27",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/start.c#L110"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

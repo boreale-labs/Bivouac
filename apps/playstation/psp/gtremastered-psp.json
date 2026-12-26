@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The PSP game Gran Turismo",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ef5cf6669b23df5bcee4c3d5d9600e9dd20ea656",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "hooking.c#L9"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

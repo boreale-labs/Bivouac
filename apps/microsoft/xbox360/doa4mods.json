@@ -22,5 +22,17 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "5cd6b59cae09632c57e6d1885ffc4603183f97df",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/sel_view.c#L374"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

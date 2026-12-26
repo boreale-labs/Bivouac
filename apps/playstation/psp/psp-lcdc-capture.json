@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The ARK-5 custom firmware",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "478b35c4f78e1416b1fc0a60a77afb523df512e2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp/audio_capture.c#L162"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

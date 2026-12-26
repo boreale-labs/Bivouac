@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PSP Go and a DualShock 3",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "860b6edde63fd930f802a94fa9ef8fa65e64789e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L547"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,18 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "00dab16c64cd48bf6452fc274a3b898d77c39a8d",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "display_driver/display_driver.c#L22"
+      },
+      {
+        "what": "system",
+        "where": "app/source/net.cpp#L22"
+      }
+    ]
+  }
 }

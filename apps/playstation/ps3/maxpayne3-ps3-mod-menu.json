@@ -20,5 +20,17 @@
     }
   ],
   "needs": "The PS3 version of Max Payne 3",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8debd6834c63f9830c0f8ab0be449777bb437c8b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/Util/Memory.cpp#L27"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An Xbox 360 with a Corona board and the system 17559",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "41e3778ed5ec65e93e7155a66e6928753bcd53f5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "CoronaKeysFixPlugin.cpp#L56"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

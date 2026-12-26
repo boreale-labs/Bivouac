@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "48ec9c27a74653b180fa73fa9df135e211e77070",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L167"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

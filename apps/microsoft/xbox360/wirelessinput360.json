@@ -18,5 +18,14 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "105f2b1564fc2b47585b508f8ff786d59c7cfe3b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "XboxPlugin/WirelessInput360/main.cpp#L791"
+      }
+    ]
+  }
 }

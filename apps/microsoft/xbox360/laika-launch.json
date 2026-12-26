@@ -19,5 +19,18 @@
       "kind": "xex"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "306d78221c8053b58affe61ee29aca16d9b57d7a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "platform/xbox360/xb_net.cpp#L272"
+      },
+      {
+        "what": "memory",
+        "where": "platform/xbox360/plugin/laika_plugin.cpp#L1865"
+      }
+    ]
+  }
 }

@@ -20,5 +20,14 @@
     }
   ],
   "needs": "The European disc version of Grand Theft Auto V",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ea49fc3aee1e1f569a5fc9ba2ce78ea7cb8dbc19",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main/illicit/prx.cpp#L2543"
+      }
+    ]
+  }
 }

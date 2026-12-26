@@ -18,5 +18,14 @@
       "kind": "msix"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "c12f53c303526f97501ea1b1f78930aacec896c1",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "app/Megler/shell/AppPackage.cpp#L173"
+      }
+    ]
+  }
 }

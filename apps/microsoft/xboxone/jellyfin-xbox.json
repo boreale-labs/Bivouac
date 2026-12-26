@@ -20,5 +20,12 @@
     }
   ],
   "needs": "A Jellyfin server",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "44c3118e6d0ed592f7b3fe47f1ead6e90b9a2879",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

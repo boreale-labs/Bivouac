@@ -19,5 +19,17 @@
     }
   ],
   "needs": "ARK-4",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d57ed6a5b39759a7291aa7727f5c4bd0ee27f41e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "driver/main.c#L498"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,12 @@
     }
   ],
   "needs": "An RTL-SDR receiver and the rtl_tcp program on a computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a1c6ed98b0959d7cad3246488584c3e140e1c42c",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The Aurora home screen, and the xefu files on the console's hard drive",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "401f61c88c0dda57ab32b997716a2f37c15a11e5",
+    "changes": [
+      {
+        "what": "system",
+        "where": "Main.lua#L135"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

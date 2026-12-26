@@ -19,5 +19,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "2cf790a07f50b3a43c19945254e8a3e0376dc081",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/usbaudio/usbaudio_module.cpp#L1570"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

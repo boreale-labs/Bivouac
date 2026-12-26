@@ -18,5 +18,17 @@
       "kind": "sprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8b2c0e4ba634533ff50c2d46d92495325522351b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Projects/Shared/Source/Memory/Memory.cpp#L17"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

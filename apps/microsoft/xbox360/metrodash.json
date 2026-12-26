@@ -20,5 +20,18 @@
       "kind": "xex"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "d0f963206ea728a6a65d5839dcca993053d81595",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/plugins/bluetooth_module.c#L4883"
+      },
+      {
+        "what": "settings",
+        "where": "src/dash/main.c#L8147"
+      }
+    ]
+  }
 }

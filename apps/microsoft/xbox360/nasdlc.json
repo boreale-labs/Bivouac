@@ -20,5 +20,17 @@
     }
   ],
   "needs": "A network drive, DashLaunch and Aurora with ConnectX",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "e6c213d0d1348c99397d8816a2a7619e88358de6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "NasDlc/nasdlc.cpp#L1512"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The project's program on a computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5095f1c7515b29615e6e19a11f72f6aeec9bb510",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/audio.c#L434"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

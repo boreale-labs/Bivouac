@@ -22,5 +22,17 @@
       "kind": "xex"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "05a4b1b966c922f321192e83d800d2b6f437152f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/Silverdash360/Native/XConfig.cs#L130"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

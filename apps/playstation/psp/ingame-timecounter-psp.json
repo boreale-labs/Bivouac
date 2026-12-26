@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d87133dc9e7aaa42a7e158e77c5f2c12c90a3dc8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/ingame_timecounter_xmb/main.c#L314"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

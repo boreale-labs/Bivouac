@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8e2625521f9f9df5c817ccb1219b512d791dee58",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "luz/main.c#L25"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

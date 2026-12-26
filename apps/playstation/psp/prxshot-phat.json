@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "555301acb01134a3f62cd724f91fb3f881d95e41",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "PspUtils.cpp#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

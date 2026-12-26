@@ -18,5 +18,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "8dcb2108e613ef49ca2a625f122955f0d509b071",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/hooking.cpp#L57"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

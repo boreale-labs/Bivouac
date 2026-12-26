@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The Japanese PSP game Persona 2: Innocent Sin",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c4058c198675486250073b7fed2256208d0aa3db",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/main_v69.c#L176"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

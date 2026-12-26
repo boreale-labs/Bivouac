@@ -22,5 +22,17 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "8e0f40369741b1aad5fbe47d348c00b23a5ad2ae",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sysdll/core/KernelLoadHook.cpp#L124"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

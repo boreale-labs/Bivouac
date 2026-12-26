@@ -18,5 +18,17 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c1ea98b01333eebcd6077214d389f1668a02ec10",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L981"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

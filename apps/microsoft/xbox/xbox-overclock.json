@@ -18,5 +18,17 @@
       "kind": "xbe"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "b3f96825d89c62d289b13cc24d38233ccc96f625",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "main.c#L98"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

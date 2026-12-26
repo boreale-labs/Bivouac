@@ -18,5 +18,17 @@
       "kind": "xbe"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "cbea9330527597dc5201423141a8a02e0ab900cd",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/dash_eeprom.c#L45"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

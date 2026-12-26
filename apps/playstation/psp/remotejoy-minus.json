@@ -19,5 +19,21 @@
     }
   ],
   "needs": "A Raspberry Pi Pico 2 W or an RP2040-Zero board",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2a37d5d5c28f035ff6548f4a4a7bd6ff7f139181",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L1116"
+      },
+      {
+        "what": "settings",
+        "where": "main.c#L425"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

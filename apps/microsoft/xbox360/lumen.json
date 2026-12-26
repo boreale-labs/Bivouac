@@ -27,5 +27,14 @@
     }
   ],
   "know": "Its author had tried the version for the first Xbox only in an emulator.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "5ce06b3853d9f3418cb27b63a7f7d9ed8b83e6e1",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/ogxbox/platform.c#L362"
+      }
+    ]
+  }
 }

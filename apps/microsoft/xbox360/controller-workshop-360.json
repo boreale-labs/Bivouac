@@ -19,5 +19,17 @@
       "kind": "xex"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "631454fd077f62fc90fa812186a48073b96ed454",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/hooking.cpp#L54"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

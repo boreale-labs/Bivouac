@@ -22,5 +22,14 @@
       "kind": "xbe"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "d09fcc14ce56e6e2aedbe3b59f174f7782363742",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "xbmc/utils/Sntp.cpp#L699"
+      }
+    ]
+  }
 }

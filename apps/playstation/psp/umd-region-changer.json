@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d64637b7d7f43ede1e2494d14432fe4d34060f14",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/main.c#L355"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
     }
   ],
   "needs": "LittleBigPlanet for the PSP",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "66e893f958c7e59e1d00c5cab2507724db518df9",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/psp.cpp#L155"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

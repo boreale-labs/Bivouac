@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "901428f2f151a11f6719339a24e0d8c19a808067",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "right_analogue_enabler.c#L101"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

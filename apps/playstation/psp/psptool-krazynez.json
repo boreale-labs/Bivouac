@@ -19,5 +19,17 @@
     }
   ],
   "know": "A wrong use can leave the battery or the console unable to start.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "82bea53253410cc544b9b508b31b5c0b8fc46511",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/kprx/main.c#L193"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

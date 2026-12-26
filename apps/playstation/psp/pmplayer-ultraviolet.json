@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1369ff8de80c2798a19accc2a8032f84d1949916",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "cooleyesBridge/src/main.c#L168"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

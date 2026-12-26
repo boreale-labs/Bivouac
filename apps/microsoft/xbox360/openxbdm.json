@@ -18,5 +18,14 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "4f5386e393d8fab0f3c0f00729498ffbd8b5225e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "xbdm/dmbreak.c#L1165"
+      }
+    ]
+  }
 }

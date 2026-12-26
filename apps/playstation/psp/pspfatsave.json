@@ -19,5 +19,21 @@
     }
   ],
   "needs": "A PSP-1000",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3c239eb553ac5e1a5d4376193f51dd4727b23613",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/plugin/main.c#L213"
+      },
+      {
+        "what": "system",
+        "where": "src/plugin/utils.c#L272"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

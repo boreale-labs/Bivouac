@@ -21,5 +21,17 @@
   ],
   "needs": "A USB mouse and keyboard",
   "know": "Not together with HidDriver 360, on which it is built.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "28db02d20b34a88e7818b09f8c4ce9faed1d1389",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "X360Remap/main.cpp#L1380"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
     }
   ],
   "needs": "Rock Band Unplugged",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "37b33fd66ad3c3c7251999d6980d26f549ab3209",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L166"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

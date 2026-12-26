@@ -19,5 +19,18 @@
     }
   ],
   "needs": "A Raspberry Pi or a similar board, set up by the project",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6de63455f9642224e718e13990fada01b778b5d8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp/plugin/main.c#L692"
+      },
+      {
+        "what": "settings",
+        "where": "psp/transport-usb/main.c#L697"
+      }
+    ]
+  }
 }

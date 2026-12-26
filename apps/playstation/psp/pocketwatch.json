@@ -19,5 +19,25 @@
     }
   ],
   "needs": "ARK-4 or ARK-5",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a82aca0f1f21134dc180158cb8219d640d338283",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vsh/src/main.c#L72"
+      },
+      {
+        "what": "settings",
+        "where": "home/src/hsettings.c#L1123"
+      },
+      {
+        "what": "system",
+        "where": "plugin/src/core/flash.c#L87"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

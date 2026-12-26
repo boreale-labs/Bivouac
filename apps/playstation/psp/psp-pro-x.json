@@ -20,5 +20,22 @@
   ],
   "needs": "A PSP-2000 with its system 6.61",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5a6fc19f360b74f10aa8bf66555e718d05402177",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "firmware/SystemControl/syspatch.c#L282"
+      },
+      {
+        "what": "settings",
+        "where": "firmware/Recovery/main.c#L171"
+      },
+      {
+        "what": "system",
+        "where": "firmware/Installer/main.c#L192"
+      }
+    ]
+  }
 }

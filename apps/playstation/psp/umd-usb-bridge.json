@@ -22,5 +22,21 @@
   "warns": [
     "discs"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3753d8d8f8fc4f22a59804dd695abcc53a21aaf4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "umdusb/main.c#L404"
+      },
+      {
+        "what": "system",
+        "where": "umdusb/installer.c#L15"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
