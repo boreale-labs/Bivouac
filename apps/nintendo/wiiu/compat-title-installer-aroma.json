@@ -19,5 +19,17 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dfae4ac64849a847d6c4edccfaaf81faba9f311a",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/FSAUtils.cpp#L110"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

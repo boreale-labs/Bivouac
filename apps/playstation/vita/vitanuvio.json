@@ -22,5 +22,17 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "664cfee5cd955749483b1641e7b218c61e1ce409",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/player.c#L726"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

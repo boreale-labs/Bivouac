@@ -17,5 +17,17 @@
       "file": "nss-golf-overlay.ovl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "07733f60290622f2d00b07cb44dc16daadfb7d42",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/game_memory.cpp#L74"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

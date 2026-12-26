@@ -21,5 +21,14 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "For webOS 23 and later, tested on a single TV.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b83555b5ac89a8edfd582bf1f70091695eef9d58",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "js/tv.js#L43"
+      }
+    ]
+  }
 }

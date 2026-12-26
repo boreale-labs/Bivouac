@@ -18,5 +18,17 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fdda93aa1cd3a2180ad59c2567d6534de423eab9",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/installer.c#L252"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

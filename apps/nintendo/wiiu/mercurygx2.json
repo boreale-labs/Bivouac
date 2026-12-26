@@ -19,5 +19,12 @@
     }
   ],
   "needs": "The BIOS of the console",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4a24e144cbec0aea5678e372a29aa78dd53f6bfc",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

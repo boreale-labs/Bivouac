@@ -19,5 +19,17 @@
     }
   ],
   "needs": "QuickMenuReborn",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "06880a7061d6ceb0338411d5113f436dad7aff4b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/kernel.c#L267"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

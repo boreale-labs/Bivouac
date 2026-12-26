@@ -23,5 +23,14 @@
     }
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3c0a377e9c33b0caa0fbcd277cd49751a020058e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "rust-modules/src/webos.rs#L682"
+      }
+    ]
+  }
 }

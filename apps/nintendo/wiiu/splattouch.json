@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4e63536eb3bcf8f5f49a3586396fa864673a38a6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/gamepad_preview.cpp#L503"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

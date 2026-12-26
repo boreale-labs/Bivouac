@@ -42,5 +42,14 @@
     "docs/images/launcher.png",
     "docs/images/desktop.png",
     "docs/images/tester-tools.png"
-  ]
+  ],
+  "touches": {
+    "read": "f18f4a80c05bee31a354a5792b47f4aafe71bfdd",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "launcher/autorun.c#L72"
+      }
+    ]
+  }
 }

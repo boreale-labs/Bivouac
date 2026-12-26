@@ -30,5 +30,25 @@
       "source": "https://github.com/lucarchives/CybercardsNX-2077/blob/bff131b040ac4eff49304b165a6226d0ba56965d/README.md?plain=1#L5"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bff131b040ac4eff49304b165a6226d0ba56965d",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "projects/menu/src/core/WiiUMenuAppSettings.cpp#L3577"
+      },
+      {
+        "what": "settings",
+        "where": "projects/menu/src/widgets/QuickSettingsOverlay.cpp#L1849"
+      },
+      {
+        "what": "modules",
+        "where": "projects/menu/src/core/WiiUMenuAppSettings.cpp#L2114"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

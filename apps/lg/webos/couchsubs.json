@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "It needs its program on a computer, which reads the game's text.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8740c2dd0691a61eb9bc6beea223d60169777d04",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "tv-webos/platform.js#L646"
+      }
+    ]
+  }
 }

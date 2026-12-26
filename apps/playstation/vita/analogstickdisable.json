@@ -19,5 +19,17 @@
     }
   ],
   "know": "Does not work in every game.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4ade949b281395169d246a196825b13bf2279395",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/Left/main.c#L20"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

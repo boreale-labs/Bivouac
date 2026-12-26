@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "It needs a GeForce NOW account.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4d1bc2f1867cb258a0b4cb475185c95cb945ecf9",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "crates/gfn-luna/src/picture.rs#L320"
+      }
+    ]
+  }
 }

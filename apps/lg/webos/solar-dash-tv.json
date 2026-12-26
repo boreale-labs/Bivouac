@@ -19,5 +19,14 @@
     }
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7aeae4fe3ce49e6007493f498c88e90eb08285d3",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/js/daemon.js#L76"
+      }
+    ]
+  }
 }

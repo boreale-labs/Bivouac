@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "96cbdcee137dde48dcca6ec49cee86f83d77f2de",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/savemng.cpp#L775"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

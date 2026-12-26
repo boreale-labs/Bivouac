@@ -20,5 +20,14 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "c4240e84bd19069567ca9a1f63178a76e9b4452f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "vita/kernel/main.c#L115"
+      }
+    ]
+  }
 }

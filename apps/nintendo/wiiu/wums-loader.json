@@ -18,5 +18,17 @@
       "kind": "rpx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bc7113f1e5a290dc1335098adc74d934d2c171ff",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/kernel.cpp#L12"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

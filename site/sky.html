@@ -1,0 +1,17 @@
+  {{drawings}}
+  <section class="section" id="stars">
+    <form class="sky-devices" data-audience="filter" hidden><fieldset class="devices"><legend class="sr">{{console_label}}</legend><div class="devices-row">{{choice}}</div></fieldset></form>
+    <div class="sky-stage"{{words}}>
+      <canvas role="img" aria-label="{{sky_label}}"></canvas>
+      {{land}}
+      <div class="sky-names"></div>
+      <div class="sky-near"><button type="button" data-near="0">{{sky_whole}}</button><button type="button" data-near="1.8" aria-label="{{sky_nearer}}">+</button><button type="button" data-near="0.5556" aria-label="{{sky_farther}}">−</button></div>
+      <div class="sky-panel" role="group" aria-live="polite" aria-label="{{sky_title}}" hidden></div>
+      <div class="sky-status" hidden><p>{{find_failed}}</p><button class="button" type="button">{{find_retry}}</button></div>
+    </div>
+  </section>
+  <section class="section" id="lists">
+    <div class="section-head"><h2>{{sky_lists}}</h2><p>{{sky_lists_text}}</p></div>
+    <nav class="devices" aria-label="{{sky_lists}}"><div class="devices-row">{{lists}}</div></nav>
+  </section>
+  <script type="module" src="{{root}}assets/sky.js"></script>

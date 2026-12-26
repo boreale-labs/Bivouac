@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Made for webOS 3.5.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6c8ca7bcb28acece645d5689442589e64ca549e9",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "crates/rusttwitch-webos/src/starfish.rs#L816"
+      }
+    ]
+  }
 }

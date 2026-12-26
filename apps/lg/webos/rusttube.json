@@ -20,5 +20,14 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Made for webOS 3.5.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d2027e56519651599c46a7538bda350fdb5e6c27",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "crates/rusttube-webos/src/sleep.rs#L178"
+      }
+    ]
+  }
 }

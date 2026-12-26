@@ -23,5 +23,21 @@
     "Tries the screensaver at once",
     "Can come back each time the TV starts"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "90666c19112ec77d6c2b1b84ae7db7d914285e92",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "frontend/views/MainPanel.js#L93"
+      },
+      {
+        "what": "services",
+        "where": "assets/apply.sh#L14"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9ea99ce84c14369963b85269377f7574e430f97e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/sysconf.c#L232"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

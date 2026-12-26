@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A Spotify Premium account",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "81c533f1ef61623360ea4fbe32cf29b4f2f3901f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/platform/platform_vita.c#L107"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

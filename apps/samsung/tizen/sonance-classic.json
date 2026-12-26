@@ -24,5 +24,17 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Its author has replaced it with Sonance 3.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d893cb37a274289c0a093a7fe1bf43f44166a51a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "js/player.js#L769"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

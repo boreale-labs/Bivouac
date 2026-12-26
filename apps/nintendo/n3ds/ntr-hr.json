@@ -19,5 +19,14 @@
       "kind": "cia"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "051578df2fce7243ddda2eb27475ea934d6843ba",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/menu/main_menu.c#L258"
+      }
+    ]
+  }
 }

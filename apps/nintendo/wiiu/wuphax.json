@@ -20,5 +20,14 @@
   ],
   "needs": "The HackMii installer",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f202c86a8f8c3595b15b1ed934e40520504066ce",
+    "changes": [
+      {
+        "what": "system",
+        "where": "wiiu/src/main.c#L254"
+      }
+    ]
+  }
 }

@@ -18,5 +18,14 @@
       "kind": "hbl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "33a5e0fe38175a342a3b479e7ad0b718742291e7",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L182"
+      }
+    ]
+  }
 }

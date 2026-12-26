@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "162ae0756544222f31fd574c7552a669d2aa9750",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/patches/ssl.cpp#L62"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

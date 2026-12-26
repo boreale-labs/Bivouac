@@ -17,5 +17,17 @@
       "file": "BGH.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a2e216a81840d195e0e652cb6e4d83a26a265b25",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "nx/main.c#L323"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

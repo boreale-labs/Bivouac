@@ -22,5 +22,17 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e33004870ed0b507172c3728a80bf10d90df70ef",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "PS2Recomp/ps2xRuntime/vita/k2/celosia_k2.c#L998"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

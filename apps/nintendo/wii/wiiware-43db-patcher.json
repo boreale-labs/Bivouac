@@ -22,5 +22,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "983f2c5467f7661161d6c36620f813a6ec3ae103",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/utils.c#L352"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

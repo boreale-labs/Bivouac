@@ -18,5 +18,21 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cbf5b2277a63f1454bfe07996bd9273409b5aa1d",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/sysconf_preserver.cpp#L68"
+      },
+      {
+        "what": "memory",
+        "where": "src/forwarder_patches.cpp#L23"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -16,7 +16,7 @@ PARTS = ("companions", "lab")
 SYSTEMS = ("windows", "macos", "linux", "android", "ios", "web", "board")
 COMMON = {"schema", "id", "name", "summary", "repository", "reviewed"}
 REQUIRED = {"companions": COMMON | {"serves", "files"}, "lab": COMMON | {"consoles", "missing", "quote", "source"}}
-FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns"}, "lab": REQUIRED["lab"] | {"works", "know", "warns"}}
+FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns", "category"}, "lab": REQUIRED["lab"] | {"works", "know", "warns", "category"}}
 LINES = {"features": 5, "works": 5, "missing": 5}      # at most, each a text to translate
 QUOTE = 200
 
@@ -66,6 +66,8 @@ def problems(part: str, name: str, sheet: object) -> list[str]:
         wrong.append("`goes_with` is a list of ids of homebrews")
     if "warns" in sheet and not sheets.warned(sheet["warns"]):
         wrong.append(f"`warns` is a list of {', '.join(sheets.WARNS)}, each once")
+    if "category" in sheet and sheet["category"] not in sheets.CATEGORIES:
+        wrong.append(f"`category` is one of {', '.join(sheets.CATEGORIES)}")
     if part == "companions" and (not isinstance(sheet["files"], list) or not sheet["files"] or not all(good(file) for file in sheet["files"])):
         wrong.append(f"`files` is a list of {{runs_on, file}}: `runs_on` is {', '.join(SYSTEMS)}; `file`, a pattern, is left out when no file is published")
     return wrong

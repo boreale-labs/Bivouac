@@ -23,5 +23,14 @@
     "sources",
     "channels"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "222feb12c495a903987a2bd8dda9dd3e7972e0a1",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "js/app.js#L3701"
+      }
+    ]
+  }
 }

@@ -22,5 +22,21 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bc64e0eec761ef1bed72cbdc173a14771d3c37f8",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.c#L2273"
+      },
+      {
+        "what": "memory",
+        "where": "source/iospatch.c#L38"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

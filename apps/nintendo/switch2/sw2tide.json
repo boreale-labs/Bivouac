@@ -17,5 +17,14 @@
       "file": "sw2tide.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "17f4da923161e8c37dbd11915cf9915882032419",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/outvol.c#L48"
+      }
+    ]
+  }
 }

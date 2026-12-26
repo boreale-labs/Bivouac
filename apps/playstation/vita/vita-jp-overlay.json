@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Wi-Fi, and a jiten.moe or jpdb.io key",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "0b5fa950c8dc1e8477934634214d4a9ffd1ab010",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/display.c#L146"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

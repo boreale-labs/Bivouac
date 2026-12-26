@@ -52,6 +52,12 @@
   ],
   "touches": {
     "read": "7e3d68a54c61c1414c599bcd585b030d0570d2e1",
+    "changes": [
+      {
+        "what": "clocks",
+        "where": "sysmodule/src/clock_manager.cpp#L201"
+      }
+    ],
     "listens": {
       "how": "no"
     }

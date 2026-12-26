@@ -20,5 +20,14 @@
     }
   ],
   "needs": "A Spotify account",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "83cdfd7a53c45504e5e935ddc9d1ef5ab294e80a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/main.c#L231"
+      }
+    ]
+  }
 }

@@ -22,5 +22,17 @@
     "Reads up to four wired controllers",
     "Reads up to four wireless Xbox 360 controllers"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "18b4247a5e634ca68c573d8cd47431499a67e398",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L35"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

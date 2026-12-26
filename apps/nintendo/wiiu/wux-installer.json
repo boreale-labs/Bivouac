@@ -21,5 +21,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6bd337bef344526e6dbe58f6957bccd1bc5872e2",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/menu/InstallWindow.cpp#L640"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,14 @@
     }
   ],
   "know": "Its author points to the newer version, built into Aroma.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6fa1a45d6899b1d0eb8c78cd1356a3445cbecd94",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/mykernel/kernel_utils.c#L147"
+      }
+    ]
+  }
 }

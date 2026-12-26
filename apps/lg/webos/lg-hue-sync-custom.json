@@ -20,5 +20,14 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "04154fcb2c620998f051bae45de4b7ec6e51be22",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "scripts/ipk/install-daemon.sh#L31"
+      }
+    ]
+  }
 }

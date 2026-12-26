@@ -24,5 +24,17 @@
       }
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "84f59fa9c9fc3f9ac281d3dda2b58c3852d79cf7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "trace.c#L3451"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

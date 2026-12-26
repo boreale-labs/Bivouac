@@ -23,5 +23,14 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "aff48d685374918b54a2c4e1fbd105fa5d80f801",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "wiiu/source/console.cpp#L221"
+      }
+    ]
+  }
 }

@@ -33,6 +33,12 @@
   ],
   "touches": {
     "read": "dfc17b2dd39cf7e1019f1ccc07c9e0353dc089f3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/hooks.c#L538"
+      }
+    ],
     "listens": {
       "how": "no"
     }

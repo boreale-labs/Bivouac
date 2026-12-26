@@ -16,5 +16,17 @@
     }
   ],
   "needs": "The game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "28cf971d9236b81ca978fad783bcd4719822b0f3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "wiiu_plugin/src/main.cpp#L626"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

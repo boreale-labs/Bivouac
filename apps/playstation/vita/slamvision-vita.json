@@ -21,5 +21,17 @@
   "warns": [
     "channels"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3dfd9eac8b6515709232c2c670c04327bdbc3d31",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/hd.c#L386"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -40,5 +40,21 @@
   "shots": [
     "assets/screenshots/gestures.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "781a88c30d4b0f12a9a1cad08234b62e9546a98b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "crates/magic-mapper-runtime/src/store.rs#L398"
+      },
+      {
+        "what": "settings",
+        "where": "crates/magic-mapper-webos/src/actions.rs#L38"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

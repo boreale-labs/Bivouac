@@ -18,5 +18,14 @@
       "kind": "hbl"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6eaf5a79eb28ae3132cd812d1e9aa57e19b3d9ad",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/virtualpath.c#L252"
+      }
+    ]
+  }
 }

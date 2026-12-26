@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6355250b2ecbea120dac7460f392d69774511291",
+    "changes": [
+      {
+        "what": "system",
+        "where": "console/CafeAuLait.cpp#L110"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

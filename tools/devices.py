@@ -43,14 +43,17 @@ DRAWN = {
 # A console that has no drawing yet: a screen and two sticks.
 OTHER = f'<path {BODY} d="M12 13h40c6 0 9 6 9 13s-3 14-9 14H12c-6 0-9-7-9-14s3-13 9-13Z"/><path {SCREEN} d="M17 17h30v19H17z"/>' + sticks((10, 26, 2.5), (54, 26, 2.5))
 
+# All of them at once, where a choice may be left open.
+ALL = f'<path {BACK} d="M4 17h20a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V20a3 3 0 0 1 3-3Z"/><path {BODY} d="M23 5h38v26H23z"/><path {SCREEN} d="M26 8h32v20H26z"/><path {BACK} d="M38 31h8v7h7v2H31v-2h7z"/><path {SCREEN} d="M5 21h14v15H5z"/>'
+
 # The catalogue's shelves. A maker's name is the same in every language; the televisions have a text.
 FAMILIES = (("Nintendo", ("switch", "switch2", "n3ds", "nds", "wiiu", "wii")), ("PlayStation", ("ps3", "ps4", "ps5", "psp", "vita")), ("Xbox", ("xbox", "xbox360", "xboxone")), ("", ("webos", "tizen")))
 SHOWN = 4                   # icons on a console's card
 
 
-def symbols() -> str:
-    """The drawings, once in a page that shows them."""
-    inside = "".join(f'<symbol id="dv-{key}" viewBox="0 0 64 42">{DRAWN.get(key, OTHER)}</symbol>' for key in CONSOLES)
+def symbols(*more: str) -> str:
+    """The drawings, once in a page that shows them; `all` is one more."""
+    inside = "".join(f'<symbol id="dv-{key}" viewBox="0 0 64 42">{ALL if key == "all" else DRAWN.get(key, OTHER)}</symbol>' for key in (*more, *CONSOLES))
     return f'<svg class="defs" width="0" height="0" aria-hidden="true"><defs>{inside}</defs></svg>'
 
 

@@ -38,6 +38,12 @@
   "shots_elsewhere": "https://github.com/MoHadiShibli/remotePad-ng#readme",
   "touches": {
     "read": "ab0a2654f0b127829e4fed153d62da665dc32179",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L260"
+      }
+    ],
     "listens": {
       "how": "open",
       "where": "src/pad/ws.c#L852"

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Never use it together with Vita Turbo Storage.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "333bbac0ce275f8a5df2ee9fbb191931a73677cf",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kernel/hud.c#L223"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -21,5 +21,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Unofficial, and tested on a single TV with Tizen 9.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4dae3196c7adbdb775e536e11c85f7be662b3e16",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "kodi-service.js#L448"
+      }
+    ]
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6928ca8a76fafdf3ff5b57ee771be863d6cd85d0",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/netconfig.c#L35"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

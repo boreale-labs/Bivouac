@@ -22,5 +22,17 @@
     "firmware",
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "06fc5ee9bc507c5574d59270d890fc3d5af8b03e",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/IOSPatcher.c#L387"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

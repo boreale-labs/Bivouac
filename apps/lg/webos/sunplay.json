@@ -20,5 +20,17 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "A test version.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "26df9d8038a527bf61cd83dd19803875769b2a77",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "app/js/luna.js#L166"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

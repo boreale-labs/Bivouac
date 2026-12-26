@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e4ed7faebdab85504eb0fc3ac59f3e78f0e211a8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Source/WiiU/Plugin/src/pad_audio.cpp#L60"
+      }
+    ]
+  }
 }

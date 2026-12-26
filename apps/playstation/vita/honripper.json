@@ -21,5 +21,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c8f3737bd2a0e2f69234f6fdb72d8f835f877a9d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "HonRipper.c#L120"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

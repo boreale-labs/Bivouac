@@ -20,5 +20,17 @@
     }
   ],
   "know": "Its author calls it experimental, with the dangers of overclocking.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cc0b1d0b3ae25b4301c0ddc1a0a624612e2a6115",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "LOLIcon.c#L590"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

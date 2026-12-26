@@ -27,5 +27,21 @@
     "Another action when a button is held",
     "Also works for the buttons that turn the TV on"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fca03ae8c8b18767ba7f721e7cb74f681b0b884b",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/service.js#L265"
+      },
+      {
+        "what": "settings",
+        "where": "daemon/lginputmapperd.c#L1907"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

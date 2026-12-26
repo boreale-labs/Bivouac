@@ -30,5 +30,17 @@
       "source": "https://github.com/devnoname120/vitastream/blob/e77a34f1eaef6c5874c36e693356f74bba32b553/README.md?plain=1#L3"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e77a34f1eaef6c5874c36e693356f74bba32b553",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L903"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
