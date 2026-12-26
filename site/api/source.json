@@ -115,7 +115,7 @@
   },
   "pictures": {
    "type": "string",
-   "description": "Where the pictures' paths start, from this file; its own folder when absent"
+   "description": "Where the pictures' paths start: a folder from this file, or the whole https address of one on another host; its own folder when absent"
   }
  }
 }

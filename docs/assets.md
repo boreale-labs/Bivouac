@@ -23,9 +23,9 @@ its own.
 - **The camp without internet** keeps the icons of its homebrews in the browser, and **the postcard** draws them on a
   canvas. Both read them as another site's: GitHub Pages answers `Access-Control-Allow-Origin: *`, and the
   publication checks that it still does.
-- **`api/1/source.json`** still gives `pictures` as `../../pictures/`, in the website: a Lantern Bridge takes a
-  source's pictures from the source's own site only. The website keeps a copy of `pictures/` for it until Bridges
-  accept another one; then `source.json` names this address and the copy goes.
+- **`api/1/source.json`** gives this address as `pictures`: an app or a Lantern Bridge that reads the source takes
+  the icons and the captures from here. The website has no copy of them. A reader from before a source could name
+  another host (a Lantern Bridge older than 2026-12-26) finds no picture and shows the homebrew without one.
 
 A link shared before 2026-12-27 keeps working: its preview is read again from the sheet, which names the new address.
 A service that kept the old address of the picture itself (`bivouac.boreale.dev/share/<id>.jpg`) finds nothing there:

@@ -337,20 +337,14 @@ def alternates(site: boreale.Site, path: str) -> str:
     return "\n".join([*lines, f'<link rel="alternate" hreflang="x-default" href="{site.address("en-US", path)}">'])
 
 
-KEPT = True                 # the site's own pictures/, beside source.json: see pictures()
-
-
 def pictures(out: Path, index: dict, data: Path, held: dict | None) -> set:
     """The icons and captures the index names: only those that are in `data` and that `held`, the have.json of where
     they are served (docs/assets.md), says are published. One that is not is not shown. The ids of the homebrews
     whose shared link has its picture there. Without `held`, all of `data` is taken as published.
 
-    The pages take them from there. The copies in pictures/ are for the Bridges that read a source's pictures
-    beside its source.json and nowhere else: they go, with KEPT, once source.json says the new address and those
-    Bridges were updated (own_source.publish)."""
-    paths = assets.published(index, data, held)
-    if KEPT:
-        assets.copy(out, paths, data)
+    The pages take them from there, and api/1/source.json names that address (own_source.publish): the site has
+    none of its own."""
+    assets.published(index, data, held)
     return {app["id"] for app in index["apps"]} if held is None else assets.shared(held)
 
 

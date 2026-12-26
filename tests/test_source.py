@@ -174,14 +174,7 @@ class Own(unittest.TestCase):
             # Each text once, a homebrew of two consoles in both, and nothing for a text that stays as it is.
             self.assertEqual(read("text/fr/sheets-switch.json"), {"schema": 1, "texts": {"Lights": "Éclaire", "Glows": "Luit", "Tells the tide": "Dit la marée"}})
             self.assertEqual(read("text/fr/sheets-wiiu.json"), {"schema": 1, "texts": {"Lights": "Éclaire", "Glows": "Luit"}})
-            self.assertEqual(read("text/fr/app/lamp.json")["texts"], read("text/fr/sheets-wiiu.json")["texts"])
-            self.assertEqual(source.Check(folder).run().wrong, [])
-
-    def test_the_texts_of_each_homebrew_can_be_left_out(self):
-        with tempfile.TemporaryDirectory() as folder:
-            source.write(Path(folder), {"id": "org.example", "name": "A", "about": "B", "home": "https://example.org/"}, *self.sheets(), "2026-12-26", each=False)
-            self.assertFalse((Path(folder) / "text/fr/app").exists())
-            self.assertTrue((Path(folder) / "text/fr/sheets-switch.json").exists())
+            self.assertFalse((Path(folder) / "text/fr/app").exists())                # No file for each homebrew.
             self.assertEqual(source.Check(folder).run().wrong, [])
 
     def test_texts_that_are_not_texts_are_refused(self):

@@ -117,25 +117,23 @@ def weight(out: Path) -> tuple:
     """(errors, warnings, a line that says it): what the site's files weigh and how many they are, what they would be
     with AIM homebrews like these, how many more it has room for, and what a language's own sheets cost.
     The archive sent to Pages adds up to a kilobyte to each file and is compressed: neither is the published site."""
-    total, files, grows, growing, pictures, pages, paged = 0, 0, 0, 0, 0, 0, 0
+    total, files, grows, growing, pages, paged = 0, 0, 0, 0, 0, 0
     for folder, _, names in os.walk(out):
         parts = Path(folder).relative_to(out).parts
         inside = parts[1:] if parts and any(parts[0] + "/" == boreale.folder(code) for code in build_site.CODES) else parts
         for name in names:
             size = os.path.getsize(os.path.join(folder, name))
             total, files = total + size, files + 1
-            if inside[:1] == ("pictures",):
-                pictures, growing = pictures + size, growing + 1
-            elif inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json", "risks.json") or name.startswith("sitemap"):
+            if inside and inside[0] in GROWS and not (inside[0] == "apps" and inside[-1] != "all" and name in ("index.html", "feed.xml")) or name in ("texts.json", "found.json", "risks.json") or name.startswith("sitemap"):
                 grows, growing = grows + size, growing + 1
                 # The pages there are thousands of, written in each language that has its own (site_parts.SHARED).
                 if inside[:1] in (("app",), ("author",)) and name == "index.html":
                     pages, paged = pages + size, paged + 1
     count = len(list((out / "app").iterdir()))
     more, own = max(0, AIM - count), len(build_site.CODES) - len(site_parts.SHARED)
-    each, then = grows / count, total + (grows + pictures) / count * more
-    room = max(0, int((LIMIT * STOPPED - total) / ((grows + pictures) / count)))
-    line = (f"{total / 1e6:.0f} MB in {files} files for {count} homebrews, {each / 1024:.0f} KB each and {pictures / count / 1024:.0f} KB of pictures, in {growing / count:.0f} files; "
+    each, then = grows / count, total + grows / count * more
+    room = max(0, int((LIMIT * STOPPED - total) / (grows / count)))
+    line = (f"{total / 1e6:.0f} MB in {files} files for {count} homebrews, {each / 1024:.0f} KB each, in {growing / count:.0f} files; "
             f"with {AIM}, {then / 1e6:.0f} MB in {files + round(growing / count * more)} files, of the {LIMIT / 1e6:.0f} MB GitHub Pages takes; room for {room} more before {STOPPED:.0%}; "
             f"{own} languages have sheets of their own, {pages / own / count / 1024:.1f} KB and {paged / own / count:.1f} files a homebrew for each")
     errors, warnings = [], []
