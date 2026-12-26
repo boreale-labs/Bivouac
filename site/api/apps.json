@@ -190,7 +190,7 @@
     },
     "feed": {
      "type": "string",
-     "description": "Its releases, in Atom",
+     "description": "Its releases, in Atom: the feed GitHub publishes for its repository",
      "pattern": "^https://"
     },
     "badge": {

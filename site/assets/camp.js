@@ -489,11 +489,11 @@
         if (error.name !== "AbortError") button.closest("p").replaceChildren(element("code", "", url));
       }
     },
-    // The feeds of the camp, as every feed reader takes a list of them.
+    // The feeds of the camp, as every feed reader takes a list of them: each project's releases, where GitHub publishes them.
     opml: () => {
-      const names = new Map(Object.keys(read().apps).filter((key) => rows.has(key)).map((key) => [rows.get(key).id, rows.get(key).name]));
+      const names = new Map(Object.keys(read().apps).filter((key) => rows.has(key)).map((key) => [rows.get(key).id, rows.get(key)]));
       const base = new URL(home, location.href).href;
-      const lines = [...names].map(([id, name]) => `<outline type="rss" text="${escape(name)}" xmlUrl="${base}app/${id}/feed.xml" htmlUrl="${base}app/${id}/"/>`);
+      const lines = [...names].map(([id, { name, repo }]) => `<outline type="rss" text="${escape(name)}" xmlUrl="https://github.com/${escape(repo)}/releases.atom" htmlUrl="${base}app/${id}/"/>`);
       const link = document.createElement("a");
       link.href = URL.createObjectURL(new Blob([`<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0"><head><title>Bivouac</title></head><body>\n${lines.join("\n")}\n</body></opml>\n`], { type: "text/x-opml" }));
       link.download = "bivouac.opml";

@@ -2,6 +2,8 @@
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -439,6 +441,18 @@ class Site(Building):
             self.assertEqual(page.count(f' id="{name}"'), 1, name)
         for name in re.findall(r'<li><a href="#([\w-]+)"', page):
             self.assertIn(f'<details class="leaf" id="{name}"', page)
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js is not there")
+    def test_the_old_feed_of_a_homebrew_leads_to_its_sheet(self):
+        """lost.js, as the page runs it: the address of a feed that is gone goes to the sheet, in its language, and no other does."""
+        run = ("const went = []; globalThis.sessionStorage = { setItem() {} }; globalThis.document = { documentElement: { removeAttribute: (name) => went.push(name) } };"
+               "globalThis.location = { pathname: process.argv[2], replace: (where) => went.push(where) };"
+               "(0, eval)(require('node:fs').readFileSync(process.argv[1], 'utf8')); console.log(JSON.stringify(went));")
+        went = lambda path: json.loads(subprocess.run(["node", "-e", run, str(ROOT / "site" / "assets" / "lost.js"), path], capture_output=True, text=True, check=True).stdout)   # noqa: E731
+        self.assertEqual(went("/app/lamp/feed.xml"), ["data-lost", "/app/lamp/"])
+        self.assertEqual(went("/Bivouac/fr/app/lamp/feed.xml"), ["data-lost", "/Bivouac/fr/app/lamp/"])
+        for path in ("/feed.xml", "/apps/switch/feed.xml", "/app/lamp/", "/app/lamp/sheet.json.gz"):
+            self.assertEqual(went(path), [], path)
 
     def test_a_lost_page_searches_from_the_address(self):
         out = self.build(app())

@@ -183,8 +183,6 @@ class Told(Building):
         ids = lambda path: [entry.findtext(f"{ATOM}id").partition("bivouac/")[2] for entry in xml.parse(out / path).getroot().iter(f"{ATOM}entry")]   # noqa: E731
         self.assertEqual(ids("feed.xml")[:4], ["arrived/all/2026-12-24", "torch/risk/2026-12-24/crash", "level/all/2026-12-23", "torch/left/2026-12-23"])
         self.assertEqual([one for one in ids("apps/switch/feed.xml") if "torch" in one or "level" in one], [])
-        self.assertIn("torch/level/2026-12-23", ids("app/torch/feed.xml"))
-        self.assertFalse([one for one in ids("app/lamp/feed.xml") if "arrived" in one])
 
     def test_a_sheet_names_its_games(self):
         page = self.sheet(app(games=[{"game": "Q42", "name": "Dawn & <co>", "kind": "engine", "url": atlas.address("Q42")}]), "fr")

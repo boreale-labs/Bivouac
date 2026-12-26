@@ -51,7 +51,7 @@ import sheet_page  # noqa: E402
 import sky_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
-from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, by_popularity, categories, day, form, lately, listing, lit, number, on, text  # noqa: E402
+from site_parts import CLOSEST, CONSOLES, GITHUB, MARKED, by_popularity, categories, day, followed, form, lately, listing, lit, number, on, text  # noqa: E402
 
 SITE = ROOT / "site"
 SCHEMA = 1
@@ -352,16 +352,14 @@ def sheets_once(part: tuple) -> set:
     for app in index["apps"][slice(*part)]:
         path = f"app/{app['id']}/"
         (out / path).mkdir(parents=True, exist_ok=True)
-        # The authors write their notes in one language: a feed in each would say the same.
-        (out / path / "feed.xml").write_text(releases.feed(site, [app], "en-US", catalog, {}, f"{path}feed.xml", path, f"{app['name']} · Bivouac", changes=index["journal"]["changes"]), encoding="utf-8")
-        parts = sheet_page.rest(app, index, once.EVERY, words, once.HOME, site.url, releases.address(f"{site.url}{path}feed.xml", words))
+        parts = sheet_page.rest(app, index, once.EVERY, words, once.HOME, site.url, releases.address(followed(app), words))
         rest = fill(template("rest.html"), ChainMap({**parts, "home": once.HOME, "root": once.ROOT}, words))
         lists.write_small(out / path / "sheet.json.gz", {"land": art.land(app["id"], lit(app)), "top": {name: linked(parts[name]) for name in sheet_page.TOP if parts[name]}, "rest": linked(rest), "said": sheet_page.told(app, index, known)})
     return words.used
 
 
 def written_once(out: Path, index: dict, site: boreale.Site, catalog: dict, known: dict, run=map) -> set:
-    """What every language shares (once.py): the rest of each sheet, its feed and the rows of the lists; the keys of the texts they ask for.
+    """What every language shares (once.py): the rest of each sheet and the rows of the lists; the keys of the texts they ask for.
     `run` is map, or one that works side by side: the sheets are the long part, some for each process (it reads WORK)."""
     words = once.Words(catalog)
     linked = lambda html: site.links_out(f"<main>{html}").removeprefix("<main>")   # noqa: E731
@@ -458,8 +456,8 @@ def in_language(language: str) -> None:
         path, summary, title = f"app/{app['id']}/", words.get(app["summary"], app["summary"]), f"{app['name']} · Bivouac"
         write("sheet", path, lambda home: sheet_page.page(app, index, language, catalog, words, home),
               title, f"{summary}. {', '.join(CONSOLES[one['console']] for one in app['files'])}.",
-              # Its feed and its facts for search engines are in English whatever the page: they are said once.
-              extra="" if folder(language) else releases.discover(up(path), f"{path}feed.xml", title) + open_data.program(app, summary, language, catalog, site),
+              # Its project's feed and its facts for search engines are the same whatever the page: they are said once.
+              extra="" if folder(language) else releases.discover("", followed(app), f"{app['name']} · GitHub") + open_data.program(app, summary, language, catalog, site),
               image=share.meta(site, app) if app["id"] in shared else "")
 
 

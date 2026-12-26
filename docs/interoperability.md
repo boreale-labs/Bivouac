@@ -32,9 +32,10 @@ Atom, sixty entries at most: each release, with its author's words, each risk ne
 |---|---|
 | `<site>feed.xml` | everything |
 | `<site>apps/<console>/feed.xml` | a console: `switch`, `switch2`, `n3ds` (3DS), `nds` (DS), `wiiu`, `wii`, `ps3`, `ps4`, `ps5`, `psp`, `vita`, `xbox`, `xbox360`, `xboxone` (Xbox One and Series), `webos` or `tizen` |
-| `<site>app/<id>/feed.xml` | one homebrew, in English only: what it tells is its author's own words |
 
-With a language's folder first (`<site>fr/feed.xml`), the first two in that language.
+With a language's folder first (`<site>fr/feed.xml`), in that language.
+
+One homebrew has no feed here: GitHub publishes one for every repository, `https://github.com/<owner>/<name>/releases.atom`, with each release in its author's own words. A sheet gives that address under "Follow its releases", the light list in `addresses.feed`, and the file My camp makes for a feed reader (OPML) holds one for each homebrew of the camp. What Bivouac adds, the risks and the levels, is in the feeds above and in `changes.json`.
 
 ## The badges
 

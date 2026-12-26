@@ -48,7 +48,7 @@ def rows(index: dict, console: str, catalog: Words) -> list:
     for app in by_popularity(apps):
         file = newest(app, console)
         facts = {
-            "id": app["id"], "name": app["name"], "version": file["version"], "category": app["category"], "words": english(app),
+            "id": app["id"], "name": app["name"], "repo": app["repository"]["name"], "version": file["version"], "category": app["category"], "words": english(app),
             "date": file["date"], "downloads": (app.get("life") or {}).get("downloads"), "state": STATES.get(file["status"]), "level": rank(app), "grade": quality.grade(app), "depth": order(app), "rising": rising(app),
             "reach": (app.get("touches") or {}).get("reach"), "rivals": apart[app["id"]], "model": (file.get("model") or {}).get("name"), "only": (file.get("model") or {}).get("how") == "only", **relations_page.after(app, names),
         }
