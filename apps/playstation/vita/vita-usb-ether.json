@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A USB network adapter with an RTL8152 chip",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "ee688105c0e68b3cf359c8b289ee418edcc04e56",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ether-enabler.c#L58"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

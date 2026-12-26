@@ -29,5 +29,17 @@
     "Keeps a profile for each game",
     "Shows load, frame rate and battery"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9a47b0eb22c60bdbddd8c7b5c9f1218c7e8a3037",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L307"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

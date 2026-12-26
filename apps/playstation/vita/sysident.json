@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "d2180bea7e9455155e57dcca74fa1083ee99b1d5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "SysidentKernel/src/main.c#L26"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

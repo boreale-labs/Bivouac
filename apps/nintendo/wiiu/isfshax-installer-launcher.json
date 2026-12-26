@@ -23,5 +23,17 @@
     "firmware"
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "27c6edbfbd21e660df8de6fb716fcb7dec398950",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/app/fw_img_loader.cpp#L59"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

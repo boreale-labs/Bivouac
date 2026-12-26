@@ -18,5 +18,17 @@
       "kind": "wad"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8f30a7ef20321ea8b537d8f85c24ae2d30bf9bc5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.cpp#L112"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

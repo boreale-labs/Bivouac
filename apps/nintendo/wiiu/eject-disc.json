@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a68f2df9443110ba5781232bcf3e9ada651adc0e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.cpp#L121"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "699888c74fa38ace0acfb149091d7cd4d895fccd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "RiiStreamPlugin/src/function_patcher.cpp#L134"
+      }
+    ]
+  }
 }

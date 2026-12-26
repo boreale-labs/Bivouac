@@ -20,5 +20,17 @@
     }
   ],
   "needs": "A computer that runs its helper program",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "1a10b430b84a4364f6c5579c3e1e16a942eb36c6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kakehashi-vita/capture/buttons.c#L57"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

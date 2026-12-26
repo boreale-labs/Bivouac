@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "08000e40c93fb7704431bbafbb71efdbd4f19bf1",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/storage/mcard.c#L913"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

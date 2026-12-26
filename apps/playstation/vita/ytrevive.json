@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The official YouTube app, version 2.30",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "576dd48df6c69d66ef68d0c1160795147b3b8240",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/src/main.c#L195"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

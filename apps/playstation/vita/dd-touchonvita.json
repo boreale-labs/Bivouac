@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Darkest Dungeon, version PCSE00919",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "28fabbb71e5f2ad42f22cbf4cfbfc22dce224125",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/plugin.c#L1589"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

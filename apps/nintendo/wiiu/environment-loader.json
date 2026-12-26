@@ -19,5 +19,17 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ed5bdca3b9e114dbb18488dda0580059bca13135",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/kernel.cpp#L10"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

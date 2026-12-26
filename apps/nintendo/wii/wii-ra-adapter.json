@@ -19,5 +19,12 @@
     }
   ],
   "needs": "An ESP32-S3 board on a USB port",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f88be3257aa87dd168cb55447c74f936ffa372c7",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

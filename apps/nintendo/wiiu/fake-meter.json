@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An Android phone",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "701ce5f0eb220c848941e9ad850361ce20b65b8b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/src/main.c#L233"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -34,5 +34,18 @@
       "source": "https://github.com/Simon34545/lginputhook/blob/a607900118e088208f83f0f0c7a5a5b922092594/README.md?plain=1#L4"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a607900118e088208f83f0f0c7a5a5b922092594",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "service/service.js#L48"
+      },
+      {
+        "what": "memory",
+        "where": "service/service.js#L81"
+      }
+    ]
+  }
 }

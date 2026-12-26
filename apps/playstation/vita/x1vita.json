@@ -18,5 +18,17 @@
       "kind": "skprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f0f2ec988e0dd6f9b688cb0849eac766607b0135",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/bluetooth.c#L74"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

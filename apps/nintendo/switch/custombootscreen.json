@@ -20,6 +20,12 @@
   "reviewed": "2026-12-25",
   "touches": {
     "read": "9eccdbc56625b9c72a6831a4310e3403c6a5b9bf",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "source/app/apply.cpp#L62"
+      }
+    ],
     "listens": {
       "how": "no"
     }

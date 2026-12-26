@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "49e1d0dd48e1a4610f67f71167168c88cc890bd2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/usb_input.cpp#L337"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -23,5 +23,17 @@
     "firmware"
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d3e801fffd3a1d3c4d336b5c112d861dca69ff9f",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/InstallerService.cpp#L489"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

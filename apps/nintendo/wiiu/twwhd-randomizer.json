@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7de4b42221542b8e0d769c4a73180cfd32383971",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "platform/channel.cpp#L185"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

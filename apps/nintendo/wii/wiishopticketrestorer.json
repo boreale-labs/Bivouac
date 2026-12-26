@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4fea19189d9c2b4e9f79275d8c7759b3466d7947",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/main.cpp#L108"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

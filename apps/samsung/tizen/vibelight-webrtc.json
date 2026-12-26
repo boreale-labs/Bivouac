@@ -24,5 +24,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Very experimental, says its author, who advises VibeLight-Tizen instead.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bb8341d96b67cb40905250f343b3559d7b2a8730",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "client/gateway/src/stream-overlay.mjs#L266"
+      }
+    ]
+  }
 }

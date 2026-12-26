@@ -18,5 +18,17 @@
       "kind": "wps"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ad992a1a3a0fde374f4d65cbf0aae23a36797b7a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "sd-bgm/src/main.cpp#L163"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -21,5 +21,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bcc18d52ff0bca4a10f203ac858ba3080f397da6",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "main.cpp#L75"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

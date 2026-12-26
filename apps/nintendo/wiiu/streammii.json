@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f9cd7610fb0d5734c4e07a98598a0c4599c73495",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/hook.cpp#L38"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

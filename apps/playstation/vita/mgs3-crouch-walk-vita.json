@@ -20,5 +20,17 @@
   ],
   "needs": "Metal Gear Solid HD Collection, EU version 1.00",
   "know": "Its author only tried it in the Vita3K emulator.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "68a5c3c6acb44a88890650f767d271570a350895",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/main.c#L228"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

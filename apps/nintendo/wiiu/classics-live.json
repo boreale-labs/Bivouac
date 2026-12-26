@@ -19,5 +19,17 @@
     }
   ],
   "needs": "An account with the service",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5b0a0acdd5aeaeefb60bd7803f7f3cbb414e26b3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.cpp#L278"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
   ],
   "needs": "The game and copies of your own figures",
   "know": "Work in progress",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a6193755f35bfaa60e6107b365e053d81f7fb8fe",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/nsyshid.cpp#L610"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

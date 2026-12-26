@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The ARK custom firmware",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "efee50419228718da064c5fd0670387c2b605bd4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "kern/HighMem.c#L83"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

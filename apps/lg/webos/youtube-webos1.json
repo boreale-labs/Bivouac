@@ -20,5 +20,17 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Install the second file of the release too, YouTube AdFree Compat, and open that one.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7ebbd38026e9c6588982a3dcc468dc8bef8e3bc3",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "workarounds/2026-11/setup.sh#L16"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

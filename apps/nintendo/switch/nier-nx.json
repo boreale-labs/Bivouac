@@ -21,5 +21,14 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bae7bf5e0eb1a9b04020c3d56f5f5ef8c99d46c7",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "sdk/src/core/threading_switch.cpp#L862"
+      }
+    ]
+  }
 }

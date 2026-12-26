@@ -19,5 +19,17 @@
     }
   ],
   "know": "The service is in beta",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c31a12778d5c8520751502e3205ce50c2c708acc",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.cpp#L109"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,14 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d56b28841e7f925642a9e8a9a48500cac08afee5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "wiiu/input-plugin/src/injection.cpp#L269"
+      }
+    ]
+  }
 }

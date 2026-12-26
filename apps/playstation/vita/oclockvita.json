@@ -18,5 +18,17 @@
       "kind": "suprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "63aa0442685a45c99bee433c6242032008aec740",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "oclockvita.c#L168"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

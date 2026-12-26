@@ -22,5 +22,17 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9d37216d870c8edc56f3a5df835b3b16d309bdac",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/src/menu/menu_platform.cpp#L148"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

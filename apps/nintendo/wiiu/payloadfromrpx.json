@@ -19,5 +19,17 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "38f42c21cc226b6ef0aae2a7290c9adf26c95021",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/gx2sploit.cpp#L139"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

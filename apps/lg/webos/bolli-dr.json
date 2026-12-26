@@ -20,5 +20,21 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "Its interface is in Danish.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a7ac027ec971ad9e9eb9b58af22eaf987806907f",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "src/dr/api/roots.ts#L95"
+      },
+      {
+        "what": "services",
+        "where": "apps/bolli-dr/roots/add-roots.sh#L32"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

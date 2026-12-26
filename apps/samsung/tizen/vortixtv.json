@@ -26,5 +26,14 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "87776351ab75bcf9c626200fe3c9c01aa2173e58",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/04-favorites-dvr-osd.js#L3399"
+      }
+    ]
+  }
 }

@@ -37,6 +37,12 @@
   ],
   "touches": {
     "read": "3e38d7d8313fc20bca543f9aa1b3bd90d62f0e18",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.c#L87"
+      }
+    ],
     "listens": {
       "how": "no"
     }

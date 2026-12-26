@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "420553eba9642f7fe72d2c2d669f9597e68e780b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/plugin.c#L198"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,14 @@
   ],
   "needs": "A backup of that console and its keys",
   "know": "Its author recommends vWii Decaffeinator instead",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ed969d936a6775b94255a9fa784a2f77a2201aa6",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/utils/fsutils.c#L213"
+      }
+    ]
+  }
 }

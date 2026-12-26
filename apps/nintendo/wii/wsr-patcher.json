@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Your own disc of the game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "707b218d9885caef95c49acd350048ac3a51edf3",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "main.cpp#L114"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

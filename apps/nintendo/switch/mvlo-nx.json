@@ -20,5 +20,17 @@
   "warns": [
     "borrowed"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fad77b0a0fa934d630176f95c5cc011bb0d4684e",
+    "changes": [
+      {
+        "what": "shortcut",
+        "where": "source/nx_tile.cpp#L910"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

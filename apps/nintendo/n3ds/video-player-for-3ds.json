@@ -19,5 +19,14 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ebf2b9ad08b8a6a6b26945ae84f1ef8dc6a54197",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/system/util/hw_config.c#L81"
+      }
+    ]
+  }
 }

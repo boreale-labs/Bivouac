@@ -22,5 +22,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0618ec06e5f288f59ba80d20c6ddfefbbdf3e4cb",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/patcher.c#L53"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

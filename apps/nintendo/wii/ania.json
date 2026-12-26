@@ -19,5 +19,18 @@
     }
   ],
   "needs": "The game",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "e0837373dc9e60599ec78d3c8662480584344384",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "aw/source/nand.c#L543"
+      },
+      {
+        "what": "memory",
+        "where": "aw/source/iospatch.c#L82"
+      }
+    ]
+  }
 }

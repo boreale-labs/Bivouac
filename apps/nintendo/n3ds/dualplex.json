@@ -21,5 +21,12 @@
   ],
   "needs": "A Plex server",
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2e0d0594f931f55c46d4b32d35f377d3b9266818",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

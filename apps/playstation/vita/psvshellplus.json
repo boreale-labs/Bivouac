@@ -20,5 +20,17 @@
     }
   ],
   "know": "Not to be used with the original PSVshell.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b70f1c7fe78882ff1327d50ccd703b0ea429076e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "PSVshellPlus_Kernel/main.c#L153"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

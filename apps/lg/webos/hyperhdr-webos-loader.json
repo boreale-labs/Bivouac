@@ -30,5 +30,17 @@
       "source": "https://github.com/webosbrew/hyperhdr-webos-loader/blob/5eab12da5a5bbe2f8e54dff33f4471fe47f51e03/README.md?plain=1#L1"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "5eab12da5a5bbe2f8e54dff33f4471fe47f51e03",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "frontend/views/MainPanel.js#L234"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

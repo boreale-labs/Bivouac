@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The YouTube application of the console",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "af11acaa8c83729aa68f54ed96b9a1ad35897e26",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.cpp#L87"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

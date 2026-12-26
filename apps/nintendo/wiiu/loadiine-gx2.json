@@ -21,5 +21,14 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2ae7fe4feaad633696149edcbcf3caa7f1eaeb1a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "installer/kexploit.c#L157"
+      }
+    ]
+  }
 }

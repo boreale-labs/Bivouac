@@ -20,5 +20,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "99db706d860f7126b0b8b6ac1f5a5bbf960055f8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "NetStream-DE/download_enabler.cpp#L140"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -25,5 +25,14 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "Its author calls it a proof of concept: do not expect it to run smoothly.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1174dd5de0ae18e0b3799b67d630e2cce2f17980",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "static/js/controllers.js#L135"
+      }
+    ]
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "dol"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b3b9992c738f19a5a91649c3403b0208f1074725",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/fs.c#L236"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

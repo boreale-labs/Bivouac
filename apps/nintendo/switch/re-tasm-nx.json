@@ -18,5 +18,18 @@
   "warns": [
     "game"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "97713e24681a6c67bb0e127e7d8ccc2d6c28318f",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "sdk/src/core/threading_switch.cpp#L871"
+      },
+      {
+        "what": "shortcut",
+        "where": "app/src/switch_shortcut/forwarder.cpp#L1039"
+      }
+    ]
+  }
 }

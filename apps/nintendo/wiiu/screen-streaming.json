@@ -19,5 +19,14 @@
     }
   ],
   "needs": "A program of the project on the computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cc5bc0587eaef57a67ac3b0831b3a57e4e89b5b5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/function_patcher.cpp#L51"
+      }
+    ]
+  }
 }

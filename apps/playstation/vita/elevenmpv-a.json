@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "ae6583efa3ee55bc0d84b9d9c5638eea6f357491",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ElevenMPV-A-DE/download_enabler.cpp#L117"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,21 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9be43381f3c636ee5ca9504afb522d7cac3b682e",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/app.js#L188"
+      },
+      {
+        "what": "settings",
+        "where": "src/gamepad_rcu_bridge.c#L513"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

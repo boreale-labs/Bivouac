@@ -20,5 +20,14 @@
     }
   ],
   "needs": "A program on the computer that speaks DSU",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1d56ed98214f9eef701decabf3043be7a86bdff2",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "wiiu-plugin/main_bridge.cpp#L320"
+      }
+    ]
+  }
 }

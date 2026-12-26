@@ -18,5 +18,17 @@
       "kind": "wuhb"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "603e4a6190d4d3f848dfd3e3005342ad29866505",
+    "changes": [
+      {
+        "what": "accounts",
+        "where": "source/swap.cpp#L115"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

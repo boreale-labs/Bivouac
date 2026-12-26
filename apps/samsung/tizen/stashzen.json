@@ -23,5 +23,17 @@
     }
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a305e463cb14a5e603a791c68ea432117a6381e3",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/utils/volumeMapping.js#L55"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

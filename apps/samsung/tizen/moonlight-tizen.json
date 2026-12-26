@@ -28,5 +28,14 @@
     "preview/01-Hosts_View.png",
     "preview/02-Settings_View.png"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "acaca7263a47f77b3b5dd322301e107f8465526f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "wasm/platform/remote_controller.js#L36"
+      }
+    ]
+  }
 }

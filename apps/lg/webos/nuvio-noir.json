@@ -22,5 +22,14 @@
   "warns": [
     "sources"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d952dc67533b5f714017e44e6de9d93b744023c1",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/core/migrate.c#L278"
+      }
+    ]
+  }
 }
