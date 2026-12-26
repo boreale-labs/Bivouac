@@ -10,6 +10,7 @@ import re
 import zlib
 from datetime import date
 from itertools import groupby
+from urllib.parse import quote
 
 import formats_page
 import quality
@@ -21,6 +22,7 @@ from boreale_site import attribute, html_lang, landscape
 from site_parts import (CONSOLES, GITHUB, MARKED, STATES, author, by_date, by_popularity, day, fold, for_one, form, kept, left, level_mark, link, marked, model, newest, number, on, percent, pictured, said, said_of, site_root, size,
                         state, text, tile, tint, when)
 
+GAME_CARDS = 3              # games shown with their cover; the others are named
 ALSO = 4                    # other homebrews of its category, named for who has no script
 NEAR = 3                    # its neighbours in the sky, on each side
 NOTES = 8                   # blocks of an author's notes shown at once
@@ -565,13 +567,27 @@ def likes(app: dict, index: dict) -> list:
     return by_date((found[turn:] + found[:turn])[:ALSO], console)
 
 
+def game_card(one: dict, catalog: dict) -> str:
+    """One game as a card: its cover through wsrv.nl, as Atlas draws them, over its first letter for when none comes."""
+    cover = one.get("cover")
+    picture = (f'<img src="{text("https://wsrv.nl/?url=" + quote(cover, safe="") + "&w=144&h=192&fit=cover&output=webp&q=75")}" width="72" height="96" alt="" loading="lazy" decoding="async">'
+               if cover else "")
+    year = f' <span>{text(one["year"])}</span>' if one.get("year") else ""
+    return (f'<li><a href="{text(one["url"])}"><span class="game-cover" aria-hidden="true"><b>{text(one["name"][:1])}</b>{picture}</span>'
+            f'<span class="game-what"><strong>{text(one["name"])}</strong><span>{catalog["game_" + one["kind"]]}{year}</span></span>'
+            f'<span class="game-go" aria-hidden="true">↗</span></a></li>')
+
+
 def games(app: dict, catalog: dict) -> str:
-    """The games it was made for, each to its sheet in Atlas (tools/atlas.py): a line at the top, read without opening anything."""
+    """The games it was made for (tools/atlas.py), each a card to its sheet in Atlas; past the first ones, their names."""
     found = app.get("games") or []
     if not found:
         return ""
-    links = ", ".join(f'<a href="{text(one["url"])}">{text(one["name"])}</a>' for one in found)
-    return f'<p class="wanted games">{catalog["game_one" if len(found) == 1 else "game_many"].replace("{games}", links)}</p>'
+    cards, more = found[:GAME_CARDS], found[GAME_CARDS:]
+    names = ", ".join(f'<a href="{text(one["url"])}">{text(one["name"])}</a>' for one in more)
+    covers = f'<p class="games-from">{catalog["game_covers"]}</p>' if any(one.get("cover") for one in cards) else ""
+    return (f'<div class="games"><h2>{catalog["game_one" if len(found) == 1 else "game_many"]}</h2>'
+            f'<ul>{"".join(game_card(one, catalog) for one in cards)}</ul>{f"""<p class="games-more">{names}</p>""" if more else ""}{covers}</div>')
 
 
 def talk(app: dict, language: str, catalog: dict) -> str:
