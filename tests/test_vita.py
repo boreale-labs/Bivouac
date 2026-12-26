@@ -47,8 +47,9 @@ class Collect(unittest.TestCase):
             return collect.app(sheet, repository(release("v1", asset(f"lamp-1.{kind}", data))), None)
 
     def test_the_facts_of_a_file(self):
-        file = self.look(archive(APP))["files"][0]
-        self.assertEqual((file["kind"], file["status"], file["programs"], file["sha256"]), ("vpk", None, [], hashlib.sha256(archive(APP)).hexdigest()))
+        data = archive(APP)
+        file = self.look(data)["files"][0]
+        self.assertEqual((file["kind"], file["status"], file["programs"], file["sha256"]), ("vpk", None, [], hashlib.sha256(data).hexdigest()))
         self.assertEqual(self.look(PROGRAM, "suprx")["files"][0]["kind"], "suprx")
 
     def test_the_file_is_what_the_sheet_says(self):
