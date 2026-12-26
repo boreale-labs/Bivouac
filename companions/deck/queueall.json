@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "queueall",
+  "name": "QueueAll",
+  "summary": "Starts all scheduled updates at once",
+  "repository": {
+    "id": 1493708862,
+    "name": "PiotrKajor/queue-all"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "queue-all-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Polish"
+}

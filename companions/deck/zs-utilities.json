@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "zs-utilities",
+  "name": "Z's Utilities",
+  "summary": "Balances left and right sound, with an equalizer",
+  "repository": {
+    "id": 1511155391,
+    "name": "celest-sys/steam-deck-zs-utilities"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "zs-utilities.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

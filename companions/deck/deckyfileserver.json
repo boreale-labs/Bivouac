@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyfileserver",
+  "name": "DeckyFileServer",
+  "summary": "Opens the console's files in the browser of another device",
+  "repository": {
+    "id": 655047726,
+    "name": "grimkor/DeckyFileServer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true,
+  "store": true
+}

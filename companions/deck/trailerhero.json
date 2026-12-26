@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "trailerhero",
+  "name": "TrailerHero",
+  "summary": "Plays a game's trailer at the top of its page",
+  "repository": {
+    "id": 1264980572,
+    "name": "LoZazaMastro/TrailerHero"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "TrailerHero-*_Installer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tabmaster",
+  "name": "TabMaster",
+  "summary": "Adds, hides and filters the tabs of the library",
+  "repository": {
+    "id": 624046049,
+    "name": "Tormak9970/TabMaster"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "TabMaster_v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

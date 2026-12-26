@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckcast-bodia229",
+  "name": "DeckCast",
+  "summary": "Shows a second video on a phone",
+  "repository": {
+    "id": 1272323140,
+    "name": "bodia229/DeckCast"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckCast.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "know": "Its interface is in Russian",
+  "root": true
+}

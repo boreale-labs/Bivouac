@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "launch-options-recipes",
+  "name": "Launch Options Recipes",
+  "summary": "Ready-made settings for the Launch Options plugin",
+  "repository": {
+    "id": 1152115434,
+    "name": "Wurielle/decky-launch-options-recipes"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-launch-options-recipes.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "needs": "Launch Options"
+}

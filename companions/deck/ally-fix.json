@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ally-fix",
+  "name": "Ally Fix",
+  "summary": "Fixes for the ROG Xbox Ally X on SteamOS",
+  "repository": {
+    "id": 1343663358,
+    "name": "lonsdaleite/Ally-Fix"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Ally-Fix-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

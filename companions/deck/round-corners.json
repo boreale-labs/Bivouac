@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "round-corners",
+  "name": "Round Corners",
+  "summary": "Rounds the corners of the screen",
+  "repository": {
+    "id": 1437399573,
+    "name": "Vivoxti/DeckyRoundCorners"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RoundCorners-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

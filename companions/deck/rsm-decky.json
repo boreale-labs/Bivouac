@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rsm-decky",
+  "name": "RSM-Decky",
+  "summary": "Adds ReShade effects to games",
+  "repository": {
+    "id": 1202338674,
+    "name": "zany130/RSM-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RSM-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

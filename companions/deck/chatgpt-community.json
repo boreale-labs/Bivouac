@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "chatgpt-community",
+  "name": "ChatGPT Community",
+  "summary": "Uses ChatGPT voice mode while playing",
+  "repository": {
+    "id": 1340505763,
+    "name": "lbr88-labs/decky-chatgpt-community"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-chatgpt-community.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

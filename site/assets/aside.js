@@ -5,7 +5,18 @@
   const STEP = 12;
   const form = document.querySelector(".aside-filters");
   const groups = document.querySelector(".aside-all");
-  if (!form) return;
+  // On a page with no choice to make (the Steam Deck's plugins for one purpose), only that.
+  if (!form) {
+    const open = () => {
+      const row = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (!row?.matches(".aside")) return;
+      row.querySelector("details").open = true;
+      row.scrollIntoView({ block: "center", behavior: "instant" });
+    };
+    open();
+    addEventListener("hashchange", open);
+    return;
+  }
   const found = document.querySelector(".aside-found");
   const list = found.querySelector(".asides");
   const more = found.querySelector(".more-of");

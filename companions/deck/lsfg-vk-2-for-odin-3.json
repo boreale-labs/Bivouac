@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lsfg-vk-2-for-odin-3",
+  "name": "LSFG-VK 2 for Odin 3",
+  "summary": "Adds frame generation to games on the AYN Odin 3",
+  "repository": {
+    "id": 1322483428,
+    "name": "razoomnik/lsfg-vk2-arm64-odin3"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LSFG-VK-2-ARM64-Hot1X-Odin3-v*-odin3-arm*-hot1x.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "Lossless Scaling, bought on Steam"
+}

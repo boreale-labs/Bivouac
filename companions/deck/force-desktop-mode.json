@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "force-desktop-mode",
+  "name": "Force Desktop Mode",
+  "summary": "Starts SteamOS in desktop mode",
+  "repository": {
+    "id": 1309777939,
+    "name": "RDv88/steamos-force-desktop-mode"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Force-Desktop-Mode-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sub-deck",
+  "name": "sub-deck",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "repository": {
+    "id": 1283465487,
+    "name": "rosakodu/sub-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "sub-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

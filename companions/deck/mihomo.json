@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "mihomo",
+  "name": "Mihomo",
+  "summary": "Runs a Clash or Mihomo proxy from game mode",
+  "repository": {
+    "id": 1322996898,
+    "name": "ccc007ccc/mihomo-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "mihomo-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

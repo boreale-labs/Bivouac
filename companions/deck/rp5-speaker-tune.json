@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rp5-speaker-tune",
+  "name": "RP5 Speaker Tune",
+  "summary": "Tunes the speakers of the Retroid Pocket 5 and Flip 2",
+  "repository": {
+    "id": 1509326505,
+    "name": "OunissiDhiaEddine/RP5-AOSAF"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "rp5-speaker-tune.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

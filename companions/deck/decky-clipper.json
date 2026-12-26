@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-clipper",
+  "name": "Decky-Clipper",
+  "summary": "Records the screen while a game runs",
+  "repository": {
+    "id": 1185664710,
+    "name": "Managor/Decky-Clipper"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Clipper.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "store": true
+}

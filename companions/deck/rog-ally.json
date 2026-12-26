@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rog-ally",
+  "name": "ROG Ally",
+  "summary": "Power, light and battery settings for the ROG Ally",
+  "repository": {
+    "id": 1505354846,
+    "name": "deviloufr-ai/rog-ally-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "rog-ally.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in French",
+  "root": true
+}

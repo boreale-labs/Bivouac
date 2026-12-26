@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "diablo-ii-collection-tracker",
+  "name": "Diablo II Collection Tracker",
+  "summary": "Shows every item found in Diablo II: Resurrected",
+  "repository": {
+    "id": 960754978,
+    "name": "DozenTwelve/diablo2-tracker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "d2r-collection-tracker.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

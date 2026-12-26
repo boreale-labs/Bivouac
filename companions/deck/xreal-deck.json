@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xreal-deck",
+  "name": "XREAL Deck",
+  "summary": "Controls XREAL One Pro glasses",
+  "repository": {
+    "id": 1485911175,
+    "name": "btolfa/xreal-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xreal-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

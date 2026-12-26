@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-voxtype",
+  "name": "decky-voxtype",
+  "summary": "Types what the player says out loud",
+  "repository": {
+    "id": 1215515639,
+    "name": "mimed95/decky-voxtype"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-voxtype-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fsr-4-1-lite",
+  "name": "FSR 4.1 Lite",
+  "summary": "Adds FSR 4 upscaling to games",
+  "repository": {
+    "id": 1503717998,
+    "name": "drew1522/fsr4-lite-steamos"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FSR4Lite-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Files added to a game can get its player banned in online games"
+}

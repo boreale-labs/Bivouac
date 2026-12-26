@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "forzahorizon-dualsense",
+  "name": "ForzaHorizon-DualSense",
+  "summary": "Trigger and vibration effects of the DualSense for Forza Horizon",
+  "repository": {
+    "id": 1321910671,
+    "name": "ccc007ccc/ForzaHorizon-DualSense-SteamOS"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ForzaHorizon-DualSense.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

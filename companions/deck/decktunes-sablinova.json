@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decktunes-sablinova",
+  "name": "DeckTunes",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 1190607873,
+    "name": "Sablinova/DeckTunes"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckTunes.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

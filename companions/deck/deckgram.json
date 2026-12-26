@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckgram",
+  "name": "DeckGram",
+  "summary": "Reads and sends Telegram messages",
+  "repository": {
+    "id": 1274681798,
+    "name": "bodia229/DeckGram"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckGram.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its interface is in Russian",
+  "root": true
+}

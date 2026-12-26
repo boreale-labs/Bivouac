@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "forza-dualsense-haptics",
+  "name": "Forza DualSense Haptics",
+  "summary": "Trigger and vibration effects of the DualSense for Forza Horizon",
+  "repository": {
+    "id": 1300432252,
+    "name": "woodsi3/forza-dualsense-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "forza-dualsense-haptics-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckport-vpn",
+  "name": "DeckPort VPN",
+  "summary": "Connects to the DeckPort VPN",
+  "repository": {
+    "id": 1359355405,
+    "name": "stephanstarikov-hub/deckport-haupp"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-vpn-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "A DeckPort subscription",
+  "root": true
+}

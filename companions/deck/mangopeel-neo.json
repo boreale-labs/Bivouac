@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "mangopeel-neo",
+  "name": "MangoPeel Neo",
+  "summary": "Changes the style of the performance overlay",
+  "repository": {
+    "id": 1429223743,
+    "name": "NeoSloth/MangoPeel"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "MangoPeel-Neo.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

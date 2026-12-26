@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "curator-collections",
+  "name": "Curator Collections",
+  "summary": "Turns curators' lists into collections",
+  "repository": {
+    "id": 1506443582,
+    "name": "SSMathu/decky-curator-collections"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-curator-collections-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

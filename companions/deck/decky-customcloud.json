@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-customcloud",
+  "name": "Decky CustomCloud",
+  "summary": "Copies saves and settings to a cloud storage",
+  "repository": {
+    "id": 1290072272,
+    "name": "DoomTay/Decky-CustomCloud"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.CustomCloud.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "root": true
+}

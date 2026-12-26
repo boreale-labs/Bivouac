@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "twinpad",
+  "name": "Twinpad",
+  "summary": "Pairs a phone with the Twinpad server",
+  "repository": {
+    "id": 1448697723,
+    "name": "Kanin-020/decky-twinpad"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-twinpad-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "needs": "Twinpad",
+  "know": "Its interface is in Spanish"
+}

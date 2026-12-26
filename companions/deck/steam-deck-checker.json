@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steam-deck-checker",
+  "name": "Steam Deck Checker",
+  "summary": "Lists the videos of the Steam Deck Checker channel",
+  "repository": {
+    "id": 1340979401,
+    "name": "Steamdeckchecker/Steam-Deck-Checker-Video-Checker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamDeckChecker-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "know": "Its interface is in German"
+}

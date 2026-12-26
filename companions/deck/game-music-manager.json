@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-music-manager",
+  "name": "Game Music Manager",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 1177149550,
+    "name": "Saad-Alareqi/GameMusicManager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GameMusicManager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

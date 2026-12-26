@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "activity",
+  "name": "Activity",
+  "summary": "Shows friends' activity on games from outside Steam",
+  "repository": {
+    "id": 1426913581,
+    "name": "o3h3-activity/activity-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "store": true
+}

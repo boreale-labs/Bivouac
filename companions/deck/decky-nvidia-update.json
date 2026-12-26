@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-nvidia-update",
+  "name": "Decky NVIDIA Update",
+  "summary": "Installs another version of the NVIDIA driver on SteamOS",
+  "repository": {
+    "id": 1331072997,
+    "name": "moi952/decky-nvidia-update"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-nvidia-update-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

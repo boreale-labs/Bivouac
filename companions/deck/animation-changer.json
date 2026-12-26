@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "animation-changer",
+  "name": "Animation Changer",
+  "summary": "Changes the startup and sleep videos",
+  "repository": {
+    "id": 547593715,
+    "name": "TheLogicMaster/SDH-AnimationChanger"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "store": true
+}

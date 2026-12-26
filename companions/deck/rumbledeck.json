@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rumbledeck",
+  "name": "RumbleDeck",
+  "summary": "Drives a vibration motor added to the Steam Deck",
+  "repository": {
+    "id": 919709973,
+    "name": "dawidmpunkt/RumbleDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RumbleDeck_v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "needs": "A DRV2605 vibration mod",
+  "root": true
+}

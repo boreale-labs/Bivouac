@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "es-de-to-steam",
+  "name": "ES-DE to Steam",
+  "summary": "Adds a collection of ES-DE to Steam",
+  "repository": {
+    "id": 1469196679,
+    "name": "geekexile/esde-to-steam"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "esde-to-steam.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "ES-DE",
+  "know": "Comes without any game: it is for copies of games the player owns"
+}

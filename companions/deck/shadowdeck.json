@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shadowdeck",
+  "name": "ShadowDeck",
+  "summary": "Runs a Shadowsocks proxy",
+  "repository": {
+    "id": 1131056781,
+    "name": "tikh-iv/ShadowDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ShadowDeck-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

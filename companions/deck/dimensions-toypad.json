@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dimensions-toypad",
+  "name": "Dimensions Toypad",
+  "summary": "Places LEGO Dimensions figures on an emulated Toy Pad",
+  "repository": {
+    "id": 1348298515,
+    "name": "SpiderNic96/dimensions-toypad-aio"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "dimensions-toypad-release.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators"
+}

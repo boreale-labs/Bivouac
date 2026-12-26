@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "floater",
+  "name": "Floater",
+  "summary": "Keeps a video or an app in a small window over the game",
+  "repository": {
+    "id": 1444195014,
+    "name": "jancard/decky-floater"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "floater-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

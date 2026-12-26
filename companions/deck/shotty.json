@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "shotty",
+  "name": "Shotty",
+  "summary": "Copies screenshots to the Pictures folder",
+  "repository": {
+    "id": 614607628,
+    "name": "safijari/Shotty"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

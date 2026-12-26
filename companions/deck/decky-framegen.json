@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-framegen",
+  "name": "Decky-Framegen",
+  "summary": "Adds OptiScaler to games, for upscaling and frame generation",
+  "repository": {
+    "id": 920316994,
+    "name": "xXJSONDeruloXx/Decky-Framegen"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Framegen.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "store": true
+}

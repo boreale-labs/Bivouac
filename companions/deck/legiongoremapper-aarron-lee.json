@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legiongoremapper-aarron-lee",
+  "name": "LegionGoRemapper",
+  "summary": "Remaps the buttons and sets the lights of the Legion Go",
+  "repository": {
+    "id": 723518057,
+    "name": "aarron-lee/LegionGoRemapper"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionGoRemapper.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

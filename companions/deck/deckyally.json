@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckyally",
+  "name": "DeckyAlly",
+  "summary": "Lights and controller fixes for the ROG Ally X",
+  "repository": {
+    "id": 1360852054,
+    "name": "XiaoMinghui/DeckyAlly"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyAlly-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese",
+  "root": true
+}

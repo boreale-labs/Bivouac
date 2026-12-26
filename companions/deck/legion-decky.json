@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-decky",
+  "name": "Legion Decky",
+  "summary": "Settings of the Legion Go on Bazzite",
+  "repository": {
+    "id": 1460095076,
+    "name": "onullusoy/legion-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LegionDecky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

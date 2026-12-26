@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steamder",
+  "name": "Steamder",
+  "summary": "Picks games from the library by swiping left or right",
+  "repository": {
+    "id": 1416442527,
+    "name": "otisabiburada/steamder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Steamder-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

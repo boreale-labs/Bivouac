@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steambooster",
+  "name": "SteamBooster",
+  "summary": "Opens the SteamBooster shop",
+  "repository": {
+    "id": 1402953020,
+    "name": "Hokage-git/steambooster-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamBooster-Decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores",
+  "know": "Its interface is in Russian"
+}

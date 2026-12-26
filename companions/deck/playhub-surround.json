@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "playhub-surround",
+  "name": "Playhub Surround",
+  "summary": "Checks that each speaker of a surround system works",
+  "repository": {
+    "id": 1270267470,
+    "name": "LoZazaMastro/Playhub-Surround"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "playhub-surround-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

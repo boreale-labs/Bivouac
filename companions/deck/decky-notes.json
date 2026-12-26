@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-notes",
+  "name": "Decky Notes",
+  "summary": "Takes notes in the quick access menu",
+  "repository": {
+    "id": 1190764518,
+    "name": "michaelravecabrera/Decky-Notes"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyNotes.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

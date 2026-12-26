@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "suggestme",
+  "name": "SuggestMe",
+  "summary": "Suggests what to play from the library",
+  "repository": {
+    "id": 1169324482,
+    "name": "lemossilva/suggestme-decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "suggestme-decky-plugin-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckyfileexplorer",
+  "name": "DeckyFileExplorer",
+  "summary": "Opens the console's files in the browser of another device",
+  "repository": {
+    "id": 1116409989,
+    "name": "barrence01/decky-file-explorer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-file-explorer.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

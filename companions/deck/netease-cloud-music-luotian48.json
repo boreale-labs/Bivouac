@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "netease-cloud-music-luotian48",
+  "name": "NetEase Cloud Music",
+  "summary": "Plays NetEase Cloud Music while a game runs",
+  "repository": {
+    "id": 1506720838,
+    "name": "LuoTian48/decky-netease-music"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "NeteaseMusic.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "know": "Its interface is in Chinese"
+}

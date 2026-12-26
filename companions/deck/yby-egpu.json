@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "yby-egpu",
+  "name": "Yby eGPU",
+  "summary": "Switches between an external graphics card and the built-in one",
+  "repository": {
+    "id": 1404295405,
+    "name": "TiPSilva/yby-egpu"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "yby-egpu-*.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

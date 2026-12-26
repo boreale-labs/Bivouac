@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uber-watch",
+  "name": "Uber Watch",
+  "summary": "Starts and stops AI models that run on the console",
+  "repository": {
+    "id": 1470481942,
+    "name": "ubermoc/Uber-Watch"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Uber-Watch.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

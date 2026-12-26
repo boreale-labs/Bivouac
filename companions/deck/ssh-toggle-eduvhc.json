@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ssh-toggle-eduvhc",
+  "name": "SSH Toggle",
+  "summary": "Turns remote access by SSH on and off",
+  "repository": {
+    "id": 1486891802,
+    "name": "eduvhc/decky-ssh-toggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ssh-toggle-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

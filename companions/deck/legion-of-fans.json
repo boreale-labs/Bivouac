@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "legion-of-fans",
+  "name": "Legion of Fans",
+  "summary": "Fan curves for the Legion Go",
+  "repository": {
+    "id": 1466011562,
+    "name": "marcodifatta/legion-of-fans"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "legion-of-fans-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

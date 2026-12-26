@@ -78,15 +78,19 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 [What stands beside the catalogue](rules.md#beside-the-catalogue). Both have `schema`, `id`, `name`, `summary`, `repository` and `reviewed`, as a sheet does, and `know` if something must be known first. An id is its file's name. A repository has one sheet, in one place.
 
+A plugin of the Steam Deck is a companion whose file is in `companions/deck/`: GitHub shows a thousand files of a folder at most. An id is used once in both folders.
+
 | Field | In | Content |
 |---|---|---|
-| `category` | both | what it is for, one of [the catalogue's categories](#a-sheet-appsfamilyconsoleidjson); without it, the page finds it by its device only |
-| `serves` | companion | the consoles it is for, the main one first |
-| `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web` or `board`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
+| `category` | both | what it is for, one of [the catalogue's categories](#a-sheet-appsfamilyconsoleidjson); without it, the page finds it by its device only. A plugin of the Steam Deck must have it |
+| `serves` | companion | the consoles it is for, the main one first; `deck` alone for a plugin of the Steam Deck |
+| `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web`, `board` or `deck`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
 | `needs` | companion | what it needs besides, in 120 characters |
 | `features` | companion | up to five things it does |
 | `docs` | companion | its manual, on GitHub |
 | `goes_with` | companion | the ids of the homebrews it works with; their sheets then name it |
+| `root` | plugin | `true` when its `plugin.json` asks for administrator rights |
+| `store` | plugin | `true` when Decky's store has it |
 | `consoles` | lab | the consoles it is meant for |
 | `works`, `missing` | lab | what works and what is missing, up to five lines each; `missing` is required |
 | `quote`, `source` | lab | the author's own words on how far it is, 200 characters at most, and their address on GitHub |
@@ -161,13 +165,14 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 The journal tells what happened to a homebrew, not to us: a level that moves because an answer was unknown, or because the scale changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.
 
-`report.json` is `{schema, date, sheets, problems, read}`: how many sheets were asked for, those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again. `read` says, for each homebrew, when it was last read without a problem (`at`) and a digest of its sheet that day (`sheet`).
+`report.json` is `{schema, date, sheets, problems, read}`: how many sheets were asked for, those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again. `read` says, for each homebrew, when it was last read without a problem (`at`) and a digest of its sheet that day (`sheet`); what stands beside the catalogue is there as `companions/<id>` and `lab/<id>`.
 
 ### What a run reads
 
 - **Once a day**, every homebrew, in four runs two hours apart (1 to 7 o'clock UTC): each reads up to 1,500 of those not read for twenty hours, the new and changed sheets first, then those read the longest ago. One run for all would need more than GitHub allows in an hour.
 - **After a merge**, the sheets that were added or changed since they were read, and nothing else. The others keep their facts, with their levels worked out again. `index.json` keeps its `date`, the day of the last scheduled run; when that day is older than yesterday, the merge's run does what a scheduled one does.
 - **A run that lasts too long** (35 minutes), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
+- **The companions and the lab** follow the same rhythm, once a day and after a merge that changed them, ten repositories a question.
 
 A change to a tool shows in the facts that need GitHub or a file with the next daily run, or when `daily` is started by hand.
 

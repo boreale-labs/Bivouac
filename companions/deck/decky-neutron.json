@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-neutron",
+  "name": "Decky Neutron",
+  "summary": "Plans neutron star routes in Elite Dangerous",
+  "repository": {
+    "id": 1428170646,
+    "name": "Livonsky/decky-neutron"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyNeutron-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

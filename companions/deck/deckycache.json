@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckycache",
+  "name": "DeckyCache",
+  "summary": "Speeds up slow drives with an SSD used as a cache",
+  "repository": {
+    "id": 1413390998,
+    "name": "60plus/DeckyCache"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyCache-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

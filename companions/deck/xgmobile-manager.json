@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xgmobile-manager",
+  "name": "XGMobile-Manager",
+  "summary": "Manages the ROG XG Mobile external graphics card",
+  "repository": {
+    "id": 1226939654,
+    "name": "Kentronix57/Decky-Loader-XGMobile-Manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xgmobile-manager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its author warns that a power cut while installing can stop the console from starting",
+  "root": true
+}

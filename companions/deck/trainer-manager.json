@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "trainer-manager",
+  "name": "Trainer Manager",
+  "summary": "Downloads trainers and starts them with their game",
+  "repository": {
+    "id": 1365449684,
+    "name": "yzi111/steam-deck-trainer-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "trainer-manager-v*-complete.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "root": true
+}

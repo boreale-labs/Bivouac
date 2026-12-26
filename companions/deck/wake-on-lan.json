@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wake-on-lan",
+  "name": "Wake on LAN",
+  "summary": "Wakes a computer through the network",
+  "repository": {
+    "id": 1486584998,
+    "name": "mikikiv/decky-wol"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-wol.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

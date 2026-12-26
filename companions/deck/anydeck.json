@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "anydeck",
+  "name": "AnyDeck",
+  "summary": "Performance, screen and light settings for AMD consoles",
+  "repository": {
+    "id": 1220193400,
+    "name": "neokura/AnyDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "anydeck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

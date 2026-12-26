@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "touch-mapper",
+  "name": "Touch Mapper",
+  "summary": "Turns touches into keys on Armada OS consoles",
+  "repository": {
+    "id": 1491387413,
+    "name": "kokosikiii/touch-mapper-ArmadaOSs-"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "touch-mapper-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its interface is in Chinese"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "claude-deck",
+  "name": "Claude Deck",
+  "summary": "Controls Claude Code from game mode",
+  "repository": {
+    "id": 1447504616,
+    "name": "loddi-o/claude-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "claude-deck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Italian"
+}

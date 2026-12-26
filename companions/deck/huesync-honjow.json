@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "huesync-honjow",
+  "name": "HueSync",
+  "summary": "Controls the lights of handheld consoles",
+  "repository": {
+    "id": 629805572,
+    "name": "honjow/HueSync"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "huesync.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true,
+  "store": true
+}

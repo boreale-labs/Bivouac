@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-alarm",
+  "name": "Decky alarm",
+  "summary": "Sets alarms and timers",
+  "repository": {
+    "id": 918369468,
+    "name": "juansturla/decky-alarm-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-alarm.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

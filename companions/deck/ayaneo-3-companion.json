@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ayaneo-3-companion",
+  "name": "AYANEO 3 Companion",
+  "summary": "Power, fan, light and button settings for the AYANEO 3",
+  "repository": {
+    "id": 1338658667,
+    "name": "Rayekkk/Ayaneo3Companion"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Ayaneo3Companion-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

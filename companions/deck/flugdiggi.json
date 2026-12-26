@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "flugdiggi",
+  "name": "flugdiggi",
+  "summary": "Settings of the Flydigi Vader 4 Pro controller",
+  "repository": {
+    "id": 1459302774,
+    "name": "paulmiro/flugdiggi"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "flugdiggi-decky-plugin.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

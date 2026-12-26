@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ssh-warden",
+  "name": "SSH Warden",
+  "summary": "Turns remote access by SSH on and off",
+  "repository": {
+    "id": 1441726090,
+    "name": "ArcherGu/decky-ssh-warden"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ssh-warden.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ssh-helper",
+  "name": "SSH Helper",
+  "summary": "Turns remote access by SSH on and off",
+  "repository": {
+    "id": 1321442746,
+    "name": "thegreat7man/ssh-helper-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ssh-helper-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

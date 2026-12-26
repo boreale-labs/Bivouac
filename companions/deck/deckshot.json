@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckshot",
+  "name": "Deckshot",
+  "summary": "Sends new screenshots to a server",
+  "repository": {
+    "id": 585143457,
+    "name": "apognu/deckshot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckshot.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "know": "Its author no longer maintains it"
+}

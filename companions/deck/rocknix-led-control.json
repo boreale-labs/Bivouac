@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rocknix-led-control",
+  "name": "Rocknix LED Control",
+  "summary": "Controls the stick lights of ROCKNIX consoles",
+  "repository": {
+    "id": 1249941831,
+    "name": "javierfurus/rocknix-led-control"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Rocknix_LED_Control.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "protondb-badges-bschelst",
+  "name": "ProtonDB Badges",
+  "summary": "Shows ProtonDB ratings on the game pages",
+  "repository": {
+    "id": 1111748369,
+    "name": "bschelst/protondb-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "protondb-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

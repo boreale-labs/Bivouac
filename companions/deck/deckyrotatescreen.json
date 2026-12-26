@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckyrotatescreen",
+  "name": "DeckyRotateScreen",
+  "summary": "Rotates the screen on Bazzite",
+  "repository": {
+    "id": 1281625747,
+    "name": "sanicki/decky-rotate-screen"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyRotateScreen.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "needs": "Bazzite",
+  "root": true
+}

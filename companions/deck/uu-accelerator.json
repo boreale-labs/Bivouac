@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "uu-accelerator",
+  "name": "UU Accelerator",
+  "summary": "Runs the UU game accelerator on Armada OS consoles",
+  "repository": {
+    "id": 1438094360,
+    "name": "ArmadaOS-Freedom/decky-uu-accelerator"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "uu-accelerator-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

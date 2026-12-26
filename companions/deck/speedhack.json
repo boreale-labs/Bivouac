@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "speedhack",
+  "name": "SpeedHack",
+  "summary": "Speeds games up or slows them down",
+  "repository": {
+    "id": 1209785256,
+    "name": "Diegocorp/decky-speedhack"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SpeedHack.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

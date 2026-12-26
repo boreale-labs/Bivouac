@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "output-manager",
+  "name": "Output Manager",
+  "summary": "Switches between screens and audio outputs",
+  "repository": {
+    "id": 1357831894,
+    "name": "joeatethebeans/OutputManager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Output.Manager-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

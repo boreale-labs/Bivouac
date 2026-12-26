@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckscapes",
+  "name": "DeckScapes",
+  "summary": "Adds snow and weather effects to the interface",
+  "repository": {
+    "id": 1472359326,
+    "name": "mrkingjaydee/DeckScapes"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckScapes-v*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "helixsr-decky",
+  "name": "HelixSR Decky",
+  "summary": "Sets up HelixSR upscaling for each game",
+  "repository": {
+    "id": 1413608937,
+    "name": "dawoodtogoo2020-code/HelixSR-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HelixSR-Decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Files added to a game can get its player banned in online games"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "claw-rgb",
+  "name": "Claw RGB",
+  "summary": "Controls the lights of the MSI Claw",
+  "repository": {
+    "id": 1479354854,
+    "name": "k11h-de/decky-claw-rgb"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "claw-rgb-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gameview-music",
+  "name": "GameView Music",
+  "summary": "Plays theme music on the game pages",
+  "repository": {
+    "id": 621675010,
+    "name": "lcd1232/gameview-music-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "know": "Its author no longer maintains it",
+  "store": true
+}

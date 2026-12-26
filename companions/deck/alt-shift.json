@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "alt-shift",
+  "name": "Alt_Shift",
+  "summary": "Fixes typing in Russian with Steam's keyboard",
+  "repository": {
+    "id": 1383009769,
+    "name": "Kowalski-coder/Alt_Shift"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Alt_Shift.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Russian",
+  "root": true
+}

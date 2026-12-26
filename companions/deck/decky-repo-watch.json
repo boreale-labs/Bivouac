@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-repo-watch",
+  "name": "Decky Repo Watch",
+  "summary": "Tells when followed GitHub projects change",
+  "repository": {
+    "id": 1481419295,
+    "name": "wann1216/decky-repo-watch"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "repo-watch.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

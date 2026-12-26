@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "music-control",
+  "name": "Music Control",
+  "summary": "Controls the media player that is running",
+  "repository": {
+    "id": 1054998193,
+    "name": "martinpl/MusicControl"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "store": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bc-250-commander-control",
+  "name": "BC-250 Commander Control",
+  "summary": "Fans and lights of a BC-250 machine, through OpenLinkHub",
+  "repository": {
+    "id": 1310911340,
+    "name": "joshdelany-sudo/bc250-commander-control"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "bc250-commander-control-v*-final-source.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

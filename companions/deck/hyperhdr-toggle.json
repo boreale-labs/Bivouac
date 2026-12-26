@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hyperhdr-toggle",
+  "name": "HyperHDR Toggle",
+  "summary": "Turns HyperHDR ambient lighting on and off",
+  "repository": {
+    "id": 1401747265,
+    "name": "DarkTiengo/decky-hyperhdr-toggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "hyperhdr-toggle.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "warp-deck",
+  "name": "warp-deck",
+  "summary": "Connects to Cloudflare WARP through AmneziaWG",
+  "repository": {
+    "id": 1281718177,
+    "name": "rosakodu/warp-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "warp-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

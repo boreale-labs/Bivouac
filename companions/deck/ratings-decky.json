@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ratings-decky",
+  "name": "Ratings Decky",
+  "summary": "Shows SteamDB, OpenCritic and Metacritic scores on game pages",
+  "repository": {
+    "id": 1214566753,
+    "name": "mathdecastilho/ratings-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ratings-decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

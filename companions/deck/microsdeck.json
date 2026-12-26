@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "microsdeck",
+  "name": "MicroSDeck",
+  "summary": "Shows which memory card each game is on",
+  "repository": {
+    "id": 619130054,
+    "name": "CEbbinghaus/MicroSDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

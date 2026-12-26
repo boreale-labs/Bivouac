@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fsg",
+  "name": "FSG",
+  "summary": "Lists Steam games that are free to keep, and claims them",
+  "repository": {
+    "id": 1366481202,
+    "name": "koua29/decky-fsg"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FSG.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "stores"
+}

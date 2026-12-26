@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckycord-crashedpixels",
+  "name": "DeckyCord",
+  "summary": "Controls Discord voice chat from the quick access menu",
+  "repository": {
+    "id": 1501347268,
+    "name": "crashedpixels/DeckyCord"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyCord-installable.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

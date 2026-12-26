@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "touchmouse",
+  "name": "TouchMouse",
+  "summary": "Moves the mouse with the touchscreen, without clicking",
+  "repository": {
+    "id": 1467715423,
+    "name": "ax-zwk/decky-touchmouse"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-touchmouse.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

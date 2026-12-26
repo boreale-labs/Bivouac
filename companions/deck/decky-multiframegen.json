@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-multiframegen",
+  "name": "Decky MultiFrameGen",
+  "summary": "Installs upscaling and frame generation tools, one choice per game",
+  "repository": {
+    "id": 1423853796,
+    "name": "MWGIH/DeckyMultiFrameGen"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-MultiFrameGen.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "controller-battery",
+  "name": "Controller Battery",
+  "summary": "Shows the battery of the Legion Go's detachable controllers",
+  "repository": {
+    "id": 1466964003,
+    "name": "tobipjuk/decky-controller-battery"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "controller-battery-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

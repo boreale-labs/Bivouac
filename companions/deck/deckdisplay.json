@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckdisplay",
+  "name": "DeckDisplay",
+  "summary": "Uses the console as a second touchscreen for Windows",
+  "repository": {
+    "id": 1435232864,
+    "name": "Roskud/steamdeck-display"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckDisplay-SteamDeck.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

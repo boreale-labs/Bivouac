@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "netbird-vpn",
+  "name": "NetBird VPN",
+  "summary": "Controls NetBird, with its profiles and routes",
+  "repository": {
+    "id": 1303176751,
+    "name": "MentallyOverwhelmed/decky-netbird"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-netbird.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

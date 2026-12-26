@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckify",
+  "name": "Deckify",
+  "summary": "Controls Spotify from the quick access menu",
+  "repository": {
+    "id": 1164596066,
+    "name": "adv-inn/Deckify"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckify.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "needs": "A Spotify Premium account",
+  "root": true
+}

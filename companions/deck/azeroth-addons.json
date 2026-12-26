@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "azeroth-addons",
+  "name": "Azeroth Addons",
+  "summary": "Installs and updates World of Warcraft addons",
+  "repository": {
+    "id": 1413486190,
+    "name": "mdeloughry/azeroth-addons"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "azeroth-addons.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

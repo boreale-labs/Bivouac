@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-ai-assistant-in-chinese",
+  "name": "Decky AI Assistant in Chinese",
+  "summary": "Chats with Claude Code about the running game",
+  "repository": {
+    "id": 1276946979,
+    "name": "YunXi-X/Decky-ai-assistant"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ai-assistant-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Chinese"
+}

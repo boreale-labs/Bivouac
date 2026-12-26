@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "net-merge-oceanvagabond",
+  "name": "Net-Merge",
+  "summary": "Combines Wi-Fi, cable and phone connections for faster downloads",
+  "repository": {
+    "id": 1474913435,
+    "name": "OceanVagabond/decky-net-merge"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-net-merge.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

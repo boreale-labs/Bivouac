@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-localsend",
+  "name": "Decky Localsend",
+  "summary": "Sends and receives files with LocalSend",
+  "repository": {
+    "id": 1137727367,
+    "name": "MoYoez/Decky-LocalSend"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-localsend.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "store": true
+}

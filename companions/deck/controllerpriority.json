@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "controllerpriority",
+  "name": "ControllerPriority",
+  "summary": "Puts a newly connected controller first",
+  "repository": {
+    "id": 1142024362,
+    "name": "FGOD1983/ControllerPriority"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ControllerPriority.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

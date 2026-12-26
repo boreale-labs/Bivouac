@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "savewaypoint",
+  "name": "SaveWaypoint",
+  "summary": "Copies game saves to a private GitHub repository",
+  "repository": {
+    "id": 1377546033,
+    "name": "koua29/savewaypoint"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SaveWaypoint.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves"
+}

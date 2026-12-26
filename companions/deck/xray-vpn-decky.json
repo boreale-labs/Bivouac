@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xray-vpn-decky",
+  "name": "xray-vpn-decky",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "repository": {
+    "id": 1460517646,
+    "name": "WAYK-A/xray-vpn-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xray-vpn-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its interface is in Russian"
+}

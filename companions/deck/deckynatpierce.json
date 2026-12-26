@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckynatpierce",
+  "name": "DeckyNatpierce",
+  "summary": "Connects two networks directly, with Natpierce",
+  "repository": {
+    "id": 1039625710,
+    "name": "honjow/decky-natpierce"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-natpierce.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

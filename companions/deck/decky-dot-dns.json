@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-dot-dns",
+  "name": "Decky DoT DNS",
+  "summary": "Encrypts DNS requests, with DNS over TLS",
+  "repository": {
+    "id": 907845262,
+    "name": "ohaiibuzzle/decky-dot-dns"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.DoT.DNS.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

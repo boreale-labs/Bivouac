@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox-dashboard",
+  "name": "Xbox Dashboard",
+  "summary": "Home screen in the style of the Xbox Series consoles",
+  "repository": {
+    "id": 1431822474,
+    "name": "kromossomom-debug/decky-xbox-dashboard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "xbox-dashboard.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

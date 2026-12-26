@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "replay-clips",
+  "name": "Replay Clips",
+  "summary": "Keeps the last minutes of play, to save them as a clip",
+  "repository": {
+    "id": 1474866378,
+    "name": "TomZandt/decky-replay-clips"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Replay-Clips.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

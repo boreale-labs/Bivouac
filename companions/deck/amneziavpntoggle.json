@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "amneziavpntoggle",
+  "name": "AmneziaVpnToggle",
+  "summary": "Turns AmneziaVPN on and off",
+  "repository": {
+    "id": 1255307979,
+    "name": "tyrypyrking/AmneziaVpnToggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AmneziaVpnToggle.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

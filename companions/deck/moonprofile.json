@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "moonprofile",
+  "name": "MoonProfile",
+  "summary": "Changes Moonlight settings by itself when docked or handheld",
+  "repository": {
+    "id": 1297545663,
+    "name": "egionCode/moon_profile"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "moonprofile-decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

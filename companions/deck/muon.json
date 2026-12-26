@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "muon",
+  "name": "Muon",
+  "summary": "Turns the console into a Wi-Fi hotspot",
+  "repository": {
+    "id": 930263364,
+    "name": "wtlnetwork/muon"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "muon-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true,
+  "store": true
+}

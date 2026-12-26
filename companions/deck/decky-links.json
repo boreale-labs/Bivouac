@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-links",
+  "name": "Decky Links",
+  "summary": "Starts games by tapping NFC cards",
+  "repository": {
+    "id": 1169761558,
+    "name": "kmturley/decky-links"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-links-*-linux-x86_64.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "root": true
+}

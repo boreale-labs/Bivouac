@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-task-manager",
+  "name": "Decky Task Manager",
+  "summary": "Shows plugin errors and the load of the system",
+  "repository": {
+    "id": 1224010935,
+    "name": "Feelsrat/decky-task-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-task-manager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

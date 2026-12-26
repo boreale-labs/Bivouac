@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "to-moon",
+  "name": "To Moon",
+  "summary": "Runs a Clash or Mihomo proxy from game mode",
+  "repository": {
+    "id": 541035865,
+    "name": "YukiCoco/ToMoon"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "tomoon-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

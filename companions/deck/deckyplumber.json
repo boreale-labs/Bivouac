@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckyplumber",
+  "name": "DeckyPlumber",
+  "summary": "Chooses which controller InputPlumber imitates",
+  "repository": {
+    "id": 849643680,
+    "name": "aarron-lee/DeckyPlumber"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyPlumber.tar.gz"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "needs": "InputPlumber",
+  "root": true
+}

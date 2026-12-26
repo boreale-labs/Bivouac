@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "koda-ai",
+  "name": "Koda AI",
+  "summary": "Installs the Kodacode AI client",
+  "repository": {
+    "id": 1443345089,
+    "name": "Kowalski-coder/koda-ai-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Koda.AI.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "Its interface is in Russian",
+  "root": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "filetree",
+  "name": "FileTree",
+  "summary": "File manager made for the controller",
+  "repository": {
+    "id": 1497562668,
+    "name": "Aidem12/FileTree"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FileTree-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deck-hotspot",
+  "name": "Deck Hotspot",
+  "summary": "Turns the console into a Wi-Fi hotspot",
+  "repository": {
+    "id": 1482645089,
+    "name": "kjames2001/decky-hotspot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-hotspot.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

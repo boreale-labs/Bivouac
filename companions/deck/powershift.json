@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "powershift",
+  "name": "PowerShift",
+  "summary": "Performance profiles for each game, on battery or plugged in",
+  "repository": {
+    "id": 1436901298,
+    "name": "vpraion/power-shift"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "PowerShift.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

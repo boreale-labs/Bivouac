@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "netmerge",
+  "name": "NetMerge",
+  "summary": "Combines Wi-Fi, cable and phone connections for faster downloads",
+  "repository": {
+    "id": 1420409284,
+    "name": "FlashWreck/net-merge-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "net-merge-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

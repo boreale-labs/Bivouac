@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "non-steam-badges",
+  "name": "Non-Steam Badges",
+  "summary": "Marks the games that do not come from Steam",
+  "repository": {
+    "id": 1140825342,
+    "name": "sebet/decky-nonsteam-badges"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-nonsteam-badges.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "store": true
+}

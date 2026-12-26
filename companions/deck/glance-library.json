@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "glance-library",
+  "name": "Glance Library",
+  "summary": "Shows the library as a grid with large pictures",
+  "repository": {
+    "id": 1440322672,
+    "name": "shak18/glance-library"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "glance-library.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

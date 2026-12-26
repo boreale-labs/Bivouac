@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckysurf",
+  "name": "DeckySurf",
+  "summary": "Web browser with tabs and a small window over the game",
+  "repository": {
+    "id": 1509373787,
+    "name": "Berna1337/DeckySurf"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckySurf-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

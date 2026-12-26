@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "skip-launcher",
+  "name": "Skip Launcher",
+  "summary": "Starts games without going through their launcher window",
+  "repository": {
+    "id": 1471762798,
+    "name": "evertonfxavier/skip-launcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "skip-launcher-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers",
+  "know": "Files added to a game can get its player banned in online games"
+}

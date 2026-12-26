@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckrec-pro",
+  "name": "DeckRec Pro",
+  "summary": "Records the screen while a game runs",
+  "repository": {
+    "id": 1495800781,
+    "name": "Rio77/DeckRec-Pro"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckRec-Pro-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "root": true
+}

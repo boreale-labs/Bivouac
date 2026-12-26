@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "motioncuedots",
+  "name": "MotionCueDots",
+  "summary": "Shows moving dots that follow the console's motion, against motion sickness",
+  "repository": {
+    "id": 1279655482,
+    "name": "matttt/steamdeck-motion-cues"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamDeckMotionCues-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

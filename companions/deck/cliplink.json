@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cliplink",
+  "name": "ClipLink",
+  "summary": "Exchanges text with a Windows computer",
+  "repository": {
+    "id": 1433857525,
+    "name": "JayPrates/cliplink-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ClipLink.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bash-shortcuts",
+  "name": "Bash Shortcuts",
+  "summary": "Creates buttons that run commands",
+  "repository": {
+    "id": 535406937,
+    "name": "Tormak9970/bash-shortcuts"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "bash-shortcuts-*views.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

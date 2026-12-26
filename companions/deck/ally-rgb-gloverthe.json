@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ally-rgb-gloverthe",
+  "name": "Ally RGB",
+  "summary": "Controls the lights of ROG Ally consoles",
+  "repository": {
+    "id": 1475338128,
+    "name": "gloverthe/AllyRGB"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "AllyRGB-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

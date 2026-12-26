@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckling",
+  "name": "Deckling",
+  "summary": "Chats with several AI services",
+  "repository": {
+    "id": 1402169176,
+    "name": "SMwaterSHLDhelp/Deckling"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckling.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

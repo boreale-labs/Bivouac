@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "clean-steam-temp",
+  "name": "Clean Steam Temp",
+  "summary": "Empties Steam's folder of unfinished downloads",
+  "repository": {
+    "id": 1338523542,
+    "name": "danielcamilo1/decky-clean-steam-temp-folder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "clean-steam-temp-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true
+}

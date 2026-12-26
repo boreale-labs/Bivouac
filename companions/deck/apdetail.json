@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "apdetail",
+  "name": "APDetail",
+  "summary": "Shows the Wi-Fi access point in use and switches to another",
+  "repository": {
+    "id": 1401426506,
+    "name": "miguellara999/Decky-APDetail"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "APDetail-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

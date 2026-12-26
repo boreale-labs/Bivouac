@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fileexplorer",
+  "name": "FileExplorer",
+  "summary": "File manager made for the controller",
+  "repository": {
+    "id": 1414850990,
+    "name": "60plus/Decky-FileExplorer"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FileExplorer-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

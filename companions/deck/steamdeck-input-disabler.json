@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "steamdeck-input-disabler",
+  "name": "steamdeck-input-disabler",
+  "summary": "Turns the console's own controls off with an external controller",
+  "repository": {
+    "id": 885587627,
+    "name": "BurritoSpray/steamdeck-input-disabler"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steamdeck-input-disabler.V*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true,
+  "store": true
+}

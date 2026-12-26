@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "steam-status",
+  "name": "Steam Status",
+  "summary": "Shows whether Steam's services are working",
+  "repository": {
+    "id": 1126764478,
+    "name": "bschelst/steamstatus-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "steamstatus-decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "store": true
+}

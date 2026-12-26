@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "master-keyboard",
+  "name": "Master Keyboard",
+  "summary": "On-screen keyboard with shortcuts and themes",
+  "repository": {
+    "id": 1467139518,
+    "name": "soullegacyvn-ux/Master-Keyboard"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Master-Keyboard-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

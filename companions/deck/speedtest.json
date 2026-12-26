@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "speedtest",
+  "name": "SpeedTest",
+  "summary": "Measures the speed of the internet connection",
+  "repository": {
+    "id": 829966641,
+    "name": "maslomeister/decky-speed-test"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SpeedTest.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its author no longer maintains it"
+}

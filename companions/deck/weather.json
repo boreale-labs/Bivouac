@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "weather",
+  "name": "Weather",
+  "summary": "Shows the weather, also next to the clock",
+  "repository": {
+    "id": 1264982301,
+    "name": "LoZazaMastro/Weather"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Weather_Decky_*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

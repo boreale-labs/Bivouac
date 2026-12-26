@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-ftpd",
+  "name": "decky-ftpd",
+  "summary": "Runs an FTP server on the console",
+  "repository": {
+    "id": 1213514628,
+    "name": "codevski/decky-ftpd"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ftpd.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "root": true
+}

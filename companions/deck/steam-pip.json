@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steam-pip",
+  "name": "Steam PiP",
+  "summary": "Plays videos in a small window over the game",
+  "repository": {
+    "id": 1504966528,
+    "name": "zaskadev/SteamPiP"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SteamPiP.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media"
+}

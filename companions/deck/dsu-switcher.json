@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dsu-switcher",
+  "name": "DSU Switcher",
+  "summary": "Chooses the server that sends motion data to emulators",
+  "repository": {
+    "id": 1479210251,
+    "name": "rogerclotet/dsu-switcher"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "dsu-switcher-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

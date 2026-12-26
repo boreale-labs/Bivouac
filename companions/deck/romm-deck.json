@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "romm-deck",
+  "name": "RomM Deck",
+  "summary": "Installs the games of a RomM server and adds them to Steam",
+  "repository": {
+    "id": 1441953310,
+    "name": "soullink9/Decky-RomM_Deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "romm-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "A RomM server and EmuDeck",
+  "know": "Comes without any game: it is for copies of games the player owns"
+}

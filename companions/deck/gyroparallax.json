@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gyroparallax",
+  "name": "GyroParallax",
+  "summary": "Adds depth that follows the console's tilt to game pages",
+  "repository": {
+    "id": 1394792500,
+    "name": "kuchazefira-hub/GyroParallax-Decky-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GyroParallax-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "know": "Its interface is in Russian"
+}

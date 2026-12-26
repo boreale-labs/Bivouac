@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "hostsleep",
+  "name": "HostSleep",
+  "summary": "Puts the computer to sleep and wakes it with the console",
+  "repository": {
+    "id": 1294294086,
+    "name": "Vahn84/decky-hostsleep"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "HostSleep.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming"
+}

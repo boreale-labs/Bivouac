@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "clearly-recent",
+  "name": "Clearly Recent",
+  "summary": "Hides uninstalled games from the recent games",
+  "repository": {
+    "id": 1403593189,
+    "name": "D1zg/clearly-recent"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "clearly-recent-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-trailers-lennartdv",
+  "name": "Decky Trailers",
+  "summary": "Plays a game's trailer at the top of its page",
+  "repository": {
+    "id": 1446983911,
+    "name": "LennartDV/decky-trailers"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-trailers.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

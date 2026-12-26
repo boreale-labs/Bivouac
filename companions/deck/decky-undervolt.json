@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "decky-undervolt",
+  "name": "Decky-Undervolt",
+  "summary": "Lowers the processor's voltage to save power",
+  "repository": {
+    "id": 754053527,
+    "name": "totallynotbakadestroyer/Decky-Undervolt"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Undervolt-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "know": "It lowers the voltage of the processor, set by the user",
+  "root": true,
+  "store": true
+}

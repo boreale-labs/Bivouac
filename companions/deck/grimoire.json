@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "grimoire",
+  "name": "Grimoire",
+  "summary": "Keeps character builds for action role-playing games at hand",
+  "repository": {
+    "id": 1301354080,
+    "name": "Sabissimo/decky-grimoire"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-grimoire.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

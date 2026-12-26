@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ssh-toggle-neonpimpz",
+  "name": "SSH Toggle",
+  "summary": "Turns remote access by SSH on and off",
+  "repository": {
+    "id": 1236750495,
+    "name": "NeonPimpZ/decky-ssh-toggle"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ssh-toggle.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

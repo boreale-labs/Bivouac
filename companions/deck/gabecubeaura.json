@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gabecubeaura",
+  "name": "GabeCubeAura",
+  "summary": "Animates the light strip of a Steam Machine",
+  "repository": {
+    "id": 1378206355,
+    "name": "Alyenax/GabeCubeAura"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GabeCubeAura.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes",
+  "root": true
+}

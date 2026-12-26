@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-font-picker",
+  "name": "Decky Font Picker",
+  "summary": "Changes the fonts of Steam",
+  "repository": {
+    "id": 1452805111,
+    "name": "redsoap-blip/DeckyFontPicker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DeckyFontPicker-*[0-9].zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

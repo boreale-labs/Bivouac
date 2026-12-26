@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dualsensedeck",
+  "name": "DualSenseDeck",
+  "summary": "Triggers, lights and microphone light of the DualSense",
+  "repository": {
+    "id": 1292258958,
+    "name": "the8055u/DualSenseDeck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "DualSenseDeck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "know": "Its author says to use it at one's own risk",
+  "root": true
+}

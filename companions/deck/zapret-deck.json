@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "zapret-deck",
+  "name": "zapret-deck",
+  "summary": "Gets around network censorship, with Zapret and WARP",
+  "repository": {
+    "id": 1306643877,
+    "name": "rosakodu/zapret-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "zapret-deck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "root": true
+}

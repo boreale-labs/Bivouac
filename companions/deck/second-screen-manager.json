@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "second-screen-manager",
+  "name": "Second Screen Manager",
+  "summary": "Manages a second screen and shows performance on it",
+  "repository": {
+    "id": 1098945415,
+    "name": "Misticenea/decky-second-screen"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-second-screen-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

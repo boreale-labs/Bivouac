@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "volume-mixer",
+  "name": "Volume Mixer",
+  "summary": "Sets the volume of each app",
+  "repository": {
+    "id": 583460429,
+    "name": "isiah-lloyd/VolumeMixer-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "volumemixer-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

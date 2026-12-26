@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "download-all",
+  "name": "Download All",
+  "summary": "Starts all scheduled downloads at once",
+  "repository": {
+    "id": 1193197910,
+    "name": "bentemple/decky-download-all"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-download-all.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

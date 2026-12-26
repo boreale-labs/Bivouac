@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-pinyin",
+  "name": "Decky Pinyin",
+  "summary": "Reads Chinese text on the screen, translates it and says it",
+  "repository": {
+    "id": 1384678219,
+    "name": "xmfan/decky-pinyin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Pinyin-*-offline.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-ludusavi",
+  "name": "Decky Ludusavi",
+  "summary": "Backs up and restores game saves with Ludusavi",
+  "repository": {
+    "id": 739709185,
+    "name": "GedasFX/decky-ludusavi"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ludusavi.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "store": true
+}

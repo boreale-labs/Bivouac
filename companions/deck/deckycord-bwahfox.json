@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deckycord-bwahfox",
+  "name": "Deckycord",
+  "summary": "Discord in game mode: voice, messages and screen sharing",
+  "repository": {
+    "id": 1364868337,
+    "name": "BwahFox/deckycord"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deckycord.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its author says to use it at one's own risk",
+  "root": true
+}

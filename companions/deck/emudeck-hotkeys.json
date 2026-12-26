@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "emudeck-hotkeys",
+  "name": "EmuDeck Hotkeys",
+  "summary": "Shows EmuDeck's hotkeys while playing",
+  "repository": {
+    "id": 564859393,
+    "name": "EmuDeck/emudeck-decky-controls"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "emudeck-decky-controls.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "needs": "EmuDeck",
+  "root": true
+}

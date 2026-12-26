@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lsfg-vk-in-chinese",
+  "name": "LSFG-VK in Chinese",
+  "summary": "Adds the frame generation of Lossless Scaling to games",
+  "repository": {
+    "id": 1339348472,
+    "name": "Ren-Amamiya-pixle/decky-lsfg-vk-zh"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky.LSFG-VK-zh-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "needs": "Lossless Scaling, bought on Steam",
+  "know": "Its interface is in Chinese"
+}

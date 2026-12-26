@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-agent",
+  "name": "Decky Agent",
+  "summary": "Coding agent in the quick access menu",
+  "repository": {
+    "id": 1437046366,
+    "name": "shareu007/decky-agent"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-agent-*-steamdeck.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

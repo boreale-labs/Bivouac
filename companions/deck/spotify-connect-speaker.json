@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "spotify-connect-speaker",
+  "name": "Spotify connect speaker",
+  "summary": "Turns the console into a Spotify Connect speaker",
+  "repository": {
+    "id": 1118389928,
+    "name": "lukasvdberk/decky-spotify-connect-speaker"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Spotify.connect.speaker.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "needs": "A Spotify Premium account"
+}

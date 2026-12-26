@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "muteonsleep",
+  "name": "MuteOnSleep",
+  "summary": "Mutes the sound when the console wakes up",
+  "repository": {
+    "id": 1198419396,
+    "name": "genc-v/mute-on-sleep"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "MuteOnSleep.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true,
+  "store": true
+}

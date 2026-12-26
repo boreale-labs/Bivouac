@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "volume-boost",
+  "name": "Volume Boost",
+  "summary": "Raises the volume above 100%",
+  "repository": {
+    "id": 646941914,
+    "name": "saumya-banthia/volume-boost"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "store": true
+}

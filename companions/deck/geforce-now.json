@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "geforce-now",
+  "name": "GeForce NOW",
+  "summary": "Adds GeForce NOW games to the library",
+  "repository": {
+    "id": 1350742085,
+    "name": "DimmKirr/decky-gfn"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-gfn.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "streaming",
+  "needs": "A GeForce NOW account"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deckygram-theawesomegcdm",
+  "name": "Deckygram",
+  "summary": "Opens Telegram's web app",
+  "repository": {
+    "id": 1417175340,
+    "name": "TheAwesomeGcdm/DeckyGram"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Deckygram.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network"
+}

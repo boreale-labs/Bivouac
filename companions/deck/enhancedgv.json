@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "enhancedgv",
+  "name": "EnhancedGV",
+  "summary": "Suggests games of the library that were never played",
+  "repository": {
+    "id": 1304299968,
+    "name": "Featherwolf/EnhancedGV"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "EnhancedGV.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

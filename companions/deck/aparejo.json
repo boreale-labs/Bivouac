@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "aparejo",
+  "name": "Aparejo",
+  "summary": "Finds the lowest clocks that keep the frame rate, on Armada OS",
+  "repository": {
+    "id": 1467148627,
+    "name": "HugareBR/aparejo"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Aparejo-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bejeweled-3-deck-bot",
+  "name": "Bejeweled 3 Deck Bot",
+  "summary": "Plays Bejeweled 3 by itself",
+  "repository": {
+    "id": 1385755844,
+    "name": "FatBrother1/bejeweled3-deck-bot"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "bejeweled3-deck-bot-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games",
+  "know": "Its interface is in Chinese"
+}

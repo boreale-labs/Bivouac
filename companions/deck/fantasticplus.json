@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fantasticplus",
+  "name": "FantasticPlus",
+  "summary": "Fan curves for the Steam Deck",
+  "repository": {
+    "id": 1439453306,
+    "name": "IceyVanci/FantasticPlus"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FantasticPlus.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

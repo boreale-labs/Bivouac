@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps3-xmb",
+  "name": "PS3 XMB",
+  "summary": "Home screen in the style of the PlayStation 3",
+  "repository": {
+    "id": 1462798886,
+    "name": "LempereurTom/ps3-xmb"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ps3-xmb-[0-9]*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

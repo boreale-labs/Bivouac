@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "deck-stats",
+  "name": "Deck Stats",
+  "summary": "Counts play time, with charts and records",
+  "repository": {
+    "id": 1212645797,
+    "name": "iwsen/deck-stats"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "deck-stats.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

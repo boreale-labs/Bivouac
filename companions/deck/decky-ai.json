@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-ai",
+  "name": "Decky AI",
+  "summary": "Answers questions about the running game with an AI",
+  "repository": {
+    "id": 1303591370,
+    "name": "wankyo83/Decky-AI"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-ai-plugin-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "games"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "armcade",
+  "name": "Armcade",
+  "summary": "Adds retro games to Steam on ARM consoles",
+  "repository": {
+    "id": 1454512139,
+    "name": "armcade-dev/armcade-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "armcade-decky-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "emulators",
+  "know": "Comes without any game: it is for copies of games the player owns"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-macro",
+  "name": "Decky Macro",
+  "summary": "Records button presses and plays them back",
+  "repository": {
+    "id": 1390433363,
+    "name": "olivervbk/decky-macro"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-macro-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers",
+  "root": true
+}

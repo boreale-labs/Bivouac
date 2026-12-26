@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wlan-wachter",
+  "name": "WLAN Wächter",
+  "summary": "Reconnects Wi-Fi when streaming slows down",
+  "repository": {
+    "id": 1476814815,
+    "name": "Zerbith/steamdeck-wlan-waechter"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "WLAN-Waechter.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "know": "Its interface is in German"
+}

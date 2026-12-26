@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ha-deck",
+  "name": "HA Deck",
+  "summary": "Controls a Home Assistant home from the quick access menu",
+  "repository": {
+    "id": 1194798341,
+    "name": "Marker284/ha-deck"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "ha-deck-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "needs": "A Home Assistant server"
+}

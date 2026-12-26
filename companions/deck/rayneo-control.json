@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rayneo-control",
+  "name": "RayNeo Control",
+  "summary": "Controls RayNeo glasses",
+  "repository": {
+    "id": 1403318390,
+    "name": "YifePlayte/RayNeo-Control"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "RayNeo-Control.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "root": true
+}

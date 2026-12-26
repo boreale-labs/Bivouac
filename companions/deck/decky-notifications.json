@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-notifications",
+  "name": "Decky Notifications",
+  "summary": "Shows a phone's notifications, with KDE Connect",
+  "repository": {
+    "id": 674580600,
+    "name": "Firemoon777/decky-notifications"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "network",
+  "store": true
+}

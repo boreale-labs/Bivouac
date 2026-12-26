@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "launch-options-manager",
+  "name": "Launch Options Manager",
+  "summary": "Manages the launch options of games",
+  "repository": {
+    "id": 1342787544,
+    "name": "danielcamilo1/decky-launch-options-manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "LaunchOptionsManager.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

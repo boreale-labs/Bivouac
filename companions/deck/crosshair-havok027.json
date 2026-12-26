@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "crosshair-havok027",
+  "name": "Crosshair",
+  "summary": "Shows a crosshair in the middle of the screen",
+  "repository": {
+    "id": 1449987342,
+    "name": "Havok027/crosshair-plugin"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Crosshair.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays"
+}

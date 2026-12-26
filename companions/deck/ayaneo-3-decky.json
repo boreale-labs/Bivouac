@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ayaneo-3-decky",
+  "name": "Ayaneo 3 Decky",
+  "summary": "Fan, light and module settings for the AYANEO 3",
+  "repository": {
+    "id": 1457623113,
+    "name": "sknowledge1/Ayaneo3-Decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Ayaneo3-Decky.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system",
+  "root": true
+}

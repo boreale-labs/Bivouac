@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "game-base-social",
+  "name": "Game Base Social",
+  "summary": "Home screen and library in the style of the PlayStation 5",
+  "repository": {
+    "id": 1452091852,
+    "name": "toto-console/game-hub"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Game-Hub-*SteamOS-Bazzite-Steam-S*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

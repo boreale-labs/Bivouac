@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ratatoskr",
+  "name": "Ratatoskr",
+  "summary": "Turns the second screen of the AYN Thor into a trackpad and keyboard",
+  "repository": {
+    "id": 1409889952,
+    "name": "venatrix-ritz/Ratatoskr"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Ratatoskr.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "controllers"
+}

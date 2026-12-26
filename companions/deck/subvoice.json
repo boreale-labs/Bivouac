@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "subvoice",
+  "name": "SubVoice",
+  "summary": "Reads subtitles out loud in Portuguese",
+  "repository": {
+    "id": 1501235299,
+    "name": "raphaelfuchter/subvoice"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "subvoice.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "know": "Its interface is in Portuguese"
+}

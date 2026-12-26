@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "capydeploy",
+  "name": "CapyDeploy",
+  "summary": "Receives games sent from a computer and adds them to Steam",
+  "repository": {
+    "id": 1153865943,
+    "name": "lobinuxsoft/decky-capydeploy"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "CapyDeploy.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files",
+  "needs": "CapyDeploy on the computer"
+}

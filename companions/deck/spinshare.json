@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "spinshare",
+  "name": "SpinShare",
+  "summary": "Downloads custom songs for Spin Rhythm XD",
+  "repository": {
+    "id": 1367307829,
+    "name": "RealDishwash/SpinshareDecky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "spinshare-decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods"
+}

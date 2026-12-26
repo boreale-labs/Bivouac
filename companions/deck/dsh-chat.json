@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "dsh-chat",
+  "name": "DSH Chat",
+  "summary": "Controls the DeepSeek Harness agent from game mode",
+  "repository": {
+    "id": 1342624523,
+    "name": "gangoogle/decky-dsh-chat"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-dsh-chat-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "system"
+}

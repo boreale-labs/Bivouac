@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "greenscaler",
+  "name": "GreenScaler",
+  "summary": "Adds OptiScaler to games, for upscaling and frame generation",
+  "repository": {
+    "id": 1468208560,
+    "name": "vaporgreen/GreenScaler"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "GreenScaler.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "mods",
+  "know": "Its interface is in Portuguese"
+}

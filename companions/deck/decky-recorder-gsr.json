@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-recorder-gsr",
+  "name": "Decky Recorder GSR",
+  "summary": "Records the screen while a game runs",
+  "repository": {
+    "id": 1455554021,
+    "name": "Pochowan/decky-recorder"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "decky-recorder-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "media",
+  "root": true
+}

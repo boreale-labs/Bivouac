@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sdh-ludusavi",
+  "name": "SDH-Ludusavi",
+  "summary": "Backs up and restores game saves with Ludusavi",
+  "repository": {
+    "id": 1251686267,
+    "name": "beallio/SDH-Ludusavi"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "SDH-Ludusavi-v*g4aa2f22.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "saves",
+  "needs": "Ludusavi"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-prism",
+  "name": "Decky Prism",
+  "summary": "Adds Minecraft instances of Prism Launcher to Steam",
+  "repository": {
+    "id": 1337506161,
+    "name": "shadeov/decky-prism"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-Prism-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "launchers"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "finally-screenshot-sound",
+  "name": "Finally Screenshot Sound",
+  "summary": "Plays a sound when a screenshot is saved",
+  "repository": {
+    "id": 1416473854,
+    "name": "otisabiburada/finally-screenshot-sound"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Finally-Screenshot-Sound-v*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "themes"
+}

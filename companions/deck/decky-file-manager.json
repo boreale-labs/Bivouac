@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-file-manager",
+  "name": "Decky File Manager",
+  "summary": "File manager made for the controller",
+  "repository": {
+    "id": 1310290572,
+    "name": "Ciphay/Decky-File-Manager"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "Decky-File-Manager-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "files"
+}

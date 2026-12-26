@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fengyumu",
+  "name": "Fengyumu",
+  "summary": "Dictionary over MapleStory Classic",
+  "repository": {
+    "id": 1354864547,
+    "name": "Herzzzz/fengyumu-decky"
+  },
+  "reviewed": "2026-12-26",
+  "files": [
+    {
+      "runs_on": "deck",
+      "file": "FengYuMu-Decky-*.zip"
+    }
+  ],
+  "serves": [
+    "deck"
+  ],
+  "category": "overlays",
+  "know": "Its interface is in Chinese"
+}
