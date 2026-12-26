@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 import aside  # noqa: I001
+import assets
 import build_site  # noqa: I001  (it finds library/boreale-site)
 import boreale_site as boreale
 from boreale_site import check
@@ -34,7 +35,7 @@ WARNED, STOPPED = .6, .95    # parts of it: from there a warning; then an error,
 AIM = 7000                   # the homebrews the site must have room for
 EACH = 110 * 1024            # what one homebrew may weigh, its pictures apart, in every language, before a warning
 # What grows with their number: not a list's first page nor its feed, which stop at so many.
-GROWS = ("app", "apps", "author", "authors", "share", "badge", "api", "search")
+GROWS = ("app", "apps", "author", "authors", "badge", "api", "search")
 
 
 def untranslated() -> list:
@@ -84,6 +85,15 @@ def misled(out: Path, errors: list) -> list:
 def counted(errors: list) -> list:
     """The errors, without those of a slim page with no tracker in it: frame.js brings it, and together() looks for it."""
     return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
+
+
+# The pictures are served apart (docs/assets.md): the one other site a page may show something from.
+APART = re.compile(rf": loads {re.escape(assets.ADDRESS)}pictures/[\w-]+/[\w-]+\.webp from another site$")
+
+
+def apart(errors: list) -> list:
+    """The errors, without those of an icon or a capture shown from where they are served."""
+    return [error for error in errors if not APART.search(error)]
 
 
 # The pages whose length follows the index, not what somebody wrote.
@@ -142,7 +152,7 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found = misled(out, counted(found) + whole_ones.result())
+        found = misled(out, apart(counted(found)) + whole_ones.result())
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
     warnings += long

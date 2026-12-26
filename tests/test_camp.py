@@ -25,8 +25,9 @@ tell(asked.texts.map((text) => { const code = squares(text); return code && { li
 WORKER = """
 const { runInNewContext } = await import("node:vm");
 const root = "https://old.example.org/Bivouac/";
-const visit = async ({ path, site, kept, mode = "navigate" }) => {
-  const held = new Map(Object.entries(kept).map(([name, text]) => [root + name, text]));
+const visit = async ({ path, site, kept, mode = "navigate", said = null }) => {
+  const whole = (name) => (name.startsWith("https://") ? name : root + name);
+  const held = new Map(Object.entries(kept).map(([name, text]) => [whole(name), text]));
   const asks = [];
   const found = (address) => (held.has(address) ? new Response(held.get(address)) : undefined);
   const heard = {};
@@ -36,7 +37,8 @@ const visit = async ({ path, site, kept, mode = "navigate" }) => {
     caches: { match: async (address) => found(address), open: async () => ({ put: async (address, answer) => held.set(address, await answer.text()) }) },
     addEventListener: (name, does) => { heard[name] = does; },
     fetch: async (request, { cache } = {}) => {
-      asks.push((request.url ?? request.href).slice(root.length));
+      const asked = request.url ?? request.href ?? request;
+      asks.push(asked.startsWith(root) ? asked.slice(root.length) : asked);
       if (site === "just seen" && cache !== "no-cache" && request.url?.endsWith("/camp/")) return new Response("the browser's");
       if (site === "gone" || site === "just seen") throw new TypeError("no internet");
       if (site === "silent") return new Promise(() => {});
@@ -46,7 +48,13 @@ const visit = async ({ path, site, kept, mode = "navigate" }) => {
   };
   runInNewContext(asked.worker, page);
   let answer;
-  heard.fetch({ request: { url: root + path, method: "GET", mode }, clientId: "one", resultingClientId: "one", respondWith: (made) => { answer = made; } });
+  if (said) {
+    let done;
+    heard.message({ data: said, waitUntil: (work) => { done = work; } });
+    await done;
+    return { asks, held: [...held.keys()].filter((address) => !address.startsWith(root)) };
+  }
+  heard.fetch({ request: { url: whole(path), method: "GET", mode }, clientId: "one", resultingClientId: "one", respondWith: (made) => { answer = made; } });
   try { answer = await answer; } catch (error) { return { failed: true }; }
   return { left: answer === undefined, to: answer?.headers?.get("location") ?? null, body: answer?.text && !answer.headers.get("location") ? await answer.text() : null, asks, kept: JSON.parse(held.get(root + "kept.json") ?? "null") };
 };
@@ -132,6 +140,7 @@ class Code(Running):
 class Worker(Running):
     CAMP = {"schema": 1, "home": "https://old.example.org/Bivouac/fr/", "link": "switch=lamp"}
     KEPT = {"kept.json": json.dumps(CAMP), "fr/camp/": "the camp", "fr/app/lamp/": "a sheet", "assets/site.css": "the look"}
+    PICTURES = "https://assets.bivouac.boreale.dev/pictures/"
 
     def visit(self, path: str, site, kept=None, **more) -> dict:
         (found,) = self.run_node(WORKER, worker=(SITE / "sw.js").read_text(encoding="utf-8"), visits=[{"path": path, "site": site, "kept": self.KEPT if kept is None else kept, **more}])
@@ -158,6 +167,27 @@ class Worker(Running):
     def test_only_what_the_page_asks_for_is_asked_for(self):
         self.assertEqual(self.visit("fr/app/torch/", 200)["asks"], ["fr/app/torch/"])
         self.assertTrue(self.visit("apps/switch/rows.json", 200, mode="cors")["left"])
+        self.assertTrue(self.visit("https://other.example.org/pictures/lamp/icon.webp", 200, mode="no-cors")["left"])
+
+    def test_an_icon_is_served_apart_and_read_from_the_copy(self):
+        icon = f"{self.PICTURES}lamp/icon.webp"
+        kept = {**self.KEPT, icon: "the icon"}
+        self.assertEqual(self.visit(icon, 200, kept, mode="no-cors")["body"], "the site's")
+        for mode in ("no-cors", "cors"):  # a page shows it, the postcard draws it
+            self.assertEqual(self.visit(icon, "gone", kept, mode=mode)["body"], "the icon", mode)
+        self.assertTrue(self.visit(icon, "gone", mode="no-cors")["failed"])
+
+    def test_only_the_icons_of_the_camp_are_kept(self):
+        mine, other = f"{self.PICTURES}lamp/icon.webp", f"{self.PICTURES}torch/icon.webp"
+        kept = {**self.KEPT, "kept.json": json.dumps({**self.CAMP, "keys": ["lamp@switch"]})}
+        said = {"keep": [mine, other, "https://other.example.org/pictures/lamp/icon.webp", f"{self.CAMP['home']}camp/", 3]}
+        found = self.visit("", 200, kept, said=said)
+        self.assertEqual((found["asks"], found["held"]), ([mine], [mine]))
+        self.assertEqual(self.visit("", "gone", kept, said=said)["held"], [])
+        self.assertEqual(self.visit("", 404, kept, said=said)["held"], [])
+        for nothing in ({"keep": mine}, {}, None, "keep"):
+            self.assertEqual(self.visit("", 200, kept, said={"keep": [mine]} if nothing is None else nothing)["held"], [mine] if nothing is None else [])
+        self.assertEqual(self.visit("", 200, {}, said=said)["held"], [])
 
     def test_the_camp_follows_the_site_to_its_new_address(self):
         found = self.visit("fr/how/", "moved")

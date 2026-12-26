@@ -16,6 +16,21 @@ The paths are those of [index.json](format.md) (`pictures`), which stays whole o
 They belong to the authors of each homebrew: [the rules](rules.md#pictures) say which are taken, and each sheet credits
 its own.
 
+## Who reads them
+
+- **The pages** of the website, for every icon and capture, and each sheet's `og:image`. They name a picture only when
+  `have.json` lists it: one that is not published yet is not shown, and the sheet's link takes the site's own picture.
+- **The camp without internet** keeps the icons of its homebrews in the browser, and **the postcard** draws them on a
+  canvas. Both read them as another site's: GitHub Pages answers `Access-Control-Allow-Origin: *`, and the
+  publication checks that it still does.
+- **`api/1/source.json`** still gives `pictures` as `../../pictures/`, in the website: a Lantern Bridge takes a
+  source's pictures from the source's own site only. The website keeps a copy of `pictures/` for it until Bridges
+  accept another one; then `source.json` names this address and the copy goes.
+
+A link shared before 2026-12-27 keeps working: its preview is read again from the sheet, which names the new address.
+A service that kept the old address of the picture itself (`bivouac.boreale.dev/share/<id>.jpg`) finds nothing there:
+GitHub Pages cannot redirect a file.
+
 ## How it is published
 
 That repository holds no picture and no history of them. Its workflow checks out this one and the `data` branch,

@@ -22,6 +22,8 @@ export const places = (many) => {
 
 const picture = (address) => new Promise((done) => {
   const image = new Image();
+  // The icons are served apart (docs/assets.md): asked for as another site's, or the canvas could not be saved.
+  image.crossOrigin = "anonymous";
   image.onload = () => done(image);
   image.onerror = () => done(null);
   image.src = address;

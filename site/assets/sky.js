@@ -2,7 +2,7 @@
 // moves; what it says is in the page: the constellations' names are buttons, and a star's card has its links.
 import { magnitude, map, nearest } from "./sky-map.js";
 
-const { root, home, lang } = document.body.dataset;
+const { root, home, lang, assets } = document.body.dataset;
 const stage = document.querySelector(".sky-stage");
 const canvas = stage.querySelector("canvas");
 const pen = canvas.getContext("2d");
@@ -226,7 +226,7 @@ const step = (by, sign, label) => {
 };
 const tile = (app) => {
   if (!app.icon) return drawing("0 0 56 56", facts.categories[app.category], `tile c-${app.category}`);
-  return Object.assign(element("img", "tile logo"), { alt: "", width: 56, height: 56, src: root + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon) });
+  return Object.assign(element("img", "tile logo"), { alt: "", width: 56, height: 56, src: assets + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon) });
 };
 const listOf = (category) => `${home}apps/${console_ ? `${console_}/` : ""}?category=${category}`;
 

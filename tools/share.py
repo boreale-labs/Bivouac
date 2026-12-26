@@ -10,6 +10,7 @@ from pathlib import Path
 
 import boreale_site as boreale
 import site_art as art
+from assets import ADDRESS
 from colours import GROUND, LIGHT, SOFT, TEXT, night
 from site_parts import CONSOLES, lit
 
@@ -25,9 +26,9 @@ LAND = 470                  # where the ground starts
 FONTS = Path(boreale.__file__).resolve().parent.parent / "assets" / "fonts"
 
 
-def meta(site: boreale.Site, app: dict) -> str:
+def meta(app: dict) -> str:
     """The <meta>s, the two that a card needs: each is written fifteen times for each homebrew."""
-    return card(f"{site.url}share/{app['id']}.jpg")
+    return card(f"{ADDRESS}share/{app['id']}.jpg")
 
 
 def card(address: str) -> str:

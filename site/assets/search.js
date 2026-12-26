@@ -4,7 +4,7 @@
 // What is looked for stays in the browser: at most in the address, after the #.
 (() => {
   "use strict";
-  const { root, home, page } = document.body.dataset;
+  const { root, home, page, assets } = document.body.dataset;
   const trigger = document.querySelector(".top-find");
   if (!trigger || !window.HTMLDialogElement) return;
   const STEP = 30;
@@ -114,7 +114,7 @@
   const tile = (app) => {
     if (!app.icon) return drawing(`viewBox="0 0 56 56">${facts.categories[app.category]}`, `tile c-${app.category}`);
     const icon = Object.assign(element("img", "tile logo"), { alt: "", width: 48, height: 48, loading: "lazy", decoding: "async" });
-    icon.src = root + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon);
+    icon.src = assets + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon);
     return icon;
   };
   const device = (key) => drawing(`viewBox="0 0 64 42">${facts.devices?.[key] ?? ""}`, "dv");
