@@ -93,37 +93,40 @@ class Problems(unittest.TestCase):
             self.assertEqual(sheets.place({**GOOD, "files": files}), place)
         self.assertEqual({sheets.place({**GOOD, "files": [{"console": console}]}).split("/")[2] for console in sheets.CONSOLES}, set(sheets.CONSOLES))
 
-    def test_a_long_console_is_sorted_by_first_letter(self):
+    def test_a_long_console_is_sorted_by_ranges_of_first_letters(self):
         vita = [{"console": "vita", "file": "lamp.vpk", "kind": "vpk"}]
-        for name, place in (("lamp", "apps/playstation/vita/l/lamp.json"), ("3d-lamp", "apps/playstation/vita/0-9/3d-lamp.json")):
+        for name, place in (("lamp", "apps/playstation/vita/i-o/lamp.json"), ("3d-lamp", "apps/playstation/vita/0-c/3d-lamp.json"), ("candle", "apps/playstation/vita/0-c/candle.json"),
+                            ("dusk", "apps/playstation/vita/d-h/dusk.json"), ("vita-lamp", "apps/playstation/vita/v-z/vita-lamp.json"), ("zest", "apps/playstation/vita/v-z/zest.json")):
             self.assertEqual(sheets.place({**GOOD, "id": name, "files": vita}), place)
-        self.assertEqual(sheets.place({**GOOD, "files": [{"console": "n3ds"}, {"console": "switch"}]}), "apps/nintendo/n3ds/l/lamp.json")
+        self.assertEqual(sheets.place({**GOOD, "files": [{"console": "n3ds"}, {"console": "switch"}]}), "apps/nintendo/n3ds/i-o/lamp.json")
         self.assertEqual(sheets.place({**GOOD, "files": [*GOOD["files"], *vita]}), "apps/nintendo/switch/lamp.json")     # Its first console is not sorted.
         self.assertLessEqual(set(sheets.LETTERED), set(sheets.CONSOLES))
+        found = [sheets.span(first) for first in "0123456789abcdefghijklmnopqrstuvwxyz"]
+        self.assertEqual((found, sorted(set(found))), (sorted(found), sorted(sheets.RANGES)))            # Every first character has one range, in order.
         with tempfile.TemporaryDirectory() as folder:
             root, lamp = Path(folder), {**GOOD, "files": vita}
-            for name in ("apps/playstation/vita/lamp.json", "apps/playstation/vita/m/lamp.json"):          # Where it used to go, then the wrong letter.
+            for name in ("apps/playstation/vita/lamp.json", "apps/playstation/vita/l/lamp.json", "apps/playstation/vita/p-r/lamp.json"):          # Where it used to go, then the wrong range.
                 wrong = check.misplaced(root / name, lamp, root)
-                self.assertIn("sorted by the first letter of their id", wrong[0])
-                self.assertIn("goes in apps/playstation/vita/l/", wrong[0])
-            self.assertEqual(check.misplaced(root / "apps/playstation/vita/l/lamp.json", lamp, root), [])
+                self.assertIn("sorted by the first character of their id", wrong[0])
+                self.assertIn("goes in apps/playstation/vita/i-o/", wrong[0])
+            self.assertEqual(check.misplaced(root / "apps/playstation/vita/i-o/lamp.json", lamp, root), [])
             self.assertIn("the first console of its `files` is vita", check.misplaced(root / "apps/playstation/ps5/lamp.json", lamp, root)[0])
             (root / "apps/playstation/vita").mkdir(parents=True)
             (root / "apps/playstation/vita/lamp.json").write_text(json.dumps(lamp), encoding="utf-8")
-            self.assertEqual(check.move(root), ["apps/playstation/vita/lamp.json -> apps/playstation/vita/l/lamp.json"])
+            self.assertEqual(check.move(root), ["apps/playstation/vita/lamp.json -> apps/playstation/vita/i-o/lamp.json"])
 
     def test_a_folder_github_cannot_list_is_refused(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            for place, count in (("apps/nintendo/switch", sheets.MOST + 1), ("apps/nintendo/wii", sheets.NEAR), ("apps/nintendo/nds", sheets.NEAR - 1), ("apps/playstation/vita/v", sheets.MOST + 1)):
+            for place, count in (("apps/nintendo/switch", sheets.MOST + 1), ("apps/nintendo/wii", sheets.NEAR), ("apps/nintendo/nds", sheets.NEAR - 1), ("apps/playstation/vita/v-z", sheets.MOST + 1)):
                 (root / place).mkdir(parents=True)
                 for at in range(count):
                     (root / place / f"lamp-{at}.json").write_text("{}", encoding="utf-8")
             full, near = check.crowded(root)
-            self.assertEqual([one.split("/ holds ")[0] for one in full], ["apps/nintendo/switch", "apps/playstation/vita/v"])
+            self.assertEqual([one.split("/ holds ")[0] for one in full], ["apps/nintendo/switch", "apps/playstation/vita/v-z"])
             self.assertIn(f"holds {sheets.MOST + 1} sheets", full[0])
             self.assertIn("add its console to `LETTERED`", full[0])
-            self.assertIn("finer sorting", full[1])
+            self.assertIn("needs cutting in `RANGES`", full[1])
             self.assertEqual([one.split("/ holds ")[0] for one in near], ["apps/nintendo/wii"])
         self.assertEqual(check.crowded()[0], [])
 
