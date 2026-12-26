@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bettertrackplug",
+  "name": "BetterTrackPlug",
+  "summary": "Counts how long each game was played, and shows it in an app",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 247263185,
+    "name": "FMudanyali/BetterTrackPlug"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BetterTrackPlug.zip",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kuio",
+  "name": "kuio",
+  "summary": "Lets other plugins read and write files on the memory card",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 89720781,
+    "name": "Rinnegatamante/kuio"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "kuio.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

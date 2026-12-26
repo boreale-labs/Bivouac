@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "analogsenhancerkai",
+  "name": "AnalogsEnhancerKai",
+  "summary": "Sets the inner and outer dead zones of the sticks, with a slow mode",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1023861437,
+    "name": "t0mizwf26/AnalogsEnhancerKai"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AnalogsEnhancerKai-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

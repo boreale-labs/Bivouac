@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vwagent",
+  "name": "vwagent",
+  "summary": "Lets a computer test the console over Wi-Fi: files, screenshots and buttons",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "ftp-server",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1478984168,
+    "name": "Buyukcaglar/vwagent"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vwagent-*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

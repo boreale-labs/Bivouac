@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "framecapper",
+  "name": "Framecapper",
+  "summary": "Holds a game at 20 or 30 frames per second",
+  "category": "system",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1023064154,
+    "name": "Rinnegatamante/Framecapper"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Framecapper.zip",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

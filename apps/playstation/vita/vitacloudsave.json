@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitacloudsave",
+  "name": "VitaCloudSave",
+  "summary": "Backs up the saves to your own WebDAV server, and brings them back",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1508766868,
+    "name": "tiancangji/VitaCloudSave"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaCloudSave-v*[0-9].zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A WebDAV server",
+  "reviewed": "2026-12-26"
+}

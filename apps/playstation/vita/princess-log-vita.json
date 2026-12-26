@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "princess-log-vita",
+  "name": "princess_log_vita",
+  "summary": "Sends the messages of an app under test to a computer, over the network",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 579386941,
+    "name": "baiXfeng/princess_log_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "net_logging_mgr.zip",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

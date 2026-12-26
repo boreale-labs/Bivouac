@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitashade",
+  "name": "VitaShade",
+  "summary": "Opens quick settings with a swipe from the top of the screen",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "volume"
+  ],
+  "repository": {
+    "id": 1493182166,
+    "name": "ToastedFrog2/VitaShade"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaShade-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

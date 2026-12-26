@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mgs3-crouch-walk-vita",
+  "name": "MGS3 Crouch Walk",
+  "summary": "Walks while crouched in Metal Gear Solid 3",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1297453396,
+    "name": "KiddRwxSsj/mgs3crouchwalk-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mgs3cw-v*.zip",
+      "kind": "suprx"
+    }
+  ],
+  "needs": "Metal Gear Solid HD Collection, EU version 1.00",
+  "know": "Its author only tried it in the Vita3K emulator.",
+  "reviewed": "2026-12-26"
+}
