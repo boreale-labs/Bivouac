@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "franbow-3ds",
+  "name": "Fran Bow 3DS",
+  "summary": "Plays Fran Bow with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1485794004,
+    "name": "timoshapirozjok/franbow-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "franbow3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of Fran Bow (PC)",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

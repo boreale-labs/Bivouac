@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "jgl-3ds",
+  "name": "JGL",
+  "summary": "Plays the Java games of old phones",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1494410444,
+    "name": "Lamine10x/JGL"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "JGL.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

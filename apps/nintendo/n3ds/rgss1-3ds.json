@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rgss1-3ds",
+  "name": "RGSS1 for 3DS",
+  "summary": "Runs games made with RPG Maker XP",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1431499454,
+    "name": "roperario233/rgss1-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ttm3ds-engine.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The files of the game",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

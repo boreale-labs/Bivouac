@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "neon-alley-rumble",
+  "name": "NEON ALLEY RUMBLE",
+  "summary": "Small beat 'em up",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1507747205,
+    "name": "Harrystud11/ds-beatemup"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "beatemup.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

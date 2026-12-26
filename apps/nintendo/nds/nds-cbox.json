@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nds-cbox",
+  "name": "nds-cbox",
+  "summary": "Client for Cbox chat rooms",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1367722953,
+    "name": "Typhe681/nds-cbox"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "cbox.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

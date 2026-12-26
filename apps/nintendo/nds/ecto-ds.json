@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ecto-ds",
+  "name": "ECTO DS",
+  "summary": "Synthesizer with chords and a sequencer",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1486479881,
+    "name": "Rodscharel/Ecto-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ecto_ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

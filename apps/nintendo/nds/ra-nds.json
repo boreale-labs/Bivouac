@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ra-nds",
+  "name": "RA-NDS",
+  "summary": "Earns RetroAchievements in DS games",
+  "category": "overlays",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1391334172,
+    "name": "pepasjc/ra-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ra-nds-v*.zip",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "It only runs on a DSi.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

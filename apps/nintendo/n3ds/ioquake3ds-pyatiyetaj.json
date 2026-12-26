@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ioquake3ds-pyatiyetaj",
+  "name": "ioQuakeN3DS",
+  "summary": "Plays Quake III Arena, with sharper pictures",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1304732874,
+    "name": "PyatiyEtaj/ioQuakeN3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Quake3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The files of your own copy of the game",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

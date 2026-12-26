@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "picocover-ds",
+  "name": "PicoCover DS",
+  "summary": "Downloads the covers of the games on the SD card",
+  "category": "launchers",
+  "repository": {
+    "id": 1348651615,
+    "name": "marroneodantas/PicoCover-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "picocover-ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

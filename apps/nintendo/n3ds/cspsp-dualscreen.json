@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cspsp-dualscreen",
+  "name": "CSPSP Dual Screen",
+  "summary": "Remake of Counter-Strike in two dimensions",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1479903333,
+    "name": "OscarLop22/CSPSP-DUALSCREEN"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "cspsp.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

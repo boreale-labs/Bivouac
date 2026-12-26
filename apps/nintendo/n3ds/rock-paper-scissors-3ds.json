@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rock-paper-scissors-3ds",
+  "name": "rock-paper-scissors",
+  "summary": "Rock paper scissors against the console",
+  "category": "games",
+  "repository": {
+    "id": 146317146,
+    "name": "wlhcode/rock-paper-scissors"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

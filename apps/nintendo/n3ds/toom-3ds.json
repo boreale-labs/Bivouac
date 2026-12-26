@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "toom-3ds",
+  "name": "TOOM for 3DS",
+  "summary": "Port of the Doom of TempleOS",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1507149787,
+    "name": "NiklasSchiffers/TOOM-for-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "toom3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

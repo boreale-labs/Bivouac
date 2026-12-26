@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3ds-menu",
+  "name": "3ds-menu",
+  "summary": "Shows 3DS, DS and GBA games on one shelf of covers",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1493149701,
+    "name": "Zach-Houston/3ds-menu"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "menu.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsautomata",
+  "name": "3dsautomata",
+  "summary": "Simulates cells that live and die by simple rules",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 82319593,
+    "name": "DDews/3dsautomata"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsautomota.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

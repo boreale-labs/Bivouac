@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "darkfox-3ds",
+  "name": "DarkFox 3DS",
+  "summary": "Shows the console's details, with small tools",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1237032041,
+    "name": "SlabyLol/DarkFox-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DarkFox-3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

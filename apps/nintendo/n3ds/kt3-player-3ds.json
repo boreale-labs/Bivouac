@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kt3-player-3ds",
+  "name": "KT3 Player",
+  "summary": "Plays music loops in the .kt3 format",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1427406856,
+    "name": "KEITO00/kt3-player-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "kt3-player-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

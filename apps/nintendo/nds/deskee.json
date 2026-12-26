@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deskee",
+  "name": "DeSkee",
+  "summary": "Clock, calendar and sound display for a desk",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1075048559,
+    "name": "herijooj/DeSkee"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "clock_app.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

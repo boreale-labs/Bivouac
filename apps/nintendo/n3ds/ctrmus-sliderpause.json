@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ctrmus-sliderpause",
+  "name": "CtrmusSliderPause",
+  "summary": "Plays the music on the SD card, and pauses at volume zero",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1381009173,
+    "name": "BRICKfr/CtrmusSliderPause"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctrmus.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ctrmus"
+      ],
+      "adds": "A pause at volume zero",
+      "quote": "so that if you put the volume down to 0 it pauses",
+      "source": "https://github.com/BRICKfr/CtrmusSliderPause/blob/01317b1e58c31f2f8544954aaa0cd93985b2d0d1/README.md?plain=1#L3"
+    }
+  ]
+}

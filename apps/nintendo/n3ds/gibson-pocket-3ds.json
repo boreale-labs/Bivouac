@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gibson-pocket-3ds",
+  "name": "Gibson Pocket",
+  "summary": "SSH client with a full terminal",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1479138024,
+    "name": "sp00nznet/gibson-pocket-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "gibson-pocket.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It needs a computer to connect to. It only runs on a New Nintendo 3DS or a New 2DS.",
+  "reviewed": "2026-12-26"
+}

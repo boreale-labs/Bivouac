@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "winds-3ds",
+  "name": "WinDS 95",
+  "summary": "Desktop in the style of Windows 95",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1507847644,
+    "name": "wgsgmilo-bit/WinDS-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "WinDS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

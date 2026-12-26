@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mgba-omegamalkior",
+  "name": "mGBA (omegamalkior)",
+  "summary": "Plays Game Boy Advance games, faster on the 3DS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1461806050,
+    "name": "omegamalkior/mgba"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "mgba-3ds-dynarec.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jump-food-3ds",
+  "name": "JUMP FOOD",
+  "summary": "A rice ball that jumps",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 906009594,
+    "name": "LuMariGames/JUMP-FOOD"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "jump_food.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

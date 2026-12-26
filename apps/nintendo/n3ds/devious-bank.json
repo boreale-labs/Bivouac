@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "devious-bank",
+  "name": "devious-bank",
+  "summary": "Stores and trades Pokémon of the first seven generations",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1472216215,
+    "name": "DeviousKyo/devious-bank"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DeviousBank.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "luma3dsconsolizer",
+  "name": "Luma3DSConsolizer",
+  "summary": "Custom firmware for a console turned into a home console",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1475267857,
+    "name": "fvig2001/Luma3DSConsolizer"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

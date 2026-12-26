@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ftpd-ds-antoniond",
+  "name": "ftpd (AntonioND)",
+  "summary": "FTP server for the DS",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1508660122,
+    "name": "AntonioND/ftpd"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ftpd-v3.2.1-blocksds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

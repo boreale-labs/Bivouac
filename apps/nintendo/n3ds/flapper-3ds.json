@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flapper-3ds",
+  "name": "Flapper",
+  "summary": "Fly a bird between the pipes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1131370484,
+    "name": "Naexys/Flapper"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Flapper_v*.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

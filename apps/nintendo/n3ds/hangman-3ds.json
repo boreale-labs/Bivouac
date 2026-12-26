@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hangman-3ds",
+  "name": "Hangman 3DS",
+  "summary": "The classic hangman game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1430167540,
+    "name": "Stormwindsky/Hangman-Game"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "hangman-game.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

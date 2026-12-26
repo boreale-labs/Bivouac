@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dspicodrive",
+  "name": "DSPicoDrive",
+  "summary": "Shows disk images to a computer over USB",
+  "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1473984313,
+    "name": "v-man92-commits/DSPicoDrive"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSPicoDrive.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs a DSpico flashcard. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

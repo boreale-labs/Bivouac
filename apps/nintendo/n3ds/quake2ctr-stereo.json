@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "quake2ctr-stereo",
+  "name": "Quake2CTR in stereo 3D",
+  "summary": "Plays Quake II in stereoscopic 3D",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1458403653,
+    "name": "KClough/Quake2CTR"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Quake2CTR.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The data files of Quake II",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "reviewed": "2026-12-26",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "quake2ctr"
+      ],
+      "adds": "Games in 3D",
+      "quote": "This fork adds stereoscopic 3D on the top screen",
+      "source": "https://github.com/KClough/Quake2CTR/blob/1b418b98a3d2a7d7445edde02f01ded86a66dfcb/Readme.md?plain=1#L3"
+    }
+  ]
+}

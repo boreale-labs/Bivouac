@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dscord",
+  "name": "DScord",
+  "summary": "Discord client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1438059798,
+    "name": "Ramanathan0310/DScord"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dscord.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "reviewed": "2026-12-26"
+}

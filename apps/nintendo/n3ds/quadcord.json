@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "quadcord",
+  "name": "Quadcord",
+  "summary": "Discord client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1454413953,
+    "name": "mkz-lena/Quadcord"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Quadcord.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

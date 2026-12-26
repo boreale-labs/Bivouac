@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cog-3ds",
+  "name": "The Cog 3DS",
+  "summary": "Follows and answers coding assistants that run on a computer",
+  "category": "network",
+  "purposes": [
+    "programming",
+    "language-model"
+  ],
+  "repository": {
+    "id": 1211949187,
+    "name": "the-cog-dev/cog-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "cog-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

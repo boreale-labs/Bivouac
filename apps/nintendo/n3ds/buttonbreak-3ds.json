@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "buttonbreak-3ds",
+  "name": "Button Break 3DS",
+  "summary": "Press a button until it breaks",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1315381663,
+    "name": "StrongEnough295/ButtonBreakOld3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ButtonBreakOld3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ndsfetch",
+  "name": "ndsfetch",
+  "summary": "Shows the console's details beside turning gears",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1343173028,
+    "name": "kotleni/ndsfetch"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ndsfetch.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

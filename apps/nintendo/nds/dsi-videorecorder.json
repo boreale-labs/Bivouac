@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "dsi-videorecorder",
+  "name": "DSi VideoRecorder",
+  "summary": "Films with the console's cameras",
+  "category": "media",
+  "repository": {
+    "id": 1490181346,
+    "name": "SancioPanza88/DSi-VideoRecorder"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-videorecorder.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

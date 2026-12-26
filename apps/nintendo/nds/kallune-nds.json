@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kallune-nds",
+  "name": "Kallune DS",
+  "summary": "Small game seen from above at an angle",
+  "category": "games",
+  "repository": {
+    "id": 1095833087,
+    "name": "killianguilland/kallune-nds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "kallune.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

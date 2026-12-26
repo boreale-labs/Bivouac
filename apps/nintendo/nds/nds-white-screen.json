@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nds-white-screen",
+  "name": "nds_white_screen",
+  "summary": "Turns both screens white",
+  "category": "system",
+  "purposes": [
+    "screen-test",
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 1254960623,
+    "name": "mightyfrog/nds_white_screen"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "nds_white_screen.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

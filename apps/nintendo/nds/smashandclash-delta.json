@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "smashandclash-delta",
+  "name": "Smash&Clash",
+  "summary": "Fighting game played online from old consoles",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1404608359,
+    "name": "smashandclash/delta"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "smashandclash.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

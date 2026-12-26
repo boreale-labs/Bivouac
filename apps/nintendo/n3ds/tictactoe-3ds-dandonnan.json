@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tictactoe-3ds-dandonnan",
+  "name": "Tic Tac Toe 3DS",
+  "summary": "The classic noughts and crosses",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 599172809,
+    "name": "dandonnan/tictactoe"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "tictactoe.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

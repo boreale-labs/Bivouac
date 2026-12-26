@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "drawattack-thefirstjoman",
+  "name": "DrawAttack (TheFirstJOman)",
+  "summary": "Drawing and guessing game, played with web browsers too",
+  "category": "games",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1474204139,
+    "name": "TheFirstJOman/DrawAttack"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "DrawAttack.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

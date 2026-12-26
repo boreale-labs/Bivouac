@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "undynetale",
+  "name": "Undynetale",
+  "summary": "Undyne's fight from Undertale, as a small game",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 635830087,
+    "name": "agarciacif/undynetale"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "JuegoEC.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nds-lcdtest",
+  "name": "nds-lcdtest",
+  "summary": "Shows plain colours to check the screens",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 523125334,
+    "name": "twokilohertz/nds-lcdtest"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "lcdtest.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "swiggle-3ds",
+  "name": "Swiggle",
+  "summary": "Turns a drawing into music",
+  "category": "media",
+  "purposes": [
+    "music-maker",
+    "drawing"
+  ],
+  "repository": {
+    "id": 1490603880,
+    "name": "violetparr/swiggle"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Swiggle.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

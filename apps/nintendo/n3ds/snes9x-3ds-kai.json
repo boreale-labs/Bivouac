@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "snes9x-3ds-kai",
+  "name": "snes9x_3ds-Kai",
+  "summary": "Plays Super Nintendo games, with more logos of games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1385527916,
+    "name": "nohchan/snes9x_3ds-Kai"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "snes9x_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its interface is in Japanese. The release has a version for the Homebrew Launcher too.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

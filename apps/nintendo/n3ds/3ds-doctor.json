@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-doctor",
+  "name": "3DS Doctor",
+  "summary": "Shows the state of the console and runs small tests",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1223896626,
+    "name": "runwaduyut-ai/3DS-Doctor"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "miniapp.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

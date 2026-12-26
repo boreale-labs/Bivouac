@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kiripanel-3ds",
+  "name": "KiriPanel",
+  "summary": "Plays the computer's visual novels, with their buttons on the bottom screen",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1409661956,
+    "name": "5blockhitme3time/kiripanel-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "moonlight.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

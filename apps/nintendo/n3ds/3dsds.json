@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3dsds",
+  "name": "3dsDS",
+  "summary": "Drives a competition robot",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1424668328,
+    "name": "CJBrandi/3dsDS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsDS.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "It needs a robot of the FIRST Robotics Competition. It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

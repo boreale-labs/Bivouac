@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "t3-ds",
+  "name": "T3 Code DS",
+  "summary": "Follows the coding threads of T3 Code",
+  "category": "network",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 1317217847,
+    "name": "ImLunaHey/t3-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "t3*.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

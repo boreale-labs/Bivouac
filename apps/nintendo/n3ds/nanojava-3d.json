@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nanojava-3d",
+  "name": "NanoJava 3D",
+  "summary": "Plays the Java games of old phones, 3D ones too",
+  "category": "emulators",
+  "purposes": [
+    "emulator-java-phone"
+  ],
+  "repository": {
+    "id": 1491221691,
+    "name": "littleHatter/NanoJava-3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "NanoJava3D.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

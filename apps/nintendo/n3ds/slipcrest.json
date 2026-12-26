@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "slipcrest",
+  "name": "Slipcrest",
+  "summary": "Rally game on short dirt tracks",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1489495708,
+    "name": "stevenjc2009-byte/slipcrest"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "slipcrest-old-mode.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

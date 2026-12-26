@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3ds-darkfox-launcher",
+  "name": "DarkFox Launcher 3DS",
+  "summary": "Homebrew menu",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1349257426,
+    "name": "SlabyLol/3ds-df-l"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

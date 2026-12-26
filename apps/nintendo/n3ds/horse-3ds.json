@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "horse-3ds",
+  "name": "horse-3ds",
+  "summary": "A horse that eats apples",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1249918664,
+    "name": "sneefum/horse-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "horse.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

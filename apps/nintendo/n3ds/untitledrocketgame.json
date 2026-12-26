@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "untitledrocketgame",
+  "name": "UntitledRocketGame",
+  "summary": "Small rocket game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1020654944,
+    "name": "calder-c/3DS_UntitledRocketGame"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "project.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

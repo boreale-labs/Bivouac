@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shiny3dscontroller",
+  "name": "Shiny3DSController",
+  "summary": "Wireless controller for the computer, made for shiny hunting",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1003229438,
+    "name": "denzi-gh/Shiny3DSController"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Shiny3DSController.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

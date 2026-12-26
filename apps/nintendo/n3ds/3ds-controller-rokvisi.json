@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-controller-rokvisi",
+  "name": "3DS Controller (rokvisi)",
+  "summary": "Sends key presses to the computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 277787302,
+    "name": "rokvisi/3DS-Controller"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HandController.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

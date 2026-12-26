@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lcd-white-ds",
+  "name": "LCD White DS",
+  "summary": "Turns both screens white",
+  "category": "system",
+  "purposes": [
+    "screen-test",
+    "screen-lights"
+  ],
+  "repository": {
+    "id": 1479583788,
+    "name": "555happy/lcd-white-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "lcd-white-ds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

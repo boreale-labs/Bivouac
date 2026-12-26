@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "memory-simulator-3ds",
+  "name": "Memory simulator",
+  "summary": "Shows how a computer shares out its memory",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 730264712,
+    "name": "Elias6970/memory_simulator_for_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "prac3.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

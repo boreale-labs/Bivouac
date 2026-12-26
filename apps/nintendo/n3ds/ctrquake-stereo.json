@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ctrquake-stereo",
+  "name": "ctrQuake in stereo 3D",
+  "summary": "Plays Quake in stereoscopic 3D",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1459036800,
+    "name": "KClough/ctrQuake"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ctrQuake.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The data files of Quake",
+  "know": "It only runs on a New Nintendo 3DS or a New 2DS. Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

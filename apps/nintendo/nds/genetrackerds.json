@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "genetrackerds",
+  "name": "GeneTrackerDS",
+  "summary": "Writes music for the Mega Drive's sound chips",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1350027169,
+    "name": "AudrenThibault/GeneTrackerDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "GeneTrackerDS-v*.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

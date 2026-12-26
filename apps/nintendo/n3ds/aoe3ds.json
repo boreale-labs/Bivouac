@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "aoe3ds",
+  "name": "AoE3DS",
+  "summary": "Plays Age of Empires with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1507207952,
+    "name": "Tamamo-no-Bae/AoE3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "aoe3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Age of Empires (Pocket PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

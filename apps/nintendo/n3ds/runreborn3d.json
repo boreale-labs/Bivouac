@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "runreborn3d",
+  "name": "RunReborn3D",
+  "summary": "Remake of the Run browser games, in 3D",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1187608975,
+    "name": "Jackitron/RunReborn3D"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "RunReborn3D.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "picosynth-ds",
+  "name": "PicoSynth DS",
+  "summary": "Small synthesizer",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1397662663,
+    "name": "poeyamapyonkichiz-jpg/PicoSynth-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "PicoSynth.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

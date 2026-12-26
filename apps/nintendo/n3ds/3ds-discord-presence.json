@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "3ds-discord-presence",
+  "name": "3DS Discord Presence",
+  "summary": "Shows the game being played on Discord",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1488374433,
+    "name": "realeo1704-a11y/3ds-discord-presence"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "*.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its page is in Italian.",
+  "reviewed": "2026-12-26"
+}

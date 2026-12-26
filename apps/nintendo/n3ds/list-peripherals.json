@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "list-peripherals",
+  "name": "list-peripherals",
+  "summary": "Lists what is connected to the console",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1061891015,
+    "name": "zijib/list-peripherials"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "list-peripherals-3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

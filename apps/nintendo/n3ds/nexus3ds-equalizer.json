@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nexus3ds-equalizer",
+  "name": "Nexus3DS (Tobim6)",
+  "summary": "Custom firmware with a sound equalizer",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1383625885,
+    "name": "Tobim6/Nexus3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "boot.firm",
+      "kind": "firm"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

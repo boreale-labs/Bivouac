@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "3dsmsc",
+  "name": "3DSMSC",
+  "summary": "Plays the music on the SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1385504102,
+    "name": "mcrx0/3dsmsc"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3dsmsc-v*.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

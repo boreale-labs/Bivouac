@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "3ds-pc-control",
+  "name": "3DS Control",
+  "summary": "Wireless controller, keyboard and mouse for the computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1428324012,
+    "name": "Robin0525/3ds-pc-control"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds_controller.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Its interface is in Chinese.",
+  "reviewed": "2026-12-26"
+}

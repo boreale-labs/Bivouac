@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xitsungo3ds",
+  "name": "Xitsungo",
+  "summary": "Beat 'em up that crosses Mozambique",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1505418115,
+    "name": "mozanimes4-arch/xitsungo3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Xitsungo.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

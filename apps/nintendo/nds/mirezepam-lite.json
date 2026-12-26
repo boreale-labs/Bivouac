@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mirezepam-lite",
+  "name": "Mirezepam Lite",
+  "summary": "Shows and controls a Windows computer",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1480088368,
+    "name": "Mirezepam/mirezepam-lite-stream-your-PC-to-your-DS-Lite-XL"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "mirezepam_lite.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "reviewed": "2026-12-26"
+}

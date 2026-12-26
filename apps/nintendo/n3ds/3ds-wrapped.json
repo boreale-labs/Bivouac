@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "3ds-wrapped",
+  "name": "3DS Wrapped",
+  "summary": "Sums up a year of play, with a card to share",
+  "category": "games",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1459550115,
+    "name": "P0tzz/3ds-wrapped"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-wrapped.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

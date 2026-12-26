@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "brawlds",
+  "name": "BrawlDS",
+  "summary": "Fighting game for one or two players",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1488563704,
+    "name": "tarsier19/BrawlDS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "BrawlDS.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Its author presents it as an early version.",
+  "reviewed": "2026-12-26"
+}

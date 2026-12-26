@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "abs3ds",
+  "name": "Shelf3DS",
+  "summary": "Plays the audiobooks of your own Audiobookshelf server",
+  "category": "streaming",
+  "purposes": [
+    "book-reader",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1412272892,
+    "name": "DarthTigerson/ABS3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "shelf3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A server of your own, to run the project's program",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

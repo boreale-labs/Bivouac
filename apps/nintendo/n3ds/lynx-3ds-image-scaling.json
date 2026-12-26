@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "lynx-3ds-image-scaling",
+  "name": "Lynx 3DS (gambitcode)",
+  "summary": "Text web browser, with pictures made to fit",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1398543846,
+    "name": "gambitcode/lynx3ds---image-scaling-scroll-bar"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "lynx3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-26"
+}

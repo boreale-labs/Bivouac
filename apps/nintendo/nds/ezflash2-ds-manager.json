@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ezflash2-ds-manager",
+  "name": "ezflash2-ds-manager",
+  "summary": "Writes, removes and copies the games of an EZ-Flash II cartridge",
+  "category": "files",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1484894696,
+    "name": "Plazzzma/ezflash2-ds-manager"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "ezf2tool.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It needs an EZ-Flash II cartridge.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

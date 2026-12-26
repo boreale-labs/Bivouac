@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "evolution-3ds",
+  "name": "Evolution 3DS",
+  "summary": "Plays Evolution: The Game of Intelligent Life with an engine rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1507214755,
+    "name": "Tamamo-no-Bae/Evolution-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "evolution.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "Your own copy of Evolution: The Game of Intelligent Life (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dsi-pda",
+  "name": "DSi PDA",
+  "summary": "Pocket planner: tasks, notes, calendar and habits",
+  "category": "system",
+  "purposes": [
+    "timer",
+    "clocks"
+  ],
+  "repository": {
+    "id": 1467222345,
+    "name": "vibekiddieslop/dsi-pda"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "pda.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

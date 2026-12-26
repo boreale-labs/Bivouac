@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "youtube-dsi",
+  "name": "YouTube DSi",
+  "summary": "YouTube client",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1400319058,
+    "name": "birowsi/youtube-dsi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "YouTubeDSiHQ2.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-26"
+}

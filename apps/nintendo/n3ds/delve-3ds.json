@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "delve-3ds",
+  "name": "Delve",
+  "summary": "Explores wilds, towns and depths that change with each game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1357143515,
+    "name": "eve-n37/delve"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "delve.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

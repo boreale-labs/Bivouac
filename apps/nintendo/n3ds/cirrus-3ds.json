@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cirrus-3ds",
+  "name": "Cirrus",
+  "summary": "Shows the weather, with a living sky and its sounds",
+  "category": "system",
+  "purposes": [
+    "weather"
+  ],
+  "repository": {
+    "id": 1476331070,
+    "name": "AveyCole/cirrus-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Cirrus.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

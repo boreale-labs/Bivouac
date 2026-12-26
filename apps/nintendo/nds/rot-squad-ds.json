@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rot-squad-ds",
+  "name": "ROT SQUAD",
+  "summary": "Shooting game against zombies, with four survivors",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1507902759,
+    "name": "Harrystud11/ds-zombie-survival"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "zombiesurvival.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

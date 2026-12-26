@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "claude-code-3ds",
+  "name": "claude-code-3ds",
+  "summary": "Talks with a language model",
+  "category": "network",
+  "purposes": [
+    "chat",
+    "language-model"
+  ],
+  "repository": {
+    "id": 1401746686,
+    "name": "CommunityPokeOrg/claude-code-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "claude-code-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An account with the service",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wqvlink3ds",
+  "name": "WQVLink3DS",
+  "summary": "Receives the photos of a Casio watch by infrared",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1499551029,
+    "name": "M7DV2/WQVLink3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "WQVLink3DS.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "It needs a Casio WQV watch.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sh-3ds-info",
+  "name": "SH-3DS-Info",
+  "summary": "Shows the console's details and tests the buttons",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1177412333,
+    "name": "Sharper-Dev/SH-3DS-Info"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SH.3DS.Info.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

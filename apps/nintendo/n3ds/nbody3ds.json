@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nbody3ds",
+  "name": "nbody3ds",
+  "summary": "Simulates bodies that attract each other",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1240048195,
+    "name": "Tomcat-42/nbody3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "nbody3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

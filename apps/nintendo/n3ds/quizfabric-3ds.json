@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "quizfabric-3ds",
+  "name": "QuizFabric 3DS",
+  "summary": "Quizzes to play online or alone",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1428251725,
+    "name": "QuizFabric/QuizFabric-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "QuizFabric3DSProd.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-26"
+}

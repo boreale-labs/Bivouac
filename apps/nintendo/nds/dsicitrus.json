@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsicitrus",
+  "name": "DSiCitrus",
+  "summary": "Whitens yellowed screens and checks them",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1349011738,
+    "name": "bobberdolle1/DSiCitrus"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSiCitrus.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

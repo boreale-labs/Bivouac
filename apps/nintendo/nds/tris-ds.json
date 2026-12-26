@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tris-ds",
+  "name": "Tris DS",
+  "summary": "The classic noughts and crosses",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 979575583,
+    "name": "Presepe/Tris-ds"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "tris_nds.nds",
+      "kind": "nds"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
