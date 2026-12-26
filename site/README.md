@@ -121,7 +121,7 @@ The companions and the lab ([`tools/aside_page.py`](../tools/aside_page.py)) are
 
 - `sky-map.js` places them: the most popular of a need stand on its figure (`FIGURES`, a drawing of the need: a new category needs one, a test says so), the others are a cloud around it, the more popular the nearer. The same homebrews on the same screen always give the same sky.
 - `sky.js` draws on demand, never while nothing moves. The faint stars of a colour and a strength are one path, only the bright ones have a halo: that is what keeps six thousand of them fluid on a phone.
-- A finger scrolls the page while the whole sky is in sight, and moves the sky once it is nearer. Two fingers, a trackpad's pinch, the buttons, or + and − bring it nearer, then the wheel too; Escape goes back, from the star to its constellation, then to the whole sky.
+- A finger scrolls the page while the whole sky is in sight, and moves the sky once it is nearer. Two fingers, a trackpad's pinch, or the buttons bring it nearer, then the wheel too; in a star's card, the arrows go to the next one; Escape goes back, from the star to its constellation, then to the whole sky.
 - The canvas is an image for who does not see it. The constellations' names are buttons, a star's card is in the page and says where it is among the others, and the same homebrews are in each device's list, under the sky.
 - What is looked at is in the address: `sky/?console=ps5&category=saves#<id>`.
 - With reduced motion, nothing glides nor fades in.

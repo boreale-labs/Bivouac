@@ -162,7 +162,9 @@ function write(labels) {
   pen.textBaseline = "middle";
   labels.sort((a, b) => (b[1] === chosen) - (a[1] === chosen) || a[0] - b[0]);
   let tries = 0;
+  const foot = height - covered();        // Nor under the panel, on a phone.
   for (const [, at, x, y, r] of labels) {
+    if (y > foot) continue;
     if ((tries += 1) > 220 || taken.length > 44) break;
     const { name } = apps[at], short = name.length > 24 ? `${name.slice(0, 23)}…` : name;
     if (!widths.has(at)) widths.set(at, pen.measureText(short).width);
