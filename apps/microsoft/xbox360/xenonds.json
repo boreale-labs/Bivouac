@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenonds",
+  "name": "XenonDS",
+  "summary": "Early Nintendo DS emulator, without sound yet",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1337654512,
+    "name": "jmay46/XenonDS"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XenonDS-v*-USB.zip",
+      "kind": "xenon"
+    }
+  ],
+  "needs": "The XeLL bootloader",
+  "reviewed": "2026-12-26"
+}

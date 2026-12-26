@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "oxos",
+  "name": "OXOS",
+  "summary": "Free system that replaces the console's own, and updates itself over the Internet",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 328594522,
+    "name": "kooscode/oxos"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "oxos_v0.6.10.zip",
+      "kind": "flash"
+    }
+  ],
+  "needs": "A console with a modchip",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

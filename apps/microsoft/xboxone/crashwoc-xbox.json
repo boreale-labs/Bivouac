@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crashwoc-xbox",
+  "name": "CrashWOC: NuWorld",
+  "summary": "Port of Crash Bandicoot: The Wrath of Cortex, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1458050650,
+    "name": "dgamermohammad09/CrashWOC-Xbox-Port"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "NuWorld_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The PlayStation 2 game Crash Bandicoot: The Wrath of Cortex",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

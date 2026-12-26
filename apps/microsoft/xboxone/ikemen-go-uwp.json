@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ikemen-go-uwp",
+  "name": "Ikemen GO UWP",
+  "summary": "Plays the characters and stages made for MUGEN",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1344067884,
+    "name": "danprice142/Ikemen-GO-dev-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "IkemenGO.UWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

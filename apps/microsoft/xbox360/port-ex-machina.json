@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "port-ex-machina",
+  "name": "Port Ex Machina",
+  "summary": "Plays Deus Ex on a new engine, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1382537450,
+    "name": "JuggyMcNutty/port-ex-machina"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "DX-xbox360.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The computer version of Deus Ex, version 1112fm",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

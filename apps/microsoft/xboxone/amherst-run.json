@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "amherst-run",
+  "name": "Amherst Run",
+  "summary": "Drives through the real town of Amherst, in Nova Scotia",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1467015398,
+    "name": "jeremylegere-wq/amherst-run-native"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "amherst-run-xbox-uwp.zip",
+      "kind": "msix"
+    }
+  ],
+  "know": "Its author had not tried it on a real console.",
+  "reviewed": "2026-12-26"
+}

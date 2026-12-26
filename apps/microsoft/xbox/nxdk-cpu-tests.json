@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdk-cpu-tests",
+  "name": "nxdk CPU tests",
+  "summary": "Tests the processor, to compare the console with emulators",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1413441863,
+    "name": "abaire/nxdk_low_level_cpu_tests"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "mmx_test_xiso.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

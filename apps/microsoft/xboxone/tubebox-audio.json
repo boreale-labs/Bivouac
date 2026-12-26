@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tubebox-audio",
+  "name": "Tubebox",
+  "summary": "Plays the sound of YouTube videos, even behind another program",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1322439357,
+    "name": "maayan080/TubeBox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "1.2*.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

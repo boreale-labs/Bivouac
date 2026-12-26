@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "oem-unleashed",
+  "name": "OEM Unleashed",
+  "summary": "Makes the UnleashX home screen look like the console's own",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 815352879,
+    "name": "Frontesque/OEM-Unleashed"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "OEM*Unleashed.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The UnleashX home screen",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nevolutionx",
+  "name": "NevolutionX",
+  "summary": "Simple home screen with a file server",
+  "category": "system",
+  "purposes": [
+    "home-replacement",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 177862490,
+    "name": "dracc/NevolutionX"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "NevolutionX.zip",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

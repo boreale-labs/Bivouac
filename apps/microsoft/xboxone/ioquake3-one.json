@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ioquake3-one",
+  "name": "ioquake3 One",
+  "summary": "Port of Quake III Arena, with OpenArena and Elite Force as apps of their own",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1236410177,
+    "name": "Mayo1970/ioQuake3-One"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "ioq3.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Quake III Arena",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "toonamix",
+  "name": "ToonamiX",
+  "summary": "Shows the Toonami Aftermath channels",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 906078551,
+    "name": "faithvoid/plugin.video.toonamiX"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "plugin.video.toonamiX-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

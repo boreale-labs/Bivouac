@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "xbox-iso-batcher",
+  "name": "Xbox ISO Batcher",
+  "summary": "Copies the games of the console's hard drive to a computer, as disc images",
+  "category": "files",
+  "repository": {
+    "id": 1405698950,
+    "name": "phobos665/Xbox-Extractor"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xbox-iso-batcher-x86_64-pc-windows-msvc.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "xbox-iso-batcher-universal-apple-darwin.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

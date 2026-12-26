@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xadapter-360",
+  "name": "xadapter",
+  "summary": "Connects up to four Xbox Series controllers without a cable",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1435531484,
+    "name": "Jacckii/Xbox360-Series-Controllers-Native"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xadapter-v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "Microsoft's Xbox Wireless Adapter for Windows",
+  "reviewed": "2026-12-26"
+}

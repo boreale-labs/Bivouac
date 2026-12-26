@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox-content-recovery-tool",
+  "name": "Content Recovery Tool",
+  "summary": "Repairs the extra content of games after the console's key has changed",
+  "category": "files",
+  "repository": {
+    "id": 526215130,
+    "name": "feudalnate/Content-Recovery-Tool"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Content.Recovery.Tool.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

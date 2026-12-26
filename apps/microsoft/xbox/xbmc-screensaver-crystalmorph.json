@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-crystalmorph",
+  "name": "CrystalMorph for XBMC4Xbox",
+  "summary": "CrystalMorph screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976808774,
+    "name": "xbmc4xbox/screensaver.crystalmorph"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.crystalmorph-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

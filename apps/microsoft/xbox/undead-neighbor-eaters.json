@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "undead-neighbor-eaters",
+  "name": "Undead Neighbor Eaters",
+  "summary": "Port of Zombies Ate My Neighbors with online play, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1409047422,
+    "name": "sirdankz/Undead-Neighbor-Eaters-Xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Undead_Neighbor_Eaters_X_V*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The Super Nintendo game Zombies Ate My Neighbors, American version",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

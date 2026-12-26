@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xllama",
+  "name": "xllama",
+  "summary": "Answers with language models kept on the console, and makes pictures",
+  "category": "system",
+  "purposes": [
+    "language-model",
+    "image-generator"
+  ],
+  "repository": {
+    "id": 1243523634,
+    "name": "gianlucamazza/xllama"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xllama_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

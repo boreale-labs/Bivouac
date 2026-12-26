@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xeunshackle",
+  "name": "XeUnshackle",
+  "summary": "Lets a console opened by the Bad Update exploit start homebrew and plugins, until it is switched off",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler",
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 956525257,
+    "name": "Byrom90/XeUnshackle"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XeUnshackle-BETA-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Bad Update exploit",
+  "know": "Never write a modified copy of the internal memory with it: its author warns that this breaks the console.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

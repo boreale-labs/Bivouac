@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glsnakex",
+  "name": "GLSnake for Xbox",
+  "summary": "Port of the screensaver that folds Rubik's snake",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1246045236,
+    "name": "Dave-and-Isaac/glsnakex"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "glsnakex.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

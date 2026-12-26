@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "module-configurator-360",
+  "name": "Module Configurator",
+  "summary": "Loads and removes plugins without restarting the console",
+  "category": "system",
+  "repository": {
+    "id": 844217795,
+    "name": "Tom-Gal/Module-Configurator"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Module-Configurator.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

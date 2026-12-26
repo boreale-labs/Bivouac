@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "uwpstreamer",
+  "name": "UWPStreamer",
+  "summary": "Shows the screens of a New Nintendo 3DS, and controls it",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 79413220,
+    "name": "toolboc/UWPStreamer"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "UWPStreamer_*_Test.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "A New Nintendo 3DS with the NTR firmware",
+  "reviewed": "2026-12-26"
+}

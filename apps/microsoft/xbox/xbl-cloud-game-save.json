@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "xbl-cloud-game-save",
+  "name": "XBL Cloud Game Save",
+  "summary": "Keeps saves on Insignia's servers, and shares them between consoles",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1256824456,
+    "name": "OGXBL/XBLCloudGameSave"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "An Insignia account",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-26"
+}

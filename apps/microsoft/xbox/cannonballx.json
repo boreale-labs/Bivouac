@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cannonballx",
+  "name": "CannonballX",
+  "summary": "Port of the engine that plays the arcade game OutRun",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 373093572,
+    "name": "kfkos/CannonballX"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "release-v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The files of the arcade game OutRun, revision B",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "x360pluginmanager",
+  "name": "X360PluginManager",
+  "summary": "Loads and removes plugins while the console runs",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 952826489,
+    "name": "ClementDreptin/X360PluginManager"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "X360PluginManager.zip",
+      "kind": "xex"
+    }
+  ],
+  "know": "Its author says most people no longer need it, now that DashLaunch works with XeUnshackle.",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fusion-splash-changer",
+  "name": "Fusion Splash Changer",
+  "summary": "Changes the picture shown when the Xbox 360 starts a game of the first Xbox",
+  "category": "themes",
+  "repository": {
+    "id": 938369319,
+    "name": "ChaoticWolf/Fusion-Splash-Changer"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Fusion_Splash_Changer_v*_Windows_x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

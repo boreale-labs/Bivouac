@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rpcs3-xbox",
+  "name": "RPCS3 for Xbox",
+  "summary": "Early port of the PlayStation 3 emulator RPCS3",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps3"
+  ],
+  "repository": {
+    "id": 1420624384,
+    "name": "emelin2004/rpcs3-xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "RPCS3Xbox-*.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the PS3's system software",
+  "know": "Its author says it sends usage data to a server of theirs.",
+  "reviewed": "2026-12-26"
+}

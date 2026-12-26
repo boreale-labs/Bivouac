@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "x360audiostream",
+  "name": "X360AudioStream",
+  "summary": "Sends the console's sound to a computer over the network",
+  "category": "streaming",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1441648256,
+    "name": "FreezyKaif-V2/X360AudioStream"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Xbox360Audio.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The project's program on a Windows computer",
+  "reviewed": "2026-12-26"
+}

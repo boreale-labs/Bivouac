@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-pyro",
+  "name": "Pyro for XBMC4Xbox",
+  "summary": "Pyro screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976854887,
+    "name": "xbmc4xbox/screensaver.pyro"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.pyro-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

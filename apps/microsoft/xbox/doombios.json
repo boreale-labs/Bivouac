@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "doombios",
+  "name": "DoomBIOS",
+  "summary": "Turns the console into a machine that only plays DOOM",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 882499924,
+    "name": "Ryzee119/XboxDoomBIOS"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "DoomBIOS.zip",
+      "kind": "flash"
+    }
+  ],
+  "needs": "A console with a modchip, its hard drive unlocked, and the free version of DOOM",
+  "reviewed": "2026-12-26"
+}

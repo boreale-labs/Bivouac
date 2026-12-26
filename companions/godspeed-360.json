@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "godspeed-360",
+  "name": "GODspeed",
+  "summary": "Copies files and games between a computer and the console",
+  "category": "files",
+  "repository": {
+    "id": 111808933,
+    "name": "mercenaryntx/godspeed"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GODspeed.*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

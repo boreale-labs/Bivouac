@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xgdtool",
+  "name": "XGDTool",
+  "summary": "Converts Xbox and Xbox 360 disc images from one format to another",
+  "category": "files",
+  "repository": {
+    "id": 830646234,
+    "name": "wiredopposite/XGDTool"
+  },
+  "serves": [
+    "xbox",
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XGDTool-v*-win-x64-GUI.exe"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

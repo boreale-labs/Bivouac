@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "spiritboot",
+  "name": "SpiritBoot",
+  "summary": "Free system in place of the console's own, tried in an emulator",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1408439288,
+    "name": "Mainkill1/SpiritBoot"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SpiritBoot-v*-64MB.bin",
+      "kind": "flash"
+    }
+  ],
+  "know": "Saves made with it do not work with the console's own system.",
+  "unlocks": true,
+  "reviewed": "2026-12-26"
+}

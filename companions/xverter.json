@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "xverter",
+  "name": "xVerter",
+  "summary": "Converts Xbox and Xbox 360 games between all their formats",
+  "category": "files",
+  "repository": {
+    "id": 1336454734,
+    "name": "blank-query/xverter"
+  },
+  "serves": [
+    "xbox360",
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "xverter.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "xverter-linux-x86_64"
+    },
+    {
+      "runs_on": "macos",
+      "file": "xverter-macos-arm64"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

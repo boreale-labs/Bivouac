@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbmc-screensaver-asterwave",
+  "name": "AsterWave for XBMC4Xbox",
+  "summary": "AsterWave screensaver for the XBMC4Xbox media center",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 976754034,
+    "name": "xbmc4xbox/screensaver.asterwave"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "screensaver.asterwave-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox",
+  "reviewed": "2026-12-26"
+}

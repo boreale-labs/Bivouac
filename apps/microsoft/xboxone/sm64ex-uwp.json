@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sm64ex-uwp",
+  "name": "sm64ex for Xbox",
+  "summary": "Port of Super Mario 64, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1257352840,
+    "name": "caorthann-celt/sm64ex-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "sm64ex-uwp_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Nintendo 64 game Super Mario 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "x-zip-manager",
+  "name": "X-Zip Manager",
+  "summary": "Prepares a USB drive with the exploit and the user's own games",
+  "category": "system",
+  "repository": {
+    "id": 1476942394,
+    "name": "Panos-Jr/X-Zip-Manager"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "X-Zip.Manager.7z"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

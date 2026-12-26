@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openjazz-xb",
+  "name": "OpenJazzXB",
+  "summary": "Rebuilt engine for Jazz Jackrabbit, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1240447839,
+    "name": "Darkone83/OpenJazzXB"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The files of Jazz Jackrabbit",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

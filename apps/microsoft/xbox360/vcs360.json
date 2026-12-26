@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vcs360",
+  "name": "VCS360",
+  "summary": "Port of Grand Theft Auto: Vice City Stories, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1496880215,
+    "name": "Sebastian007bennyS/VCS360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "VCS360-*-BETA.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The PlayStation 2 game Grand Theft Auto: Vice City Stories",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

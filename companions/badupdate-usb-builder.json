@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "badupdate-usb-builder",
+  "name": "BadUpdate USB Builder",
+  "summary": "Prepares, step by step, a USB drive for homebrew on the Xbox 360",
+  "category": "system",
+  "repository": {
+    "id": 1510800547,
+    "name": "mzemaita/BadUpdate-USB-Builder"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "BadUpdate-USB-Builder.exe"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tether360",
+  "name": "Tether360",
+  "summary": "Uses the Internet connection of an Android phone, over USB",
+  "category": "network",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1506998233,
+    "name": "omar512876/Tether360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Tether360-v*.zip",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openbor360",
+  "name": "OpenBOR360",
+  "summary": "Engine for beat 'em up games made by fans",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 998065232,
+    "name": "mLoaDs/OpenBOR360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "OpenBOR360.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

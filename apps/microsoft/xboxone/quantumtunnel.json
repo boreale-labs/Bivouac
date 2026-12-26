@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "quantumtunnel",
+  "name": "QuantumTunnel",
+  "summary": "Copies the internal memory of an Xbox One or Series",
+  "category": "system",
+  "repository": {
+    "id": 383967478,
+    "name": "TitleOS/QuantumTunnel"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "QuantumTunnel.zip",
+      "kind": "exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

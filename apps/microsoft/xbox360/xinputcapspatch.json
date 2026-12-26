@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xinputcapspatch",
+  "name": "XInputCapsPatch",
+  "summary": "Makes programs accept controllers they call unknown",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1314433116,
+    "name": "dispew/XInputCapsPatch"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XInputCapsPatch.xex",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

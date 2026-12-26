@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "opentyrian-uwp",
+  "name": "OpenTyrian for Xbox",
+  "summary": "Port of the free space shooter Tyrian",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 566423749,
+    "name": "Xbox-Homebrew/opentyrian"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "OpenTyrianUWP2000_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "brutalbranch",
+  "name": "BrutalBranch",
+  "summary": "Replaces a step of the Bad Update exploit, to start homebrew as it is",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1037652115,
+    "name": "ihatecompvir/BrutalBranch"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "BrutalBranch.bin",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Bad Update exploit",
+  "know": "Its author asks never to connect to Xbox Live while it runs: Microsoft would ban the console.",
+  "reviewed": "2026-12-26"
+}

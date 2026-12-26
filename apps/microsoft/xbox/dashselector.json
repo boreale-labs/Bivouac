@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dashselector",
+  "name": "DashSelector",
+  "summary": "Opens a different home screen for each button held at start-up",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 323375826,
+    "name": "RetroBitsAndBytes/DashSelector"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "DashSelector.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xidpipe",
+  "name": "xidpipe",
+  "summary": "Plays on a computer with the controllers of the first Xbox, over the network",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1462679422,
+    "name": "ariiZona/xidpipe"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xidpipe-v*-xbox.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-26"
+}

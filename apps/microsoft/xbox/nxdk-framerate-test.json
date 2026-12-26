@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxdk-framerate-test",
+  "name": "nxdk Framerate Test",
+  "summary": "Checks that the picture changes at a steady rate",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1216276157,
+    "name": "abaire/nxdk_framerate_test"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "nxdk_framerate_test_xiso.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

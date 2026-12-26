@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "harissadc",
+  "name": "HarissaDC",
+  "summary": "Plays Dreamcast, NAOMI and Atomiswave games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast",
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1425430075,
+    "name": "kernel64/HarissaDC"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "HarissaDC-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

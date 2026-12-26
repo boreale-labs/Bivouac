@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "stk-uwp",
+  "name": "SuperTuxKart UWP",
+  "summary": "Free kart races with Tux and his friends",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1224588995,
+    "name": "caorthann-celt/stk-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "supertuxkart_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

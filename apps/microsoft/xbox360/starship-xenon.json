@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "starship-xenon",
+  "name": "Starship for Xbox 360",
+  "summary": "Port of Star Fox 64, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1430229589,
+    "name": "xenosworks/starship-xenon"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Starship-Xbox360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The Nintendo 64 game Star Fox 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

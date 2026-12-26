@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mugen360",
+  "name": "MUGEN360",
+  "summary": "Plays the characters and stages made for MUGEN",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1423724931,
+    "name": "jfernan123/IKEMEN-GO-360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "mugen360_360.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

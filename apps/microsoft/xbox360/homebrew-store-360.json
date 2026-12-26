@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "homebrew-store-360",
+  "name": "Homebrew Store",
+  "summary": "Downloads homebrew and puts it in the right folders",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1439178041,
+    "name": "EduDicaseGameplay/HomebrewStoreXEX"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "HomebrewStore-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

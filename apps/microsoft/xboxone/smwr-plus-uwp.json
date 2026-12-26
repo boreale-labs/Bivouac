@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "smwr-plus-uwp",
+  "name": "Super Mario World Remastered Plus for Xbox",
+  "summary": "Fan version of Super Mario World, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1241986921,
+    "name": "LeNoirKing/Super-Mario-World-Remastered-Plus-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "SMWR_Plus_*_UWP.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Super Nintendo game Super Mario World",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

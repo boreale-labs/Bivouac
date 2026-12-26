@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "chupathingy-uwp",
+  "name": "Chupathingy for Xbox Series",
+  "summary": "Port of the computer version of Halo, which joins its online games",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1418351102,
+    "name": "ChupathingyCE/warthog-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Warthog-UWP-x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the user's own copy of the computer version of Halo",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

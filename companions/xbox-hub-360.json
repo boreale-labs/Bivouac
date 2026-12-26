@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xbox-hub-360",
+  "name": "Xbox Hub 360",
+  "summary": "Prepares a USB drive with Aurora and manages the console's games",
+  "category": "system",
+  "repository": {
+    "id": 1377521526,
+    "name": "sbateeni/Xbox-360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "XboxHub360.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

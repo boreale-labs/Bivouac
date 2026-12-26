@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "the-extractor-xiso",
+  "name": "The Extractor XISO",
+  "summary": "Extracts a whole folder of Xbox 360 disc images",
+  "category": "files",
+  "repository": {
+    "id": 997569502,
+    "name": "Dijkstra92/The-Extractor-XISO"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "The.Extractor.XISO.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "The.Extractor.XISO.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

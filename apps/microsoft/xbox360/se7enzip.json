@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "se7enzip",
+  "name": "Se7enZip",
+  "summary": "Opens ZIP, 7z, RAR and other archives on the console",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1477137976,
+    "name": "FreshLabs-Interactive/Se7enZip"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Se7enZip.xex",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

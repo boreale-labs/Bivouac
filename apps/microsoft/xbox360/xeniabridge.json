@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xeniabridge",
+  "name": "XeniaBridge",
+  "summary": "Plays online with people who use the Xenia emulator",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1510871024,
+    "name": "Parkeriscoo/XeniaBridge"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XeniaBridge.zip",
+      "kind": "plugin"
+    }
+  ],
+  "know": "Experimental: its author has tried four games.",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-26"
+}

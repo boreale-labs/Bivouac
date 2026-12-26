@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "isrotaxo",
+  "name": "IsroTaxo",
+  "summary": "Plays the visual novels made with Ren'Py 8, from a USB drive",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1450612923,
+    "name": "alexroses47/renpy-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "IsroTaxo_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and the files of a Ren'Py 8 visual novel",
+  "reviewed": "2026-12-26"
+}

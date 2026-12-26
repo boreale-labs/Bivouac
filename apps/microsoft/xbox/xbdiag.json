@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbdiag",
+  "name": "XbDiag",
+  "summary": "Checks the memory, temperatures, hard drive and other parts of the console",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1178450369,
+    "name": "Darkone83/XbDiag"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "XbDiag.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

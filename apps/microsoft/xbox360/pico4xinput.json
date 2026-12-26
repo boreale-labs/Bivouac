@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pico4xinput",
+  "name": "Pico4XInputPlugin",
+  "summary": "Connects four Bluetooth controllers through a Pico W board",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1481520479,
+    "name": "Acles007/pico-w-xbox360-4xinput"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Pico4XInputPlugin.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "A Raspberry Pi Pico W with the project's program",
+  "reviewed": "2026-12-26"
+}

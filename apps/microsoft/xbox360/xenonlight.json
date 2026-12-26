@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenonlight",
+  "name": "Xenonlight",
+  "summary": "Plays the games of a computer, still in test",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1430052994,
+    "name": "roderick-neuhoff/Xenonlight"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "default.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A computer with Sunshine",
+  "reviewed": "2026-12-26"
+}

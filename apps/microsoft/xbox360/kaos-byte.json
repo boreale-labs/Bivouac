@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kaos-byte",
+  "name": "Project Kaos Byte",
+  "summary": "Plays the six Skylanders games without the portal nor the figures",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 1433399656,
+    "name": "VEXN0IR/Kaos-byte"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Kaos-Byte*-Dashlaunch.zip",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "An Xbox 360 game of the Skylanders series",
+  "reviewed": "2026-12-26"
+}

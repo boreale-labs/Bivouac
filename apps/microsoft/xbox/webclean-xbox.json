@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "webclean-xbox",
+  "name": "Webclean",
+  "summary": "Simple skin for the settings menu of the Xecuter 3 modchip",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 206393359,
+    "name": "natetronn/webclean"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Webclean-All.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "An Xecuter 3 modchip with X3 Config Live",
+  "reviewed": "2026-12-26"
+}

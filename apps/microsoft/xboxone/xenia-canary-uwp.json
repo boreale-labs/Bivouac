@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xenia-canary-uwp",
+  "name": "Xenia Canary UWP",
+  "summary": "Xbox 360 emulator, the first version made for the Xbox One and Series",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox-360"
+  ],
+  "repository": {
+    "id": 597541309,
+    "name": "SirMangler/xenia"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xenia-canary-uwp_*.appx",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

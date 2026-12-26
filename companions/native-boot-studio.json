@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "native-boot-studio",
+  "name": "Native Boot Studio",
+  "summary": "Changes the colours of the console's start-up animation",
+  "category": "themes",
+  "repository": {
+    "id": 1413265376,
+    "name": "Devine3DS/NativeBootStudio"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NativeBootStudio-*-Windows-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "aurora-profile-switcher",
+  "name": "Profile Switcher",
+  "summary": "Changes the console's plugins and home screen, from saved profiles",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1466170586,
+    "name": "ShmeeMcgee/ProfileSwitcher"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "ProfileSwitcher-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

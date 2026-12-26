@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doom64ex-uwp",
+  "name": "Doom64EX Classic for Xbox",
+  "summary": "Port of Doom 64, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1299762348,
+    "name": "caorthann-celt/Doom64EX-SDL2"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Doom64EXClassicUWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The files of Doom 64",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

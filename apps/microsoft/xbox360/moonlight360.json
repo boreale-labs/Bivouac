@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight360",
+  "name": "Moonlight 360",
+  "summary": "Plays the games of a computer, and shows an iPhone's screen",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1468159415,
+    "name": "everythings-gonna-be-alright/moonlight360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "moonlight360.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A computer with Sunshine",
+  "reviewed": "2026-12-26"
+}

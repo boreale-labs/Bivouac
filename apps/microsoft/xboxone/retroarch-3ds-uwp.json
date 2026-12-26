@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retroarch-3ds-uwp",
+  "name": "RetroArch 3DS for Xbox",
+  "summary": "RetroArch in test, for Nintendo 3DS games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 792594993,
+    "name": "YTReviveMe/RetroArch-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "RetroArch-3ds-Alpha_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

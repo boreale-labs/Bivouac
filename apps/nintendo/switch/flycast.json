@@ -15,6 +15,11 @@
     {
       "console": "switch",
       "file": "flycast-*.nro"
+    },
+    {
+      "console": "xboxone",
+      "file": "flycast-*.appx",
+      "kind": "msix"
     }
   ],
   "know": "The project provides no games.",

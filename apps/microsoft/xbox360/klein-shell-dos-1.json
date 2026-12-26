@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "klein-shell-dos-1",
+  "name": "Klein Shell DOS 1.0",
+  "summary": "Teaches the commands of DOS in five missions",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1436085507,
+    "name": "kleindream/kleinshelldos10-xbox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Klein.Shell.DOS.*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

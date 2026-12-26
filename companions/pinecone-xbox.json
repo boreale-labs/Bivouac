@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "pinecone-xbox",
+  "name": "Pinecone",
+  "summary": "Finds on a console's hard drive the extra content not yet preserved",
+  "category": "files",
+  "repository": {
+    "id": 616627450,
+    "name": "MrMilenko/Pinecone"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Pinecone_win.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Pinecone_linux.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Pinecone_macos_arm.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wirelessinput360",
+  "name": "WirelessInput360",
+  "summary": "Plays with a controller plugged into a computer, over the network",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1102145634,
+    "name": "UncreativeXenon/WirelessInput360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XboxPlugin.zip",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

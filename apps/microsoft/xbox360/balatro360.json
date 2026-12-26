@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "balatro360",
+  "name": "Balatro360",
+  "summary": "Port of Balatro, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1413587636,
+    "name": "dougieprishpreed/balatro360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Balatro360-Xbox360-*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The computer version of Balatro",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dragonrage360",
+  "name": "DragonRage360",
+  "summary": "Early port of Dragon Ball Z: Budokai Tenkaichi 3, not finished",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1433584426,
+    "name": "Vtgamer998/DragonRage360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "default.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The PlayStation 2 game Dragon Ball Z: Budokai Tenkaichi 3",
+  "know": "Its author says the game is not complete yet.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

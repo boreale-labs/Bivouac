@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snes360-enhanced",
+  "name": "Snes360 Enhanced",
+  "summary": "Super Nintendo emulator with a game search, favorites and cheats",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1091311667,
+    "name": "frankischilling/snes360-enhanced"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "snes360-enhanced.v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

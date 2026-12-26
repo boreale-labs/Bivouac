@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "love360",
+  "name": "Love360",
+  "summary": "Prepares Balatro for the Xbox 360, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1437747400,
+    "name": "nocturn444/love360-xbox360"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Love360-*.zip"
+    }
+  ],
+  "needs": "The Steam version of Balatro",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

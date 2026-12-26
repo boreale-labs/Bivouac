@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "durango-v6",
+  "name": "DURANGO-V6",
+  "summary": "Port of VVVVVV, the game of gravity",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 308389321,
+    "name": "tunip3/DURANGO-V6"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "VVVVVV-Release-V*.zip",
+      "kind": "msix"
+    }
+  ],
+  "know": "The game's files come from its free edition, with its author's permission.",
+  "reviewed": "2026-12-26"
+}

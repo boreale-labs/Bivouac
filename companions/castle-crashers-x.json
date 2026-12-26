@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "castle-crashers-x",
+  "name": "Castle Crashers X",
+  "summary": "Prepares Castle Crashers for the first Xbox, from the user's own Xbox 360 copy",
+  "category": "games",
+  "repository": {
+    "id": 1388425921,
+    "name": "GTTeancum/Castle-Crashers-X"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "CastleCrashersX-*.zip"
+    }
+  ],
+  "needs": "The Xbox 360 game Castle Crashers",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xqbittorrent",
+  "name": "xqbittorrent",
+  "summary": "qBittorrent on the console, managed with the controller or a browser",
+  "category": "network",
+  "purposes": [
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1484366518,
+    "name": "JuggyMcNutty/xqbittorrent"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xqbittorrent-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

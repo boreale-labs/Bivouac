@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox360autodns",
+  "name": "Xbox360AutoDNS",
+  "summary": "Gives the console its Internet access back after the exploit",
+  "category": "network",
+  "purposes": [
+    "dns-server"
+  ],
+  "repository": {
+    "id": 1359564223,
+    "name": "dclstn/Xbox360AutoDNS"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "AutoDNS.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "The Bad Update or Bad Avatar exploit",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "repository-faithvoid",
+  "name": "faithvoid's add-ons",
+  "summary": "Adds faithvoid's extensions to the XBMC4Xbox media center",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1089791458,
+    "name": "faithvoid/repository.faithvoid"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "repository.faithvoid-*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox, version 4.0",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xboxhd-plus-app",
+  "name": "XboxHD+ App",
+  "summary": "Sets and updates the XboxHD+ card, which adds an HDMI output",
+  "category": "system",
+  "purposes": [
+    "docked-mode",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 369975994,
+    "name": "MakeMHz/xbox-hd-plus-app"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xboxhd_*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "An XboxHD+ card",
+  "reviewed": "2026-12-26"
+}

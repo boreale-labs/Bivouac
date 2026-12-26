@@ -49,7 +49,7 @@ A sheet says why it has this grade and names what is missing for the next one, a
 | `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it | missing |
 | `guarded` | what it opens to the network asks for a password or a pairing (`touches.listens`) | missing when open; exempt when it opens nothing; unknown when nobody has read its code |
 | `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable; exempt on every other device |
-| `firmware` | its author gives the system versions it is for (PS3, PS4, PS5, PS Vita, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U, a Wii or a PSP, whose system no longer changes |
+| `firmware` | its author gives the system versions it is for (PS3, PS4, PS5, PS Vita, Xbox One and Series, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U, a Wii, a PSP, an Xbox or an Xbox 360, whose system no longer changes |
 | `stable` | the release shown is not a pre-release | missing |
 | `reports` | the repository has open issues or discussions, and is not archived | missing |
 | `tended` | the code changed in the last 548 days, or at most 5 issues are open: a finished project is not an abandoned one | missing, and always when archived |

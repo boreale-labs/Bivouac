@@ -62,14 +62,14 @@
       "properties": {
        "console": {
         "type": "string",
-        "description": "switch, switch2, n3ds, nds, wiiu, wii, ps3, ps4, ps5, psp, vita, webos, tizen. An open list: skip a value you do not know."
+        "description": "switch, switch2, n3ds, nds, wiiu, wii, ps3, ps4, ps5, psp, vita, xbox, xbox360, xboxone, webos, tizen. An open list: skip a value you do not know."
        },
        "kind": {
         "type": [
          "string",
          "null"
         ],
-        "description": "On a 3DS: cia, 3dsx, 3gx or firm. On a DS: nds. On a Wii U: wuhb, rpx, hbl, wps, wms or wup. On a Wii: dol or wad. On a PlayStation: pkg, elf, bin, prx or app; on a PS Vita, vpk, app, skprx or suprx. On a television: ipk, wgt or tpk. Null on a Switch"
+        "description": "On a 3DS: cia, 3dsx, 3gx or firm. On a DS: nds. On a Wii U: wuhb, rpx, hbl, wps, wms or wup. On a Wii: dol or wad. On a PlayStation: pkg, elf, bin, prx or app; on a PS Vita, vpk, app, skprx or suprx. On an Xbox: xbe, iso, flash or data; on an Xbox 360: xex, plugin, stfs, xenon, flash or data; on an Xbox One or a Series: msix or exe. On a television: ipk, wgt or tpk. Null on a Switch"
        },
        "version": {
         "type": "string"

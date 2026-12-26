@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbased",
+  "name": "xbased",
+  "summary": "Emulator of the first Xbox, with a home screen of its own",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "repository": {
+    "id": 1443666436,
+    "name": "crazyriddler/xbased"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "xbased-*-xbox-x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

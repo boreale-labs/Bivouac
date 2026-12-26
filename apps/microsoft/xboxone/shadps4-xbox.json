@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shadps4-xbox",
+  "name": "shadPS4 for Xbox",
+  "summary": "Early port of the PlayStation 4 emulator shadPS4",
+  "category": "emulators",
+  "repository": {
+    "id": 1419332880,
+    "name": "AmitAmit99/shadPS4-xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "shadPS4-Xbox_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2026-12-26"
+}

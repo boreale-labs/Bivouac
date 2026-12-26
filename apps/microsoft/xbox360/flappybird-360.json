@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flappybird-360",
+  "name": "Flappy Bird for Xbox 360",
+  "summary": "Remake of the game with the bird and the pipes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 294738106,
+    "name": "joojoooo/FlappyBird"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "FlappyBird_*_build.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

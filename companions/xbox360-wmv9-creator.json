@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xbox360-wmv9-creator",
+  "name": "Xbox 360 WMV9 Creator",
+  "summary": "Turns a video into the console's start-up animation",
+  "category": "themes",
+  "repository": {
+    "id": 1414392466,
+    "name": "FreshLabs-Interactive/Xbox-360-WMV9-Creator"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xbox.360.WMV9.Creator.exe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

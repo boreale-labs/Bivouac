@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "64xinputpatch",
+  "name": "64XInputPatch",
+  "summary": "Attempt to accept wired controllers that the console refuses",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1458684958,
+    "name": "memon4ik/64XInputPatch"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "64XInputPatch.xex",
+      "kind": "plugin"
+    }
+  ],
+  "know": "Experimental: with the controller its author tested, the buttons were not read yet.",
+  "reviewed": "2026-12-26"
+}

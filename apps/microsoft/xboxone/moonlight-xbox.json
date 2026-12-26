@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "moonlight-xbox",
+  "name": "Moonlight for Xbox",
+  "summary": "Plays the games of a computer",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 379709801,
+    "name": "TheElixZammuto/moonlight-xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "moonlight-xbox-dx_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "A computer with Sunshine",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nxengine-evo-uwp",
+  "name": "NXEngine-evo for Xbox",
+  "summary": "Rebuilt engine for the free game Cave Story",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 553747100,
+    "name": "Xbox-Homebrew/nxengine-evo"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "NX-UWP_*_x64.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

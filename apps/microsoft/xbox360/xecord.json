@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xecord",
+  "name": "XeCord",
+  "summary": "Shows on Discord the game being played",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1022549784,
+    "name": "UncreativeXenon/XeCord"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "XeCord.zip",
+      "kind": "plugin"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

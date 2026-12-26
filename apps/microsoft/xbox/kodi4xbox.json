@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kodi4xbox",
+  "name": "Kodi for Xbox",
+  "summary": "First steps of a port of the Kodi media center",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 931209364,
+    "name": "xbmc4xbox/kodi4xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Kodi.zip",
+      "kind": "xbe"
+    }
+  ],
+  "know": "Unfinished: its authors call it a pre-alpha.",
+  "reviewed": "2026-12-26"
+}

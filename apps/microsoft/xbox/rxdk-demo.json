@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rxdk-demo",
+  "name": "RXDK Demo",
+  "summary": "Small animated scenes that show what the free RXDK development kit can do",
+  "category": "system",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1115478072,
+    "name": "Team-Resurgent/RXDK-Demo"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "RXDK.Demo.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

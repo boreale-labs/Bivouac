@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "godify",
+  "name": "GODify",
+  "summary": "Turns games and homebrew into packages that the console's own menu shows",
+  "category": "files",
+  "purposes": [
+    "home-shortcuts",
+    "game-images"
+  ],
+  "repository": {
+    "id": 1455982842,
+    "name": "Nitrozity/GODify"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "GODify.xex",
+      "kind": "xex"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

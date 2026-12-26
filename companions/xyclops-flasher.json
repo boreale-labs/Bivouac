@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xyclops-flasher",
+  "name": "Xyclops Flasher Tool",
+  "summary": "Reads and writes the system chip of the first Xbox version 1.6",
+  "category": "system",
+  "repository": {
+    "id": 987740533,
+    "name": "wmd-solutions/Xyclops-Flasher-Tool"
+  },
+  "serves": [
+    "xbox"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xyclops.Flasher.Tool.v*.zip"
+    }
+  ],
+  "needs": "A serial adapter wired to the console",
+  "reviewed": "2026-12-26"
+}

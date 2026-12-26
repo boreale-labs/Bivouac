@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenium-tools",
+  "name": "Xenium Tools",
+  "summary": "Backs up and writes the contents of an OpenXenium modchip",
+  "category": "system",
+  "purposes": [
+    "bootloader-settings"
+  ],
+  "repository": {
+    "id": 290139855,
+    "name": "Ryzee119/Xenium-Tools"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "XeniumTools.iso",
+      "kind": "iso"
+    }
+  ],
+  "needs": "A Xenium or OpenXenium modchip",
+  "reviewed": "2026-12-26"
+}

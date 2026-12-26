@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "360ftp",
+  "name": "360FTP",
+  "summary": "Sends games and files from a phone to the console, over Wi-Fi",
+  "category": "files",
+  "repository": {
+    "id": 1235678489,
+    "name": "matheus7mhs/Xbox-FTP-Transfer"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "360FTP-release-signed-*.apk"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "scenechat",
+  "name": "SceneChat",
+  "summary": "Private and encrypted chat between consoles and computers",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1252406970,
+    "name": "Darkone83/SceneChat"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "SceneChat.iso",
+      "kind": "iso"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

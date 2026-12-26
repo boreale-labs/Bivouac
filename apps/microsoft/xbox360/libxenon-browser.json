@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "libxenon-browser",
+  "name": "LibXenon file browser",
+  "summary": "Small file browser that starts programs from the XeLL loader",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 949638397,
+    "name": "LibXenonAttempt/browser-example"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xenon.elf",
+      "kind": "xenon"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "brick-and-mortal",
+  "name": "Brick & Mortal",
+  "summary": "Explores a dungeon of twenty floors made of cubes",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1495488527,
+    "name": "kooscode/brick_and_mortal"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Brick_and_Mortal_v*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

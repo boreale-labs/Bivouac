@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "dev-map-launcher",
+  "name": "Dev Map Launcher",
+  "summary": "Starts the user's own test versions of Call of Duty, at the level chosen",
+  "category": "games",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1464773587,
+    "name": "ShmeeMcgee/DevMapLauncher"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "DevMapLauncher-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen and the Xbdm plugin",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-26"
+}

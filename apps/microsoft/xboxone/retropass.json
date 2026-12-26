@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "retropass",
+  "name": "RetroPass",
+  "summary": "Shows the games of all the console's emulators in one place",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 460549678,
+    "name": "retropassdev/RetroPass"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "RetroPass_v*.zip",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

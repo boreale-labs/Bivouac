@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "strife360",
+  "name": "Strife 360",
+  "summary": "Port of Strife: Quest for the Sigil, on a widescreen",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1483447288,
+    "name": "owl8319-source/strife360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Strife360-v*.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "The files of Strife",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

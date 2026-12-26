@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "quarrel",
+  "name": "Quarrel",
+  "summary": "Discord with voice, in a form that fits a television",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 173425329,
+    "name": "WindowsAppCommunity/Quarrel"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Quarrel_*_Alpha.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "A Discord account",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "australis",
+  "name": "Australis",
+  "summary": "Changes the covers and texts of the Aurora home screen, from a computer",
+  "category": "themes",
+  "repository": {
+    "id": 552097691,
+    "name": "jrobiche/australis"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Australis_*_x64-setup.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Australis_*_amd64.deb"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

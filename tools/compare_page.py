@@ -13,7 +13,7 @@ from site_parts import CONSOLES, MARKED, on
 MOST = 3                    # side by side: more would not fit a phone
 # The rules told as such; the other facts of the scale have a line of their own.
 RULES = ("fingerprint", "built", "guarded", "stable", "reports", "notes")
-KINDS = ("cia", "3dsx", "3gx", "firm", "nds", "wuhb", "rpx", "hbl", "wps", "wms", "wup", "dol", "wad", "pbp", "self", "sprx", "data", "pkg", "elf", "bin", "prx", "app", "ipk", "wgt", "tpk", "vpk", "skprx", "suprx")
+KINDS = ("cia", "3dsx", "3gx", "firm", "nds", "wuhb", "rpx", "hbl", "wps", "wms", "wup", "dol", "wad", "pbp", "self", "sprx", "data", "pkg", "elf", "bin", "prx", "app", "ipk", "wgt", "tpk", "vpk", "skprx", "suprx", "xbe", "iso", "flash", "xex", "plugin", "stfs", "xenon", "msix", "exe")
 WORDS = (
     "cmp_brief", "cmp_least_reach", "cmp_smallest", "cmp_unsure", "cmp_nothing", "cmp_whole", "cmp_no_risk", "cmp_active", "cmp_finished", "cmp_unknown", "cmp_changed",
     "cmp_answered", "cmp_none_asked", "cmp_system", "cmp_unsaid", "cmp_behind", "cmp_no", "cmp_download", "cmp_unpacked", "cmp_no_features", "cmp_missing", "card_failed", "cmp_risks", "cmp_file", "cmp_title", "cmp_open", "rel_conflicts",

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xkdash",
+  "name": "xKdash",
+  "summary": "Home screen in high definition, with the covers and summaries of the games",
+  "category": "system",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1475980015,
+    "name": "blainekyle/xKdash"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "xKdash-v*-Dash.zip",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

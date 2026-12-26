@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "aurora-toggle-xbguard",
+  "name": "Toggle xbGuard",
+  "summary": "Switches the xbGuard plugin on or off from the home screen",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1458227669,
+    "name": "Tupapa2712/Aurora-Toggle-xbGuard"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "Toggle_xbGuard-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The Aurora home screen",
+  "reviewed": "2026-12-26"
+}

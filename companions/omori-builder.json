@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "omori-builder",
+  "name": "OMORI Builder",
+  "summary": "Prepares OMORI for the PSP, PS Vita, PS3, Wii, Xbox 360 and others, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1426070875,
+    "name": "meetox80/omori"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "omori-builder-*-windows-x64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "omori-builder-*-linux-x64.tar.gz"
+    },
+    {
+      "runs_on": "macos",
+      "file": "omori-builder-*-macos-arm64.zip"
+    }
+  ],
+  "needs": "The computer version of OMORI",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

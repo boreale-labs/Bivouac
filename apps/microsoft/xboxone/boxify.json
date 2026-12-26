@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "boxify",
+  "name": "Boxify",
+  "summary": "Plays the music of Spotify, also in the background",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 72486312,
+    "name": "aboe026/boxify"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Boxify_*_x86_x64_arm.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "A Spotify account",
+  "reviewed": "2026-12-26"
+}

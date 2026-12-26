@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cortanampris",
+  "name": "cortanaMPRIS",
+  "summary": "Shows on the television the song played by a Linux computer",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1004429751,
+    "name": "faithvoid/plugin.music.cortanampris"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "cortanaMPRIS-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox, and the project's program on a Linux computer",
+  "reviewed": "2026-12-26"
+}

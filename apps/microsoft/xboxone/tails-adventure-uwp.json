@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tails-adventure-uwp",
+  "name": "Tails Adventure for Xbox",
+  "summary": "Fan version, made again from nothing, of the Game Gear game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1233818661,
+    "name": "YTReviveMe/tails-adventure-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "TailsUWP_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-26"
+}

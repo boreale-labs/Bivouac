@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "my-psp360",
+  "name": "PPSSPP for Xbox 360",
+  "summary": "Plays PSP games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1510245279,
+    "name": "dev-Ali2008/my-psp360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "my-psp360.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "retroarch-xbox",
+  "name": "RetroArch for Xbox",
+  "summary": "Emulators of many consoles in one program",
+  "category": "emulators",
+  "purposes": [
+    "rom-library",
+    "emulator-arcade",
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 839110249,
+    "name": "XboxEmulationHub/RetroArch"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "RetroArch-SeriesConsoles.appx",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

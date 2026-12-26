@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xenia-game-vault",
+  "name": "Xenia for Game Vault",
+  "summary": "Xbox 360 emulator that opens games from any USB drive",
+  "category": "emulators",
+  "purposes": [
+    "emulator-xbox-360"
+  ],
+  "repository": {
+    "id": 1422691834,
+    "name": "skitzellez/Xenia-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "XeniaForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S",
+  "reviewed": "2026-12-26"
+}

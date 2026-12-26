@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xbcentral",
+  "name": "XbCentral",
+  "summary": "Converts disc images and prepares the USB drive of the exploits, on Linux",
+  "category": "system",
+  "repository": {
+    "id": 1327946573,
+    "name": "youdontknowmeaf/XBCentral"
+  },
+  "serves": [
+    "xbox360"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "release.tar.gz"
+    }
+  ],
+  "warns": [
+    "copies",
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

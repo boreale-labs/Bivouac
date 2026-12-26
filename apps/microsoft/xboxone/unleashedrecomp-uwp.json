@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "unleashedrecomp-uwp",
+  "name": "Unleashed Recompiled for Xbox",
+  "summary": "Port of Sonic Unleashed, from the user's own Xbox 360 copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 952780103,
+    "name": "YTReviveMe/UnleashedRecomp-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "UnleashedRecompiledinstaller_*_x64.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "needs": "The Xbox 360 game Sonic Unleashed",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-26"
+}

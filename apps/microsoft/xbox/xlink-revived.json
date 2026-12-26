@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xlink-revived",
+  "name": "XLink Revived",
+  "summary": "Connects to XLink Kai, to play local network games over the Internet",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 937438786,
+    "name": "faithvoid/script.xlinkrevived"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "XLinkRevived-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The media center XBMC4Xbox, and XLink Kai on a computer",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "visual-pinball-xbox",
+  "name": "Visual Pinball X for Xbox",
+  "summary": "Plays the pinball tables of a USB drive",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1502820350,
+    "name": "skitzellez/VisualPinball-Xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "VisualPinball_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox Series X or S, and Visual Pinball tables",
+  "reviewed": "2026-12-26"
+}

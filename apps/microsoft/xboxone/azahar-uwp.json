@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "azahar-uwp",
+  "name": "Azahar UWP",
+  "summary": "Nintendo 3DS emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1343062909,
+    "name": "danprice142/Azahar-UWP"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Azahar_*.msix",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

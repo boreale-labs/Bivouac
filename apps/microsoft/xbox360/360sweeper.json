@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "360sweeper",
+  "name": "360sweeper",
+  "summary": "Minesweeper, with a tutorial and statistics",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1187517710,
+    "name": "XenonWojtan/360sweeper"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "360sweeperv*.zip",
+      "kind": "xex"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
