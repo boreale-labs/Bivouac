@@ -56,13 +56,13 @@ Some homebrew can fetch, read or hold what belongs to others. It gets in, and it
 | `sources` | plays the sources its user adds |
 | `channels` | comes with a list of public links to channels |
 
-No app installs such a file from here: in [the open source](source.md) it has no `install`, and an app opens the project's page. The sheet never explains how to get copies, and links to no page that offers them. A risk its author documents, such as a ban, is shown besides, with its proof.
+No app installs such a file from here: in [the open source](source.md) it has no `install`, and an app opens the project's page. The sheet never explains how to get copies, and links to no page that offers them. A risk its author documents, such as a ban, is shown besides, with its proof. A ban is spoken of only for a console whose maker still runs an online service: not for the DS, the GameCube, the PlayStation 2 or the first Xbox.
 
 ## What unlocks a console
 
 Custom firmware, homebrew enablers, the kernel patches that come with them, exploits and their launchers, bootloaders, and what starts another system or works before the console's own does: they are accepted on every console, with three conditions.
 
-- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a line that opens stands before the download, in every language: the console may no longer start, its maker may ban it, back up its storage and follow the project's guide. A [documented risk](quality.md#what-asks-for-care) is shown besides, with its proof.
+- **The sheet warns first.** It says `unlocks` ([the format](format.md)), and a line that opens stands before the download, in every language: the console may no longer start, its maker may ban it (where it still runs an online service), back up its storage and follow the project's guide. A [documented risk](quality.md#what-asks-for-care) is shown besides, with its proof.
 - **No app installs it from here.** In [the open source](source.md), these files have no `install`: an app such as Pulka opens the project's page. Copied like a simple homebrew, such a file can stop a console from starting.
 - **Bivouac explains no way to open a console.** The sheet leads to the project's own guide.
 

@@ -175,6 +175,15 @@ class Site(Building):
         self.assertNotIn('<div class="before">', self.sheet(self.rated()))
         self.assertIn("ban", self.before(self.sheet(self.rated() | {"unlocks": True})))
 
+    def test_no_ban_where_no_online_service_is_left(self):
+        one = self.rated() | {"unlocks": True, "warns": ["copies"]}
+        self.assertIn("banned", self.before(self.sheet(one)))
+        old = one | {"files": [file | {"console": "ps2", "kind": "ee"} for file in one["files"]]}
+        told = self.before(self.sheet(old))
+        self.assertIn("A mistake can stop it from starting.", told)
+        self.assertIn("Use only the copies you made of games you own.", told)
+        self.assertNotIn("ban", told)
+
     def test_what_it_does_is_told_whether_or_not_its_author_does(self):
         changes = {"read": "a" * 40, "changes": [{"what": "system", "where": "a.c#L1", "source": "https://github.com/example/lamp/blob/main/a.c#L1"}], "reach": "storage"}
         silent = self.rated() | {"touches": changes}

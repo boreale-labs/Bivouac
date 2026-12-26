@@ -45,11 +45,14 @@ def before(app: dict, language: str, catalog: dict, known: dict) -> str:
     that belongs to others. The one risk read in a file is not here: the file's answer says it."""
     risks = [risk for risk in app.get("risks") or [] if risk["kind"] in quality.RISKS and not risk.get("read")]
     warns = [kind for kind in app.get("warns") or [] if kind in sheets.WARNS]          # A kind of a newer index is not shown.
-    touches, lines, ban = app.get("touches") or {}, [], catalog["ban_mark"]
+    # A ban is said only where a maker's online service is left to be cut off from (sheets.OFFLINE).
+    online = any(file.get("console") not in sheets.OFFLINE for file in app["files"])
+    touches, lines, ban = app.get("touches") or {}, [], catalog["ban_mark"] if online else ""
+    words = lambda key: catalog[key if online or f"{key}_offline" not in catalog else f"{key}_offline"]   # noqa: E731
     tell = lambda risk: documented(app, risk, language, catalog, known)   # noqa: E731
     # What its software does to the system is told by the warning on it.
     if signs := [one for one in quality.deep(app) if one != "firmware"]:
-        inside = "".join(f'<p>{catalog[f"deep_{one}_text"]}</p>' for one in signs)
+        inside = "".join(f'<p>{words(f"deep_{one}_text")}</p>' for one in signs)
         for risk in [risk for risk in risks if risk["kind"] == "brick"]:
             inside += f'<p class="said">{said(risk, known, language, "what")}{stop(language)}</p>{tell(risk)}'
             risks.remove(risk)
@@ -58,7 +61,7 @@ def before(app: dict, language: str, catalog: dict, known: dict) -> str:
     # The same for everyone: an open door is read in the code, whether or not its author speaks of it.
     if (listens := touches.get("listens") or {}).get("how") == "open" and all(risk["kind"] != "security" for risk in risks):
         lines.append(line(catalog["open_title"], f'<p>{catalog["open_text"]}</p><p class="who-says"><a href="{link(quality.proof(app, listens["where"], touches["read"]))}">{catalog["qual_proof"]}</a></p>'))
-    lines += [line(catalog[f"warns_{kind}_title"], f'<p>{catalog[f"warns_{kind}_text"]}</p>', ban if kind in BANS else "") for kind in warns]
+    lines += [line(catalog[f"warns_{kind}_title"], f'<p>{words(f"warns_{kind}_text")}</p>', ban if kind in BANS else "") for kind in warns]
     return f'<div class="before"><h2>{catalog["before_title"]}</h2><ul>{"".join(lines)}</ul></div>' if lines else ""
 
 

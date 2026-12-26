@@ -17,6 +17,9 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
 # The folders of apps/: a family, then a console.
 FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube"), "playstation": ("ps2", "ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
+# The consoles whose maker runs no online service any more: nothing is left to ban a console or an account from, so a sheet
+# for these alone never speaks of a ban. A console whose maker still serves updates or past purchases is not here.
+OFFLINE = ("nds", "gamecube", "ps2", "xbox")
 # GitHub lists the first 1,000 files of a folder and hides the rest. So on every console, a sheet goes in the folder
 # of RANGES that holds the first character of its id, and `tools/check.py --move` puts it there. The ranges are the
 # same everywhere and do not change with the counts: they were cut so that the longest consoles get folders of
