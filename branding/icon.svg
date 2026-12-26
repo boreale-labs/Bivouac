@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <!-- Bivouac's icon, written by tools/brand.py: its mark's frame in the aurora's colours around a night sky, the aurora, its drawing in snow. Full-bleed: the consoles, the stores and the phones round its corners; <image href="icon.svg"> elsewhere rounds them itself. -->
+  <!-- Bivouac's icon, written by tools/brand.py: its place as a flat landscape (a sky at its hour of the night, the aurora, its grounds), its mark lifted by a shadow. Full-bleed: the consoles, the stores and the phones round its corners; <image href="icon.svg"> elsewhere rounds them itself. -->
   <defs>
-    <linearGradient id="i-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1020"/><stop offset="1" stop-color="#16203A"/></linearGradient>
-    <linearGradient id="i-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1430"/><stop offset="1" stop-color="#132A44"/></linearGradient>
+    <linearGradient id="i-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1230"/><stop offset="0.5" stop-color="#1D3462"/><stop offset="0.8" stop-color="#566392"/></linearGradient>
     <linearGradient id="i-colour" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00FFCC"/><stop offset="0.6" stop-color="#33BBFF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
-    <linearGradient id="i-frame-colour" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00FFCC"/><stop offset="0.65" stop-color="#33BBFF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
-    <linearGradient id="i-rise" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="0.25" stop-color="#fff" stop-opacity="0.75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <pattern id="i-rays" width="9" height="256" patternUnits="userSpaceOnUse"><rect width="9" height="256" fill="#fff" opacity="0.55"/><rect x="2" width="4" height="256" fill="#fff"/></pattern>
-    <filter id="i-ray-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6 0"/></filter>
-    <mask id="i-curtain-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><g filter="url(#i-ray-blur)"><rect width="256" height="256" fill="url(#i-rays)"/></g></mask>
-    <filter id="i-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
-    <filter id="i-line-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
-    <filter id="i-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
-    <clipPath id="i-frame"><path d="M58 40 L 198 40 Q 214 40 214 56 L 214 200 Q 214 216 198 216 L 58 216 Q 42 216 42 200 L 42 56 Q 42 40 58 40 Z"/></clipPath>
-    <mask id="i-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M40 120 C 80 92, 110 128, 148 100 S 196 74, 220 84 L 230 20 L 26 20 Z" fill="url(#i-rise)"/></mask>
+    <linearGradient id="i-rise" gradientUnits="userSpaceOnUse" x1="0" y1="124" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.35" stop-color="#fff" stop-opacity="0.4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="i-warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9E7A" stop-opacity="0"/><stop offset="1" stop-color="#FFB98A" stop-opacity="0.55"/></linearGradient>
+    <pattern id="i-rays" width="11" height="256" patternUnits="userSpaceOnUse"><rect width="11" height="256" fill="#fff" opacity="0.5"/><rect x="2" width="3" height="256" fill="#fff"/><rect x="7" width="2" height="256" fill="#fff" opacity="0.8"/></pattern>
+    <filter id="i-ray-blur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.6 0"/></filter>
+    <mask id="i-curtain" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><g filter="url(#i-ray-blur)"><rect x="-8" width="272" height="256" fill="url(#i-rays)"/></g></mask>
+    <mask id="i-low" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M0 116 C 50 78, 104 128, 162 90 S 232 60, 256 72 L 256 0 L 0 0 Z" fill="url(#i-rise)"/></mask>
+    <mask id="i-high" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path d="M0 74 C 60 52, 120 86, 176 58 S 236 40, 256 46 L 256 0 L 0 0 Z" fill="url(#i-rise)"/></mask>
+    <filter id="i-shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#030816" flood-opacity="0.5"/></filter>
   </defs>
-  <rect width="256" height="256" fill="url(#i-night)"/>
-  <g clip-path="url(#i-frame)">
-    <rect width="256" height="256" fill="url(#i-sky)"/>
-    <circle cx="80" cy="72" r="1.8" fill="#E8EEF7"/><circle cx="178" cy="70" r="1.5" fill="#E8EEF7" opacity="0.8"/>
-    <circle cx="128" cy="62" r="1.2" fill="#E8EEF7" opacity="0.6"/><circle cx="156" cy="84" r="1" fill="#E8EEF7" opacity="0.5"/>
-    <g mask="url(#i-fade)"><rect x="20" y="20" width="216" height="200" fill="url(#i-colour)" mask="url(#i-curtain-mask)"/></g>
-    <path d="M40 120 C 80 92, 110 128, 148 100 S 196 74, 220 84" fill="none" stroke="url(#i-colour)" stroke-width="6" filter="url(#i-line-glow)"/>
-    <path d="M40 120 C 80 92, 110 128, 148 100 S 196 74, 220 84" fill="none" stroke="url(#i-colour)" stroke-width="3" stroke-linecap="round"/>
-    <g filter="url(#i-soft)" opacity="0.5"><g transform="translate(128 132) scale(0.8) translate(-128 -132)"><path d="M122 88 Q 135 138 177 166 L 143 166 Q 128 147 122 117 Q 116 147 101 166 L 67 166 Q 109 138 122 88 Z" fill="#E8EEF7" stroke="#E8EEF7" stroke-width="8" stroke-linejoin="round"/><path d="M122 92 L 122 74" stroke="#E8EEF7" stroke-width="8" stroke-linecap="round"/><rect x="64" y="178" width="128" height="12" rx="6" fill="#E8EEF7"/><path d="M172 72 L 176.5 85.5 L 190 90 L 176.5 94.5 L 172 108 L 167.5 94.5 L 154 90 L 167.5 85.5 Z" fill="#E8EEF7"/></g></g><g transform="translate(128 132) scale(0.8) translate(-128 -132)"><path d="M122 88 Q 135 138 177 166 L 143 166 Q 128 147 122 117 Q 116 147 101 166 L 67 166 Q 109 138 122 88 Z" fill="#E8EEF7" stroke="#E8EEF7" stroke-width="8" stroke-linejoin="round"/><path d="M122 92 L 122 74" stroke="#E8EEF7" stroke-width="8" stroke-linecap="round"/><rect x="64" y="178" width="128" height="12" rx="6" fill="#E8EEF7"/><path d="M172 72 L 176.5 85.5 L 190 90 L 176.5 94.5 L 172 108 L 167.5 94.5 L 154 90 L 167.5 85.5 Z" fill="#E8EEF7"/></g>
-  </g>
-  <path d="M58 40 L 198 40 Q 214 40 214 56 L 214 200 Q 214 216 198 216 L 58 216 Q 42 216 42 200 L 42 56 Q 42 40 58 40 Z" fill="none" stroke="url(#i-frame-colour)" stroke-width="10" stroke-linejoin="round" filter="url(#i-glow)" opacity="0.6"/>
-  <path d="M58 40 L 198 40 Q 214 40 214 56 L 214 200 Q 214 216 198 216 L 58 216 Q 42 216 42 200 L 42 56 Q 42 40 58 40 Z" fill="none" stroke="url(#i-frame-colour)" stroke-width="8" stroke-linejoin="round"/>
+  <rect width="256" height="256" fill="url(#i-sky)"/>
+  <rect y="120" width="256" height="76" fill="url(#i-warm)"/><circle cx="77" cy="41" r="0.9" fill="#E8EEF7" opacity="0.65"/><circle cx="102" cy="76" r="1.4" fill="#E8EEF7" opacity="0.65"/><circle cx="114" cy="90" r="0.9" fill="#E8EEF7" opacity="0.9"/><circle cx="200" cy="20" r="1.4" fill="#E8EEF7" opacity="0.9"/><circle cx="44" cy="75" r="1.7" fill="#E8EEF7" opacity="0.9"/><circle cx="209" cy="44" r="0.9" fill="#E8EEF7" opacity="0.65"/><circle cx="80" cy="49" r="1.1" fill="#E8EEF7" opacity="0.45"/><circle cx="24" cy="65" r="1.1" fill="#E8EEF7" opacity="0.65"/><circle cx="191" cy="18" r="1.1" fill="#E8EEF7" opacity="0.9"/>
+  <g opacity="0.3" mask="url(#i-high)"><rect width="256" height="256" fill="url(#i-colour)"/></g>
+  <g opacity="0.6" mask="url(#i-low)"><rect width="256" height="256" fill="url(#i-colour)" mask="url(#i-curtain)"/></g>
+  <path d="M0 116 C 50 78, 104 128, 162 90 S 232 60, 256 72" fill="none" stroke="url(#i-colour)" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  
+  <path d="M0 170 C 40 140, 78 150, 112 166 S 186 128, 256 156 L 256 256 L 0 256 Z" fill="#40548A"/>
+  <path d="M0 192 C 46 178, 84 186, 128 180 S 208 160, 256 186 L 256 256 L 0 256 Z" fill="#1E2E58"/>
+  <path d="M0 210 C 60 196, 120 214, 176 204 S 236 196, 256 200 L 256 256 L 0 256 Z" fill="#0B142C"/><path d="M28 168 L 36.3 185.3 L 32.5 185.3 L 40.1 199 L 15.9 199 L 23.5 185.3 L 19.7 185.3 Z M26.2 199 h3.6 v5 h-3.6 Z" fill="#0B142C"/><path d="M46 184 L 51.5 195.5 L 49 195.5 L 54.1 204.6 L 37.9 204.6 L 43 195.5 L 40.5 195.5 Z M44.8 204.6 h2.4 v3.4 h-2.4 Z" fill="#0B142C"/><path d="M226 170 L 232.9 184.4 L 229.8 184.4 L 236.1 195.8 L 215.9 195.8 L 222.2 184.4 L 219.1 184.4 Z M224.5 195.8 h3 v4.2 h-3 Z" fill="#0B142C"/><path d="M196 184 C 206 196, 204 206, 196 206 C 188 206, 186 196, 196 184 Z" fill="#FFC46B"/>
+  <g filter="url(#i-shadow)" transform="translate(128 104) scale(0.62) translate(-128 -130)"><defs><linearGradient id="i-m-colour" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00FFCC"/><stop offset="0.65" stop-color="#33BBFF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient></defs>
+  <path d="M58 40 L 198 40 Q 214 40 214 56 L 214 200 Q 214 216 198 216 L 58 216 Q 42 216 42 200 L 42 56 Q 42 40 58 40 Z" fill="#0E1A33" stroke="url(#i-m-colour)" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M122 88 Q 135 138 177 166 L 143 166 Q 128 147 122 117 Q 116 147 101 166 L 67 166 Q 109 138 122 88 Z" fill="#E8EEF7" stroke="#E8EEF7" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M122 92 L 122 74" stroke="#E8EEF7" stroke-width="8" stroke-linecap="round"/>
+  <rect x="64" y="178" width="128" height="12" rx="6" fill="#E8EEF7"/>
+  <path d="M172 72 L 176.5 85.5 L 190 90 L 176.5 94.5 L 172 108 L 167.5 94.5 L 154 90 L 167.5 85.5 Z" fill="#E8EEF7"/></g>
 </svg>
