@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "jksv-bacan",
+  "name": "JKSV BACÁN",
+  "summary": "Backs up and restores game saves",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1269747995,
+    "name": "ohquebacan/JKSV-BACAN"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "JKSV.nro"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "features": [
+    "Keeps several backups for each game",
+    "Sends the backups to Google Drive or a WebDAV server",
+    "Shows which copy is newer, on the console or in the cloud"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "jksv"
+      ],
+      "adds": "Creates and restores every game's save from the cloud in one go",
+      "quote": "crea la partida si nunca lo abriste** y restaura la copia más reciente",
+      "source": "https://github.com/ohquebacan/JKSV-BACAN/blob/f02a90740b9e380e126c961c50c97b04bf84eaf8/README.MD?plain=1#L31"
+    }
+  ],
+  "touches": {
+    "read": "f02a90740b9e380e126c961c50c97b04bf84eaf8",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/appstates/ExtrasMenuState.cpp#L166"
+      },
+      {
+        "what": "saves",
+        "where": "source/fs/save_data_functions.cpp#L82"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

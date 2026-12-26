@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "simple-mod-manager-oqb",
+  "name": "SimpleModManager OQB",
+  "summary": "Turns game mods on and off",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1452209396,
+    "name": "ohquebacan/SimpleModManager-OQB"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SimpleModManager.nro"
+    }
+  ],
+  "features": [
+    "Sorts mods by game in the mods folder of the SD card",
+    "Turns each mod on or off with one button"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "simple-mod-manager"
+      ],
+      "adds": "Searches and sorts the games, and shows when each was last played",
+      "quote": "Pantalla de juegos nueva: buscador (Y), orden por recientes, A-Z o más mods (X), mods activos y última vez jugado",
+      "source": "https://github.com/ohquebacan/SimpleModManager-OQB/blob/1b3cdc9b24756b4fe146c126ddc8f97dcb402080/README.md?plain=1#L5"
+    }
+  ],
+  "touches": {
+    "read": "1b3cdc9b24756b4fe146c126ddc8f97dcb402080",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

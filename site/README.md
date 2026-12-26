@@ -30,7 +30,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
-| `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads an SD card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
+| `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads a memory card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |
 | `aside.html`, `assets/aside.js`, `assets/aside.css` | the pages beside the catalogue: the companions, which run on something else than a console, the lab, and the Steam Deck's plugins for one purpose ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
 | `plugins.html` | the Steam Deck's plugins, at `companions/deck/`: by purpose, then every name |
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
@@ -148,17 +148,28 @@ The card is a postcard: the capture, before mountains of its icon's hue. The pag
 
 ## The card
 
-`card/` reads the SD card of a Switch or a Switch 2 in the visitor's browser and says which homebrews are on it, which are behind, which deserve a look and what can take their place. The camp can then be filled at once.
+`card/` reads the memory card of a Switch, a Switch 2, a Wii U, a Wii, a 3DS or a PSP in the visitor's browser and says which homebrews are on it, which are behind, which deserve a look and what can take their place. The visitor does not say which console it comes from: its folders do, and its drawing lights up. The camp can then be filled at once.
 
-- **Nothing of the card leaves the browser.** Opening the page loads nothing more than the page. At the first press of a button, or the first card held over it, it asks for all it needs, the same files for everyone and before the card is looked at: `card/known.json`, `card/icons.webp`, the consoles' `rows.json`, the versions. Nothing asked for later depends on the card. That is why the icons are one picture: one request for each homebrew found would tell the server which they are.
+- **Nothing of the card leaves the browser.** Opening the page loads nothing more than the page. At the first press of a button, or the first card held over it, it asks for all it needs, the same files for everyone and before the card is looked at: `card/known.json`, the `rows.json` of all these consoles, the versions, then every `card/icons-<console>.webp`, which nobody waits for. Nothing asked for later depends on the card, not even on its console. That is why the icons are one picture for each console: one request for each homebrew found would tell the server which they are.
 - It only reads. The folder is asked for with `mode: "read"`, and no code there can write.
-- Only `switch/`, `atmosphere/contents/` and the card's own `.nro` files are looked at, a few kilobytes of each. A file is read whole only when its size is that of an author's latest: its SHA-256 then says whether it is that one.
-- A homebrew is recognised by that digest; then by the name and the author its program gives itself; a background program by its folder's number. A file's name alone is enough only when the program says no other.
+- Only the homebrews' folders are looked at, and a few kilobytes of each program there:
+
+  | Console | Folders | What tells a homebrew |
+  | --- | --- | --- |
+  | Switch, Switch 2 | `switch/`, `atmosphere/contents/`, the card's own `.nro` | the name and the author in the program; a background program's number |
+  | Wii U | `wiiu/` | the bundle's `meta.ini`, the plugin's own description, or the `meta.xml` beside it |
+  | Wii | `apps/` | the `meta.xml` beside `boot.dol` |
+  | 3DS | `3ds/`, `luma/`, `boot.firm` | the name and the author in the program. For what is installed, the number in its folder's name under `Nintendo 3DS/`: what is inside is encrypted, and is not opened |
+  | PSP | `PSP/GAME/`, `seplugins/` | the title in `EBOOT.PBP`, or the plugin's name |
+
+  Games are left alone: an unknown number on a 3DS, or a PSP game that says it was bought, is not even counted. A file is read whole only when its size is that of an author's latest: its SHA-256 then says whether it is that one.
+- A homebrew is recognised by that digest; then by the name and the author its program gives itself; a background program, or a title a 3DS installed, by its number. One that several homebrews ship is the one's that is that program alone, else the one whose other files are there, or whose version it can be; between a fork and what it comes from, the latter, and the page names the other. Past that, it is said to belong to one of them. What is deeper in another homebrew's folder is a part of that one. A file's name alone is enough only when the program says no other.
 - What [the rules](../docs/rules.md) refuse, and a background program Bivouac does not know, are counted and never named.
-- The versions are the program's own. The same number on another file is "the latest" only when that author's programs follow their releases.
+- The versions are the program's own, never a guess. Most programs of the 3DS and the PSP say none, and authors there publish one version as several files: one that is not the latest file is "to check", never behind. A day and a number are not compared. The same number on another file is "the latest" only when that author's programs follow their releases.
+- **The log** says what was read in each file and why it was matched, or left aside. It is text the page makes and shows: the visitor saves it, copies it, or closes the page. It names neither the card, nor the games, nor what the rules refuse.
 - A browser gives a folder (Chrome, Edge), a folder's files (Firefox, Safari, iOS from 18.4) or files chosen one by one. The page offers what the browser can do. A card can also be dropped.
 
-`known.json` is made by [`tools/card_page.py`](../tools/card_page.py) from the index's `programs[]` ([the format](../docs/format.md)). It is the site's own, not a format to read.
+`known.json` is made by [`tools/card_page.py`](../tools/card_page.py) from the index's `programs[]` and `known_by[]` ([the format](../docs/format.md)). It is the site's own, not a format to read.
 
 ## Comparing
 

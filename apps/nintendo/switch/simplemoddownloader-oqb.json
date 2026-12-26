@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "simplemoddownloader-oqb",
+  "name": "SimpleModDownloader OQB",
+  "summary": "Downloads game mods from GameBanana",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1232524046,
+    "name": "ohquebacan/SimpleModDownloader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SimpleModDownloader.nro"
+    }
+  ],
+  "know": "Needs an internet connection.",
+  "features": [
+    "Works on the console, without a computer",
+    "Installs the mods with SimpleModManager"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "simplemoddownloader"
+      ],
+      "adds": "Installs mods made of .pchtxt patches",
+      "quote": "Mods con parches .pchtxt: se convierten a .ips al instalar",
+      "source": "https://github.com/ohquebacan/SimpleModDownloader/commit/c1bf938dba51dd7c65d84010b62299410c48cadf"
+    }
+  ],
+  "touches": {
+    "read": "519a772a9d9acfd60ca62c0f215bd86261abba25",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}
