@@ -73,10 +73,12 @@ def row(sheet: dict, file: dict, raw: bytes) -> dict:
 
 
 def write(folder: Path, about: dict, sheets: list[dict], texts: dict[str, dict[str, str]], day: str,
-          kept: dict[str, bytes] | None = None) -> dict:
+          kept: dict[str, bytes] | None = None, each: bool = True) -> dict:
     """The whole source in `folder`: the homebrew, a list for each console, the
     texts of each language (English text to its translation), and source.json.
-    `kept` holds the homebrew a person wrote, by id: their files and texts stay as they are."""
+    `kept` holds the homebrew a person wrote, by id: their files and texts stay as they are.
+    `each` also writes a file of texts for each homebrew, the first way they were published:
+    a console's file (`sheet_texts`) has them all."""
     def put(name: str, value) -> bytes:
         path, raw = folder / name, dump(value)
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -84,11 +86,13 @@ def write(folder: Path, about: dict, sheets: list[dict], texts: dict[str, dict[s
         return raw
 
     rows: dict[str, list] = {}
+    lines: dict[str, list[str]] = {}       # A console's English texts, each once, in the order of its homebrew.
     for sheet in sorted(sheets, key=lambda one: one["id"]):
         raw = kept[sheet["id"]] if kept else put(f"app/{sheet['id']}.json", {"schema": SCHEMA, **sheet})
         for file in sheet["files"]:
             rows.setdefault(file["console"], []).append(row(sheet, file, raw))
-        for language, known in () if kept else texts.items():
+            lines.setdefault(file["console"], []).extend(told(sheet))
+        for language, known in () if kept or not each else texts.items():
             put(f"text/{language}/app/{sheet['id']}.json",
                 {"schema": SCHEMA, "texts": {line: known[line] for line in told(sheet) if known.get(line, line) != line}})
     lists = []
@@ -99,9 +103,11 @@ def write(folder: Path, about: dict, sheets: list[dict], texts: dict[str, dict[s
         for language, known in texts.items():
             put(f"text/{language}/{name}", {"schema": SCHEMA, "summaries": {
                 one["id"]: known[one["summary"]] for one in rows[console] if known.get(one["summary"])}})
+            put(f"text/{language}/sheets-{console}.json", {"schema": SCHEMA, "texts": {
+                line: known[line] for line in dict.fromkeys(lines[console]) if known.get(line, line) != line}})
     entry = {**about, "schema": SCHEMA, "updated": day, "lists": lists, "sheets": "app/{id}.json"}
     if texts:
-        entry |= {"languages": sorted(texts), "texts": "text/{language}/{file}"}
+        entry |= {"languages": sorted(texts), "texts": "text/{language}/{file}", "sheet_texts": "text/{language}/sheets-{console}.json"}
     (folder / "source.json").write_text(json.dumps(entry, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return entry
 
@@ -288,7 +294,7 @@ class Check:
             for file in sheet["files"]:
                 console = file.get("console") if isinstance(file, dict) else None
                 self.need(path, sheet["id"] in listed.get(console, ()), f"has a file for {console}, whose list does not name it")
-        self.texts(name, entry, [one.get("file") for one in lists], sheets)
+        self.texts(name, entry, [one.get("file") for one in lists], [one["console"] for one in lists if isinstance(one.get("console"), str)])
         return self
 
     def console(self, name: str, one: dict, sheets: str, seen: dict, listed: dict) -> None:
@@ -377,7 +383,7 @@ class Check:
                     self.need(path, isinstance(one, dict) and (one.get("id") in ids if "id" in one else text(one.get("name"), 80)),
                               f"links.{kind}: an `id` of this source, or a `name`")
 
-    def texts(self, name: str, entry: dict, lists: list, sheets: str) -> None:
+    def texts(self, name: str, entry: dict, lists: list, consoles: list) -> None:
         pattern, languages = entry.get("texts"), entry.get("languages", [])
         if not languages and pattern is None:
             return
@@ -390,6 +396,15 @@ class Check:
             for file in filter(None, lists):
                 content, _ = self.load(pattern.replace("{language}", language).replace("{file}", file), LIST_MOST)
                 self.need(name, content is None or isinstance(content.get("summaries"), dict), f"{language}: the texts of {file} have no `summaries`")
+        whole = entry.get("sheet_texts")
+        if whole is None or not self.need(name, isinstance(whole, str) and "{language}" in whole and "{console}" in whole
+                                          and inner(whole.replace("{language}", "x").replace("{console}", "x")), "`sheet_texts` is a relative path with {language} and {console}"):
+            return
+        for language in languages:
+            for console in consoles:
+                content, _ = self.load(whole.replace("{language}", language).replace("{console}", console), LIST_MOST)
+                self.need(name, content is None or (isinstance(content.get("texts"), dict) and all(isinstance(one, str) for one in content["texts"].values())),
+                          f"{language}: the texts of the homebrew of {console} have no `texts`")
 
 
 def main() -> int:

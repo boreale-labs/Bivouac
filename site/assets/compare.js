@@ -43,9 +43,9 @@ let names = new Map();              // Of the homebrews that one needs.
 
 const load = async ({ console, ids }) => {
   const [own, numbers, ...apps] = await Promise.all([read(`${home}words.json`), spare(`${root}api/1/stats.json`), ...ids.map((id) => read(`${root}api/1/app/${id}.json`))]);
-  const texts = await Promise.all(ids.map((id) => (language ? spare(`${root}api/1/text/${language}/app/${id}.json`) : null)));
+  const texts = (language ? await spare(`${root}api/1/text/${language}/sheets-${console}.json`) : null)?.texts ?? {};     // One file for the console.
   writing = own;
-  const found = apps.map((app, at) => app && { ...facts(app, console, marked.includes(console), numbers?.apps[ids[at]]?.downloads ?? null), texts: texts[at]?.texts ?? {} });
+  const found = apps.map((app, at) => app && { ...facts(app, console, marked.includes(console), numbers?.apps[ids[at]]?.downloads ?? null), texts });
   if (found.some((app) => app?.needs?.flat().some((need) => need.id && !names.has(need.id)))) {
     names = new Map(Object.values((await spare(`${root}apps/repositories.json`))?.apps ?? {}));
   }
