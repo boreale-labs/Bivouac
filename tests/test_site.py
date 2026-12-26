@@ -704,7 +704,7 @@ class Site(Building):
         # The pages may show a picture from there, and read nothing there: sw.js keeps the camp's icons (offline.js).
         for path in ("app/lamp/index.html", "index.html", "camp/index.html"):
             policy = re.search(r'Content-Security-Policy" content="([^"]+)"', (out / path).read_text(encoding="utf-8"))[1]
-            self.assertIn("img-src 'self' data: assets.bivouac.boreale.dev;", policy, path)
+            self.assertIn("img-src 'self' data: assets.bivouac.boreale.dev https://wsrv.nl;", policy, path)
             self.assertIn("connect-src 'self' https://gateway.umami.is;", policy, path)
         self.assertIn('data-assets="https://assets.bivouac.boreale.dev/"', (out / "index.html").read_text(encoding="utf-8"))
         self.assertIn('"assets":"https://assets.bivouac.boreale.dev/"', (out / "frame.js").read_text(encoding="utf-8"))

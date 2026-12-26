@@ -92,15 +92,40 @@ class Games(unittest.TestCase):
 
     def add(self, answer, last=None) -> dict:
         lamp = {"id": "lamp"}
-        with mock.patch.object(atlas, "fetch", side_effect=answer if isinstance(answer, Exception) else None, return_value=answer), mock.patch("builtins.print"):
+        def fetch(url=atlas.LIST):
+            if url != atlas.LIST:
+                if url.endswith("/Q42.json"):
+                    return self.PAGE
+                raise OSError("no page")
+            if isinstance(answer, Exception):
+                raise answer
+            return answer
+        with mock.patch.object(atlas, "fetch", side_effect=fetch), mock.patch("builtins.print"):
             atlas.add([lamp], last or {})
         return lamp
+
+    PAGE = {"schema": 1, "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1.jpg", "released": "1996-12-31"}
+
+    def test_the_cover_and_year_of_a_game(self):
+        dawn, night = self.add(self.LIST)["games"]
+        self.assertEqual((dawn["cover"], dawn["year"]), (self.PAGE["cover"], "1996"))
+        self.assertNotIn("cover", night)
+
+    def test_a_cover_from_elsewhere_is_left_out(self):
+        self.PAGE = {"schema": 1, "cover": "https://example.org/x.jpg", "released": "soon"}
+        self.assertFalse({"cover", "year"} & set(self.add(self.LIST)["games"][0]))
+
+    def test_without_the_games_page_the_last_cover_stays(self):
+        self.PAGE = {"schema": 2}
+        last = {"lamp": {"id": "lamp", "games": [{"game": "Q42", "cover": "kept", "year": "1990"}]}}
+        self.assertEqual(self.add(self.LIST, last)["games"][0]["cover"], "kept")
 
     def test_the_games_atlas_gives(self):
         self.assertEqual([(game["name"], game["url"]) for game in self.add(self.LIST)["games"]],
                          [("Dawn", "https://atlas.boreale.dev/open/?wikidata=Q42"), ("Night", "https://atlas.boreale.dev/open/?switch=0100000011D90000")])
 
     def test_without_an_answer_the_last_ones_stay(self):
+        self.PAGE = {"schema": 2}
         last = {"lamp": {"id": "lamp", "games": [{"game": "Q42"}]}}
         for answer in (OSError("down"), {"schema": 2, "homebrew": {}}, {"schema": 1, "homebrew": {"lamp": {}}}, []):
             self.assertEqual(self.add(answer, copy.deepcopy(last))["games"], [{"game": "Q42"}])
@@ -184,11 +209,19 @@ class Told(Building):
         self.assertEqual(ids("feed.xml")[:4], ["arrived/all/2026-12-24", "torch/risk/2026-12-24/crash", "level/all/2026-12-23", "torch/left/2026-12-23"])
         self.assertEqual([one for one in ids("apps/switch/feed.xml") if "torch" in one or "level" in one], [])
 
+    def test_the_first_games_have_their_cover_and_the_rest_their_name(self):
+        games = [{"game": f"Q{n}", "name": f"Game {n}", "kind": "mods", "url": atlas.address(f"Q{n}"), "cover": f"https://images.igdb.com/{n}.jpg"} for n in range(1, 6)]
+        top = self.sheet(app(games=games), "fr").split("</section>")[0]
+        self.assertEqual(top.count("https://wsrv.nl/?url=https%3A%2F%2Fimages.igdb.com%2F"), 3)
+        self.assertIn(">Game 5</a>", top)
+        self.assertIn(build_site.texts()["fr"]["game_covers"], top)
+
     def test_a_sheet_names_its_games(self):
         page = self.sheet(app(games=[{"game": "Q42", "name": "Dawn & <co>", "kind": "engine", "url": atlas.address("Q42")}]), "fr")
         self.assertIn('href="https://atlas.boreale.dev/open/?wikidata=Q42&amp;', page)
-        self.assertIn(">Dawn &amp; &lt;co&gt;</a>", page)
-        self.assertIn(build_site.texts()["fr"]["game_one"].split("{")[0] + "<a ", page.split("</section>")[0])          # at the top, nothing to open
+        self.assertIn("<strong>Dawn &amp; &lt;co&gt;</strong>", page)
+        self.assertIn(f'<h2>{build_site.texts()["fr"]["game_one"]}</h2>', page.split("</section>")[0])          # at the top, nothing to open
+        self.assertNotIn("wsrv.nl/?url=", page)
         self.assertNotIn("atlas.boreale.dev/open/", self.sheet(app()))
 
 
