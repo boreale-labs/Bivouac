@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "opentuna-installer",
+  "name": "OpenTuna Installer",
+  "summary": "Installs OpenTuna on a memory card, so that a PS2 can start homebrew",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler",
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 340531728,
+    "name": "ps2homebrew/opentuna-installer"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OpenTuna_Installer.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PS2 with system version 1.10 to 2.30, and a memory card",
+  "unlocks": true,
+  "know": "Deletes the APPS, FORTUNA and OPENTUNA folders from the memory card",
+  "reviewed": "2026-12-26"
+}

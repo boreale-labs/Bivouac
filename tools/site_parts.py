@@ -17,7 +17,7 @@ from sheets import MODELS
 
 GITHUB = "https://github.com/boreale-labs/Bivouac"
 # The consoles, in the order shown: each has its own list. One more is a line here, and one in sheets.py.
-CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "n3ds": "3DS", "nds": "DS", "wiiu": "Wii\u00a0U", "wii": "Wii", "gamecube": "GameCube", "ps3": "PS3", "ps4": "PS4", "ps5": "PS5", "psp": "PSP", "vita": "PS\u00a0Vita", "xbox": "Xbox\u00a0(2001)", "xbox360": "Xbox\u00a0360", "xboxone": "Xbox\u00a0One/Series", "webos": "webOS", "tizen": "Tizen"}
+CONSOLES = {"switch": "Switch", "switch2": "Switch\u00a02", "n3ds": "3DS", "nds": "DS", "wiiu": "Wii\u00a0U", "wii": "Wii", "gamecube": "GameCube", "ps2": "PS2", "ps3": "PS3", "ps4": "PS4", "ps5": "PS5", "psp": "PSP", "vita": "PS\u00a0Vita", "xbox": "Xbox\u00a0(2001)", "xbox360": "Xbox\u00a0360", "xboxone": "Xbox\u00a0One/Series", "webos": "webOS", "tizen": "Tizen"}
 SCREENS = ("webos", "tizen")            # the televisions among them
 MARKED = ("switch", "switch2")          # those whose programs say whether they were built for today's system
 # What a homebrew does, and what it is asked for with, come from another language's when one has none of its own.

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps2-pad-diag",
+  "name": "PS2 Pad Diag",
+  "summary": "Tests the buttons, sticks and vibration of a DualShock or DualShock 2 controller",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1441201085,
+    "name": "FSMaker77/PS2-Pad-Diag"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2PAD-DIAG.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start programs, such as uLaunchELF",
+  "features": [
+    "Shows every button press on a picture of the controller",
+    "Reads the pressure on pressure-sensitive buttons",
+    "Shows the position of both analog sticks",
+    "Runs each vibration motor on demand"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "fba-ps2",
+  "name": "FBA-PS2",
+  "summary": "Emulates arcade machines, a port of FB Alpha",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1503106614,
+    "name": "ViZoRRetrogames/FBAPS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "FBA-PS2-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own arcade ROM sets in zip files, on a FAT32 USB drive",
+  "warns": [
+    "emulates"
+  ],
+  "know": "Beta. Loads from USB only, some games run slowly, many need more memory than the console has, and Neo-Geo and CPS2 are not included",
+  "features": [
+    "Lists all games on the drive and loads the matching arcade family",
+    "Draws some Konami and Sega boards with the console's graphics chip",
+    "Offers PAL 50 Hz, NTSC 60 Hz and 480p video",
+    "Supports two controllers"
+  ],
+  "reviewed": "2026-12-26"
+}

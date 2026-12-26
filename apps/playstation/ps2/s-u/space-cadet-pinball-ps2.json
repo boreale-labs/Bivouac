@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "space-cadet-pinball-ps2",
+  "name": "3D Pinball - Space Cadet for PS2",
+  "summary": "Plays the Space Cadet pinball table from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 825153437,
+    "name": "headshot2017/3dpinball-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "3dpinball-ps2.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "The game files of 3D Pinball Space Cadet or Full Tilt! Pinball, on a USB drive",
+  "warns": [
+    "game"
+  ],
+  "know": "The Full Tilt! Pinball table appears to work only in the PCSX2 emulator, not on a real console",
+  "reviewed": "2026-12-26"
+}

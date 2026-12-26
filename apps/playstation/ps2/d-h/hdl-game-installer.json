@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "hdl-game-installer",
+  "name": "HDLGameInstaller",
+  "summary": "Installs games to the internal hard drive from the disc drive or from a computer over the network",
+  "category": "games",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 453964986,
+    "name": "ps2homebrew/HDLGameInstaller"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "HDLGameInstaller-*.7z",
+      "kind": "ee"
+    }
+  ],
+  "needs": "An internal hard drive; a computer running HDLGManClient for network installs",
+  "warns": [
+    "copies"
+  ],
+  "know": "Dual-layer games install only from the computer client. Do not use it on a drive formatted with APAEXT: data is lost",
+  "features": [
+    "Installed games can be started from the HDD browser of the console",
+    "Manages installed games on the console or from the computer",
+    "Handles games larger than 4 GB and sorts the list",
+    "Lets you choose the save icon of a game"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "scummvmm",
+  "name": "ScummVMM",
+  "summary": "Plays adventure games with ScummVM 1.7.0 and the Rebel Assault games, from your own files",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1499211867,
+    "name": "FifthFox/scummvm-ps2-plus"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "SCUMM-USB.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own copy of the games, and a USB drive, MX4SIO adapter or MMCE device to hold them",
+  "warns": [
+    "game"
+  ],
+  "know": "Unofficial. Each storage type has its own build; this file is the USB one. Myst support is experimental",
+  "features": [
+    "Adds Star Wars: Rebel Assault I and II",
+    "Reads FAT32 and exFAT drives",
+    "Saves games to the memory card"
+  ],
+  "reviewed": "2026-12-26"
+}

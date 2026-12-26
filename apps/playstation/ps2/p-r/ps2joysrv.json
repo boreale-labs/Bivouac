@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps2joysrv",
+  "name": "PS2 Joypad Server",
+  "summary": "Sends what PlayStation 2 controllers and accessories do to a computer over the network",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 555941972,
+    "name": "adlerosn/ps2joysrv"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "JOYSRV.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A network set up in Open PS2 Loader, and a program on the computer that receives the data",
+  "features": [
+    "Sends the input of pads and accessories as network packets",
+    "Reuses the network address saved by Open PS2 Loader"
+  ],
+  "reviewed": "2026-12-26"
+}

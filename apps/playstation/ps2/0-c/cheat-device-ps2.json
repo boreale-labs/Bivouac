@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "cheat-device-ps2",
+  "name": "Cheat Device",
+  "summary": "Applies cheats to games and backs up their saves",
+  "category": "games",
+  "purposes": [
+    "cheats",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 33428927,
+    "name": "root670/CheatDevicePS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "CheatDevicePS2-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "know": "No longer developed",
+  "features": [
+    "Starts game discs or loader programs with cheats",
+    "Loads large cheat lists quickly",
+    "Backs up and restores saves to a USB drive"
+  ],
+  "docs": "https://github.com/root670/CheatDevicePS2/wiki",
+  "reviewed": "2026-12-26"
+}

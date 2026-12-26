@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "unemployed",
+  "name": "UNEMPLOYED Aurora",
+  "summary": "Lists and starts game images from the internal hard drive or USB, small enough for a memory card",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1498848687,
+    "name": "abbaschouhan2005-png/UNEMPLOYED_PS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "UNEMPLOYED.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start homebrew, such as Free McBoot, and your games on an HDD or USB drive",
+  "warns": [
+    "copies"
+  ],
+  "know": "Built on the boot core of Open PS2 Loader. USB game files must be unfragmented, and ISO files at most 4 GiB",
+  "features": [
+    "Reads HDLoader games on the internal drive without writing to them",
+    "Reads ISO files and USBUtil split games from USB or SD card readers",
+    "Shows a list or cover view with your own cover pictures",
+    "Offers a small 109 KB stub for nearly full memory cards",
+    "Opens Open PS2 Loader, a file manager or an installer from its menu"
+  ],
+  "reviewed": "2026-12-26"
+}

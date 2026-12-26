@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "enhanced-ps2-disc-launcher",
+  "name": "Enhanced PS2 Disc Launcher",
+  "summary": "Starts PS1 and PS2 discs, imports included, on a console patched with MechaPwn",
+  "category": "launchers",
+  "repository": {
+    "id": 1180894262,
+    "name": "exalandru/Enhanced-PS2-Disc-Launcher"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "disc-launcher.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PS2 patched with MechaPwn",
+  "features": [
+    "Skips the console's logo check, so import discs start",
+    "Can change the console language for import games",
+    "Can ask before it starts the disc",
+    "Uses DKWDRV or PS1VModeNeg for PS1 discs when present"
+  ],
+  "reviewed": "2026-12-26"
+}

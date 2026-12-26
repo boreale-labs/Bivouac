@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "nhddl",
+  "name": "NHDDL",
+  "summary": "Lists the disc images on your storage devices and starts them with Neutrino",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 851353246,
+    "name": "pcm720/nhddl"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "nhddl-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A full Neutrino installation on a memory card or storage device",
+  "warns": [
+    "copies"
+  ],
+  "know": "Do not plug in storage devices while it runs: it can crash or damage files",
+  "features": [
+    "Reads MMCE, USB, MX4SIO, i.Link, network and hard drive storage",
+    "Shows cover art",
+    "Switches SD2PSX and MemCard PRO2 cards for each title",
+    "Takes launch settings for each title from configuration files"
+  ],
+  "reviewed": "2026-12-26"
+}

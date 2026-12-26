@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps2-iso-bench",
+  "name": "PS2 ISO Benchmark",
+  "summary": "Measures how fast the console reads from a disc image or a real disc",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1503395245,
+    "name": "ps2bench/ps2isobench"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "ps2_iso_bench_v*.iso",
+      "kind": "iso"
+    }
+  ],
+  "know": "Its author warns that testing a real disc drive may cause wear or damage",
+  "features": [
+    "Measures read speeds and seek times",
+    "Tests several ways of reading a CD or DVD",
+    "Measures the load on the processor and the I/O memory",
+    "Saves results to a FAT32 or exFAT USB drive"
+  ],
+  "reviewed": "2026-12-26"
+}

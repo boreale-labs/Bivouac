@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "dkwdrv",
+  "name": "DKWDRV",
+  "summary": "Replaces the console's PlayStation 1 driver, with video fixes and settings for each game",
+  "category": "system",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 786537597,
+    "name": "DKWDRV/DKWDRV"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "DKWDRV.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PlayStation 1 disc in the drive, or PlayStation 1 games on a USB drive for the USB mode",
+  "warns": [
+    "copies"
+  ],
+  "know": "Beta. USB loading works only on DECKARD models and lacks some game audio. A modchip can cause black screens",
+  "features": [
+    "Switches automatically to the video mode each game asks for",
+    "Sets dithering, screen offsets and filtering",
+    "Has one program for both kinds of PlayStation 2 hardware",
+    "Loads games from a USB drive on DECKARD models, in beta"
+  ],
+  "reviewed": "2026-12-26"
+}

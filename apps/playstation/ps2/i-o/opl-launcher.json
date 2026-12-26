@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "opl-launcher",
+  "name": "OPL-Launcher",
+  "summary": "Starts Open PS2 Loader from a game's entry on the internal hard drive",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 383458540,
+    "name": "ps2homebrew/OPL-Launcher"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPL-Launcher.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PS2 internal hard drive with Open PS2 Loader, and a computer to sign it and add it to a partition",
+  "warns": [
+    "copies"
+  ],
+  "features": [
+    "Reads the OPL settings on the hard drive to find the loader",
+    "Can be used with BB Navigator and the PSX DESR menu"
+  ],
+  "reviewed": "2026-12-26"
+}

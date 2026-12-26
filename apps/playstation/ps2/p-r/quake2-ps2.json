@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "quake2-ps2",
+  "name": "Quake II port for the PlayStation 2",
+  "summary": "Plays the single-player game of Quake II from your own copy of it",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 44992514,
+    "name": "glampert/quake2-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "q2ps2_release_*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "The game data from your own copy of Quake II, on a USB drive or the PlayStation 2's hard drive",
+  "warns": [
+    "game"
+  ],
+  "know": "Single-player only. Started from a USB drive, it looks for the game data on USB alone",
+  "features": [
+    "Plays with the DualShock and, optionally, a USB keyboard",
+    "Saves games to the memory card, or to the USB drive or hard drive it started from",
+    "Plays in PAL or NTSC",
+    "Can stream the CD soundtrack from files you take from your own disc"
+  ],
+  "reviewed": "2026-12-26"
+}

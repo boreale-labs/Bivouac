@@ -88,12 +88,12 @@ class Files(unittest.TestCase):
 
 class Sheet(unittest.TestCase):
     GOOD = {"id": "lamp", "repository": {"id": 1, "name": "someone/lamp"}, "know": "It lights.", "features": ["Lights", "Dims"], "controls": [{"press": "A", "does": "Lights"}],
-            "docs": "https://example.org/docs", "purposes": ["overlay-menu"],
+            "docs": "https://github.com/lamp/lamp/wiki", "purposes": ["overlay-menu"],
             "logo": False, "shots": ["docs/a b.png"]}
 
     def test_the_optional_fields(self):
         self.assertEqual(sheets.more(self.GOOD), [])
-        for field, value in {"know": "x" * 400, "features": ["One"], "controls": [{"press": "A"}], "docs": "http://example.org", "purposes": ["to-shine"],
+        for field, value in {"know": "x" * 400, "features": ["One"], "controls": [{"press": "A"}], "docs": "https://example.org/docs", "purposes": ["to-shine"],
                              "logo": "../a.png", "shots": ["a.svg"], "shots_elsewhere": "https://github.com/someone/lamp2#readme"}.items():
             self.assertEqual(len(sheets.more({**self.GOOD, field: value})), 1, field)
 

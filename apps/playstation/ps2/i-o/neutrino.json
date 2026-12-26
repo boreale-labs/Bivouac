@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "neutrino",
+  "name": "neutrino",
+  "summary": "Starts game disc images from storage devices or the network, as a backend for menu programs",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 657734267,
+    "name": "ps2max32/neutrino"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "neutrino_*.7z",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A front end or the command line, and your game images on a supported drive or server",
+  "warns": [
+    "copies"
+  ],
+  "know": "It has no screen of its own: it is run with command-line options or from a third-party front end",
+  "features": [
+    "Reads images from USB, MX4SIO, MMCE, iLink, the internal drive or the network",
+    "Emulates the DVD drive, the hard drive and memory cards from image files",
+    "Forces video modes and offers per-game compatibility modes",
+    "Comes with a PC server that shares games with the console over the network"
+  ],
+  "reviewed": "2026-12-26"
+}

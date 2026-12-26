@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "simple-media-system-neurotic",
+  "name": "Simple Media System",
+  "summary": "Plays video, music and pictures on a PlayStation 2, from USB, hard drives, memory-card adapters or the network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1279186679,
+    "name": "NathanNeurotic/Simple-Media-System"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "Simple-Media-System.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start homebrew, such as wLaunchELF or a boot menu",
+  "know": "A maintained fork of the original SMS. It does not install anything that starts homebrew",
+  "features": [
+    "Plays video, music and JPEG pictures, with subtitles and playlists",
+    "Reads MX4SIO, exFAT hard drives, i.LINK and MMCE storage",
+    "Sets up the network on screen",
+    "Works with USB and Bluetooth DualShock 3 and 4 controllers"
+  ],
+  "docs": "https://github.com/NathanNeurotic/Simple-Media-System/wiki",
+  "reviewed": "2026-12-26"
+}

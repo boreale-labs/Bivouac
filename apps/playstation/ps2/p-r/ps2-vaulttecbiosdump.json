@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps2-vaulttecbiosdump",
+  "name": "PS2 Vault-Tec BIOS Dump Utility",
+  "summary": "Copies your console's own system memory to a USB drive",
+  "category": "system",
+  "repository": {
+    "id": 1175936486,
+    "name": "Holzer2009/PS2-VaultTecBiosDump"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2-VaultTecBiosDump_*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A console that already runs homebrew, and a FAT32 USB drive",
+  "warns": [
+    "firmware"
+  ],
+  "know": "For retail consoles only, not Net Yaroze or development hardware",
+  "features": [
+    "Saves the ROM, DVD player, NVRAM and MechaCon data",
+    "Shows the console's model, region and revision"
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "cryo-loader",
+  "name": "CRYO Loader",
+  "summary": "Starts games like Open PS2 Loader, with its own cover and list screens",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1462673152,
+    "name": "steamframeout/CRYOLoader"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "CRYOLDR.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A console that starts homebrew, and your games set up as for Open PS2 Loader",
+  "warns": [
+    "copies"
+  ],
+  "know": "A fork of Open PS2 Loader. It uses your OPL folder and settings: rename that folder first to keep your setup, above all with alpha builds",
+  "features": [
+    "Shows games as a cover flow or a list, with sorting",
+    "Gives each game a page with its art and details",
+    "Displays in 480i or 480p, with themes in text files",
+    "Lets you set your own boot sound and background music"
+  ],
+  "reviewed": "2026-12-26"
+}

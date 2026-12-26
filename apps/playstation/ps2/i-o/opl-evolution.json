@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "opl-evolution",
+  "name": "OPL Evolution",
+  "summary": "Starts PlayStation 2 and PlayStation 1 games from one dashboard with cover art",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1312456484,
+    "name": "officialjuicedesigns/OPL-Evolution"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPL-EVOLUTION-*-NATIVE-VMC.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "For PlayStation 1 games, a POPStarter setup you already have",
+  "warns": [
+    "copies"
+  ],
+  "know": "Alpha, forked from Open PS2 Loader: its author asks you to keep a working way to recover",
+  "features": [
+    "Lists PlayStation 2 and PlayStation 1 games with their covers",
+    "Assigns a physical or virtual memory card to each game",
+    "Creates virtual memory cards of 8 to 64 MB",
+    "Shows the state of controllers, memory cards, storage and network"
+  ],
+  "reviewed": "2026-12-26"
+}

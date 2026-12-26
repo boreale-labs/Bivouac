@@ -15,7 +15,7 @@ SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 # The folders of apps/: a family, then a console.
-FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
+FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube"), "playstation": ("ps2", "ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
 # GitHub lists the first 1,000 files of a folder and hides the rest. So on every console, a sheet goes in the folder
 # of RANGES that holds the first character of its id, and `tools/check.py --move` puts it there. The ranges are the
@@ -25,9 +25,9 @@ RANGES = ("0-c", "d-h", "i-o", "p-r", "s-u", "v-z")
 NEAR, MOST = 900, 1000
 # The models of a console a file can be for alone. One is added here when a sheet needs it.
 MODELS = {"xboxone": {"one": "Xbox One", "series": "Xbox Series"}}
-# What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py, tools/wii.py, tools/gamecube.py and tools/xbox.py check it).
+# What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py, tools/wii.py, tools/gamecube.py, tools/ps2.py and tools/xbox.py check it).
 KINDS = {"n3ds": ("cia", "3dsx", "3gx", "firm"), "nds": ("nds",), "wiiu": ("wuhb", "rpx", "hbl", "wps", "wms", "wup"), "wii": ("dol", "wad"), "gamecube": ("cube", "gci", "iso", "data"),
-         "ps3": ("pkg", "self", "sprx", "app", "bin", "data"), "psp": ("pbp", "prx", "data"),
+         "ps2": ("ee", "iso", "data"), "ps3": ("pkg", "self", "sprx", "app", "bin", "data"), "psp": ("pbp", "prx", "data"),
          "ps4": ("pkg", "elf", "bin", "prx"), "ps5": ("pkg", "elf", "bin", "app"), "vita": ("vpk", "app", "skprx", "suprx"),
          "xbox": ("xbe", "iso", "flash", "data"), "xbox360": ("xex", "plugin", "stfs", "xenon", "flash", "data"), "xboxone": ("msix", "exe", "data"),
          "webos": ("ipk",), "tizen": ("wgt", "tpk")}
@@ -144,8 +144,8 @@ def more(sheet: dict) -> list[str]:
     if (not isinstance(controls, list) or not 1 <= len(controls) <= 8
             or not all(isinstance(one, dict) and set(one) == {"press", "does"} and line(one["press"], 30) and line(one["does"], DOES) for one in controls)):
         wrong.append("`controls` is a list of {press, does}, eight at most")
-    if "docs" in sheet and not (line(sheet["docs"], 200) and re.fullmatch(r"https://[\w.-]+(/\S*)?", sheet["docs"])):
-        wrong.append("`docs` is an https address")
+    if "docs" in sheet and not (line(sheet["docs"], 200) and re.fullmatch(r"https://github\.com/\S+", sheet["docs"])):
+        wrong.append("`docs` is an address on GitHub: the site links nothing else")
     purposes = sheet.get("purposes", ["-"])
     if not isinstance(purposes, list) or not purposes or len(set(map(str, purposes))) != len(purposes) or ("purposes" in sheet and not set(map(str, purposes)) <= set(PURPOSES)):
         wrong.append("`purposes` is a list of what it is used for, among PURPOSES (tools/sheets.py)")

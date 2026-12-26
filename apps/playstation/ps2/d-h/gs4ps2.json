@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gs4ps2",
+  "name": "gs4ps2",
+  "summary": "Replays on a PlayStation 2 the graphics dumps recorded by the PCSX2 emulator",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 526683714,
+    "name": "F0bes/gs4ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "gs4ps2.elf",
+      "kind": "ee"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "quake-ps2",
+  "name": "Quake port for the PlayStation 2",
+  "summary": "Plays the single-player game of Quake, from the user's own game data",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1406704058,
+    "name": "glampert/quake-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "q1ps2_release_*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "The game data of Quake (shareware or full game), on a USB drive or the internal hard drive",
+  "warns": [
+    "game"
+  ],
+  "know": "No network play; a few of the heaviest views run below 60 frames per second",
+  "features": [
+    "Runs the shareware episode or the four episodes of the full game",
+    "Saves games and settings to the memory card",
+    "Plays with the DualShock 2 and its rumble; a USB keyboard works for the console",
+    "Plays sound effects and, from tracks you rip yourself, the soundtrack",
+    "Displays in NTSC or PAL"
+  ],
+  "reviewed": "2026-12-26"
+}

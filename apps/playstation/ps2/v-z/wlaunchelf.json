@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "wlaunchelf",
+  "name": "wLaunchELF",
+  "summary": "Manages files and starts programs on the PS2",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 18371318,
+    "name": "ps2homebrew/wLaunchELF"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "BOOT.ELF",
+      "kind": "ee"
+    }
+  ],
+  "features": [
+    "Edits text files",
+    "Manages the hard drive",
+    "Supports FTP"
+  ],
+  "reviewed": "2026-12-26"
+}

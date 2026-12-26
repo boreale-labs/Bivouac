@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ntps2",
+  "name": "NTPS2",
+  "summary": "Sets the PlayStation 2's clock from an internet time server",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 934053415,
+    "name": "ShyavanS/NTPS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "NTPS2.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A network connection",
+  "know": "Starting another program on exit works only from a memory card or a USB drive",
+  "features": [
+    "Reads the time from pool.ntp.org and saves it to the console's clock",
+    "Can run without any button press and then start a chosen program",
+    "Switches to 480p at start if asked"
+  ],
+  "reviewed": "2026-12-26"
+}

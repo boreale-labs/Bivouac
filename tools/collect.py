@@ -50,6 +50,7 @@ import pictures
 import playstation
 import popularity
 import programs
+import ps2
 import ps3
 import psp
 import quality
@@ -248,7 +249,7 @@ def status(found: list[dict]) -> str:
 
 def opener(entry: dict, name: str):
     """What tells the kind of a file for a device other than a Switch, and its icon."""
-    for reader in (handheld, gamecube, ps3, psp, wii):                       # these look, in an archive, for the program the sheet names
+    for reader in (handheld, gamecube, ps2, ps3, psp, wii):                       # these look, in an archive, for the program the sheet names
         if entry["console"] in reader.CONSOLES:
             return lambda data: reader.read(data, entry["kind"])
     if entry["console"] in vita.CONSOLES:
@@ -298,7 +299,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
         return {**{key: value for key, value in before.items() if key != "model"}, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
                 "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
-    if entry["console"] in handheld.CONSOLES + gamecube.CONSOLES + playstation.CONSOLES + ps3.CONSOLES + psp.CONSOLES + vita.CONSOLES + television.CONSOLES + wii.CONSOLES + xbox.CONSOLES:
+    if entry["console"] in handheld.CONSOLES + gamecube.CONSOLES + playstation.CONSOLES + ps2.CONSOLES + ps3.CONSOLES + psp.CONSOLES + vita.CONSOLES + television.CONSOLES + wii.CONSOLES + xbox.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
     if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
         if not published:

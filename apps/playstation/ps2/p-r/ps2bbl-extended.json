@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ps2bbl-extended",
+  "name": "PlayStation2 Basic BootLoader Extended",
+  "summary": "Starts the programs you assign to buttons when the console boots",
+  "category": "system",
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 1107371456,
+    "name": "saildot4k/PlayStation2-Basic-BootLoader-Extended"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2BBL.7z",
+      "kind": "ee"
+    }
+  ],
+  "unlocks": true,
+  "know": "A fork of PS2BBL. What storage it can start from depends on which build you use",
+  "features": [
+    "Reads button shortcuts from a configuration file",
+    "Starts PlayStation discs with video and logo options",
+    "Shows a screen naming what each button starts",
+    "Sends game identifiers to the RetroGEM"
+  ],
+  "reviewed": "2026-12-26"
+}

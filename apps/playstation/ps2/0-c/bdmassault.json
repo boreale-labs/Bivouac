@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bdmassault",
+  "name": "BDM Assault",
+  "summary": "Gives older PS2 homebrew access to exFAT USB drives by replacing its USB drivers",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 733119272,
+    "name": "israpps/BDMAssault"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "BDMASSAULT_MX4SIO.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "An app that loads its own USB drivers, such as POPStarter or Free McBoot",
+  "know": "Does not work with Simple Media System",
+  "features": [
+    "Provides two driver files to copy where the app looks for them",
+    "Covers POPStarter, Free McBoot, Free HDBoot and old wLaunchELF"
+  ],
+  "reviewed": "2026-12-26"
+}

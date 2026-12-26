@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "milkytracker-ps2",
+  "name": "MilkyTracker",
+  "summary": "Composes MOD and XM music in a tracker modelled on Fasttracker II",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 802982722,
+    "name": "TheMorc/MilkyTrackerPS2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "milkytracker.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "Its porter describes the PlayStation 2 port as badly done",
+  "reviewed": "2026-12-26"
+}

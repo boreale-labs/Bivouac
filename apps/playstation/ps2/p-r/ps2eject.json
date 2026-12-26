@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ps2eject",
+  "name": "PS2Eject",
+  "summary": "Opens and closes the console's disc tray",
+  "category": "system",
+  "repository": {
+    "id": 224932429,
+    "name": "VTSTech/VTSPS2-EJECT"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "VTSPS2-EJECT.7z",
+      "kind": "ee"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

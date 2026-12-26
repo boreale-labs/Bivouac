@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps2-openworld-racer",
+  "name": "PS2 Open-World Racer",
+  "summary": "Lets you walk, drive and dig as a penguin on a snowy mountain worksite",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1348203584,
+    "name": "sevinOG/ps2_openworld_racer"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "racer.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "Early playtest with some visual glitches; there is no save button",
+  "features": [
+    "Drives a four-wheel-drive pickup and several earthmoving machines",
+    "Has ground that can be dug",
+    "Switches between first and third person views"
+  ],
+  "reviewed": "2026-12-26"
+}

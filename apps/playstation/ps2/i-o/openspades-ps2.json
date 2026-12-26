@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "openspades-ps2",
+  "name": "OpenSpades for PlayStation 2",
+  "summary": "Plays Ace of Spades 0.75 and 0.76 matches online, building and shooting in a world of blocks",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1512480517,
+    "name": "TremxNeo/openspades-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "openspades-ps2-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A network adapter to play online; a USB drive and a homebrew launcher",
+  "know": "Not tested on a real console since build 4. It starts in 480p, which needs a component cable",
+  "features": [
+    "Joins the same servers as PC players, with chat",
+    "Has one map to try offline",
+    "Lets you hold Triangle at start for interlaced video",
+    "Speaks English, Spanish and Brazilian Portuguese"
+  ],
+  "reviewed": "2026-12-26"
+}

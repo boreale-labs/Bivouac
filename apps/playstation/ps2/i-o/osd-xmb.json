@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "osd-xmb",
+  "name": "OSD-XMB",
+  "summary": "Shows a menu in the style of the PS3 to start games, discs and programs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 920361222,
+    "name": "HiroTex/OSD-XMB"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OSDXMB.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "For PS1 games on a drive, the POPS files in a POPS folder",
+  "warns": [
+    "copies"
+  ],
+  "know": "Reading discs is off by default: on a console with an incompatible modchip it freezes the app",
+  "features": [
+    "Lists PS2 ISO and HDL games, and PS1 games for POPS",
+    "Includes a file explorer that runs ELF programs",
+    "Accepts user-made plugins and themes",
+    "Downloads game artwork when connected to the network"
+  ],
+  "reviewed": "2026-12-26"
+}

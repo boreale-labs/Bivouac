@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "open-ps2-loader-gamestar",
+  "name": "Open PS2 Loader for GameStar adapters",
+  "summary": "Starts PS2 games from large SATA drives on clone network adapters",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1348967276,
+    "name": "LAP87/ps2-gamestar-pio"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD-v*-gamestar-pio16-turbo-appliance.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A GameStar-type clone network adapter with a SATA drive",
+  "warns": [
+    "copies"
+  ],
+  "know": "Fork of Open PS2 Loader for these clone adapters only; genuine Sony adapters do not have the faults it works around",
+  "features": [
+    "Reads drives larger than 128 GiB correctly on these adapters",
+    "Avoids the transfer sizes that freeze the adapter",
+    "Accepts a game list prepared on a computer, for large libraries"
+  ],
+  "reviewed": "2026-12-26"
+}

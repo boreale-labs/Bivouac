@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "apollo-save-tool-ps2",
+  "name": "Apollo Save Tool",
+  "summary": "Copies, restores and changes PS2 and PS1 game saves",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "save-editor"
+  ],
+  "repository": {
+    "id": 660382260,
+    "name": "bucanero/apollo-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "apollo-ps2.zip",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "features": [
+    "Imports and exports saves in several file formats",
+    "Applies cheat patches to saves and edits them byte by byte",
+    "Backs up and restores whole memory cards",
+    "Manages saves inside virtual memory card files"
+  ],
+  "reviewed": "2026-12-26"
+}

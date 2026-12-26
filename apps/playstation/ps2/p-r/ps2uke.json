@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps2uke",
+  "name": "ps2uke",
+  "summary": "Plays Duke Nukem 3D on the PlayStation 2, with your own game file",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1266864025,
+    "name": "Arawn-Davies/ps2uke"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2UKE.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "DUKE3D.GRP from your own copy of Duke Nukem 3D",
+  "warns": [
+    "game"
+  ],
+  "know": "Its author tests with the Atomic 1.5 game file and starts it from a disc image made with that file",
+  "features": [
+    "Plays with sound effects and music",
+    "Reads the DualShock buttons and sticks",
+    "Offers video modes from 480i to 720p, kept on the memory card"
+  ],
+  "reviewed": "2026-12-26"
+}

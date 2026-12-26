@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps2-modetest",
+  "name": "PS2 Video Mode Tester",
+  "summary": "Shows a checkerboard or white screen in common video resolutions",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 833638123,
+    "name": "CosmicScale/PS2-Modetest"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "modetest.elf",
+      "kind": "ee"
+    }
+  ],
+  "features": [
+    "Switches between 240p, 288p, 480i, 480p and 576i",
+    "Offers checkerboards of several widths",
+    "Shows the current mode's details on screen"
+  ],
+  "reviewed": "2026-12-26"
+}

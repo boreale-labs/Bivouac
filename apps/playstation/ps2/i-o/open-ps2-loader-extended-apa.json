@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "open-ps2-loader-extended-apa",
+  "name": "Open PS2 Loader Extended APA",
+  "summary": "Starts games from PlayStation 2 internal hard drives larger than 2 TB",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1359079756,
+    "name": "L10N37/Open-PS2-Loader-Extended-APA"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD-Extended-APA-v*.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A hard drive prepared in Extended APA format, for instance with PS2 HDD Manager",
+  "warns": [
+    "copies"
+  ],
+  "know": "An experimental fork of Open PS2 Loader. For drives of 2 TB or less, its author advises the official one",
+  "features": [
+    "Lists and starts games from the upper banks of a large drive",
+    "Keeps artwork, apps and settings in the first bank, shared by all games"
+  ],
+  "docs": "https://github.com/L10N37/Open-PS2-Loader-Extended-APA/blob/HEAD/EXTENDED_APA.md",
+  "reviewed": "2026-12-26"
+}

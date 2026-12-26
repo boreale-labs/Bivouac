@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps2-vmac",
+  "name": "PS2-vMac",
+  "summary": "Emulates a Macintosh Plus computer",
+  "category": "emulators",
+  "repository": {
+    "id": 1460043958,
+    "name": "smiluredev/PS2-vMac"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "minivmac.elf",
+      "kind": "ee"
+    }
+  ],
+  "needs": "Your own Macintosh ROM and disk images, on USB or a memory card",
+  "know": "In development: a given console, accessory or disk image may not work",
+  "features": [
+    "Takes a DualShock 2, a USB keyboard and a USB mouse",
+    "Plays sound",
+    "Reads large disk images from USB as needed"
+  ],
+  "reviewed": "2026-12-26"
+}

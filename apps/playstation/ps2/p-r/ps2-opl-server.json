@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "ps2-opl-server",
+  "name": "PS2 OPL Server loader",
+  "summary": "Starts games held on a computer over a network cable, finding the computer by itself",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1506384913,
+    "name": "Vlaeminck/ps2-opl-server"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD-PS2OPLServer.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A network cable, and the PS2 OPL Server program running on a Windows or Linux computer",
+  "warns": [
+    "copies"
+  ],
+  "know": "A version of Open PS2 Loader that uses UDPFS only. Its guides are in Spanish",
+  "features": [
+    "Finds the server automatically, with no address or password to type",
+    "Lists ISO and ZSO games from the computer"
+  ],
+  "reviewed": "2026-12-26"
+}

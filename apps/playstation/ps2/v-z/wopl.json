@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "wopl",
+  "name": "Double Unofficial Open PS2 Loader (wOPL)",
+  "summary": "Starts PS2 games and homebrew from drives and network shares",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 930383966,
+    "name": "ps2homebrew/wOPL"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "WOPNPS2LD.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "A fork of Open PS2 Loader whose development has ended; the project points to RiptOPL instead",
+  "features": [
+    "Keeps artwork, settings and cheat files packed in tar archives",
+    "Supports MMCE devices",
+    "Can use Neutrino in place of its own game core",
+    "Links small patch files into a game as it starts"
+  ],
+  "reviewed": "2026-12-26"
+}

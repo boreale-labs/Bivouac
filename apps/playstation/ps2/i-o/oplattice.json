@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "oplattice",
+  "name": "OPLattice",
+  "summary": "Starts PS2 games from a modified Open PS2 Loader with a sidebar menu and cover grids",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1340119100,
+    "name": "coffeedevsolutions/OPLattice"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPNPS2LD-mainline.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PS2 that already boots Open PS2 Loader",
+  "warns": [
+    "copies"
+  ],
+  "know": "A fork of Open PS2 Loader. This mainline file has no MMCE support. The sidebar is off until turned on in Settings",
+  "features": [
+    "Adds a sidebar with Home, Library, Apps and Settings pages, opened with L3",
+    "Lets themes show games as a grid of covers",
+    "Keeps play statistics and recently played games",
+    "Comes with four themes and no game art"
+  ],
+  "reviewed": "2026-12-26"
+}

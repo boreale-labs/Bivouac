@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "sd2cloud",
+  "name": "SD2Cloud",
+  "summary": "Manages PlayStation 2 saves and memory cards, and backs them up to Google Drive",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1403473648,
+    "name": "oMrRexD/sd2cloud"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "SD2CLOUD.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A way to start programs, such as OPL or wLaunchELF; for backups, a Google account and a wired network connection",
+  "know": "It writes to your memory cards: its author asks you to make a backup first",
+  "features": [
+    "Backs up cards to Google Drive and restores earlier versions",
+    "Copies, moves and deletes saves between cards",
+    "Works with sd2psx devices, MemCard PRO2, regular memory cards and OPL virtual cards",
+    "Creates, resizes, renames and checks cards"
+  ],
+  "reviewed": "2026-12-26"
+}

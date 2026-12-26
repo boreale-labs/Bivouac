@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "lava-lamp-ps2",
+  "name": "lavalamp-ps2",
+  "summary": "Shows an animated lava lamp",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1335276907,
+    "name": "AndreicoderHacks/lava-lamp-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "lavalamp.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "The video mode is set to PAL",
+  "features": [
+    "Simulates bubbles that rise, sink and merge",
+    "Offers five colour palettes",
+    "Lets you set the number of bubbles, heat and light"
+  ],
+  "reviewed": "2026-12-26"
+}

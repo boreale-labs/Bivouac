@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "protopwn",
+  "name": "ProtoPwn",
+  "summary": "Starts homebrew on the first PS2 models through a flaw in the system's browser update",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 999880416,
+    "name": "pcm720/protopwn"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "protopwn-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "An SCPH-10000, SCPH-15000 or DTL-H10000 console, a memory card and a way to copy files to it",
+  "unlocks": true,
+  "know": "Only for protokernel consoles; later models are not supported",
+  "features": [
+    "Runs from files placed on a memory card",
+    "Starts the program you put at the expected path on the card"
+  ],
+  "reviewed": "2026-12-26"
+}

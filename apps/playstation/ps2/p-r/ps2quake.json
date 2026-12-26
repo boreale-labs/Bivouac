@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "ps2quake",
+  "name": "ps2quake",
+  "summary": "Plays Quake on the PS2 with a USB keyboard and mouse",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 390924403,
+    "name": "dirsors/ps2quake"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "quake-ps2-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "The data files of Quake (shareware or full), and a USB keyboard and mouse",
+  "warns": [
+    "game"
+  ],
+  "know": "No sound",
+  "features": [
+    "A source port of Quake by Nicolas Plourde",
+    "Controlled with a USB keyboard and mouse"
+  ],
+  "reviewed": "2026-12-26"
+}
