@@ -37,6 +37,34 @@
   .reader-says { justify-self: stretch; }
 }
 
+/* ---- The consoles whose cards are read, standing before the camp. The one a card comes from lights up. */
+.reads { display: flex; flex-wrap: wrap; gap: 6px clamp(4px, 1.2vw, 18px); margin: 32px 0 0 -8px; padding: 0; list-style: none; }
+.reads li { display: grid; justify-items: center; gap: 6px; min-width: 76px; color: #c9d5e8; font-size: 0.9375rem; line-height: 1.25; transition: opacity 0.35s; }
+.reads .dv { width: 58px; height: 38px; overflow: visible; --dv-body: #5670a0; --dv-back: #3b5180; --dv-screen: #0c1a35; --dv-part: #b9c9e4; }
+.reads .dv path { transition: fill 0.5s; }
+.reads .here { color: #fff; font-weight: 600; }
+.reads .here .dv { --dv-body: #8aa3d0; --dv-back: #5f79a9; --dv-screen: #ffc983; --dv-part: #e6eefb; filter: drop-shadow(0 0 14px rgb(255 180 94 / 0.55)); }
+.reads:has(.here) li:not(.here) { opacity: 0.45; }
+/* While it reads, a light goes from one to the next. */
+@media (prefers-reduced-motion: no-preference) {
+  .reader[data-state="reading"] .reads .dv { animation: is-it-you 2.4s calc(var(--at, 0) * 0.4s) infinite; }
+  .reads li:nth-child(2) { --at: 1; } .reads li:nth-child(3) { --at: 2; } .reads li:nth-child(4) { --at: 3; } .reads li:nth-child(5) { --at: 4; } .reads li:nth-child(6) { --at: 5; }
+  .reader[data-state="found"] .reads li { animation: it-is-you 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+}
+@keyframes is-it-you { 0%, 34%, 100% { --dv-screen: #0c1a35; } 12% { --dv-screen: #ffc983; } }
+@keyframes it-is-you { from { opacity: 0; scale: 0.7; } }
+/* Once known, it takes the card's place. */
+.reader[data-state="found"] .reads { position: absolute; z-index: -1; top: clamp(26px, 4vw, 56px); right: clamp(24px, 6vw, 96px); margin: 0; gap: 28px; }
+.reader[data-state="found"] .reads li:not(.here) { display: none; }
+.reader[data-state="found"] .reads .dv { width: 168px; height: 110px; }
+.reader[data-state="found"] .reads:has(.here ~ .here) .dv { width: 104px; height: 68px; }
+.reader[data-state="found"] .reads li { font-size: 1.0625rem; }
+@media (max-width: 43.75em) {
+  .reads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 4px; margin: 0; }
+  .reads li { min-width: 0; }
+  .reader[data-state="found"] .reads { position: static; order: -1; display: flex; justify-content: center; margin: 4px 0 22px; }
+}
+
 /* ---- What was found. */
 [data-page="card"] main > .section.on-card:not([hidden]) ~ #promise { padding-top: var(--rhythm); }
 .on-card[hidden], #reader[hidden], .skipped[hidden] { display: none; }
@@ -50,6 +78,7 @@
 .app .have { flex: 1 1 100%; margin: 0; }
 .path { color: var(--muted); font: 400 0.875rem/1.5 var(--mono); overflow-wrap: anywhere; }
 .either { display: grid; gap: 14px; padding: 0; list-style: none; }
+.either .installed { color: var(--muted); }
 .either:empty, .strangers:empty { display: none; }
 #unsure .apps:empty { display: none; }
 .strangers { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 48px; padding: 0; list-style: none; }
@@ -57,4 +86,8 @@
 .strangers strong { font: 600 1.0625rem/1.35 var(--display); overflow-wrap: anywhere; }
 .strangers span { color: var(--muted); } .strangers .state { color: var(--muted); }
 .strangers .path { grid-column: 1 / -1; justify-self: start; }
-@media (forced-colors: active) { .d-body { stroke: CanvasText; } .reader-done { border: 1px solid; } }
+/* The log: what was read and why, to look at before anyone shares it. */
+#log details { margin-top: 20px; }
+#log summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+#log pre { max-height: min(60vh, 520px); margin: 8px 0 0; padding: 18px 20px; overflow: auto; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); font: 400 0.875rem/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (forced-colors: active) { .reads .here { outline: 2px solid Highlight; outline-offset: 4px; } .d-body { stroke: CanvasText; } .reader-done { border: 1px solid; } }

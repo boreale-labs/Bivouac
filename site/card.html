@@ -5,6 +5,7 @@
         <div class="actions">{{picks}}<button class="button primary" type="button" data-do="take" hidden>{{camp_take}}</button><a class="button primary" href="{{home}}camp/" data-do="camp" hidden>{{camp_mine}}</a><button class="button" type="button" data-do="again" hidden>{{card_again}}</button></div>
         <progress class="reader-done" aria-label="{{card_reading}}" hidden></progress></div>
       {{drawn}}
+      <ul class="reads" aria-label="{{reads}}">{{consoles}}</ul>
       <ul class="pitched" hidden></ul>
     </div>
     <template id="tents-of-a-card">{{tent}}</template>
@@ -34,6 +35,11 @@
     <ul class="strangers"></ul>
     <p class="section-text skipped" hidden><span></span> <a href="{{github}}/blob/main/docs/rules.md">{{rules_link}}</a></p>
     <div class="actions"><a class="button" href="{{propose}}">{{nav_add}}</a></div>
+  </section>
+  <section class="section on-card" id="log" hidden>
+    <div class="section-head"><h2>{{card_log}}</h2><p>{{card_log_text}}</p></div>
+    <div class="actions"><button class="button" type="button" data-log="save">{{card_log_save}}</button><button class="button" type="button" data-log="copy">{{copy}}</button></div>
+    <details><summary>{{card_log_read}}</summary><pre tabindex="0" lang="en"></pre></details>
   </section>
 
   <section class="section" id="promise">
