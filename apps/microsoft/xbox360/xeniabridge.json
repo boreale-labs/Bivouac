@@ -22,5 +22,17 @@
   "warns": [
     "channels"
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "4f3e51313a6430956f08bed5fe40760428d51a9c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/hooks.cpp#L448"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

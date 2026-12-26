@@ -18,5 +18,14 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "649eaec41be6bbe88189e443741b55b6b68a793f",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "branches/pspstackless-25-maint/PSP/Modules/pspos.c#L764"
+      }
+    ]
+  }
 }

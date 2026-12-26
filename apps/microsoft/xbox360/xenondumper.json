@@ -21,5 +21,17 @@
   "warns": [
     "keys"
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "bbd2f88650bae2cc56ca20a1adc6511edaeb0074",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "XenonDumper/HVFuncs.cpp#L174"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

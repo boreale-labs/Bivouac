@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "12189ce1eb1f1524f96b103f0d2daf099389df15",
+    "changes": [
+      {
+        "what": "system",
+        "where": "src/main.c#L48"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

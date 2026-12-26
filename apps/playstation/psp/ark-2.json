@@ -20,5 +20,14 @@
   ],
   "needs": "A PS Vita on an old system",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2a03ba8582d51670b6b97ac6dc879ae0d87fa260",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ark/main.c#L236"
+      }
+    ]
+  }
 }

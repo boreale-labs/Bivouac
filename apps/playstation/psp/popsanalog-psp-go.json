@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PSP Go, and a DualShock 3 for the first setup",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8c8943d4c788934b0686cae05a7d85fdf7bc6d11",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L86"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

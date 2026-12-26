@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Grand Theft Auto: Liberty City Stories or Vice City Stories",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cba3db4f28045a1c700294e98aef35c14bf1776c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L120"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

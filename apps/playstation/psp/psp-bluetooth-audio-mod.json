@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A KCX_BT_EMITTER module soldered in the console",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "45ce4080a9cb2fa6c63e8f88012d634d5bbcc280",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/hook.c#L28"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

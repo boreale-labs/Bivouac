@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The PS3 version of Portal 2",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6592b25b2ce56bc48e4c18388ada5b9b412fb95a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/condenstation.c#L461"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

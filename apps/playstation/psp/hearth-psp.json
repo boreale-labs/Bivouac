@@ -21,5 +21,12 @@
     }
   ],
   "needs": "The ARK-5 custom firmware",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1e2670a77bf73c09db5c9cb9608c2e967264db9a",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

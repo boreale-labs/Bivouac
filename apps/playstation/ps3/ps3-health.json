@@ -19,5 +19,14 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "14cbf5629fffe2c40fd885a4c1ad5b1550262811",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/mod_clock.c#L335"
+      }
+    ]
+  }
 }

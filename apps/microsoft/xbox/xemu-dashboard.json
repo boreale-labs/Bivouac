@@ -19,5 +19,21 @@
       "kind": "iso"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "8cb5e525a8d2c980a4daa6b2c2106b53661b5b20",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "menu_eeprom.c#L71"
+      },
+      {
+        "what": "system",
+        "where": "menu_install_dash.c#L29"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

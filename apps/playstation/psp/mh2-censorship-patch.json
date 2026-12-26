@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The PSP game Manhunt 2, for adults",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "448572d614d4f16458c0b4ee55b5fa130498c2d7",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L136"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

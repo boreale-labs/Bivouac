@@ -24,5 +24,21 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a040bf3400202c8f6fe87554fec8a13667f2594a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "DCManager/main.c#L216"
+      },
+      {
+        "what": "system",
+        "where": "DCManager/main.c#L362"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

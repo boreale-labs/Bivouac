@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A USB network adapter",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "6b29507d1808d6e5a1716c85a94aa52ae84df8de",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "CUsbEnet/Hooks.cpp#L372"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
       "kind": "sprx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d264e8bbad882d971a5fab9976fb02af90c36bbc",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Akari/Utilities/Memory.cpp#L33"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

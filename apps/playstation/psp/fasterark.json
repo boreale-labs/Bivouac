@@ -19,5 +19,21 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "797dc166a2e6fd27ff26eed6979957e993116b76",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "PSP/kernel.c#L174"
+      },
+      {
+        "what": "system",
+        "where": "PSP/kernel.c#L41"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

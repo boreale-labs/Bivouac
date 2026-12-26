@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PSP Go",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "730216b018cdb6351394713e0f59d4c62bfc2039",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L164"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

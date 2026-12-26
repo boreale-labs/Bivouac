@@ -20,5 +20,17 @@
     }
   ],
   "needs": "The Aurora home screen",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "cdcf0b1376496701e292fddaa33f1dcd6343a63c",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "ProfileSwitcher/Main.lua#L222"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

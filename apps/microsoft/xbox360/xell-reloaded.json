@@ -19,5 +19,17 @@
       "kind": "flash"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "270f92ff77f0f9860ba1144ce4a1647a2fa1d7d5",
+    "changes": [
+      {
+        "what": "system",
+        "where": "source/lv2/file.c#L112"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

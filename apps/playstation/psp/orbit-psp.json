@@ -18,5 +18,21 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "650529a0bb22af60c3efdeefad354e83f826e28a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/main.c#L214"
+      },
+      {
+        "what": "settings",
+        "where": "kmod/main.c#L39"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
   ],
   "needs": "One of the games its author lists, and the system version 17559",
   "unlocks": true,
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "6134bfdf844a273eca34c90fed0e5b4fef93b4f6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Stage3/BadUpdatePoc.cpp#L544"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

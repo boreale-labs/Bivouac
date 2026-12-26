@@ -20,5 +20,17 @@
     }
   ],
   "needs": "The PSP game Grand Theft Auto: Chinatown Wars",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d6072f85c7060107e5b23116b70abd1f196eadc4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L343"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

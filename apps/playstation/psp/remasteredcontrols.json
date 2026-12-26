@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PS Vita with Adrenaline",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a5b75aff53531befb4ddbc319f2b4e8c00e3f2c5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "GrandTheftAuto/main.c#L48"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,25 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9d8a1f4690a5775aa7782b675437f778fa7d2604",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "SystemControl/syspatch.c#L272"
+      },
+      {
+        "what": "settings",
+        "where": "Recovery/registery.c#L90"
+      },
+      {
+        "what": "system",
+        "where": "Installer/main.c#L184"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

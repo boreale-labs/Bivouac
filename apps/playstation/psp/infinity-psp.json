@@ -20,5 +20,21 @@
   ],
   "know": "A failed installation can leave the console unable to start.",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "6a4f269f8abcf65696064cad94ba9ac8b845bd74",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "firmware/infinityctrl/src/main.c#L71"
+      },
+      {
+        "what": "system",
+        "where": "app/src/installupdate.cpp#L223"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

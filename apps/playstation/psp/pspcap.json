@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The project's program on a Windows computer",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bd3e520d511ec446a78ae0b5e15dcd3971573aa4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp/src/audio.c#L378"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

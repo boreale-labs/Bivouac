@@ -19,5 +19,12 @@
     }
   ],
   "needs": "A Home Assistant server",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "82ef09a4bd81ca437bfaba32b10f8c8fbf1f616f",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

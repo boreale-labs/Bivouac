@@ -19,5 +19,17 @@
     }
   ],
   "needs": "System 4.93",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "50e8565138748c4ce302167806c111aa21294dc2",
+    "changes": [
+      {
+        "what": "system",
+        "where": "app/source/patcher.c#L966"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

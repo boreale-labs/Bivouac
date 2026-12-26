@@ -20,5 +20,17 @@
     }
   ],
   "needs": "The PS3 version of Red Dead Redemption",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "7bec3ada14e11b80aaf94699f020a55559d010c5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/Memory/Memory.cpp#L27"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,14 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "72ca521da0d6bf6bd6f898c202110c8b8c702660",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psp/net.c#L702"
+      }
+    ]
+  }
 }

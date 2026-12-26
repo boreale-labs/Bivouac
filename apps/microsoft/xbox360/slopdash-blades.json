@@ -21,5 +21,21 @@
     }
   ],
   "needs": "The pictures and sounds of the 2005 home screen, brought with the project's Windows program",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "7cc74e08d3100073c07f95ddb87c5dbeb459bb15",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "xeunshackle/HVFuncs.cpp#L151"
+      },
+      {
+        "what": "settings",
+        "where": "src/platform/xconfig.cpp#L56"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

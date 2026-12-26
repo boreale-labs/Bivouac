@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Halo 3 or Halo: Reach",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "4162fe027c53a3827f328e60f8f34a2aec113d0e",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Sunrise2/CoreHooks.cpp#L292"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

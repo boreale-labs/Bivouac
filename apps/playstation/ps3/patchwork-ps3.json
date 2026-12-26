@@ -19,5 +19,17 @@
     }
   ],
   "needs": "LittleBigPlanet",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9900c5cc57012587f599a99bb20e7d4742ed1097",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/tools/memory.c#L29"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

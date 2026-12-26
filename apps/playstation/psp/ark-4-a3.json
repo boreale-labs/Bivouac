@@ -19,5 +19,22 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c3601ebdea50bc96e69642b6e466334db36b9017",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "core/inferno/umd.c#L328"
+      },
+      {
+        "what": "settings",
+        "where": "core/vshctrl/registry.c#L60"
+      },
+      {
+        "what": "system",
+        "where": "extras/150kernel/tmctrl150/flashemu.c#L681"
+      }
+    ]
+  }
 }

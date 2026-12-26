@@ -20,5 +20,17 @@
     }
   ],
   "needs": "An XboxHD+ card",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "24b0d3cbd803eb4a6ca500bdd5f719a237cd69b0",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/XboxConfig.cpp#L42"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "1f0efe191ab51814622ba13a3db47a6cb84c5d81",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "shell/plugin/tether360_plugin.c#L7524"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

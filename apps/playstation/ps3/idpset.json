@@ -20,5 +20,21 @@
     }
   ],
   "know": "A wrong identifier can stop the console from starting.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "37769d6f2eb1808e8a72efdcb6b8465c3648b34f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.c#L196"
+      },
+      {
+        "what": "system",
+        "where": "source/main.c#L211"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

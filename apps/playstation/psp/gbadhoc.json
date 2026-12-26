@@ -19,5 +19,14 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "744c1de6cabf7730d80f87447956bca67a61f35e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "gpsp/psp/ui_psp.c#L4182"
+      }
+    ]
+  }
 }

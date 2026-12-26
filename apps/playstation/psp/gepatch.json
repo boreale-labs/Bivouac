@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PS Vita with Adrenaline",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "67a2f19ef6794b0d8f2a49fb5c68e76a589f0409",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L824"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

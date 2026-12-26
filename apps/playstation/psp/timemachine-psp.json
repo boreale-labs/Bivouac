@@ -23,5 +23,21 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b0de7005bd9d0c898799c55b22b99351e588c448",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "TimeMachineControl/main.c#L107"
+      },
+      {
+        "what": "system",
+        "where": "TimeMachineControl/flashemu.c#L588"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

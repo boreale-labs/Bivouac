@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "47d1a4b0737f3ea7ea9e85d2f26f8dde632de848",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "deemer_hooker/sgdrv.c#L247"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

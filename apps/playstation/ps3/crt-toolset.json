@@ -20,5 +20,17 @@
     }
   ],
   "needs": "A cathode-ray television and a system with Cobra",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dbe4225982bff5e0b704ba3afc67efae7063a98d",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "app/source/main.c#L386"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

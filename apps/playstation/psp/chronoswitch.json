@@ -19,5 +19,17 @@
     }
   ],
   "know": "A wrong system version can leave the console unable to start.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a227ade35779250966e5fdeffb5e903a946a6abe",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/kernel_land.c#L132"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

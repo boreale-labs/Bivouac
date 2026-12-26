@@ -18,5 +18,14 @@
       "kind": "pkg"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2fed0b572c423967cf0b1363d295880904fe23d4",
+    "changes": [
+      {
+        "what": "system",
+        "where": "app/osd.cpp#L1137"
+      }
+    ]
+  }
 }

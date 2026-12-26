@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A USB Bluetooth adapter",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "10f002ed3ab3a57ec4b5fa25febc8905daf5078c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/plugin/plugin_main.c#L910"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

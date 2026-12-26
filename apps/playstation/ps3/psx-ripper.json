@@ -21,5 +21,14 @@
   "warns": [
     "discs"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "38f796797cdcd6177675160f148191aabb8a21b3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/main.cpp#L2604"
+      }
+    ]
+  }
 }

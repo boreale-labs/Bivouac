@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The Aurora home screen",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "1c288c6941fdce6e0ec2f8afea8c11c5072c7ced",
+    "changes": [
+      {
+        "what": "modules",
+        "where": "Toggle_xbGuard/Main.lua#L295"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

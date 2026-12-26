@@ -16,5 +16,12 @@
     }
   ],
   "needs": "The Macintosh's own system file, vMac.ROM",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cdf11532fbc98d8b0ade518bd384c72111c77b8e",
+    "changes": [],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

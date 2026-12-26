@@ -22,5 +22,14 @@
     }
   ],
   "needs": "A USB Bluetooth adapter, for what connects without a cable",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "b9c20604022dcdea160e9ca246b950ecc9593111",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/guide_panel.cpp#L1272"
+      }
+    ]
+  }
 }

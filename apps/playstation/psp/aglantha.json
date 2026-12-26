@@ -21,5 +21,14 @@
     }
   ],
   "needs": "A Jellyfin server",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "004546a093ea634fa3064e92e661e824e22b559d",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "port/psp_port.c#L992"
+      }
+    ]
+  }
 }

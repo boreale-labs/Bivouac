@@ -21,5 +21,21 @@
   ],
   "know": "A failed installation can leave the console unable to start.",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "d0622bb3a8bc8ccee3054fe78f04c6dd896a4971",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "ClassicIPL/mainbinex/main.c#L41"
+      },
+      {
+        "what": "system",
+        "where": "Installer/flasher.c#L128"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

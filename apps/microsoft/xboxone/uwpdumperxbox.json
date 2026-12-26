@@ -22,5 +22,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "70080816f503cab86c3e95fd52384383d98f3154",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "UWPDumperXbox/UWPDumperXbox.template.cs#L371"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9d100bc655f4b29f6e833ae3555e6f2062c77d90",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "plugin/sss_lcd/main.c#L28"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

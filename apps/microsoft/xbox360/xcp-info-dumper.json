@@ -18,5 +18,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "becf08aea3d9f81dd970ed08aff3e7b982fd0639",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "xcpid/Utilities.cpp#L61"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

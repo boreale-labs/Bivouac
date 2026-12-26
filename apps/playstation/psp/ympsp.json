@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A Yandex Music account",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "3e474dc118f0386cf8e85481459009a05651351d",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/services/screen_idle.c#L25"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

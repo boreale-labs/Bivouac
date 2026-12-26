@@ -19,5 +19,17 @@
     }
   ],
   "needs": "ARK-4 or ARK-5",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fce92dfb68064f9b8bec61e212747d771a9b082c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/src/hooks.c#L440"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

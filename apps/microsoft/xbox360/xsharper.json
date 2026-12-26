@@ -19,5 +19,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "11ac45317cebafc03b9e923d87d1406c72cbdc7a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/XSharper.cpp#L2139"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The xbdm plugin, such as OpenXBDM",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "ffdac335d1a3b908de219329fed81b82b6238b4c",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/OpenRPC.cpp#L10"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

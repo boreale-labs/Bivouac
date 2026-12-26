@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "97a1fccb8cb561b14964de4d4dbab4fcd8618297",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/prx/usbhid.c#L46"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

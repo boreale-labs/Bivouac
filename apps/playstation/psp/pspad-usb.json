@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a1886e8fba50bb75357a3f2c9f42b1e07e0a876b",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "src/prx/screen.c#L60"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

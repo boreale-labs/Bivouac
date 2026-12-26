@@ -21,5 +21,17 @@
   "warns": [
     "firmware"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a95d84ca9ba20477f3ee26be033c9d09d055fc72",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L146"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

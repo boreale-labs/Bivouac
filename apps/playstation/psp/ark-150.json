@@ -20,5 +20,21 @@
   ],
   "needs": "A PSP-1000 with its system 1.50",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "358562c4d4c05ba79d8bd685668aec7a19282fae",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "MSIPL/mainbinex/main.c#L26"
+      },
+      {
+        "what": "settings",
+        "where": "VSHControl150/src/registry.c#L92"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "485ba8526b85c3a2ba65d20d78458e7949a46552",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "scanline pluging  v2/source/main.c#L440"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "06b709fb4f9a3597031157c81f466ffab4ecac1b",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "plugin/rtc_driver.c#L10"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

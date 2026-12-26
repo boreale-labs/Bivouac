@@ -22,5 +22,30 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "8da15da7840370005216d5a0b26dc3b051b11285",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "source/archive_manager.c#L1782"
+      },
+      {
+        "what": "settings",
+        "where": "source/controlfan.c#L846"
+      },
+      {
+        "what": "system",
+        "where": "source/archive_manager.c#L4773"
+      },
+      {
+        "what": "modules",
+        "where": "source/archive_manager.c#L3272"
+      },
+      {
+        "what": "titles",
+        "where": "source/pkg_install.c#L345"
+      }
+    ]
+  }
 }

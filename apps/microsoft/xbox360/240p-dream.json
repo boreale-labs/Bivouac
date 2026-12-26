@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A tube television",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "b5d020c306279a06c6896440e7c302178651d923",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/t240.c#L436"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

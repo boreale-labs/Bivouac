@@ -19,5 +19,21 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4ed4678c92d5446fb79c83b2ec81e9356a416ca3",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "inferno/umd.c#L309"
+      },
+      {
+        "what": "settings",
+        "where": "recovery/main.c#L119"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,14 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "62e23602aa93a6012019788b5de7ced0f396fc89",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/psp_xmb_redirect.c#L173"
+      }
+    ]
+  }
 }

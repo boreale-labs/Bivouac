@@ -20,5 +20,17 @@
     }
   ],
   "needs": "Minecraft: PlayStation 3 Edition",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "082b5aeebfc5358a352d3ec82ac697324adab816",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "Freecraft-SPRX/Freecraft.cpp#L87"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

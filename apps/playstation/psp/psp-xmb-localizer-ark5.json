@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The ARK-5 custom firmware",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1bbc0e2a37c5fc29dba3b285697572b67e5da2c1",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/user/main.c#L445"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

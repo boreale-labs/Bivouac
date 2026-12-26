@@ -19,5 +19,17 @@
     }
   ],
   "know": "Its authors call it a prototype, to use at one's own risk.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "fab90d506a142b67c73a107983fe97688d81771f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.cpp#L87"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

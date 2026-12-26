@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The project's program on a Windows computer",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "528eb9c1ad00fdf9516a065a18894f2dd1a52645",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "XboxPlugin/360ControllerToPC/main.cpp#L262"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

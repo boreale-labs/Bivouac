@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The files of the fan translation",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "85577b5451a4e951a0ae08f878aba96d916100bf",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L156"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

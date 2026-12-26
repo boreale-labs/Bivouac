@@ -20,5 +20,17 @@
   ],
   "needs": "The Bad Update exploit",
   "know": "Its author asks never to connect to Xbox Live while it runs: Microsoft would ban the console.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "f08c113808b89622c5f661f7c6a868f3afa045a8",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "brutal_branch.c#L59"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

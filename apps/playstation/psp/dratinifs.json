@@ -18,5 +18,17 @@
       "kind": "prx"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bc2ca5f9d69410995e8c489d31e1a06134af6e8f",
+    "changes": [
+      {
+        "what": "system",
+        "where": "extremespeed/kernel_flash.c#L19"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,25 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2dbd61210de28c0f0bea14a6a2e461983fd01186",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "galaxy/main.c#L102"
+      },
+      {
+        "what": "settings",
+        "where": "recovery/main.c#L94"
+      },
+      {
+        "what": "system",
+        "where": "idcanager/main.c#L143"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

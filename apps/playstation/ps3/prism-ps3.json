@@ -22,5 +22,21 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "bb95505bc4806cdaefcf46ae001ed6097f0e8bb5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "tree/ps2emu_stage2/gxemu/main.c#L164"
+      },
+      {
+        "what": "system",
+        "where": "app/src/manage.c#L871"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

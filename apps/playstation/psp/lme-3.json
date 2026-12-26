@@ -19,5 +19,25 @@
     }
   ],
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "9dd2c2f748d4e49c6bb70b4fac31a3ec22a196a5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "galaxy/galaxy.c#L78"
+      },
+      {
+        "what": "settings",
+        "where": "recovery/main.c#L79"
+      },
+      {
+        "what": "system",
+        "where": "installer/kernel.c#L208"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

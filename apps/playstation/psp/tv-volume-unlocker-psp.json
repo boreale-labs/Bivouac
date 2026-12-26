@@ -20,5 +20,17 @@
     }
   ],
   "needs": "A video cable",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c52949102ca782d0831caa3010037f5c4545dc2f",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/main.c#L540"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

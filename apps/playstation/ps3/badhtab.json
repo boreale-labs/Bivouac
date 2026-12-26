@@ -20,5 +20,17 @@
   ],
   "know": "Its author replaced it with BadWDSD.",
   "unlocks": true,
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "79ae0d93e65243dbcaa467abe16d84c01d2ebe8b",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "BadHTAB/source/Lv1.cpp#L100"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

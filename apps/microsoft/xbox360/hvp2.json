@@ -19,5 +19,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "360dc718c78b97f2694624efaf7fbd01289e8ee5",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "HvPatcher/HvPatcher/HvPatcher.cpp#L400"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -19,5 +19,17 @@
     }
   ],
   "needs": "The ARK-4 custom firmware",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "dd01bf24cdf0fc8ca8ae293d8e0d10df3317c91a",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L126"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

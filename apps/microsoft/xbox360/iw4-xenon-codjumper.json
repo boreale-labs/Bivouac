@@ -19,5 +19,17 @@
     }
   ],
   "needs": "Call of Duty: Modern Warfare 2, with its title update 6",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "c46d9bcaeaa0dece64767b67bc4f9db8ef57cbdd",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/iw4-codjumper/src/main.cpp#L182"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

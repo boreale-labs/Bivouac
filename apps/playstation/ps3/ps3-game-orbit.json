@@ -22,5 +22,17 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1a41dd01d907c7609c69a59e804e2bf1f3e224ac",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "plugin/service.c#L103"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

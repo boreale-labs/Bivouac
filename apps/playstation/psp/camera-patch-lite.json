@@ -20,5 +20,17 @@
     }
   ],
   "needs": "A console with a second stick, such as a PS Vita",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "736ce515cd2d662433855bf08cb9cc90f4026858",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "main.c#L309"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

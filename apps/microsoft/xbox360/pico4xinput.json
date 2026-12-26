@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A Raspberry Pi Pico W with the project's program",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "8da776134455a71eaa96f85ba5f9134a80162f96",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "xbox360-plugin/UsbdSecPatchPlugin.cpp#L1743"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

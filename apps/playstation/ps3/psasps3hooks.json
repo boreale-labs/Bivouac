@@ -19,5 +19,17 @@
     }
   ],
   "needs": "PlayStation All-Stars Battle Royale",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cc9bcb8e3bb10fc85cf432ff3912cf34b6fddd73",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/memory.cpp#L22"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "xex"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "6eb2730a7ebdd272c025864b9bbb3367953e581a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "platform/xbox360/xb_net.cpp#L260"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

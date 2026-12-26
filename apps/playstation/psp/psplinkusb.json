@@ -20,5 +20,14 @@
     }
   ],
   "needs": "A computer with its tools",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "609e014a9d271ed6ffda50b00b9cdfe423c7cabf",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "psplink/debug.c#L387"
+      }
+    ]
+  }
 }

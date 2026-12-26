@@ -24,5 +24,30 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "314422ec33cf9b7b9870e44a67b04665e4235ce4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "include/init/firmware.h#L509"
+      },
+      {
+        "what": "system",
+        "where": "include/file/file_devs.h#L31"
+      },
+      {
+        "what": "modules",
+        "where": "include/setup.h#L91"
+      },
+      {
+        "what": "titles",
+        "where": "_Projects_/wm_proxy/cobra/cobra.c#L502"
+      },
+      {
+        "what": "settings",
+        "where": "include/feat/clock.h#L232"
+      }
+    ]
+  }
 }

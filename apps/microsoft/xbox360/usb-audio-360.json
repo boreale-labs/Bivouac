@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A USB audio adapter",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "54184309d5cc3ef3583fe3b3163e6293a25e22b6",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/driver.cpp#L712"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

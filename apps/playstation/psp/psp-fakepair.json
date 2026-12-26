@@ -19,5 +19,17 @@
     }
   ],
   "needs": "A PSP Go",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "1b125718223305efeede843026487306d8f67b8e",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "eboot.c#L84"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

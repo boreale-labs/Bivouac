@@ -18,5 +18,17 @@
       "kind": "plugin"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "6159866ff0049d379238751d50a19409abf08e9d",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "hiddriver/main.cpp#L1582"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

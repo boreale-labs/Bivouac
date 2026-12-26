@@ -19,5 +19,14 @@
       "kind": "pbp"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "58b3655d2e0769c0330b114e2f33dadb7e7abeb8",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "engine/sys/hardware.c#L232"
+      }
+    ]
+  }
 }

@@ -20,5 +20,17 @@
     }
   ],
   "know": "A failed change can leave the console unable to start.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "2889dbeb1299a83137c5afd77968ea1f87582f4a",
+    "changes": [
+      {
+        "what": "system",
+        "where": "kernel_prx/kernel_prx.c#L18"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

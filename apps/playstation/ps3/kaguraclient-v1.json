@@ -20,5 +20,17 @@
     }
   ],
   "needs": "Minecraft: PlayStation 3 Edition",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "66dd1f9155d7c80fd8cfd27a9cd7e5445f039ed1",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "MC/prx.cpp#L133"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

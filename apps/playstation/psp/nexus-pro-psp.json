@@ -20,5 +20,18 @@
     }
   ],
   "know": "Pushing the processor past its limits can harm the console.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "4f1a6834af0f563677d623368990d70825586fe4",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "src/core/hooks.c#L155"
+      },
+      {
+        "what": "settings",
+        "where": "src/core/hooks.c#L302"
+      }
+    ]
+  }
 }

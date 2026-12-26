@@ -22,5 +22,22 @@
   "warns": [
     "copies"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db90f642fcfaac9e4b1aefb13981768767357e19",
+    "changes": [
+      {
+        "what": "memory",
+        "where": "MGZ/source/dynarec.c#L9"
+      },
+      {
+        "what": "system",
+        "where": "payloads/MAMBA/stage2/qa.c#L285"
+      },
+      {
+        "what": "modules",
+        "where": "payloads/MAMBA/loader_src/main.c#L208"
+      }
+    ]
+  }
 }

@@ -18,5 +18,17 @@
       "kind": "xex"
     }
   ],
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "touches": {
+    "read": "980463f64aaa28b51aec284a72020181c96397c5",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "TimeFixer.cpp#L358"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }
