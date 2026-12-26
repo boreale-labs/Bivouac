@@ -262,8 +262,11 @@ def main() -> int:
         listed = {sheet["repository"]["id"]: {entry["console"] for entry in sheet["files"]} for sheet in sheets.load()}
         found = named(options.names, known, listed)
     else:
+        start = time.monotonic()
         apart, empty = forks(sheets.load(), known, since, options.consoles)
+        print(f"{len(apart)} forks, after {time.monotonic() - start:.0f} s", flush=True)
         found = ranked([*apart, *discover(known | empty, since, options.consoles)], known)
+        print(f"{len(found)} with the searches, after {time.monotonic() - start:.0f} s")
     options.out.mkdir(parents=True, exist_ok=True)
     (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (options.out / "found.md").write_text(page(found, str(today)), encoding="utf-8")
