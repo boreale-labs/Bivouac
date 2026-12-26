@@ -1,4 +1,5 @@
-"""The sheets (apps/<family>/<console>/<id>.json): one homebrew each, accepted by a person.
+"""The sheets (apps/<family>/<console>/<id>.json, or apps/<family>/<console>/<letter>/<id>.json
+for a console of LETTERED): one homebrew each, accepted by a person.
 Their format is in docs/format.md; tools/check.py says what is wrong with them.
 """
 import json
@@ -17,6 +18,11 @@ CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media"
 # The folders of apps/: a family, then a console.
 FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii"), "playstation": ("ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
+# GitHub lists the first 1,000 files of a folder and hides the rest. A console is added to LETTERED before its folder
+# gets there: its sheets then go in a folder named after the first letter of their id (`0-9` for a digit), and
+# `tools/check.py --move` puts them there. tools/check.py warns from NEAR sheets in one folder and refuses more than MOST.
+LETTERED = ("n3ds", "vita")
+NEAR, MOST = 900, 1000
 # The models of a console a file can be for alone. One is added here when a sheet needs it.
 MODELS = {"xboxone": {"one": "Xbox One", "series": "Xbox Series"}}
 # What a file is, on the consoles where its name does not say it (tools/handheld.py, tools/playstation.py, tools/ps3.py, tools/psp.py, tools/vita.py, tools/television.py, tools/wii.py and tools/xbox.py check it).
@@ -68,11 +74,17 @@ ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
 
 
 def place(sheet: dict) -> str:
-    """Where a sheet goes: the folder of the first console of its `files`. A homebrew
-    for several consoles has one sheet, and a console added later does not move it."""
+    """Where a sheet goes: the folder of the first console of its `files`, then of the first letter
+    of its id when the console is one of LETTERED. A homebrew for several consoles has one sheet,
+    and a console added later does not move it."""
     console = sheet["files"][0]["console"]
     family = next(family for family, consoles in FAMILIES.items() if console in consoles)
-    return f"apps/{family}/{console}/{sheet['id']}.json"
+    return f"apps/{family}/{console}/{letter(sheet['id']) + '/' if console in LETTERED else ''}{sheet['id']}.json"
+
+
+def letter(name: str) -> str:
+    """The folder of an id among those of a console of LETTERED: its first letter, or `0-9`."""
+    return name[0] if name[0].isalpha() else "0-9"
 
 
 def paths(folder: Path = ROOT / "apps") -> list[Path]:
