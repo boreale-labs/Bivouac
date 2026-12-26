@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "quickntp-ultrahand",
+  "name": "QuickNTP (ppkantorski)",
+  "summary": "Sets the console's clock from a time server, over a game",
+  "category": "overlays",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 869846817,
+    "name": "ppkantorski/QuickNTP"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "QuickNTP.ovl"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Shows how far the clock is from the server's",
+    "Takes a list of servers you can change"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "quickntp"
+      ],
+      "adds": "Fixes crashes, and tells errors in a notification",
+      "quote": "crash fixes and proper error notifications",
+      "source": "https://github.com/ppkantorski/QuickNTP/commit/d4e78869f25833408f55e8d66888cca3c2f201da"
+    }
+  ],
+  "touches": {
+    "read": "0babeb16fbcef0c607794964aa6b0297a0caf38a",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.cpp#L36"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

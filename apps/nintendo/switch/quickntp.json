@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "quickntp",
+  "name": "QuickNTP",
+  "summary": "Sets the console's clock from a time server, over a game",
+  "category": "overlays",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 253226013,
+    "name": "nedex/QuickNTP"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "quickntp-*.zip"
+    }
+  ],
+  "needs": "An overlay menu, Tesla or Ultrahand",
+  "features": [
+    "Shows how far the clock is from the server's",
+    "Takes a list of servers you can change"
+  ],
+  "touches": {
+    "read": "aa82c1ff5fa20963a586053ef515f88925277a40",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.cpp#L40"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

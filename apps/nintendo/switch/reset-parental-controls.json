@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "reset-parental-controls",
+  "name": "Reset Parental Controls",
+  "summary": "Changes or removes the parental controls PIN",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 235965515,
+    "name": "ITotalJustice/Reset-Parental-Controls-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "reset_parental_controls.zip"
+    }
+  ],
+  "touches": {
+    "read": "324ce3c61498d213b2db5605ce6c062ecadc603d",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L170"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

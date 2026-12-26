@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "reset-parental-controls-mcmi460",
+  "name": "Reset Parental Controls (MCMi460)",
+  "summary": "Changes or removes the parental controls PIN",
+  "category": "system",
+  "purposes": [
+    "parental-control"
+  ],
+  "repository": {
+    "id": 505223708,
+    "name": "MCMi460/Reset-Parental-Controls-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "reset_parental_controls.nro"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "reset-parental-controls"
+      ],
+      "adds": "Shows the current PIN, and stops or starts the play timer",
+      "quote": "***View the pin***",
+      "source": "https://github.com/MCMi460/Reset-Parental-Controls-NX/blob/84da1d96c42cd6f9b06c18dd8b8cd5cfe21875c0/README.md?plain=1#L33"
+    }
+  ],
+  "touches": {
+    "read": "84da1d96c42cd6f9b06c18dd8b8cd5cfe21875c0",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "source/main.c#L253"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  },
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "civ-autoloader",
+  "name": "Civ-Autoloader",
+  "summary": "Opens a Switch 2 to kaiHEN from a Switch, through Civilization VII",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1458902069,
+    "name": "SeanHeuc/Civ-Autoloader"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Civ-Autoloader-S1.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "Civ-Autoloader-S2.nro"
+    }
+  ],
+  "needs": "Civilization VII 1.0.0 on cartridge, a Switch 2 on system 23.0.1 and kaiHEN",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "[official kaiHEN](https://github.com/ouncebrew/kaihen) is supported",
+      "source": "https://github.com/SeanHeuc/Civ-Autoloader/blob/455e1732ae3beb4dc9d67e46f34f930298ffe894/README.md?plain=1#L43"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "The console may no longer start: the exploit can damage its storage",
+      "protect": "Read the project's page on the risks first, and follow it if a run fails",
+      "quote": "CivSwitchFS exploits a shared filesystem service and carries a small brick risk.",
+      "source": "https://github.com/SeanHeuc/Civ-Autoloader/blob/455e1732ae3beb4dc9d67e46f34f930298ffe894/README.md?plain=1#L23",
+      "date": "2026-12-26"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "nx2-local-updater",
+  "name": "NX2 Local Updater",
+  "summary": "Updates a Switch 2 without internet, from a Switch",
+  "category": "system",
+  "repository": {
+    "id": 1475713388,
+    "name": "TheWizWikii/switch2-local-update-assistant"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch2-nx2-local-updater-assistant.v*.zip",
+      "programs": "*/SD_CARD/switch/*"
+    }
+  ],
+  "warns": [
+    "firmware",
+    "keys"
+  ],
+  "needs": "The Switch 2's system files and your console's keys, which it does not provide",
+  "know": "Open it from the album, not from a game.",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "An update that goes wrong can stop the console from starting, or lose its data",
+      "protect": "Keep the console charged, and do not turn it off during the update",
+      "quote": "Any system update or CFW carries risk: brick, data loss or ban.",
+      "source": "https://github.com/TheWizWikii/switch2-local-update-assistant/blob/4324d434684f60c294f8527a64aa783594b1f4b7/README.md?plain=1#L128",
+      "date": "2026-12-26"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
