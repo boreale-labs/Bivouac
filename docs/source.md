@@ -46,7 +46,7 @@ Only the name of `source.json` is known in advance. It gives the paths of the ot
 | `sheets` | the path of a homebrew, `{id}` replaced |
 | `languages`, `texts` | optional: the translations there are, and their path; `{file}` is the path of the file translated |
 | `sheet_texts` | optional: the path of the texts of every homebrew of a console, `{language}` and `{console}` replaced |
-| `pictures` | optional: where the pictures' paths start, from this file; its own folder when absent |
+| `pictures` | optional: where the pictures' paths start: a folder from this file, or the whole `https` address of one on another host; its own folder when absent |
 | `moved` | optional: the new address of this `source.json`. An app offers the change, it does not make it alone |
 
 ### A list, `apps-<console>.json`
@@ -97,7 +97,7 @@ Bivouac's files are its [`index.json`](format.md), cut in pieces, less what move
 
 `sheet_texts` gives the path of the texts of a console's homebrew, all in one file: `text/<language>/sheets-<console>.json` is `{schema, texts}`, each translation by its English text, written once however many homebrew say it. A homebrew of two consoles has its texts in both files. Read it when a first homebrew of that console is opened, and keep it as long as the list's `sha256` does not move.
 
-A source without `sheet_texts` has a file for each homebrew instead, at the path `texts` gives for the homebrew's own file: `text/<language>/app/<id>.json`, `{schema, texts}` too. A reader that finds `sheet_texts` does not ask for these. **Bivouac still publishes them for the apps installed before `sheet_texts`, and will stop**: 93,000 files, a third of all it publishes, for what 224 hold.
+A source without `sheet_texts` has a file for each homebrew instead, at the path `texts` gives for the homebrew's own file: `text/<language>/app/<id>.json`, `{schema, texts}` too. A reader that finds `sheet_texts` does not ask for these. Bivouac has `sheet_texts` and no such file: an app from before it shows Bivouac's homebrew in English.
 
 What is missing is shown in English, and so is a file that is not there.
 

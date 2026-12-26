@@ -702,8 +702,9 @@ class Site(Building):
         for script in ("sw.js", "assets/offline.js"):
             self.assertIn("assets.bivouac.boreale.dev/pictures/" if script == "sw.js" else "dataset.assets", (out / script).read_text(encoding="utf-8"), script)
         self.assertFalse((out / "share").exists())
-        # Until source.json says the new address: a copy beside it, for the Bridges that read them there (build_site.KEPT).
-        self.assertTrue((out / icon).is_file())
+        # The source names that address too, and the site has no picture of a homebrew.
+        self.assertEqual(json.loads((out / "api/1/source.json").read_text(encoding="utf-8"))["pictures"], "https://assets.bivouac.boreale.dev/")
+        self.assertFalse((out / "pictures").exists())
 
     def test_a_picture_that_is_not_published_is_not_shown(self):
         icon, shot = "pictures/lamp/icon.webp", {"file": "pictures/lamp/1.webp", "small": "pictures/lamp/1-small.webp", "source": "a.png", "width": 1120, "height": 630}

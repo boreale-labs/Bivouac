@@ -3,6 +3,7 @@ api/1/ of the site: the same facts, cut so that a console loads little."""
 import fnmatch
 from pathlib import Path
 
+import assets
 import quality
 import source
 from content import ROOTS
@@ -86,9 +87,6 @@ def stats(index: dict) -> dict:
 def publish(folder: Path, index: dict, texts: dict[str, dict[str, str]], home: str) -> None:
     """api/1/ in `folder`; `home` is the site's address, `texts` each language's translations by their English text."""
     about = {**ABOUT, "home": home, "rules": "https://github.com/boreale-labs/Bivouac/blob/main/docs/rules.md",
-             "contact": "https://github.com/boreale-labs/Bivouac/issues", "pictures": "../../"}
-    # `each`: text/<language>/app/<id>.json, 93,000 files that Pulka, the Bridge and this site's own pages read
-    # before a console's texts came in one file (`sheet_texts`). It goes, with these files, once the three
-    # read the new ones and the Bridges in use were updated.
-    source.write(folder, about, [sheet(app) for app in index["apps"]], texts, index["date"], each=True)
+             "contact": "https://github.com/boreale-labs/Bivouac/issues", "pictures": assets.ADDRESS}
+    source.write(folder, about, [sheet(app) for app in index["apps"]], texts, index["date"])
     (folder / "stats.json").write_bytes(source.dump(stats(index)))

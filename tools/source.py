@@ -73,12 +73,11 @@ def row(sheet: dict, file: dict, raw: bytes) -> dict:
 
 
 def write(folder: Path, about: dict, sheets: list[dict], texts: dict[str, dict[str, str]], day: str,
-          kept: dict[str, bytes] | None = None, each: bool = True) -> dict:
+          kept: dict[str, bytes] | None = None) -> dict:
     """The whole source in `folder`: the homebrew, a list for each console, the
     texts of each language (English text to its translation), and source.json.
     `kept` holds the homebrew a person wrote, by id: their files and texts stay as they are.
-    `each` also writes a file of texts for each homebrew, the first way they were published:
-    a console's file (`sheet_texts`) has them all."""
+    The texts of a console's homebrew are in one file (`sheet_texts`), never in one for each."""
     def put(name: str, value) -> bytes:
         path, raw = folder / name, dump(value)
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -92,9 +91,6 @@ def write(folder: Path, about: dict, sheets: list[dict], texts: dict[str, dict[s
         for file in sheet["files"]:
             rows.setdefault(file["console"], []).append(row(sheet, file, raw))
             lines.setdefault(file["console"], []).extend(told(sheet))
-        for language, known in () if kept or not each else texts.items():
-            put(f"text/{language}/app/{sheet['id']}.json",
-                {"schema": SCHEMA, "texts": {line: known[line] for line in told(sheet) if known.get(line, line) != line}})
     lists = []
     for console in sorted(rows, key=lambda one: (CONSOLES.index(one) if one in CONSOLES else len(CONSOLES), one)):
         name = f"apps-{console}.json"
