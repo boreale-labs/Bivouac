@@ -17,5 +17,17 @@
       "file": "nut.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "db1cfc565f8bf3c1fc884119b00181f45f9ff061",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "source/main.cpp#L149"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

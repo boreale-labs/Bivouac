@@ -20,5 +20,17 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "51a71d61b107fa92ed014f0b05f8a7c006f7f851",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "cloudpoint_app/src/ctr_fs/fs_pxi/driver/ffi.rs#L187"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

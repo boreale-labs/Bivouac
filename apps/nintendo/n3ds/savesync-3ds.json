@@ -20,5 +20,17 @@
   ],
   "needs": "A program of the project on the computer",
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "542db3b22f7e05b45225eea653df362210859b12",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "src/FS/Archive.cpp#L117"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,21 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "b608616a6a8d18d47abf278c2fc38240ca89114a",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/cia.cpp#L52"
+      },
+      {
+        "what": "system",
+        "where": "source/main.cpp#L19"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

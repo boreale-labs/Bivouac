@@ -19,5 +19,21 @@
     }
   ],
   "know": "The release has a version for the Homebrew Launcher too.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f883dff8fccbbb90851c3c6c2a16ea8bda250356",
+    "changes": [
+      {
+        "what": "settings",
+        "where": "JKSM/source/JKSM.cpp#L260"
+      },
+      {
+        "what": "saves",
+        "where": "JKSM/source/AppStates/TitleOptionState.cpp#L259"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,13 @@
   ],
   "needs": "Developer Mode on the TV, and a computer to install it from",
   "know": "The file is not signed: sign it with your own certificate.",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "159fc9aa4e7ec92c118296dad42fbff92f7717d3",
+    "changes": [],
+    "listens": {
+      "how": "open",
+      "where": "service/server.js#L334"
+    }
+  }
 }

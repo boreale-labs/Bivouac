@@ -18,5 +18,22 @@
       "file": "Switch-Super-Installer-v*.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "fbd6b9ae5b98f0715127576945ff33a75fd8dbfb",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/install/install.cpp#L80"
+      },
+      {
+        "what": "modules",
+        "where": "source/sigInstall.cpp#L48"
+      },
+      {
+        "what": "clocks",
+        "where": "source/util/util.cpp#L239"
+      }
+    ]
+  }
 }

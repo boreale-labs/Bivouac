@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "237bb6f6e4166550d83717f1b7b65945637e3b28",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/installAPP.cpp#L203"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

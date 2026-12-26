@@ -19,5 +19,14 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "cb8dd05868e17f0db4aa2c3643deb7d2cc956457",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/platform/psp2_promoter.c#L119"
+      }
+    ]
+  }
 }

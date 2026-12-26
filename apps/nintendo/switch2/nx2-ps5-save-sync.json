@@ -17,5 +17,17 @@
       "file": "ps5savesync.nro"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "0d8bc6c88d4eec6948e5cba99415a90e81baa885",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "app/source/nxsave.c#L421"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

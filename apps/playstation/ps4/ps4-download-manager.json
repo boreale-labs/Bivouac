@@ -24,5 +24,14 @@
     "fetches"
   ],
   "needs": "GoldHEN",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "414c854a866a5348eb3838e84e3f80aa99c2e0ec",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/pkg_probe.c#L648"
+      }
+    ]
+  }
 }

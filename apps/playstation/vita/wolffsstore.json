@@ -21,5 +21,25 @@
   "warns": [
     "fetches"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "31c9b4809a24b596693be899bc73468888166824",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/install.c#L398"
+      },
+      {
+        "what": "memory",
+        "where": "resident/src/native_progress.cpp#L60"
+      },
+      {
+        "what": "modules",
+        "where": "src/touch_plugin.c#L189"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

@@ -20,5 +20,17 @@
     }
   ],
   "needs": "Your own RomM server",
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "a5cf508f65f584e7f92ac8d84b857ffbcc7e3ed7",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "work/romm-vita-skeleton/src/livearea.c#L30"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

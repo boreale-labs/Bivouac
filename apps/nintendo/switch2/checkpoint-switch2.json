@@ -34,5 +34,14 @@
   "features": [
     "Finds the games' saves by itself, without a list to keep up to date",
     "Backs up saves with very deep folders"
-  ]
+  ],
+  "touches": {
+    "read": "656840ad85e1c31b93cf34e01f0e1baf830cb501",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "switch/source/io.cpp#L366"
+      }
+    ]
+  }
 }

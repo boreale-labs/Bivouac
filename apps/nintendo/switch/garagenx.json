@@ -30,5 +30,26 @@
       "read": "2026-12-25"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "c3af0b51de7556632f4e3ef4d24a8eabc3c65bac",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/screens/tools_screen.cpp#L380"
+      },
+      {
+        "what": "saves",
+        "where": "source/core/save_mount.cpp#L167"
+      },
+      {
+        "what": "settings",
+        "where": "source/core/ntp.cpp#L182"
+      },
+      {
+        "what": "system",
+        "where": "source/core/nand_mount.cpp#L19"
+      }
+    ]
+  }
 }

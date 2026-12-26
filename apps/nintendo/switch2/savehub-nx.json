@@ -24,5 +24,14 @@
   "warns": [
     "others"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "f00247b69b8459ce6fbb2f532628d630014c559a",
+    "changes": [
+      {
+        "what": "saves",
+        "where": "app/source/savefs.c#L415"
+      }
+    ]
+  }
 }

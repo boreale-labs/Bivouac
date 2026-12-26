@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "72a5320bb9f16291ad65b369cd7398002be7bf84",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/utils/vitaPackage.cpp#L245"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

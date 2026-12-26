@@ -18,5 +18,17 @@
       "kind": "vpk"
     }
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "986ea6e2d21ff11b79349ae3d8f94b105baef85d",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/vpk_installer.c#L305"
+      }
+    ],
+    "listens": {
+      "how": "no"
+    }
+  }
 }

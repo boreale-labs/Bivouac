@@ -23,5 +23,26 @@
     "Checks every part before it installs: a failed install leaves nothing behind",
     "Copies a game's save to the computer before an update"
   ],
-  "reviewed": "2026-12-25"
+  "reviewed": "2026-12-25",
+  "touches": {
+    "read": "824b1edf00fb14975a0d71fcdf50979020e68852",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "source/forwarder.cpp#L768"
+      },
+      {
+        "what": "modules",
+        "where": "source/app_child.cpp#L862"
+      },
+      {
+        "what": "saves",
+        "where": "source/vault.cpp#L887"
+      },
+      {
+        "what": "settings",
+        "where": "source/app_study.cpp#L549"
+      }
+    ]
+  }
 }
