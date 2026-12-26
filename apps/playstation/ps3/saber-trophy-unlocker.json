@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "saber-trophy-unlocker",
+  "name": "Saber PSN Unlock Tool",
+  "summary": "Shows, saves and unlocks trophies",
+  "category": "mods",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1430301360,
+    "name": "richard1222/PS3-Trophy-Unlocker-2026"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Saber-PSN-Unlock-Tool-v*-CFW.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "Sony may close an account whose trophies were unlocked this way.",
+  "reviewed": "2026-12-25"
+}

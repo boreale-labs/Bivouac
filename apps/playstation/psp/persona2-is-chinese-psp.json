@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "persona2-is-chinese-psp",
+  "name": "Persona 2 in Chinese",
+  "summary": "Translates Persona 2: Innocent Sin while it runs from its disc",
+  "category": "mods",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1485597448,
+    "name": "kaimeng114514/psp-persona-2-innocent-sin-jp-retail-umd-chinese-patch-plugin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "P2IS_CN_v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The Japanese PSP game Persona 2: Innocent Sin",
+  "reviewed": "2026-12-25"
+}

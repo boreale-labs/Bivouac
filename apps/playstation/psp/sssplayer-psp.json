@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sssplayer-psp",
+  "name": "SSSPlayer for PSP",
+  "summary": "Plays the music and videos kept on the console",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1406163789,
+    "name": "SergioSSantiago/SSSPlayer-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

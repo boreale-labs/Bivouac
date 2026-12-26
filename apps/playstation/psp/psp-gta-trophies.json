@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-gta-trophies",
+  "name": "GTA Trophies",
+  "summary": "Adds trophies to GTA: Liberty City Stories and Vice City Stories",
+  "category": "mods",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 603184489,
+    "name": "Freakler/psp-gta_trophies"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "gta_trophies.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

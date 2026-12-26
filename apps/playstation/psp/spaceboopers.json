@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spaceboopers",
+  "name": "Spaceboopers",
+  "summary": "Two players hunt each other on one console",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 203254264,
+    "name": "nikp123/spaceboopers"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SpaceBoopers_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

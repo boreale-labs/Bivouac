@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vice-psp",
+  "name": "VICE for PSP",
+  "summary": "Commodore 64 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 194479854,
+    "name": "8bitpsp/vice"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "vice-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

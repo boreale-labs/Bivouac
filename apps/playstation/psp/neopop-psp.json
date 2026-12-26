@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "neopop-psp",
+  "name": "NeoPop",
+  "summary": "Neo Geo Pocket emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 194479034,
+    "name": "8bitpsp/neopop"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "neopop-?.??.??.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

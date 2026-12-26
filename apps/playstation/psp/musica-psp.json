@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "musica-psp",
+  "name": "Musica PSP",
+  "summary": "Plays music, sorted by artist and album",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1504398214,
+    "name": "psicalberto/musica-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MusicaPSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

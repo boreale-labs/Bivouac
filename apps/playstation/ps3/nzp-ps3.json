@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nzp-ps3",
+  "name": "Nazi Zombies: Portable for PS3",
+  "summary": "Fan game of the zombie mode of Call of Duty, on Quake's engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1437301662,
+    "name": "daedra000/nzp-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "nzp-ps3-p3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

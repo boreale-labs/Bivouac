@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pb95-ps3",
+  "name": "ProgressBar95 for PS3",
+  "summary": "Early fan version of ProgressBar95",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1225620584,
+    "name": "AcidPS3-Project/PB95-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PB95-PS3-Preview-FIX.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

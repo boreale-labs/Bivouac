@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-link",
+  "name": "PSP Link",
+  "summary": "Exchanges files with an Android phone over Wi-Fi",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1464319773,
+    "name": "DawidPapp/PSP-Link"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's app on an Android phone",
+  "reviewed": "2026-12-25"
+}

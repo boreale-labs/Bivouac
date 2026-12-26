@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "waternet-embedded",
+  "name": "Waternet",
+  "summary": "Turns pipes to bring the water everywhere",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1372463686,
+    "name": "joyrider3774/waternet_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_Waternet.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_Waternet.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "Vita_Waternet.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_Waternet.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_Waternet.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "WiiU_Waternet.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "Wii_Waternet.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

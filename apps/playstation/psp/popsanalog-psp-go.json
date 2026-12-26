@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "popsanalog-psp-go",
+  "name": "POPSAnalog",
+  "summary": "Gives PlayStation games an analog stick on the PSP Go",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 137413503,
+    "name": "rereprep/POPSAnalog"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "POPSAnalog.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP Go, and a DualShock 3 for the first setup",
+  "reviewed": "2026-12-25"
+}

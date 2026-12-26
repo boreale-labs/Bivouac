@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "project-lazarus-ps3",
+  "name": "Project Lazarus",
+  "summary": "Saves the user's own PS3 discs that no longer read well",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1498385015,
+    "name": "Crisito87/project-lazarus"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ProjectLazarus-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "discs"
+  ],
+  "reviewed": "2026-12-25"
+}

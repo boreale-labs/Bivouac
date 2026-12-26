@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mcps3rtm",
+  "name": "mcps3rtm",
+  "summary": "Changes a Minecraft world while it runs on the PS3",
+  "repository": {
+    "id": 1055208250,
+    "name": "tbwcjw/mcps3rtm"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "mcps3rtm-*-linux-x86_64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "mcps3rtm-*-macos-x86_64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

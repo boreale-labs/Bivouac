@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tee-vanced-ps3",
+  "name": "TEE-Vanced",
+  "summary": "Plays YouTube videos, without its site's own app",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1359466273,
+    "name": "TheErsysEnding/TEE-Vanced-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "TEE-Vanced-PS3-V*-HEN-CFW.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

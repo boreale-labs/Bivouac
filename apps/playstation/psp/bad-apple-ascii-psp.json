@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bad-apple-ascii-psp",
+  "name": "Bad Apple!! in letters",
+  "summary": "Plays the Bad Apple!! video drawn with letters",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1137876117,
+    "name": "Davizinhu20446/bad-apple-fo-da-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Release100.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-right-analog-to-digital",
+  "name": "Right analog to digital",
+  "summary": "Turns the second stick into button presses, to turn the camera",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 714610505,
+    "name": "Kethen/psp_right_analog_to_digital"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ra2d.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "novaiso",
+  "name": "NovaISO",
+  "summary": "Makes the images of the user's own PSP games smaller",
+  "repository": {
+    "id": 1181940223,
+    "name": "arcailuxsf/NovaISO-PSP-ISO-Compressor"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NovaISO.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

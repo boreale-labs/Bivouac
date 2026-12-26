@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-toast",
+  "name": "PSP Toast",
+  "summary": "Shows a short message when the volume or brightness changes",
+  "category": "overlays",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 434720815,
+    "name": "davidxiao93/psp-toast"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-toast.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

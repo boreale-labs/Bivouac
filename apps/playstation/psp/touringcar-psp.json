@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "touringcar-psp",
+  "name": "Touring Car for PSP",
+  "summary": "Port of Sega Touring Car Championship, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1508953401,
+    "name": "fraaaaa4/touringcar-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Saturn disc of Sega Touring Car Championship",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

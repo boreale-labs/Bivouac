@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-hero",
+  "name": "PSP Hero",
+  "summary": "Rhythm game with songs in the format of Clone Hero",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1413565378,
+    "name": "ravsil/PSP-Hero"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

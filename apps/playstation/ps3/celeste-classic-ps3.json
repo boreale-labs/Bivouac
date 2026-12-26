@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "celeste-classic-ps3",
+  "name": "Celeste Classic for PS3",
+  "summary": "Port of the small game that came before Celeste",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1487625588,
+    "name": "darekus/cclesteps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "celeste-classic-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

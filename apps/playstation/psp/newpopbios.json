@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "newpopbios",
+  "name": "newPopBIOS",
+  "summary": "Starts each PlayStation game with the system file you choose for it",
+  "category": "system",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 986207405,
+    "name": "save-cloud/newPopBIOS"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "newpopbios.prx",
+      "kind": "prx"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

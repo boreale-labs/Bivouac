@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bounce-zero",
+  "name": "Bounce Zero",
+  "summary": "Port of the red ball game of old Nokia phones, from the user's own file",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1074703100,
+    "name": "amdray/bounce_zero"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BounceZero-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Java game Bounce, from 2002",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psp-cast",
+  "name": "PSP Cast",
+  "summary": "Shows the console on a computer over USB, with sound and buttons",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1427335296,
+    "name": "Lucaspcaldeira/psp-cast"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspcast.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The project's program on a Windows computer",
+  "reviewed": "2026-12-25"
+}

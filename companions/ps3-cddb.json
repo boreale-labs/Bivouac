@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps3-cddb",
+  "name": "PS3 CDDB Proxy",
+  "summary": "Gives the PS3 the names of the albums and tracks of audio CDs",
+  "repository": {
+    "id": 1363272866,
+    "name": "csrednicki/ps3-cddb"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "ps3-cddb-proxy-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

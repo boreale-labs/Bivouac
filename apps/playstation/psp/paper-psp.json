@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "paper-psp",
+  "name": "Paper PSP",
+  "summary": "Claim ground by drawing a line around it, against the computer",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1282495019,
+    "name": "jeromeberg/paper-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "paper-psp-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

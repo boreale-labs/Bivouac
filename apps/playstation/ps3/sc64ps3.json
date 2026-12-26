@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sc64ps3",
+  "name": "SC64PS3",
+  "summary": "Opens StarCraft 64 alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1451931084,
+    "name": "edenas/SC64PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "SC64PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Nintendo 64 game StarCraft 64",
+  "reviewed": "2026-12-25"
+}

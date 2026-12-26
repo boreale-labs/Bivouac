@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "resistance-2-toolkit",
+  "name": "Resistance 2 Tool Kit",
+  "summary": "Unlocks the outfits of Resistance 2, and keeps the old save",
+  "category": "saves",
+  "purposes": [
+    "save-editor"
+  ],
+  "repository": {
+    "id": 1411191266,
+    "name": "Guidjlk/resistance-2-toolkit-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Resistance-2-Tool-Kit-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The American version of Resistance 2",
+  "reviewed": "2026-12-25"
+}

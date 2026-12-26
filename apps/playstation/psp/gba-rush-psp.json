@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gba-rush-psp",
+  "name": "GBA Rush PSP",
+  "summary": "Game Boy Advance emulator, with a new menu",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1337425850,
+    "name": "redcode9/GBA-Rush-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GBA-Rush-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

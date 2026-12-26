@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hill-climb-racing-psp",
+  "name": "Hill Climb Racing PSP",
+  "summary": "Rebuilt version of Hill Climb Racing, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1484136266,
+    "name": "Coosiks/hill-climb-racing-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "hcr-psp-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Android app of Hill Climb Racing, version 1.30.0",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

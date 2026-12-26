@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "smashps3",
+  "name": "Super Smash Bros. for PS3",
+  "summary": "Port of the first Super Smash Bros., from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1454249883,
+    "name": "stingziz0u/smashps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ssb64-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The American Nintendo 64 game Super Smash Bros.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

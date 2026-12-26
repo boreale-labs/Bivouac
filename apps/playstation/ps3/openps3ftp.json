@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "openps3ftp",
+  "name": "OpenPS3FTP",
+  "summary": "Opens the console's files to a computer over FTP",
+  "category": "files",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 11245893,
+    "name": "jjolano/openps3ftp"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "openps3ftp-v*.zip",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

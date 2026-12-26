@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "outrunners-ps3",
+  "name": "OutRunners for PS3",
+  "summary": "Port of the arcade game OutRunners, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1475971118,
+    "name": "fendimaharsi0-sketch/outrunners-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "outrunners-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of the arcade game OutRunners",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fuse-psp",
+  "name": "Fuse",
+  "summary": "ZX Spectrum emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 194479515,
+    "name": "8bitpsp/fuse"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "fuse-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

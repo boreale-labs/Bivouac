@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "picoloop",
+  "name": "Picoloop",
+  "summary": "Synthesiser and step sequencer to compose music",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 11864699,
+    "name": "yoyz/picoloop"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "picoloop-*-pc-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -97,6 +97,8 @@ class Finding(Building):
         named("lantern-fish", "Lantern Fish", file("n3ds", None, kind="cia", programs=[], opened=True), category="media", summary="Lights the room", quality=level("trail")),
         named("big-lamp", "Big Lamp", file("wiiu", None, kind="wuhb", programs=[], opened=True), category="media", summary="Lights a house", quality=level("trail")),
         named("old-lamp", "Old Lamp", file("wii", None, kind="dol", programs=[], opened=True), category="media", summary="Lights a street", quality=level("trail")),
+        named("bright-lamp", "Bright Lamp", file("psp", None, kind="pbp", programs=[], opened=True), category="media", summary="Lights a hand", quality=level("trail")),
+        named("tall-lamp", "Tall Lamp", file("ps3", None, kind="pkg", programs=[], opened=True), category="media", summary="Lights a hall", quality=level("trail")),
         named("pocket-lamp", "Pocket Lamp", file("nds", None, kind="nds", programs=[], opened=True), category="media", summary="Lights a pocket", quality=level("trail")),
     )
 
@@ -137,6 +139,10 @@ class Finding(Building):
 
     def test_a_vita_by_its_names(self):
         self.assertEqual([one["ids"][:1] for one in self.find("vita", "PS Vita", "PSVita", "PlayStation Vita", "PS TV")], [["lantern"]] * 5)
+
+    def test_a_psp_and_a_ps3_by_their_names(self):
+        self.assertEqual([one["ids"][:1] for one in self.find("psp", "PlayStation Portable")], [["bright-lamp"]] * 2)
+        self.assertEqual([one["ids"][:1] for one in self.find("ps3", "PS 3", "PlayStation 3")], [["tall-lamp"]] * 3)
 
     def test_what_it_changes_is_a_need_too(self):
         self.assertEqual([one["ids"] for one in self.find("overclock", "surcadencer", language="fr")], [["sys-clk"]] * 2)

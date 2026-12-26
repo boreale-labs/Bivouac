@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspdinosaur",
+  "name": "PSPDinosaur",
+  "summary": "A running dinosaur jumps over cactuses",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1060230084,
+    "name": "makeclassicgames/PSPDinosaur"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "msPatman-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

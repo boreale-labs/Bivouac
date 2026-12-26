@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psp-library-win",
+  "name": "PSP Library",
+  "summary": "Shows the cover and details of the PSP games in a folder",
+  "repository": {
+    "id": 49660713,
+    "name": "dvgamerr-app/psp-library-win"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "psp-library-v*-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

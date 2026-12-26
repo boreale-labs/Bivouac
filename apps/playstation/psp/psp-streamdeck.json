@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-streamdeck",
+  "name": "PSP Stream Deck",
+  "summary": "Turns the console into a pad of shortcuts for a computer",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1334011671,
+    "name": "slow6r/psp-streamdeck"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "openlara-ps3",
+  "name": "OpenLara for PS3",
+  "summary": "Port of the first Tomb Raider, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1467294098,
+    "name": "animekai/OpenLara-PS3-Port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "OpenLara_PS3_v*-1707.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of the first Tomb Raider",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

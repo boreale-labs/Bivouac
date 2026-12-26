@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "srb2kart-ps3",
+  "name": "SRB2Kart for PS3",
+  "summary": "Kart racing with the characters of a Sonic fan game",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1448180488,
+    "name": "Mayo1970/srb2k-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "srb2kart_ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

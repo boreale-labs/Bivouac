@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xmb-item-hider",
+  "name": "XMB Item Hider",
+  "summary": "Hides entries of the home menu",
+  "category": "themes",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1229652098,
+    "name": "wad11656/XMB-Item-Hider-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "xmbitemhider_v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

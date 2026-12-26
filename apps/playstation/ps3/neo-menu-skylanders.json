@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "neo-menu-skylanders",
+  "name": "Neo menu",
+  "summary": "Mod menu for Skylanders Giants",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1510471330,
+    "name": "Kosten47/Neo-menu"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "skygiants_menu.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

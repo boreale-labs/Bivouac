@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "puffle3",
+  "name": "Puffle3",
+  "summary": "Plays small Flash games and animations",
+  "category": "emulators",
+  "purposes": [
+    "emulator-flash"
+  ],
+  "repository": {
+    "id": 1450512782,
+    "name": "trashy12-boop/Puffle3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Puffle3_*_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps-classics-studio",
+  "name": "PS Classics Studio",
+  "summary": "Turns the user's own PS1 and PS2 discs into PS3 and PS4 packages",
+  "repository": {
+    "id": 1464570450,
+    "name": "Laudadio93/all-in-one-ps-classics-studio"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSClassicsStudio.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

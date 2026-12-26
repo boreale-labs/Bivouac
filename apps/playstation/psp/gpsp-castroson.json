@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpsp-castroson",
+  "name": "gpSP",
+  "summary": "Game Boy Advance emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 54574692,
+    "name": "cedricwaltercastroson/gpsp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "gpSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "scrabblehax",
+  "name": "scrabblehax",
+  "summary": "Starts homebrew through a saved game of Scrabble",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 133741499,
+    "name": "ChampionLeake/scrabblehax"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Release-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The PSP game Scrabble",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ympsp",
+  "name": "YMPSP",
+  "summary": "Plays the music of a Yandex Music account",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1140601833,
+    "name": "amdray/yandex_music_psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT-v*.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Yandex Music account",
+  "reviewed": "2026-12-25"
+}

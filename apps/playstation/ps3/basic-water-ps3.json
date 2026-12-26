@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "basic-water-ps3",
+  "name": "Basic Water",
+  "summary": "Flight simulator over the sea",
+  "category": "games",
+  "repository": {
+    "id": 1323438308,
+    "name": "utkuhalis/ps3-homebrew"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "basicwater.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

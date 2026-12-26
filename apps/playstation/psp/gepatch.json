@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gepatch",
+  "name": "GePatch",
+  "summary": "Shows some PSP games at the full resolution of a PS Vita, in Adrenaline",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 294961437,
+    "name": "TheOfficialFloW/GePatch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ge_patch.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blue-lightning-psp",
+  "name": "Blue Lightning",
+  "summary": "Short show of lightning, stars and plasma",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1362227534,
+    "name": "pratzerich/thepratz-blue-lightning"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

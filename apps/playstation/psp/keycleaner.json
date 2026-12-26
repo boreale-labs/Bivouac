@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "keycleaner",
+  "name": "KeyCleaner",
+  "summary": "Lights a chosen button test while the console is cleaned",
+  "category": "system",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 905484087,
+    "name": "PSP-Archive/KeyCleaner"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "KeyCleaner.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

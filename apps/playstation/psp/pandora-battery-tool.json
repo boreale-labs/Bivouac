@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pandora-battery-tool",
+  "name": "Pandora Battery Tool",
+  "summary": "Makes the battery that starts a PSP that no longer starts",
+  "category": "system",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 358712651,
+    "name": "PSP-Archive/Open-Source-Pandora-Battery-Tool"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ospbt_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "The changed battery no longer works as a normal one until it is changed back.",
+  "reviewed": "2026-12-25"
+}

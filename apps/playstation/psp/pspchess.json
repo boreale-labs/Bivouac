@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspchess",
+  "name": "pspchess",
+  "summary": "Chess against the console",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 3431364,
+    "name": "cwbowron/pspchess"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspchess.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

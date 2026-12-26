@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-texthook",
+  "name": "psp-texthook",
+  "summary": "Explains the Japanese words of a game while playing",
+  "category": "mods",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1425829081,
+    "name": "ryougennn/psp-texthook"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-texthook.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

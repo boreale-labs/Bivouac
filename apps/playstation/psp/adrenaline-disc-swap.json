@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "adrenaline-disc-swap",
+  "name": "Adrenaline Disc Swap",
+  "summary": "Changes the disc of games made of several, on a PS Vita",
+  "category": "files",
+  "purposes": [
+    "game-mounter"
+  ],
+  "repository": {
+    "id": 1276310137,
+    "name": "shoui520/adrenaline_disc_swap"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "adrenaline_disc_swap.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PS Vita with Adrenaline",
+  "reviewed": "2026-12-25"
+}

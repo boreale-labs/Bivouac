@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hello-overflow-psp",
+  "name": "hello overflow",
+  "summary": "Shows how a program can start through a game's save",
+  "category": "system",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 1092781214,
+    "name": "gzulczyk/psp-hello-overflow"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "hello_overflow_lcs.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "Grand Theft Auto: Liberty City Stories",
+  "reviewed": "2026-12-25"
+}

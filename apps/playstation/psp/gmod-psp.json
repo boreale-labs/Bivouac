@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gmod-psp",
+  "name": "GMod PSP",
+  "summary": "Physics sandbox in the style of Garry's Mod",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1500031199,
+    "name": "6769quinton/GMod-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GMod-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

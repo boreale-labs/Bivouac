@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gr33n",
+  "name": "GR33N",
+  "summary": "Plays the games of Xbox Cloud Gaming",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1357242079,
+    "name": "actuallyniaxx/GR33N"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "gr33n.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "An Xbox Game Pass subscription",
+  "reviewed": "2026-12-25"
+}

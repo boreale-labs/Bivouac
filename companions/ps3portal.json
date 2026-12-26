@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps3portal",
+  "name": "PS3Portal",
+  "summary": "Controls the PS3 from a computer, through webMAN MOD",
+  "repository": {
+    "id": 841328873,
+    "name": "squishylemon/PS3Portal_wManMod"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3Portal.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

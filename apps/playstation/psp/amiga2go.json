@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "amiga2go",
+  "name": "Amiga2GO",
+  "summary": "Amiga emulator, based on PSPUAE",
+  "category": "emulators",
+  "purposes": [
+    "emulator-amiga"
+  ],
+  "repository": {
+    "id": 1467886854,
+    "name": "vecttrz/amiga2go"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Amiga2GO-v*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

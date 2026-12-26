@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "smashandclash-psp",
+  "name": "Smash&Clash",
+  "summary": "Online board game against people or the computer",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1404608411,
+    "name": "smashandclash/ppsspp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "smashandclash-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

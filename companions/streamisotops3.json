@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "streamisotops3",
+  "name": "StreamIsoToPS3",
+  "summary": "Starts on the PS3 a game image kept on the computer",
+  "repository": {
+    "id": 670402780,
+    "name": "nixxou/StreamIsoToPS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "StreamIsoToPS3.zip"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

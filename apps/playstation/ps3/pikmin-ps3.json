@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "pikmin-ps3",
+  "name": "Pikmin for PS3",
+  "summary": "Port of Pikmin, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1442376523,
+    "name": "MattyKen619/Pikmin-PS3-Port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "pikmin-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The GameCube disc of Pikmin",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

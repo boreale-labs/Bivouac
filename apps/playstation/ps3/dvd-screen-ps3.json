@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dvd-screen-ps3",
+  "name": "DVD Screen",
+  "summary": "Shows the logo that bounces on the edges of the screen",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1477316806,
+    "name": "768ull/DVD-Screen"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "dvd_screen_ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-stackless-python",
+  "name": "Stackless Python for PSP",
+  "summary": "Runs programs written in Python",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 32039155,
+    "name": "carlosedp/PSP-StacklessPython"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "StacklessPSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

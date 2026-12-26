@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nexamanga-psp",
+  "name": "NexaManga",
+  "summary": "Reads manga",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1357145495,
+    "name": "iricho/NexaManga_PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "NexaMangaPSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

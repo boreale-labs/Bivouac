@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "laserkombat",
+  "name": "Laser Kombat",
+  "summary": "Destroy the tanks without crossing their line of fire",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 367019030,
+    "name": "sharkwouter/laserkombat"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "laserkombat-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

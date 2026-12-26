@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "couch-ps3",
+  "name": "Couch",
+  "summary": "Shows the time, the weather, exchange rates and news of Argentina",
+  "category": "network",
+  "purposes": [
+    "weather",
+    "clocks"
+  ],
+  "repository": {
+    "id": 1422262942,
+    "name": "lucasdaddiego/couch"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Couch-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

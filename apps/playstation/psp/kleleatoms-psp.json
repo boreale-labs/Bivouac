@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kleleatoms-psp",
+  "name": "KłełeAtoms PSP",
+  "summary": "Take the other players' atoms by blowing up yours",
+  "category": "games",
+  "purposes": [
+    "strategy-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1073266500,
+    "name": "Nightwolf-47/KleleAtoms-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "kleleatoms-psp-*-signed.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

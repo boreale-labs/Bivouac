@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xmbsort",
+  "name": "xmbsort",
+  "summary": "Puts the games of the console's menu in the order you want",
+  "category": "launchers",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1485272196,
+    "name": "twelvehouse/xmb-sort"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "xmbsort.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

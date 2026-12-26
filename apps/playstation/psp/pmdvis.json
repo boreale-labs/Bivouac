@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pmdvis",
+  "name": "PMDVIS",
+  "summary": "Plays the music of PC-98 games and shows the notes",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1204724660,
+    "name": "kan8223-dotcom/psp-pmdvis"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

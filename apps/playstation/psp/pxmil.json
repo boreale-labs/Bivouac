@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "pxmil",
+  "name": "pxmil",
+  "summary": "Emulator of the Sharp X1 computer",
+  "category": "emulators",
+  "repository": {
+    "id": 1406715313,
+    "name": "j3tm0t0/pxmil"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The computer's own system files",
+  "reviewed": "2026-12-25"
+}

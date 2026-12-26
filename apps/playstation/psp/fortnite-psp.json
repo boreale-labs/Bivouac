@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fortnite-psp",
+  "name": "FortnitePSP",
+  "summary": "Fan game after Fortnite, drawn as on the first PlayStation",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1430962578,
+    "name": "mariopizcueta/Fortnite-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FortnitePSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

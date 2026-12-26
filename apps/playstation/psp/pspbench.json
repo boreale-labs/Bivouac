@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspbench",
+  "name": "PSPBench",
+  "summary": "Measures the speed of the console",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1484582524,
+    "name": "SandstoneDev/PSPBench"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPBench-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

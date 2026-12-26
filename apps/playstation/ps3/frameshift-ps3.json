@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "frameshift-ps3",
+  "name": "Frameshift",
+  "summary": "Opens the lowest level of the PS3's system, from an app",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1483241935,
+    "name": "sagemono/Frameshift"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Frameshift.v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "A failed try can switch the console off, says its author.",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

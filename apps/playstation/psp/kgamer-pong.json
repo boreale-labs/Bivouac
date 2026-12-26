@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kgamer-pong",
+  "name": "KGAMER Pong",
+  "summary": "Sends the ball back past the other side",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1412061546,
+    "name": "KZY8696-V2/KGAMER-PSPPONG-CLASSIC-ARCADE-PONG"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "KGAMER-Pong-EBOOT-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

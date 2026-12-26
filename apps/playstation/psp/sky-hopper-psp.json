@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sky-hopper-psp",
+  "name": "Sky Hopper",
+  "summary": "Jumps higher and higher, from cloud to cloud",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1409457243,
+    "name": "Danyele360/sky-hopper-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SkyHopper-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

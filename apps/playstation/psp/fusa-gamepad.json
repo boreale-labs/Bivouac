@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fusa-gamepad",
+  "name": "FuSa GamePad",
+  "summary": "Turns the PSP into a USB controller",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 913590382,
+    "name": "andy-man/psp-fusa-gamepad"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "fusagamepad_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

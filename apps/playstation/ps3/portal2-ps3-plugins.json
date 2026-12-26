@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "portal2-ps3-plugins",
+  "name": "Portal 2 plugins",
+  "summary": "Plugins for the PS3 version of Portal 2",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 727697741,
+    "name": "SourceSPMP/PS3Plugins"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PortalPlugin_*z",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "The PS3 version of Portal 2",
+  "reviewed": "2026-12-25"
+}

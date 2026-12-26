@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ultra-checkers",
+  "name": "Checkers",
+  "summary": "3D checkers for two players, on one console or over Wi-Fi",
+  "category": "games",
+  "purposes": [
+    "strategy-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 916940596,
+    "name": "jeandrek/ultra-crossplatform-checkers"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "checkers-*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "despertar-del-cementerio",
+  "name": "Despertar del Cementerio",
+  "summary": "Repairs a PSP that no longer starts",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler",
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1061958995,
+    "name": "PSP-Arkfive/Despertar-Del-Cementerio"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DC*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Pandora battery and a memory card prepared for it",
+  "unlocks": true,
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-25"
+}

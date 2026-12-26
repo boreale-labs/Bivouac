@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspgobtcontrollers",
+  "name": "PSPGoBT",
+  "summary": "Plays the PSP Go with a DualSense controller, over Bluetooth",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1440162129,
+    "name": "z2442/pspgobtcontrollers"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspgobt_probe.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP Go",
+  "reviewed": "2026-12-25"
+}

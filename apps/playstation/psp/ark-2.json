@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ark-2",
+  "name": "ARK-2",
+  "summary": "Custom firmware for the PSP inside a PS Vita, kept for its history",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 504817777,
+    "name": "PSP-Archive/ARK-2"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FW360_ARK_AUTOBOOT.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PS Vita on an old system",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

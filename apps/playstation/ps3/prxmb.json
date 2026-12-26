@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "prxmb",
+  "name": "PRXMB",
+  "summary": "Lets plugins add their own actions to the home menu",
+  "category": "system",
+  "purposes": [
+    "system-libraries",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 84394110,
+    "name": "jjolano/prxmb"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "prxmb.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

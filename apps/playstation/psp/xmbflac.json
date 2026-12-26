@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xmbflac",
+  "name": "XMBflac",
+  "summary": "Plays FLAC music in the PSP's own music menu",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1474454558,
+    "name": "anxoCastro/XMBflac"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "xmbflac-v*-release.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "ARK-4",
+  "reviewed": "2026-12-25"
+}

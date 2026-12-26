@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "acidps3-store",
+  "name": "AcidPS3 Store",
+  "summary": "Store of free homebrew for the PS3",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1288063560,
+    "name": "AcidPS3-Project/AcidPS3-Store"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "AcidPS3-Store.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "synthracer-3000",
+  "name": "Synthracer 3000",
+  "summary": "Drives into the sunset to the user's own music",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1478695604,
+    "name": "Diego-Guerra/Synthracer-3000"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Synthracer3000-V*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

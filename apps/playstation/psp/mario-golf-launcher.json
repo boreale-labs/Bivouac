@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mario-golf-launcher",
+  "name": "Mario Golf: Advance Tour launcher",
+  "summary": "Opens Mario Golf: Advance Tour alone, from the user's own copy",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1487506042,
+    "name": "kitrift/mario-golf-launcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MarioGolf-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game Mario Golf: Advance Tour",
+  "reviewed": "2026-12-25"
+}

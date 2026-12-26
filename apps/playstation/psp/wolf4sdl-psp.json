@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wolf4sdl-psp",
+  "name": "Wolf4SDL PSP",
+  "summary": "Port of Wolfenstein 3D, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1294102425,
+    "name": "Wolf3s/Wolf4SDL-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Wolf4SDL-PSP.V*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Wolfenstein 3D",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

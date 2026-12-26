@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "go-listen",
+  "name": "Go!Listen",
+  "summary": "Plays music over a game",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1128486762,
+    "name": "RegularRabbit05/GoListen-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GO_LISTEN.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

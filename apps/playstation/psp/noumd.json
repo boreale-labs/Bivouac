@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "noumd",
+  "name": "NoUMD",
+  "summary": "Turns the disc drive off",
+  "category": "system",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 750432993,
+    "name": "catmagicspell/noumd"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "noumd.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

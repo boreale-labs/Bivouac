@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ps3-wifi-dongle",
+  "name": "PS3 WiFi Dongle",
+  "summary": "Connects the console with a USB Wi-Fi key instead of its own Wi-Fi",
+  "category": "system",
+  "repository": {
+    "id": 1504649471,
+    "name": "MrPrinceYL/PS3-WiFi-Dongle"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3_USB_WiFi_Driver_App_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A USB Wi-Fi key with an RT5370 or RTL8192CU chip",
+  "reviewed": "2026-12-25"
+}

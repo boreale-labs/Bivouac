@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ptwitch-native",
+  "name": "PTwitch Native",
+  "summary": "Watches Twitch live streams over Wi-Fi",
+  "category": "media",
+  "purposes": [
+    "live-broadcast"
+  ],
+  "repository": {
+    "id": 1454448685,
+    "name": "Vilusia/PTwitch-Native"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PTwitch-native-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

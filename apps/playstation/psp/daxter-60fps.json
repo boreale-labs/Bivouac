@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "daxter-60fps",
+  "name": "Daxter 60 FPS",
+  "summary": "Makes Daxter move twice as smoothly",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1509558495,
+    "name": "tedy740/Daxter-60FPS"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Daxter-60FPS-*9Full-Public-Beta.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The PSP game Daxter, and ARK-5",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "game-volume-psp",
+  "name": "game_volume",
+  "summary": "Gives finer volume levels in games",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1117495314,
+    "name": "PSP-Archive/game_volume"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GAME_VOLUME.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

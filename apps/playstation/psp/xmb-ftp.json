@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "xmb-ftp",
+  "name": "xmb-ftp",
+  "summary": "Opens the memory card to a computer over FTP, from the menu",
+  "category": "files",
+  "purposes": [
+    "ftp-server",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1489197831,
+    "name": "skoomzi/xmb-ftp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspftpd.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK custom firmware 6.61",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nebulega",
+  "name": "Nebulega",
+  "summary": "Port of Super Mario Galaxy, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1475410450,
+    "name": "Gadega/Nebulega"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Nebulega.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Wii disc of Super Mario Galaxy",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

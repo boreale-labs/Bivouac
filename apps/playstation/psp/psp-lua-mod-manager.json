@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-lua-mod-manager",
+  "name": "PSP Lua Mod Manager",
+  "summary": "Runs mods written in Lua inside a game",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "programming"
+  ],
+  "repository": {
+    "id": 1359198250,
+    "name": "pggkun/psp_lua_mod_manager"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp_lua_mod_manager.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

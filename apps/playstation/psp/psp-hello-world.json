@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-hello-world",
+  "name": "PSP Hello World",
+  "summary": "Smallest program one can write for the console",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 346481078,
+    "name": "NinjaWeedle/PSP-Hello-World"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Oxiti8.PSP-Hello-World.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

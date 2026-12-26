@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-remote-3dprint",
+  "name": "PSP Remote 3DPrint",
+  "summary": "Controls a 3D printer over Wi-Fi",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1447531735,
+    "name": "SoniBfly/PSP-Remote-3DPrint"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-remote.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A 3D printer with MKS WiFi",
+  "reviewed": "2026-12-25"
+}

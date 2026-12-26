@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps3hddtool",
+  "name": "PS3 HDD Tool",
+  "summary": "Reads and changes the PS3's hard drive, on a computer",
+  "repository": {
+    "id": 1187139570,
+    "name": "Pheeeeenom/PS3HDDTool"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PS3HddTool-win-x64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "PS3HddTool-osx-arm64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PS3HddTool-linux-x64.zip"
+    }
+  ],
+  "needs": "The console's own key",
+  "reviewed": "2026-12-25"
+}

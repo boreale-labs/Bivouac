@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bounce-back-psp",
+  "name": "Bounce Back",
+  "summary": "Port of the second red ball game of Nokia phones, from the user's own file",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1138214843,
+    "name": "amdray/bounce_back"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BounceBack-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Java game Bounce Back, from 2004",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

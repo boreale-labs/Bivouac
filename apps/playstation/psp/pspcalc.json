@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspcalc",
+  "name": "PSPCalc",
+  "summary": "Calculator used with the buttons or the stick",
+  "category": "system",
+  "purposes": [
+    "calculator"
+  ],
+  "repository": {
+    "id": 1402993300,
+    "name": "Mcigarettes/PSPCalc"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

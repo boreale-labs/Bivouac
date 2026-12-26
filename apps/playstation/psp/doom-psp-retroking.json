@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doom-psp-retroking",
+  "name": "DOOM for PSP",
+  "summary": "Plays the DOOM games from the user's own files, alone or online",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1489112509,
+    "name": "RetroKingArthur/doom-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DOOM-for-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of a DOOM game, or of Freedoom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

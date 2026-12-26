@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-fusa-sd",
+  "name": "FuSa SD",
+  "summary": "Shows every game on a television, filling the screen",
+  "category": "system",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 661117537,
+    "name": "andy-man/psp-fusa-sd"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "FuSa_SD_v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The PSP's television cable",
+  "reviewed": "2026-12-25"
+}

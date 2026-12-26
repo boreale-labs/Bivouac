@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-bluetooth-audio-mod",
+  "name": "PSP Bluetooth Audio Mod",
+  "summary": "Drives a Bluetooth sound module fitted inside the console",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1376503804,
+    "name": "denisuntila/uart-bluetooth-mod-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "bt_test.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A KCX_BT_EMITTER module soldered in the console",
+  "reviewed": "2026-12-25"
+}

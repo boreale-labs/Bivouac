@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prxshot-phat",
+  "name": "prxshot",
+  "summary": "Saves pictures of games to the memory card, on every PSP",
+  "category": "media",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1276349356,
+    "name": "metapnant/prxshot-phat"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "prxshot.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

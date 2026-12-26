@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psp-navidrome",
+  "name": "PSP Navidrome",
+  "summary": "Plays the music of a Navidrome server, at home or away",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1312042773,
+    "name": "WahedCitroen/PSP_Navidrome"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-navidrome-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Navidrome server",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "crispycell",
+  "name": "CrispyCell",
+  "summary": "Plays Doom, Heretic, Hexen and Strife from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1376639817,
+    "name": "stingziz0u/crispycell"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CrispyDoom-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of one of these games, or of Freedoom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

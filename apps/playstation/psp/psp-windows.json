@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-windows",
+  "name": "Windows for PSP",
+  "summary": "Prepares old Windows versions to start on the PSP",
+  "category": "emulators",
+  "purposes": [
+    "windows"
+  ],
+  "repository": {
+    "id": 674776741,
+    "name": "futureg1rl/psp-windows"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "release_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The user's own copy of Windows 3.1, 95 or 98",
+  "reviewed": "2026-12-25"
+}

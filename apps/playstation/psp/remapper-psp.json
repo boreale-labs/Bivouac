@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "remapper-psp",
+  "name": "Remapper",
+  "summary": "Changes what each button does, game by game",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1482956017,
+    "name": "light-freeze/Remapper-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Remapper-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "ARK-4 or ARK-5",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vshbgm",
+  "name": "vshbgm",
+  "summary": "Plays a tune in the console's menu",
+  "category": "themes",
+  "purposes": [
+    "home-themes",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1113422062,
+    "name": "PSP-Archive/vshbgm"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "vshbgm.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

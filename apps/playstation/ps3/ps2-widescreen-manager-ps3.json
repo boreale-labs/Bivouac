@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ps2-widescreen-manager-ps3",
+  "name": "PS2 Widescreen Manager",
+  "summary": "Makes the user's own copies of PS2 games fill a wide screen",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1466453116,
+    "name": "fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps2-widescreen-manager-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

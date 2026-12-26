@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "snoot-game-psp",
+  "name": "Snoot Game",
+  "summary": "Spanish port of the free fan visual novel Snoot Game",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1446585272,
+    "name": "FranciscoCV2707/snoot-game-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SnootGame-PSP-PSPGo-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

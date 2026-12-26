@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vcs-rainbomizer",
+  "name": "VCS Rainbomizer",
+  "summary": "Mixes up the cars, people and missions of Vice City Stories",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 812260633,
+    "name": "Parik27/VCS.Rainbomizer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "VCS.Rainbomizer.*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The PSP game Grand Theft Auto: Vice City Stories",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3ntfs",
+  "name": "ps3ntfs",
+  "summary": "Lets other programs read NTFS drives",
+  "category": "files",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 85248971,
+    "name": "jjolano/ps3ntfs"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3ntfs.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

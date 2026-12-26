@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "remotejoy-minus",
+  "name": "remotejoy-minus",
+  "summary": "Plays the PSP with a controller, through a small board",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1236056698,
+    "name": "SourceK78/remotejoy-minus"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "remotejoy-minus.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A Raspberry Pi Pico 2 W or an RP2040-Zero board",
+  "reviewed": "2026-12-25"
+}

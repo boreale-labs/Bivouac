@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "movebeat-ps3",
+  "name": "MoveBeat",
+  "summary": "Cuts blocks to the music with two PS Move controllers",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1416970562,
+    "name": "Sessim/movebeat-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "movebeat.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Two PS Move controllers and a PlayStation Eye",
+  "reviewed": "2026-12-25"
+}

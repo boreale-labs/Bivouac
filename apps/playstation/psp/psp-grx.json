@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-grx",
+  "name": "PSP-GRX",
+  "summary": "Small game that moves sideways",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 306758186,
+    "name": "DiogoOliveiraReis/PSP-GRX"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-GRX.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

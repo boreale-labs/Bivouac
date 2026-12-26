@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspkit-usbnet",
+  "name": "pspkit usbnet",
+  "summary": "Puts the console online through a computer's USB port",
+  "category": "network",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1405571031,
+    "name": "chriopter/pspkit-usbnet"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "usbnet.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

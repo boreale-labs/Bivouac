@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3xpad-switch-pro",
+  "name": "ps3xpad for Switch Pro",
+  "summary": "Plays the PS3 with a Switch Pro Controller",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1457548203,
+    "name": "nopeman321/ps3xpad-switch-pro-fix"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "xpad.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

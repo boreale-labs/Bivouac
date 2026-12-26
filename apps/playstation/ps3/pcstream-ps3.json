@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pcstream-ps3",
+  "name": "PCStream PS3",
+  "summary": "Plays the games of a computer that runs Sunshine",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1473588416,
+    "name": "richard1222/PCStream-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PCStream-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A computer with Sunshine",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xashps3",
+  "name": "xashPS3",
+  "summary": "Port of Half-Life and of its expansions, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1299698762,
+    "name": "Mayo1970/xash3d-fwgs"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "valve.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of Half-Life",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

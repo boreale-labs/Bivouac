@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "melee-ps3",
+  "name": "Melee PS3",
+  "summary": "Port of Super Smash Bros. Melee, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1443154111,
+    "name": "Mayo1970/melee-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "melee.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The American GameCube disc of Super Smash Bros. Melee",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

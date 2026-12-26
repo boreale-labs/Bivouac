@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ingame-timecounter-psp",
+  "name": "Ingame Time Counter",
+  "summary": "Counts the time spent in each game",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1312723650,
+    "name": "stepigor/ingame_timecounter_psp_plugin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ingame_timecounter_game.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

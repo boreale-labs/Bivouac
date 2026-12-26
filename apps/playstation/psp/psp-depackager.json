@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-depackager",
+  "name": "PSP Depackager",
+  "summary": "Installs the packages of the user's own purchases",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 537758928,
+    "name": "PSP-Archive/PSP-depackager"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP.depackager.v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-rin-rewind",
+  "name": "RIN with rewind",
+  "summary": "Game Boy emulator that can go back in time",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 144615614,
+    "name": "mbarczak/psp_rin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RIN_*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

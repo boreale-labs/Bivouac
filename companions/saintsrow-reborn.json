@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "saintsrow-reborn",
+  "name": "Saints Row Reborn",
+  "summary": "Brings back the sharing of characters of Saints Row on the PS3",
+  "repository": {
+    "id": 1431484373,
+    "name": "adamstark1/SaintsRow-Reborn-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SaintsRow-Reborn-Windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "SaintsRow-Reborn-Mac-Silicon.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

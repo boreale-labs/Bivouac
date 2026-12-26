@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nami-ps3",
+  "name": "Nami",
+  "summary": "Finds and plays anime from streaming sites",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1442349422,
+    "name": "razziedazzel/nami-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Nami-PS3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "others"
+  ],
+  "reviewed": "2026-12-25"
+}

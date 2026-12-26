@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "respira-psp",
+  "name": "Respira PSP",
+  "summary": "Guides slow breathing, in Spanish",
+  "category": "system",
+  "purposes": [
+    "timer"
+  ],
+  "repository": {
+    "id": 1504384647,
+    "name": "psicalberto/respira-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RespiraPSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

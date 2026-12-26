@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "outrun-psp",
+  "name": "OutRun for PSP",
+  "summary": "Rewritten engine for the arcade game OutRun, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1508928630,
+    "name": "fraaaaa4/outrun-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of the arcade game OutRun",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

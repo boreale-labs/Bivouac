@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pspai",
+  "name": "PSPAI",
+  "summary": "Chats with a language model over Wi-Fi",
+  "category": "network",
+  "purposes": [
+    "language-model",
+    "chat"
+  ],
+  "repository": {
+    "id": 1417594495,
+    "name": "kylepiupiu/PSPAI"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPAI_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "An account with a language model service",
+  "reviewed": "2026-12-25"
+}

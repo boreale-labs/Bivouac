@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gtapsp-ohko",
+  "name": "GTA PSP OHKO",
+  "summary": "Makes one hit fatal in the two Grand Theft Auto Stories games",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 776191551,
+    "name": "daniemun/GTAPSP-OHKO"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GTAPSPOHKO.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "Grand Theft Auto: Liberty City Stories or Vice City Stories",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "psp-bluetooth-techdemo",
+  "name": "PSP Bluetooth TechDemo",
+  "summary": "Tests a Bluetooth part added to the PSP",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers",
+    "demo"
+  ],
+  "repository": {
+    "id": 1061047577,
+    "name": "ste2425/PSP-Bluetooth-TechDemo"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPBluetoothTechDemo.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP-Bluetooth board built into the console",
+  "reviewed": "2026-12-25"
+}

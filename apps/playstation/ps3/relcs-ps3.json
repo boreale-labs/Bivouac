@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "relcs-ps3",
+  "name": "reLCS PS3",
+  "summary": "Port of GTA: Liberty City Stories, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1436371032,
+    "name": "stingziz0u/reLCS-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "res-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of GTA: Liberty City Stories",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

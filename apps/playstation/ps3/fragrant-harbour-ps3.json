@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fragrant-harbour-ps3",
+  "name": "Fragrant Harbour Project",
+  "summary": "Remake of the strange Hong Kong 97",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1393593563,
+    "name": "AcidGunner/FragrantHarbourProject"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "FragrantHarbourProject.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

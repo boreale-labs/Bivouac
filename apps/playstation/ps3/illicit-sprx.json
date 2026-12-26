@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "illicit-sprx",
+  "name": "iLLiCiT SPRX",
+  "summary": "Mod menu for Grand Theft Auto V",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 55283057,
+    "name": "esc0rtd3w/illicit-sprx"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "iLLiCiT_*_OLD_*.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "The European disc version of Grand Theft Auto V",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspident-yoti",
+  "name": "pspIdent",
+  "summary": "Tells the exact model of the PSP",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 637185459,
+    "name": "Yoti/psp_pspident"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspIdent_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

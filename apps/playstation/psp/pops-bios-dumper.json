@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pops-bios-dumper",
+  "name": "POPS BIOS Dumper",
+  "summary": "Copies the PlayStation program the console carries to the memory card",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 24278918,
+    "name": "173210/pops_bios_dumper"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

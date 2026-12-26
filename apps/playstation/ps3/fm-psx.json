@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fm-psx",
+  "name": "fm-psx",
+  "summary": "Copies files between the disk, USB drives and the network, on two panels",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 239608200,
+    "name": "lmirel/fm_psx"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "sfm_ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

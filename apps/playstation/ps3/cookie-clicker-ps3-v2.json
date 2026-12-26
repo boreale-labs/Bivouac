@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "cookie-clicker-ps3-v2",
+  "name": "Cookie Clicker PS3 v2",
+  "summary": "Bakes cookies one press at a time, in a second version",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1433595465,
+    "name": "IvanPashaev/cookie-clicker-ps3-v2"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "cookie-clicker-ps3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

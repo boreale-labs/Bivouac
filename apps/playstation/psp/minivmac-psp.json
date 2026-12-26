@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "minivmac-psp",
+  "name": "Mini vMac for PSP",
+  "summary": "Emulator of the first Macintosh computers",
+  "category": "emulators",
+  "repository": {
+    "id": 1288063244,
+    "name": "andersthuesen/minivmac-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Macintosh's own system file, vMac.ROM",
+  "reviewed": "2026-12-25"
+}

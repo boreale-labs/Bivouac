@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sunshine-ps3",
+  "name": "Super Mario Sunshine for PS3",
+  "summary": "Port of Super Mario Sunshine, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1507716977,
+    "name": "jpolo1224/sunshine-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "sunshine-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The GameCube disc of Super Mario Sunshine",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

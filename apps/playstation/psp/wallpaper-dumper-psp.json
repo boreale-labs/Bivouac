@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wallpaper-dumper-psp",
+  "name": "Wallpaper Dumper",
+  "summary": "Saves the picture shown behind the home menu",
+  "category": "themes",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 757462179,
+    "name": "krazynez/wallpaper_dumper"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Wallpaper_Dumper.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3-cd-info-plugin",
+  "name": "PS3 CD Info Plugin",
+  "summary": "Shows the names of the album and tracks of an audio CD on the home menu",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1219423705,
+    "name": "A1lEyesOnMe/PS3CDinfoPulgins"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3_cd_info_plugin.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp2048-shadowinflight",
+  "name": "PSP 2048",
+  "summary": "Slide the numbers together until 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1403107709,
+    "name": "ShadowinFlight/PSP2048"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp2048.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

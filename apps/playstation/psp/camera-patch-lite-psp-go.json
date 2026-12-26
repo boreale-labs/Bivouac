@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "camera-patch-lite-psp-go",
+  "name": "Camera Patch Lite PSP Go",
+  "summary": "Uses the second stick of a DualShock 3 in some games",
+  "category": "mods",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 89498593,
+    "name": "rereprep/Camera-Patch-Lite-PSP-Go"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "camera_patch_lite_psp_go.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP Go and a DualShock 3",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3gud-3mam",
+  "name": "ps3gud",
+  "summary": "Downloads the official updates of PS3 games, from a computer",
+  "repository": {
+    "id": 431422644,
+    "name": "3mam/ps3gud"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3gud-win.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ps3gud-linux.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

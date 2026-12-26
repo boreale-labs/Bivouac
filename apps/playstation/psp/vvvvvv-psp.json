@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vvvvvv-psp",
+  "name": "VVVVVV PSP",
+  "summary": "Port of VVVVVV, from the code its author published",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 328472165,
+    "name": "isaaclo123/VVVVVV_psp_sdl1"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The user's own copy of VVVVVV",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

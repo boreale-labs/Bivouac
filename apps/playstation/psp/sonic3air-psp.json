@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sonic3air-psp",
+  "name": "Sonic 3 A.I.R. for PSP",
+  "summary": "Rebuilt version of Sonic 3 & Knuckles, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1460723169,
+    "name": "MDashK/sonic3air-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Sonic3AIR-PSP_release.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Mega Drive game Sonic 3 & Knuckles",
+  "warns": [
+    "game",
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

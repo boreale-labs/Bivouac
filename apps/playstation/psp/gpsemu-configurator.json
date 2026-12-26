@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gpsemu-configurator",
+  "name": "GPSemu Configurator",
+  "summary": "Sets the place that the GPSemu plugin gives to the console",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1254647619,
+    "name": "RegularRabbit05/GPSemu-Configurator"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The GPSemu plugin",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "demonsave-ps3",
+  "name": "DemonSave PS3",
+  "summary": "Changes the saves of Demon's Souls",
+  "repository": {
+    "id": 1321035636,
+    "name": "jij3x/DemonSave-PS3"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "macos-DemonSave-PS3.app.zip"
+    },
+    {
+      "runs_on": "web",
+      "file": "browser-demonsave_ps3_html.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

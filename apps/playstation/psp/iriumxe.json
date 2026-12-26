@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "iriumxe",
+  "name": "IriumXE",
+  "summary": "Manages files and changes text files",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1487577094,
+    "name": "RenCupDotDev/IriumXE"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "IriumXE-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

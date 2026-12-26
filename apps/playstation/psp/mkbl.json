@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mkbl",
+  "name": "Black List Maker",
+  "summary": "Makes the list of functions that a homebrew loader must avoid",
+  "category": "system",
+  "purposes": [
+    "programming"
+  ],
+  "repository": {
+    "id": 18958846,
+    "name": "173210/mkbl"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

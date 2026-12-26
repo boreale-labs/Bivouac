@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ptube-native",
+  "name": "PTube Native",
+  "summary": "Finds and plays YouTube videos",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1452058402,
+    "name": "Vilusia/PTube-Native"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PTube-native-build*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

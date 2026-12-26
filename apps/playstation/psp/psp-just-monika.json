@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp-just-monika",
+  "name": "Just Monika",
+  "summary": "Short scene with a character of Doki Doki Literature Club",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 266006005,
+    "name": "IridescentRose/PSP-Just-Monika"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-Just-Monika.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

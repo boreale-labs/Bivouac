@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "duskdega",
+  "name": "Duskdega",
+  "summary": "Port of Twilight Princess, at an early stage, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1475342078,
+    "name": "Gadega/duskdega"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Duskdega.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The GameCube disc of The Legend of Zelda: Twilight Princess",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

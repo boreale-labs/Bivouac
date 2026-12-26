@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ultimate-vsh-menu-revised",
+  "name": "Ultimate VSH Menu Revised",
+  "summary": "Opens a menu of settings over the home menu",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 104631009,
+    "name": "theheroGAC/Ultimate-VSH-Menu-Revised"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "UltimateVSHMenuRevised.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pkgi-ps3",
+  "name": "PKGi PS3",
+  "summary": "Downloads and installs packages, from lists the user adds",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 225931251,
+    "name": "bucanero/pkgi-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "pkgi-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

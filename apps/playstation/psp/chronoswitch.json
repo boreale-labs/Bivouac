@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chronoswitch",
+  "name": "ChronoSwitch",
+  "summary": "Goes back to an older system version",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 910053140,
+    "name": "PSP-Archive/Chronoswitch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "ChronoSwitch.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "A wrong system version can leave the console unable to start.",
+  "reviewed": "2026-12-25"
+}

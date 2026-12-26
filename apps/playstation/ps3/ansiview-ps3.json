@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ansiview-ps3",
+  "name": "ANSi View",
+  "summary": "Shows drawings made of characters, ANSI and ASCII",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 261562716,
+    "name": "bucanero/ansiview-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ansiview-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

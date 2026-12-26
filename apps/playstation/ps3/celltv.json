@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "celltv",
+  "name": "CellTV",
+  "summary": "Plays live TV from the lists the user adds",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1509445111,
+    "name": "icyreimu/CellTV"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CellTV.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-25"
+}

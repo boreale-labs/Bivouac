@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp-debug-bridge",
+  "name": "PSP Debug Bridge",
+  "summary": "Lets a computer control the PSP over Wi-Fi or USB",
+  "category": "network",
+  "purposes": [
+    "remote-shell",
+    "file-transfer",
+    "programming"
+  ],
+  "repository": {
+    "id": 1494501860,
+    "name": "Solomag/psp-debug-bridge"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspdb-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A computer with its tool",
+  "reviewed": "2026-12-25"
+}

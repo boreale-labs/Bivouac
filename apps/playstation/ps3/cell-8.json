@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cell-8",
+  "name": "CELL-8",
+  "summary": "CHIP-8 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 1359237377,
+    "name": "ryanradder11/CELL-8"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Cell-8.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

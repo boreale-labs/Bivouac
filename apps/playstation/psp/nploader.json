@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nploader",
+  "name": "nploader",
+  "summary": "Loads the added content of games",
+  "category": "mods",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 50851160,
+    "name": "codestation/nploader"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "nploader-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "messenger-psp-stoat",
+  "name": "Messenger for PSP",
+  "summary": "Chats on a Stoat server kept by its user",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1450259533,
+    "name": "stepigor/messenger_psp_client"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Messenger-*-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Stoat server",
+  "reviewed": "2026-12-25"
+}

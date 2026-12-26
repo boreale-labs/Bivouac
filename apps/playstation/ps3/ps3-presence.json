@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3-presence",
+  "name": "PS3 Presence",
+  "summary": "Shows the game being played on the user's Discord profile",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1359445049,
+    "name": "Nyxnix/ps3-presence"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3-presence-v*-binaries.zip",
+      "kind": "sprx"
+    }
+  ],
+  "know": "Discord does not allow this way in, says its author, and may close an account.",
+  "reviewed": "2026-12-25"
+}

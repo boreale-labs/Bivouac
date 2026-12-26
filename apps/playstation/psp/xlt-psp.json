@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xlt-psp",
+  "name": "XLT",
+  "summary": "Starts games and homebrew",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1448919595,
+    "name": "boubounokefalos/xlt"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "XLT-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "ARK-4 or ARK-5",
+  "reviewed": "2026-12-25"
+}

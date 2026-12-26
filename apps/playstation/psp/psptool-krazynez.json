@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psptool-krazynez",
+  "name": "PSP Tool",
+  "summary": "Prepares batteries and memory cards that repair a PSP",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 791869588,
+    "name": "krazynez/psptool"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psptool.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "A wrong use can leave the battery or the console unable to start.",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "animal-crossing-ps3",
+  "name": "Animal Crossing for PS3",
+  "summary": "Builds a PS3 version of Animal Crossing from the user's own discs",
+  "repository": {
+    "id": 1225561952,
+    "name": "EstudioCases/Animal-Crossing-Ps3-Port"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "EstudioCases-ACGC-PS3-*-Windows-x64.zip"
+    }
+  ],
+  "needs": "The American and European GameCube discs of Animal Crossing",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

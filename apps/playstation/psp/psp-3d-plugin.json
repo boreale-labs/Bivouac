@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-3d-plugin",
+  "name": "PSP 3D Plugin",
+  "summary": "Shows games in 3D, seen through red and blue glasses",
+  "category": "overlays",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 672035246,
+    "name": "Mik-el/PSP_3D_Plugin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_3D_Plugin_Install_for_PSP_v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "Red and blue 3D glasses",
+  "reviewed": "2026-12-25"
+}

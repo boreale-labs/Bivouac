@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "2048psp-violinmelody",
+  "name": "2048 for PSP",
+  "summary": "Slide the numbers together until 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1371399033,
+    "name": "violinmelody/2048PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

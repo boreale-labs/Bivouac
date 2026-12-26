@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-mame4all",
+  "name": "PSP MAME4ALL",
+  "summary": "Emulator of arcade machines",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 325648135,
+    "name": "PSP-Archive/PSP-MAME4ALL"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_MAME4ALL_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

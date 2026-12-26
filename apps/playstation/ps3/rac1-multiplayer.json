@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rac1-multiplayer",
+  "name": "Ratchet & Clank multiplayer",
+  "summary": "Lets several people play the first Ratchet & Clank together",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "local-play"
+  ],
+  "repository": {
+    "id": 565151507,
+    "name": "bordplate/rac1-multiplayer"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "BDUPS3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The PS3 version of Ratchet & Clank",
+  "reviewed": "2026-12-25"
+}

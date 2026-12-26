@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "daft-energy",
+  "name": "Daft Energy",
+  "summary": "Small game about a robot of a music duo",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 189889962,
+    "name": "team-zenyth/Daft-Energy"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Daft.Energy.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

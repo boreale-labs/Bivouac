@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wagic-wth-woth",
+  "name": "Wagic: War of the Homebrew",
+  "summary": "Trading card game against the computer",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 362518792,
+    "name": "zie87/wth_woth"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "WtH_WotH_0000_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dualshock-tester",
+  "name": "Dualshock Tester",
+  "summary": "Tests a controller the way games see it",
+  "category": "controllers",
+  "purposes": [
+    "controller-tester"
+  ],
+  "repository": {
+    "id": 1505815956,
+    "name": "adlak00/dualshock-tester"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "dualshock-tester.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

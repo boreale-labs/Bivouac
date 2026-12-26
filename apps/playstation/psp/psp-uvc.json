@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-uvc",
+  "name": "PSP UVC",
+  "summary": "Shows the console's screen on a computer over USB, as a webcam",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 298899437,
+    "name": "xerpi/psp-uvc-usb-video-class"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "uvc.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

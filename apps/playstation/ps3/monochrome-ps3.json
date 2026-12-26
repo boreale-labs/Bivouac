@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "monochrome-ps3",
+  "name": "Monochrome PS3",
+  "summary": "Plays music from the Monochrome service, without loss",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1423783504,
+    "name": "nopeman321/monochrome-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

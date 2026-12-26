@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-msiddump",
+  "name": "MSID Dumper",
+  "summary": "Saves the number of a memory card",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 263080598,
+    "name": "Yoti/psp_msiddump"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "CrdDmp31.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sudokustack",
+  "name": "SudokuSTACK",
+  "summary": "Starts homebrew through a saved game of a Sudoku",
+  "category": "system",
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 182603559,
+    "name": "ChampionLeake/SudokuSTACK"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SudokuStack-v*.zip",
+      "kind": "data"
+    }
+  ],
+  "needs": "The PSP game Carol Vorderman's Sudoku",
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

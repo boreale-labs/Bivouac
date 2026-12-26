@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "doodlebob-ps3",
+  "name": "DoodleBob and the Magic Pencil",
+  "summary": "Port of a free fan game about SpongeBob's drawing",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1252534490,
+    "name": "AcidPS3-Project/DoodleBob-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "DoodleBob-PS3-Port.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "phantomkingdom",
+  "name": "PhantomKingdom",
+  "summary": "New engine for the N-Gage game Pocket Kingdom, playable online again",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1467771225,
+    "name": "ngagesdk/PhantomKingdom"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PhantomKingdom-PSP.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "vita",
+      "file": "PhantomKingdom-PSVita.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "PhantomKingdom.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "The files of Pocket Kingdom: Own the World",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

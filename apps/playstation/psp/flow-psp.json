@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flow-psp",
+  "name": "Flow",
+  "summary": "Web browser that draws pages on the console itself",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1403461749,
+    "name": "KKaramaligkas/Flow"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Flow.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

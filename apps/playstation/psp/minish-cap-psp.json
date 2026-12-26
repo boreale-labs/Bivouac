@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "minish-cap-psp",
+  "name": "The Minish Cap for PSP",
+  "summary": "Rebuilt version of The Minish Cap, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1504543404,
+    "name": "Linkyrex/minish-cap-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "minish-cap-psp-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Game Boy Advance game The Legend of Zelda: The Minish Cap",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-projector",
+  "name": "PSP Projector",
+  "summary": "Shows the console's picture and sound on a computer over USB",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1500016423,
+    "name": "ryukinouu/PSP-Projector"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-projector.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-25"
+}

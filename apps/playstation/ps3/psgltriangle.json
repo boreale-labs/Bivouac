@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psgltriangle",
+  "name": "PSGLTriangle",
+  "summary": "Draws one triangle, to learn how the console works",
+  "category": "media",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 924942135,
+    "name": "RedLinesNT/PSGLTriangle"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PSGLTriangleRelease.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

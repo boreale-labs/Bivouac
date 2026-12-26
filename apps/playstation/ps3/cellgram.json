@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cellgram",
+  "name": "CellGram",
+  "summary": "Reads and writes Telegram messages",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1509050497,
+    "name": "AcidGunner/CellGram"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "CellGram.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Telegram account",
+  "reviewed": "2026-12-25"
+}

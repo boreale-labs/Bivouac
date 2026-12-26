@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gh-101",
+  "name": "GH-1.01",
+  "summary": "Home screen in the style of the PS5",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1469605475,
+    "name": "gothhg0d/GH-1.01"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The ARK-4 custom firmware and a PSP-3000",
+  "reviewed": "2026-12-25"
+}

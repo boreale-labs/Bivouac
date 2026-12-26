@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dsonpsp-mod",
+  "name": "DSonPSP mod",
+  "summary": "Nintendo DS emulator, at an early stage",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 389132753,
+    "name": "PSP-Archive/DSonPSP-mod"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "DSONPSP.mod.by.RNB_PSP.7z",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

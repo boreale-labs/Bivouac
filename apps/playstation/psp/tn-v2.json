@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tn-v2",
+  "name": "TN-V2",
+  "summary": "Opens the PSP to homebrew, after the TN system of old",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1458262773,
+    "name": "PSP-Arkfive/TN-V2"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "TN-V2.zip",
+      "kind": "data"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

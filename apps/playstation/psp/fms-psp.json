@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fms-psp",
+  "name": "fMSX for PSP",
+  "summary": "MSX emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 194478551,
+    "name": "8bitpsp/fms"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "fmsx-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

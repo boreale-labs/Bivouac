@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "skaffacast-ps3",
+  "name": "SkaffaCast PS3 Edition",
+  "summary": "Plays a computer's videos and music on the PS3",
+  "repository": {
+    "id": 1510431062,
+    "name": "WillemPlenter/SkaffaCast-PS3-Edition"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SkaffaCast-PS3-Edition-v*-Windows-x64.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

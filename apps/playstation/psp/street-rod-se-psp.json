@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "street-rod-se-psp",
+  "name": "Street Rod SE PSP",
+  "summary": "Port of Street Rod SE, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1466622585,
+    "name": "pc-master-sw/street-rod-se-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Street-Rod-SE-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of the DOS game Street Rod SE",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "retroshell-psp",
+  "name": "RetroShell",
+  "summary": "Sorts the user's old games by console and starts them",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "emulator-game-boy",
+    "emulator-nes"
+  ],
+  "repository": {
+    "id": 1319551097,
+    "name": "dadcapgamer/retroshellpsp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RetroShell-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps3-pkg-manager",
+  "name": "PKG Manager",
+  "summary": "Downloads and installs packages, from lists the user writes",
+  "category": "stores",
+  "purposes": [
+    "package-installer",
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1484026754,
+    "name": "HunterBowTen/ps3-pkg-manager"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-25"
+}

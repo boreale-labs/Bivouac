@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "spider-donut",
+  "name": "Spider Donut",
+  "summary": "Runs games made with GameMaker, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1301751018,
+    "name": "ext5demon/donut-spider"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "spider-donut-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of a GameMaker game",
+  "reviewed": "2026-12-25"
+}

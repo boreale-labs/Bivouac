@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "scratch-everywhere-ps3",
+  "name": "Scratch Everywhere! for PS3",
+  "summary": "Runs projects made with Scratch",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1504252651,
+    "name": "thegreykidd/scratch-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "scratch-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "auto-tv-out",
+  "name": "Auto Tv Out",
+  "summary": "Shows the console on the television as soon as the cable is plugged in",
+  "category": "system",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1433443530,
+    "name": "ste2425/Auto-Tv-Out"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "auto_tvout.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

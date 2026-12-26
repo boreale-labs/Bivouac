@@ -58,7 +58,7 @@ jobs:
           python3 tools/reread.py > changed
           mapfile -t ids < <({
             cat changed
-            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|handheld|life|notes|pictures|playstation|popularity|programs|quality|relations|reread|sheets|table|television|threads|vita|wii)\.py$'; then
+            if git diff --name-only HEAD^1 HEAD | grep -qE '^tools/(collect|content|github|handheld|life|notes|pictures|playstation|popularity|programs|ps3|psp|quality|relations|reread|sheets|table|television|threads|vita|wii)\.py$'; then
               find apps -name '*.json' -printf '%f\n' | while read -r name; do echo "$(sha256sum <<< "$name") $name"; done | sort | head -n 80 | sed 's/.* //'
             fi
           } | sed 's|.*/||; s/\.json$//' | sort -u)

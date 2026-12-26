@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psp-latro",
+  "name": "PSP-latro",
+  "summary": "Limited fan version of Balatro, the poker game",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1067800768,
+    "name": "GreenNinja2525/PSP-latro"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPalatro-build.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

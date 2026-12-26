@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "re3-ps3",
+  "name": "re3 PS3",
+  "summary": "Port of GTA III, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1404603714,
+    "name": "stingziz0u/re3-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "re3-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The PC files of GTA III",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "aglantha",
+  "name": "Aglantha",
+  "summary": "Plays the films and series of a Jellyfin server, at home or away",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player",
+    "vpn"
+  ],
+  "repository": {
+    "id": 1476677432,
+    "name": "gyenchev/aglantha"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "aglantha-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

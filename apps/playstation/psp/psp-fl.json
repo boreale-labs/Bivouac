@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "psp-fl",
+  "name": "PSP FL",
+  "summary": "Makes music with drums, a piano roll and instruments",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1500703170,
+    "name": "y2krazybeats/PSP-FL"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-FL-v*-PSP.zip",
+      "kind": "pbp"
+    },
+    {
+      "console": "vita",
+      "file": "PSP-FL-v*-PSVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

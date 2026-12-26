@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pocketsend-psp",
+  "name": "PocketSend PSP",
+  "summary": "Exchanges files with phones and computers that have LocalSend",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1432482327,
+    "name": "caesarium25/PocketSend-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PocketSend-PSP-*-install.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

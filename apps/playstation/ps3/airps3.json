@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "airps3",
+  "name": "AirPS3",
+  "summary": "Plays the music and the screen of an iPhone, over AirPlay",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1499208585,
+    "name": "crinjik727/AirPS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "airps3-*-experimental.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

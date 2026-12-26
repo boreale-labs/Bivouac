@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-idpsdump",
+  "name": "PSP IDPS Dumper",
+  "summary": "Saves the console's own identifier to a file",
+  "category": "files",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 42350405,
+    "name": "Yoti/psp_idpsdump"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_IDPS_Dumper_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

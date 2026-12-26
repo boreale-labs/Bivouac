@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "luaplayer-yulia",
+  "name": "LuaPlayer by YuliaTeam",
+  "summary": "Runs games and apps written in Lua",
+  "category": "games",
+  "purposes": [
+    "programming",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1126766270,
+    "name": "antim0118/LuaPlayer-by-YuliaTeam"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

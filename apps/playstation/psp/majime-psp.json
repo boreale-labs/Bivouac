@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "majime-psp",
+  "name": "Majime",
+  "summary": "Learns words with cards shown again at the right time",
+  "category": "media",
+  "purposes": [
+    "dictionary",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1507428874,
+    "name": "mitsuaki-41/Majime"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Majime-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

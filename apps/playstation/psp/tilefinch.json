@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tilefinch",
+  "name": "Tilefinch",
+  "summary": "Web browser that runs pages, scripts and video on the console itself",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1303476280,
+    "name": "stjanovitz/tilefinch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "tilefinch-v*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

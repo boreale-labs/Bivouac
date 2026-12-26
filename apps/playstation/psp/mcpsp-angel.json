@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mcpsp-angel",
+  "name": "MCPSP",
+  "summary": "Continued version of Minecraft PE for PSP",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1433720755,
+    "name": "angeljesusespinozasampson-dotcom/MCPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MCPSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

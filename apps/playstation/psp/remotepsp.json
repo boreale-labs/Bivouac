@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "remotepsp",
+  "name": "RemotePSP",
+  "summary": "Shows the PSP on a computer's screen, over Wi-Fi",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1388322959,
+    "name": "noxxUY/RemotePSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "RemotePSP-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A Windows computer",
+  "reviewed": "2026-12-25"
+}

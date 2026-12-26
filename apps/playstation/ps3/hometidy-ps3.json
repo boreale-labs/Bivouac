@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hometidy-ps3",
+  "name": "HomeTidy",
+  "summary": "Sorts the list of games and marks those that are finished",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1458811233,
+    "name": "orenatobr/hometidy-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "hometidy_ps3_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "webMAN MOD",
+  "reviewed": "2026-12-25"
+}

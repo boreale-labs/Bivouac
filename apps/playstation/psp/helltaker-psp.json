@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "helltaker-psp",
+  "name": "Helltaker PSP",
+  "summary": "Fan remake of the free game Helltaker and of its bonus chapter",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1348602307,
+    "name": "surelynotvain/helltaker-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "HelltakerPSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

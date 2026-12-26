@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "opticraft-psp",
+  "name": "OptiCraft Heritage",
+  "summary": "Builds with blocks, as in the first versions of Minecraft",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1411221317,
+    "name": "Artiomwerty/OptiCraftHeritageEditionPSPWIPAISLOP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "OptiCraft-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-systemmonitor",
+  "name": "PSP SystemMonitor",
+  "summary": "Shows the battery, the memory and the speed of the console",
+  "category": "system",
+  "purposes": [
+    "system-monitor",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1318219041,
+    "name": "mikeleonkurowski1-png/PSP-SystemMonitor"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

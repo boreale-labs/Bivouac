@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pro-d",
+  "name": "PRO-D",
+  "summary": "Opens the PSP to homebrew, after the PRO system of old",
+  "category": "system",
+  "purposes": [
+    "custom-firmware"
+  ],
+  "repository": {
+    "id": 1382274835,
+    "name": "PSP-Arkfive/PRO-D"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PRO-D.zip",
+      "kind": "pbp"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

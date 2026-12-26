@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-manhuntunlock",
+  "name": "psp-manhuntunlock",
+  "summary": "Lets an early version of Manhunt 2 start",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 312659847,
+    "name": "Freakler/psp-manhuntunlock"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "manhuntunlock.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The early version of Manhunt 2, ULET-00726",
+  "reviewed": "2026-12-25"
+}

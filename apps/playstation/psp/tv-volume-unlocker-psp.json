@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tv-volume-unlocker-psp",
+  "name": "TV Volume Unlocker",
+  "summary": "Brings back the volume buttons on a television",
+  "category": "system",
+  "purposes": [
+    "volume",
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1330106898,
+    "name": "stepigor/tv_volume_unlocker_psp_plugin"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "tv_volume_unlocker.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A video cable",
+  "reviewed": "2026-12-25"
+}

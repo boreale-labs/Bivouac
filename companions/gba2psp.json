@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "gba2psp",
+  "name": "GBA2PSP",
+  "summary": "Puts a Game Boy Advance game on the console, with its own icon",
+  "repository": {
+    "id": 677926163,
+    "name": "sahlberg/gba2psp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "gba2psp-ui.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

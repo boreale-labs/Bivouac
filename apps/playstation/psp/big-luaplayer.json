@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "big-luaplayer",
+  "name": "Big LuaPlayer",
+  "summary": "Runs programs written in Lua",
+  "category": "system",
+  "purposes": [
+    "programming",
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 336930861,
+    "name": "PSP-Archive/Big-LuaPlayer"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Big.LuaPlayer_v*.7z",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psp-video-converter",
+  "name": "PSP Video Converter Tool",
+  "summary": "Turns videos into files the PSP plays",
+  "repository": {
+    "id": 855471664,
+    "name": "Rammaken/PSPVideoConverterTool"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PSPVideoConverterTool*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

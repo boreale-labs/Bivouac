@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "spelunky-psp",
+  "name": "Spelunky PSP",
+  "summary": "Remake of Spelunky Classic, the free version of the game",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 172192706,
+    "name": "dbeef/spelunky-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Spelunky_PSP.pbp",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

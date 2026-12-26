@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-drive-emulator",
+  "name": "PSP Drive Emulator",
+  "summary": "Shows a disc image to a computer as a USB DVD drive",
+  "category": "files",
+  "purposes": [
+    "game-mounter",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1510570573,
+    "name": "r57zone/PSPDriveEmulator"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP.Drive.Emulator.*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

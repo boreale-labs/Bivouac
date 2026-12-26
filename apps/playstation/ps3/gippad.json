@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gippad",
+  "name": "gippad",
+  "summary": "Plays the PS3 with a wired GameSir G7 SE controller",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1495336472,
+    "name": "YouSsefDjOGeek/ps3-gippad-gamesir-ge7-se"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "gippad.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

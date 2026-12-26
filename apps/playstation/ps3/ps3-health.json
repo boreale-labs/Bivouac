@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps3-health",
+  "name": "PS3 Health",
+  "summary": "Checks the disk and the state of the console, without opening it",
+  "category": "system",
+  "purposes": [
+    "system-monitor",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1407873158,
+    "name": "lucasdaddiego/ps3-health"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "PS3-Health-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

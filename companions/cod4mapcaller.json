@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "cod4mapcaller",
+  "name": "CoD4MapCaller",
+  "summary": "Changes the map of Call of Duty 4 on the PS3",
+  "repository": {
+    "id": 1348870810,
+    "name": "01cedric/CoD4MapCaller"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "CoD4MapCaller.v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

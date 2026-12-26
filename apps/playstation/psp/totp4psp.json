@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "totp4psp",
+  "name": "TOTP4PSP",
+  "summary": "Gives the one-time codes of two-step sign-ins",
+  "category": "system",
+  "purposes": [
+    "account-activation"
+  ],
+  "repository": {
+    "id": 730546168,
+    "name": "arcyleung/TOTP4PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "totp4psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

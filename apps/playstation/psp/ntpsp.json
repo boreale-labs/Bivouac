@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ntpsp",
+  "name": "NTPSP",
+  "summary": "Sets the console's clock from the internet",
+  "category": "system",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 512977303,
+    "name": "joel16/NTPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

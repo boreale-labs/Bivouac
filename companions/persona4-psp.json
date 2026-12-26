@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "persona4-psp",
+  "name": "Persona 4 for PSP",
+  "summary": "Builds a PSP version of Persona 4 from the user's own disc",
+  "repository": {
+    "id": 1450512570,
+    "name": "dreikk91/persona4-psp"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "P4-PSP-*-windows-x64.zip"
+    }
+  ],
+  "needs": "The American PS2 disc of Persona 4",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pspstream",
+  "name": "PSPStream",
+  "summary": "Shows a computer's screen over Wi-Fi, and sends it the console's buttons",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1403742300,
+    "name": "k7vinilstorage/PSP-Stream"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPStream-EBOOT.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The project's program on a computer",
+  "reviewed": "2026-12-25"
+}

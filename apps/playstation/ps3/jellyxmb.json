@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "jellyxmb",
+  "name": "JellyXMB",
+  "summary": "Plays the films and series of the user's own Jellyfin server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1503895664,
+    "name": "jocks000/JellyXMB"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "JellyXMB-PS3-1080p.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "JellyXMB-PSVita-720p.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-25"
+}

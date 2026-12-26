@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "btfree",
+  "name": "btfree",
+  "summary": "Opens the PSP Go's Bluetooth to more devices",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 404941939,
+    "name": "PSP-Archive/btfree"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "btfree.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP Go",
+  "reviewed": "2026-12-25"
+}

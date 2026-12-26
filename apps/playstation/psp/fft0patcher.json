@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "fft0patcher",
+  "name": "fft0patcher",
+  "summary": "Shows Final Fantasy Type-0 in English from the Japanese discs",
+  "category": "mods",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1349063687,
+    "name": "pebeto/fft0patcher"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "fft0patch.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The files of the fan translation",
+  "reviewed": "2026-12-25"
+}

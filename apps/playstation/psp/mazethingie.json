@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "mazethingie",
+  "name": "Mazethingie",
+  "summary": "Draws mazes and lets you find the way out",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1418563723,
+    "name": "joyrider3774/mazethingie_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_Mazethingie.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_Mazethingie.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "Vita_Mazethingie.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_Mazethingie.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_Mazethingie.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "wiiu",
+      "file": "WiiU_Mazethingie.wuhb",
+      "kind": "wuhb"
+    },
+    {
+      "console": "wii",
+      "file": "Wii_Mazethingie.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

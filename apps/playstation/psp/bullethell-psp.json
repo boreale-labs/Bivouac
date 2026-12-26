@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bullethell-psp",
+  "name": "BulletHell",
+  "summary": "Space shooter with bullets on every side",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1447962953,
+    "name": "febblin/BulletHell"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "jdJavaSE.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

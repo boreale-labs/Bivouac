@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sputest",
+  "name": "SpuTest",
+  "summary": "Measures the speed of the processor's small cores",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 191371048,
+    "name": "RipleyTom/SpuTest"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "spurs_test.self",
+      "kind": "self"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

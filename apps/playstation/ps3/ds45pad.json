@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ds45pad",
+  "name": "DS45PAD",
+  "summary": "Plays the PS3 with the controllers of the PS4 and the PS5",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1324485236,
+    "name": "Dobridp/DS45Pad"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "plugins.zip",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

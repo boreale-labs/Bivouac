@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "orbitos-psp",
+  "name": "OrbitOS",
+  "summary": "Replaces the home menu with one of its own",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1510837022,
+    "name": "magpriv/OrbitOS"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "OrbitOS-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

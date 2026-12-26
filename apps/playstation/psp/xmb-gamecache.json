@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xmb-gamecache",
+  "name": "xmb_gamecache",
+  "summary": "Opens the Game menu faster with a large memory card",
+  "category": "launchers",
+  "purposes": [
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1307939502,
+    "name": "beckerd/xmb_gamecache"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "xmb_gamecache.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK-4 custom firmware",
+  "reviewed": "2026-12-25"
+}

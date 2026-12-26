@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wavezbg660",
+  "name": "wavezbg 6.60",
+  "summary": "Changes the waves behind the menu, on the system 6.60",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1268896722,
+    "name": "kingmagress/wavezbg660"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "wavezbg660.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A custom firmware 6.60",
+  "reviewed": "2026-12-25"
+}

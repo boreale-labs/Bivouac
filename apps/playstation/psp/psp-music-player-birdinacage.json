@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-music-player-birdinacage",
+  "name": "PSP Music Player",
+  "summary": "Plays music with covers and moving lyrics",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1464466870,
+    "name": "birdinacage/psp-music-player"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MusicPlayer-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

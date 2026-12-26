@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-overlaydemo",
+  "name": "overlaydemo",
+  "summary": "Example of text drawn over a game",
+  "category": "overlays",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 12498086,
+    "name": "mchubby/psp_overlaydemo"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "overlaydemo-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

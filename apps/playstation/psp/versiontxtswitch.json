@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "versiontxtswitch",
+  "name": "Version.txt Switch and Repair",
+  "summary": "Changes or repairs the file that says the system's version",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1035632092,
+    "name": "Wyped/VersionTxtSwitchAndRepair"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "VersionTxtSwitchAndRepair_v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

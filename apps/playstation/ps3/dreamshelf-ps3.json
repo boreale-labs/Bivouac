@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "dreamshelf-ps3",
+  "name": "DreamShelf",
+  "summary": "Finds and installs PS3 themes, from several catalogues",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1458109300,
+    "name": "richard1222/DreamShelf"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "DreamShelf-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

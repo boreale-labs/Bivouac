@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspexp",
+  "name": "PSPExp",
+  "summary": "Plays the games that a small Linux board runs, over USB",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1410592209,
+    "name": "pleft/PSPExp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPExp-psp-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A Raspberry Pi or a similar board, set up by the project",
+  "reviewed": "2026-12-25"
+}

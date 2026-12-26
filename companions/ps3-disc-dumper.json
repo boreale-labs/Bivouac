@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ps3-disc-dumper",
+  "name": "PS3 Disc Dumper",
+  "summary": "Saves the user's own PS3 discs, on a computer",
+  "repository": {
+    "id": 158119359,
+    "name": "13xforever/ps3-disc-dumper"
+  },
+  "serves": [
+    "ps3"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ps3-disc-dumper_windows_v*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ps3-disc-dumper_macos_v*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ps3-disc-dumper_linux_v*.zip"
+    }
+  ],
+  "needs": "A disc drive that reads PS3 discs",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-25"
+}

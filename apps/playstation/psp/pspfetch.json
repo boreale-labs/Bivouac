@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspfetch",
+  "name": "pspfetch",
+  "summary": "Shows the console's details on one screen",
+  "category": "system",
+  "purposes": [
+    "console-details"
+  ],
+  "repository": {
+    "id": 1483743370,
+    "name": "hiiruki/pspfetch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspfetch-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mp3play-stable",
+  "name": "Mp3PlayerStable",
+  "summary": "Plays music in the background, during games",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1489113074,
+    "name": "muhdrasydan99/mp3play_stable_psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mp3play_stable.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK-4 or ARK-5 custom firmware",
+  "reviewed": "2026-12-25"
+}

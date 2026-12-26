@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "gonavi",
+  "name": "GoNavi",
+  "summary": "Guides a car with maps and a voice",
+  "category": "network",
+  "repository": {
+    "id": 1481960185,
+    "name": "taikoretros/GoNavi"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GoNavi-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP Go and a Bluetooth GPS receiver",
+  "reviewed": "2026-12-25"
+}

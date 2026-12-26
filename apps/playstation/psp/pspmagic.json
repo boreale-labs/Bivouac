@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pspmagic",
+  "name": "PSP-Magic",
+  "summary": "Draws one line without lifting the pen, like the old toy",
+  "category": "games",
+  "purposes": [
+    "drawing",
+    "for-children"
+  ],
+  "repository": {
+    "id": 325703546,
+    "name": "PSP-Archive/PSPMagic"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "pspmagic-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

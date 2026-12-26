@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "street-racing-psp",
+  "name": "Street Racing",
+  "summary": "Small racing game, first an example of GameMaker",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 373490353,
+    "name": "LiEnby/StreetRacingPSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "street.racing-signed.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

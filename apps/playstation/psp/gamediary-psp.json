@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gamediary-psp",
+  "name": "GameDiary",
+  "summary": "Counts the time spent on each game",
+  "category": "launchers",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1213740076,
+    "name": "OniMock/GameDiary"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GameDiary.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

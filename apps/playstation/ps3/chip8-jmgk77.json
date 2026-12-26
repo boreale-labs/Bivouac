@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chip8-jmgk77",
+  "name": "CHIP8",
+  "summary": "CHIP-8 emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-chip-8"
+  ],
+  "repository": {
+    "id": 508056693,
+    "name": "jmgk77/CHIP8"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "chip8.PS3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

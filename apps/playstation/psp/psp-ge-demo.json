@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-ge-demo",
+  "name": "GE Demo",
+  "summary": "Draws scenes written as scripts for the graphics chip",
+  "category": "media",
+  "purposes": [
+    "demo",
+    "programming"
+  ],
+  "repository": {
+    "id": 1491533776,
+    "name": "Zzzky1225/PSP-GE-Demo"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

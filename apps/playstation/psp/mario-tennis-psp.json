@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mario-tennis-psp",
+  "name": "Mario Tennis for PSP",
+  "summary": "Rebuilt version of Mario Tennis, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1499684413,
+    "name": "Sanabrea/PSP_MTennis64_MultiplayerAdHoc_Recomp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "MarioTennis-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The American Nintendo 64 game Mario Tennis",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

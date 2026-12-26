@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspmame-097-tmk",
+  "name": "PSP MAME 0.97 TMK",
+  "summary": "Emulator of arcade machines, with a build for each family",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 326706542,
+    "name": "PSP-Archive/pspMAME-0.97-TMK"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "mame097_psp_r*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

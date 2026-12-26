@@ -1,5 +1,6 @@
 """Programs made up for the tests: headers only, nothing that runs."""
 import gzip
+import hashlib
 import io
 import struct
 import zlib
@@ -145,3 +146,39 @@ def tga(runs=False) -> bytes:
     red, green, count = b"\0\0\xff\xff", b"\0\xff\0\xff", 128 * 127
     points = (b"\xff" + red) * 127 + b"\x7f" + green * 128 if runs else red * count + green * 128
     return struct.pack("<BBBHHBHHHHBB", 0, 0, 10 if runs else 2, 0, 0, 0, 0, 0, 128, 128, 32, 8) + points
+
+
+def pbp(icon: bytes = b"") -> bytes:
+    """An app for the PSP: its eight parts one after the other, with only a picture and a program."""
+    starts = [40, 40, *[40 + len(icon)] * 5, 48 + len(icon)]
+    return b"\0PBP" + struct.pack("<9I", 0x10000, *starts) + icon + b"~PSP" + bytes(4)
+
+
+def psp_elf(sort=0xFFA0, machine=8) -> bytes:
+    """A program for the PSP, or one of its plugins."""
+    return b"\x7fELF\x01\x01\x01" + bytes(9) + struct.pack("<HH", sort, machine) + bytes(32)
+
+
+def signed(sort=2, magic=b"\x7fELF\x02\x02") -> bytes:
+    """A program for the PS3, or one of its plugins: the header that comes before what is hidden."""
+    return b"SCE\0" + struct.pack(">IHHIQQQQQ", 2, 0, 1, 0, 0, 0, 3, 0x70, 0x80) + bytes(0x80 - 0x38) + magic + bytes(10) + struct.pack(">H", sort) + bytes(64)
+
+
+def ps3_package(files: dict[str, bytes], revision=0, console=1) -> bytes:
+    """A package for the PS3 made without its maker's key, hidden as they are."""
+    digest, names, held = bytes(range(16)), b"", b""
+    table, start = b"", 32 * len(files)
+    for name in files:
+        names += name.encode().ljust(-len(name) % 16 + len(name), b"\0")
+    at, content = start, start + len(names)
+    for name, data in files.items():
+        table += struct.pack(">IIQQII", at, len(name), content + len(held), len(data), 0x80000003, 0)
+        at += -len(name) % 16 + len(name)
+        held += data.ljust(-len(data) % 16 + len(data), b"\0")
+    clear = table + names + held
+    hidden = b""
+    for block in range(0, len(clear), 16):
+        mask = hashlib.sha1(digest[:8] * 2 + digest[8:] * 2 + bytes(24) + struct.pack(">Q", block // 16)).digest()
+        hidden += bytes(one ^ other for one, other in zip(clear[block:block + 16], mask, strict=False))
+    header = b"\x7fPKG" + struct.pack(">HHIIIIQQQ", revision, console, 0xC0, 0, 0x80, len(files), 0x80 + len(clear), 0x80, len(clear)) + bytes(0x30) + digest + bytes(16)
+    return header + hidden

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wpa2psp",
+  "name": "wpa2psp",
+  "summary": "Joins Wi-Fi networks protected with WPA2",
+  "category": "network",
+  "purposes": [
+    "kernel-patches"
+  ],
+  "repository": {
+    "id": 1008253641,
+    "name": "Kethen/wpa2psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "wpa2psp_*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

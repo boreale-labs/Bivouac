@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lgpt-buildactions",
+  "name": "LittleGPTracker",
+  "summary": "Composes music from samples, step by step",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 818554116,
+    "name": "mackemint/lgpt-buildactions"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "LGPT-PSP-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

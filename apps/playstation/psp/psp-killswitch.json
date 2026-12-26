@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "psp-killswitch",
+  "name": "PSP KillSwitch",
+  "summary": "Stops the power switch from putting the console to sleep in a game",
+  "category": "system",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1016738178,
+    "name": "crozone/PSP-KillSwitch"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "KillSwitch.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

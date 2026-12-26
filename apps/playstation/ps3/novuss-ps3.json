@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "novuss-ps3",
+  "name": "Novuss",
+  "summary": "Latvian game of discs pushed with a cue",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1446950262,
+    "name": "kaspars1985/novuss-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "NOVUSS.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

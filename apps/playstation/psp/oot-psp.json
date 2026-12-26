@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "oot-psp",
+  "name": "Ocarina of Time for PSP",
+  "summary": "Port of The Legend of Zelda: Ocarina of Time, at an early stage",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1240836509,
+    "name": "z2442/oot-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "oot-psp-ntsc-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The Nintendo 64 game The Legend of Zelda: Ocarina of Time",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

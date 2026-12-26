@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspssh",
+  "name": "pspssh",
+  "summary": "Opens a session on a computer over SSH",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1317644909,
+    "name": "cobanov/pspssh"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

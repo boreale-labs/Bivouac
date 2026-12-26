@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "gpsp-kai-continued",
+  "name": "gpSP kai, continued",
+  "summary": "Game Boy Advance emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1451818817,
+    "name": "pichayakorn/gpsp-kai"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "gpSP-kai-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

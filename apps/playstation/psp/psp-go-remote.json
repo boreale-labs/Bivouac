@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-go-remote",
+  "name": "PSP Go Remote",
+  "summary": "Wireless mouse, keyboard and microphone for a Mac",
+  "category": "controllers",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1484868957,
+    "name": "gnlca/psp-go-remote"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp-go-remote-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "A PSP Go and the project's program on a Mac",
+  "reviewed": "2026-12-25"
+}

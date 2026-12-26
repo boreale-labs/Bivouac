@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "freecraft-sprx",
+  "name": "Freecraft SPRX",
+  "summary": "Base to write mods for Minecraft on the PS3",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "programming"
+  ],
+  "repository": {
+    "id": 354687035,
+    "name": "PhoenixARC/Minecraft-SPRX"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "MyPlugin.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "needs": "Minecraft: PlayStation 3 Edition",
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rtl-psp",
+  "name": "RTL-PSP",
+  "summary": "Listens to a radio receiver plugged into a computer",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1373843556,
+    "name": "SarahRoseLives/rtl-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "An RTL-SDR receiver and the rtl_tcp program on a computer",
+  "reviewed": "2026-12-25"
+}

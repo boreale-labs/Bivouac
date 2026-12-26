@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "blockout2-psp",
+  "name": "BlockOut II for PSP",
+  "summary": "Stacks blocks in three dimensions",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 63102742,
+    "name": "bomblik/BlockOut_II_PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "BlockOut_II_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

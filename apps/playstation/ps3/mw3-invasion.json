@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "mw3-invasion",
+  "name": "Invasion",
+  "summary": "Mod menu for the campaign of Call of Duty: Modern Warfare 3",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 678026566,
+    "name": "jordywastaken/MW3-Invasion"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "*.sprx",
+      "kind": "sprx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

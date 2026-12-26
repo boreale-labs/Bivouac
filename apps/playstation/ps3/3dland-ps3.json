@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3dland-ps3",
+  "name": "Super Mario 3D Land for PS3",
+  "summary": "Port of Super Mario 3D Land, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1508353003,
+    "name": "jpolo1224/3dland-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "3dland.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The American 3DS game Super Mario 3D Land, and a computer to prepare it",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

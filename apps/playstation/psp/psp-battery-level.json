@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-battery-level",
+  "name": "PSP Battery Level",
+  "summary": "Shows the battery's percentage in the menu",
+  "category": "overlays",
+  "purposes": [
+    "battery"
+  ],
+  "repository": {
+    "id": 1414618763,
+    "name": "scornface/psp-battery-level"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "battery_level.prx",
+      "kind": "prx"
+    }
+  ],
+  "needs": "The ARK-4 custom firmware",
+  "reviewed": "2026-12-25"
+}

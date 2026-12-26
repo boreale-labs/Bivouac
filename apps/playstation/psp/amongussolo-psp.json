@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "amongussolo-psp",
+  "name": "AmongUsSolo PSP",
+  "summary": "Offline game inspired by Among Us, against the computer",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1422806064,
+    "name": "PSPDEVtemporaryaccount/AmongUsSolo-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "AmongUsPSP-Game-EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "shrimp-checker-psp",
+  "name": "shrimp-checker",
+  "summary": "Joke test that says whether you are a shrimp",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1198233045,
+    "name": "wielorzeczownik/shrimp-checker-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "shrimp-checker-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

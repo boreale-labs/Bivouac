@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "larry-magic-scarf-ps3",
+  "name": "Larry with a Magic Scarf",
+  "summary": "Small platform game made for a contest",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1088032475,
+    "name": "AcidGunner/Larry-with-a-Magic-Scarf"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "LWaMC-PlayStation3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

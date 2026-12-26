@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rise-of-the-penguins-psp",
+  "name": "Rise of the Penguins GB",
+  "summary": "Port of the Game Boy game Rise of the Penguins, in nine languages",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1362148641,
+    "name": "masterbillwoo/rise-of-the-penguins-gb-psp-port"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Rise.of.the.Penguins.GB.PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

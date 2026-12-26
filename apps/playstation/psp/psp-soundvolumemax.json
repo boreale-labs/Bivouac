@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-soundvolumemax",
+  "name": "Sound Volume Max",
+  "summary": "Raises the console's volume above its limit",
+  "category": "system",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1422288878,
+    "name": "mayuta212/PSP_SoundVolumeMax"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "SoundVolumeMax_minimal.prx",
+      "kind": "prx"
+    }
+  ],
+  "know": "Louder sound can hurt your ears: lower the volume before you put headphones on.",
+  "reviewed": "2026-12-25"
+}

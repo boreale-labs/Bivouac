@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kobo-deluxe-psp",
+  "name": "Kobo Deluxe",
+  "summary": "Destroys space bases, in every direction",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1459293239,
+    "name": "speccy88/kobo-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "KoboDeluxe-Go-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

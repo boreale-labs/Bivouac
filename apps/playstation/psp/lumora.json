@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lumora",
+  "name": "Lumora",
+  "summary": "Several emulators and the user's PSP games under one menu",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "emulator-snes",
+    "emulator-nes",
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1474148380,
+    "name": "KSKHugo/lumora"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "lumora-*-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

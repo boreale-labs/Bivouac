@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "missyhud",
+  "name": "missyhud",
+  "summary": "Shows the frame rate, battery and speeds over a game",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor",
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 809898349,
+    "name": "pebeto/missyhud.prx"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "missyhud.prx",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

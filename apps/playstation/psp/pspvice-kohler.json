@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pspvice-kohler",
+  "name": "PSPVice",
+  "summary": "Emulators of the Commodore 64, VIC-20 and Plus/4",
+  "category": "emulators",
+  "purposes": [
+    "emulator-commodore"
+  ],
+  "repository": {
+    "id": 407846577,
+    "name": "PSP-Archive/PSPVice"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSPVice.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

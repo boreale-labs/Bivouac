@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "racman-reloaded",
+  "name": "RaCMAN Reloaded",
+  "summary": "Mods and training tools for the first four Ratchet & Clank games",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1364379628,
+    "name": "sowelilili/RaCMAN-Reloaded"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "qwark-installer.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "A Ratchet & Clank game, and a computer",
+  "reviewed": "2026-12-25"
+}

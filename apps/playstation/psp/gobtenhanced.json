@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gobtenhanced",
+  "name": "GO Enhance Your Bluetooth",
+  "summary": "Pairs more Bluetooth headphones with the PSP Go",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1495733865,
+    "name": "Lolight2/GOBTENHANCED"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "GOBTENHANCED-*.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A PSP Go",
+  "reviewed": "2026-12-25"
+}

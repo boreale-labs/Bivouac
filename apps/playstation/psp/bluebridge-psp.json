@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bluebridge-psp",
+  "name": "BlueBridge",
+  "summary": "Plays the PSP with a Bluetooth controller, through a small board",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1506025454,
+    "name": "simonartificial/bluebridge-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "bluebridge-psp.zip",
+      "kind": "prx"
+    }
+  ],
+  "needs": "A Raspberry Pi Pico W",
+  "reviewed": "2026-12-25"
+}

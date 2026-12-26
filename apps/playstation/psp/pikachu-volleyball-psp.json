@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pikachu-volleyball-psp",
+  "name": "Pikachu Volleyball PSP",
+  "summary": "Port of a free fan volleyball game from 1997",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1370705488,
+    "name": "athekat/Pikachu-Volleyball-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-25"
+}

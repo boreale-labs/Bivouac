@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3-petitboot-kexec",
+  "name": "Petitboot for PS3",
+  "summary": "Starts Linux on a PS3 that has OtherOS",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "linux"
+  ],
+  "repository": {
+    "id": 854041600,
+    "name": "aomsin2526/ps3-petitboot-kexec-patched"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "dtbImage.ps3.bin",
+      "kind": "bin"
+    }
+  ],
+  "unlocks": true,
+  "reviewed": "2026-12-25"
+}

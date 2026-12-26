@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "orbit-psp",
+  "name": "Orbit",
+  "summary": "Game launcher with a turning row of covers",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1499041694,
+    "name": "FireZenk/Orbit"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

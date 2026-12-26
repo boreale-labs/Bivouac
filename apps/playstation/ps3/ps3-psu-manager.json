@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ps3-psu-manager",
+  "name": "PS3 PSU Manager",
+  "summary": "Manages the saves of PS2 games on the PS3",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1425262075,
+    "name": "khant735/PS3-PSU-Manager"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3psumanager.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

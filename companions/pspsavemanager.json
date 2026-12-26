@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "pspsavemanager",
+  "name": "PSP Save Manager",
+  "summary": "Keeps the saves of PSP games on a computer, over USB or FTP",
+  "repository": {
+    "id": 296132202,
+    "name": "counter185/PSPSaveManager"
+  },
+  "serves": [
+    "psp"
+  ],
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Release.zip"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

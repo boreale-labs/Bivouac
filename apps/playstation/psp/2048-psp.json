@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "2048-psp",
+  "name": "2048 PSP",
+  "summary": "Slide the numbers together until 2048",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1449885082,
+    "name": "MBuTT3178/2048-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "2048PSP_PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}

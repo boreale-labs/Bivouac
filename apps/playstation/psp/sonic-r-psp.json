@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sonic-r-psp",
+  "name": "Sonic R PSP",
+  "summary": "Rebuilt version of Sonic R, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1434505118,
+    "name": "ghurone/Sonic-R-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "EBOOT.PBP",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "The files of Sonic R for Windows, 1998",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-25"
+}

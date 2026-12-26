@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "polyon-hockey",
+  "name": "Polyon Hockey",
+  "summary": "Table hockey",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 189900826,
+    "name": "team-zenyth/Polyon-Hockey"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Polyon.Hockey.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-25"
+}
