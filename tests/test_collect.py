@@ -146,6 +146,7 @@ class Plugins(unittest.TestCase):
         self.assertNotIn("url", found)
         with self.assertRaises(collect.Problem):
             self.look({"console": "deck"}, downloaded=b"{}")
+        self.assertEqual(collect.line("lamp", found).split(), ["lamp", "deck", "-", "0.3.1", found["date"], "-"])
 
 
 class Pick(unittest.TestCase):

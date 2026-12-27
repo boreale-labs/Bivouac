@@ -672,6 +672,11 @@ def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None
     (out / "README.md").write_text(table.page(index["apps"], index["date"]), encoding="utf-8")
 
 
+def line(name: str, file: dict) -> str:
+    """What a run says of one file it read. One only Decky's store builds has no name, state nor kind."""
+    return f"{name:24} {file['console']:8} {file['status'] or file['kind'] or '-':15} {file['version']:16} {file['date']}  {file.get('name', '-')}"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("out", type=Path)
@@ -712,7 +717,7 @@ def main() -> int:
         wrong += [{"id": entry["id"], "problem": problem, "shown": True} for entry in found for problem in own_source.wrong(entry)]
     for entry in found:
         for file in entry["files"]:
-            print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")
+            print(line(entry["id"], file))
     for problem in wrong:
         print(f"::{'error' if options.only else 'warning'} title={problem['id']}::{problem['problem']}")
     count = len(tried if len(tried) >= min(100, len(wanted)) else wanted)       # Among a few, one that fails says nothing of the source.
