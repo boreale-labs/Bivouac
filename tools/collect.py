@@ -283,8 +283,39 @@ def station(entry: dict, repository: dict, asset: dict, published: str | None, i
             "wanted": None, "status": None, "programs": [], "inside": None, "opened": opened, "reader": READER, **known}
 
 
+def stored(entry: dict, repository: dict) -> dict:
+    """A plugin that only Decky's store builds: the repository publishes no file of it. Its version is the one of its
+    package.json, its day the one of its last push; there is nothing to download or to fingerprint."""
+    name = repository["nameWithOwner"]
+    try:
+        version = json.loads(download(f"https://raw.githubusercontent.com/{name}/HEAD/package.json"))["version"]
+    except (ValueError, KeyError, TypeError):
+        version = None
+    if not isinstance(version, str) or not version.strip():
+        raise Problem("its `package.json` says no version")
+    return {"console": entry["console"], "kind": None, "firmware": None, "install": None, "version": version.strip()[:80],
+            "date": repository["pushedAt"][:10], "prerelease": False, "page": repository["url"], "described": False,
+            "notes": "", "notes_blocks": [], "versions": [], "status": None, "programs": [], "inside": None,
+            "wanted": None, "opened": False, "digest_published": False, "reader": READER}
+
+
+def plugin(facts: dict, repository: dict, asset: dict, before: dict | None) -> dict:
+    """A plugin's file is not opened: its SHA-256 is GitHub's, or is worked out here for one published before GitHub did."""
+    published = (asset["digest"] or "").removeprefix("sha256:") or None
+    if not published and before and all(before.get(key) == facts[key] for key in ("url", "size", "updated")):
+        digest = before["sha256"]
+    elif not published and asset["size"] > LARGEST:
+        raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
+    else:
+        digest = published or hashlib.sha256(download(asset["downloadUrl"])).hexdigest()
+    return {**facts, "sha256": digest, "digest_published": bool(published), "attested": attested(repository["nameWithOwner"], digest),
+            "wanted": None, "status": None, "programs": [], "inside": None, "opened": False, "reader": READER}
+
+
 def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes]) -> dict:
     """The facts of one release file. The icon it carries goes to `icons`, when it had to be opened."""
+    if "file" not in entry:
+        return stored(entry, repository)
     release, asset = pick(repository["releases"]["nodes"], entry["file"])
     written = notes.blocks(release.get("description"))
     published = (asset["digest"] or "").removeprefix("sha256:") or None
@@ -299,6 +330,8 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
         return {**{key: value for key, value in before.items() if key != "model"}, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
                 "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
+    if entry["console"] == sheets.DECK:
+        return plugin(facts, repository, asset, before)
     if entry["console"] in handheld.CONSOLES + gamecube.CONSOLES + playstation.CONSOLES + ps2.CONSOLES + ps3.CONSOLES + psp.CONSOLES + vita.CONSOLES + television.CONSOLES + wii.CONSOLES + xbox.CONSOLES:
         return {**facts, **station(entry, repository, asset, published, icons)}
     if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
@@ -379,7 +412,7 @@ def enrich(sheet: dict, one: dict, icon: bytes | None, lives: dict, before: dict
     name, old = sheet["repository"]["name"], before or {}
     if name in lives:
         today = datetime.datetime.now(datetime.UTC).date()
-        one["life"] = {"read": f"{today}", **life.life(lives[name], [entry["file"] for entry in sheet["files"]], today)}
+        one["life"] = {"read": f"{today}", **life.life(lives[name], [entry["file"] for entry in sheet["files"] if "file" in entry], today)}
         if one["life"]["people"] is None:
             one["life"]["people"] = old.get("life", {}).get("people")
     elif "life" in old:
@@ -577,7 +610,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
             icons = []
             one = app(sheet, facts[name], before, icons)
             enrich(sheet, one, icons[0] if icons else None, lives, before, out, folder, *more)
-            popularity.add(one, facts[name], [entry["file"] for entry in sheet["files"]], stars.get(name), before, today)
+            popularity.add(one, facts[name], [entry["file"] for entry in sheet["files"] if "file" in entry], stars.get(name), before, today)
             found.append(one)
             wrong += [{"id": sheet["id"], "problem": f"{what} is no longer written where it was read: does it still stand?", "shown": True} for what in unsaid(sheet)]
         except Problem as problem:
@@ -639,6 +672,11 @@ def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None
     (out / "README.md").write_text(table.page(index["apps"], index["date"]), encoding="utf-8")
 
 
+def line(name: str, file: dict) -> str:
+    """What a run says of one file it read. One only Decky's store builds has no name, state nor kind."""
+    return f"{name:24} {file['console']:8} {file['status'] or file['kind'] or '-':15} {file['version']:16} {file['date']}  {file.get('name', '-')}"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("out", type=Path)
@@ -679,7 +717,7 @@ def main() -> int:
         wrong += [{"id": entry["id"], "problem": problem, "shown": True} for entry in found for problem in own_source.wrong(entry)]
     for entry in found:
         for file in entry["files"]:
-            print(f"{entry['id']:24} {file['console']:8} {file['status'] or file['kind']:15} {file['version']:16} {file['date']}  {file['name']}")
+            print(line(entry["id"], file))
     for problem in wrong:
         print(f"::{'error' if options.only else 'warning'} title={problem['id']}::{problem['problem']}")
     count = len(tried if len(tried) >= min(100, len(wanted)) else wanted)       # Among a few, one that fails says nothing of the source.

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "airpods-manager",
+  "name": "AirPods Manager",
+  "summary": "Shows the battery of AirPods and controls noise cancelling",
+  "category": "system",
+  "repository": {
+    "id": 1489564230,
+    "name": "smackanoodle/AirPodsDecky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AirPodsDecky.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

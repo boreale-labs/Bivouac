@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "proton-pulse",
+  "name": "Proton Pulse",
+  "summary": "Finds Proton launch options that suit the console, and applies them",
+  "category": "launchers",
+  "repository": {
+    "id": 1196635548,
+    "name": "mdeguzis/decky-proton-pulse"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-proton-pulse-dev.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

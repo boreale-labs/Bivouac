@@ -42,19 +42,17 @@ DRAWN = {
     "xboxone": f'<path {BODY} d="M36 4h18v36H36z"/><path {PART} d="M39 7h12v3H39z"/><circle {SCREEN} cx="40.5" cy="35" r="1.6"/><path {BACK} d="M4 27h30v13H4z"/><path {PART} d="M7 31h14v1.800H7z"/><circle {SCREEN} cx="30" cy="32" r="1.6"/>',
     "webos": f'<path {BACK} d="M29 34h6v4h9v2H20v-2h9z"/><path {BODY} d="M4 4h56v31H4z"/><path {SCREEN} d="M6.5 6.500h51v26h-51z"/>',
     "tizen": f'<path {BACK} d="M13 34h3.500l-3 6H10zM51 34h-3.500l3 6H54z"/><path {BODY} d="M3 5h58v30H3z"/><path {SCREEN} d="M5 7h54v26H5z"/>',
+    "deck": (f'<path {BODY} d="M8 11h48c4 0 7 4 7 10s-2 17-7 17c-3 0-4-2-6-2H14c-2 0-3 2-6 2-5 0-7-11-7-17s3-10 7-10Z"/><path {SCREEN} d="M16 14h32v19H16z"/><path {BACK} d="M4 26h6v6H4zM54 26h6v6h-6z"/>'
+            + sticks((11, 18, 2.6), (53, 18, 2.6), (5, 17, 1.3), (59, 17, 1.3))),
 }
 # A console that has no drawing yet: a screen and two sticks.
 OTHER = f'<path {BODY} d="M12 13h40c6 0 9 6 9 13s-3 14-9 14H12c-6 0-9-7-9-14s3-13 9-13Z"/><path {SCREEN} d="M17 17h30v19H17z"/>' + sticks((10, 26, 2.5), (54, 26, 2.5))
-
-# Not one of the catalogue's: its plugins have pages of their own (aside_page.py).
-DECK = (f'<path {BODY} d="M8 11h48c4 0 7 4 7 10s-2 17-7 17c-3 0-4-2-6-2H14c-2 0-3 2-6 2-5 0-7-11-7-17s3-10 7-10Z"/><path {SCREEN} d="M16 14h32v19H16z"/><path {BACK} d="M4 26h6v6H4zM54 26h6v6h-6z"/>'
-        + sticks((11, 18, 2.6), (53, 18, 2.6), (5, 17, 1.3), (59, 17, 1.3)))
 
 # All of them at once, where a choice may be left open.
 ALL = f'<path {BACK} d="M4 17h20a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V20a3 3 0 0 1 3-3Z"/><path {BODY} d="M23 5h38v26H23z"/><path {SCREEN} d="M26 8h32v20H26z"/><path {BACK} d="M38 31h8v7h7v2H31v-2h7z"/><path {SCREEN} d="M5 21h14v15H5z"/>'
 
 # The catalogue's shelves. A maker's name is the same in every language; the televisions have a text.
-FAMILIES = (("Nintendo", ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube")), ("PlayStation", ("ps2", "ps3", "ps4", "ps5", "psp", "vita")), ("Xbox", ("xbox", "xbox360", "xboxone")), ("", ("webos", "tizen")))
+FAMILIES = (("Nintendo", ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube")), ("PlayStation", ("ps2", "ps3", "ps4", "ps5", "psp", "vita")), ("Xbox", ("xbox", "xbox360", "xboxone")), ("Valve", ("deck",)), ("", ("webos", "tizen")))
 SHOWN = 4                   # icons on a console's card
 
 
@@ -75,7 +73,7 @@ def named(console: str) -> str:
 
 def whole(console: str) -> str:
     """One by itself, where the page has no set of them."""
-    return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true">{DECK if console == "deck" else DRAWN.get(console, OTHER)}</svg>'
+    return f'<svg class="dv" viewBox="0 0 64 42" aria-hidden="true">{DRAWN.get(console, OTHER)}</svg>'
 
 
 def shelves(apps: list, catalog: dict, home: str, language: str) -> str:

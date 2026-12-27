@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ally-vibe-control",
+  "name": "Ally Vibe Control",
+  "summary": "Sets the strength of vibration on the ROG Xbox Ally X",
+  "category": "controllers",
+  "repository": {
+    "id": 1233921520,
+    "name": "piyush-tyagi-13/ally-vibe-control"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ally-vibe-control-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "jelly-tunes",
+  "name": "Jelly Tunes",
+  "summary": "Plays music from a Jellyfin server",
+  "category": "media",
+  "repository": {
+    "id": 1270637224,
+    "name": "sensei-b/jelly-tunes"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "jelly-tunes.zip"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-26"
+}

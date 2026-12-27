@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "screen-mirror-pip",
+  "name": "Screen Mirror PiP",
+  "summary": "Shows an iPhone's screen in a small window over the game",
+  "category": "streaming",
+  "repository": {
+    "id": 1426843216,
+    "name": "otisabiburada/decky-screen-mirror"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "screen-mirror-pip-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

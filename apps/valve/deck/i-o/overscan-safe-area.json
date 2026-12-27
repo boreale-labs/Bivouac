@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "overscan-safe-area",
+  "name": "Overscan Safe Area",
+  "summary": "Shrinks the picture for screens that cut its edges",
+  "category": "system",
+  "repository": {
+    "id": 1448044708,
+    "name": "jnitafan/overscan-fix"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Overscan.Safe.Area.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

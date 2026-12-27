@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nexus-mods-artur-nayman",
+  "name": "Nexus Mods",
+  "summary": "Installs mods from Nexus Mods",
+  "category": "mods",
+  "repository": {
+    "id": 1439857578,
+    "name": "Artur-Nayman/decky-mods"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Nexus-Mods-*-free.3.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

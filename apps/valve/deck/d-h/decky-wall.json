@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-wall",
+  "name": "Decky.wall",
+  "summary": "Plays Wallpaper Engine wallpapers behind the home screen",
+  "category": "themes",
+  "repository": {
+    "id": 1286966800,
+    "name": "seatann-dev/decky-wall"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Live-Wallpaper-v*.zip"
+    }
+  ],
+  "needs": "Wallpaper Engine wallpapers",
+  "reviewed": "2026-12-26"
+}

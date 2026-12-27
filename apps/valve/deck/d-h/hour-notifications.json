@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "hour-notifications",
+  "name": "Hour Notifications",
+  "summary": "Shows a notification at every hour",
+  "category": "system",
+  "repository": {
+    "id": 1129774536,
+    "name": "mpcallahan/DeckyHourNotifications"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyHourNotificationsV*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

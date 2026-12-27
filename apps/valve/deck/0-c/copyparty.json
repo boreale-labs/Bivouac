@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "copyparty",
+  "name": "Copyparty",
+  "summary": "Runs a copyparty file server on the console",
+  "category": "files",
+  "repository": {
+    "id": 1231124683,
+    "name": "heydemoura/decky-copyparty"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Copyparty-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

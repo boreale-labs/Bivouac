@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "decky-loader",
+  "name": "Decky Loader",
+  "summary": "Adds plugins to Steam's quick access menu",
+  "category": "system",
+  "repository": {
+    "id": 476217448,
+    "name": "SteamDeckHomebrew/decky-loader"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "PluginLoader"
+    }
+  ],
+  "docs": "https://github.com/SteamDeckHomebrew/decky-loader#-installation",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

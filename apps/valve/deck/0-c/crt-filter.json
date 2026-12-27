@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "crt-filter",
+  "name": "CRT Filter",
+  "summary": "Gives the screen the look of an old television",
+  "category": "overlays",
+  "repository": {
+    "id": 1440735201,
+    "name": "TClark1011/decky-crt-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-crt-filter.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

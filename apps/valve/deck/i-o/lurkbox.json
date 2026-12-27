@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "lurkbox",
+  "name": "Lurkbox",
+  "summary": "Tells when followed Twitch channels go live",
+  "category": "network",
+  "repository": {
+    "id": 1466882482,
+    "name": "lurkbox/decky-lurkbox"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-lurkbox-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

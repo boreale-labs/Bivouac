@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "deck-as-display",
+  "name": "Deck as Display",
+  "summary": "Uses the console as a screen for another device",
+  "category": "streaming",
+  "repository": {
+    "id": 1425141694,
+    "name": "SnakeTheDev/decky-display"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-display.zip"
+    }
+  ],
+  "needs": "A USB capture adapter",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

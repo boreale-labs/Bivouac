@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ps-chat",
+  "name": "PS Chat",
+  "summary": "PlayStation messages, voice chat and friends",
+  "category": "network",
+  "repository": {
+    "id": 1508801272,
+    "name": "deamos/steamos-ps-chat"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ps-chat.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

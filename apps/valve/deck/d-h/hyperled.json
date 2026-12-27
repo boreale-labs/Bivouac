@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "hyperled",
+  "name": "HyperLED",
+  "summary": "Makes lights around the screen follow its colors",
+  "category": "controllers",
+  "repository": {
+    "id": 1496697773,
+    "name": "wholee/HyperLED-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "HyperLED.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

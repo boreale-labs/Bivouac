@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deck-vpn-guard",
+  "name": "Deck VPN Guard",
+  "summary": "Controls the AdGuard VPN",
+  "category": "network",
+  "repository": {
+    "id": 1511794864,
+    "name": "bytefogger/steamdeck_adguard"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "deck-vpn-guard-[0-9]*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-flow",
+  "name": "Decky Flow",
+  "summary": "Controls the console with a computer's mouse and keyboard, with Deskflow",
+  "category": "controllers",
+  "repository": {
+    "id": 1323653279,
+    "name": "Congmeims/Decky-Flow"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-flow-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

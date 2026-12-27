@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "netbird",
+  "name": "NetBird",
+  "summary": "Installs NetBird and controls its connection",
+  "category": "network",
+  "repository": {
+    "id": 1299882883,
+    "name": "JonathanHohimer/netbird-steamdeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "NetBird.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

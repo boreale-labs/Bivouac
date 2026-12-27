@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "junk-store",
+  "name": "Junk-Store",
+  "summary": "Installs and starts Epic games from Steam",
+  "category": "launchers",
+  "repository": {
+    "id": 698094233,
+    "name": "ebenbruyns/junkstore"
+  },
+  "files": [
+    {
+      "console": "deck"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

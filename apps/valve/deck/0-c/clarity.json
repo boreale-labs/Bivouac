@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "clarity",
+  "name": "Clarity",
+  "summary": "Adds OptiScaler to games, for upscaling and frame generation",
+  "category": "mods",
+  "repository": {
+    "id": 1431923431,
+    "name": "musika08/clarity"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "clarity-*.zip"
+    }
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

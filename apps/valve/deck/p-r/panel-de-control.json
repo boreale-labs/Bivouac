@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "panel-de-control",
+  "name": "Panel de Control",
+  "summary": "Sets power limits, fans and performance profiles",
+  "category": "system",
+  "repository": {
+    "id": 1283868332,
+    "name": "Hooandee/panel-de-control"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Panel.de.Control.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

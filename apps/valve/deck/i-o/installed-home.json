@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "installed-home",
+  "name": "Installed Home",
+  "summary": "Shows only installed games on the home screen",
+  "category": "launchers",
+  "repository": {
+    "id": 1416293835,
+    "name": "Rodiosfo/Home-Installdeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Installed-Home-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

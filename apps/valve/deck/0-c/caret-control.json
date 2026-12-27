@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "caret-control",
+  "name": "Caret Control",
+  "summary": "Moves the text cursor while typing",
+  "category": "system",
+  "repository": {
+    "id": 1353291585,
+    "name": "woovs-cg/CaretControl"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "CaretControl-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

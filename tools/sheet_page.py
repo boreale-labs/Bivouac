@@ -14,6 +14,7 @@ from urllib.parse import quote
 
 import formats_page
 import quality
+import sheets
 import quality_page
 import relations_page
 import site_art as art
@@ -60,16 +61,18 @@ def sky(app: dict) -> str:
 
 
 def many(app: dict) -> bool:
-    return len({file["url"] for file in app["files"]}) > 2
+    return len({file.get("url") for file in app["files"]}) > 2
 
 
 def downloads(app: dict, catalog: dict) -> str:
     """The way to each file, at its author's: one button when both consoles have the same; from three files up, their
     consoles' names alone (hero() says once what they do)."""
+    if not any(file.get("url") for file in app["files"]):    # Decky's store builds it: there is no file to take.
+        return ""
     if many(app):
         return "".join(f'<a class="button primary" href="{link(file["url"])}" aria-label="{attribute(catalog["download_for"].replace("{console}", CONSOLES[file["console"]]))}">{CONSOLES[file["console"]]}</a>'
                        for file in app["files"])
-    if len({file["url"] for file in app["files"]}) == 1:
+    if len({file.get("url") for file in app["files"]}) == 1:
         return f'<a class="button primary" href="{link(app["files"][0]["url"])}">{catalog["download"]}</a>'
     return "".join(f'<a class="button primary" href="{link(file["url"])}">{catalog["download_for"].replace("{console}", CONSOLES[file["console"]])}</a>'
                    for file in app["files"])
@@ -119,6 +122,8 @@ def opens(app: dict, catalog: dict) -> str:
     found = {}
     for file in app["files"]:
         kind = file.get("kind")
+        if file["console"] == sheets.DECK:      # What loads them is said at the top of the sheet.
+            continue
         if file["console"] not in MARKED:
             key = "kind_elf_text" if kind == "bin" else f"kind_{kind}_text"
         else:
@@ -197,6 +202,7 @@ def own_level(app: dict, catalog: dict, home: str) -> str:
     return f'<p class="own-level"><a href="{home}quality/">{found}</a></p>' if found else ""
 
 
+LOADER = "decky-loader"     # the sheet of what loads the Steam Deck's plugins
 STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.500Q13 11 22.500 12 13 13 12 22.500 11 13 1.500 12 11 11 12 1.500Z"/></svg>'
 
 
@@ -207,7 +213,7 @@ def star(app: dict, home: str) -> str:
 
 def hand(app: dict, catalog: dict) -> str:
     """The download, at hand once its own button is out of sight: straight to the file when there is one, and nothing to know before it."""
-    alone = len({file["url"] for file in app["files"]}) == 1 and not quality_page.before(app, "en-US", dict(catalog), {})
+    alone = len({file.get("url") for file in app["files"]}) == 1 and app["files"][0].get("url") and not quality_page.before(app, "en-US", dict(catalog), {})
     return f'<a class="button primary" href="{link(app["files"][0]["url"]) if alone else "#opening"}">{catalog["get_short"]}</a>'
 
 
@@ -225,8 +231,8 @@ def file_names(app: dict, language: str, catalog: dict) -> str:
         told = not alike([one for one in app["files"] if one["console"] not in MARKED], catalog)
         kind = lambda one: f' · {catalog[f"kind_{one["kind"]}"]}{model_line(one, catalog)}{firmware_line(one, catalog)}' if told and one["console"] not in MARKED else ""   # noqa: E731
         return f'<ul class="files each">{"".join(f"<li><b>{CONSOLES[one["console"]]}</b><div><code>{text(one["name"])}</code> {size(one["size"], language)}{kind(one)}</div></li>" for one in app["files"])}</ul>'
-    different = {one["url"]: one for one in app["files"]}
-    return f'<ul class="files">{"".join(f"<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>" for one in different.values())}</ul>'
+    different = {one["url"]: one for one in app["files"] if one.get("url")}
+    return "" if not different else f'<ul class="files">{"".join(f"<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>" for one in different.values())}</ul>'
 
 
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
@@ -234,6 +240,9 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     file, root = newest(app), site_root(home, language)
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
     needs = f'<p class="wanted">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
+    if app["files"][0]["console"] == sheets.DECK and app["id"] != LOADER:      # A plugin: what loads it comes first.
+        where = f'{home}app/{LOADER}/' if any(one["id"] == LOADER for one in index["apps"]) else "https://decky.xyz/"
+        needs = f'<p class="wanted">{catalog["deck_first"].replace("{loader}", f'<a href="{where}">Decky Loader</a>')}</p>{needs}'
     instead = relations_page.instead(app, index, language, catalog, home)
     # That nobody looks after it is said before its download; another choice for one that is, after.
     before, after = (instead, "") if left(app) else ("", instead)
@@ -492,9 +501,9 @@ def programs(files: list, catalog: dict) -> str:
 def facts_of(app: dict, language: str, catalog: dict) -> list:
     """What the sheet says of the file, each with where it comes from."""
     files, repository = app["files"], app["repository"]
-    different = {file["url"]: file for file in files}
+    different = {file.get("url"): file for file in files}
     name = lambda file: CONSOLES[file["console"]] if len(different) > 1 else ""   # noqa: E731
-    marks, stations = marked(app), [file for file in files if file["console"] not in MARKED]
+    marks, stations = marked(app), [file for file in files if file["console"] not in MARKED + (sheets.DECK,)]
     built = {file["status"]: catalog[f'built_{STATES.get(file["status"], "unknown")}'] for file in marks}
     found = []
     if marks:
@@ -503,11 +512,18 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     if stations:
         versions = firmware(stations, catalog)
         found += [(catalog["kind_title"], kinds_of(stations, catalog)), *([(catalog["fw_title"], versions)] if versions else [])]
+    if any(file["console"] == sheets.DECK for file in files):
+        if app["id"] != LOADER:
+            found.append((catalog["deck_install"], catalog["deck_store" if app.get("store") else "deck_file"]))
+        if app.get("root"):
+            found.append((catalog["deck_rights"], catalog["deck_root"]))
     spoken = sorted({code for one in insides(app) for code in one["languages"]}, key=lambda code: OWN.get(code, code).lower())
     if spoken:
         found.append((catalog["s_languages"], ", ".join(f'<span lang="{code}">{OWN.get(code, code)}</span>' for code in spoken)))
+    stored = not any(file.get("url") for file in files)     # nothing published: no kind, no fingerprint
     same, closed = all(file["digest_published"] for file in files), any(not file.get("opened", True) for file in files)
-    found.append((catalog["hash"].replace("SHA-256", '<span class="whole">SHA-256</span>'), "".join(hash_row(file, catalog, name(file)) for file in different.values())
+    if not stored:
+        found.append((catalog["hash"].replace("SHA-256", '<span class="whole">SHA-256</span>'), "".join(hash_row(file, catalog, name(file)) for file in different.values())
                   + f'<p>{catalog["hash_given" if closed else "hash_same" if same else "hash_own"]}</p>'))
     if all(file.get("attested") for file in files):
         found.append((catalog["attested"], catalog["attested_text"]))
@@ -521,7 +537,7 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
 
 
 def file_facts(app: dict, language: str, catalog: dict, home: str) -> str:
-    return fold("file", catalog["check_title"], f'<div class="file-facts">{landscape.rows(facts_of(app, language, catalog))}</div>', size(newest(app)["size"], language),
+    return fold("file", catalog["check_title"], f'<div class="file-facts">{landscape.rows(facts_of(app, language, catalog))}</div>', size(newest(app)["size"], language) if newest(app).get("size") else "",
                 f'<p><a href="{home}how/">{catalog["nav_how"]}</a></p>')
 
 

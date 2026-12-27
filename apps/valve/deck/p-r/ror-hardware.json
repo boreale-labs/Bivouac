@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ror-hardware",
+  "name": "Ror Hardware",
+  "summary": "Shows processor and graphics load, clocks and temperatures",
+  "category": "system",
+  "repository": {
+    "id": 1504815600,
+    "name": "Rorenheim/ror-hardware"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ror-hardware.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

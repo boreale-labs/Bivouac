@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ally-cpu-boost-disabler",
+  "name": "Ally CPU Boost Disabler",
+  "summary": "Turns off the processor's boost on the ROG Ally X",
+  "category": "system",
+  "repository": {
+    "id": 1266595594,
+    "name": "lonsdaleite/ally-cpu-boost-disabler"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ally-cpu-boost-disabler-v*.zip"
+    }
+  ],
+  "know": "Its author no longer maintains it",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

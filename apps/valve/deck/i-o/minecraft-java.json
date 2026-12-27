@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "minecraft-java",
+  "name": "Minecraft Java",
+  "summary": "Starts Minecraft instances of Prism Launcher",
+  "category": "launchers",
+  "repository": {
+    "id": 1484848177,
+    "name": "ChokunPlayZ/prism-decky-launcher"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "minecraft-decky-launcher-*.zip"
+    }
+  ],
+  "needs": "Prism Launcher",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "mixer",
+  "name": "Mixer",
+  "summary": "Sets the volume of each app",
+  "category": "system",
+  "repository": {
+    "id": 1205035699,
+    "name": "allmazz/decky-volume-mixer"
+  },
+  "files": [
+    {
+      "console": "deck"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "romm-dock",
+  "name": "RomM-Dock",
+  "summary": "Installs the games of a RomM server and adds them to Steam",
+  "category": "emulators",
+  "repository": {
+    "id": 1351013180,
+    "name": "Crimson3076/romm-dock"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "romm-dock-nightly.zip"
+    }
+  ],
+  "needs": "A RomM server",
+  "know": "Comes without any game: it is for copies of games the player owns",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ally-audio",
+  "name": "Ally Audio",
+  "summary": "Tunes the speakers and microphone of the ROG Xbox Ally X",
+  "category": "system",
+  "repository": {
+    "id": 1485525289,
+    "name": "Dragonk/decky-ally-audio"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Ally-Audio-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

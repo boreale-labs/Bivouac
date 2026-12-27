@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decksight-brightness-fix",
+  "name": "Decksight Brightness Fix",
+  "summary": "Fixes brightness on DeckSight OLED screens",
+  "category": "system",
+  "repository": {
+    "id": 1070392494,
+    "name": "Xnopyt/decksight-brightness-fix"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decksight.Brightness.Fix.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

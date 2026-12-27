@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vpn-deck",
+  "name": "vpn-deck",
+  "summary": "Connects to AmneziaWG and VLESS VPNs",
+  "category": "network",
+  "repository": {
+    "id": 1142551684,
+    "name": "MrWaip/vpn-deck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "vpn-deck.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

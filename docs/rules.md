@@ -115,12 +115,15 @@ LG's televisions (webOS) and Samsung's (Tizen) take the apps of anyone who turns
 - A client for a public service (YouTube, Twitch) is accepted, as on a console. One made to watch paid content without paying is refused.
 - An app its author only offers in the maker's store, or as a file without its source code, is not listed.
 
+## The Steam Deck's plugins
+
+The Steam Deck is a console of the catalogue, and what is listed for it are **plugins of Decky Loader**, not apps of their own: the list says so, and so does each sheet, with a link to Decky Loader's. Any whose source is public on GitHub, with a file its author published or a place in Decky's store, has a sheet. It says when the plugin has administrator rights (`root` in the `flags` of its `plugin.json`): a fact read in its source, not a reproach. A warning needs what any homebrew's needs: the author or the code says it. A plugin's file is not opened: its SHA-256 is GitHub's, and one that only Decky's store builds has none, with the version of its `package.json`. Programs for SteamOS that are no plugin are not listed. Neither are a plugin its author calls a prototype or has never run on a console, one whose code is still the template's, and [a fork that adds nothing](relations.md#what-a-fork-must-add). No companion or project of the lab is for the Steam Deck.
+
 ## Beside the catalogue
 
 Two parts stand apart from the homebrews: they are in no list, count, search or comparison, and [the open source](source.md) does not hold them, so no app offers them. The same rule on source code holds.
 
 - **The companions** run on a computer, a phone, a browser or a small board, and serve a console. Each says where it runs, for which console and what it needs. A program that only uses a console's controller on a computer is not one, nor is a library.
-- **The Steam Deck's plugins**, which Decky Loader loads, are companions too, on a page of their own: the Steam Deck is no console of the catalogue. Any whose source is public on GitHub, with a file its author published or a place in Decky's store, has a sheet. It says when the plugin has administrator rights (`root` in the `flags` of its `plugin.json`): a fact read in its source, not a reproach. A warning needs what a homebrew's needs: the author or the code says it. Programs for SteamOS that are no plugin are not listed. Neither are a plugin its author calls a prototype or has never run on a console, one whose code is still the template's, and [a fork that adds nothing](relations.md#what-a-fork-must-add).
 - **The lab** holds what its author has not finished: prototypes, trials, proofs of concept. Each says what is missing, in our words, with the author's own sentence and its address. It has no download button. When its author publishes a stable version after the day its sheet was read, the daily run asks for a new reading: it moves to the catalogue, or stays.
 
 ## Boréale's own apps

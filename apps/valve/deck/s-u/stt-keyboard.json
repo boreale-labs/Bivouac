@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "stt-keyboard",
+  "name": "STT Keyboard",
+  "summary": "Types what the player says out loud",
+  "category": "system",
+  "repository": {
+    "id": 1110224687,
+    "name": "sebastianuxd/decky-stt-keyboard"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-stt-keyboard-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

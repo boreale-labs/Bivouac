@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "discord-status",
+  "name": "Discord Status",
+  "summary": "Shows the running game on Discord",
+  "category": "network",
+  "repository": {
+    "id": 581352501,
+    "name": "andrewburgess/steamdeck-discord-status"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Discord.Status-v*.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

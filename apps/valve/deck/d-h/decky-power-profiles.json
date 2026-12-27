@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-power-profiles",
+  "name": "Decky Power Profiles",
+  "summary": "Changes power and frame rate when unplugged",
+  "category": "system",
+  "repository": {
+    "id": 1432241319,
+    "name": "FDDQA/decky-power-profiles"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-power-profiles.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

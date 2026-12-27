@@ -14,8 +14,18 @@ try { sessionStorage.setItem("bivouac-lost", location.pathname); } catch { /* Th
   const SHARED = Object.fromEntries((document.currentScript?.dataset.shared ?? "").split(" ").filter(Boolean).map((one) => one.split("=")));
   const read = asked.replace(/^(.*\/)([a-z]{2}-[a-z0-9]+)(\/(?:app|author)\/[^/]+\/(?:index\.html)?)$/,
     (all, before, folder, rest) => (Object.hasOwn(SHARED, folder) ? `${before}${SHARED[folder]}${rest}` : all));
-  if (read !== location.pathname) {
+  // The Steam Deck's plugins were companions until the end of 2026, with a page for each purpose and a line there for each
+  // (companions/deck/<purpose>/#<id>). Their addresses lead to their sheets and to the console's list. Three took a new id,
+  // a homebrew having the same. To remove after June 2027, with its test.
+  const moved = read.match(/^(.*\/)companions\/deck\/(?:([a-z]+)\/)?(?:index\.html)?$/);
+  let target = read + location.search + location.hash;
+  if (moved) {
+    const named = /^#[a-z0-9-]+$/.test(location.hash) && moved[2] ? location.hash.slice(1) : "";
+    const id = ["nimbus", "prysm", "switchdeck"].includes(named) ? `${named}-deck` : named;
+    target = id ? `${moved[1]}app/${id}/` : `${moved[1]}apps/deck/${moved[2] ? `?category=${moved[2]}` : ""}`;
+  }
+  if (read !== location.pathname || moved) {
     document.documentElement.removeAttribute("data-lost");
-    location.replace(read + location.search + location.hash);
+    location.replace(target);
   }
 }

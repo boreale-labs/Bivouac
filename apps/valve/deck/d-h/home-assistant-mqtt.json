@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "home-assistant-mqtt",
+  "name": "Home Assistant MQTT",
+  "summary": "Sends the state of the console to Home Assistant, through MQTT",
+  "category": "network",
+  "repository": {
+    "id": 1126404520,
+    "name": "jamesbiederbeck/decky-plugin-homeassistant"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-plugin-homeassistant-preview.zip"
+    }
+  ],
+  "needs": "An MQTT server",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

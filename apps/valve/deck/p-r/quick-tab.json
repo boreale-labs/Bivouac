@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "quick-tab",
+  "name": "Quick Tab",
+  "summary": "Gives a plugin its own icon in the quick access menu",
+  "category": "system",
+  "repository": {
+    "id": 1356548391,
+    "name": "moi952/decky-quick-tab"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-quick-tab-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "lego-suite",
+  "name": "LeGO Suite",
+  "summary": "Power, fan, light and button settings for the Legion Go",
+  "category": "system",
+  "repository": {
+    "id": 1456519332,
+    "name": "IoannesC/Lego-Suite"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "LeGO-Suite-Plugin-v*.zip"
+    }
+  ],
+  "know": "It can change the voltage of the graphics card or processor",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

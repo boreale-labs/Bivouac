@@ -88,7 +88,7 @@ jobs:
       skip: '["app", "author"]'
       # The companions' pages, one for each device and purpose, are drawn as one too.
       skip_page: '["companions/*/", "*/companions/*/"]'
-      extra: '["companions/xbox360/", "companions/deck/", "companions/deck/system/", "ru/companions/ps3/", "ja/companions/deck/", "app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/", "compare/#switch=jksv,checkpoint,edizon", "de/compare/#switch=horizon-oc,sys-clk"]'
+      extra: '["companions/xbox360/", "ru/companions/ps3/", "ja/companions/xbox360/", "app/sphaira/", "app/fake-08/", "app/hekate-toolbox/", "app/tesla-menu/", "app/ps4debug-ng/", "author/ppkantorski/", "de/app/sys-clk/", "ru/app/jksv/", "ja/app/kaivideo/", "compare/#switch=jksv,checkpoint,edizon", "de/compare/#switch=horizon-oc,sys-clk"]'
       wide: '["", "apps/"]'
       axe_english: true
       browsers: ${{ format('["{0}"]', matrix.browser) }}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-syncthing",
+  "name": "Decky Syncthing",
+  "summary": "Controls Syncthing from the quick access menu",
+  "category": "files",
+  "repository": {
+    "id": 639083574,
+    "name": "Azure-Agst/decky-syncthing"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Azure-Syncthing.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

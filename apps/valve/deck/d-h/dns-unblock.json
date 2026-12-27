@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "dns-unblock",
+  "name": "DNS Unblock",
+  "summary": "Gets around DNS blocking with encrypted DNS",
+  "category": "network",
+  "repository": {
+    "id": 1415910541,
+    "name": "Ch1mpleo/decky-dns-unblock"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-dns-unblock.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

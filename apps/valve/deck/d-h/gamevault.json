@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "gamevault",
+  "name": "GameVault",
+  "summary": "Installs and starts Epic, GOG, Amazon and itch.io games from Steam",
+  "category": "launchers",
+  "repository": {
+    "id": 1169055467,
+    "name": "Starkka15/GameVault"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "GameVault.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nothing-ear",
+  "name": "Nothing Ear",
+  "summary": "Controls Nothing and CMF earbuds",
+  "category": "system",
+  "repository": {
+    "id": 1416040422,
+    "name": "Josemolivaresc/decky-nothing-ear"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "nothing-ear-deck.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

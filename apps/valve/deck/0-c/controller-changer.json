@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "controller-changer",
+  "name": "Controller Changer",
+  "summary": "Chooses which controller the console imitates",
+  "category": "controllers",
+  "repository": {
+    "id": 1269140889,
+    "name": "lonsdaleite/steamos-controller-changer"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steamos-controller-changer-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

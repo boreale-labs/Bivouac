@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nonsteamlaunchers",
+  "name": "NonSteamLaunchers",
+  "summary": "Installs other game launchers and adds their games to Steam",
+  "category": "launchers",
+  "repository": {
+    "id": 657110776,
+    "name": "moraroy/NonSteamLaunchersDecky"
+  },
+  "files": [
+    {
+      "console": "deck"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

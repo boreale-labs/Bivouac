@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "netease-cloud-music-fotlim",
+  "name": "NetEase Cloud Music",
+  "summary": "Plays NetEase Cloud Music while a game runs",
+  "category": "media",
+  "repository": {
+    "id": 1472856853,
+    "name": "fotlim/decky-netease-music"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-netease-music.zip"
+    }
+  ],
+  "know": "Its interface is in Chinese",
+  "reviewed": "2026-12-26"
+}

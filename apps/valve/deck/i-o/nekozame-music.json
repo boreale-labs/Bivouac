@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nekozame-music",
+  "name": "nekozame music",
+  "summary": "Plays music files and YouTube while a game runs",
+  "category": "media",
+  "repository": {
+    "id": 1459699626,
+    "name": "purplekairi1312/nekozame-music-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "nekozame-music.zip"
+    }
+  ],
+  "needs": "Tauon",
+  "reviewed": "2026-12-26"
+}

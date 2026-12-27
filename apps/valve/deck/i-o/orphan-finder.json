@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "orphan-finder",
+  "name": "Orphan Finder",
+  "summary": "Finds and deletes folders left by removed games",
+  "category": "files",
+  "repository": {
+    "id": 1412512023,
+    "name": "deamos/steamos-orphan"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steamos-orphan.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

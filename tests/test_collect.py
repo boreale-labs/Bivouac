@@ -127,6 +127,28 @@ class App(unittest.TestCase):
             self.assertTrue(caught.exception.gone)
 
 
+class Plugins(unittest.TestCase):
+    """The Steam Deck's: their files are not opened."""
+
+    def look(self, entry: dict, *releases, downloaded=b"zip"):
+        with mock.patch.object(collect, "download", return_value=downloaded) as self.download, \
+                mock.patch.object(collect, "attested", return_value=False), mock.patch.object(collect, "by_workflow", return_value=False):
+            return collect.look(entry, repository(*releases), None, [])
+
+    def test_the_digest_github_gives_is_enough(self):
+        found = self.look({"console": "deck", "file": "lamp.zip"}, release("v1", asset("lamp.zip", b"zip")))
+        self.assertEqual((found["version"], found["opened"], found["status"]), ("v1", False, None))
+        self.download.assert_not_called()
+
+    def test_one_only_the_store_builds_takes_its_packages_version(self):
+        found = self.look({"console": "deck"}, downloaded=b'{"version": "0.3.1"}')
+        self.assertEqual(found["version"], "0.3.1")
+        self.assertNotIn("url", found)
+        with self.assertRaises(collect.Problem):
+            self.look({"console": "deck"}, downloaded=b"{}")
+        self.assertEqual(collect.line("lamp", found).split(), ["lamp", "deck", "-", "0.3.1", found["date"], "-"])
+
+
 class Pick(unittest.TestCase):
     def test_the_newest_release_that_has_the_file(self):
         found = [release("v3", asset("lamp.exe", b"")), release("v2", asset("lamp-2.nro", b"")), release("v1", asset("lamp-1.nro", b""))]

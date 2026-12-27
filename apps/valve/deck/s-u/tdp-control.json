@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "tdp-control",
+  "name": "TDP Control",
+  "summary": "Sets power limits beyond Steam's own menu",
+  "category": "system",
+  "repository": {
+    "id": 639956515,
+    "name": "Maclay74/decky-tdp-control"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-tdp-control.zip"
+    }
+  ],
+  "know": "Its author warns that wrong power values can damage the processor. Its author no longer maintains it",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

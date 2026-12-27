@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ftc-deck-controller",
+  "name": "FTC Deck Controller",
+  "summary": "Turns the console into a controller for FTC robots",
+  "category": "controllers",
+  "repository": {
+    "id": 1503836027,
+    "name": "DJtsdk/ftc-deck-controller"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ftc-deck-controller.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

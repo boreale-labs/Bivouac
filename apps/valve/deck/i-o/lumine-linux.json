@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "lumine-linux",
+  "name": "Lumine Linux",
+  "summary": "Runs a sing-box proxy",
+  "category": "network",
+  "repository": {
+    "id": 1505841576,
+    "name": "anglesgirl/LumineDecky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "LumineDecky-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

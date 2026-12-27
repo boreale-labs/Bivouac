@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nexus-deck",
+  "name": "Nexus Deck",
+  "summary": "Sound and vibration of PlayStation controllers over Bluetooth",
+  "category": "controllers",
+  "repository": {
+    "id": 1511819605,
+    "name": "Flairman30/nexusdeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "NexusDeck-v*-test.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

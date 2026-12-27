@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fantastic",
+  "name": "Fantastic",
+  "summary": "Fan curves for the Steam Deck",
+  "category": "system",
+  "repository": {
+    "id": 487672325,
+    "name": "NGnius/Fantastic"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Fantastic-v*.tar.gz"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

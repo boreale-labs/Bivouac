@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "browsec-decky",
+  "name": "Browsec Decky",
+  "summary": "Controls the Browsec VPN",
+  "category": "network",
+  "repository": {
+    "id": 1315068266,
+    "name": "soberdeer/browsec-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Browsec-Decky-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

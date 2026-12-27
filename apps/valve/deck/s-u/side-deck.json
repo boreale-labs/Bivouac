@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "side-deck",
+  "name": "Side Deck",
+  "summary": "Installs games from itch.io and GitHub",
+  "category": "stores",
+  "repository": {
+    "id": 1336712776,
+    "name": "RhanCandia/decky-sidedeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SideDeck.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

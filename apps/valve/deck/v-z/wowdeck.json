@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "wowdeck",
+  "name": "WoWDeck",
+  "summary": "Installs and updates World of Warcraft addons",
+  "category": "mods",
+  "repository": {
+    "id": 1436292185,
+    "name": "sigboe/wowdeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "WoWDeck.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

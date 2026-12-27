@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "anyvibration",
+  "name": "AnyVibration",
+  "summary": "Makes the Steam Deck's vibration stronger",
+  "category": "controllers",
+  "repository": {
+    "id": 1487988657,
+    "name": "TLin-Y/SteamDeckAnyVibration"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AnyVibration-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

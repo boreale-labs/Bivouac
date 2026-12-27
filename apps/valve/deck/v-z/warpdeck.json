@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "warpdeck",
+  "name": "WarpDeck",
+  "summary": "Installs Cloudflare WARP and turns it on and off",
+  "category": "network",
+  "repository": {
+    "id": 1379513776,
+    "name": "sonck201/warp-deck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "WarpDeck-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

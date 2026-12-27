@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "xbox-chat",
+  "name": "XBOX Chat",
+  "summary": "Reads and sends Xbox messages",
+  "category": "network",
+  "repository": {
+    "id": 1435132257,
+    "name": "burghr/decky-xodus-chat"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-xodus-chat-*.zip"
+    }
+  ],
+  "needs": "Xodus Nexus",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "screentime",
+  "name": "ScreenTime",
+  "summary": "Limits play time with regular breaks",
+  "category": "system",
+  "repository": {
+    "id": 1426638035,
+    "name": "jonathan-dd/screentime-decky-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ScreenTime.zip"
+    }
+  ],
+  "know": "Its interface is in German",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

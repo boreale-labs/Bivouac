@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "skullkey",
+  "name": "SkullKey",
+  "summary": "Installs and starts Epic, GOG and Amazon games from Steam",
+  "category": "launchers",
+  "repository": {
+    "id": 1288684117,
+    "name": "Necrosiak/SkullKey"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SkullKey.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

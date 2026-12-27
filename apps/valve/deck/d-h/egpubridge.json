@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "egpubridge",
+  "name": "eGPUBridge",
+  "summary": "Switches between an external graphics card and the built-in one",
+  "category": "system",
+  "repository": {
+    "id": 1230106457,
+    "name": "WowOne987/eGPUBridge"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "eGPUBridge-v*.alfa.zip"
+    }
+  ],
+  "know": "It can change the voltage of the graphics card or processor",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

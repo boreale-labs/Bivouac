@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "romm-sync",
+  "name": "RomM Sync",
+  "summary": "Installs the games of a RomM server and adds them to Steam",
+  "category": "emulators",
+  "repository": {
+    "id": 1297413616,
+    "name": "melikootje/Romm-emudecky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-romm-sync.zip"
+    }
+  ],
+  "needs": "A RomM server and EmuDeck",
+  "know": "Comes without any game: it is for copies of games the player owns",
+  "reviewed": "2026-12-26"
+}

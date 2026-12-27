@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckyls",
+  "name": "DeckyLS",
+  "summary": "Adds the frame generation of Lossless Scaling to games",
+  "category": "mods",
+  "repository": {
+    "id": 1433330898,
+    "name": "Rayekkk/DeckyLS"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyLS-*.zip"
+    }
+  ],
+  "needs": "Lossless Scaling, bought on Steam",
+  "reviewed": "2026-12-26"
+}

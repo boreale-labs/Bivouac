@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "mo2-universal-launcher",
+  "name": "MO2 Universal Launcher",
+  "summary": "Starts games modded with Mod Organizer 2",
+  "category": "mods",
+  "repository": {
+    "id": 1459046655,
+    "name": "BlakeASmith/decky-mo2-picker"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "mo2-universal-launcher-latest.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

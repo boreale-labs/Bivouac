@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gyro-dsu",
+  "name": "Gyro DSU",
+  "summary": "Checks motion servers and shows how the console is held",
+  "category": "controllers",
+  "repository": {
+    "id": 1305603632,
+    "name": "christopherl/decky-gyro-dsu"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "GyroDSU-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decksettings-deckfilter",
+  "name": "DeckSettings",
+  "summary": "Shows recommended settings from several sites",
+  "category": "launchers",
+  "repository": {
+    "id": 1488295942,
+    "name": "DeckFilter/sharedeck-y"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "sharedeck-y-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

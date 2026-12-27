@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gaming-status",
+  "name": "Gaming Status",
+  "summary": "Tells Home Assistant which game is running",
+  "category": "network",
+  "repository": {
+    "id": 1476254850,
+    "name": "adamjthompson/Gaming-Status-Decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "gaming-status-*.zip"
+    }
+  ],
+  "needs": "A Home Assistant server",
+  "reviewed": "2026-12-26"
+}

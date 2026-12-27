@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "stripmine",
+  "name": "StripMine",
+  "summary": "Idle mining game played on the light bar of a Steam Machine",
+  "category": "games",
+  "repository": {
+    "id": 1389239259,
+    "name": "Alyenax/StripMine"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "StripMine-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

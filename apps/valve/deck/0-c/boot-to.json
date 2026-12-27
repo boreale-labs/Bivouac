@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "boot-to",
+  "name": "Boot To",
+  "summary": "Restarts the console into another installed system",
+  "category": "system",
+  "repository": {
+    "id": 1482740051,
+    "name": "kjames2001/decky-boot-to"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-boot-to-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "autohdr-gamescope",
+  "name": "AutoHDR Gamescope",
+  "summary": "Turns the picture of SDR games into HDR",
+  "category": "system",
+  "repository": {
+    "id": 1454459899,
+    "name": "Pochowan/decky-autohdr"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-autohdr-v*.zip"
+    }
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-26"
+}

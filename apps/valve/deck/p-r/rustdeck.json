@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rustdeck",
+  "name": "RustDeck",
+  "summary": "Lets another device control the console, with RustDesk",
+  "category": "streaming",
+  "repository": {
+    "id": 1404656792,
+    "name": "Hintay/decky-rustdeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-rustdeck-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "amneziawg-basuev",
+  "name": "AmneziaWG",
+  "summary": "Connects to an AmneziaWG VPN",
+  "category": "network",
+  "repository": {
+    "id": 1242574235,
+    "name": "basuev/amneziawg-deck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AmneziaWG.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

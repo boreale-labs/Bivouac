@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "savelocker",
+  "name": "SaveLocker",
+  "summary": "Sets the launch options that SaveLocker needs",
+  "category": "saves",
+  "repository": {
+    "id": 1335360947,
+    "name": "SkorcherX/SaveLocker-Decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SaveLocker.zip"
+    }
+  ],
+  "needs": "SaveLocker",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "heroic-achievements",
+  "name": "Heroic Achievements",
+  "summary": "Shows GOG achievements when playing through Heroic",
+  "category": "launchers",
+  "repository": {
+    "id": 1472913535,
+    "name": "pbujanowski/heroic-achievements"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "heroic-achievements.zip"
+    }
+  ],
+  "needs": "Heroic Games Launcher",
+  "reviewed": "2026-12-26"
+}

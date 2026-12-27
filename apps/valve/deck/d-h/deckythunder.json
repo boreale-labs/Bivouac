@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckythunder",
+  "name": "DeckyThunder",
+  "summary": "Manages mods from Thunderstore",
+  "category": "mods",
+  "repository": {
+    "id": 1503883339,
+    "name": "wishmaker385/DeckyThunder"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyThunder-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

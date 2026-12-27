@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "piston",
+  "name": "Piston",
+  "summary": "Links the console to Home Assistant, with the Piston integration",
+  "category": "network",
+  "repository": {
+    "id": 1442565993,
+    "name": "White-Goblin/piston"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "piston-*.zip"
+    }
+  ],
+  "needs": "A Home Assistant server",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "wow-addons-bassobr",
+  "name": "WoW Addons",
+  "summary": "Installs and updates World of Warcraft addons",
+  "category": "mods",
+  "repository": {
+    "id": 1385202033,
+    "name": "bassobr/decky-wowup"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "wow-addons-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

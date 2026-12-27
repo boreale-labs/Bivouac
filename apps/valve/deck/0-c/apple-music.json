@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "apple-music",
+  "name": "Apple Music",
+  "summary": "Plays Apple Music while a game runs",
+  "category": "media",
+  "repository": {
+    "id": 1297794872,
+    "name": "BrielleG116/decky-apple-music"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "apple-music-plugin.zip"
+    }
+  ],
+  "needs": "An Apple Music subscription",
+  "reviewed": "2026-12-26"
+}

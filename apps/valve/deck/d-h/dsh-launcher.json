@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "dsh-launcher",
+  "name": "DSH Launcher",
+  "summary": "Controls the DeepSeek Harness agent from game mode",
+  "category": "system",
+  "repository": {
+    "id": 1425700970,
+    "name": "3570548848/dsh-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "dsh-decky.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

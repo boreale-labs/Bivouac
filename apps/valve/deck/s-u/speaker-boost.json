@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "speaker-boost",
+  "name": "Speaker Boost",
+  "summary": "Raises the volume above 100%",
+  "category": "system",
+  "repository": {
+    "id": 1261327778,
+    "name": "beaglemoo/decky-speaker-boost"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Speaker-Boost.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

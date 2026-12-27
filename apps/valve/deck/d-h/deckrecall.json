@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckrecall",
+  "name": "DeckRecall",
+  "summary": "Keeps copies of game saves and installs Proton",
+  "category": "saves",
+  "repository": {
+    "id": 1319570753,
+    "name": "Ren-Amamiya-pixle/DeckRecall"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckRecall.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -9,7 +9,7 @@
 
 # Bivouac
 
-An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U, Wii and GameCube), the PS2, the PSP, the PS3, the PS4, the PS5, the PS Vita, the Xbox, the Xbox 360, the Xbox One and Series and televisions under webOS (LG) or Tizen (Samsung): a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for the others, what kind of file it is. It hosts no program: every link goes to the author's own file.
+An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U, Wii and GameCube), the PS2, the PSP, the PS3, the PS4, the PS5, the PS Vita, the Xbox, the Xbox 360, the Xbox One and Series and televisions under webOS (LG) or Tizen (Samsung), and plugins of Decky Loader for the Steam Deck: a website in 15 languages, and its data as JSON. One file per homebrew, accepted by a person; every day, a workflow reads its repository and its latest release, opens the file and notes what it finds: for a Switch, whether the program was built for today's system; for the others, what kind of file it is. It hosts no program: every link goes to the author's own file.
 
 [![status: early preview](https://img.shields.io/badge/status-early%20preview-orange)](README.md)
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
@@ -71,7 +71,7 @@ GITHUB_TOKEN=$(gh auth token) python3 tools/collect.py out --only jksv   # one h
 
 | Path | Content |
 |---|---|
-| [`companions/`](companions/), [`lab/`](lab/) | [beside the catalogue](docs/rules.md#beside-the-catalogue): the programs that serve a console from a computer, a phone or a board, the Steam Deck's plugins, and the unfinished projects |
+| [`companions/`](companions/), [`lab/`](lab/) | [beside the catalogue](docs/rules.md#beside-the-catalogue): the programs that serve a console from a computer, a phone or a board, and the unfinished projects |
 | [`apps/`](apps/) | the sheets, one per homebrew, by family then console: `apps/nintendo/switch/`, `apps/playstation/ps5/`, `apps/lg/webos/`…, then by ranges of first letters, `apps/nintendo/switch/i-o/` ([which folder](docs/format.md#its-folder)) |
 | [`withdrawn.json`](withdrawn.json) | the repositories whose author asked to be left out |
 | [`left-out.json`](left-out.json) | the repositories a person read and did not keep |
@@ -100,4 +100,4 @@ Nothing in the app calls an AI service. More on [boreale.dev](https://boreale.de
 
 AGPL-3.0-only, see [`LICENSE`](LICENSE), for the code (`tools/`, `tests/`, the workflows). The facts of the index are free to reuse. Each homebrew, its name and its files belong to their authors, under the license its sheet shows. Maintained by [JigSawFr](https://github.com/JigSawFr), part of [Boréale](https://boreale.dev/?utm_source=github&utm_medium=readme).
 
-Bivouac is not affiliated with or endorsed by Nintendo, Sony Interactive Entertainment, Microsoft, LG Electronics or Samsung Electronics. Nintendo Switch, Nintendo 3DS, Nintendo DS, Nintendo GameCube, Wii U and Wii are trademarks of Nintendo; PlayStation, PSP, PS2, PS3, PS4, PS5 and PS Vita are trademarks of Sony Interactive Entertainment; Xbox, Xbox 360, Xbox One and Xbox Series X|S are trademarks of Microsoft; LG and webOS are trademarks of LG Electronics; Samsung and Tizen are trademarks of Samsung Electronics.
+Bivouac is not affiliated with or endorsed by Nintendo, Sony Interactive Entertainment, Microsoft, LG Electronics, Samsung Electronics or Valve. Nintendo Switch, Nintendo 3DS, Nintendo DS, Nintendo GameCube, Wii U and Wii are trademarks of Nintendo; PlayStation, PSP, PS2, PS3, PS4, PS5 and PS Vita are trademarks of Sony Interactive Entertainment; Xbox, Xbox 360, Xbox One and Xbox Series X|S are trademarks of Microsoft; LG and webOS are trademarks of LG Electronics; Samsung and Tizen are trademarks of Samsung Electronics; Steam Deck and SteamOS are trademarks of Valve Corporation.

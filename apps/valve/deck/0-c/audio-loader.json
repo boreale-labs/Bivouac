@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "audio-loader",
+  "name": "Audio Loader",
+  "summary": "Changes Steam's sounds and adds music to its menus",
+  "category": "themes",
+  "repository": {
+    "id": 525220486,
+    "name": "DeckThemes/SDH-AudioLoader"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SDH-AudioLoader-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

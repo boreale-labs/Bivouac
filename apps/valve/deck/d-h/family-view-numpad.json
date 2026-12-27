@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "family-view-numpad",
+  "name": "Family View Numpad",
+  "summary": "Shows number keys to type the family PIN",
+  "category": "system",
+  "repository": {
+    "id": 1406398622,
+    "name": "JamesDAdams/decky-family-pin-code"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "family-view-numpad-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-achievements",
+  "name": "steam-achievements",
+  "summary": "Shows achievement progress on the game pages",
+  "category": "launchers",
+  "repository": {
+    "id": 1307841223,
+    "name": "AG69075/steamOS_plugin_achievements"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SteamOS_plugin_achievements_v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

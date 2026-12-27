@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "magicpods",
+  "name": "MagicPods",
+  "summary": "Shows the battery of AirPods, Beats and Galaxy Buds",
+  "category": "system",
+  "repository": {
+    "id": 762426233,
+    "name": "steam3d/MagicPodsDecky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "MagicPods_*.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

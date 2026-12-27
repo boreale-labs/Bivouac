@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sdc-benchmark",
+  "name": "SDC Benchmark",
+  "summary": "Measures frame rates and draws charts of the results",
+  "category": "system",
+  "repository": {
+    "id": 1340940730,
+    "name": "Steamdeckchecker/SDC-Benchmark-"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SDC-Benchmark-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

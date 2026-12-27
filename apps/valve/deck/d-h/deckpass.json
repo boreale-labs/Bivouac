@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckpass",
+  "name": "DeckPass",
+  "summary": "Opens KeePassXC passwords and pastes them in games",
+  "category": "system",
+  "repository": {
+    "id": 993937858,
+    "name": "Teppichseite/DeckPass"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckPass.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

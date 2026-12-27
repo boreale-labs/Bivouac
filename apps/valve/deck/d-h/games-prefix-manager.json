@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "games-prefix-manager",
+  "name": "Games Prefix Manager",
+  "summary": "Finds and deletes Proton folders left by removed games",
+  "category": "files",
+  "repository": {
+    "id": 1146983185,
+    "name": "Saad-Alareqi/GamesPrefixManager"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "games-prefix-manager.zip"
+    }
+  ],
+  "root": true,
+  "store": true,
+  "reviewed": "2026-12-26"
+}

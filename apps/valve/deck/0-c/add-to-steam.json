@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "add-to-steam",
+  "name": "Add to Steam",
+  "summary": "Adds any file to Steam as a shortcut",
+  "category": "launchers",
+  "repository": {
+    "id": 658959020,
+    "name": "jurassicplayer/decky-addtosteam"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Add.to.Steam.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

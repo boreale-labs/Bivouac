@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "mirror-controls",
+  "name": "Mirror Controls",
+  "summary": "Mirrors a game's controller layout, left to right",
+  "category": "controllers",
+  "repository": {
+    "id": 1169267519,
+    "name": "semyonvlasov/steamdeck_mirror_controls"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steamdeck_mirror_controls.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

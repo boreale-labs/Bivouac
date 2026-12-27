@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "game-cartridges",
+  "name": "Game Cartridges",
+  "summary": "Turns a USB drive into a game cartridge",
+  "category": "files",
+  "repository": {
+    "id": 1467896133,
+    "name": "saschb2b/decky-game-cartridges"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "game-cartridges.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

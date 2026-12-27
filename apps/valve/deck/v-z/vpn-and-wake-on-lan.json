@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vpn-and-wake-on-lan",
+  "name": "VPN & Wake-on-LAN",
+  "summary": "Turns VPNs on and off, and wakes computers through them",
+  "category": "network",
+  "repository": {
+    "id": 1423844769,
+    "name": "TochaRude/VPN-WoL-Decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "VPN-WoL.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "proton-vpn",
+  "name": "Proton VPN",
+  "summary": "Connects to Proton VPN",
+  "category": "network",
+  "repository": {
+    "id": 1454678809,
+    "name": "Sleepl3zz/decky-proton-vpn"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-proton-vpn.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

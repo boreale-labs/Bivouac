@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-envtest",
+  "name": "Decky EnvTest",
+  "summary": "Shows technical details of a game, for plugin developers",
+  "category": "system",
+  "repository": {
+    "id": 945437311,
+    "name": "wowitsjack/deckyloader-envtest"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "envtest.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

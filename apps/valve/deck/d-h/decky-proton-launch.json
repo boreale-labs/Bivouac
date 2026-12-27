@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-proton-launch",
+  "name": "Decky Proton Launch",
+  "summary": "Manages the launch options of games",
+  "category": "launchers",
+  "repository": {
+    "id": 1168417107,
+    "name": "moi952/decky-proton-launch"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-proton-launch-v*.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

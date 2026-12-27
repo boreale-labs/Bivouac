@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ts3-quickaccess",
+  "name": "TS3 QuickAccess",
+  "summary": "Controls TeamSpeak 3 from the quick access menu",
+  "category": "network",
+  "repository": {
+    "id": 500145957,
+    "name": "ILadis/ts3-qs4sd"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "plugin.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

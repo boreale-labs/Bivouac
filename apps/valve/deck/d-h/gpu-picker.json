@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "gpu-picker",
+  "name": "GPU Picker",
+  "summary": "Lists graphics cards and prepares the command that picks one",
+  "category": "system",
+  "repository": {
+    "id": 1383227417,
+    "name": "revenpl/decky-gpu-picker"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-gpu-picker.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

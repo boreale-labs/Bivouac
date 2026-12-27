@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "youtube-cast-receiver",
+  "name": "YouTube Cast Receiver",
+  "summary": "Receives YouTube videos and music sent from a phone",
+  "category": "media",
+  "repository": {
+    "id": 1186467041,
+    "name": "artistro08/youtube-cast-receiver"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "youtube-cast-receiver.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

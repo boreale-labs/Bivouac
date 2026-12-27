@@ -472,6 +472,26 @@ class Site(Building):
         # The build tells it which variants read which language: its setting, and nothing written twice.
         self.assertIn('<script src="/assets/lost.js" data-shared="fr-ca=fr es-419=es"></script>', (self.build(app()) / "404.html").read_text(encoding="utf-8"))
 
+    @unittest.skipUnless(shutil.which("node"), "Node.js is not there")
+    def test_the_old_addresses_of_the_plugins_lead_to_the_steam_deck(self):
+        run = ("const went = []; globalThis.sessionStorage = { setItem() {} }; globalThis.document = { currentScript: { dataset: {} }, documentElement: { removeAttribute() {} } };"
+               "globalThis.location = { pathname: process.argv[2], search: '', hash: process.argv[3] ?? '', replace: (where) => went.push(where) };"
+               "(0, eval)(require('node:fs').readFileSync(process.argv[1], 'utf8')); console.log(JSON.stringify(went));")
+        went = lambda path, *more: json.loads(subprocess.run(["node", "-e", run, str(ROOT / "site" / "assets" / "lost.js"), path, *more], capture_output=True, text=True, check=True).stdout)   # noqa: E731
+        self.assertEqual(went("/companions/deck/"), ["/apps/deck/"])
+        self.assertEqual(went("/fr/companions/deck/system/"), ["/fr/apps/deck/?category=system"])
+        self.assertEqual(went("/fr/companions/deck/system/", "#css-loader"), ["/fr/app/css-loader/"])
+        self.assertEqual(went("/companions/deck/system/index.html", "#nimbus"), ["/app/nimbus-deck/"])
+        self.assertEqual(went("/companions/ps5/"), [])
+
+    def test_a_plugin_of_the_steam_deck_says_what_it_needs(self):
+        stored = {"console": "deck", "page": "https://github.com/example/lamp", "version": "1.0.0", "date": "2026-12-01", "prerelease": False,
+                  "status": None, "programs": [], "digest_published": False, "opened": False}
+        for one in (app("lamp", file("deck", None), root=True), app("lamp", stored, store=True)):
+            page = self.sheet(one, "fr")
+            self.assertIn("Decky Loader", page)
+        self.assertNotIn("/releases/download/", self.sheet(app("lamp", stored, store=True), "fr"))
+
     def test_how_many_languages_have_sheets_is_one_setting(self):
         """SHARED alone says which variants read their closest language's sheets: none, those of today, or all three."""
         self.assertEqual(set(build_site.VARIANTS), set(build_site.CLOSEST))

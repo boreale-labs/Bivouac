@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-achievement",
+  "name": "Decky-Achievement",
+  "summary": "Manages the achievements of Steam games",
+  "category": "launchers",
+  "repository": {
+    "id": 1167930628,
+    "name": "totallynotbakadestroyer/Decky-Achievement"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Achievement-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

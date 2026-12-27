@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wireguard",
+  "name": "WireGuard",
+  "summary": "Creates and connects WireGuard VPNs",
+  "category": "network",
+  "repository": {
+    "id": 1460004201,
+    "name": "Polgonite/decky-wireguard"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-wireguard-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

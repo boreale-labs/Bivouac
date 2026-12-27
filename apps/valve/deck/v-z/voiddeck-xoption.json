@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "voiddeck-xoption",
+  "name": "voiddeck",
+  "summary": "Fan and battery settings for SteamOS consoles",
+  "category": "system",
+  "repository": {
+    "id": 1505887258,
+    "name": "xoption/voiddeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "voiddeck.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

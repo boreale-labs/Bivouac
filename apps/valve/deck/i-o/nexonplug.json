@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "nexonplug",
+  "name": "NexonPlug",
+  "summary": "Installs NexonPlug and adds it to Steam",
+  "category": "launchers",
+  "repository": {
+    "id": 1473214263,
+    "name": "sunim87/decky-nexonplug"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "NexonPlug.zip"
+    }
+  ],
+  "know": "Its interface is in Korean",
+  "reviewed": "2026-12-26"
+}

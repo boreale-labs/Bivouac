@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-openrgb",
+  "name": "Decky-OpenRGB",
+  "summary": "Controls lights through OpenRGB",
+  "category": "controllers",
+  "repository": {
+    "id": 1498084499,
+    "name": "rdnamil/decky-openrgb"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-OpenRGB.zip"
+    }
+  ],
+  "needs": "OpenRGB",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tailremote",
+  "name": "TailRemote",
+  "summary": "Streams a Linux computer's games through Tailscale",
+  "category": "streaming",
+  "repository": {
+    "id": 1503951825,
+    "name": "gooob5/tailremote-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "TailRemote.zip"
+    }
+  ],
+  "needs": "TailRemote on the computer",
+  "reviewed": "2026-12-26"
+}

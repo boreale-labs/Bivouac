@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "japanese-lookup",
+  "name": "Japanese Lookup",
+  "summary": "Reads Japanese text on the screen and looks it up in Yomitan",
+  "category": "overlays",
+  "repository": {
+    "id": 1292220354,
+    "name": "scallsen/japanese-lookup"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "japanese-lookup-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

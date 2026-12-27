@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "anyaspectratio",
+  "name": "AnyAspectRatio",
+  "summary": "Fixes games for other screen shapes",
+  "category": "mods",
+  "repository": {
+    "id": 1457299653,
+    "name": "TLin-Y/AnyAspectRatio-Decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AnyAspectRatio-*.zip"
+    }
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-26"
+}

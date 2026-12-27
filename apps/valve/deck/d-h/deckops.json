@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckops",
+  "name": "DeckOps",
+  "summary": "Controls Tailscale and services running on the console",
+  "category": "network",
+  "repository": {
+    "id": 1369483265,
+    "name": "aanze/deckops-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "deckops.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

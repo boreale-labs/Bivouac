@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-controller",
+  "name": "Decky Controller",
+  "summary": "Turns the console into a wired controller for a computer",
+  "category": "controllers",
+  "repository": {
+    "id": 1343274026,
+    "name": "Flexlug/decky-controller"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-controller.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

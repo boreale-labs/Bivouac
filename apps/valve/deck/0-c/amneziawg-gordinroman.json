@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "amneziawg-gordinroman",
+  "name": "AmneziaWG",
+  "summary": "Connects to an AmneziaWG VPN",
+  "category": "network",
+  "repository": {
+    "id": 1244640553,
+    "name": "GordinRoman/decky-amnezia"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AmneziaWG.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

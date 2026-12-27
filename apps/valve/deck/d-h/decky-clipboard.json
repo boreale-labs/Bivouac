@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "decky-clipboard",
+  "name": "Decky Clipboard",
+  "summary": "Shares copied text with other devices through a web page",
+  "category": "files",
+  "repository": {
+    "id": 1126600922,
+    "name": "Torther/DeckyClipboard"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-clipboard.zip"
+    }
+  ],
+  "root": true,
+  "store": true,
+  "reviewed": "2026-12-26"
+}

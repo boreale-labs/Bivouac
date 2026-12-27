@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckito-lfg",
+  "name": "Deckito LFG",
+  "summary": "Adds frame generation to the games it supports",
+  "category": "mods",
+  "repository": {
+    "id": 1491715182,
+    "name": "maksim-romanov/Deckito-LFG"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "deckito-control.zip"
+    }
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "gamesync-portproton",
+  "name": "GameSync PortProton",
+  "summary": "Syncs the saves of PortProton games with a cloud storage",
+  "category": "saves",
+  "repository": {
+    "id": 1131878038,
+    "name": "Differin3/GameSync-NonSteam"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "gamesync-nonsteam.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}
