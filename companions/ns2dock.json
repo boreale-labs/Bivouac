@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ns2dock",
+  "name": "NS2Dock",
+  "summary": "Sends packages, mods and homebrew from a Mac to a Switch 2",
+  "category": "files",
+  "repository": {
+    "id": 1513458522,
+    "name": "Tiomehsh/NS2Dock"
+  },
+  "reviewed": "2026-12-27",
+  "files": [
+    {
+      "runs_on": "macos"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "macOS 13 or later, your console's prod.keys, and SeedSwap or an FTP server on the console",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "features": [
+    "Installs your own packages over USB or FTP",
+    "Installs, updates and rolls back homebrew",
+    "Manages mods, files and configuration backups"
+  ]
+}

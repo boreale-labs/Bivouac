@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "nx2-imgui",
+  "name": "nx2-imgui",
+  "summary": "Menu over games with cheats, mods, FTP and a frame rate display",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu",
+    "cheats",
+    "game-mods",
+    "frame-rate",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1507982966,
+    "name": "capibawa/nx2-imgui"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-imgui-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN from 19 December 2026 or later, built from source",
+  "know": "Does not work together with the Ultrahand overlay: remove nx-ovlloader or ovll to use its menu.",
+  "features": [
+    "Finds, changes and freezes values in a game's memory, and runs cheat codes",
+    "Turns LayeredFS mods on and off",
+    "Runs an FTP server and starts or stops plugins",
+    "Gives developers Dear ImGui for apps, plugins and game mods"
+  ],
+  "shots": [
+    "docs/cheats.webp",
+    "docs/fps.webp",
+    "docs/mods.webp",
+    "docs/plugins.webp"
+  ],
+  "risks": [
+    {
+      "kind": "security",
+      "what": "The FTP plugin sends passwords and files unencrypted",
+      "protect": "Use it only on a network you trust",
+      "quote": "The server only has passive mode, and no TLS. Passwords and files aren't encrypted, so only use it in a network you trust.",
+      "source": "https://github.com/capibawa/nx2-imgui/blob/main/plugins/ftp/README.md",
+      "date": "2026-12-27"
+    }
+  ],
+  "reviewed": "2026-12-27"
+}
