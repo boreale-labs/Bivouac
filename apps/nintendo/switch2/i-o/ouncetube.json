@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ouncetube",
+  "name": "OunceTube",
+  "summary": "YouTube's television app, with ad and sponsor skipping",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1508476360,
+    "name": "nyathea/ouncetube"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncetube-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "features": [
+    "Up to 4K when docked, 1080p in handheld mode",
+    "Voice search with the console's microphone",
+    "Ad blocking, SponsorBlock and playback speed",
+    "Updates itself from its releases"
+  ],
+  "reviewed": "2026-12-27"
+}

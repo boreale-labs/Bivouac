@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ouncecontrol",
+  "name": "OunceControl",
+  "summary": "Uses PlayStation, Xbox and other controllers on a Switch 2",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers",
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1512009212,
+    "name": "rushinzz/OunceControl"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceControl-kaiHEN.zip"
+    }
+  ],
+  "needs": "The latest kaiHEN release",
+  "know": "Vibration does not work in retail games, and these controllers do not wake a sleeping console.",
+  "features": [
+    "Up to four controllers at once, by cable, dongle or Bluetooth",
+    "Motion controls, button remapping and a profile per controller",
+    "A setup app pairs and tests them on the console"
+  ],
+  "reviewed": "2026-12-27"
+}

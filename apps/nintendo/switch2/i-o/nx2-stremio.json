@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "nx2-stremio",
+  "name": "Stremio for Switch 2",
+  "summary": "Unofficial port of the Stremio app for Android TV",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1512578591,
+    "name": "capibawa/nx2-stremio"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-stremio-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, 400 MB on the SD card and a Stremio account",
+  "know": "The first start downloads Stremio itself, 75 MB.",
+  "warns": [
+    "fetches",
+    "sources"
+  ],
+  "features": [
+    "Up to 4K docked and 1080p in handheld mode",
+    "HDR, 5.1 surround and a choice of three players",
+    "Signs in with a QR code and updates itself"
+  ],
+  "shots": [
+    "screenshots/home.jpg",
+    "screenshots/film.jpg",
+    "screenshots/player.jpg"
+  ],
+  "reviewed": "2026-12-27"
+}

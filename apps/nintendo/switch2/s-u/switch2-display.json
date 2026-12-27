@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "switch2-display",
+  "name": "Switch 2 Display",
+  "summary": "Turns the console into a second screen and speakers for a Windows PC",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1499743349,
+    "name": "DarkEslariate/switch2-display"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Switch2Display-Release.zip"
+    }
+  ],
+  "needs": "kaiHEN, hbmenu and a Windows 10 or 11 PC",
+  "know": "For USB, use the console's bottom port. The first setup installs two Windows drivers.",
+  "features": [
+    "1080p at 120 frames a second, over USB or Wi-Fi",
+    "Touch screen, controllers and motion control the PC",
+    "Carries the computer's sound to the console"
+  ],
+  "reviewed": "2026-12-27"
+}

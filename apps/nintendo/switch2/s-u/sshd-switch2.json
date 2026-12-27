@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "sshd-switch2",
+  "name": "sshd for Switch 2",
+  "summary": "SSH and SFTP server for the SD card",
+  "category": "network",
+  "purposes": [
+    "remote-shell",
+    "file-server"
+  ],
+  "repository": {
+    "id": 1472565808,
+    "name": "shubshub/sshd-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sshd.nro"
+    }
+  ],
+  "needs": "kaiHEN and hbmenu",
+  "know": "Signs in with SSH keys only, on port 2222: add your public key to the authorized_keys file first.",
+  "features": [
+    "Copies files to and from the SD card with scp or sftp",
+    "Starts a homebrew from the computer's command line"
+  ],
+  "reviewed": "2026-12-27"
+}

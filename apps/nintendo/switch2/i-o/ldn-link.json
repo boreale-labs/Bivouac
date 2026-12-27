@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "ldn-link",
+  "name": "LDN Link",
+  "summary": "Holds a local wireless link open so LAN games play console to console",
+  "category": "network",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1513169342,
+    "name": "CL0SSIFY/ldn-link"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ldn-link-switch2.zip"
+    },
+    {
+      "console": "switch",
+      "file": "ldn-link-switch1.zip"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2 or Atmosphère on a Switch, with an Ultrahand or Tesla overlay loader",
+  "know": "The radio does one thing at a time: take each console off Wi-Fi, and set LDN Link back to Off when done.",
+  "features": [
+    "Links a Switch and a Switch 2 without a router or a computer",
+    "One console hosts, the others join, from an overlay menu",
+    "Shows the state, the address and the other consoles"
+  ],
+  "reviewed": "2026-12-27"
+}

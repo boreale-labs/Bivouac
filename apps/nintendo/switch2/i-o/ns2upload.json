@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ns2upload",
+  "name": "NS2Upload",
+  "summary": "Backs up saves and homebrew to a computer and puts them back",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1511554848,
+    "name": "phantomptr/ns2upload"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ns2upload.nro"
+    }
+  ],
+  "needs": "kaiHEN, and its program on a Windows, macOS or Linux computer",
+  "know": "First version, tried by its author on one Switch 2 in system 23.0.1. Backups are not encrypted.",
+  "features": [
+    "Keeps older versions of every save, mod and setting",
+    "Can back up by itself after you close a game",
+    "Sends files and folders to the SD card from a web page"
+  ],
+  "reviewed": "2026-12-27"
+}
