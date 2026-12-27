@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "overdrive",
+  "name": "Overdrive",
+  "summary": "Power, frame rate and fan settings for ROG Ally consoles",
+  "category": "system",
+  "repository": {
+    "id": 1431771225,
+    "name": "musika08/overdrive"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "overdrive-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

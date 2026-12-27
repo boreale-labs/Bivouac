@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "autoflatpaks",
+  "name": "AutoFlatpaks",
+  "summary": "Updates Flatpak apps from game mode",
+  "category": "system",
+  "repository": {
+    "id": 562424346,
+    "name": "jurassicplayer/decky-autoflatpaks"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-autoflatpaks.zip"
+    }
+  ],
+  "root": true,
+  "store": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-games-info",
+  "name": "Steam Games Info",
+  "summary": "Shows the versions of installed games and what they run on",
+  "category": "launchers",
+  "repository": {
+    "id": 1278337646,
+    "name": "lonsdaleite/steam-games-info"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steam-games-info-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

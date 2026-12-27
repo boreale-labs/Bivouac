@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "spoutremoteplay",
+  "name": "SpoutRemotePlay",
+  "summary": "Prepares the computer and its screen for Remote Play",
+  "category": "streaming",
+  "repository": {
+    "id": 1412083425,
+    "name": "justjoseorg/SpoutRemotePlay"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SpoutRemotePlay-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "egpu-game-config-swap",
+  "name": "eGPU Game Config Swap",
+  "summary": "Changes game settings by itself with an external graphics card",
+  "category": "mods",
+  "repository": {
+    "id": 1328863809,
+    "name": "kanonjeong-ops/gfxprofile"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "gfxprofile.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

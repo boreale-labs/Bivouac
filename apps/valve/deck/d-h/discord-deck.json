@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "discord-deck",
+  "name": "Discord Deck",
+  "summary": "Controls Discord voice chat from the quick access menu",
+  "category": "network",
+  "repository": {
+    "id": 1416077047,
+    "name": "brunoccst/discord-decky-loader-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "discord-deck.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

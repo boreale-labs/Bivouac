@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-framegen-hub",
+  "name": "Decky FrameGen Hub",
+  "summary": "Installs upscaling and frame generation tools, one choice per game",
+  "category": "mods",
+  "repository": {
+    "id": 1456712220,
+    "name": "davnozdu/Decky-FrameGen-Hub"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky.FrameGen.Hub.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

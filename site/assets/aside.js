@@ -6,7 +6,7 @@
   const STEP = 12;
   const form = document.querySelector(".aside-filters");
   const groups = document.querySelector(".aside-all");
-  // On a page with no choice to make (one device's companions, the Steam Deck's plugins for one purpose), only that.
+  // On a page with no choice to make (one device's companions), only that.
   if (!form) {
     const open = () => {
       const row = document.getElementById(decodeURIComponent(location.hash.slice(1)));

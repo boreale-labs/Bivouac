@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decksmb",
+  "name": "DeckSMB",
+  "summary": "Shares the console's files on the network, through Samba",
+  "category": "files",
+  "repository": {
+    "id": 1195612233,
+    "name": "bonorca/DeckSMB"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckSMB.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

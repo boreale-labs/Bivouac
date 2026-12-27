@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ally-dsp",
+  "name": "Ally DSP",
+  "summary": "Tunes the speakers of ROG Ally consoles",
+  "category": "system",
+  "repository": {
+    "id": 1376873251,
+    "name": "bassobr/decky-ally-dsp"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ally-dsp-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

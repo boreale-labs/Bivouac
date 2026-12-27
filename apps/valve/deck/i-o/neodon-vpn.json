@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "neodon-vpn",
+  "name": "Neodon VPN",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "category": "network",
+  "repository": {
+    "id": 1342950250,
+    "name": "M501/neodon-vpn"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "neodon-vpn-*.tar.gz"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

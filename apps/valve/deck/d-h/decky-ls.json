@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "decky-ls",
+  "name": "Decky LS",
+  "summary": "Adds the frame generation of Lossless Scaling to games",
+  "category": "mods",
+  "repository": {
+    "id": 1473613330,
+    "name": "lumen-tools/Decky-LS"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-LS.zip"
+    }
+  ],
+  "needs": "Lossless Scaling, bought on Steam",
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-26"
+}

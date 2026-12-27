@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "memoryeditor",
+  "name": "MemoryEditor",
+  "summary": "Finds and changes values in the memory of a running game",
+  "category": "mods",
+  "repository": {
+    "id": 1308195614,
+    "name": "EdinH86/memoryeditor"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "memoryeditor-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

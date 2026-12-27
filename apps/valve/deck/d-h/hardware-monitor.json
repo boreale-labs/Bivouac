@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "hardware-monitor",
+  "name": "Hardware Monitor",
+  "summary": "Shows the load and temperatures of a computer on the network",
+  "category": "system",
+  "repository": {
+    "id": 1353045504,
+    "name": "JamesNMartin/decky-hardware-monitor"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-hardware-monitor.zip"
+    }
+  ],
+  "needs": "Libre Hardware Monitor on the computer",
+  "reviewed": "2026-12-26"
+}

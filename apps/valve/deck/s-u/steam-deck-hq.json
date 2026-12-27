@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-deck-hq",
+  "name": "Steam Deck HQ",
+  "summary": "Shows Steam Deck HQ reviews and recommended settings",
+  "category": "launchers",
+  "repository": {
+    "id": 1190865678,
+    "name": "DeckFilter/sdhq-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "sdhq-plugin.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

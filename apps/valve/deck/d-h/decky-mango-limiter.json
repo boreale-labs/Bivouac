@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-mango-limiter",
+  "name": "Decky Mango Limiter",
+  "summary": "Limits the frame rate with MangoHud",
+  "category": "system",
+  "repository": {
+    "id": 1483816730,
+    "name": "lumen-tools/Decky-Mango-Limiter"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Mango-Limiter-*.zip"
+    }
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-26"
+}

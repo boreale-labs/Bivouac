@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-sub-translator",
+  "name": "Decky Sub Translator",
+  "summary": "Translates subtitles and text on the screen",
+  "category": "overlays",
+  "repository": {
+    "id": 1477339399,
+    "name": "vumaquan/decky-sub-translator"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Sub-Translator-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

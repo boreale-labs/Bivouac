@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ally-center",
+  "name": "Ally Center",
+  "summary": "Power, light and battery settings for the ROG Ally",
+  "category": "system",
+  "repository": {
+    "id": 1123273541,
+    "name": "PixelAddictUnlocked/allycenter"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "allycenter-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

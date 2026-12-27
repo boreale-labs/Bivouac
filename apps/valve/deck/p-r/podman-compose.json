@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "podman-compose",
+  "name": "Podman Compose",
+  "summary": "Manages Podman Compose containers",
+  "category": "system",
+  "repository": {
+    "id": 1409837848,
+    "name": "dr1s/decky-podman-compose"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-podman-compose-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

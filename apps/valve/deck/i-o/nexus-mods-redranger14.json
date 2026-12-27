@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nexus-mods-redranger14",
+  "name": "Nexus Mods",
+  "summary": "Installs mods and collections from Nexus Mods",
+  "category": "mods",
+  "repository": {
+    "id": 1302975282,
+    "name": "RedRanger14/decky-nexus"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Nexus-Mods-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

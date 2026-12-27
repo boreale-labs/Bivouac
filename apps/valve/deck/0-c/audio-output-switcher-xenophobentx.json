@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "audio-output-switcher-xenophobentx",
+  "name": "Audio Output Switcher",
+  "summary": "Switches between audio outputs",
+  "category": "system",
+  "repository": {
+    "id": 1319328944,
+    "name": "xenophobentx/decky-audio-switcher"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "audio-output-switcher.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

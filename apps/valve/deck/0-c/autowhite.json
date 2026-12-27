@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "autowhite",
+  "name": "AutoWhite",
+  "summary": "Warms the colors of the screen in the dark",
+  "category": "system",
+  "repository": {
+    "id": 1413376171,
+    "name": "GaricST/AutoWhite"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AutoWhite-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

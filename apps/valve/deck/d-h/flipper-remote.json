@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flipper-remote",
+  "name": "Flipper Remote",
+  "summary": "Sends the signals saved on a Flipper Zero",
+  "category": "controllers",
+  "repository": {
+    "id": 1469603673,
+    "name": "CodeKonga/flipper-remote"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "flipper-remote-decky-*.zip"
+    }
+  ],
+  "needs": "A Flipper Zero",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "romm-downloader",
+  "name": "RomM Downloader",
+  "summary": "Downloads games from a RomM server",
+  "category": "emulators",
+  "repository": {
+    "id": 1365966459,
+    "name": "AshleyWragg/decky-romm"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-romm.zip"
+    }
+  ],
+  "needs": "A RomM server",
+  "know": "Comes without any game: it is for copies of games the player owns",
+  "reviewed": "2026-12-26"
+}

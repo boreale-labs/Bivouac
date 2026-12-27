@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "custom-loader-shuffle",
+  "name": "Custom Loader Shuffle",
+  "summary": "Changes the loading animation at each game",
+  "category": "themes",
+  "repository": {
+    "id": 1471252572,
+    "name": "mrkingjaydee/custom-loader-shuffle"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "CustomLoaderShuffle-v*.zip"
+    }
+  ],
+  "needs": "CSS Loader",
+  "reviewed": "2026-12-26"
+}

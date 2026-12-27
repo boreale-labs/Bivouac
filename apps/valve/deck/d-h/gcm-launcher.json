@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "gcm-launcher",
+  "name": "GCM-Launcher",
+  "summary": "Installs Game Cheats Manager and starts it from Steam",
+  "category": "mods",
+  "repository": {
+    "id": 1362621229,
+    "name": "waynegeng/GCM-Launcher"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "GCM-Launcher-*-SteamOS.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

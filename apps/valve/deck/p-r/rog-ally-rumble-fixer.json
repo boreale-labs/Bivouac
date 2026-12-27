@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rog-ally-rumble-fixer",
+  "name": "ROG Ally Rumble Fixer",
+  "summary": "Fixes the strength of vibration on the ROG Ally X",
+  "category": "controllers",
+  "repository": {
+    "id": 1172999490,
+    "name": "alicerum/rog-ally-rumble-fixer"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "rog-ally-rumble-fixer.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

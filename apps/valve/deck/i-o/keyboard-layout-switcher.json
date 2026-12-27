@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "keyboard-layout-switcher",
+  "name": "Keyboard Layout Switcher",
+  "summary": "Changes the layout of external keyboards",
+  "category": "controllers",
+  "repository": {
+    "id": 1481370808,
+    "name": "dehemka/kls"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "keyboard-layout-switcher.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "obs-buttons",
+  "name": "OBS Buttons",
+  "summary": "Starts and stops recording and streaming in OBS",
+  "category": "streaming",
+  "repository": {
+    "id": 1476534277,
+    "name": "Habbo420/obs-buttons"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "OBS-Buttons.zip"
+    }
+  ],
+  "needs": "OBS",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rom-library",
+  "name": "ROM Library",
+  "summary": "Adds retro games to Steam, with their pictures and options",
+  "category": "emulators",
+  "repository": {
+    "id": 1436785524,
+    "name": "dbarth/decky-rom-library"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "rom-library.zip"
+    }
+  ],
+  "know": "Comes without any game: it is for copies of games the player owns",
+  "reviewed": "2026-12-26"
+}

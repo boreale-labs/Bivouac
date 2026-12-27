@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "mudfish-vpn",
+  "name": "Mudfish VPN",
+  "summary": "Controls the Mudfish VPN from game mode",
+  "category": "network",
+  "repository": {
+    "id": 1450076417,
+    "name": "sejongY00/mudfish-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "mudfish-decky-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

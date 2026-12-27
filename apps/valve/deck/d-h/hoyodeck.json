@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "hoyodeck",
+  "name": "HoYoDeck",
+  "summary": "Installs and starts HoYoverse games",
+  "category": "launchers",
+  "repository": {
+    "id": 1379540585,
+    "name": "Java-Sama/HoYoDeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "hoyodeck.zip"
+    }
+  ],
+  "know": "Its interface is in Chinese",
+  "reviewed": "2026-12-26"
+}

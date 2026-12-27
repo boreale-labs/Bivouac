@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "xray-decky-happ",
+  "name": "Xray Decky Happ",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "category": "network",
+  "repository": {
+    "id": 1322961778,
+    "name": "evoit17/xray-decky-happ"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "xray-decky-happ-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

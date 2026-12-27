@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-deck-backup",
+  "name": "Steam Deck Backup",
+  "summary": "Backs up saves, pictures and settings, and restores them",
+  "category": "saves",
+  "repository": {
+    "id": 1368939704,
+    "name": "nicholasyoannou/steamdeck-backup"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steam-deck-backup-decky.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

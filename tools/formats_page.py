@@ -95,6 +95,8 @@ SHOWN = 4                   # links a sheet gives at most
 
 def format_of(file: dict) -> Format | None:
     """What a file of the index is, when the page says it. One in an archive is what the archive holds, not the archive."""
+    if file["console"] == "deck":       # A plugin's zip: Decky Loader takes it as it is, the sheet says how.
+        return None
     console, kind, ending = file["console"], file.get("kind"), file["name"].rsplit(".", 1)[-1].lower()
     name = KINDS.get((console, kind)) or kind or {"kip1": "kip", "7z": "zip", "rar": "zip"}.get(ending, ending)
     found = BY_NAME.get(name)

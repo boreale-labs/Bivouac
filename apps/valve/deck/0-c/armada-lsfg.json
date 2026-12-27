@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "armada-lsfg",
+  "name": "Armada LSFG",
+  "summary": "Manages frame generation profiles on Armada OS consoles",
+  "category": "mods",
+  "repository": {
+    "id": 1317061979,
+    "name": "BakaPute/ArmadaLSFG"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ArmadaLSFG-v*.zip"
+    }
+  ],
+  "needs": "Lossless Scaling, bought on Steam",
+  "reviewed": "2026-12-26"
+}

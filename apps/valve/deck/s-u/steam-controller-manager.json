@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-controller-manager",
+  "name": "Steam Controller Manager",
+  "summary": "Manages the pairing of Steam Controllers",
+  "category": "controllers",
+  "repository": {
+    "id": 1289306725,
+    "name": "Leseratte10/decky-steam-controller-manager"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-steam-controller-manager.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "achievement-companion",
+  "name": "Achievement Companion",
+  "summary": "Achievements of Steam, RetroAchievements, PSN and Xbox in one place",
+  "category": "launchers",
+  "repository": {
+    "id": 1214499003,
+    "name": "parvagans/achievement-companion"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "achievement-companion-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

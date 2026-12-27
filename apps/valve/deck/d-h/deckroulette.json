@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckroulette",
+  "name": "DeckRoulette",
+  "summary": "Picks a random game from the library",
+  "category": "launchers",
+  "repository": {
+    "id": 609684434,
+    "name": "davocarli/deck-roulette"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "deck-roulette-*.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

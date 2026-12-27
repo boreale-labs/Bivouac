@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bootnext",
+  "name": "BootNext",
+  "summary": "Restarts the console into another installed system",
+  "category": "system",
+  "repository": {
+    "id": 1319464059,
+    "name": "rsore/decky-bootnext"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-bootnext-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

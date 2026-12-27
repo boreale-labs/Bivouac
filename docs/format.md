@@ -26,11 +26,13 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `summary` | what it does, in English, 120 characters at most, no full stop, no praise |
 | `category` | `controllers`, `emulators`, `files`, `games`, `launchers`, `media`, `mods`, `network`, `overlays`, `saves`, `stores`, `streaming`, `system` or `themes` |
 | `repository.id` | GitHub's number for the repository (`id` in `https://api.github.com/repos/<owner>/<name>`): it survives a rename, and shows that another repository took the name |
-| `files[].console` | `switch`, `switch2`, `n3ds` (Nintendo 3DS), `nds` (Nintendo DS), `wiiu`, `wii`, `gamecube`, `ps2`, `ps3`, `ps4`, `ps5`, `psp`, `vita` (the PS Vita and the PS TV), `xbox` (the first Xbox), `xbox360`, `xboxone` (the Xbox One and the Xbox Series), `webos` (LG) or `tizen` (Samsung), one entry each |
+| `files[].console` | `switch`, `switch2`, `n3ds` (Nintendo 3DS), `nds` (Nintendo DS), `wiiu`, `wii`, `gamecube`, `ps2`, `ps3`, `ps4`, `ps5`, `psp`, `vita` (the PS Vita and the PS TV), `xbox` (the first Xbox), `xbox360`, `xboxone` (the Xbox One and the Xbox Series), `webos` (LG), `tizen` (Samsung) or `deck` (the Steam Deck: a plugin of Decky Loader), one entry each |
 | `files[].kind` | on a 3DS, what the file is, alone or in a zip or a 7z: `cia` (a title to install), `3dsx` (for the Homebrew Launcher), `3gx` (a plugin of Luma3DS) or `firm` (what starts before the system). On a DS, `nds`. On a Wii U, `wuhb` (a bundle, with its icon) or `rpx` (a program), `hbl` (an ELF program, for the older Homebrew Launcher), `wps` or `wms` (a plugin or a module of Aroma) or `wup` (a title to install); on a Wii, `dol` (a program for the Homebrew Channel, a DOL or an ELF) or `wad` (a title to install); alone or in a zip or a 7z. On a GameCube, `cube` (a program, a DOL or an ELF), `gci` (a file for a memory card, which holds a program in a saved game's place) or `iso` (a disc image), alone or in a zip or a 7z, or `data`. On a PS2, `ee` (a program, an ELF for its processor) or `iso` (a disc image that names its program in SYSTEM.CNF), alone or in a zip or a 7z, or `data` (files a program or the console reads). On a PSP, `pbp` (an app, the file EBOOT.PBP) or `prx` (a plugin), alone or in a zip or a 7z, or `data` (what a game or the system reads: a saved game, a changed file, a part of a custom firmware). On a PS3, `pkg` (a package), `self` (a program), `sprx` (a plugin of a custom firmware) or `app` (an app's folder), alone or in a zip or a 7z, `bin` (a raw payload) or `data`. On a PS4 or a PS5, what the file is: `pkg` (a package), `elf` (an ELF program, alone or in a zip), `bin` (a raw payload), `prx` (plugins, PS4 only) or `app` (a zip with an app's folder, PS5 only). On a PS Vita, `vpk` (an app, alone or in a zip), `app` (a zip with an app's folder), `skprx` (a plugin of the system's kernel) or `suprx` (a plugin of an app), alone or in a zip; one with both kinds is `skprx`. On the first Xbox, `xbe` (a program), `iso` (a disc's image), `flash` (what is written to a chip) or `data`; on an Xbox 360, `xex` (a program), `plugin` (one that others load), `stfs` (a container the console installs), `xenon` (an ELF program for XeLL), `flash` or `data`; on an Xbox One or a Series, `msix` (an app or a bundle of them: `.msix`, `.appx`, `.msixbundle` or `.appxbundle`), `exe` (a program) or `data`; alone or in a zip or a 7z. On a television, `ipk` (webOS), `wgt` or `tpk` (Tizen: a web app, or a native one). Never given for a Switch |
-| `files[].file` | the release file's name, `*` where the version goes |
+| `files[].file` | the release file's name, `*` where the version goes. Left out for a plugin that only Decky's store builds (`store`) |
 | `files[].programs` | optional: which programs of an archive to read, by path, when not all |
 | `needs` | optional: what the user must have besides |
+| `root` | a plugin of the Steam Deck only, `true` when its `plugin.json` asks for administrator rights |
+| `store` | a plugin of the Steam Deck only, `true` when Decky's store has it |
 | `ours` | optional, `true`: made by Boréale |
 | `unlocks` | `true` on what unlocks a console, starts it another way or works before its system does ([the rule](rules.md#what-unlocks-a-console)): the sheet warns before the download, and no app installs the file. Asked for by the purposes `bootloader`, `custom-firmware`, `exploit-launcher` and `homebrew-enabler` |
 | `warns` | what its sheet warns of before the download, a list ([what each says](rules.md#what-a-sheet-warns-of)): `game`, `copies`, `emulates`, `fetches`, `firmware`, `keys`, `borrowed`, `others`, `discs`, `sources`, `channels`. The words are the site's, in every language, and no app installs the file. A companion and a project of the lab can have it too |
@@ -72,6 +74,7 @@ Versions, dates, licenses and what follows are not written by hand: the daily ru
 | `microsoft` | `xbox`, `xbox360`, `xboxone` |
 | `lg` | `webos` |
 | `samsung` | `tizen` |
+| `valve` | `deck` |
 
 A homebrew has one sheet, even for several consoles or two families: it goes in the folder of **the first console of its `files`**, and the site lists it under each of them. Adding a console after the first does not move it. An `id` is used once, whatever the folder: it makes the page's address, which does not depend on where the sheet is.
 
@@ -83,19 +86,15 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 [What stands beside the catalogue](rules.md#beside-the-catalogue). Both have `schema`, `id`, `name`, `summary`, `repository` and `reviewed`, as a sheet does, and `know` if something must be known first. An id is its file's name. A repository has one sheet, in one place.
 
-A plugin of the Steam Deck is a companion whose file is in `companions/deck/`: GitHub shows a thousand files of a folder at most. An id is used once in both folders.
-
 | Field | In | Content |
 |---|---|---|
-| `category` | both | what it is for, one of [the catalogue's categories](#a-sheet-appsfamilyconsoleidjson); without it, the page finds it by its device only. A plugin of the Steam Deck must have it |
-| `serves` | companion | the consoles it is for, the main one first; `deck` alone for a plugin of the Steam Deck |
-| `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web`, `board` or `deck`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
+| `category` | both | what it is for, one of [the catalogue's categories](#a-sheet-appsfamilyconsoleidjson); without it, the page finds it by its device only |
+| `serves` | companion | the consoles it is for, the main one first; never `deck`, whose plugins are homebrews |
+| `files[]` | companion | where it runs (`runs_on`: `windows`, `macos`, `linux`, `android`, `ios`, `web` or `board`) and the name of the published file, `*` allowed (`file`); without `file`, the page only leads to the project |
 | `needs` | companion | what it needs besides, in 120 characters |
 | `features` | companion | up to five things it does |
 | `docs` | companion | its manual, on GitHub |
 | `goes_with` | companion | the ids of the homebrews it works with; their sheets then name it |
-| `root` | plugin | `true` when its `plugin.json` asks for administrator rights |
-| `store` | plugin | `true` when Decky's store has it |
 | `consoles` | lab | the consoles it is meant for |
 | `works`, `missing` | lab | what works and what is missing, up to five lines each; `missing` is required |
 | `quote`, `source` | lab | the author's own words on how far it is, 200 characters at most, and their address on GitHub |

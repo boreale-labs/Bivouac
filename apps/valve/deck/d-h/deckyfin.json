@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "deckyfin",
+  "name": "Deckyfin",
+  "summary": "Manages games from outside Steam, with their Proton versions",
+  "category": "launchers",
+  "repository": {
+    "id": 1260997233,
+    "name": "avivkilloz/deckyfin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "deckyfin.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

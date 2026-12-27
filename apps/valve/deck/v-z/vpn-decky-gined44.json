@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vpn-decky-gined44",
+  "name": "vpn-decky",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "category": "network",
+  "repository": {
+    "id": 1298603815,
+    "name": "Gined44/vpn-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "vpn-decky.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

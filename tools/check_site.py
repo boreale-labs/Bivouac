@@ -101,7 +101,7 @@ def apart(errors: list) -> list:
 
 
 # The pages whose length follows the index, not what somebody wrote.
-LONGER = re.compile(r"^([\w-]+/)?(authors|news|companions(/deck(/[a-z]+)?)?|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
+LONGER = re.compile(r"^([\w-]+/)?(authors|news|companions|apps/[\w-]+/all)/index\.html: \d+ KB loaded at once")
 
 
 # Those a pull request must keep light all the same: the others are the whole of a list, asked for as such.

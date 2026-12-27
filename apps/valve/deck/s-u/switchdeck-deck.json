@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "switchdeck-deck",
+  "name": "SwitchDeck",
+  "summary": "Changes controllers, sound and power when docked",
+  "category": "system",
+  "repository": {
+    "id": 1458682067,
+    "name": "topuchi13/SwitchDeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SwitchDeck.zip"
+    }
+  ],
+  "know": "Its author says to use it at one's own risk",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-toolkit",
+  "name": "Decky Toolkit",
+  "summary": "Helps to build Decky plugins from a code editor",
+  "category": "system",
+  "repository": {
+    "id": 1445124360,
+    "name": "jackhric/decky-toolkit"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-toolkit-*.tgz"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

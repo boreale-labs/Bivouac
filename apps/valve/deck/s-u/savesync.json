@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "savesync",
+  "name": "SaveSync",
+  "summary": "Syncs game and emulator saves with a SaveSync server",
+  "category": "saves",
+  "repository": {
+    "id": 1479495807,
+    "name": "savesync-app/savesync-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SaveSync-decky.zip"
+    }
+  ],
+  "needs": "A SaveSync server",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "di-fm-player",
+  "name": "DI.FM Player",
+  "summary": "Plays DI.FM web radio",
+  "category": "media",
+  "repository": {
+    "id": 1495798728,
+    "name": "numbawon/decky-difm"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-difm.zip"
+    }
+  ],
+  "needs": "A DI.FM premium account",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "decky-cloud-reader",
+  "name": "Decky Cloud Reader",
+  "summary": "Reads the text on the screen out loud, with Google Cloud",
+  "category": "overlays",
+  "repository": {
+    "id": 1203914175,
+    "name": "quietgear/decky-cloud-reader"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-cloud-reader.zip"
+    }
+  ],
+  "needs": "A Google Cloud account",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

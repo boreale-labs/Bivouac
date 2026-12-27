@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "domus",
+  "name": "Domus",
+  "summary": "Controls a Home Assistant home from the quick access menu",
+  "category": "network",
+  "repository": {
+    "id": 1481986425,
+    "name": "cchrkk/decky-domus"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "domus-v*.zip"
+    }
+  ],
+  "needs": "A Home Assistant server",
+  "reviewed": "2026-12-26"
+}

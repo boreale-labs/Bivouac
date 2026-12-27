@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "insignia",
+  "name": "Insignia",
+  "summary": "Shows who is playing online on Insignia, for the first Xbox",
+  "category": "network",
+  "repository": {
+    "id": 1290083820,
+    "name": "stevensnoeijen/decky-insignia"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Insignia-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

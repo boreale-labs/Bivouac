@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "reboot-to-windows",
+  "name": "Reboot to Windows",
+  "summary": "Restarts into Windows once",
+  "category": "system",
+  "repository": {
+    "id": 1401243723,
+    "name": "branchingjade/reboot-to-windows"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "RebootToWindows.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

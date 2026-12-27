@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckbridge",
+  "name": "DeckBridge",
+  "summary": "Shares a phone's internet connection with the console",
+  "category": "network",
+  "repository": {
+    "id": 1299122391,
+    "name": "Janleyx/DeckBridge"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckBridge-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

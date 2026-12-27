@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decklocal",
+  "name": "DeckLocal",
+  "summary": "Shows only installed games on the home screen",
+  "category": "launchers",
+  "repository": {
+    "id": 1498483750,
+    "name": "gbolanos-dev/decklocal"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckLocal.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

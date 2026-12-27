@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "xr-gaming",
+  "name": "XR Gaming",
+  "summary": "Virtual screens for XR glasses",
+  "category": "overlays",
+  "repository": {
+    "id": 685676205,
+    "name": "wheaney/decky-XRGaming"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-XRGaming-v*.[0-9].zip"
+    }
+  ],
+  "root": true,
+  "store": true,
+  "reviewed": "2026-12-26"
+}

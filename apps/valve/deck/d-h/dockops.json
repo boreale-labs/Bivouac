@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "dockops",
+  "name": "DockOps",
+  "summary": "Manages Docker containers running on the console",
+  "category": "system",
+  "repository": {
+    "id": 1484765875,
+    "name": "kjames2001/decky-dockops"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-dockops.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

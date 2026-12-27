@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "stormbreaker",
+  "name": "Stormbreaker",
+  "summary": "Repairs a rare bug of the quick access menu",
+  "category": "system",
+  "repository": {
+    "id": 1400756020,
+    "name": "FAILINATOR5000/decky-stormbreaker"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Stormbreaker-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

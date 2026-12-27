@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "cec-remote",
+  "name": "CEC Remote",
+  "summary": "Uses a TV remote to control SteamOS",
+  "category": "controllers",
+  "repository": {
+    "id": 1367437846,
+    "name": "tayicknay/deck-cec-remote"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "cec-remote.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

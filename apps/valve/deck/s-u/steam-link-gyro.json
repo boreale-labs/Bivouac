@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-link-gyro",
+  "name": "Steam Link Gyro",
+  "summary": "Passes on the motion of a controller used through Steam Link",
+  "category": "controllers",
+  "repository": {
+    "id": 1506338718,
+    "name": "dx09271/decky-steamlink-gyro"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steam-link-gyro.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

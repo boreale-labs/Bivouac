@@ -42,7 +42,7 @@ isPrerelease isDraft releaseAssets(first:60){nodes{name size downloadUrl updated
 
 def stamp(file: dict) -> tuple:
     """What tells a release file from another, or from the same one sent again."""
-    return file["url"], file["size"], file["updated"]
+    return file.get("url"), file.get("size"), file.get("updated")
 
 
 def news(sheet: dict, repository: dict | None, before: dict, tried: str | None = None) -> bool:
@@ -55,6 +55,8 @@ def news(sheet: dict, repository: dict | None, before: dict, tried: str | None =
     if tried is not None and collect.newest(repository) <= tried:
         return False
     for entry in sheet["files"]:
+        if "file" not in entry:     # Built by Decky's store: no release tells of a new one.
+            continue
         file = last.get(entry["console"])
         if not file:
             continue
@@ -84,7 +86,7 @@ def moved(sheet: dict, repository: dict | None, before: dict, since: str) -> boo
         return bool(repository)
     # Not among the last ones: it is further, unless it is newer than one of them.
     tags, dates = {release["tagName"] for release in releases}, [release["publishedAt"][:10] for release in releases if release["publishedAt"]]
-    return any(file["version"] not in tags and (len(releases) < RECENT or not dates or file["date"] > min(dates)) for file in before["files"])
+    return any(file["version"] not in tags and (len(releases) < RECENT or not dates or file["date"] > min(dates)) for file in before["files"] if file.get("console") != sheets.DECK or "url" in file)
 
 
 def answers(names: list[str], what: str, size: int) -> dict[str, dict | None]:

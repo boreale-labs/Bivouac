@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "change-ttl",
+  "name": "Change TTL",
+  "summary": "Changes the TTL of the network connection",
+  "category": "network",
+  "repository": {
+    "id": 850511232,
+    "name": "JuanJoseGonGi/decky-plugin-change-ttl"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "change-ttl-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

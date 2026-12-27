@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "vnt-control",
+  "name": "vnt_control",
+  "summary": "Controls the vnt virtual network",
+  "category": "network",
+  "repository": {
+    "id": 973145037,
+    "name": "zxhwfe/vnt-control"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "vnt_control.zip"
+    }
+  ],
+  "needs": "vnt-cli",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

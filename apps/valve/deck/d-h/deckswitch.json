@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "deckswitch",
+  "name": "DeckSwitch",
+  "summary": "Switches between the game and another running app",
+  "category": "system",
+  "repository": {
+    "id": 1504574199,
+    "name": "roteweste-cloud/DeckSwitch"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckSwitch.zip"
+    }
+  ],
+  "know": "Its interface is in German",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

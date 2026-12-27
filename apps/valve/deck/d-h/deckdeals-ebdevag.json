@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "deckdeals-ebdevag",
+  "name": "Deckdeals",
+  "summary": "Shows price history and deals on the store pages",
+  "category": "overlays",
+  "repository": {
+    "id": 1158132903,
+    "name": "ebdevag/optideck-deckdeals"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "optideck-deckdeals-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

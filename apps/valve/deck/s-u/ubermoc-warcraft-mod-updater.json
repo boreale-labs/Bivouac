@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ubermoc-warcraft-mod-updater",
+  "name": "Ubermoc Warcraft Mod Updater",
+  "summary": "Updates the Ubermoc addons for World of Warcraft",
+  "category": "mods",
+  "repository": {
+    "id": 1442568112,
+    "name": "ubermoc/Ubermoc-Warcraft-Mod-Updater"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Ubermoc-Warcraft-Mod-Updater.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

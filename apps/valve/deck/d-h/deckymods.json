@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "deckymods",
+  "name": "DeckyMods",
+  "summary": "Installs mods and removes them cleanly",
+  "category": "mods",
+  "repository": {
+    "id": 1424988393,
+    "name": "18798aa12/DeckyMods"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyMods-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

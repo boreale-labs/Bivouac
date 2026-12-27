@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nimo-rgb",
+  "name": "Nimo RGB",
+  "summary": "Controls the keyboard lights of the Nimo Axis N161",
+  "category": "controllers",
+  "repository": {
+    "id": 1324601773,
+    "name": "fewtarius/nimo-rgb"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "nimo-rgb.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gpd-back-menu",
+  "name": "GPD Back Menu",
+  "summary": "Opens Steam's menus from the back buttons of the GPD Win 4",
+  "category": "controllers",
+  "repository": {
+    "id": 1509707159,
+    "name": "Tmoyhatt/gpd-back-menu"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "GPD-Back-Menu-*[0-9].zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

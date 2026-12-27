@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "cartridge",
+  "name": "Cartridge",
+  "summary": "Shows games when their drive is plugged in, and hides them after",
+  "category": "files",
+  "repository": {
+    "id": 1226851208,
+    "name": "German-Wejt-Update/Steam-Deck-Cartridge"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Cartridge.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

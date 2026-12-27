@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "steamos-companion",
+  "name": "SteamOS Companion",
+  "summary": "Shares SteamOS Companion between devices on the network",
+  "category": "controllers",
+  "repository": {
+    "id": 1369927751,
+    "name": "tuthan/steamos-companion-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "steamos-companion-decky-*.zip"
+    }
+  ],
+  "needs": "SteamOS Companion",
+  "reviewed": "2026-12-26"
+}

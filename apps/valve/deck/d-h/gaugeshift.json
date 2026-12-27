@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "gaugeshift",
+  "name": "Gaugeshift",
+  "summary": "Changes the resolution for each device that streams",
+  "category": "streaming",
+  "repository": {
+    "id": 1471006545,
+    "name": "murphmar/decky-gaugeshift"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "gaugeshift.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

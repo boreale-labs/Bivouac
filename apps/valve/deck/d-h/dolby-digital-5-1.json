@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "dolby-digital-5-1",
+  "name": "Dolby Digital 5.1",
+  "summary": "Turns on Dolby Digital sound when a TV is plugged in",
+  "category": "system",
+  "repository": {
+    "id": 1372929348,
+    "name": "inthe92/decky-auto-ac3"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Dolby-Digital-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

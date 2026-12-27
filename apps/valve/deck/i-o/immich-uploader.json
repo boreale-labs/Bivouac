@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "immich-uploader",
+  "name": "Immich Uploader",
+  "summary": "Sends new screenshots to an Immich server",
+  "category": "files",
+  "repository": {
+    "id": 1237651160,
+    "name": "Seruschl/immich-uploader-deck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "immichuploader-v*.zip"
+    }
+  ],
+  "needs": "An Immich server",
+  "reviewed": "2026-12-26"
+}

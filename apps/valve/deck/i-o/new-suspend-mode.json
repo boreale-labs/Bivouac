@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "new-suspend-mode",
+  "name": "New Suspend Mode",
+  "summary": "Replaces sleep with a black screen while downloads go on",
+  "category": "system",
+  "repository": {
+    "id": 1423504676,
+    "name": "hileydson/New-Suspend-Mode"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "NewSuspendMode.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

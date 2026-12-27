@@ -18,7 +18,7 @@ const LETTERS = { ß: "ss", œ: "oe", æ: "ae", ø: "o", ł: "l", đ: "d", ı: "
 export const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[ßœæøłđı]/g, (letter) => LETTERS[letter]);
 const parts = (text) => plain(text).match(/[\p{L}\p{N}]+/gu) ?? [];
 /** The other words a device is asked for with: the name on its box, or its maker's, more known than its system's; the PS TV is a PS Vita without a screen. */
-const MAKERS = { n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], gamecube: ["gc", "ngc", "cube", "nintendo"], ps2: ["playstation"], ps3: ["playstation"], psp: ["playstation", "portable"], vita: ["playstation", "psvita", "pstv"], xbox: ["original", "microsoft"], xbox360: ["xbox", "x360", "microsoft"], xboxone: ["xbox", "series", "microsoft"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
+const MAKERS = { deck: ["steam", "steamdeck", "decky", "valve", "plugin"], n3ds: ["3ds", "2ds"], nds: ["ds", "dsi"], gamecube: ["gc", "ngc", "cube", "nintendo"], ps2: ["playstation"], ps3: ["playstation"], psp: ["playstation", "portable"], vita: ["playstation", "psvita", "pstv"], xbox: ["original", "microsoft"], xbox360: ["xbox", "x360", "microsoft"], xboxone: ["xbox", "series", "microsoft"], webos: ["lg", "tv"], tizen: ["samsung", "tv"] };
 
 /** A name's words, whole and as its capitals part them: MissionControl, PS5Upload, sys-clk. */
 const named = (name) => {

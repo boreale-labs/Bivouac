@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "xray-decky",
+  "name": "Xray Decky",
+  "summary": "Connects to a VPN from a VLESS, VMess or similar subscription",
+  "category": "network",
+  "repository": {
+    "id": 1142683709,
+    "name": "VadimOnix/xray-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "xray-decky-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

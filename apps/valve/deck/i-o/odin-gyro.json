@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "odin-gyro",
+  "name": "Odin Gyro",
+  "summary": "Installs the motion sensor fix of the AYN Odin 3",
+  "category": "controllers",
+  "repository": {
+    "id": 1332020902,
+    "name": "razoomnik/decky-odin-gyro"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "OdinGyro-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

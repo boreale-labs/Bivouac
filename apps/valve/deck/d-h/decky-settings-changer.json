@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-settings-changer",
+  "name": "Decky Settings Changer",
+  "summary": "Changes game settings on battery, plugged in or docked",
+  "category": "mods",
+  "repository": {
+    "id": 1484146875,
+    "name": "ngrypie/decky-settings-changer"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-settings-changer-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

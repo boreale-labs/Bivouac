@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bonsai",
+  "name": "bonsAI",
+  "summary": "Answers questions with an AI that runs at home",
+  "category": "games",
+  "repository": {
+    "id": 1190288296,
+    "name": "qd313/bonsAI"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "bonsAI.zip"
+    }
+  ],
+  "needs": "An Ollama server",
+  "reviewed": "2026-12-26"
+}

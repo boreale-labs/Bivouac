@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-sync",
+  "name": "Decky Sync",
+  "summary": "Copies plugins and their settings to a private GitHub repository",
+  "category": "saves",
+  "repository": {
+    "id": 1477601329,
+    "name": "MatthewJohnstonDev/decky-setup-sync"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-sync.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

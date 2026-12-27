@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "egpu-manager",
+  "name": "eGPU Manager",
+  "summary": "Switches between an external graphics card and the built-in one",
+  "category": "system",
+  "repository": {
+    "id": 1462706626,
+    "name": "avishai0258/steamos-egpu-manager"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "eGPU-Manager.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

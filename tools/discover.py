@@ -58,6 +58,7 @@ TOPICS = {
     "xboxone": ("xbox-one", "xboxone", "xbox-series-x", "xbox-dev-mode", "uwp"),
     "webos": ("webos-homebrew", "webosbrew", "webos-tv", "lg-webos", "webos-app", "lg-tv"),
     "tizen": ("tizen-tv", "tizenbrew", "samsung-tv", "tizen-app", "tizen"),
+    "deck": ("decky-plugin", "decky-loader", "decky", "steamdeck-plugin", "steam-deck-plugin"),
 }
 WORDS = {
     "switch": ("nintendo switch homebrew", "switch homebrew", "libnx", "switch sysmodule", "tesla overlay switch", "ultrahand overlay", "nintendo switch port", "atmosphere sysmodule"),
@@ -78,6 +79,7 @@ WORDS = {
     "xboxone": ("xbox dev mode", "xbox one homebrew", "xbox series", "xbox uwp", "uwp port"),
     "webos": ("webos tv", "webosbrew", "lg webos", "webos homebrew"),
     "tizen": ("tizen tv", "tizenbrew", "samsung tizen", "samsung tv app"),
+    "deck": ("decky plugin", "decky loader", "steam deck plugin"),
 }
 # A release file of one of the consoles. An archive says nothing by its name: it counts, and a person looks.
 FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(zip|7z)$", re.IGNORECASE),
@@ -97,7 +99,8 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "xbox360": re.compile(r"\.(xex|elf32)$|(xbox.?|x)360.*\.(zip|7z)$", re.IGNORECASE),
          "xboxone": re.compile(r"\.(appx|msix)(bundle)?$|(uwp|xbox.?(one|series)).*\.(zip|7z)$", re.IGNORECASE),
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),
-         "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE)}
+         "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE),
+         "deck": re.compile(r"decky.*\.zip$", re.IGNORECASE)}
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
 nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}"""
 QUERY = "r%d:repository(owner:%s,name:%s){" + FACTS + "}"

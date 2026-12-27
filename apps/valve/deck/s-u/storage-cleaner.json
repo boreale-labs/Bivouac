@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "storage-cleaner",
+  "name": "Storage Cleaner",
+  "summary": "Finds and deletes shader caches and Proton folders",
+  "category": "files",
+  "repository": {
+    "id": 617724924,
+    "name": "mcarlucci/decky-storage-cleaner"
+  },
+  "files": [
+    {
+      "console": "deck"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

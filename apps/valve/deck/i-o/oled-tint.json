@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "oled-tint",
+  "name": "OLED Tint",
+  "summary": "Fixes the green tint of the Odin 2 Portal's screen",
+  "category": "system",
+  "repository": {
+    "id": 1440198372,
+    "name": "murdii34/decky-oled-tint"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "oled-tint-lite.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

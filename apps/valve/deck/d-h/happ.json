@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "happ",
+  "name": "Happ",
+  "summary": "Controls the Happ proxy app",
+  "category": "network",
+  "repository": {
+    "id": 1478245210,
+    "name": "wyaredaze/decky-happ"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-happ-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -17,8 +17,6 @@ COMMON = {"schema": 1, "name": "Lantern", "summary": "Lights a lamp from afar", 
 MATE = {**COMMON, "id": "lantern", "repository": {"id": 8, "name": "someone/lantern"}, "serves": ["ps5"], "files": [{"runs_on": "windows", "file": "lantern-*.zip"}]}
 DRAFT = {**COMMON, "id": "spark", "name": "Spark", "repository": {"id": 9, "name": "someone/spark"}, "consoles": ["switch"], "missing": ["The light"],
          "quote": "nothing works yet", "source": "https://github.com/someone/spark#readme"}
-PLUGIN = {**COMMON, "id": "lamp-deck", "name": "Lamp Deck", "repository": {"id": 10, "name": "someone/lamp-deck"}, "serves": ["deck"], "category": "system",
-          "files": [{"runs_on": "deck", "file": "lamp-*.zip"}], "root": True, "store": True}
 SHEETS = {"companions": MATE, "lab": DRAFT}
 
 
@@ -41,12 +39,9 @@ class Sheets(unittest.TestCase):
         for part, sheet in SHEETS.items():
             self.assertEqual(aside.problems(part, sheet["id"], sheet), [], part)
 
-    def test_a_plugin_of_the_steam_deck(self):
-        self.assertEqual(aside.problems("companions", "lamp-deck", PLUGIN), [])
-        for change in ({"category": "toys"}, {"root": False}, {"store": "yes"}, {"serves": ["deck", "ps5"]}, {"serves": ["ps5"]}, {"serves": 3}):
-            self.assertTrue(aside.problems("companions", "lamp-deck", {**PLUGIN, **change}), change)
-        self.assertTrue(aside.problems("companions", "lamp-deck", {key: value for key, value in PLUGIN.items() if key != "category"}))
-        self.assertTrue(aside.problems("lab", "spark", {**DRAFT, "consoles": ["deck"]}))       # It is no console of the catalogue.
+    def test_the_steam_deck_has_no_companion(self):
+        self.assertTrue(aside.problems("companions", "lantern", {**MATE, "serves": ["deck"]}))     # Its plugins are homebrews.
+        self.assertTrue(aside.problems("lab", "spark", {**DRAFT, "consoles": ["deck"]}))
 
     def test_what_is_refused(self):
         changes = {"companions": ({"schema": 2}, {"id": "Lantern"}, {"summary": "Lights."}, {"serves": []}, {"serves": ["n64"]}, {"files": []}, {"files": [{"runs_on": "ps5"}]},
@@ -67,24 +62,18 @@ class Folder(unittest.TestCase):
 
     def put(self, **sheets):
         for part, sheet in sheets.items():
-            folder = self.root / part / ("deck" if "category" in sheet else "")
+            folder = self.root / part
             folder.mkdir(parents=True, exist_ok=True)
             (folder / f"{sheet['id']}.json").write_text(json.dumps(sheet, indent=2) + "\n", encoding="utf-8")
 
     def collect(self, answers: dict, last=None, refused=()):
         return aside.collect(lambda names: {name: answers[name] for name in names if name in answers}, last or {}, set(refused), self.root)[:2]
 
-    def test_a_plugin_has_its_own_folder(self):
-        self.put(companions=PLUGIN)
-        self.assertEqual(aside.check({}, set(), self.root), [])
-        self.assertEqual([sheet["id"] for sheet in aside.load("companions", self.root)], ["lamp-deck"])
-        (self.root / "companions" / "deck" / "lamp-deck.json").rename(self.root / "companions" / "lamp-deck.json")
-        self.assertEqual(aside.check({}, set(), self.root), ["companions/lamp-deck.json: goes in companions/deck/"])
-
-    def test_an_id_is_used_once_in_both_folders(self):
-        self.put(companions=PLUGIN)
-        self.put(companions={**MATE, "id": "lamp-deck"})
-        self.assertEqual(len(aside.check({}, set(), self.root)), 1)
+    def test_an_id_is_used_once(self):
+        self.put(companions=MATE)
+        (self.root / "companions" / "old").mkdir()
+        (self.root / "companions" / "old" / "lantern.json").write_text(json.dumps(MATE, indent=2) + "\n", encoding="utf-8")
+        self.assertTrue(aside.check({}, set(), self.root))
 
     def test_only_what_is_due_is_asked_for(self):
         self.put(companions=MATE, lab=DRAFT)
@@ -146,9 +135,8 @@ class Folder(unittest.TestCase):
 class Pages(Building):
     def setUp(self):
         mate, _ = aside.facts("companions", {**MATE, "goes_with": ["lamp"]}, answer(MATE, release()))
-        plugin, _ = aside.facts("companions", PLUGIN, answer(PLUGIN, release(name="lamp-1.zip")))
         draft, _ = aside.facts("lab", DRAFT, answer(DRAFT, release()))
-        self.out = self.build(app(), companions=[mate, plugin], lab=[draft])
+        self.out = self.build(app(), companions=[mate], lab=[draft])
 
     def read(self, path: str) -> str:
         return (self.out / path).read_text(encoding="utf-8")
@@ -158,14 +146,10 @@ class Pages(Building):
         for one in ('id="lantern"', "Windows", "PS5", 'href="https://github.com/someone/x/releases/download/v1/lantern-1.zip"', 'app/lamp/"'):
             self.assertIn(one, page)
 
-    def test_the_plugins_of_the_steam_deck_have_their_pages(self):
-        self.assertIn('companions/deck/"', self.read("companions/index.html"))
-        self.assertNotIn("Lamp Deck", self.read("companions/index.html"))
-        self.assertIn('companions/deck/system/#lamp-deck"', self.read("companions/deck/index.html"))
-        page = self.read("fr/companions/deck/system/index.html")
-        for one in ('id="lamp-deck"', "Depuis le magasin de Decky", "Administrateur (root)", "releases/download/v1/lamp-1.zip"):
-            self.assertIn(one, page)
-        self.assertIn("companions/deck/system/", "".join(gzip.decompress(path.read_bytes()).decode() for path in self.out.glob("sitemap-*.xml.gz")))
+    def test_an_index_of_before_shows_no_plugin_as_a_companion(self):
+        old = {**aside.facts("companions", MATE, answer(MATE, release()))[0], "id": "old-plugin", "serves": ["deck"]}
+        out = self.build(app(), companions=[old])
+        self.assertNotIn("old-plugin", (out / "companions" / "index.html").read_text(encoding="utf-8"))
 
     def test_the_first_devices_are_shown_and_the_others_lead_to_theirs(self):
         kinds = {"n3ds": "cia", "wiiu": "wuhb", "wii": "dol", "psp": "pbp", "vita": "vpk", "ps5": "elf"}

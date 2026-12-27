@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-builds",
+  "name": "Decky Builds",
+  "summary": "Reads game guides and character builds next to the game",
+  "category": "games",
+  "repository": {
+    "id": 1455449664,
+    "name": "Eltonmaster/decky_builds"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-builds-*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

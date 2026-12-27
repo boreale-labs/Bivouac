@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckdrd",
+  "name": "DeckDRD",
+  "summary": "Turns the console into a USB drive for a computer",
+  "category": "files",
+  "repository": {
+    "id": 1475888855,
+    "name": "rosakodu/DeckDRP"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckDRD.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

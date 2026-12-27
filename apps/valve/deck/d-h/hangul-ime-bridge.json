@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "hangul-ime-bridge",
+  "name": "Hangul IME Bridge",
+  "summary": "Types Korean in Windows games",
+  "category": "system",
+  "repository": {
+    "id": 1450410662,
+    "name": "gomburger/decky-hangul-ime"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-hangul-ime-*.zip"
+    }
+  ],
+  "know": "Its interface is in Korean",
+  "reviewed": "2026-12-26"
+}

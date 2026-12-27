@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-protondb-collections",
+  "name": "decky-protondb-collections",
+  "summary": "Sorts games into collections from their ProtonDB rating",
+  "category": "launchers",
+  "repository": {
+    "id": 1164291479,
+    "name": "Lui92/decky-protondb-collections"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-protondb-collections-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

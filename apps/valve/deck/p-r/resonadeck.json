@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "resonadeck",
+  "name": "ResonaDeck",
+  "summary": "Plays music and audiobooks from Plex and Jellyfin",
+  "category": "media",
+  "repository": {
+    "id": 1418117062,
+    "name": "ValentineBSAA/ResonaDeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ResonaDeck-*.zip"
+    }
+  ],
+  "needs": "A Plex or Jellyfin server",
+  "reviewed": "2026-12-26"
+}

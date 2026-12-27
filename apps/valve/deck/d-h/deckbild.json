@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deckbild",
+  "name": "DeckBild",
+  "summary": "Picture profiles for games on the Steam Deck OLED",
+  "category": "mods",
+  "repository": {
+    "id": 1470435961,
+    "name": "linuskemmann-bot/DeckBild"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckBild-*.zip"
+    }
+  ],
+  "know": "Its interface is in German",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ally-companion",
+  "name": "Ally Companion",
+  "summary": "Sound, light and hardware fixes for the ROG Ally X",
+  "category": "system",
+  "repository": {
+    "id": 1404172548,
+    "name": "bassobr/Decky-Ally-Companion"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ally-companion-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

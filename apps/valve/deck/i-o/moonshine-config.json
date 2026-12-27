@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "moonshine-config",
+  "name": "Moonshine Config",
+  "summary": "Changes the settings of the Moonshine streaming server",
+  "category": "streaming",
+  "repository": {
+    "id": 1430337165,
+    "name": "johngrantdev/moonshine-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "moonshine-decky-v*.zip"
+    }
+  ],
+  "needs": "Moonshine",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

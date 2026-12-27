@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "syncthing-tray",
+  "name": "Syncthing Tray",
+  "summary": "Controls Syncthing from the quick access menu",
+  "category": "files",
+  "repository": {
+    "id": 1497424352,
+    "name": "acheronfail/decky-syncthing"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-syncthing.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

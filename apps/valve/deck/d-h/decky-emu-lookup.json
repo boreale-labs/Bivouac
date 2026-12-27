@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-emu-lookup",
+  "name": "Decky Emu Lookup",
+  "summary": "Shows whether a Steam game also exists on Switch or PS4",
+  "category": "launchers",
+  "repository": {
+    "id": 1444513006,
+    "name": "src893/decky-emu-lookup"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-emu-lookup-v*.zip"
+    }
+  ],
+  "know": "Its interface is in French",
+  "reviewed": "2026-12-26"
+}

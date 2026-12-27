@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tailscale-control-saumya-banthia",
+  "name": "Tailscale Control",
+  "summary": "Turns Tailscale on and off",
+  "category": "network",
+  "repository": {
+    "id": 593069796,
+    "name": "saumya-banthia/tailscale-control"
+  },
+  "files": [
+    {
+      "console": "deck"
+    }
+  ],
+  "needs": "Tailscale",
+  "store": true,
+  "reviewed": "2026-12-26"
+}

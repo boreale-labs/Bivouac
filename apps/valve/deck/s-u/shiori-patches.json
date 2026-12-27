@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "shiori-patches",
+  "name": "Shiori Patches",
+  "summary": "Installs patches and translations for visual novels",
+  "category": "mods",
+  "repository": {
+    "id": 1476355781,
+    "name": "OWCramer/shiori-patches-deck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "shiori-patches.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

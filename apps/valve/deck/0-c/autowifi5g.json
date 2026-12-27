@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "autowifi5g",
+  "name": "AutoWiFi5G",
+  "summary": "Forces the Wi-Fi of the Legion Go onto the 5 GHz band",
+  "category": "network",
+  "repository": {
+    "id": 1489730959,
+    "name": "gjeszka/AutoWiFi5G"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "AutoWiFi5G_20261210-V*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "cursedeck",
+  "name": "CurseDeck",
+  "summary": "Installs and updates World of Warcraft addons",
+  "category": "mods",
+  "repository": {
+    "id": 1453995525,
+    "name": "deegan/cursedeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "CurseDeck.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

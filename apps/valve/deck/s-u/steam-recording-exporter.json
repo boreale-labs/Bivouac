@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "steam-recording-exporter",
+  "name": "Steam Recording Exporter",
+  "summary": "Shares game recordings and screenshots through a web page",
+  "category": "media",
+  "repository": {
+    "id": 1426802397,
+    "name": "coyoteshkw/steamdeck-media-export"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SteamMediaExport-v*-selfcontained.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

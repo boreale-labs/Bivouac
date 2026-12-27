@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "decky-downloader",
+  "name": "Decky Downloader",
+  "summary": "Downloads files, videos and music",
+  "category": "files",
+  "repository": {
+    "id": 1449542269,
+    "name": "60plus/DeckyDownloader"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-downloader-[0-9]*.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-26"
+}

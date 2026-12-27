@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "plex-audiobooks",
+  "name": "Plex Audiobooks",
+  "summary": "Plays audiobooks from a Plex server",
+  "category": "media",
+  "repository": {
+    "id": 1440439046,
+    "name": "indyjamesb/decky-plex-audiobooks"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "plex-audiobooks-v*.zip"
+    }
+  ],
+  "needs": "A Plex server",
+  "reviewed": "2026-12-26"
+}

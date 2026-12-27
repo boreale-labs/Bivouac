@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "deck-machine-link",
+  "name": "Deck-Machine Link",
+  "summary": "Wakes a sleeping machine from Remote Play",
+  "category": "streaming",
+  "repository": {
+    "id": 1477150101,
+    "name": "HK-Decky-Plugins/Deck-Machine-Link"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckMachineLink.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

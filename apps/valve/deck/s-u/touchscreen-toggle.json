@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "touchscreen-toggle",
+  "name": "Touchscreen Toggle",
+  "summary": "Turns the touchscreen off, by hand or during games",
+  "category": "system",
+  "repository": {
+    "id": 1458491556,
+    "name": "cwallace/decky-touchscreen-toggle"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "touchscreen-toggle-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "remappy-buttons",
+  "name": "Remappy Buttons",
+  "summary": "Back button, vibration and touchpad settings for consoles",
+  "category": "controllers",
+  "repository": {
+    "id": 1507757663,
+    "name": "BryanPuckettGH/remappy-buttons"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "RemappyButtons.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

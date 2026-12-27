@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "xivomega",
+  "name": "XIVOmega",
+  "summary": "Lowers delay in Final Fantasy XIV",
+  "category": "network",
+  "repository": {
+    "id": 852884579,
+    "name": "shingonati0n/xivomega-decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "XIVOmega_v*.zip"
+    }
+  ],
+  "root": true,
+  "store": true,
+  "reviewed": "2026-12-26"
+}

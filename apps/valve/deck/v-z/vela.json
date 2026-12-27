@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vela",
+  "name": "Vela",
+  "summary": "Adds FSR 4 and FSR 3 upscaling to games on Armada OS consoles",
+  "category": "mods",
+  "repository": {
+    "id": 1444085140,
+    "name": "zrprod9-cmyk/vela"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "vela-*.zip"
+    }
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ally-rgb-tpnx",
+  "name": "Ally RGB",
+  "summary": "Controls the lights of ROG Ally consoles",
+  "category": "controllers",
+  "repository": {
+    "id": 1506183877,
+    "name": "tpnx/decky-ally-rgb"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-ally-rgb.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

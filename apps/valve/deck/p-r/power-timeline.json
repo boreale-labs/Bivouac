@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "power-timeline",
+  "name": "Power Timeline",
+  "summary": "Shows the battery's history and the power each game uses",
+  "category": "system",
+  "repository": {
+    "id": 1424463707,
+    "name": "ZacharyQin/power-timeline"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "power-timeline-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

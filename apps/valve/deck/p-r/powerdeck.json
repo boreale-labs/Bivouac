@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "powerdeck",
+  "name": "PowerDeck",
+  "summary": "Sets power limits, fans and performance profiles",
+  "category": "system",
+  "repository": {
+    "id": 1052316051,
+    "name": "fewtarius/PowerDeck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "PowerDeck.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

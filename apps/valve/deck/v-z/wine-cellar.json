@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wine-cellar",
+  "name": "Wine Cellar",
+  "summary": "Downloads and manages Proton versions",
+  "category": "system",
+  "repository": {
+    "id": 582693291,
+    "name": "FlashyReese/decky-wine-cellar"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Wine.Cellar.zip"
+    }
+  ],
+  "store": true,
+  "reviewed": "2026-12-26"
+}

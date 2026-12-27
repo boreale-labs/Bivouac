@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "prysm-deck",
+  "name": "Prysm",
+  "summary": "Shows the console's screen in any browser",
+  "category": "streaming",
+  "repository": {
+    "id": 1203210398,
+    "name": "hostsrc/decky-prysm"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Prysm-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

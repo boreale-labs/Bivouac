@@ -41,7 +41,7 @@ def light(app: dict, url: str) -> dict:
     return {
         "id": app["id"], "name": app["name"], "summary": app["summary"], "category": app["category"],
         "author": app["repository"]["name"].split("/")[0], "repository": app["repository"]["name"],
-        "files": [{key: file.get(key) for key in ("console", "kind", "version", "date", "prerelease", "status", "url", "size", "sha256")} for file in app["files"]],
+        "files": [{key: file.get(key) for key in ("console", "kind", "version", "date", "prerelease", "status", "url", "size", "sha256")} for file in app["files"] if file.get("url")],
         "level": (app.get("quality") or {}).get("level"), "grade": quality.grade(app), "deep": quality.deep(app), "risks": list(dict.fromkeys(risk["kind"] for risk in app.get("risks") or [])),
         "icon": f'{ASSETS}{icon["file"]}' if icon else None, "addresses": addresses(app, url),
     }
@@ -196,7 +196,7 @@ def check(out) -> list:
 def publish(out, index: dict, site) -> None:
     """The three lists and the badges, in the built site. The files of the open format beside them are own_source.py's."""
     url, head = site.url, {"schema": SCHEMA, "date": index["date"]}
-    write(out / API / "apps.json", {**head, "apps": [light(app, url) for app in index["apps"]]})
+    write(out / API / "apps.json", {**head, "apps": [one for app in index["apps"] if (one := light(app, url))["files"]]})     # A list of files: a plugin only Decky's store builds has none.
     write(out / API / "versions.json", {**head, "versions": versions(index)})
     write(out / API / "changes.json", {**head, **changes(index)})
     (out / "badge").mkdir(exist_ok=True)

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-my-rig",
+  "name": "Decky My Rig",
+  "summary": "Wakes Windows computers and shuts them down",
+  "category": "network",
+  "repository": {
+    "id": 1466995235,
+    "name": "NekoGryphou/decky-my-rig"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "myrig-plugin-v*.zip"
+    }
+  ],
+  "needs": "The My Rig app on the computer",
+  "reviewed": "2026-12-26"
+}

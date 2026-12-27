@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "cec-mote",
+  "name": "cec-mote",
+  "summary": "Controls a TV and follows its sleep, through HDMI-CEC",
+  "category": "system",
+  "repository": {
+    "id": 1285137751,
+    "name": "xXJSONDeruloXx/cec-mote"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "cec-mote.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

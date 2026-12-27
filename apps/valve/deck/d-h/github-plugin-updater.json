@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "github-plugin-updater",
+  "name": "Github Plugin Updater",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "category": "stores",
+  "repository": {
+    "id": 1386142321,
+    "name": "Steamdeckchecker/Github-Decky-Plugins-Updater"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "github-plugin-updater-v*.zip"
+    }
+  ],
+  "know": "Its interface is in German",
+  "root": true,
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "v-deck",
+  "name": "V-Deck",
+  "summary": "Connects to several kinds of VPN",
+  "category": "network",
+  "repository": {
+    "id": 1353169270,
+    "name": "GoldDGaro/V-Deck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "V-Deck-v*[0-9].zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

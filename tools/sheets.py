@@ -15,10 +15,11 @@ SCHEMA = 1
 CATEGORIES = ("controllers", "emulators", "files", "games", "launchers", "media", "mods",
               "network", "overlays", "saves", "stores", "streaming", "system", "themes")
 # The folders of apps/: a family, then a console.
-FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube"), "playstation": ("ps2", "ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",)}
+FAMILIES = {"nintendo": ("switch", "switch2", "n3ds", "nds", "wiiu", "wii", "gamecube"), "playstation": ("ps2", "ps3", "ps4", "ps5", "psp", "vita"), "microsoft": ("xbox", "xbox360", "xboxone"), "lg": ("webos",), "samsung": ("tizen",), "valve": ("deck",)}
 CONSOLES = tuple(console for consoles in FAMILIES.values() for console in consoles)
 # The consoles whose maker runs no online service any more: nothing is left to ban a console or an account from, so a sheet
 # for these alone never speaks of a ban. A console whose maker still serves updates or past purchases is not here.
+DECK = "deck"           # the Steam Deck: what is listed for it are plugins of Decky Loader, never programs of their own
 OFFLINE = ("nds", "gamecube", "ps2", "xbox")
 # GitHub lists the first 1,000 files of a folder and hides the rest. So on every console, a sheet goes in the folder
 # of RANGES that holds the first character of its id, and `tools/check.py --move` puts it there. The ranges are the
@@ -69,8 +70,8 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors", "threads")
-FIELDS = REQUIRED | {"needs", "ours", "unlocks", "warns", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
-SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", "warns", *MORE, "reviewed")      # What the index repeats.
+FIELDS = REQUIRED | {"needs", "ours", "unlocks", "warns", "root", "store", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", *MORE}
+SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", "warns", "root", "store", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
 ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.\w+")
@@ -216,6 +217,11 @@ def picture(value) -> bool:
     return path(value["path"]) if "path" in value else bool(re.fullmatch(rf"https://({HOSTS})/[\w./-]+", str(value["url"])))
 
 
+def stored(sheet: dict, entry: dict) -> bool:
+    """Whether a file may name no release file: a plugin that Decky's store builds from the repository."""
+    return entry.get("console") == DECK and sheet.get("store") is True
+
+
 def problems(name: str, sheet: dict) -> list[str]:
     """What is wrong with one sheet, in words; `name` is its file's, without .json."""
     if not isinstance(sheet, dict):
@@ -260,9 +266,9 @@ def problems(name: str, sheet: dict) -> list[str]:
     if not isinstance(files, list) or not files:
         return wrong + ["`files` must name at least one release file"]
     for entry in files:
-        if not isinstance(entry, dict) or not {"console", "file"} <= set(entry) <= {"console", "file", "kind", "programs", "firmware", "model", "install"}:
+        if not isinstance(entry, dict) or not {"console", *(() if stored(sheet, entry) else ("file",))} <= set(entry) <= {"console", "file", "kind", "programs", "firmware", "model", "install"}:
             wrong.append("each of `files` is {console, file} and maybe `kind`, `programs`, `firmware`, `model` and `install`")
-        elif entry["console"] not in CONSOLES or not isinstance(entry["file"], str) or not isinstance(entry.get("programs", ""), str):
+        elif entry["console"] not in CONSOLES or not isinstance(entry.get("file", ""), str) or not isinstance(entry.get("programs", ""), str):
             wrong.append(f"a file's `console` is {', '.join(CONSOLES)}, its `file` and `programs` are patterns")
         elif not firmware(entry.get("firmware", {"min": "1.0.0"})):
             wrong.append("a file's `firmware` is {min, max, source}, one at least: versions such as 9.0.0, and the author's sentence")
@@ -276,4 +282,8 @@ def problems(name: str, sheet: dict) -> list[str]:
     consoles = [entry.get("console") for entry in files if isinstance(entry, dict)]
     if len(set(map(str, consoles))) != len(consoles):
         wrong.append("`files` has two entries for one console")
+    plugin = any(isinstance(entry, dict) and entry.get("console") == DECK for entry in files)
+    for field in ("root", "store"):
+        if field in sheet and (not plugin or sheet[field] is not True):
+            wrong.append(f"`{field}` is `true` on a plugin of the Steam Deck, or is left out")
     return wrong

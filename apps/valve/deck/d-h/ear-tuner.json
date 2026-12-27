@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ear-tuner",
+  "name": "Ear Tuner",
+  "summary": "Tunes the sound separately for each ear",
+  "category": "system",
+  "repository": {
+    "id": 1442368192,
+    "name": "collinschupman/decky-ear-tuner-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ear-tuner.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

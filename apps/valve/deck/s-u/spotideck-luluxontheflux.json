@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "spotideck-luluxontheflux",
+  "name": "SpotiDeck",
+  "summary": "Controls Spotify from the quick access menu",
+  "category": "media",
+  "repository": {
+    "id": 1475947782,
+    "name": "luluxontheflux/spotideck"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "spotideck.zip"
+    }
+  ],
+  "needs": "A Spotify Premium account",
+  "reviewed": "2026-12-26"
+}

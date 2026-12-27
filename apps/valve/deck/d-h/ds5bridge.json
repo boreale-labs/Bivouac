@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ds5bridge",
+  "name": "DS5Bridge",
+  "summary": "Manages the DS5Bridge driver for DualSense controllers",
+  "category": "controllers",
+  "repository": {
+    "id": 1319284460,
+    "name": "ccc007ccc/ds5bridge-steamos"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ds5bridge-steamos-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

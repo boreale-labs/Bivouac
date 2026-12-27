@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-flatpaks",
+  "name": "Decky Flatpaks",
+  "summary": "Installs, updates and removes Flatpak apps",
+  "category": "stores",
+  "repository": {
+    "id": 1510296614,
+    "name": "Rayekkk/DeckyFlatpaks"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyFlatpaks-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

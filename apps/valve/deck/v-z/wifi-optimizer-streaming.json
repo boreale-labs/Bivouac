@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wifi-optimizer-streaming",
+  "name": "WiFi Optimizer Streaming",
+  "summary": "Sets Wi-Fi for streaming and online games",
+  "category": "network",
+  "repository": {
+    "id": 1322060906,
+    "name": "bassobr/Decky-Wifi-Streaming-Optimizer"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "wifi-optimizer-streaming-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

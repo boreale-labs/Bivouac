@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "legate",
+  "name": "Legate",
+  "summary": "Power, fan, light and button settings for the Legion Go",
+  "category": "system",
+  "repository": {
+    "id": 1502401389,
+    "name": "Maikuh/legate"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Legate-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

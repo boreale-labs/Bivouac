@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decktunes-txkex",
+  "name": "DeckTunes",
+  "summary": "Plays music from a Jellyfin server",
+  "category": "media",
+  "repository": {
+    "id": 1491597971,
+    "name": "txkex/decktunes"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckTunes.zip"
+    }
+  ],
+  "needs": "A Jellyfin server",
+  "reviewed": "2026-12-26"
+}

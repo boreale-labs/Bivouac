@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-bazaar",
+  "name": "Decky Bazaar",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "category": "stores",
+  "repository": {
+    "id": 1342784820,
+    "name": "danielcamilo1/decky-bazaar"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Bazaar-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "cpu-scheduler",
+  "name": "CPU Scheduler",
+  "summary": "Chooses the processor scheduler, for each game",
+  "category": "system",
+  "repository": {
+    "id": 1494459501,
+    "name": "wyaredaze/decky-cpu-scheduler"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-cpu-scheduler-*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

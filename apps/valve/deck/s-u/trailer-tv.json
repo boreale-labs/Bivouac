@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "trailer-tv",
+  "name": "Trailer TV",
+  "summary": "Plays game trailers when the console is idle",
+  "category": "themes",
+  "repository": {
+    "id": 1256626780,
+    "name": "mdeguzis/decky-trailer-tv"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-trailer-tv-dev-ac5a242.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

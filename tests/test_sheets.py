@@ -42,6 +42,14 @@ class Problems(unittest.TestCase):
             for kind in sheets.WARNS:
                 self.assertTrue(words[f"warns_{kind}_title"] and words[f"warns_{kind}_text"], (path.name, kind))
 
+    def test_a_plugin_of_the_steam_deck(self):
+        plugin = {**GOOD, "files": [{"console": "deck", "file": "lamp.zip"}], "root": True}
+        self.assertEqual(sheets.problems("lamp", plugin), [])
+        self.assertEqual(sheets.problems("lamp", {**plugin, "store": True, "files": [{"console": "deck"}]}), [])
+        for wrong in ({"files": [{"console": "deck"}]}, {"root": False}, {"store": "yes"}):
+            self.assertTrue(sheets.problems("lamp", {**plugin, **wrong}), wrong)
+        self.assertTrue(sheets.problems("lamp", {**GOOD, "root": True}))        # Only a plugin has rights to speak of.
+
     def test_a_playstation_file_says_its_kind(self):
         file = {"console": "ps4", "file": "lamp.pkg", "kind": "pkg"}
         for good in (file, {**file, "console": "ps5", "kind": "app"}, {**file, "firmware": {"min": "5.05", "max": "11.00"}},

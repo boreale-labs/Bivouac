@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "gamescheap",
+  "name": "gamescheap",
+  "summary": "Shows Steam prices next to those of other stores",
+  "category": "overlays",
+  "repository": {
+    "id": 1258803494,
+    "name": "redbrake/gamescheap-decky-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "gamescheap.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

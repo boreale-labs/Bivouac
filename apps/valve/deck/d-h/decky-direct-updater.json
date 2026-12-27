@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-direct-updater",
+  "name": "Decky Direct Updater",
+  "summary": "Installs and updates Decky plugins straight from GitHub",
+  "category": "stores",
+  "repository": {
+    "id": 1423194007,
+    "name": "nukeador/deckyup"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Direct-Updater.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

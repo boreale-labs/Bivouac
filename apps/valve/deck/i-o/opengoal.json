@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "opengoal",
+  "name": "OpenGOAL",
+  "summary": "Installs and updates OpenGOAL, for the Jak and Daxter games",
+  "category": "games",
+  "repository": {
+    "id": 698350524,
+    "name": "open-goal/decky-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "OpenGOAL-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

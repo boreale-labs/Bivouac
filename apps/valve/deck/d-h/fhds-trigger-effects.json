@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fhds-trigger-effects",
+  "name": "FHDS Trigger Effects",
+  "summary": "Trigger effects of the DualSense for Forza Horizon",
+  "category": "controllers",
+  "repository": {
+    "id": 1249733257,
+    "name": "Sci-fi-Borg/fhds-in-decky-loader"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "fhds-decky-v*.zip"
+    }
+  ],
+  "know": "Its interface is in Chinese",
+  "reviewed": "2026-12-26"
+}

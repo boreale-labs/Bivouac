@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "tetherboost-and-crossmount",
+  "name": "TetherBoost and CrossMount",
+  "summary": "Two plugins: faster phone tethering and automatic mounting of drives",
+  "category": "network",
+  "repository": {
+    "id": 1304659324,
+    "name": "ProblemFactory/decky-plugins"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "TetherBoost.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

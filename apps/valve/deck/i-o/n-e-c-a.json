@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "n-e-c-a",
+  "name": "N.E.C.A",
+  "summary": "Sets controllers for Eden and Cemu before a game starts",
+  "category": "emulators",
+  "repository": {
+    "id": 1443293342,
+    "name": "cediqqu/decky-neca"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "neca-decky.zip"
+    }
+  ],
+  "know": "Its interface is in Spanish",
+  "reviewed": "2026-12-26"
+}

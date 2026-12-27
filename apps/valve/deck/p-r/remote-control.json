@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "remote-control",
+  "name": "Remote Control",
+  "summary": "Controls the console from the browser of a phone",
+  "category": "controllers",
+  "repository": {
+    "id": 1440036572,
+    "name": "White-Goblin/deckyRemoteControl"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Remote-Control-v*.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

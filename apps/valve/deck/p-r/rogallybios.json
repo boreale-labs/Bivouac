@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rogallybios",
+  "name": "ROGAllyBios",
+  "summary": "Checks for new firmware for the ROG Ally",
+  "category": "system",
+  "repository": {
+    "id": 1026176960,
+    "name": "pixeldins/ROGAllyBios"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "ROGAllyBios.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}

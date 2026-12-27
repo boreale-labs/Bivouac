@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "thai-keyboard",
+  "name": "Thai Keyboard",
+  "summary": "Adds a Thai layout to Steam's keyboard",
+  "category": "system",
+  "repository": {
+    "id": 1476684701,
+    "name": "seediwfostlc/thai-osk"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "thai-osk.zip"
+    }
+  ],
+  "reviewed": "2026-12-26"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "close-games-remotely",
+  "name": "Close Games Remotely",
+  "summary": "Closes a game left open on another device, so that saves can sync",
+  "category": "saves",
+  "repository": {
+    "id": 1343064963,
+    "name": "SafetZahirovic/decky-close-games-remotely"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "close-games-remotely.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-26"
+}
