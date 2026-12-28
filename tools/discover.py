@@ -157,11 +157,20 @@ def turn(listed: list[dict], today: datetime.date) -> list[dict]:
     return [sheet for sheet in listed if sheet["repository"]["id"] % WEEK == today.weekday()]
 
 
+def like(sheet: dict) -> dict[str, str]:
+    """The pattern of each console's file in a sheet. A plugin that Decky's store builds names none; another file that names
+    none is said in the log, and the forks of its homebrew are still looked at."""
+    for entry in sheet["files"]:
+        if "file" not in entry and not sheets.stored(sheet, entry):
+            print(f"::warning title=discover::{sheet['repository']['name']}: the sheet names no release file for {entry['console']}")
+    return {entry["console"]: entry["file"] for entry in sheet["files"] if "file" in entry}
+
+
 def forks(listed: list[dict], known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> tuple[list[dict], set[int]]:
     """The forks of the homebrews with a sheet (`listed`) that publish a file for a console, with their original and how many
     commits of their own their release has; and the numbers of those with none: they add nothing. A person judges the rest."""
-    met, of, likes = {}, {}, {sheet["repository"]["name"]: {entry["console"]: entry["file"] for entry in sheet["files"]} for sheet in listed
-                            if any(entry["console"] in only for entry in sheet["files"])}
+    met, of = {}, {}
+    likes = {sheet["repository"]["name"]: like(sheet) for sheet in listed if any(entry["console"] in only for entry in sheet["files"])}
     for (name,), original in together(FORKED, [(name,) for name in likes], FORKED_BATCH):       # Few facts: GitHub counts what is asked.
         of |= {fork["nameWithOwner"]: (name, original["nameWithOwner"]) for fork in filter(None, original["forks"]["nodes"])
                if fork["releases"]["totalCount"] and not (since and fork["pushedAt"][:10] < str(since))}

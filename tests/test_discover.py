@@ -1,4 +1,6 @@
+import contextlib
 import datetime
+import io
 import json
 import tempfile
 import unittest
@@ -43,6 +45,24 @@ class Discover(unittest.TestCase):
             found = discover.discover({5}, None)
         self.assertEqual([one["repository"]["name"] for one in found], ["a/torch", "a/lamp"])
         self.assertNotIn("a/known", asked.call_args.args[0])
+
+    def test_a_file_that_names_no_release_file_stops_nothing(self):
+        plugin = {"repository": {"id": 1, "name": "a/plugin"}, "store": True, "files": [{"console": "deck"}]}
+        broken = {"repository": {"id": 2, "name": "a/broken"}, "files": [{"console": "switch"}]}
+        fork = repository(release("v1", "lamp.nro"), number=10, name="b/broken")
+
+        def together(query, asked, size):
+            if query == discover.FORKED:
+                return [(one, {"nameWithOwner": one[0], "forks": {"nodes": [fork] if one == ("a/broken",) else []}}) for one in asked]
+            if query == discover.QUERY:
+                return [(one, fork) for one in asked]
+            return []
+        with mock.patch.object(discover, "together", side_effect=together), contextlib.redirect_stdout(io.StringIO()) as log:
+            found, empty = discover.forks([plugin, broken], set(), None)
+        self.assertEqual([(one["repository"]["name"], one["fork_of"]) for one in found], [("b/broken", "a/broken")])
+        self.assertEqual(empty, set())
+        self.assertIn("::warning title=discover::a/broken", log.getvalue())
+        self.assertNotIn("a/plugin", log.getvalue())   # Built by Decky's store: its sheet lacks nothing.
 
     def test_a_fork_counts_when_its_release_has_commits_of_its_own(self):
         listed = [{"repository": {"id": 1, "name": "a/lamp"}, "files": [{"console": "switch", "file": "lamp-*.zip"}]}]
