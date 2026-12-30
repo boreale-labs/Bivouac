@@ -28,6 +28,13 @@
   .who-is { padding-inline: 4px; font-size: 0.9375rem; } .of-3 .who-is a { font-size: 1rem; }
   .who-is :is(.deep, .level) { flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
 }
+/* One alone, as a sheet sends it: lower on a phone, so that the choice of the next one is in sight. */
+@media (max-width: 37.5em) {
+  .heights:has(.of-1) li { grid-template-rows: 150px 1fr; } .heights:has(.of-1) li::before { inset-block-start: 150px; } .heights:has(.of-1) .clearing { height: 150px; }
+  .of-1 .height { height: 26px; } .of-1 .at-1 .height { height: 40px; } .of-1 .at-2 .height { height: 58px; } .of-1 .at-3 .height { height: 76px; }
+  .heights:has(.of-1) .who-is { padding-block: 10px 16px; }
+  #compared:has(.of-1) ~ #choose { padding-top: 32px; }
+}
 .compare-said { max-width: 62ch; color: var(--text); font-weight: 500; }
 .section > .compare-said:empty, .between:empty { display: none; }
 .between { display: grid; gap: 12px; padding: 0; list-style: none; }

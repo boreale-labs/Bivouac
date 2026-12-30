@@ -26,9 +26,9 @@
 /* The camp needs a script: no button without one, and its place kept until camp.js is there. The same for what comes
    with the rest of the sheet at the top: nothing under it moves when it is there. */
 .js body:not([data-whole]) .sheet-get .actions::after { content: ""; flex: 1 1 auto; width: 13rem; height: 48px; }
-.js body:not([data-whole]) .sheet-get::after { content: ""; order: 1; display: block; height: 190px; }
-@media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 230px; } }
-.js body:not([data-whole]) .sheet-get:has(> .each)::after { height: 150px; }
+.js body:not([data-whole]) .sheet-get::after { content: ""; order: 1; display: block; height: 250px; }
+@media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 290px; } }
+.js body:not([data-whole]) .sheet-get:has(> .each)::after { height: 210px; }
 .keep[hidden] { display: none; }
 .js .keep[hidden] { display: inline-flex; visibility: hidden; }
 /* Those like it, by name: what a page has of them before its rest, or without a script. */
@@ -77,6 +77,11 @@
 /* In this order, whichever comes first: the buttons, the file and how it is opened, the numbers, where the answer comes from. */
 .sheet-get { display: flex; flex-direction: column; scroll-margin-top: 24px; }
 .sheet-get .read { order: 2; margin-top: 16px; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+/* Beside another: last under the download, a whole row to press. */
+.compare-from { order: 3; display: flex; align-items: center; gap: 12px; min-height: 52px; margin-top: 18px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--round-card); color: var(--text); font-weight: 600; text-decoration: none; }
+.compare-from svg { flex: none; width: 34px; height: 20px; fill: var(--muted); }
+.compare-from::after { content: ""; flex: none; width: 8px; height: 8px; margin-left: auto; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
+@media (hover: hover) { .compare-from:hover { border-color: var(--edge); background: var(--surface); } }
 .opens { margin-top: 10px; font-size: 1rem; line-height: 1.5; }
 .opens b { font-weight: 600; }
 .learn { margin-top: 6px; color: var(--muted); font-size: 0.9375rem; line-height: 1.6; } .learn a { display: inline-block; min-width: 24px; min-height: 24px; color: var(--muted); } .learn a:hover { color: var(--text); }

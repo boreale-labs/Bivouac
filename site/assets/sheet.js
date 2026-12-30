@@ -63,7 +63,7 @@
     const known = Object.fromEntries([...document.querySelectorAll(".others li")].map((one) => [one.querySelector("a").pathname.split("/").at(-2), one.querySelector("span").innerHTML]));
     for (const [id, texts] of Object.entries(sheet.said ?? {})) if (texts[lang]) known[id] = texts[lang];
     // What goes in the page's own half, each at its place; not twice in a page of before, still in the browser's cache.
-    const { trail, keep, numbers, shots, hand } = sheet.top ?? {};
+    const { trail, keep, numbers, compare, shots, hand } = sheet.top ?? {};
     const add = (there, html, put) => {
       if (!html || document.querySelector(there)) return;
       const part = made(told(html, words, known));
@@ -74,6 +74,7 @@
     add(".trail a", trail, (part) => document.querySelector(".trail").append(part));
     add(".keep", keep, (part) => actions.append(part));
     add(".figures", numbers, (part) => (document.querySelector(".sheet-get .files") ?? actions).after(part));
+    add(".compare-from", compare, (part) => actions.parentElement.append(part));
     add("#shots", shots, (part) => document.querySelector("#main").prepend(part));
     add(".at-hand", hand, (part) => atHand(part, actions));
     document.body.dataset.whole = "";
