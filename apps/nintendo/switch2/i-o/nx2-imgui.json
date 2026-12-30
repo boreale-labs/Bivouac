@@ -21,12 +21,13 @@
       "file": "nx2-imgui-v*.zip"
     }
   ],
-  "needs": "kaiHEN from 19 December 2026 or later, built from source",
+  "needs": "kaiHEN 1.0.0 or later",
   "know": "Does not work together with the Ultrahand overlay: remove nx-ovlloader or ovll to use its menu.",
   "features": [
     "Finds, changes and freezes values in a game's memory, and runs cheat codes",
     "Turns LayeredFS mods on and off",
     "Runs an FTP server and starts or stops plugins",
+    "Slows games down, speeds them up or pauses them",
     "Gives developers Dear ImGui for apps, plugins and game mods"
   ],
   "shots": [
@@ -45,5 +46,5 @@
       "date": "2026-12-27"
     }
   ],
-  "reviewed": "2026-12-27"
+  "reviewed": "2026-12-30"
 }

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sw2-webfile-manager",
+  "name": "sw2-webfile-manager",
+  "summary": "Manages the SD card and game saves from a browser on your network",
+  "category": "network",
+  "purposes": [
+    "file-server",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1515075126,
+    "name": "ItsNerisma/sw2-webfile-manager"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2-webfile-manager.nso"
+    }
+  ],
+  "needs": "kaiHEN",
+  "touches": {
+    "read": "10c1dd3af70ea79647b97f1b8a12c38723244b62",
+    "listens": {
+      "how": "open",
+      "where": "README.md#L22"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "No password and no encryption: anyone on your network can read, change and delete your files",
+      "protect": "Use it only on a network you trust",
+      "quote": "There is no password and no encryption. Anyone on your network can read, change and delete your files",
+      "source": "https://github.com/ItsNerisma/sw2-webfile-manager/blob/10c1dd3af70ea79647b97f1b8a12c38723244b62/README.md?plain=1#L22",
+      "date": "2026-12-30"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

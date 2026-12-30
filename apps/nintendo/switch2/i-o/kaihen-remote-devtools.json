@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "kaihen-remote-devtools",
+  "name": "kaiHEN-remote-devtools",
+  "summary": "Controls a Switch 2 and updates its plugins from a computer's terminal",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "file-transfer",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1514101786,
+    "name": "ItsNerisma/kaihen-remote-devtools"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-remote-devtools.nso"
+    }
+  ],
+  "needs": "kaiHEN, and Node.js 22 or later on a computer",
+  "touches": {
+    "read": "a5c5eab4f89163ebc12d5e38a4b5423ccdff173c",
+    "listens": {
+      "how": "open",
+      "where": "README.md#L22"
+    }
+  },
+  "risks": [
+    {
+      "kind": "security",
+      "what": "No password: anyone on your network can control the console",
+      "protect": "Use it only on a network you trust",
+      "quote": "The plugin has no password. Anyone on your network can control the console",
+      "source": "https://github.com/ItsNerisma/kaihen-remote-devtools/blob/a5c5eab4f89163ebc12d5e38a4b5423ccdff173c/README.md?plain=1#L22",
+      "date": "2026-12-30"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

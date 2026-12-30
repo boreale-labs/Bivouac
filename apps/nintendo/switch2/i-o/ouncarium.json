@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ouncarium",
+  "name": "Ouncarium",
+  "summary": "Runs Android on the Switch 2, as a homebrew program",
+  "category": "system",
+  "purposes": [
+    "linux",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1514628622,
+    "name": "nyathea/ouncarium"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncarium.nro"
+    }
+  ],
+  "needs": "kaiHEN and 11 GB free on the SD card",
+  "know": "Experimental: buttons and sticks do not work in Android yet. It raises the clocks when charging, unless you turn that off.",
+  "reviewed": "2026-12-30"
+}
