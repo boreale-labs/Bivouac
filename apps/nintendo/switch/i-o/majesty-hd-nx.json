@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "majesty-hd-nx",
+  "name": "Majesty HD for Switch",
+  "summary": "Plays Majesty Gold HD on a rebuilt engine, from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1510438860,
+    "name": "Mr-Deoks/Majesty-HD-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "majesty_hd.nro"
+    }
+  ],
+  "needs": "Your own copy of Majesty Gold HD (PC), version 1.5.2.28",
+  "warns": [
+    "game"
+  ],
+  "know": "Single player only, without touch controls",
+  "reviewed": "2026-12-30"
+}

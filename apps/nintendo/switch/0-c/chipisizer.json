@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chipisizer",
+  "name": "Chipisizer",
+  "summary": "Plays chiptunes and makes music with synths, a tracker and musical toys",
+  "category": "media",
+  "purposes": [
+    "music-maker",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1511840522,
+    "name": "sodasoba1/Chipisizer"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "chipisizer.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

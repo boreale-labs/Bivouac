@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "futurama-nx",
+  "name": "Futurama",
+  "summary": "Plays Futurama with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1515839749,
+    "name": "dxcool222/Futurama-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Futurama.nro"
+    }
+  ],
+  "needs": "Your own copy of Futurama (Xbox, NTSC-U)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

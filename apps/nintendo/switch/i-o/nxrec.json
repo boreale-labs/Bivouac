@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nxrec",
+  "name": "NXRec",
+  "summary": "Records long gameplay videos to the SD card, with a gallery to cut them and send them to a phone",
+  "category": "media",
+  "purposes": [
+    "screen-capture",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1513187830,
+    "name": "MZeeEccedent/NXRec"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NXRec-v*.zip"
+    }
+  ],
+  "needs": "Ultrahand or Tesla Menu, with nx-ovlloader",
+  "know": "60 fps and high bit rate are experimental and change system settings. Some games block video capture",
+  "reviewed": "2026-12-30"
+}

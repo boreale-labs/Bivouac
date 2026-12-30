@@ -1,0 +1,46 @@
+# The announcements (site/README.md, "Announcements"): the category « Announcements » of the Discussions, written in
+# one file on the branch `announcements`, which a visitor's browser reads. No build, no publication of the site: one
+# shows a few minutes after it is written. A discussion only closed sends no event: it leaves with the daily run.
+name: announcements
+
+on:
+  discussion:
+    types: [created, edited, deleted, transferred, category_changed]
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [main]
+    paths: [ "tools/announcements.py", ".github/workflows/announcements.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  write:
+    # Not for the discussions of the other categories, a sheet's comments first.
+    if: ${{ github.event_name != 'discussion' || github.event.discussion.category.slug == 'announcements' || github.event.changes.category.from.slug == 'announcements' }}
+    # On the job, not on the workflow: a run that is skipped must not take the place of one that waits.
+    concurrency:
+      group: announcements
+      cancel-in-progress: false
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      discussions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/announcements.py "$RUNNER_TEMP/announcements.json"
+      # One commit, replaced each time, and left alone when nothing changed.
+      - run: |
+          blob=$(git hash-object -w "$RUNNER_TEMP/announcements.json")
+          tree=$(printf '100644 blob %s\tannouncements.json\n' "$blob" | git mktree)
+          if git fetch -q --depth 1 origin announcements 2>/dev/null && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            echo "nothing changed"
+            exit 0
+          fi
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$tree" -m "announcements: the latest")
+          git push --force origin "$commit:refs/heads/announcements"

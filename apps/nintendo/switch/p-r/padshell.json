@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "padshell",
+  "name": "padshell",
+  "summary": "Gamepad-driven apps: SFTP file manager, text editor, Gemini browser, SSH terminal, IRC chat, radio, weather and games",
+  "category": "network",
+  "purposes": [
+    "web-browser",
+    "text-editor",
+    "file-manager",
+    "remote-shell",
+    "chat",
+    "internet-radio",
+    "weather"
+  ],
+  "repository": {
+    "id": 1459978371,
+    "name": "hjalves/padshell"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "padshell.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

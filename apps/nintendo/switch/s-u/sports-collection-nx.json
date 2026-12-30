@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sports-collection-nx",
+  "name": "Sports Collection NX",
+  "summary": "Plays Wii Sports and Wii Sports Resort with their code rebuilt for the console, from your own disc",
+  "category": "games",
+  "repository": {
+    "id": 1494998313,
+    "name": "youlaX/sports-collection-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "wiisports-launcher.nro"
+    }
+  ],
+  "needs": "Your own image of the American disc with both games (SP2E01)",
+  "warns": [
+    "game",
+    "firmware"
+  ],
+  "know": "The games are built from your disc on a web page, with Chrome or Edge on a computer with 8 GB of memory",
+  "reviewed": "2026-12-30"
+}

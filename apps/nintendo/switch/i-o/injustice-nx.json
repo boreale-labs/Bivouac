@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "injustice-nx",
+  "name": "Injustice: Gods Among Us",
+  "summary": "Plays Injustice: Gods Among Us with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1504617546,
+    "name": "FelipheStival/injustice-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "injustice-nx-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Injustice: Gods Among Us Ultimate Edition (Xbox 360)",
+  "warns": [
+    "game"
+  ],
+  "know": "Has known visual bugs and stutters. Needs the Xbox 360 disc version, an exFAT card with about 9 GB free and a Windows computer for setup",
+  "reviewed": "2026-12-30"
+}
