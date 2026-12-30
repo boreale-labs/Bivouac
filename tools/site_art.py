@@ -9,8 +9,6 @@ import random
 
 from boreale_site import landscape
 
-import motifs
-
 GROUND = landscape.HORIZON
 
 
