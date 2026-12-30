@@ -43,7 +43,7 @@ The index also keeps a `level` word (`valley`, `trail` for 3, `ridge` for 4, `su
 | Rule | Met when | Otherwise |
 |---|---|---|
 | `fingerprint` | GitHub publishes the SHA-256 of the file, the one Bivouac computed | unknown: GitHub publishes it only for files sent since mid-2025 |
-| `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it | missing |
+| `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it, verified ([the format](format.md)) | missing |
 | `guarded` | what it opens to the network asks for a password or a pairing (`touches.listens`) | missing when open; exempt when it opens nothing; unknown when nobody has read its code |
 | `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable; exempt on every other device |
 | `firmware` | its author gives the system versions it is for (PS3, PS4, PS5, PS Vita, Xbox One and Series, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U, a Wii, a GameCube, a PS2, a PSP, an Xbox or an Xbox 360, whose system no longer changes |

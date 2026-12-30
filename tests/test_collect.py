@@ -103,6 +103,43 @@ class App(unittest.TestCase):
             self.assertTrue(collect.app(SHEET, facts, before)["files"][0]["attested"])
         download.assert_not_called()
 
+    def test_an_attestation_said_before_it_was_checked_is_checked(self):
+        data = nro()
+        before = {"files": [{**self.look(data)["files"][0], "attested": True}]}
+        facts = repository(release("v1", asset("lamp-1.nro", data)))
+        built = {"commit": "a" * 40, "run": "https://github.com/someone/lamp/actions/runs/1/attempts/1"}
+        with mock.patch.object(collect, "attested", return_value=built):
+            file = collect.app(SHEET, facts, before)["files"][0]
+        self.assertEqual((file["attested"], file["provenance"]), (True, built))
+        with mock.patch.object(collect, "attested", return_value=False):
+            file = collect.app(SHEET, facts, {"files": [file | {"provenance": None} | {"attested": None}]})["files"][0]
+        self.assertFalse(file["attested"])
+        self.assertNotIn("provenance", file)
+
+    def test_a_build_never_checked_is_read_at_once(self):
+        last = {"old": {"files": [{"attested": True}]}, "checked": {"files": [{"attested": True, "provenance": {}}]}, "none": {"files": [{"attested": False}]}}
+        self.assertEqual(collect.unproven(last), {"old"})
+
+    def test_a_build_is_said_only_once_it_is_verified(self):
+        data, commit, run = b"file", "a" * 40, "https://github.com/someone/lamp/actions/runs/1/attempts/1"
+        digest = hashlib.sha256(data).hexdigest()
+        said = [{"verificationResult": {"signature": {"certificate": {
+            "sourceRepositoryDigest": commit, "runInvocationURI": run, "githubWorkflowRepository": "someone/lamp"}}}}]
+        done = lambda code, out=said: mock.Mock(returncode=code, stdout=json.dumps(out).encode())   # noqa: E731
+        with mock.patch.dict(github.left, {}, clear=True), mock.patch.object(collect, "ask", return_value={"attestations": [{"bundle": {}}]}):
+            with mock.patch.dict(github.left, {}, clear=True), mock.patch("subprocess.run", return_value=done(0)) as gh:
+                self.assertIsNone(collect.attested("someone/lamp", digest, "u", data))    # An empty bundle is none.
+                gh.assert_not_called()
+        with mock.patch.dict(github.left, {}, clear=True), mock.patch.object(collect, "ask", return_value={"attestations": [{"bundle": {"a": 1}}]}):
+            with mock.patch("subprocess.run", return_value=done(0)) as gh:
+                self.assertEqual(collect.attested("someone/lamp", digest, "u", data), {"commit": commit, "run": run})
+                self.assertIn("--deny-self-hosted-runners", gh.call_args.args[0])
+                self.assertEqual(gh.call_args.args[0][gh.call_args.args[0].index("--repo") + 1], "someone/lamp")
+                self.assertIsNone(collect.attested("someone/lamp", "0" * 64, "u", data))     # Not the file asked about.
+            for failed in (mock.Mock(return_value=done(1)), mock.Mock(side_effect=FileNotFoundError), mock.Mock(return_value=done(0, []))):
+                with mock.patch("subprocess.run", failed):
+                    self.assertIsNone(collect.attested("someone/lamp", digest, "u", data))
+
     def test_a_file_already_read_is_not_downloaded_again(self):
         first = self.look(nro())
         again = self.look(nro(), before=first, stargazerCount=9)
@@ -247,10 +284,10 @@ class Collect(unittest.TestCase):
             self.assertEqual(len(collect.due(wanted, last, today)), 3)
 
     def test_what_can_wait_leaves_requests_for_the_site(self):
-        with mock.patch.dict(github.left, {}, clear=True), mock.patch.object(collect, "ask", return_value={"attestations": [1], "assets": []}) as ask:
-            self.assertTrue(collect.attested("someone/lamp", "0"))          # Nothing said yet: it is asked.
+        with mock.patch.dict(github.left, {}, clear=True), mock.patch.object(collect, "ask", return_value={"attestations": [], "assets": []}) as ask:
+            self.assertIs(collect.attested("someone/lamp", "0", "u"), False)    # Nothing said yet: it is asked.
             github.note({"X-RateLimit-Resource": "core", "X-RateLimit-Remaining": str(github.RESERVE - 1)})
-            self.assertIsNone(collect.attested("someone/lamp", "0"))
+            self.assertIsNone(collect.attested("someone/lamp", "0", "u"))
             self.assertIsNone(collect.by_workflow("someone/lamp", "v1", "lamp.nro"))
             self.assertEqual(ask.call_count, 1)
             with mock.patch.object(life, "ask", side_effect=AssertionError):
