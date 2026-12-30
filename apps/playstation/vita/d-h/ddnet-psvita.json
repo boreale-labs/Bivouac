@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "ddnet-psvita",
+  "name": "DDNet for PS Vita",
+  "summary": "Port of DDraceNetwork, a cooperative platform game played online",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1491824506,
+    "name": "ilopiko/ddnet-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DDNet-PSVita-ilopiko.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx in ur0:data",
+  "features": [
+    "Online play and server browser",
+    "Custom maps and demos",
+    "Native 960×544"
+  ],
+  "controls": [
+    {
+      "press": "Cross",
+      "does": "Jump"
+    },
+    {
+      "press": "L",
+      "does": "Hook"
+    },
+    {
+      "press": "R",
+      "does": "Fire"
+    },
+    {
+      "press": "Triangle / Circle",
+      "does": "Change weapon"
+    },
+    {
+      "press": "Square",
+      "does": "Chat"
+    },
+    {
+      "press": "START",
+      "does": "Menu"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

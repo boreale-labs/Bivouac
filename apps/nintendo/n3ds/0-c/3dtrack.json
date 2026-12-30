@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "3dtrack",
+  "name": "3DTrack",
+  "summary": "Plays the music of YouTube Music, with lyrics that follow the song",
+  "category": "streaming",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1483776331,
+    "name": "IsArias-thecreator/3DTrack"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DTrack.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "moonlight-tizen-ui",
+  "name": "Moonlight Tizen Custom UI",
+  "summary": "Moonlight for Samsung TVs with a console-style interface in Polish",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1515819359,
+    "name": "Fiddl3/moonlight-tizen-ui"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Moonlight-Custom.wgt",
+      "kind": "wgt",
+      "firmware": {
+        "min": "5.5",
+        "source": "Samsung Smart TVs (Tizen OS 5.5+)"
+      }
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its interface is in Polish. It is built on OneLiberty's WebAssembly port of Moonlight.",
+  "reviewed": "2026-12-30"
+}

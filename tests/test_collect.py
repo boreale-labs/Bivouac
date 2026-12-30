@@ -502,6 +502,23 @@ class Archived(unittest.TestCase):
             entry, = collect.archived([self.SHEET], [], [], {}, old, "2026-12-30")
         self.assertEqual((entry["kept"], entry["version"]), (lost, "v1"))
 
+    def test_a_copy_is_the_sheets_and_goes_with_it(self):
+        entry, = collect.archived([{**self.SHEET, "gone": "2026-12-20", "copy": "someone/lamp"}], [self.GONE], [], {}, {}, "2026-12-30")
+        self.assertEqual(entry["copy"], {"name": "someone/lamp", "url": "https://github.com/someone/lamp"})
+        later, = collect.archived([self.SHEET], [], [], {}, {entry["id"]: entry}, "2027-01-02")
+        self.assertNotIn("copy", later)
+
+    def test_an_archive_is_named_only_when_it_says_it_holds_the_code(self):
+        entry = {"repository": {"url": "https://github.com/example/lamp"}}
+        collect.elsewhere([entry], ask=lambda url: {})
+        self.assertNotIn("archives", entry)
+        collect.elsewhere([entry], ask=lambda url: {"snapshot": "0"} if "softwareheritage" in url else {"archived_snapshots": {}})
+        self.assertEqual([one["name"] for one in entry["archives"]], ["Software Heritage"])
+        snapshot = {"available": True, "url": "http://web.archive.org/web/2026/https://github.com/example/lamp"}
+        collect.elsewhere([entry], ask=lambda url: {"archived_snapshots": {"closest": snapshot}})
+        self.assertEqual([one["name"] for one in entry["archives"]], ["Software Heritage", "Wayback Machine"])
+        self.assertTrue(entry["archives"][1]["url"].startswith("https://"))
+
     def test_one_that_is_read_again_is_no_longer_archived(self):
         old = {SHEET["id"]: {"id": SHEET["id"], "reason": "gone", "since": "2026-12-20"}}
         self.assertEqual(collect.archived([self.SHEET], [], [{"id": SHEET["id"]}], {}, old, "2026-12-30"), [])

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cryodeck",
+  "name": "CryoDeck",
+  "summary": "Freezes a game streamed from a Windows PC while the Steam Deck sleeps",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1449145266,
+    "name": "dimitaranikov-eng/CryoDeck-releases"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "CryoDeck.zip"
+    }
+  ],
+  "needs": "A Windows PC with Vibepollo and the release's CryoBuddy agent, and Moonlight on the Deck",
+  "features": [
+    "Buttons to freeze or thaw the game, and to wake the PC",
+    "Puts your Playnite games in the Steam library"
+  ],
+  "reviewed": "2026-12-30"
+}

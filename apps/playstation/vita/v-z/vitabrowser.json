@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitabrowser",
+  "name": "VitaBrowser",
+  "summary": "Shows and controls web pages that an Android phone loads, over Wi-Fi",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1484085939,
+    "name": "Kristyncredible/VitaBrowser"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaBrowser2-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An Android 10 or newer phone with the release's companion app, on the same Wi-Fi",
+  "know": "A public beta: every release so far is a pre-release.",
+  "reviewed": "2026-12-30"
+}

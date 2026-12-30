@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "midnight-drive",
+  "name": "Midnight Drive",
+  "summary": "Racing game with 10 cars, 12 circuits, endless highways, a career mode and your own MP3 radio",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1493290010,
+    "name": "whatheznd1-pixel/Midnight-drive"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "MidnightDrive.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "The console's sound file, dumped from the Luma3DS menu, or the game has no sound",
+  "know": "Its author says version 3 was tried on an emulator and a computer, not on a real console.",
+  "reviewed": "2026-12-30"
+}

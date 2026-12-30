@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sepulka",
+  "name": "Sepulka",
+  "summary": "Loads PSP plugins for the games you name, by title, game id or way of starting",
+  "category": "system",
+  "purposes": [
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 86693806,
+    "name": "ticky/sepulka"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "*epulka_v*.zip",
+      "kind": "prx"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
