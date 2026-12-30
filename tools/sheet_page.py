@@ -717,5 +717,6 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "file_facts": file_facts(app, language, catalog, home),
         "also": relations_page.similar(app, index, language, catalog, {}, home),
         "near": near(app, index, language, catalog, home),
+        "takedown": f"{home}takedown/",
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }
