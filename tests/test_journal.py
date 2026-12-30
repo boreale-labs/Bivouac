@@ -173,7 +173,7 @@ class Told(Building):
 
     def test_a_homebrew_without_an_icon_has_the_stand_in(self):
         page = (self.told() / "news" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('<span class="tile standin" data-initial="L" aria-hidden="true"></span>', page)
+        self.assertRegex(page, r'<span class="tile standin c-\w+" data-initial="L" aria-hidden="true"></span>')
         self.assertNotIn(site_art.TILES["system"], page)
 
     def test_a_busy_day_names_some_and_counts_all(self):

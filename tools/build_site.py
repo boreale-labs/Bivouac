@@ -607,6 +607,9 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
+    (out / "assets" / "standin").mkdir(exist_ok=True)
+    for category in art.HUES:
+        (out / "assets" / "standin" / f"{category}.svg").write_text(art.standin(category), encoding="utf-8")
     comments_page.looks(out / "assets", index["apps"], {comments_page.FRAMED.get(boreale.html_lang(code), boreale.html_lang(code)): catalog for code, catalog in catalogs.items()})
     (out / "assets" / "slim.css").write_text("\n".join((out / "assets" / f"{name}.css").read_text(encoding="utf-8") for name in SLIM_STYLES), encoding="utf-8")
     shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
