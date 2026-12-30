@@ -184,7 +184,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
     lede = " ".join(part for part in (catalog.get(f"system_{console}"), catalog["apps_lede"].replace("{date}", day(index["date"], language))) if part)
     root = site_parts.site_root(home, language)
     begin = starting.shelf(index["apps"], console, language, catalog, known, home, root) + starting.rise(index["apps"], console, language, catalog, known, home, root)
-    rows = [site_parts.row(app, language, catalog, known, home, level=2, console=console) for app in by_popularity(apps)[:FIRST]]
+    rows = [site_parts.row(app, language, catalog, known, home, level=2, console=console, card=True) for app in by_popularity(apps)[:FIRST]]
     if begin:
         rows.insert(min(BEGIN, len(rows)), f'<li class="apps-break">{begin}</li>')
     only = f'<label class="only"><input type="checkbox" name="state" value="up"><span>{catalog["filter_up"]}</span></label>' if console in MARKED else ""
@@ -194,7 +194,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
         "quality_filters": quality_page.models(apps, console, catalog) + quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{number(len(apps), language)}</b>"),
         "found_words": attribute(catalog["found"]),
-        "list": f'<ul class="apps" data-begin="{BEGIN}">{"\n".join(rows)}</ul>',
+        "list": f'<ul class="apps showcase" data-begin="{BEGIN}">{"\n".join(rows)}</ul>',
         "total": str(len(apps)),
         "more": f'<p class="more-of"{"" if len(apps) > FIRST else " hidden"}><a class="button" href="{home}apps/{console}/all/">{catalog["s_rest"]}</a></p>',
     }
@@ -312,7 +312,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
 
 
 # The looks a page has of its own, after the site's.
-STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks"), "sheet": ("sheet",), "archived": ("home", "sheet"), "aside": ("aside",), "notlisted": ("aside",), "sky": ("sky",)}
+STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks", "showcase"), "sheet": ("sheet",), "archived": ("home", "sheet"), "aside": ("aside",), "notlisted": ("aside",), "sky": ("sky",)}
 
 
 # What a slim page loads in one file, slim.css, in this order.
