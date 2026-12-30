@@ -75,7 +75,7 @@ SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
 MORE = ("know", "features", "controls", "docs", "purposes", "authors", "threads")
-FIELDS = REQUIRED | {"needs", "ours", "unlocks", "warns", "root", "store", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", "gone", *MORE}
+FIELDS = REQUIRED | {"needs", "ours", "unlocks", "warns", "root", "store", "logo", "shots", "shots_elsewhere", "touches", "risks", "relations", "gone", "copy", *MORE}
 SHOWN = ("id", "name", "summary", "category", "needs", "ours", "unlocks", "warns", "root", "store", *MORE, "reviewed")      # What the index repeats.
 KNOW, FEATURE, DOES, RISK = 200, 100, 70, 130         # characters
 HOSTS = r"user-images\.githubusercontent\.com|github\.com/user-attachments/assets|i\.imgur\.com"     # where a README keeps its pictures
@@ -267,6 +267,8 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append("`unlocks` is missing: what its `purposes` say needs the warning on its sheet")
     if not re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(sheet["reviewed"])):
         wrong.append("`reviewed` must be a day, YYYY-MM-DD")
+    if "copy" in sheet and not ("gone" in sheet and re.fullmatch(r"[\w.-]+/[\w.-]+", str(sheet["copy"]))):
+        wrong.append("`copy` is `owner/name`, on a sheet whose repository is `gone`")
     if "gone" in sheet and not re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", str(sheet["gone"])):
         wrong.append("`gone` is the day its repository was seen to be gone, YYYY-MM-DD, or absent")
     repository = sheet["repository"]
