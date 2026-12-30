@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mortyr-vita",
+  "name": "Mortyr port",
+  "summary": "The shooter Mortyr 2093-1944 on an engine written anew",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1512865103,
+    "name": "WillianGalavoti/mortyr-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "mortyr.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Data files of your own copy of Mortyr 2093-1944, from the original CD, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Performance and the whole campaign have not been tested on a real PS Vita yet",
+  "reviewed": "2026-12-30"
+}

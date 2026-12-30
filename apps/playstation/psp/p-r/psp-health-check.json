@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "psp-health-check",
+  "name": "PSP Health Check",
+  "summary": "Checks a PSP's hardware: battery, memory, card, UMD drive, Wi-Fi, controls, screen and sound",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "battery",
+    "controller-tester",
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1512382977,
+    "name": "Gokhawk/psp-health-check"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP-Health-Check-*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "know": "Copy your memory card to a PC before the full capacity test: a counterfeit card can lose data",
+  "reviewed": "2026-12-30"
+}

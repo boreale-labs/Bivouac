@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "couch-commander",
+  "name": "Couch Commander",
+  "summary": "Remote control for smart TVs and smart lights over Wi-Fi, with animated themes",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1509437954,
+    "name": "flloyd401-jpg/couch-commander-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CouchCommander-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

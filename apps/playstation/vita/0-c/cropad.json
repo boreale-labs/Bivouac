@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "cropad",
+  "name": "CroPad",
+  "summary": "Makes the console a wireless controller for a Windows computer",
+  "category": "controllers",
+  "repository": {
+    "id": 1512428901,
+    "name": "Cropsii/CroPad"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CroPad.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Firmware 3.65",
+  "know": "It loads an experimental kernel module: Bluetooth failures and system crashes are possible",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ppsspp-game-vault",
+  "name": "PPSSPP for Game Vault",
+  "summary": "PSP emulator, built on PPSSPP",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1472530084,
+    "name": "skitzellez/PPSSPP-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "PPSSPPForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "know": "Made for Xbox Series X|S, as the emulator of the Game Vault launcher",
+  "reviewed": "2026-12-30"
+}

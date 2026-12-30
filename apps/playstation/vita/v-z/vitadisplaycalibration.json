@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitadisplaycalibration",
+  "name": "VitaDisplayCalibration",
+  "summary": "Plugin that calibrates the screen's colours, with presets",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1479827171,
+    "name": "robin994/VitaDisplayCalibration"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaDisplayCalibration-v*.zip",
+      "kind": "skprx"
+    }
+  ],
+  "know": "A public alpha for modified consoles: back up your taiHEN configuration and know how to start with plugins disabled",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "aigis",
+  "name": "Aigis",
+  "summary": "Plays Persona 3 FES with an engine rebuilt for the console, from the user's own disc image",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1511830447,
+    "name": "Kamefrede/Aigis"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Aigis-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own disc image of Persona 3 FES (USA, SLUS-21621), and the kubridge plugin",
+  "warns": [
+    "game"
+  ],
+  "know": "Tested only on the first PS Vita model. No one has yet played it from start to finish.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "muse-gadget",
+  "name": "Muse Gadget",
+  "summary": "Talk to Meta's Muse by text or voice, with spoken replies",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1501475437,
+    "name": "tamago797/muse-gadget-psvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "muse_gadget.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Muse Gadget SDK token, and pairing files made on a computer",
+  "know": "Credentials are stored in plain text on the memory card, where any homebrew can read them",
+  "reviewed": "2026-12-30"
+}

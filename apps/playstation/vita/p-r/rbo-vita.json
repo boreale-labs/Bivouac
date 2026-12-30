@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rbo-vita",
+  "name": "RBO - Vita",
+  "summary": "A port of Ragnarok Battle Offline EX3, played with the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1514748331,
+    "name": "syah96-my/RBO-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RBO-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Ragnarok Battle Offline EX3, English v9",
+  "warns": [
+    "game"
+  ],
+  "know": "This version has passed checks on a computer; testing on a console is still needed",
+  "reviewed": "2026-12-30"
+}

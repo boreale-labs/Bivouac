@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dungeon-deathball-vita",
+  "name": "Dungeon Deathball",
+  "summary": "Runs the PC version of Dungeon Deathball, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1443626005,
+    "name": "Botarguirix/DDVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ddvita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Dungeon Deathball and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Tested with Steam build 20267473. English only",
+  "reviewed": "2026-12-30"
+}

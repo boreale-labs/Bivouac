@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mirrors-edge-vita",
+  "name": "Mirror's Edge",
+  "summary": "Runs the PC version of Mirror's Edge, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1516653828,
+    "name": "Anezium/MirrorsEdge-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MirrorsEdge-PSVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Mirror's Edge (2008) on a Windows computer",
+  "warns": [
+    "game"
+  ],
+  "know": "The GOG edition is verified; the Steam and EA App editions are not fully tested",
+  "reviewed": "2026-12-30"
+}

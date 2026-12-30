@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "reflex-vita",
+  "name": "MX vs. ATV Reflex for PS Vita",
+  "summary": "Port of the off-road racing game MX vs. ATV Reflex, with replays and online races",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1512360457,
+    "name": "jnavesnow/MX-vs-ATV-Reflex-PS-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "reflex-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own PC copy of MX vs. ATV Reflex, prepared with the data builder on a computer",
+  "warns": [
+    "game"
+  ],
+  "know": "Online play needs a free Photon app ID",
+  "reviewed": "2026-12-30"
+}

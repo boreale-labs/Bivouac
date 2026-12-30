@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vistazo-youtube",
+  "name": "Vistazo",
+  "summary": "YouTube client without ads, with search, history and an optional account",
+  "category": "streaming",
+  "purposes": [
+    "video-sites",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1511964398,
+    "name": "Dexlei/Vistazo"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vistazo-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Signing in needs your own Google API client, created on a computer; no live streams, subtitles or comments",
+  "reviewed": "2026-12-30"
+}

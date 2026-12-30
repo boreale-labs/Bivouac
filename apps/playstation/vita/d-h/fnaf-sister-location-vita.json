@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fnaf-sister-location-vita",
+  "name": "FNAF: Sister Location for Vita",
+  "summary": "Plays Five Nights at Freddy's: Sister Location, from the user's own Android file",
+  "category": "games",
+  "repository": {
+    "id": 1464934951,
+    "name": "noxgp/fnafSL_ps_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FNaFSL_Vita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Android APK of Sister Location 2.0.5, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "know": "Early build: not every night and minigame has been played through yet.",
+  "reviewed": "2026-12-30"
+}

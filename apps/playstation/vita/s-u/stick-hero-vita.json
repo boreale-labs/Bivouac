@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "stick-hero-vita",
+  "name": "Stick Hero",
+  "summary": "Runs the Android version of Stick Hero, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1515800898,
+    "name": "shaywu21/stick-hero-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "stickhero.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own APK of Stick Hero 1.5, kubridge and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

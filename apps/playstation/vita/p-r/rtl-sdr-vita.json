@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rtl-sdr-vita",
+  "name": "RTL-SDR Vita",
+  "summary": "Radio spectrum analyzer and FM or AM receiver for an RTL-SDR USB dongle",
+  "category": "media",
+  "repository": {
+    "id": 1509871839,
+    "name": "acoffeefox420/RTL-SDR2Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "rtlsdr-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An RTL-SDR USB dongle with an R820T2 tuner",
+  "know": "Very early version, made for a PCH-2000 on firmware 3.74. Unplugging a powered Y cable in the wrong order can crash it",
+  "reviewed": "2026-12-30"
+}

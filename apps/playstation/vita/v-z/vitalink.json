@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vitalink",
+  "name": "VitaLink",
+  "summary": "Shows the console's picture and sound on a Windows PC over USB, and controls it from there",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1512811756,
+    "name": "LittlePeachCN/VitaLink"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaLink-v*-win-x64-PSV.zip",
+      "kind": "skprx"
+    }
+  ],
+  "needs": "A Windows PC, a USB data cable and the VitaStream plugin",
+  "know": "The Windows program is in Simplified Chinese.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "piconexus",
+  "name": "PicoNexus",
+  "summary": "Sega 8, 16 and 32-bit emulator, built on PicoDrive",
+  "category": "emulators",
+  "purposes": [
+    "emulator-mega-drive"
+  ],
+  "repository": {
+    "id": 1513995689,
+    "name": "theheroGAC/PicoNexus"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PicoNexus.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

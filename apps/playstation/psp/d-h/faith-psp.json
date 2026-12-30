@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "faith-psp",
+  "name": "FAITH PSP port",
+  "summary": "FAITH: The Unholy Trinity, run by a PSP runtime for the game's scripts",
+  "category": "games",
+  "repository": {
+    "id": 1516200321,
+    "name": "ALTA187/faith-psp"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "faith-psp-windows.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "Data files of your own copy of FAITH: The Unholy Trinity, converted on a Windows PC with Python and ffmpeg",
+  "warns": [
+    "game"
+  ],
+  "know": "Chapter 3 is untested after the middle of Day 3",
+  "reviewed": "2026-12-30"
+}

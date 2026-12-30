@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-liquid-glass",
+  "name": "Vita Liquid Glass",
+  "summary": "Demo of glass buttons, cards and sliders that refract the background in real time",
+  "category": "media",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1513414764,
+    "name": "WinMacX-NT/PSVita_Liquid_Glass"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaLiquidGlass.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "reviewed": "2026-12-30"
+}

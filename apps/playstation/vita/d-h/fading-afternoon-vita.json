@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fading-afternoon-vita",
+  "name": "Fading Afternoon",
+  "summary": "Runs the PC version of Fading Afternoon, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1515421655,
+    "name": "Botarguirix/FadingAfternoonVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "FadingVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Fading Afternoon and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Made for Steam build 21324752. Nobody has yet played the whole game on it",
+  "reviewed": "2026-12-30"
+}

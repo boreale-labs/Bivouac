@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "slopweb",
+  "name": "Slopweb",
+  "summary": "Web browser and RSS reader",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1513327571,
+    "name": "saunaslop/slopweb"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "Slopweb-PSP.zip",
+      "kind": "pbp"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "Large pages can crash it, mostly on a PSP-1000. No YouTube or streaming video; avoid sensitive logins",
+  "logo": false,
+  "reviewed": "2026-12-30"
+}

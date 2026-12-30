@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "tilawah",
+  "name": "Tilawah",
+  "summary": "Offline Quran reader with Indonesian translation, tajweed colours, search, bookmarks and recitation",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1515219188,
+    "name": "deavega/tilawah"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Tilawah.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "psp",
+      "file": "Tilawah-PSP-Go.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

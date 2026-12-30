@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vita-hub",
+  "name": "Vita Hub",
+  "summary": "Gathers Vita, PlayStation and emulated games with their covers, and can replace the home screen",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1514772399,
+    "name": "marcellomassardo-collab/vita-hub"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitahub.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "powder-toy-vita",
+  "name": "Powder Toy Vita",
+  "summary": "Sandbox where materials fall, burn and mix",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1516923789,
+    "name": "TheKamasu/Powder-Toy-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "powdertoy_vita_v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "ShaRKBR33D",
+  "reviewed": "2026-12-30"
+}

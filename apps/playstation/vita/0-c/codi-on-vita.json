@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "codi-on-vita",
+  "name": "Codi on Vita",
+  "summary": "The Kodi media centre",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1510656015,
+    "name": "SilverCrow2323/kodi-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Kodi_SPDW_build*_public.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "warns": [
+    "fetches",
+    "sources"
+  ],
+  "know": "An experimental test build, still slow; not everything has been checked on a real console",
+  "reviewed": "2026-12-30"
+}

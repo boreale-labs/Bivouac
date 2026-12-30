@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "fallout-new-vegas-vita",
+  "name": "Fallout: New Vegas for Vita",
+  "summary": "Plays Fallout: New Vegas with an engine rebuilt for the console, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1515866314,
+    "name": "LeZergan/Fallout-New-Vegas-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Fallout-New-Vegas.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Fallout: New Vegas for PC, and a Windows computer to prepare it",
+  "warns": [
+    "game"
+  ],
+  "know": "Early version. Preparing the game takes 15 GB free on the computer and 7 GB on the Vita.",
+  "reviewed": "2026-12-30"
+}

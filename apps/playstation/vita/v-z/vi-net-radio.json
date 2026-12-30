@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vi-net-radio",
+  "name": "VI-NET RADIO",
+  "summary": "Internet radio that keeps playing while you use other apps",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1506458651,
+    "name": "Kostick84/VI-NET-RADIO"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VI-NET-RADIO-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An internet connection",
+  "warns": [
+    "sources",
+    "channels"
+  ],
+  "reviewed": "2026-12-30"
+}

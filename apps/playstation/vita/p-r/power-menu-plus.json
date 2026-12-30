@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "power-menu-plus",
+  "name": "Power Menu Plus",
+  "summary": "Adds Restart to the power-off screen and makes it open after half a second",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 1512941405,
+    "name": "rodingley/powermenuplus_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PowerMenuPlus.suprx",
+      "kind": "suprx"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

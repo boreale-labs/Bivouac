@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitaplus",
+  "name": "VitaPlus",
+  "summary": "Plays PlayStation Plus cloud games, with a redesigned library and sign-in by QR code",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1470899361,
+    "name": "joaopedr00000/plus-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaPlus-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A PlayStation Plus subscription with cloud games",
+  "know": "PS3 and PS4 games only: PS5 cloud streaming is not available yet",
+  "reviewed": "2026-12-30"
+}

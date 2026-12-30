@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitabtvolume",
+  "name": "VitaBTVolume",
+  "summary": "Makes the volume buttons and volume bar work with Bluetooth headphones",
+  "category": "system",
+  "purposes": [
+    "volume",
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1512093342,
+    "name": "Disc13/VitaBTVolume"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitabtvolume.skprx",
+      "kind": "skprx"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

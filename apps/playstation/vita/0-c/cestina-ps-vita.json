@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cestina-ps-vita",
+  "name": "Čeština pro PS Vita",
+  "summary": "Translates the system's menus, dialogs and built-in apps into Czech",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1513249891,
+    "name": "radimovotajemno/cestina-ps-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "cestina-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Replaces the English (United Kingdom) system language; tried on system 3.60 and 3.65",
+  "reviewed": "2026-12-30"
+}

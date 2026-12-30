@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-second-screen",
+  "name": "Vita Second Screen",
+  "summary": "Turns the console into a second screen for a Windows PC over USB, with touch as the mouse",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1506189680,
+    "name": "marcellomassardo-collab/vita-second-screen"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita_second_screen.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Windows PC, a USB cable and the author's version of vitacompanion",
+  "reviewed": "2026-12-30"
+}

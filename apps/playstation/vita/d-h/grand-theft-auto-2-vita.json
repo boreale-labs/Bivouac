@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "grand-theft-auto-2-vita",
+  "name": "Grand Theft Auto 2",
+  "summary": "Plays Grand Theft Auto 2, recompiled for the console, from Rockstar's free installer",
+  "category": "games",
+  "repository": {
+    "id": 1514735715,
+    "name": "MDashK/Grand-Theft-Auto-2-Recompiled"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "GTA2_Vita.zip",
+      "kind": "vpk"
+    },
+    {
+      "console": "xbox360",
+      "file": "GTA2_X360.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "Rockstar's free GTA2 installer, converted on a Windows PC, and on Vita libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

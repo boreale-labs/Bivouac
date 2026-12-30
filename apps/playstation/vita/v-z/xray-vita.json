@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "xray-vita",
+  "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl for PS Vita",
+  "summary": "Port of the X-Ray engine that runs S.T.A.L.K.E.R.: Shadow of Chernobyl",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1512226920,
+    "name": "Jasmine-1276/xray-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "xray_game.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your copy of S.T.A.L.K.E.R.: Shadow of Chernobyl (not Enhanced), converted on a PC, GameOS and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

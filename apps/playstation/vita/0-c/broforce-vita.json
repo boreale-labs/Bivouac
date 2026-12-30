@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "broforce-vita",
+  "name": "Broforce for Vita",
+  "summary": "Plays Broforce, rebuilt for the console, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1515425962,
+    "name": "kygol304/broforce-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "broforce.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Steam copy of Broforce (Linux version), the kubridge plugin and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Tested on a PS TV, not yet on a handheld PS Vita.",
+  "reviewed": "2026-12-30"
+}

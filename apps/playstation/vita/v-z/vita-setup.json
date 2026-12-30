@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vita-setup",
+  "name": "Vita Setup",
+  "summary": "Installs VitaCompanion and vitastream, with a backup and an undo",
+  "category": "system",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1513292582,
+    "name": "MattFor/vita-setup"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vita-setup.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "VitaCompanion has no password: use it only on a network you trust.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-pad-emulator",
+  "name": "PSP Pad Emulator",
+  "summary": "Turns the PSP into a USB gamepad, keyboard and mouse for a computer",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "usb-keyboard"
+  ],
+  "repository": {
+    "id": 1514197399,
+    "name": "r57zone/PSPPadEmulator"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP.Pad.Emulator.*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "advanced-adventure",
+  "name": "Advanced Adventure",
+  "summary": "Dragon Ball: Advanced Adventure written anew, using data from your own ROM",
+  "category": "games",
+  "repository": {
+    "id": 1516334298,
+    "name": "RetroKingArthur/dragon-ball-portable-adventure"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "advanced-adventure-psp.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "Data files of your own copy of Dragon Ball: Advanced Adventure, made from its GBA ROM with the setup tool on a computer",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rusted-moss-vita",
+  "name": "Rusted Moss",
+  "summary": "Runs the PC version of Rusted Moss, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1506669816,
+    "name": "Botarguirix/RustedMossVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RustedMossVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Rusted Moss and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Made for Steam build 21324001. Nobody has yet played the whole game on it",
+  "reviewed": "2026-12-30"
+}

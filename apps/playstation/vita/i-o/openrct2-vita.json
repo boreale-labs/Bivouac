@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openrct2-vita",
+  "name": "OpenRCT2",
+  "summary": "RollerCoaster Tycoon 2 on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1510748888,
+    "name": "nas-t/OpenRCT2-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OpenRCT2.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "The files of RollerCoaster Tycoon 2",
+  "warns": [
+    "game"
+  ],
+  "know": "No multiplayer. Tested on firmware 3.60 only, and not on a PS TV.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sms-vita",
+  "name": "Super Mario Sunshine for PS Vita",
+  "summary": "Native port of Super Mario Sunshine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1427118626,
+    "name": "JackRuss9/sms-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sms-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Super Mario Sunshine disc image (North America, GMSE01) and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Runs at 18 to 30 frames per second",
+  "reviewed": "2026-12-30"
+}

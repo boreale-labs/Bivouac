@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "postal-psp-bbagdan430",
+  "name": "POSTAL PSP Street",
+  "summary": "The shooter Postal, from the source code its studio released",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1516806247,
+    "name": "bbagdan430-stack/POSTAL-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "POSTAL-PSP-v*.zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "Data files of your own copy of POSTAL, such as the Steam release, and Python 3.11 or later on a PC",
+  "warns": [
+    "game"
+  ],
+  "know": "Made for the PSP Street E1000; a full playthrough on a PSP has not been checked",
+  "reviewed": "2026-12-30"
+}

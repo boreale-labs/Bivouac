@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "assaultcube-vita",
+  "name": "AssaultCube for PS Vita",
+  "summary": "The free game AssaultCube, against bots or online",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1513386235,
+    "name": "DDGLyt/assaultcube-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ACVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "libshacccg.suprx",
+  "reviewed": "2026-12-30"
+}

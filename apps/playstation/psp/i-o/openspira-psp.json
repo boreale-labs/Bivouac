@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openspira-psp",
+  "name": "OpenSpira-PSP",
+  "summary": "Final Fantasy X of the PS2 rebuilt for the PSP from its decompiled code",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1514411647,
+    "name": "nex86/OpenSpira-PSP"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "OpenSpira-PSP-*[0-9].zip",
+      "kind": "pbp"
+    }
+  ],
+  "needs": "Data files of your own copy of Final Fantasy X for PS2, taken from your disc image on a Windows PC",
+  "warns": [
+    "game"
+  ],
+  "know": "Development version, expect bugs. PSP-2000 and PSP-3000 only; needs firmware 6.61 with ARK-5",
+  "reviewed": "2026-12-30"
+}

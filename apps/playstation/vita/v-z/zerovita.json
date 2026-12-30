@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "zerovita",
+  "name": "ZeroVita",
+  "summary": "Joins the console to your ZeroTier network",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1500077335,
+    "name": "ArchUserDesu/ZeroVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ZeroVita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A ZeroTier network",
+  "know": "Tested on firmware 3.60 only. 3.65, 3.67 and 3.68 are accepted but untested",
+  "reviewed": "2026-12-30"
+}
