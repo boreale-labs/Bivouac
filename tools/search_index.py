@@ -90,7 +90,7 @@ def words(index: dict, language: str, catalog: dict, english: dict, known: dict,
         for purpose in best if f"need_{category}" in catalog else ():
             asked[purpose] = [*asked.get(purpose, []), catalog[f"need_{category}"]]
     return {"schema": SCHEMA, "stamp": stamp(apps), "words": {key: catalog[key] for key in WORDS},
-            "out": {"title": catalog["out_title"], "why": catalog["out_why"]},
+            "out": {"title": catalog["out_title"], "why": catalog["out_repo"]},
             "needs": {key: [catalog.get(f"need_{key}", ""), catalog.get(f"cat_{key}", key), near(key)]
                       for key in (*needs, *sorted({app["category"] for app in apps} - set(needs))) if any(app["category"] == key for app in apps)},
             "purposes": [asked.get(key, [key.replace("-", " ")]) for key in sorted({one for app in apps for one in app.get("purposes") or []})],

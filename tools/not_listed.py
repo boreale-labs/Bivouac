@@ -1,9 +1,11 @@
-"""What Bivouac names and does not list (not-listed.json): well-known homebrew whose source code is not public.
+"""What Bivouac names and does not list (not-listed.json): homebrew for which no source code was found.
 
 Each one has a name, what it does and why it is not in the index, and no link: not to its project, not to a file.
 No app reads it: it is in no list, count or comparison, and the open source does not hold it. What is refused for
 what it holds (keys, firmware, sigpatches, copied games, malware) is not named at all, but for DBI, on the
-maintainer's decision and with a warning (docs/rules.md)."""
+maintainer's decision and with a warning (docs/rules.md).
+
+`stated`: the author writes that the source is not public. Without it, the page speaks only of the repository."""
 import datetime
 import json
 import re
@@ -12,7 +14,7 @@ import sheets
 
 SCHEMA = 1
 FILE = sheets.ROOT / "not-listed.json"
-FIELDS = {"id", "name", "author", "repository", "consoles", "why", "summary", "unlocks", "shop", "read"}
+FIELDS = {"id", "name", "author", "repository", "consoles", "why", "summary", "unlocks", "shop", "stated", "read"}
 WHY = ("no-source",)        # the only reason a refused project is named
 ADDRESS = re.compile(r"://|www\.|github\.com", re.IGNORECASE)
 
@@ -40,8 +42,8 @@ def problems(projects: list, listed: set, left_out: list) -> list:
             wrong.append(f"{name}: has a sheet")
         if not one["consoles"] or set(one["consoles"]) - set(sheets.CONSOLES):
             wrong.append(f"{name}: unknown console")
-        if not all(isinstance(one[flag], bool) for flag in ("unlocks", "shop")):
-            wrong.append(f"{name}: `unlocks` and `shop` are true or false")
+        if not all(isinstance(one[flag], bool) for flag in ("unlocks", "shop", "stated")):
+            wrong.append(f"{name}: `unlocks`, `shop` and `stated` are true or false")
         if any(ADDRESS.search(str(value)) for value in one.values()):
             wrong.append(f"{name}: no address, a project named here gets no link")
         try:
@@ -59,10 +61,11 @@ def card(one: dict, language: str, catalog: dict, known: dict) -> str:
 
     consoles = ", ".join(CONSOLES[console] for console in one["consoles"])
     warns = "".join(f'<p class="aside-know">{art.NOTE}<span>{catalog[f"out_{flag}"]}</span></p>' for flag in ("shop", "unlocks") if one[flag])
+    why, note = ("out_why", "out_note") if one["stated"] else ("out_repo", "out_repo_note")
     return (f'<li class="aside" id="{attribute(one["id"])}"><details><summary>{art.tile("system")}'
             f'<div><h3>{text(one["name"])}</h3><p>{text(known.get(one["summary"], one["summary"]))}</p><small class="aside-for">{consoles}</small></div></summary>'
             f'<div class="aside-in"><p class="aside-by">{catalog["by"].replace("{author}", text(one["author"]))}</p>'
-            f'<p class="aside-know">{art.NOTE}<span><strong>{catalog["out_why"]}</strong><br>{catalog["out_note"]}</span></p>{warns}</div></details></li>')
+            f'<p class="aside-know">{art.NOTE}<span><strong>{catalog[why]}</strong><br>{catalog[note]}</span></p>{warns}<p class="aside-by">{catalog["out_read"].replace("{date}", text(one["read"]))}</p></div></details></li>')
 
 
 def page(language: str, catalog: dict, known: dict, home: str) -> dict:
