@@ -1033,5 +1033,13 @@
   "gw_fingerprint": "Fingerprint (SHA-256)",
   "gw_fingerprint_text": "A long number worked out from a file. If yours has the same one as the author's, the two files are identical.",
   "gw_libnx": "libnx",
-  "gw_libnx_text": "The library that Switch homebrew is built on. Since system 21.0.0, Bivouac looks for its mark in the file to say “up to date” or “may crash”."
+  "gw_libnx_text": "The library that Switch homebrew is built on. Since system 21.0.0, Bivouac looks for its mark in the file to say “up to date” or “may crash”.",
+  "picks_title": "Collections",
+  "picks_lede": "A few homebrews picked for one occasion, each with why. Anyone can propose one; it is read again before it is published.",
+  "picks_home_text": "A few homebrews picked for one occasion.",
+  "picks_all": "All the collections",
+  "picks_propose_title": "Propose a collection",
+  "picks_propose_text": "Pick a few homebrews that have a sheet here, say why each, and send it as a pull request. A person reads it before it is published.",
+  "picks_propose_write": "Write one on GitHub",
+  "picks_propose_guide": "How to write one"
 }

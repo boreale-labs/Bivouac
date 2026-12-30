@@ -1033,5 +1033,13 @@
   "gw_fingerprint": "Fingerabdruck (SHA-256)",
   "gw_fingerprint_text": "Eine lange Zahl, die aus einer Datei berechnet wird. Ist sie bei Ihrer dieselbe wie bei der des Autors, sind beide Dateien identisch.",
   "gw_libnx": "libnx",
-  "gw_libnx_text": "Die Bibliothek, auf der Switch-Homebrew aufbaut. Seit System 21.0.0 sucht Bivouac ihre Spur in der Datei, um „Aktuell“ oder „Kann abstürzen“ zu sagen."
+  "gw_libnx_text": "Die Bibliothek, auf der Switch-Homebrew aufbaut. Seit System 21.0.0 sucht Bivouac ihre Spur in der Datei, um „Aktuell“ oder „Kann abstürzen“ zu sagen.",
+  "picks_title": "Sammlungen",
+  "picks_lede": "Ein paar Homebrews für einen bestimmten Anlass, jedes mit Begründung. Jeder kann eine vorschlagen; sie wird vor der Veröffentlichung gelesen.",
+  "picks_home_text": "Ein paar Homebrews für einen bestimmten Anlass.",
+  "picks_all": "Alle Sammlungen",
+  "picks_propose_title": "Eine Sammlung vorschlagen",
+  "picks_propose_text": "Wähle ein paar Homebrews, die hier ein Blatt haben, schreibe zu jedem warum, und sende sie als Pull-Request. Ein Mensch liest sie, bevor sie erscheint.",
+  "picks_propose_write": "Auf GitHub schreiben",
+  "picks_propose_guide": "So schreibt man eine"
 }

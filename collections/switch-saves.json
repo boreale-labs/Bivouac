@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "switch-saves",
+  "title": "Looking after your saves",
+  "summary": "Back them up, move them to another console and edit them with care",
+  "homebrews": [
+    {
+      "id": "jksv",
+      "why": "Keeps several backups of each game, on the card or online"
+    },
+    {
+      "id": "checkpoint",
+      "why": "Finds the saves by itself and sends a backup to another console"
+    },
+    {
+      "id": "savetinker",
+      "why": "Edits saves of many games and shows each change before writing it"
+    },
+    {
+      "id": "pkhouse",
+      "why": "Stores Pokémon outside the game; check the backup before a change"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
