@@ -67,6 +67,16 @@ class Format(unittest.TestCase):
         self.assertIn("wick", found[0])
         self.assertEqual(len(picks.neglected([], [one("lamp", "torch")], index)), 1)
 
+    def test_what_falls_is_said_once(self):
+        last = {"apps": [app("lamp"), app("torch")], "archived": []}
+        now = {"apps": [app("lamp", upkeep={"state": "archived", "crashes": False})], "archived": [{"id": "torch"}]}
+        found = picks.fallen([one(), one("lamp", "wick", id="pair")], last, now)
+        self.assertEqual(len(found), 2)
+        self.assertIn("**lamp**", found[0])
+        self.assertIn("collections/evening.json, collections/pair.json", found[0])
+        self.assertIn("**torch**", found[1])
+        self.assertEqual(picks.fallen([one()], now, now), [])
+
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
 class Pages(Building):
@@ -82,6 +92,19 @@ class Pages(Building):
         self.assertIn('class="left"', page)     # torch is archived: said, not hidden
         for path in ("index.html", "collections/index.html", "apps/switch/index.html"):
             self.assertIn("collections/evening/", (out / path).read_text(encoding="utf-8"), path)
+
+    def test_a_sheet_leads_to_the_collections_that_picked_it(self):
+        out = self.built(one(), one("torch", "lamp", id="pair", title="A pair"))
+        page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('class="in-colls"', page)
+        for way in ("collections/evening/", "collections/pair/", "A pair"):
+            self.assertIn(way, page)
+        french = (out / "fr" / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
+        self.assertIn(build_site.texts()["fr"]["picks_in"], french)
+
+    def test_a_sheet_in_no_collection_says_nothing(self):
+        out = self.built(one("torch", "gone"))
+        self.assertNotIn("in-colls", (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8"))
 
     def test_what_is_gone_is_left_out(self):
         out = self.built(one("lamp", "gone"), one("gone", "lost", id="empty"))
