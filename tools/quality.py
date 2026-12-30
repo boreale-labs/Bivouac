@@ -1,24 +1,29 @@
-"""The quality scale (docs/quality.md): the rules a homebrew follows, the level
-and the grade they give, what a homebrew does that asks for care, and the documented risks.
+"""The quality grade (docs/quality.md): eight facts that count for one or two points, the grade out of five their share
+gives, what a homebrew does that asks for care, and the documented risks.
 
-Everything here is worked out from what the index already says of a homebrew:
-no opinion, no weight, no average. A rule has one of four answers. MET and
-EXEMPT climb. MISSING stops, and so does UNKNOWN, which is shown as our own
-ignorance and never as a fault. One rule (OPEN) does not stop while unknown.
+Everything here is worked out from what the index already says of a homebrew: no opinion. A rule has one of four answers.
+MET and MISSING count. UNKNOWN is our own ignorance and EXEMPT makes no sense here: neither counts, for or against.
+Three more facts are told on a sheet and weigh nothing.
 """
 import datetime
 
 MET, MISSING, EXEMPT, UNKNOWN = "met", "missing", "exempt", "unknown"
 SCALE = 2                   # raised when a rule changes: the levels that move that day are our doing (journal.py)
 LEVELS = ("valley", "trail", "ridge", "summit")
-# Each rule: the level that asks for it, and what it is about. In the order shown.
+# Each rule: the points it counts for (0: told on the sheet, out of the grade), and what it is about. In the order shown.
 RULES = {
-    "fingerprint": ("ridge", "security"), "built": ("summit", "security"), "guarded": ("summit", "security"),
-    "current": ("trail", "compatibility"), "firmware": ("summit", "compatibility"), "stable": ("trail", "compatibility"),
-    "reports": ("trail", "upkeep"), "tended": ("ridge", "upkeep"), "answers": ("summit", "upkeep"),
-    "license": ("trail", "openness"), "notes": ("ridge", "openness"),
+    "fingerprint": (0, "security"), "built": (1, "security"), "guarded": (0, "security"),
+    "current": (2, "compatibility"), "firmware": (0, "compatibility"), "stable": (1, "compatibility"),
+    "reports": (1, "upkeep"), "tended": (2, "upkeep"), "answers": (2, "upkeep"),
+    "license": (2, "openness"), "notes": (1, "openness"),
 }
-OPEN = ("current",)           # shown as unknown, but holds nothing back: a file we cannot look inside (a payload, an archive) would never have a grade
+TOTAL = sum(weight for weight, _ in RULES.values())
+# `level` of a rule and of a homebrew: words the open format published before the points (docs/source.md), kept for those who read them.
+FORMER = {"fingerprint": "ridge", "built": "summit", "guarded": "summit", "current": "trail", "firmware": "ridge", "stable": "trail",
+          "reports": "trail", "tended": "ridge", "answers": "summit", "license": "trail", "notes": "ridge"}
+KNOWN = 4                   # points known, at least, for a grade to be given
+SHARES = ((4, 90), (3, 70), (2, 50))       # the grade from the share of the known points, in percent; 1 below. 5: all of them, BUILT included
+CAP = 2                     # the most for a file that may crash, or a project its author archived
 AREAS = ("security", "compatibility", "upkeep", "openness")
 MARKED = ("switch", "switch2")
 SETTLED = ("n3ds", "nds", "wiiu", "wii", "gamecube", "ps2", "psp", "xbox", "xbox360")   # their system has stopped changing, or never changed: no version to ask an author for
@@ -141,20 +146,22 @@ def notes(app: dict) -> dict:
 
 # ---- The level, the reach and the risks.
 
-def stops(one: dict) -> bool:
-    """Whether this answer keeps a homebrew under the level that asks for it."""
-    return one["status"] == MISSING or (one["status"] == UNKNOWN and one["id"] not in OPEN)
-
-
 def quality(app: dict, today: str) -> dict:
-    """The level, and every rule's answer."""
+    """Every rule's answer, the grade they give and the word that stands for it."""
     found = {rule: globals()[rule](app, today) if rule == "tended" else globals()[rule](app) for rule in RULES}
-    level = LEVELS[0]
-    for name in LEVELS[1:]:
-        if any(stops({"id": rule, **found[rule]}) for rule, (asked, _) in RULES.items() if asked == name):
-            break
-        level = name
-    return {"level": level, "rules": [{"id": rule, "level": RULES[rule][0], "area": RULES[rule][1], **found[rule]} for rule in RULES]}
+    rules = [{"id": rule, "level": FORMER[rule], "area": area, "weight": weight, **found[rule]} for rule, (weight, area) in RULES.items()]
+    given = grade({**app, "quality": {"rules": rules}})
+    return {"level": LEVELS[max(0, given - 2)], "grade": given, "rules": rules}
+
+
+def restate(app: dict) -> None:
+    """The grade, the word and the weights again, from the answers already in the index: a homebrew that was not read
+    since they changed is shown as the others are."""
+    if rules := (app.get("quality") or {}).get("rules"):
+        said = {one["id"]: one for one in rules}
+        rules = [{**said[rule], "level": FORMER[rule], "area": area, "weight": weight} for rule, (weight, area) in RULES.items() if rule in said]
+        given = grade({**app, "quality": {"rules": rules}})
+        app["quality"] = {"level": LEVELS[max(0, given - 2)], "grade": given, "rules": rules}
 
 
 def reach(app: dict) -> str | None:
@@ -165,18 +172,39 @@ def reach(app: dict) -> str | None:
     return min((CHANGES[one["what"]] for one in changes), key=REACHES.index, default="files")
 
 
+def points(app: dict) -> tuple[int, int]:
+    """(followed, known): the points of the rules that were answered yes, and of those answered yes or no."""
+    said = {one["id"]: one["status"] for one in (app.get("quality") or {}).get("rules") or []}
+    counted = lambda *some: sum(weight for rule, (weight, _) in RULES.items() if said.get(rule) in some)   # noqa: E731
+    return counted(MET), counted(MET, MISSING)
+
+
+def moved(change: dict) -> list[int]:
+    """The grades a level change of the journal went from and to; an entry written before the points has its words only."""
+    words = dict(zip(LEVELS, (2, 3, 4, 5)))
+    return [given if given is not None else words.get(change[key], 0) for key, given in zip(("from", "to"), change.get("grades") or (None, None))]
+
+
+def capped(app: dict) -> bool:
+    """Whether it cannot go above CAP: its file may crash, or its project is archived."""
+    crash = any(one["id"] == "current" and one["status"] == MISSING for one in (app.get("quality") or {}).get("rules") or [])
+    return crash or bool((app.get("repository") or {}).get("archived"))
+
+
 def grade(app: dict) -> int | None:
-    """Out of BEST, from the level: 5 on the Summit, 4 on the Ridge, 3 on the Trail; below, 2 when a single rule of the Trail is
-    missing and 1 when several are. 0: not rated yet, as an answer nobody has could change it. None: no scale at all."""
-    found = app.get("quality") or {}
-    if found.get("level") not in LEVELS:
+    """Out of BEST, from the share of the known points (SHARES). 0: not rated yet, its repository's life is not read or too
+    little is known. None: no scale at all."""
+    rules = (app.get("quality") or {}).get("rules")
+    if not rules:
         return None
-    at = LEVELS.index(found["level"])
-    if at:
-        return at + 2
-    asked = [one["status"] for one in found["rules"] if one["level"] == LEVELS[1] and (one["status"] == MISSING or stops(one))]
-    missing = asked.count(MISSING)
-    return 1 if missing > 1 else 2 if missing and UNKNOWN not in asked else 0
+    said = {one["id"]: one["status"] for one in rules}
+    met, known = points(app)
+    if said.get("reports", UNKNOWN) == UNKNOWN or known < KNOWN:
+        return 0
+    given = next((at for at, share in SHARES if met * 100 >= share * known), 1)
+    if met == known and said.get("built") == MET:
+        given = BEST
+    return min(given, CAP) if capped(app) else given
 
 
 def deep(app: dict) -> list[str]:

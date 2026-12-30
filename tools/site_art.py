@@ -62,35 +62,7 @@ def alone() -> str:
     return f'<svg class="tent" viewBox="0 0 40 30" aria-hidden="true">{SMALL}{SMALL_LIGHT}</svg>'
 
 
-# ---- A level: a mountain in three slopes, filled up to the one reached. A grade: five crests, filled up to it.
-
-def peak(level: int) -> str:
-    """`level` 0 to 3: none filled is the valley."""
-    slopes = ("M1 28L7 19.8L14 21.8L20 19.6L27 21.8L33.4 19.8L39 28Z", "M8.3 18L13 11.6L17 13.4L21 11.6L24.8 13.2L28 11L32.2 18L27 19.8L20 17.6L14 19.8Z",
-              "M14.2 9.9L19.6 2L25 10.4L24.6 11.2L21 9.6L17 11.4Z")
-    drawn = "".join(f'<path{" class=\"on\"" if at < level else ""} d="{slope}"/>' for at, slope in enumerate(slopes))
-    return f'<svg class="peak" viewBox="0 0 40 30" aria-hidden="true">{drawn}</svg>'
-
-
-def climb() -> str:
-    """The four levels on one mountain: its slopes k-1 to k-3, a tent at each stop of the trail (t-0 to t-3), and the flag at the top.
-    The page lights it up to the level that is open (site.css)."""
-    tent = lambda at, x, y: (f'<path class="k-tent" d="M{x - 24} {y}Q{x - 8} {y - 17} {x} {y - 40}Q{x + 8} {y - 17} {x + 24} {y}Z"/>'   # noqa: E731
-                             f'<path class="k-light t-{at}" d="M{x - 8} {y}Q{x - 2} {y - 14} {x} {y - 28}Q{x + 2} {y - 14} {x + 8} {y}Z"/>')
-    stars = "".join(f'<circle class="k-star" cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in
-                    ((60, 60, 2), (142, 118, 1.5), (208, 44, 2), (300, 92, 1.5), (356, 36, 1.5), (560, 40, 2), (640, 104, 1.5), (716, 58, 2), (764, 142, 1.5), (92, 190, 1.5)))
-    pines = "".join(landscape.pine(x, height) for x, height in ((76, 74), (112, 108), (150, 82), (664, 96), (700, 126), (738, 88)))
-    return ('<svg viewBox="0 0 800 560" aria-hidden="true">' + stars
-            + '<path class="k-far" d="M-10 480V330L70 262L128 304L214 214L296 300L520 280L610 196L690 268L742 226L810 296V480Z"/>'
-            '<path class="k-1" d="M-10 500L40 452L110 404L164 384L222 300L276 322L330 292L388 326L446 296L506 328L566 298L622 324L684 306L728 380L776 408L830 470V500Z"/>'
-            '<path class="k-2" d="M222 300L270 282L318 204L356 186L392 206L424 184L458 212L494 188L522 204L548 180L590 206L632 276L684 306L622 324L566 298L506 328L446 296L388 326L330 292L276 322Z"/>'
-            '<path class="k-3" d="M356 186L392 128L418 112L452 58L482 104L512 118L548 180L522 204L494 188L458 212L424 184L392 206Z"/>'
-            '<path class="k-shade" d="M452 58L482 104L512 118L548 180L590 206L632 276L684 306L728 380L776 408L830 470V500H560L520 408L546 336L486 256L500 178L462 128Z"/>'
-            '<path class="k-pole" d="M452 60V22"/><path class="k-flag" d="M453 22l30 9l-30 10z"/>'
-            '<path class="k-trail" d="M262 520C330 486 470 476 548 452S640 404 566 372S372 344 352 296S420 262 468 240S496 176 474 142S456 96 452 66"/>'
-            '<path class="k-ground" d="M-10 570V478Q120 452 300 476T620 470T810 462V570Z"/>'
-            + tent(3, 470, 150) + tent(2, 356, 280) + tent(1, 580, 380) + tent(0, 262, 522) + pines + "</svg>")
-
+# ---- A grade: five crests, filled up to it.
 
 def crests(grade: int) -> str:
     """`grade` 0 to 5: each crest is higher than the one before; the full ones differ from the empty ones without their colour."""
@@ -166,6 +138,22 @@ def postcard(name: str) -> str:
     return ('<svg class="trove-land" viewBox="0 0 720 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
             f'<circle class="l-sun" cx="{rolls.randint(200, 520)}" cy="{rolls.randint(50, 110)}" r="{rolls.randint(18, 30)}"/>'
             f'<path class="l-far" d="{line(96, 90, 210)}"/><path class="l-near" d="{line(80, 24, 96)}"/></svg>')
+
+
+# The five summits of the quality grade, from 1 to 5, each higher than the one before, and the valleys between them.
+RIDGE = ((0, 112), (60, 84), (120, 104), (180, 68), (240, 98), (300, 52), (360, 88), (420, 36), (480, 76), (540, 14), (600, 112))
+
+
+def ascent() -> str:
+    """The grades as a climb, their numbers under their summits and a flag on the last."""
+    line = lambda some: "L".join(f"{x:g} {y:g}" for x, y in some)   # noqa: E731
+    towards = lambda here, there: (here[0] + (there[0] - here[0]) * 0.28, here[1] + (there[1] - here[1]) * 0.28)   # noqa: E731
+    caps = "".join(f'M{line((towards(RIDGE[at], RIDGE[at - 1]), RIDGE[at], towards(RIDGE[at], RIDGE[at + 1])))}Z' for at in range(1, len(RIDGE) - 1, 2))
+    numbers = "".join(f'<text x="{RIDGE[at][0]}" y="130">{at // 2 + 1}</text>' for at in range(1, len(RIDGE) - 1, 2))
+    return ('<svg class="ascent" viewBox="0 0 600 134" aria-hidden="true">'
+            '<path class="back" d="M0 112L50 78L110 96L200 58L260 90L350 46L420 76L500 40L600 92V112Z"/>'
+            f'<path class="front" d="M{line(RIDGE)}Z"/><path class="caps" d="{caps}"/>'
+            f'<path class="pole" d="M540 14V1"/><path class="flag" d="M541 1l15 4.5-15 4.5z"/>{numbers}</svg>')
 
 
 def clearing() -> str:

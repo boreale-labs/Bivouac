@@ -13,7 +13,7 @@ import quality
 import site_art as art
 from boreale_site import html_lang
 from colours import GROUND, LIGHT, SOFT, TEXT, night, written
-from site_parts import ASSETS, CONSOLES, STATES, followed, lit, marked, rank, text
+from site_parts import ASSETS, CONSOLES, STATES, followed, lit, marked, text
 
 SCHEMA = 1
 CHANGES = 90                # days of the journal in changes.json
@@ -102,9 +102,8 @@ def answer(app: dict) -> tuple:
     """(what a badge says, its colour): the file's answer where there is one, then the level."""
     kinds = {STATES.get(file["status"], "unknown") for file in marked(app)}
     kind = next((one for one in ("risk", "unknown", "up") if one in kinds), None)
-    at = rank(app)
-    said = " · ".join(filter(None, [NAMES.get(kind), quality.LEVELS[at].title() if at is not None else None])) or "listed"
-    return said, COLOURS[kind or ("up" if at else "unknown")]
+    said = " · ".join(filter(None, [NAMES.get(kind), f"{quality.grade(app)}/{quality.BEST}" if quality.grade(app) else None])) or "listed"
+    return said, COLOURS[kind or ("up" if quality.grade(app) else "unknown")]
 
 
 TENT = '<path d="M1 30Q14 19 20 4Q26 19 39 30Z"/><path d="M19.2 0h1.6v6h-1.6z"/>'

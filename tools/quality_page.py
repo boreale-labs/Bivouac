@@ -3,8 +3,6 @@ download, a sheet's grade and changes, the filters of a list, and the page that 
 
 An index made before the scale has none of its fields: nothing is shown then.
 """
-from itertools import groupby
-
 import quality
 import sheets
 import site_art as art
@@ -80,29 +78,28 @@ def sign(status: str) -> str:
 
 
 def scale(app: dict, language: str, catalog: dict, home: str) -> str:
-    """Its grade, why, and what the next one asks for; then one line for each area, which opens on its rules."""
-    at = rank(app)
-    if at is None:
+    """Its grade and why, its points on one line, then what it lacks, what it does well, what is not known and what does not count."""
+    grade = quality.grade(app)
+    if grade is None:
         return ""
-    name, areas, grade = quality.LEVELS[at], [], quality.grade(app)
     rules = [one for one in app["quality"]["rules"] if one["id"] in quality.RULES and one["status"] in SIGNS]
-    for area, inside in groupby(rules, key=lambda one: one["area"]):
-        inside = list(inside)
-        dots = "".join(f'<i class="{one["status"]}">{sign(one["status"])}</i>' for one in inside)
-        counts = ", ".join(f'{catalog[f"qual_{status}"]}{catalog["colon"]}{many}' for status in SIGNS if (many := sum(one["status"] == status for one in inside)))
-        areas.append(f'<details><summary><span>{catalog[f"area_{area}"]}</span><span class="dots" role="img" aria-label="{attribute(counts)}">{dots}</span></summary>'
-                     f'<ul class="rules">{"".join(rule(one, language, catalog) for one in inside)}</ul></details>')
-    areas.append(f'<div class="area-none"><span>{catalog["area_performance"]}</span><p>{catalog["qual_performance"]}</p></div>')
-    under = f'{out_of(grade, catalog)} · {catalog[f"qual_{name}"]}' if grade else ""
-    why = catalog[f"qual_{name}_text"] if grade else catalog["grade_0_text"]
-    asked = [one for one in rules if at + 1 < len(quality.LEVELS) and one["level"] == quality.LEVELS[at + 1] and quality.stops(one)]
-    lacks = ""
-    if asked:
-        title = catalog["grade_next"].replace("{grade}", out_of(at + 3, catalog))
-        lacks = f'<div class="lacks"><h3>{title}</h3><ul class="rules">{"".join(f'<li class="{one["status"]}">{sign(one["status"])}<div><p>{catalog[f"rule_q_{one['id']}"]}</p><small><b>{catalog[f"qual_{one['status']}"]}</b></small></div></li>' for one in asked)}</ul></div>'
-    return fold("quality", catalog["qual_on"], f'<div class="areas">{"".join(areas)}</div>',
+    weigh = lambda one: quality.RULES[one["id"]][0]   # noqa: E731
+    # The heaviest first: it is what moves the grade the most.
+    counted = sorted((one for one in rules if weigh(one) and one["status"] != "exempt"), key=lambda one: -weigh(one))
+    having = lambda status: [one for one in counted if one["status"] == status]   # noqa: E731
+    met, known = quality.points(app)
+    said_points = catalog["qual_points"].replace("{got}", str(met)).replace("{known}", str(known))
+    bar = "".join(f'<i class="{status} w{weigh(one)}"></i>' for status in ("met", "missing", "unknown") for one in having(status))
+    meter = f'<div class="meter"><span class="bar" role="img" aria-label="{attribute(said_points)}">{bar}</span><p>{said_points}</p></div>'
+    group = lambda title, some, opened=False: (f'<details class="group"{" open" if opened else ""}><summary><span>{catalog[title]}</span><small>{len(some)}</small></summary>'   # noqa: E731
+                                               f'<ul class="rules">{"".join(rule(one, language, catalog) for one in some)}</ul></details>') if some else ""
+    groups = (group("qual_missing_title", having("missing"), True) + group("qual_met_title", having("met"), not having("missing"))
+              + group("qual_unknown_title", having("unknown")) + group("qual_aside_title", [one for one in rules if not weigh(one) and one["status"] != "exempt"]))
+    cap = f'<p class="capped">{catalog["qual_capped"]}</p>' if quality.capped(app) else ""
+    under = f'<p><strong>{out_of(grade, catalog)}</strong></p>' if grade else ""
+    return fold("quality", catalog["qual_on"], f'<div class="areas">{meter}{groups}</div>',
                 f'<span class="level{"" if grade else " unrated"}">{art.crests(grade)}<span>{catalog[f"grade_{grade}"]}</span></span>',
-                f'{f"<p><strong>{under}</strong></p>" if under else ""}<p>{why}</p>{lacks}<p><a href="{home}quality/">{catalog["qual_link"]}</a></p>')
+                f'{under}<p>{catalog[f"grade_{grade}_text"]}</p>{cap if grade else ""}<p><a href="{home}quality/">{catalog["qual_link"]}</a></p>')
 
 
 def changes(app: dict, language: str, catalog: dict) -> tuple:
@@ -158,28 +155,27 @@ def sorts(apps: list, catalog: dict) -> str:
 # ---- The page that explains it.
 
 def page(index: dict, language: str, catalog: dict, home: str) -> dict:
-    """The four levels on one mountain, the highest first; then the answers a rule can have, what asks for care, the limits."""
-    apps = index["apps"]
-    grades = {0: (2, 1), 1: (3,), 2: (4,), 3: (5,)}          # what each level gives (quality.grade)
-    counted = [sum(rank(app) == at for app in apps) for at in range(len(quality.LEVELS))]
-    folds, places = [], []
-    for at in reversed(range(len(quality.LEVELS))):
-        name = quality.LEVELS[at]
-        rules = "".join(f'<li>{catalog[f"rule_q_{one}"]}</li>' for one, (asked, _) in quality.RULES.items() if asked == name)
-        gives = "".join(f'<span class="level">{art.crests(one)}<span>{catalog[f"grade_{one}"]} <small>{out_of(one, catalog)}</small></span></span>' for one in grades[at])
-        many = f' <small>{number(counted[at], language)}</small>' if any(counted) else ""
-        places.append(f'<a class="at-{name}" href="#{name}">{catalog[f"qual_{name}"]}{many}</a>')
-        folds.append(fold(name, catalog[f"qual_{name}"], f'<ul class="asks">{rules}</ul>' if rules else "", f'<span class="gives">{gives}</span>',
-                          f'<p>{catalog["grade_valley"] if not at else catalog[f"qual_{name}_text"]}</p>', opened=at == len(quality.LEVELS) - 1, level=3, among="level"))
+    """What each grade asks for, the best first, with how many have it; the points of each criterion; then the answers a rule
+    can have, what asks for care, the limits."""
+    given = [quality.grade(app) for app in index["apps"]]
+    rows = []
+    for at in [*range(quality.BEST, 0, -1), 0]:
+        many = f'<small>{number(given.count(at), language)}</small>' if any(given) else ""
+        rows.append(f'<li class="grade-{at}"><span class="level{"" if at else " unrated"}">{art.crests(at)}<span>{catalog[f"grade_{at}"]}'
+                    f'{f" <small>{out_of(at, catalog)}</small>" if at else ""}</span></span><p>{catalog[f"grade_{at}_text"]}</p>{many}</li>')
+    weighed = sorted(((rule, weight) for rule, (weight, _) in quality.RULES.items() if weight), key=lambda one: -one[1])
+    criteria = "".join(f'<li><p>{catalog[f"rule_q_{rule}"]}</p><span class="weight w{weight}">{catalog[f"qual_weight_{weight}"]}</span></li>' for rule, weight in weighed)
+    aside = "".join(f'<li><p>{catalog[f"rule_q_{rule}"]}</p></li>' for rule, (weight, _) in quality.RULES.items() if not weight)
     signs = landscape.rows((f'<span class="answer-sign {status}">{sign(status)}{catalog[f"qual_{status}"]}</span>', catalog[f"qual_{status}_text"]) for status in SIGNS)
     deep = landscape.rows((catalog["warns_firmware_title" if one == "firmware" else f"deep_{one}_title"], catalog["warns_firmware_text" if one == "firmware" else f"deep_{one}_text"]) for one in quality.DEPTHS)
     ways = lambda address, words: f'<div class="actions"><a class="button" href="{address}">{words}</a></div>'   # noqa: E731
     paragraphs = lambda *keys: "".join(f"<p>{catalog[key]}</p>" for key in keys)   # noqa: E731
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["qual_title"]}</h1>\n    <p class="lede">{catalog["qual_lede"]}</p>\n  </section>',
-        "climb": f'<div class="climb">{art.climb()}{"".join(places)}</div>', "levels": "".join(folds),
+        "grades": f'{art.ascent()}<ol class="grade-steps">{"".join(rows)}</ol>',
+        "criteria": f'<ul class="criteria">{criteria}</ul>', "aside": f'<ul class="criteria aside">{aside}</ul>',
         "more": fold("signs", catalog["qual_signs_title"], signs, f'<span class="signs">{"".join(f'<i class="{status}">{sign(status)}</i>' for status in SIGNS)}</span>', paragraphs("qual_signs_text"))
                 + fold("care", catalog["qual_risks_title"], deep, marks({"unlocks": True, "category": ""}, catalog), paragraphs("qual_risks_text"))
-                + fold("limits", catalog["qual_limits_title"], paragraphs("qual_performance") + ways(f"{GITHUB}/blob/main/docs/quality.md", catalog["rules_link"]), "", paragraphs("qual_limits_text"))
+                + fold("limits", catalog["qual_limits_title"], ways(f"{GITHUB}/blob/main/docs/quality.md", catalog["rules_link"]), "", paragraphs("qual_limits_text"))
                 + fold("contest", catalog["qual_contest_title"], ways(f"{home}yours/", catalog["yours_fix"]), "", paragraphs("qual_contest_text")),
     }

@@ -71,7 +71,8 @@ def turned(one: dict, catalog: dict) -> str:
     if one["kind"] == journal.RISK:
         return catalog[f"risk_{one['risk']}"]
     if one["kind"] == journal.LEVEL:
-        return catalog["news_level"].replace("{from}", catalog[f"qual_{one['from']}"]).replace("{to}", catalog[f"qual_{one['to']}"])
+        was, now = (catalog[f"grade_{at}"] for at in quality.moved(one))
+        return catalog["news_level"].replace("{from}", was).replace("{to}", now)
     if one["kind"] == journal.CLEARED:
         return catalog["news_cleared"].replace("{risk}", catalog[f"risk_{one['risk']}"])
     return catalog["rel_left" if one["kind"] == journal.LEFT else "news_back"]

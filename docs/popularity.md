@@ -1,6 +1,6 @@
 # Popularity
 
-How Bivouac works out how many people follow and download a homebrew, what its lists do with it, and what it does not say. The code is in [`tools/popularity.py`](../tools/popularity.py), and the daily run applies it to every sheet, Boréale's included, in the same way. The search uses the same points to order what answers equally well.
+How Bivouac works out how many people follow and download a homebrew, what its lists do with it, and what it does not say. The code is in [`tools/popularity.py`](../tools/popularity.py), and the daily run applies it to every sheet, Boréale's included, in the same way. The search orders what answers equally well by downloads, or by these points when they are worth more, a point counting as ten downloads: a file nobody downloads from its releases is not last for that.
 
 It is not a rating. A popular homebrew can be risky, and a very good one can be known by ten people. Popularity counts for nothing in [the quality scale](quality.md), nor the scale in it.
 

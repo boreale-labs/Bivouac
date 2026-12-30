@@ -43,13 +43,13 @@ def moved(before: dict, now: dict) -> list:
 def climbed(before: dict, now: dict) -> list:
     """The level, when a rule began or ceased to be followed: an answer that was unknown and no longer is says nothing new."""
     old, new = before.get("quality"), now.get("quality")
-    if not old or not new or old["level"] == new["level"]:
+    if not old or not new or (old.get("grade"), old["level"]) == (new.get("grade"), new["level"]):
         return []
     was = {rule["id"]: rule["status"] for rule in old["rules"]}
     follows = lambda status: status in (quality.MET, quality.EXEMPT)   # noqa: E731
     turned = [rule["id"] for rule in new["rules"] if quality.UNKNOWN not in (was.get(rule["id"], quality.UNKNOWN), rule["status"])
               and follows(rule["status"]) != follows(was[rule["id"]])]
-    return [{"kind": LEVEL, "from": old["level"], "to": new["level"], "rules": turned}] if turned else []
+    return [{"kind": LEVEL, "from": old["level"], "to": new["level"], "grades": [old.get("grade"), new.get("grade")], "rules": turned}] if turned else []
 
 
 def tended(before: dict, now: dict) -> list:

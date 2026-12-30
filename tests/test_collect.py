@@ -387,7 +387,7 @@ class Collect(unittest.TestCase):
             self.assertEqual(asked, [])
             self.assertEqual([one["repository"] | {"points": one["popularity"]["points"]} for one in index["apps"]],
                              [{**index["apps"][1]["repository"], "name": "someone/lamp", "url": index["apps"][0]["repository"]["url"],
-                               "stars": 40, "archived": True, "pushed": "2026-12-26", "points": 40},
+                               "stars": 40, "archived": True, "pushed": "2026-12-26", "points": 10},
                               {**index["apps"][1]["repository"], "stars": 3, "archived": False, "points": 3}])
             self.assertEqual((after["read"], index["apps"][0]["read"], after["overdue"]), (report["read"], report["read"]["lamp"]["at"][:10], 0))
 

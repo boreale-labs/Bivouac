@@ -98,6 +98,8 @@ def read(data: Path) -> dict:
         sys.exit(f"build_site: {data}/index.json is not of schema {SCHEMA}, or is empty")
     index = once.clean(index)
     index["apps"] = [app for app in index["apps"] if app.get("files") and re.fullmatch(r"[a-z0-9-]+", app["id"])]
+    for app in index["apps"]:
+        quality.restate(app)
     index["journal"] = journal.read(data, index)
     return index
 
@@ -601,7 +603,7 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
          ("feed.xml", f"{site.url}feed.xml", "the latest releases, risks and changes, an Atom feed"),
          ("For other programs", f"{GITHUB}/blob/main/docs/interoperability.md", "every address, the badges, the feeds and the link of a camp"),
          ("Its format", f"{GITHUB}/blob/main/docs/format.md", "the fields of index.json"),
-         ("The quality scale", f"{GITHUB}/blob/main/docs/quality.md", "the levels, their rules and the risks"),
+         ("The quality grade", f"{GITHUB}/blob/main/docs/quality.md", "the points, the rules and the risks"),
          ("The rules", f"{GITHUB}/blob/main/docs/rules.md", "what is listed, what is not, and what a sheet claims")]), encoding="utf-8")
     shutil.copy(SITE / "assets" / "favicon.ico", out / "favicon.ico")      # asked for at the root by old browsers
     (out / ".nojekyll").write_text("", encoding="utf-8")

@@ -14,6 +14,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import source  # noqa: E402
+from tests.builders import graded  # noqa: E402
 
 LIBRARY = (ROOT / "library" / "boreale-site" / "boreale_site").is_dir()
 if LIBRARY:
@@ -91,14 +92,14 @@ class Site(Building):
 
     def test_where_to_begin_puts_no_author_aside_for_a_risk_it_documents(self):
         life = {"downloads": 5000, "releases": [], "created": "2025-01-01", "languages": [], "people": 1, "commits_year": 1, "forks": 0, "origin": None}
-        ridge = {"level": "ridge", "rules": []}
+        ridge = graded("ridge")
         risk = lambda kind: [{**self.RISK, "kind": kind}]   # noqa: E731
 
         def saver(name, *files, downloads=5000, **more):
             return app(name, *files, **{"category": "saves", "purposes": ["save-manager"], "quality": ridge, "life": {**life, "downloads": downloads}, **more})
         out = self.build(saver("calm"), saver("loved", downloads=9000), saver("risky", downloads=90000, risks=risk("security")),
                          saver("brick", risks=risk("brick")), saver("opener", unlocks=True), saver("old", file(status="may-crash")), saver("left", upkeep={"state": "unmaintained", "crashes": False}),
-                         saver("new", downloads=10), saver("dwarf", downloads=3000), saver("low", quality={"level": "valley", "rules": []}), saver("editor", purposes=["save-editor"]),
+                         saver("new", downloads=10), saver("dwarf", downloads=3000), saver("low", quality=graded("valley")), saver("editor", purposes=["save-editor"]),
                          saver("aside", downloads=70000, purposes=["save-editor", "save-manager"]),      # That comes second for it.
                          *(saver(name, category="media", purposes=["video-player"], downloads=many) for name, many in (("film", 300000), ("clip", 6000))))
         page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
@@ -126,7 +127,7 @@ class Site(Building):
         self.assertNotIn('name="model"', (self.build(xbox("lamp")) / "apps" / "xboxone" / "index.html").read_text(encoding="utf-8"))
 
     def test_a_list_starts_with_homebrews_then_says_where_to_begin(self):
-        many = [app(f"app{at}", category="saves" if at % 2 else "media", purposes=["save-manager" if at % 2 else "video-player"], quality={"level": "ridge", "rules": []},
+        many = [app(f"app{at}", category="saves" if at % 2 else "media", purposes=["save-manager" if at % 2 else "video-player"], quality=graded("ridge"),
                     life={**self.LIFE, "downloads": 9000 - at}) for at in range(12)]
         page = (self.build(*many) / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
         rows = re.search(r'<ul class="apps" data-begin="(\d+)">(.*)', page, re.S)
@@ -153,9 +154,10 @@ class Site(Building):
         self.assertRegex(page, r"Read in the file itself on .*, not tried on a device\.")
 
     def rated(self, name="lamp", level="ridge", risks=(), **touches) -> dict:
-        rules = [{"id": "license", "level": "trail", "area": "openness", "status": "met", "value": "MIT", "source": "https://github.com/example/lamp"},
-                 {"id": "guarded", "level": "summit", "area": "security", "status": "unknown"}]
-        return app(name, quality={"level": level, "rules": rules}, risks=list(risks), reviewed="2026-12-24", **({"touches": touches} if touches else {}))
+        said = {"license": {"value": "MIT", "source": "https://github.com/example/lamp"}, "guarded": {"status": "unknown"}}
+        quality = graded(level)
+        quality["rules"] = [rule | said.get(rule["id"], {}) for rule in quality["rules"]]
+        return app(name, quality=quality, risks=list(risks), reviewed="2026-12-24", **({"touches": touches} if touches else {}))
 
     RISK = {"kind": "security", "what": "Its page has <no> password", "protect": "Use it at home", "quote": "There is no password",
             "source": "https://github.com/example/lamp#security", "date": "2026-12-20", "system": {"max": "21.0.0"}}
@@ -435,15 +437,14 @@ class Site(Building):
 
     def test_the_scale_has_its_page(self):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
-        for words in ("Valley", "Trail", "Ridge", "Summit", "Very good", "5 out of 5", "Acts on the system", "docs/quality.md"):
+        for words in ("Basic", "Fair", "Good", "Very good", "Excellent", "5 out of 5", "2 points", "1 point", "Not counted in the grade", "Acts on the system", "docs/quality.md"):
             self.assertIn(words, page)
+        self.assertEqual(page.count("<h1"), 1)
 
-    def test_a_place_on_the_mountain_opens_its_level(self):
+    def test_the_best_grade_comes_first_with_how_many_have_it(self):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
-        levels = re.findall(r'<details class="leaf" id="(\w+)" name="level"( open)?>', page)
-        self.assertEqual(levels, [("summit", " open"), ("ridge", ""), ("trail", ""), ("valley", "")])
-        for name, _ in levels:
-            self.assertIn(f'href="#{name}"', page)
+        steps = re.findall(r'<li class="grade-(\d)">.*?</p>(?:<small>(\d+)</small>)?</li>', page)
+        self.assertEqual(steps, [("5", "0"), ("4", "1"), ("3", "0"), ("2", "0"), ("1", "0"), ("0", "0")])
 
     def test_each_mark_of_the_real_sheet_leads_to_its_words(self):
         page = (self.build(self.rated()) / "how" / "index.html").read_text(encoding="utf-8")
@@ -641,12 +642,12 @@ class Site(Building):
         self.assertEqual(read("how/index.html").count('class="camp"'), 1)
 
     def test_a_find_each_day_among_those_few_would_meet(self):
-        ridge = {"level": "ridge", "rules": []}
+        ridge = graded("ridge")
 
         def found(name, stars, **more):
             return app(name, **{"repository": {**app(name)["repository"], "stars": stars, "watchers": 1}, "quality": ridge, "pictures": {"icon": {"file": f"pictures/{name}/icon.webp", "source": None, "hue": 40}}, "popularity": {"points": stars, "share": 5, "recent": 0}, **more})
         apps = [found(f"top{at}", 900 - at) for at in range(finds.KNOWN)] + [found(name, 9) for name in ("oak", "elm", "ash")]
-        apps += [found("opener", 8, unlocks=True), found("left", 8, upkeep={"state": "unmaintained", "crashes": False}), found("low", 8, quality={"level": "valley", "rules": []}),
+        apps += [found("opener", 8, unlocks=True), found("left", 8, upkeep={"state": "unmaintained", "crashes": False}), found("low", 8, quality=graded("valley")),
                  found("bare", 8, pictures={}), app("torch", self.station("ps4", "pkg"))]
         # Each in turn, then again.
         turns = [[one["id"] for one in finds.finds({"date": f"2026-12-{day}", "apps": apps})["switch"]] for day in (24, 25, 26, 27)]

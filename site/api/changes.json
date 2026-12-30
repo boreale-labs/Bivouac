@@ -55,7 +55,17 @@
       "type": "string",
       "description": "Of a left: archived or unmaintained"
      },
-     "from": {
+     "grades": {
+     "type": "array",
+     "items": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "description": "Of a level: the grades out of five it went from and to"
+    },
+    "from": {
       "type": "string",
       "description": "Of a level: the one before"
      },

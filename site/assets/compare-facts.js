@@ -31,10 +31,8 @@ export const facts = (app, console, marked, downloads = null) => {
   const risks = app.risks ? app.risks.filter(({ kind }) => KINDS.includes(kind)) : null;
   const level = LEVELS.indexOf(app.quality?.level);
   const state = app.upkeep?.state;
-  // What stops it is an answer nobody has, never a rule it does not follow: its level could be higher.
-  const next = Object.values(rules).filter((one) => one.level === LEVELS[level + 1]);
-  // `current` holds nothing back when unknown (tools/quality.py, OPEN).
-  const open = next.some((one) => one.status === "unknown" && one.id !== "current") && !next.some((one) => one.status === "missing");
+  // An answer nobody has yet could still move its grade.
+  const open = Object.values(rules).some((one) => one.weight && one.status === "unknown");
   const given = rules.answers?.value?.split("/").map(Number);
   return {
     id: app.id, name: app.name, summary: app.summary, category: app.category, icon: app.pictures?.icon?.file ?? null,

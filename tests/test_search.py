@@ -207,13 +207,23 @@ class Finding(Building):
             self.assertLessEqual(set(found), set(sheets.PURPOSES), path.name)
             self.assertTrue(all(search_index.split(words) for words in found.values()), path.name)
 
+    def test_a_followed_homebrew_nobody_downloads_from_its_releases_is_not_last(self):
+        import build_site
+        import sheets
+        kept = [{**sheet, "files": [{**one, "status": "up-to-date"} for one in sheet["files"]]} for sheet in sheets.load() if sheet["id"] in ("jksv", "checkpoint")]
+        apps = [{**kept[0], "life": {"downloads": 50}}, {**kept[1], "popularity": {"points": 100}}]
+        with tempfile.TemporaryDirectory() as folder:
+            search_index.publish(Path(folder) / "search", {"apps": apps}, build_site.texts(), build_site.summaries(), build_site.NEEDS)
+            (found,) = ask(Path(folder) / "search", "en", [("save", "")])
+        self.assertEqual(found["ids"], [apps[1]["id"], apps[0]["id"]])
+
     def test_the_witness_searches_over_the_whole_catalogue(self):
         """What people look for most, over every sheet of apps/: the homebrews of tests/searches.json are in the first three.
-        Their downloads there were read on 2026-12-25, so that nothing but a sheet or the way it is ranked changes the answer."""
+        Their downloads there were read on 2026-12-25 and their points on 2026-12-30, so that nothing but a sheet or the way it is ranked changes the answer."""
         import build_site
         import sheets
         kept = json.loads((ROOT / "tests" / "searches.json").read_text(encoding="utf-8"))
-        apps = [{**sheet, "files": [{**one, "status": "up-to-date"} for one in sheet["files"]], "life": {"downloads": kept["downloads"].get(sheet["id"], 0)}} for sheet in sheets.load()]
+        apps = [{**sheet, "files": [{**one, "status": "up-to-date"} for one in sheet["files"]], "life": {"downloads": kept["downloads"].get(sheet["id"], 0)}, "popularity": {"points": kept["points"].get(sheet["id"], 0)}} for sheet in sheets.load()]
         self.assertEqual(set(kept["searches"]), set(build_site.CODES))
         with tempfile.TemporaryDirectory() as folder:
             search_index.publish(Path(folder) / "search", {"apps": apps}, build_site.texts(), build_site.summaries(), build_site.NEEDS)

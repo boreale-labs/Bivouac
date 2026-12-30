@@ -169,14 +169,17 @@ function used(ready, asked) {
 /** A file built before system 21.0.0, on this console or on any. */
 export const mayCrash = (app, console) => (console ? app.consoles[console] === "risk" : Object.values(app.consoles).includes("risk"));
 
-/**
- * How much a homebrew is used, in powers of ten. Each of these takes one away,
- * as if ten times fewer people used it: nobody looks after it, its file may crash, it answers beside its main use.
- */
-const worth = (app, console, beside) => Math.log10(1 + app.points) - Number(app.left) - Number(mayCrash(app, console)) - Number(beside);
+const FOLLOWED = 10;           // downloads a point of popularity counts as
 
 /**
- * The homebrews that answer, the closest first, then the most followed and used (tools/popularity.py); then the best rated, then what changes the least. A risk its author documents counts for nothing.
+ * How much a homebrew is used, in powers of ten: its downloads, or what its popularity (tools/popularity.py) is worth of
+ * them when that is more, for the files nobody downloads from its releases. Each of these takes one away,
+ * as if ten times fewer people used it: nobody looks after it, its file may crash, it answers beside its main use.
+ */
+const worth = (app, console, beside) => Math.log10(1 + Math.max(app.downloads, FOLLOWED * app.points)) - Number(app.left) - Number(mayCrash(app, console)) - Number(beside);
+
+/**
+ * The homebrews that answer, the closest first, then the most used; then the best rated, then what changes the least. A risk its author documents counts for nothing.
  * `close`: none has every word, these have the most of them. `counts`: how many on each console, whichever is asked.
  */
 export function search(ready, query, console = "") {

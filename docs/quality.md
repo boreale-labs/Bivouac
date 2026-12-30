@@ -1,6 +1,6 @@
-# The quality scale
+# The quality grade
 
-What each level asks of a homebrew, how each answer is found, how the grade out of five follows, and how what asks for care is shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://bivouac.boreale.dev/quality/).
+What counts in the grade of a homebrew, how each answer is found, how the grade follows, and how what asks for care is shown. The rules are in [`tools/quality.py`](../tools/quality.py), and the daily run applies them to every sheet, Boréale's included. The site explains them to users on its [quality page](https://bivouac.boreale.dev/quality/).
 
 ## Four answers
 
@@ -9,37 +9,32 @@ What each level asks of a homebrew, how each answer is found, how the grade out 
 | `met` | the fact was read at its source |
 | `missing` | the fact was looked for, and is not there |
 | `exempt` | the rule makes no sense for this homebrew; it holds nothing back |
-| `unknown` | it could not be read, or nobody has read it yet. The level stops there, and the sheet says that the author is not at fault. `current` is the exception: a file that cannot be looked inside (a payload, an archive) holds nothing back |
+| `unknown` | it could not be read, or nobody has read it yet. It does not count, and the sheet says that the author is not at fault |
 
 There is no average and no opinion. Every answer has an address where anyone can check it, when there is one to give.
 
-## Four levels
-
-A level asks for all of its rules, and for all of those below it.
-
-| Level | Rules |
-|---|---|
-| Valley | none: a rule of the Trail is missing or not known |
-| Trail | `current`, `stable`, `reports`, `license` |
-| Ridge | `fingerprint`, `tended`, `notes` |
-| Summit | `built`, `firmware`, `guarded`, `answers` |
-
-A homebrew with a file for each of two consoles must follow a rule with both.
-
 ## The grade out of five
 
-The levels keep their names; the grade says the same thing faster, with crests filled up to it and one word. It is worked out from the level (`grade()`), never set by hand.
+Eight rules count for one or two points. The grade is the share of the points followed among those answered yes or no: an answer nobody has, or a rule that makes no sense here, counts neither way.
+
+| Points | Rules |
+|---|---|
+| 2 | `current`, `tended`, `answers`, `license` |
+| 1 | `reports`, `built`, `stable`, `notes` |
+| 0, told on the sheet | `fingerprint`, `firmware`, `guarded` |
 
 | Grade | Word | When |
 |---|---|---|
-| 5 | Excellent | Summit |
-| 4 | Very good | Ridge |
-| 3 | Good | Trail |
-| 2 | Fair | Valley, with one rule of the Trail missing |
-| 1 | Basic | Valley, with several missing |
-| `0` | Not rated yet | Valley, when an answer nobody has yet could change it |
+| 5 | Excellent | every known point followed, `built` included |
+| 4 | Very good | 90% of the known points or more |
+| 3 | Good | 70% or more |
+| 2 | Fair | 50% or more; also the most for a file that may crash (`current` missing) or an archived repository |
+| 1 | Basic | less |
+| `0` | Not rated yet | the repository's life is not read yet (`reports` unknown), or fewer than 4 points are known |
 
-A sheet says why it has this grade and names what is missing for the next one, an unknown answer included. The grade is drawn the same way in the lists, on the sheets and where homebrews are compared, and reads without its colour.
+The grade is worked out (`grade()`), never set by hand. It is drawn the same way in the lists, on the sheets and where homebrews are compared, and reads without its colour.
+
+The index also keeps a `level` word (`valley`, `trail` for 3, `ridge` for 4, `summit` for 5), and one on each rule, for those who read them from before the points.
 
 ## The rules
 
@@ -48,7 +43,7 @@ A sheet says why it has this grade and names what is missing for the next one, a
 | `fingerprint` | GitHub publishes the SHA-256 of the file, the one Bivouac computed | unknown: GitHub publishes it only for files sent since mid-2025 |
 | `built` | GitHub Actions uploaded the file to the release, or GitHub holds a build attestation for it | missing |
 | `guarded` | what it opens to the network asks for a password or a pairing (`touches.listens`) | missing when open; exempt when it opens nothing; unknown when nobody has read its code |
-| `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable, which holds nothing back; exempt on every other device |
+| `current` | the file is [up to date](rules.md#what-a-sheet-claims) (Switch and Switch 2) | missing when it may crash; unknown when not verifiable; exempt on every other device |
 | `firmware` | its author gives the system versions it is for (PS3, PS4, PS5, PS Vita, Xbox One and Series, webOS and Tizen) | unknown; exempt on a Switch, where `current` answers, and on a 3DS, a DS, a Wii U, a Wii, a GameCube, a PS2, a PSP, an Xbox or an Xbox 360, whose system no longer changes |
 | `stable` | the release shown is not a pre-release | missing |
 | `reports` | the repository has open issues or discussions, and is not archived | missing |
@@ -61,7 +56,7 @@ Performance is not rated. Bivouac runs no program, so any figure would be made u
 
 ## What asks for care
 
-Two things are told before the download, and neither counts in the level or in the grade.
+Two things are told before the download, and neither counts in the grade.
 
 **What it does.** The same signs for every homebrew, read in what it does and never in what its author admits (`deep()`):
 
@@ -103,16 +98,16 @@ One risk is read in the file itself: a Switch homebrew that [may crash](rules.md
 
 Before a homebrew that changes the system's files or installs titles, the sheet advises to back up the console's storage (NAND) on a Switch, and the saves on a PlayStation; before one that changes saves or accounts, the saves.
 
-This is a search for the calls that change the console, not an audit: a submodule or a file that is not in the repository is not covered. It does not count in the level, and a sheet where it has not been done, or where the answer is not sure, says that it is not known. It is not a risk either: an installer has to install. Only a change of the system's own files gives [the sign](#what-asks-for-care).
+This is a search for the calls that change the console, not an audit: a submodule or a file that is not in the repository is not covered. It does not count in the grade, and a sheet where it has not been done, or where the answer is not sure, says that it is not known. It is not a risk either: an installer has to install. Only a change of the system's own files gives [the sign](#what-asks-for-care).
 
 ## When the scale changes
 
-A rule added, removed or read in another way moves levels without anything new in the homebrews. Raise `SCALE` in `tools/quality.py` in the same change: that day's moves are then left out of [the journal](format.md).
+A rule added, removed, weighed or read in another way moves grades without anything new in the homebrews. Raise `SCALE` in `tools/quality.py` in the same change: that day's moves are then left out of [the journal](format.md).
 
-## What the scale does not say
+## What the grade does not say
 
-A high level does not prove that a homebrew is safe, and a low one does not mean that it is dangerous. Many of the lowest are small finished tools without a license.
+A high grade does not prove that a homebrew is safe, and a low one does not mean that it is dangerous. Many of the lowest are small finished tools without a license.
 
 ## Contest an answer
 
-An author corrects the fact in the project, or in the sheet with a pull request or an issue ([the rules](rules.md#correct-withdraw)). A corrected sheet is read at once and its level follows; a fact corrected in the project is seen when the homebrew is next read in full, at its next release or within a week.
+An author corrects the fact in the project, or in the sheet with a pull request or an issue ([the rules](rules.md#correct-withdraw)). A corrected sheet is read at once and its grade follows; a fact corrected in the project is seen when the homebrew is next read in full, at its next release or within a week.
