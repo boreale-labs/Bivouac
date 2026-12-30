@@ -64,7 +64,7 @@
       "type": "integer",
       "minimum": 0,
       "maximum": 5,
-      "description": "Out of five, from the level; 0 when not rated yet"
+      "description": "Out of five, the share of the points followed; 0 when not rated yet"
      },
      "deep": {
       "type": "array",

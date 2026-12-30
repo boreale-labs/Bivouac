@@ -24,18 +24,51 @@ class Scale(unittest.TestCase):
     def rule(self, name: str, one: dict) -> str:
         return next(rule["status"] for rule in quality.quality(one, TODAY)["rules"] if rule["id"] == name)
 
-    def test_a_level_asks_for_every_rule_below(self):
-        level = lambda one: quality.quality(one, TODAY)["level"]   # noqa: E731
-        self.assertEqual(level(app()), "summit")
-        self.assertEqual(level(app([{"by_workflow": False}])), "ridge")
-        self.assertEqual(level(app([{"digest_published": False}])), "trail")
-        self.assertEqual(level(app(repository={"license": None})), "valley")
+    def grade(self, one: dict) -> int | None:
+        return quality.grade(one | {"quality": quality.quality(one, TODAY)})
+
+    def test_the_grade_is_the_share_of_the_known_points(self):
+        bare, unanswered = {"license": None}, {"answered": {"asked": 4, "given": 0}}
+        self.assertEqual([self.grade(one) for one in (app(), app([{"notes": ""}]), app(repository=bare), app(repository=bare, life=unanswered),
+                                                      app([{"notes": "", "prerelease": True, "by_workflow": False}], repository=bare, life=unanswered))],
+                         [5, 4, 3, 2, 1])
+        self.assertIsNone(quality.grade(app()))
+
+    def test_five_asks_for_every_known_point_and_the_file_built_by_github(self):
+        self.assertEqual([self.grade(app([{"by_workflow": False}])), self.grade(app([{"by_workflow": None}]))], [4, 4])
+
+    def test_what_weighs_nothing_moves_nothing(self):
+        for one in (app([{"digest_published": False}]), app([{"console": "ps5", "status": None}]),
+                    app(touches={"read": READ, "listens": {"how": "open", "where": "README.md#L3"}})):
+            self.assertEqual(self.grade(one), 5)
+
+    def test_a_file_that_may_crash_or_an_archived_project_stops_at_two(self):
+        for one in (app([{"status": "may-crash"}]), app(repository={"archived": True})):
+            self.assertEqual(self.grade(one), quality.CAP)
+
+    def test_the_word_the_open_format_had_follows_the_grade(self):
+        word = lambda one: quality.quality(one, TODAY)["level"]   # noqa: E731
+        self.assertEqual([word(app()), word(app([{"by_workflow": False}])), word(app(repository={"license": None})), word(app([{"status": "may-crash"}]))],
+                         ["summit", "ridge", "trail", "valley"])
+
+    def test_an_index_read_before_the_points_is_graded_from_its_answers(self):
+        one = app()
+        old = [{**{key: value for key, value in rule.items() if key != "weight"}, "level": "trail"} for rule in quality.quality(one, TODAY)["rules"]]
+        one["quality"] = {"level": "valley", "rules": old}
+        quality.restate(one)
+        self.assertEqual(one["quality"], quality.quality(app(), TODAY))
+        bare = app()
+        quality.restate(bare)
+        self.assertNotIn("quality", bare)
 
     def test_what_we_do_not_know_is_not_a_fault(self):
         for name, one in (("fingerprint", app([{"digest_published": False}])), ("built", app([{"by_workflow": None}])), ("guarded", app(touches=None)),
                           ("current", app([{"status": "not-verifiable"}])), ("firmware", app([{"console": "ps5", "status": None}])),
                           ("answers", app() | {"life": None}), ("reports", app() | {"life": None})):
             self.assertEqual(self.rule(name, one), "unknown", name)
+
+    def test_a_file_that_cannot_be_looked_inside_holds_nothing_back(self):
+        self.assertEqual(self.grade(app([{"status": "not-verifiable"}])), 5)
 
     def test_a_console_whose_system_no_longer_changes(self):
         for console in quality.SETTLED:
@@ -79,18 +112,12 @@ class Scale(unittest.TestCase):
         self.assertEqual((one["quality"]["level"], one["risks"]), ("summit", [risk]))
         self.assertEqual((quality.grade(one), quality.deep(one)), (quality.grade(silent), quality.deep(silent)))
 
-    def test_the_grade_goes_up_to_five(self):
-        def grade(one):
-            return quality.grade(one | {"quality": quality.quality(one, TODAY)})
-        bare = {"license": None}
-        self.assertEqual([grade(one) for one in (app(), app([{"by_workflow": False}]), app([{"digest_published": False}]), app(repository=bare), app([{"prerelease": True}], repository=bare))],
-                         [5, 4, 3, 2, 1])
-        self.assertIsNone(quality.grade(app()))
-
-    def test_no_grade_while_an_answer_could_change_it(self):
-        rules = [{"id": str(at), "level": "trail", "status": status} for at, status in enumerate(("met", "unknown", "missing"))]
-        grade = lambda *some: quality.grade({"quality": {"level": "valley", "rules": list(some)}})   # noqa: E731
-        self.assertEqual((grade(*rules), grade(*rules[:2]), grade(*rules, rules[2])), (0, 0, 1))
+    def test_no_grade_while_too_little_is_known(self):
+        rules = lambda **said: {"quality": {"rules": [{"id": rule, "status": status} for rule, status in said.items()]}}   # noqa: E731
+        self.assertEqual([quality.grade(rules(reports="met", license="met", notes="met")),       # 4 points known.
+                          quality.grade(rules(reports="met", license="met")),                   # 3.
+                          quality.grade(rules(reports="unknown", license="met", tended="met")),  # Its repository's life is not read.
+                          quality.grade({"quality": {"rules": []}})], [4, 0, 0, None])
 
     def test_what_goes_deep_is_read_in_what_it_does(self):
         def does(category="tools", what=(), **more):

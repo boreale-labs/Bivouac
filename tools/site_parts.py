@@ -232,8 +232,9 @@ def states(app: dict, catalog: dict, console: str = "") -> str:
 # ---- The quality scale, on a card (the rest is in quality_page.py).
 
 def rank(app: dict) -> int | None:
-    found = (app.get("quality") or {}).get("level")
-    return quality.LEVELS.index(found) if found in quality.LEVELS else None
+    """Its place among the grades, for the sorts and the filters: 0 below 3 out of 5 or not rated, then 1, 2 and 3 for 3, 4 and 5."""
+    given = quality.grade(app)
+    return None if given is None else max(0, given - 2)
 
 
 def level_mark(app: dict, catalog: dict, drawn: bool = True) -> str:

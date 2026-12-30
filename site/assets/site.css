@@ -125,22 +125,15 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 
 /* ---- The quality scale (tools/quality_page.py): five crests filled up to its grade, a mountain for a level; and the quiet sign of what goes deep. */
 .level { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
-.peak { flex: none; width: 24px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linejoin: round; overflow: visible; }
-.peak .on { fill: var(--accent); stroke: var(--accent); }
 .crests { flex: none; width: 45px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.3; stroke-linejoin: round; overflow: visible; }
 .crests .on { fill: var(--accent); stroke: var(--accent); }
 .unrated { color: var(--muted); font-weight: 400; } .unrated .crests { stroke-dasharray: 2 2.4; }
-.gives { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 8px; } .gives small { color: var(--muted); font-weight: 400; }
 :is(.deep, .noted) { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
 :is(.deep-sign, .note-sign) { flex: none; width: 17px; height: 17px; fill: none; stroke: currentcolor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .sign { flex: none; width: 20px; height: 20px; fill: none; stroke: currentcolor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .met .sign, .answer-sign.met { color: var(--accent); } .missing .sign, .answer-sign.missing { color: var(--risk); } :is(.exempt, .unknown) .sign { color: var(--muted); }
 .answer-sign { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
-#levels .rows dt .level, #levels .rows .level:has(.peak) { font: 600 1.25rem/1.3 var(--display); }
-#levels .rows .peak { width: 44px; height: 33px; stroke-width: 1.2; }
 #levels .rows small { display: block; margin-top: 6px; color: var(--muted); font: 400 0.9375rem var(--body); }
-.asks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin-top: 12px; padding-left: 1.1em; }
-.asks li::marker { color: var(--accent); }
 
 /* ---- The homebrews, one to a row. */
 .apps { padding: 0; list-style: none; }
@@ -491,7 +484,6 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 /* Folds beside what they explain: their line has half the width, so one column. */
 .beside .leaf.leaf > summary, .beside .fold-in { grid-template-columns: minmax(0, 1fr); } .beside .fold-body { grid-column: 1; } .beside .fold-in { gap: 18px; padding: 2px 0 32px; }
 .beside .leaf.leaf > summary { gap: 2px; min-height: 68px; padding: 11px 32px 11px 0; } .beside .gist { padding: 0; font-size: 1rem; }
-.leaf .gives { margin: 0; } .leaf .asks { margin-top: 0; }
 .fold-in p { color: var(--muted); } .fold-in .actions { margin-top: 20px; }
 
 /* ---- The sheet of the page that says how we check (tools/how_page.py): each of its marks is numbered, and leads to what it means. */
@@ -514,24 +506,23 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .grades { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
 @media (max-width: 56.25em) { .specimen { position: static; } }
 
-/* ---- The four levels on one mountain (tools/site_art.py, climb()): each is a place on it, lit up to the one that is open. */
-.climb { position: sticky; top: calc(var(--top) + 20px); overflow: hidden; border-radius: 32px; background: linear-gradient(#0d1f42, #27457a); --k-far: #2c4a7c; --k-1: #35517f; --k-2: #46659a; --k-3: #7391c4; --k-ground: #0f1f3b; --k-line: #dfe9f7; --k-on: #2fb497; }
-.climb svg { display: block; width: 100%; height: auto; }
-.k-far { fill: var(--k-far); } .k-ground { fill: var(--k-ground); } .k-star { fill: #fff; opacity: 0.6; } .k-shade { fill: #04102a; opacity: 0.16; }
-.k-1, .k-2, .k-3 { transition: fill 0.35s; } .k-1 { fill: var(--k-1); } .k-2 { fill: var(--k-2); } .k-3 { fill: var(--k-3); }
-.k-trail { fill: none; stroke: var(--k-line); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1 11; opacity: 0.85; }
-.climb .s-pine { fill: #081528; } .k-tent { fill: #0a1830; } .k-light { fill: #5b7199; transition: fill 0.35s; } .k-flag { fill: #ffc983; } .k-pole { stroke: #dfe9f7; stroke-width: 3; }
-@media (prefers-color-scheme: light) { .climb { background: linear-gradient(#bcd5f2, #e9f1fb); --k-far: #b4c8e6; --k-1: #8ea9d0; --k-2: #7593c0; --k-3: #eef4fc; --k-ground: #33507f; --k-line: #14233f; --k-on: #1d8c74; } .k-star { display: none; } .climb .s-pine { fill: #1f3760; } .k-tent { fill: #14233f; } .k-pole { stroke: #14233f; } .k-flag { fill: #d0471f; } }
-#levels:has(#summit[open]) .k-3, #levels:has(#summit[open], #ridge[open]) .k-2, #levels:has(#summit[open], #ridge[open], #trail[open]) .k-1 { fill: var(--k-on); }
-#levels:has(#summit[open]) .t-3, #levels:has(#ridge[open]) .t-2, #levels:has(#trail[open]) .t-1, #levels:has(#valley[open]) .t-0 { fill: #ffc983; }
-.climb a { position: absolute; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: 999px; background: var(--menu); box-shadow: 0 8px 22px -8px rgb(4 9 22 / 0.55); color: var(--text); font: 600 1rem/1.2 var(--display); letter-spacing: -0.015em; text-decoration: none; white-space: nowrap; }
-.climb a small { color: var(--muted); font: 400 0.9375rem var(--body); font-variant-numeric: tabular-nums; }
-.climb a.on { background: #ffc983; color: #0e1a33; } .climb a.on small { color: #3c3420; }
-@media (hover: hover) { .climb a:not(.on):hover { background: var(--menu-over, var(--surface)); text-decoration: underline; text-underline-offset: 0.2em; } }
-.at-summit { top: 7%; left: min(62%, 100% - 5.6rem); } .at-ridge { top: 35%; left: 4%; } .at-trail { top: 54%; right: 4%; } .at-valley { bottom: 5%; left: 38%; }
-@media (max-width: 56.25em) { .climb { position: relative; top: 0; } }
-@media (max-width: 30em) { .climb a { min-height: 38px; padding: 0 13px; font-size: 0.9375rem; } .climb svg { width: 118%; margin-inline: -9%; } }
-@media (forced-colors: active) { .climb a.on, .marks a.on { outline: 2px solid Highlight; } .climb :is(.k-1, .k-2, .k-3) { stroke: CanvasText; } }
+/* ---- The grade (tools/quality_page.py): each grade and what it asks for, then the points of each criterion. */
+.grade-steps, .criteria { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.section-head + :is(.grade-steps, .criteria, .ascent) { margin-top: 24px; }
+.ascent { display: block; width: min(100%, 40rem); height: auto; margin: 0 auto 20px; }
+.ascent .back { fill: var(--surface); } .ascent .front { fill: color-mix(in srgb, var(--accent) 30%, var(--surface)); }
+.ascent .caps { fill: var(--accent); } .ascent .pole { stroke: var(--muted); stroke-width: 2; } .ascent .flag { fill: var(--risk); }
+.ascent text { fill: var(--muted); font: 600 15px var(--display); text-anchor: middle; }
+.grade-steps li { display: grid; grid-template-columns: 14rem minmax(0, 1fr) auto; align-items: center; gap: 6px 24px; padding: 18px 22px; border-radius: 20px; background: var(--surface); }
+.grade-steps .level { font: 600 1.25rem/1.3 var(--display); gap: 14px; } .grade-steps .crests { width: 56px; height: 20px; }
+.grade-steps .level small, .grade-steps > li > small { display: block; color: var(--muted); font: 400 0.9375rem var(--body); font-variant-numeric: tabular-nums; }
+.grade-steps p { margin: 0; }
+.criteria li { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 12px 18px; border-radius: 16px; background: var(--surface); }
+.criteria p { margin: 0; } .criteria.aside li { background: none; border: 1px solid var(--line); color: var(--muted); }
+.weight { flex: none; padding: 3px 12px; border-radius: 999px; font-size: 0.875rem; font-weight: 600; border: 1.5px solid var(--accent); }
+.weight.w2 { background: var(--accent); color: var(--surface); }
+@media (max-width: 40em) { .grade-steps li { grid-template-columns: minmax(0, 1fr) auto; } .grade-steps p { grid-column: 1 / -1; order: 3; } }
+@media (forced-colors: active) { .marks a.on { outline: 2px solid Highlight; } }
 
 /* ---- A page that comes from the copy this device keeps (camp.js): it says of which day, before anything else. */
 .section.kept { padding-block: 24px 20px; } .sheet .kept { grid-column: 1 / -1; margin-top: 24px; }

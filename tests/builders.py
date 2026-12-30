@@ -11,6 +11,18 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 
+# What each word of the fixtures stands for: the rules that are not followed, which gives 5, 4, 3 and 1 out of five.
+LACKS = {"summit": (), "ridge": ("notes",), "trail": ("answers",), "valley": ("tended", "answers", "license", "notes")}
+
+
+def graded(word: str) -> dict:
+    """A homebrew's `quality`, as quality.py writes it, with the grade the word stands for."""
+    import quality
+    rules = [{"id": rule, "level": quality.FORMER[rule], "area": area, "weight": weight, "status": "missing" if rule in LACKS[word] else "met"}
+             for rule, (weight, area) in quality.RULES.items()]
+    return {"level": word, "grade": quality.grade({"quality": {"rules": rules}}), "rules": rules}
+
+
 LIBNX = (b"LNY0", b"LNY1")
 CURRENT = LIBNX + (b"LNY2",)
 SWITCH2 = CURRENT + (b"OUN0",)

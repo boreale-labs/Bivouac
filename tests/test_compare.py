@@ -78,11 +78,11 @@ class Facts(unittest.TestCase):
             self.assertIsNone(facts[key], key)
         self.assertEqual(facts["guarded"], "unknown")
 
-    def test_a_level_an_unknown_answer_stops_may_be_higher(self):
+    def test_a_grade_with_an_unknown_answer_may_be_higher(self):
         def stopped(*statuses):
-            return [{"id": f"rule{at}", "level": "ridge", "area": "openness", "status": status} for at, status in enumerate(statuses)]
+            return [{"id": f"rule{at}", "level": "ridge", "area": "openness", "weight": 1, "status": status} for at, status in enumerate(statuses)]
         found = self.apart(rated("lamp", "ridge"), rated("torch", rules=stopped("met", "unknown")), rated("moth", rules=stopped("missing", "unknown")))
-        self.assertEqual(found["level"], (["lamp"], ["torch"]))
+        self.assertEqual(found["level"], (["lamp"], ["torch", "moth"]))
 
     def test_finished_is_not_abandoned(self):
         self.assertEqual(self.apart(rated("lamp", state="finished"), rated("torch", state="archived"), rated("moth"))["upkeep"], (["lamp", "moth"], []))

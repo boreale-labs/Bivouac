@@ -1,6 +1,6 @@
 # Popularity
 
-How Bivouac works out how many people follow and download a homebrew, what its lists do with it, and what it does not say. The code is in [`tools/popularity.py`](../tools/popularity.py), and the daily run applies it to every sheet, Boréale's included, in the same way.
+How Bivouac works out how many people follow and download a homebrew, what its lists do with it, and what it does not say. The code is in [`tools/popularity.py`](../tools/popularity.py), and the daily run applies it to every sheet, Boréale's included, in the same way. The search orders what answers equally well by downloads, or by these points when they are worth more, a point counting as ten downloads: a file nobody downloads from its releases is not last for that.
 
 It is not a rating. A popular homebrew can be risky, and a very good one can be known by ten people. Popularity counts for nothing in [the quality scale](quality.md), nor the scale in it.
 
@@ -27,6 +27,7 @@ Visits and clones are not in it: GitHub shows them only to a repository's owner.
 
 - **A project that also serves other systems** has its stars from everywhere. They count in proportion to its downloads: when 2% of them are for the devices listed here, so are 2% of its stars. A file is taken for another system when its name says so (`.exe`, `.AppImage`, `android`, `dreamcast`, …). Its downloads here count whole.
 - **Robots download too.** Some files have thousands of downloads and not one star. That is why downloads never bring more than the stars do.
+- **An archived project** has its points divided by four: it stays listed, after those someone can still fix.
 - **An old project had more time.** New stars count ten times, and *Rising* looks at them alone.
 
 ## Rising

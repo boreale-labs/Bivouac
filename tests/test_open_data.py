@@ -9,6 +9,7 @@ from pathlib import Path
 from unittest import mock
 
 from tests import test_site
+from tests.builders import graded
 from tests.test_site import LIBRARY, app, file
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,7 +75,7 @@ class OpenData(test_site.Building):
         self.assertEqual([one["consoles"] for one in releases.releases(app("lamp", file(), file("switch2")))], [["switch", "switch2"]])
 
     def test_a_badge_says_what_the_sheet_says(self):
-        self.assertEqual(open_data.answer(app(quality={"level": "ridge", "rules": []}))[0], "up to date · Ridge")
+        self.assertEqual(open_data.answer(app(quality=graded("ridge")))[0], "up to date · 4/5")
         self.assertEqual(open_data.answer(app("lamp", file(), file("switch2", "may-crash")))[0], "may crash")
         self.assertEqual(open_data.answer(app("lamp", file("ps5", None)))[0], "listed")
         for drawn in (open_data.badge(app()), open_data.card(app() | {"name": "A <b> & c"})):

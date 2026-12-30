@@ -158,8 +158,8 @@ def turn(one: dict, app: dict, index: dict, catalog: dict, home: str, root: str)
     """A change that is not a release: what it is, and for a project that stopped, what to take in its place."""
     line = turned(one, catalog)
     if one["kind"] == journal.LEVEL:
-        name = lambda level: f'<span class="level">{art.peak(quality.LEVELS.index(level))}{catalog[f"qual_{level}"]}</span>'   # noqa: E731
-        line = catalog["news_level"].replace("{from}", name(one["from"])).replace("{to}", name(one["to"]))
+        was, now = (f'<span class="level">{art.crests(at)}{catalog[f"grade_{at}"]}</span>' for at in quality.moved(one))
+        line = catalog["news_level"].replace("{from}", was).replace("{to}", now)
     if one["kind"] == journal.LEFT:
         found = relations_page.after(app, relations_page.by_id(index))
         instead = catalog["camp_after"].replace("{name}", text(found["after"])) if found["after"] else catalog["rel_camp"].replace("{names}", text(found["instead"])) if found["instead"] else ""
