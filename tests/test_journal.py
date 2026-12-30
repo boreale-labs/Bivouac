@@ -171,11 +171,10 @@ class Told(Building):
         self.assertIn('data-notes="lamp"', page)
         self.assertIn("The lamp turns.", json.loads((out / "news" / "notes.json").read_text(encoding="utf-8"))["notes"]["lamp"])
 
-    def test_a_drawing_repeated_is_in_the_page_once(self):
+    def test_a_homebrew_without_an_icon_has_the_stand_in(self):
         page = (self.told() / "news" / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(page.count('<symbol id="tile-system"'), 1)
-        self.assertEqual(page.count(site_art.TILES["system"]), 1)
-        self.assertGreater(page.count('<use href="#tile-system"/>'), 2)
+        self.assertIn('<span class="tile standin" data-initial="L" aria-hidden="true"></span>', page)
+        self.assertNotIn(site_art.TILES["system"], page)
 
     def test_a_busy_day_names_some_and_counts_all(self):
         many = [app(f"lamp-{n}", file()) for n in range(news_page.BULK + 5)] + [app("torch", file("ps5", None, kind="elf"))]

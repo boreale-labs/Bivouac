@@ -37,7 +37,7 @@
 .sky-step:disabled { opacity: 0.35; cursor: default; }
 .sky-first { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
 .sky-first button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 5px 8px; border: 0; border-radius: 14px; background: none; color: var(--text); font: 500 1rem/1.25 var(--body); text-align: left; overflow-wrap: anywhere; cursor: pointer; }
-.sky-first .tile { width: 36px; height: 36px; padding: 4px; border-radius: 10px; } .sky-first .tile.logo { padding: 0; }
+.sky-first .tile { width: 36px; height: 36px; padding: 4px; border-radius: 10px; }
 @media (hover: hover) { :is(.sky-first button, .sky-shut, .sky-step:not(:disabled)):hover { background: var(--hover); } }
 .sky-status { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; text-align: center; }
 #lists .devices { margin-top: 20px; }

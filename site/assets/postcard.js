@@ -30,6 +30,7 @@ const picture = (address) => new Promise((done) => {
 });
 // A homebrew's icon, or its category's drawing in its colours, as the page has it.
 const flag = async (tile) => {
+  if (tile?.matches(".standin")) return { initial: tile.dataset.initial, ground: "#e8eef7" };
   if (!tile?.matches("img, svg")) return null;
   if (tile.matches("img")) return { image: await picture(tile.src), ground: "#e8eef7" };
   const { color, backgroundColor } = getComputedStyle(tile);
@@ -104,8 +105,24 @@ export async function draw(canvas, { homes, words, land, mark }) {
     pen.fill(new Path2D(TENT));
     if (home.lit && !rest) { pen.fillStyle = "#ffc983"; pen.fill(new Path2D(LIGHT)); }
     pen.restore();
-    const { image, ground: under } = (!rest && flags[at]) || {};
-    if (image) {
+    const { image, initial, ground: under } = (!rest && flags[at]) || {};
+    if (initial) {
+      // A homebrew without an icon: its initial in a dashed frame, as on the page.
+      const side = wide * 0.33, top = y - high - wide * 0.225;
+      pen.save();
+      box(x + wide * 0.03, top, side, side, side * 0.24);
+      pen.fillStyle = under;
+      pen.fill();
+      pen.setLineDash([side * 0.12, side * 0.08]);
+      pen.strokeStyle = "#5d76a3";
+      pen.lineWidth = 3;
+      pen.stroke();
+      pen.textAlign = "center";
+      pen.fillStyle = "#0e1a33";
+      pen.font = `700 ${Math.round(side * 0.5)}px ${display}`;
+      pen.fillText(initial, x + wide * 0.03 + side / 2, top + side * 0.67);
+      pen.restore();
+    } else if (image) {
       const side = wide * 0.33, top = y - high - wide * 0.225;
       pen.save();
       box(x + wide * 0.03, top, side, side, side * 0.24);

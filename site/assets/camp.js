@@ -383,8 +383,8 @@
       [told, risks] = [sorted(copy.changes), copy.risks];
       await needed();
     }
-    // An icon the copy does not hold: a tent in its place.
-    if (copy) for (const list of all(".apps")) list.addEventListener("error", ({ target }) => { if (target.matches("img.tile")) { const place = element("span", "tile"); place.append(tent("lit")); target.replaceWith(place); } }, true);
+    // An icon the copy does not hold: the stand-in in its place.
+    if (copy) for (const list of all(".apps")) list.addEventListener("error", ({ target }) => { if (target.matches("img.tile")) { const place = element("span", "tile standin"); place.dataset.initial = [...target.closest("li").querySelector("h2, h3, h4")?.textContent ?? ""][0]?.toUpperCase() ?? ""; target.replaceWith(place); } }, true);
     started(told);
     draw();
     if (!copy) await choose();
