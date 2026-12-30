@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import works  # noqa: E402
 from tests.test_site import LIBRARY, Building, app, file  # noqa: E402
 if LIBRARY:
+    import check_site
     import works_page
     from site_parts import CONSOLES
 
@@ -101,6 +102,18 @@ class Showing(Building):
     def test_a_newer_console_runs_what_was_made_for_the_one_before(self):
         facts = works_page.facts(app("lamp", file(version="1.0.0")))
         self.assertEqual([one["id"] for one in facts["consoles"]], ["switch", "switch2"])
+
+
+@unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
+class CheckTest(unittest.TestCase):
+    def test_a_sheet_alone_may_read_the_answers(self):
+        def error(name, hosts):
+            return f"{name}: its policy's connect-src is {hosts}, not 'self' and Umami's alone"
+
+        ours = "'self' https://gateway.umami.is https://raw.githubusercontent.com"
+        self.assertEqual(check_site.answered([error("app/lamp/index.html", ours), error("fr/app/lamp/ (whole)", ours)]), [])
+        kept = [error("author/sam/index.html", ours), error("index.html", ours), error("app/lamp/index.html", f"{ours} https://example.org")]
+        self.assertEqual(check_site.answered(kept), kept)
 
 
 if __name__ == "__main__":

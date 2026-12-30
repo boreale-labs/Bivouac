@@ -55,6 +55,7 @@ import share  # noqa: E402
 import site_art as art  # noqa: E402
 import site_parts  # noqa: E402
 import sheet_page  # noqa: E402
+import works_page  # noqa: E402
 import sky_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
@@ -314,7 +315,9 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     indexing = site.indexing(language, path, hidden) if hidden or not path.startswith(SLIM_PATHS) else alternates(site, path) if language == "en-US" else f'<link rel="canonical" href="{site.address(language, path)}">'
     image = values.get("share_image") or (share.card(f"{site.url}assets/social/{language}.jpg") if slim else site.share_image(language, catalog["title_home"]))
     own = {
-        **values, "assets": site_parts.ASSETS, "assets_host": urlparse(site_parts.ASSETS).netloc, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root, "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
+        **values, "assets": site_parts.ASSETS, "assets_host": urlparse(site_parts.ASSETS).netloc, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root,
+        # A sheet alone reads the answers of "Works for me" (assets/works.js).
+        "answers": f" {works_page.HOST}" if page == "sheet" else "", "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": image,
         "indexing": indexing, "theme": landscape.theme(root if page in ("home", "lost") else None),

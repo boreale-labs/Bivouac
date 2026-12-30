@@ -8,7 +8,8 @@ import works
 from site_parts import CONSOLES, GITHUB, link, text
 
 # Where the branch `works` is read (.github/workflows/works.yml writes it).
-ANSWERS = "https://raw.githubusercontent.com/boreale-labs/Bivouac/works/works.json"
+HOST = "https://raw.githubusercontent.com"
+ANSWERS = f"{HOST}/boreale-labs/Bivouac/works/works.json"
 # A console also runs what was made for the ones before it.
 RUNS = {"switch2": ("switch",), "wiiu": ("wii",), "wii": ("gamecube",), "ps5": ("ps4",), "n3ds": ("nds",),
         "xbox360": ("xbox",), "xboxone": ("xbox360", "xbox")}

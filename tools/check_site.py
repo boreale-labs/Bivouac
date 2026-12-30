@@ -28,6 +28,7 @@ import sheets
 import site_parts
 import source
 import whole
+import works_page
 
 BUDGET = 700 * 1024          # what a page may load at once
 SLIM = ("app/*", "*/app/*", "author/*", "*/author/*")   # pages frame.js completes: whole.py puts them together
@@ -88,6 +89,15 @@ def misled(out: Path, errors: list) -> list:
 def counted(errors: list) -> list:
     """The errors, without those of a slim page with no tracker in it: frame.js brings it, and together() looks for it."""
     return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
+
+
+# A sheet also reads the answers of "Works for me" (assets/works.js): that host, on a sheet, and nothing more.
+ANSWERED = re.compile(rf"^([\w-]+/)?app/\S*( \(whole\))?: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(works_page.HOST)}, not ")
+
+
+def answered(errors: list) -> list:
+    """The errors, without those of a sheet for the host its answers come from."""
+    return [error for error in errors if not ANSWERED.match(error)]
 
 
 # The pictures are served apart (docs/assets.md). The one other thing a page may show from elsewhere is a game's cover,
@@ -163,7 +173,7 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found = misled(out, apart(counted(found)) + whole_ones.result())
+        found = answered(misled(out, apart(counted(found)) + whole_ones.result()))
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
     warnings += long
