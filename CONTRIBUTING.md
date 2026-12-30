@@ -1,6 +1,7 @@
 # Contributing
 
 - **Propose a homebrew**: [an issue](https://github.com/boreale-labs/Bivouac/issues/new/choose), or a pull request that adds `apps/<family>/<console>/<range>/<id>.json`, such as `apps/nintendo/switch/i-o/lamp.json` ([its format](docs/format.md), [its folder](docs/format.md#its-folder)). Read [the rules](docs/rules.md) first.
+- **Propose a collection**: a few homebrews picked for one occasion, in `collections/<id>.json` ([how](docs/collections.md)).
 - **Correct or withdraw a sheet**: the same page has a form for each.
 
 Each form gets an answer within a minute or two ([`issues.yml`](.github/workflows/issues.yml)): whether the account is the author's, what is missing, and for a proposal a first draft of its sheet. Edit the issue or comment on it, and the answer is made again. A person does the rest.
@@ -31,7 +32,7 @@ python3 tools/capture.py out --data data --only fake-08     # needs Pillow, xvfb
 
 ## Take down a sheet
 
-To take down a sheet, `python3 tools/withdraw.py <id> <issue>`: it removes the sheet and its translations, and keeps its repository out. The pull request closes the issue.
+What can be asked, and how, is on [the site](https://bivouac.boreale.dev/takedown/). To take down a sheet, `python3 tools/withdraw.py <id> <issue>`: it removes the sheet and its translations, and keeps its repository out. The pull request closes the issue.
 
 Titles are [conventional commits](https://www.conventionalcommits.org) with a scope: `feat(apps): add Lamp`, `fix(apps): …`, `fix(collect): …`. Pull requests are squashed.
 

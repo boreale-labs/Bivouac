@@ -142,6 +142,14 @@ class Site(Building):
         for template in ("propose", "correct", "withdraw"):
             self.assertIn(f'<a class="button" href="https://github.com/boreale-labs/Bivouac/issues/new?template={template}.yml"', page)
 
+    def test_removal_requests_have_their_page_and_are_led_to(self):
+        out = self.build(app())
+        page = (out / "takedown" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://github.com/boreale-labs/Bivouac/issues/new?template=withdraw.yml"', page)
+        self.assertIn('id="wrong"', page)
+        self.assertIn('takedown/', (out / "yours" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('takedown/', self.sheet(app()))
+
     def test_text_of_the_index_is_escaped(self):
         self.assertIn("Lights the &lt;lamp&gt;", self.sheet(app()))
 
@@ -737,7 +745,9 @@ class Site(Building):
         for path in ("app/lamp/index.html", "index.html", "camp/index.html"):
             policy = re.search(r'Content-Security-Policy" content="([^"]+)"', (out / path).read_text(encoding="utf-8"))[1]
             self.assertIn("img-src 'self' data: assets.bivouac.boreale.dev https://wsrv.nl;", policy, path)
-            self.assertIn("connect-src 'self' https://gateway.umami.is;", policy, path)
+            # The home page also reads the announcements (assets/announcements.js).
+            announced = " https://raw.githubusercontent.com" if path == "index.html" else ""
+            self.assertIn(f"connect-src 'self' https://gateway.umami.is{announced};", policy, path)
         self.assertIn('data-assets="https://assets.bivouac.boreale.dev/"', (out / "index.html").read_text(encoding="utf-8"))
         self.assertIn('"assets":"https://assets.bivouac.boreale.dev/"', (out / "frame.js").read_text(encoding="utf-8"))
         for script in ("sw.js", "assets/offline.js"):

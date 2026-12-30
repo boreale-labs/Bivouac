@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "the-resistance-nx",
+  "name": "The Resistance",
+  "summary": "A social deduction board game for five to ten players, after The Resistance",
+  "category": "games",
+  "repository": {
+    "id": 1512604486,
+    "name": "tennuca-star/the-resistance-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "the-resistance-nativo.nro"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "In Portuguese only",
+  "reviewed": "2026-12-30"
+}

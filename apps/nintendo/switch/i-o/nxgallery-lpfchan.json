@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nxgallery-lpfchan",
+  "name": "NX Gallery",
+  "summary": "Browses the console's screenshots and videos and shares them to Telegram",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1303892756,
+    "name": "LPFchan/nxgallery"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxgallery.nro"
+    }
+  ],
+  "know": "Sharing needs a network connection and a Telegram bot of your own",
+  "reviewed": "2026-12-30"
+}

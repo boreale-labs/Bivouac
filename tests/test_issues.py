@@ -43,7 +43,7 @@ class Issues(unittest.TestCase):
             self.addCleanup(patch.stop)
 
     def test_the_forms_ask_what_is_read(self):
-        asked = {"propose": ("REPOSITORY", "CONSOLE", "CATEGORY", "SUMMARY", "FILE"), "correct": ("HOMEBREW",), "withdraw": ("HOMEBREW", "WHO", "RIGHTS")}
+        asked = {"propose": ("REPOSITORY", "CONSOLE", "CATEGORY", "SUMMARY", "FILE"), "correct": ("HOMEBREW",), "withdraw": ("HOMEBREW", "WHO", "RIGHTS", "CLAIM")}
         for form, questions in asked.items():
             text = (FORMS / f"{form}.yml").read_text(encoding="utf-8")
             for question in questions:

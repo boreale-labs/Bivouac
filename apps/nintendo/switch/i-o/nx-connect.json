@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nx-connect",
+  "name": "NX Connect",
+  "summary": "Lets a computer or AI assistant control the console: files, installs, screenshots, input and reboots",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "usb-transfer",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1512386636,
+    "name": "LevNt3/nx-connect"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-connect-switch.zip"
+    }
+  ],
+  "needs": "An emuMMC, Hekate and a computer with NX Connect on a USB-C data cable",
+  "know": "Full features need a Switch V2 (Mariko); other models only transfer files, untested. Any USB host gets full control; Wi-Fi is experimental",
+  "reviewed": "2026-12-30"
+}

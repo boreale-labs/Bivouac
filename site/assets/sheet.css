@@ -391,6 +391,9 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .instead li:first-child { border-top: 0; }
 .instead .left-too { flex: 1 1 100%; margin: 0 0 6px; color: var(--text); font-weight: 500; }
 .instead small { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; color: var(--muted); font-size: 0.9375rem; }
+.in-colls { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.in-colls span { color: var(--muted); }
+.in-colls a { display: inline-flex; align-items: center; min-height: 32px; color: var(--text); font-weight: 600; }
 .fork-of { color: var(--muted); }
 .fork-of strong { color: var(--text); font-weight: 600; }
 .fork-of strong::after { content: " ·"; color: var(--muted); font-weight: 400; }
@@ -432,32 +435,11 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .more-apps { margin-top: 12px; }
 @media (max-width: 37.5em) { .instead { padding: 18px; } .instead li { padding: 10px 0; } .mates { gap: 2px 24px; } #around .rows dt { padding-top: 0; } }
 
-/* ---- The comments (tools/comments_page.py): the Discussions of GitHub, read when the site is made. */
-.talk, .talk-replies { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
-.talk-one { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 0 12px; align-items: start; }
-.talk-face { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: oklch(var(--tile) var(--hue)); color: oklch(var(--tile-ink) var(--hue)); font: 700 1.0625rem/1 var(--display); }
-.talk-said { min-width: 0; padding: 12px 16px 14px; border-radius: 4px var(--radius) var(--radius) var(--radius); background: color-mix(in srgb, var(--text) 5%, transparent); }
-.talk-own > .talk-said { background: color-mix(in srgb, var(--accent) 9%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent); }
-.fold-in .talk-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; margin: 0 0 4px; color: var(--muted); font-size: 0.9375rem; }
-.talk-name { display: inline-block; min-width: 0; padding-block: 2px; color: var(--text); font-weight: 600; overflow-wrap: anywhere; }
-.talk-badge { padding: 1px 10px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 0.8125rem; font-weight: 700; }
-.talk-when { display: inline-block; margin-left: auto; padding-block: 2px; color: var(--muted); }
-.talk-said .notes { gap: 8px; font-size: 1rem; }
-.talk-replies { grid-column: 2; margin-top: 12px; padding-left: 14px; border-left: 2px solid var(--line); }
-.talk-replies .talk-one { grid-template-columns: 32px minmax(0, 1fr); gap: 0 10px; }
-.talk-replies .talk-face { width: 32px; height: 32px; font-size: 0.9375rem; }
-.talk-earlier > summary { min-height: 24px; margin-bottom: 14px; color: var(--link); cursor: pointer; }
-.talk-none { display: flex; align-items: center; gap: 20px; }
-.talk-none p { margin: 0; }
-.talk-art { flex: none; width: 160px; height: 72px; }
-.ta-far { fill: color-mix(in srgb, var(--text) 9%, transparent); }
-.ta-near { fill: color-mix(in srgb, var(--text) 16%, transparent); }
-.ta-bubble { fill: var(--accent); }
-.ta-dot { fill: var(--bg); }
-.talk-write .actions { margin-top: 0; }
-.fold-in .talk-how { margin-top: 10px; font-size: 0.9375rem; }
-@media (max-width: 37.5em) {
-  .talk-none { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .talk-replies { grid-column: 1 / -1; padding-left: 10px; }
-}
-@media (forced-colors: active) { .talk-said, .talk-badge, .talk-face { border: 1px solid CanvasText; } }
+/* ---- The comments (tools/comments_page.py): giscus's frame, its own look in talk.css. */
+.talk { display: grid; gap: 10px; min-height: 160px; }
+.talk iframe { width: 100%; min-height: 160px; border: 0; color-scheme: light dark; opacity: 0; transition: opacity 0.25s; }
+.talk-here iframe { opacity: 1; }
+.talk:not(.talk-here) { border-radius: var(--radius); background: linear-gradient(color-mix(in srgb, var(--text) 4%, transparent), transparent); }
+.talk-down { margin: 0; padding: 12px 16px; }
+.fold-in .talk-how { margin-top: 10px; font-size: 0.9375rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .talk iframe { transition: none; } }

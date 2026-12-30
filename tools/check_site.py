@@ -20,9 +20,11 @@ from urllib.parse import unquote, urlparse
 import aside  # noqa: I001
 import assets
 import build_site  # noqa: I001  (it finds library/boreale-site)
+import announcements_page
 import boreale_site as boreale
 from boreale_site import check
 import open_data
+import picks
 import quality
 import sheets
 import site_parts
@@ -41,7 +43,7 @@ GROWS = ("app", "apps", "author", "authors", "badge", "api", "search")
 
 def untranslated() -> list:
     """[(language, the English texts it has no words for)], and what is left of a sheet that changed or went."""
-    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)} | {text for part in aside.PARTS for sheet in aside.load(part) for text in aside.told(sheet)} | set(quality.told())
+    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)} | {text for part in aside.PARTS for sheet in aside.load(part) for text in aside.told(sheet)} | set(quality.told()) | {text for one in picks.load() for text in picks.told(one)}
     return [(code, sorted(wanted - set(words))) for code, words in build_site.summaries().items() if code != "en-US" and wanted - set(words)]
 
 
@@ -88,6 +90,15 @@ def misled(out: Path, errors: list) -> list:
 def counted(errors: list) -> list:
     """The errors, without those of a slim page with no tracker in it: frame.js brings it, and together() looks for it."""
     return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
+
+
+# The home page and the news also read the announcements (assets/announcements.js): that host, there, and nothing more.
+ANNOUNCED = re.compile(rf"^([\w-]+/)?(news/)?index\.html: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(announcements_page.HOST)}, not ")
+
+
+def announced(errors: list) -> list:
+    """The errors, without those of a page that shows the announcements for the host they come from."""
+    return [error for error in errors if not ANNOUNCED.match(error)]
 
 
 # The pictures are served apart (docs/assets.md). The one other thing a page may show from elsewhere is a game's cover,
@@ -163,7 +174,7 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found = misled(out, apart(counted(found)) + whole_ones.result())
+        found = announced(misled(out, apart(counted(found)) + whole_ones.result()))
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
     warnings += long

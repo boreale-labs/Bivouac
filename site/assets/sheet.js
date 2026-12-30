@@ -89,6 +89,7 @@
     }
     document.dispatchEvent(new CustomEvent("rows", { detail: inside }));
     place.replaceWith(inside);
+    window.talk?.();
     for (const one of others) one.remove();
     // An author's homebrews in the orders a list has, each part in its own; the address says which.
     const sort = document.querySelector(".author-sort select");

@@ -18,6 +18,7 @@ import formats_page
 import quality
 import sheets
 import quality_page
+import picks_page
 import relations_page
 import site_art as art
 import threads
@@ -278,7 +279,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)}{early} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span></p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}{in_collections(app, index, language, catalog, known, home)}</div>
     <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{built_mark(app, catalog)}{read_on(app, index, language, catalog)}</div>{after}
   </section>'''
 
@@ -588,6 +589,22 @@ def shelves(index: dict) -> dict:
 
 
 @kept
+def collected(index: dict) -> dict:
+    """{id: the collections that show it, in the order of their page}."""
+    found = {}
+    for one, inside, _ in picks_page.shown(index):
+        for app, _ in inside:
+            found.setdefault(app["id"], []).append(one)
+    return found
+
+
+def in_collections(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
+    """At the end of what it is: the ways to the collections that picked it."""
+    ways = "".join(f'<a href="{home}collections/{one["id"]}/">{said(one, known, language, "title")}</a>' for one in collected(index).get(app["id"], []))
+    return f'<p class="in-colls"><span>{catalog["picks_in"]}</span>{ways}</p>' if ways else ""
+
+
+@kept
 def alikes(index: dict) -> dict:
     return {}
 
@@ -721,10 +738,11 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
-        "comments": comments_page.part(app, index.get("comments"), language, catalog, written),
+        "comments": comments_page.part(app, index.get("comments"), catalog),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),
         "also": relations_page.similar(app, index, language, catalog, {}, home),
         "near": near(app, index, language, catalog, home),
+        "takedown": f"{home}takedown/",
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }

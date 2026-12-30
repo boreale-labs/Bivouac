@@ -32,6 +32,8 @@ KINDS = ("withdrawal", "correction", "proposal")        # the forms' labels
 HOMEBREW, WHO, REPOSITORY = "Which homebrew", "You are", "Its repository on GitHub"
 CONSOLE, CATEGORY, SUMMARY, FILE = "Console", "Category", "What it does, in one line", "Which release file to read"
 RIGHTS = "A rights holder"
+CLAIM = "What is yours, and where it can be checked"
+TAKEDOWN = "https://bivouac.boreale.dev/takedown/"
 READ = (".nro", ".ovl", ".nsp", ".zip", ".7z")          # the files tools/programs.py opens, the plainest first
 ASKED = {"Nintendo Switch": ["switch"], "Nintendo Switch 2": ["switch2"], "Nintendo 3DS": ["n3ds"], "Nintendo DS": ["nds"], "Nintendo Wii U": ["wiiu"], "Nintendo Wii": ["wii"], "Nintendo GameCube": ["gamecube"], "PlayStation 2": ["ps2"], "PlayStation 3": ["ps3"], "PlayStation 4": ["ps4"], "PlayStation 5": ["ps5"], "PlayStation Portable": ["psp"], "PlayStation Vita": ["vita"], "Xbox": ["xbox"], "Xbox 360": ["xbox360"], "Xbox One or Series": ["xboxone"], "webOS": ["webos"], "Tizen": ["tizen"], "Steam Deck (a Decky Loader plugin)": ["deck"]}
 OPENED = {"n3ds": (".cia", ".3dsx", ".3gx", ".firm", ".zip", ".7z"), "nds": (".nds", ".dsi", ".zip", ".7z"), "wiiu": (".wuhb", ".rpx", ".wps", ".wms", ".elf", ".zip", ".7z"), "wii": (".dol", ".elf", ".wad", ".zip", ".7z"), "gamecube": (".dol", ".gci", ".iso", ".gcm", ".zip", ".7z"), "ps2": (".elf", ".iso", ".zip", ".7z"), "ps3": (".pkg", ".self", ".sprx", ".bin", ".zip", ".7z"), "ps4": (".pkg", ".elf", ".bin", ".zip"), "ps5": (".zip", ".elf", ".pkg", ".bin"), "psp": (".pbp", ".prx", ".zip", ".7z"), "vita": (".vpk", ".skprx", ".suprx", ".zip"), "xbox": (".xbe", ".iso", ".zip", ".7z"), "xbox360": (".xex", ".elf32", ".zip", ".7z"), "xboxone": (".msixbundle", ".msix", ".appxbundle", ".appx", ".zip", ".7z"), "webos": (".ipk",), "tizen": (".wgt", ".tpk"), "deck": (".zip",)}      # and tools/handheld.py's, tools/playstation.py's, tools/ps3.py's, tools/psp.py's, tools/vita.py's, tools/television.py's, tools/wii.py's, tools/gamecube.py's, tools/ps2.py's
@@ -135,7 +137,9 @@ def withdrawal(issue: dict, said: dict, known: list[dict]) -> tuple[str, bool]:
     if not sheet:
         return UNKNOWN, False
     if said.get(WHO) == RIGHTS:
-        return f"A person reads this request. **{sheet['name']}**'s sheet is taken down first, and discussed after.", False
+        missing = "" if said.get(CLAIM) else " Please edit this issue to say what is yours, and link a public page that shows it."
+        return (f"A person reads this request. **{sheet['name']}**'s sheet is taken down first, and discussed after.{missing}\n\n"
+                f"This issue is public: write no private contact details here. [How these requests are handled]({TAKEDOWN})."), False
     repository = find(f"repositories/{sheet['repository']['id']}")
     if not repository:
         return MISSING, False

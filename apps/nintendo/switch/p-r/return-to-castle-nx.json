@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "return-to-castle-nx",
+  "name": "Return to Castle Wolfenstein",
+  "summary": "Plays Return to Castle Wolfenstein with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1471176758,
+    "name": "g-brrzzn/return-to-castle-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "return-to-castle-nx-v*[0-9].zip"
+    }
+  ],
+  "needs": "Your own copy of Return to Castle Wolfenstein (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

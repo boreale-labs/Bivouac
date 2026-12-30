@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "zerotier-nx",
+  "name": "zerotier-nx",
+  "summary": "Joins the console to your ZeroTier network",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1462743904,
+    "name": "UnderwaterOverground/zerotier-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "zerotier-nx-*.zip"
+    }
+  ],
+  "needs": "Atmosphère and a ZeroTier network",
+  "know": "For homebrew started through hbmenu or a supported HOME menu shortcut",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "nx-realtek",
+  "name": "NX-Realtek",
+  "summary": "Makes Realtek RTL8152B USB Ethernet adapters work",
+  "category": "network",
+  "repository": {
+    "id": 1514511735,
+    "name": "PHDevHQ/NX-Realtek"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nx-realtek-*.zip"
+    }
+  ],
+  "needs": "A USB Ethernet adapter with the Realtek RTL8152B chip (0BDA:8152)",
+  "know": "Tested by its author on a V1 with one adapter. Disable NX-Tether first if you have it",
+  "reviewed": "2026-12-30"
+}

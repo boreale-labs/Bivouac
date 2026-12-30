@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "coolpool-nx",
+  "name": "CoolPool-NX",
+  "summary": "Plays 3D Ultra Cool Pool with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1515568140,
+    "name": "Bonanno1234/CoolPool-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "coolpool_nx.nro"
+    }
+  ],
+  "needs": "Your own copy of 3D Ultra Cool Pool 1.0.1 (PC)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

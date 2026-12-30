@@ -47,6 +47,7 @@ import journal
 import life
 import notes
 import own_source
+import picks
 import pictures
 import playstation
 import popularity
@@ -488,7 +489,7 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
         data = json.loads((folder / name).read_text(encoding="utf-8")) if folder else {}
     except (OSError, ValueError):
         return {}
-    return {entry["id"]: entry for entry in data[field]} if data.get("schema") == SCHEMA else {}
+    return {entry["id"]: entry for entry in data.get(field, [])} if data.get("schema") == SCHEMA else {}
 
 
 def whole(folder: Path | None) -> dict:
@@ -745,9 +746,11 @@ def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None
     # Said the day it starts, as a problem is.
     slow = (f"- **{len(behind)} not read in full for more than {OLDEST} days**, `{behind[0]}` first: the runs no longer go round the catalogue.\n"
             if behind and not report(last).get("overdue") else "")
+    # Read again from disk: a homebrew kept from the last run is rewritten in place.
+    was = {field: list(previous(last, "index.json", field).values()) for field in ("apps", "archived")}
     (out / "new.md").write_text("".join(
         f"- **{problem['id']}**: {problem['problem']} ({'its last facts are kept' if problem['shown'] else 'archived' if problem.get('gone') else 'hidden'})\n"
-        for problem in wrong if told(problem) not in known) + slow, encoding="utf-8")
+        for problem in wrong if told(problem) not in known) + slow + "".join(picks.fallen(picks.load(), was, index)), encoding="utf-8")
     (out / "README.md").write_text(table.page(index["apps"], index["date"]), encoding="utf-8")
 
 

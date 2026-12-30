@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hekate-90hz",
+  "name": "hekate (90 Hz fork)",
+  "summary": "Fork of the hekate bootloader that adds a 90 Hz display mode and a frame rate test",
+  "category": "system",
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 1472706642,
+    "name": "steck0714/hekate"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hekate_ctcaer_*.zip"
+    }
+  ],
+  "unlocks": true,
+  "know": "Unofficial, not supported by CTCaer. Holding Volume Up at start runs a V1 or OLED screen at 90 Hz",
+  "reviewed": "2026-12-30"
+}

@@ -4,6 +4,15 @@
 (() => {
   "use strict";
   const own = {{frame}};
+  // Back from GitHub after signing in to write a comment (talk.js): the session is kept and leaves the address before
+  // anything reads it, the counter first.
+  const given = new URL(location.href).searchParams.get("giscus");
+  if (given) {
+    try { localStorage.setItem("giscus-session", JSON.stringify(given)); } catch { /* Signed in for nothing: reading goes on. */ }
+    const clean = new URL(location.href);
+    clean.searchParams.delete("giscus");
+    history.replaceState(history.state, "", clean);
+  }
   const { body, currentScript: here, documentElement } = document;
   const home = here.getAttribute("src").replace(/frame\.js$/, "");
   const root = own.folder ? (home.endsWith(`/${own.folder}`) ? home.slice(0, -own.folder.length) : `${home}../`) : home;

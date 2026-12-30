@@ -1,21 +1,15 @@
 # Bivouac's website (site/README.md) on GitHub Pages, its source GitHub
 # Actions (Settings › Pages). Made again after each successful daily run (the
-# data changed), at each push to main touching the site, when a sheet's comments
-# change (a discussion titled app/<id>), and on demand. A comment only hidden by a
-# moderator sends no event: it leaves with the next run.
+# data changed), at each push to main touching the site, and on demand.
 name: site
 
 on:
   push:
     branches: [main]
-    paths: [ "site/**", "tools/aside.py", "tools/aside_page.py", "tools/assets.py", "tools/build_site.py", "tools/camp_page.py", "tools/card_page.py", "tools/formats_page.py", "tools/check_site.py", "tools/colours.py", "tools/comments.py", "tools/comments_page.py", "tools/notes.py", "tools/how_page.py", "tools/journal.py", "tools/lists.py", "tools/news_page.py", "tools/once.py", "tools/open_data.py", "tools/own_source.py", "tools/quality.py", "tools/quality_page.py", "tools/relations.py", "tools/relations_page.py", "tools/releases.py", "tools/search_index.py", "tools/share.py", "tools/sheet_page.py", "tools/site_art.py", "tools/site_parts.py", "tools/source.py", "tools/starting.py", "tools/whole.py", "authors.json", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
+    paths: [ "site/**", "tools/announcements.py", "tools/announcements_page.py", "tools/aside.py", "tools/aside_page.py", "tools/assets.py", "tools/build_site.py", "tools/camp_page.py", "tools/card_page.py", "tools/formats_page.py", "tools/check_site.py", "tools/colours.py", "tools/comments.py", "tools/comments_page.py", "tools/notes.py", "tools/how_page.py", "tools/journal.py", "tools/lists.py", "tools/news_page.py", "tools/once.py", "tools/open_data.py", "tools/own_source.py", "tools/picks.py", "tools/picks_page.py", "collections/**", "tools/quality.py", "tools/quality_page.py", "tools/relations.py", "tools/relations_page.py", "tools/releases.py", "tools/search_index.py", "tools/share.py", "tools/sheet_page.py", "tools/site_art.py", "tools/site_parts.py", "tools/source.py", "tools/starting.py", "tools/whole.py", "authors.json", "library/**", ".github/workflows/site.yml", ".github/workflows/site-build.yml" ]
   workflow_run:
     workflows: [daily]
     types: [completed]
-  discussion:
-    types: [created, edited, deleted, transferred, category_changed]
-  discussion_comment:
-    types: [created, edited, deleted]
   workflow_dispatch:
 
 permissions:
@@ -24,7 +18,7 @@ permissions:
 # A run that began goes to its end, and only the latest of those that wait follows: a day of
 # merges, each closer to the next than a build is long, would otherwise publish nothing.
 concurrency:
-  group: site-${{ github.ref }}${{ github.event.discussion && !startsWith(github.event.discussion.title, 'app/') && '-aside' || '' }}
+  group: site-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -33,9 +27,7 @@ jobs:
   # no token, or when it takes too long, the build goes on without them: the next one shows them.
   pictures:
     # After a daily run, only one that succeeded on main.
-    if: >-
-      (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
-      && (!github.event.discussion || startsWith(github.event.discussion.title, 'app/'))
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-slim
     timeout-minutes: 20
     # Holds the one secret, and only for main: ASSETS_PUBLISH_TOKEN, which may start a workflow of
@@ -78,9 +70,7 @@ jobs:
   build:
     needs: pictures
     # Whatever became of the pictures. After a daily run, only one that succeeded on main.
-    if: >-
-      always() && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
-      && (!github.event.discussion || startsWith(github.event.discussion.title, 'app/'))
+    if: always() && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
     permissions:
       contents: read
       pages: read

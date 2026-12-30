@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tdu2-nx2",
+  "name": "TDU2-NX2",
+  "summary": "Plays Test Drive Unlimited 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1512681464,
+    "name": "vFxMz/TDU2-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "TDU2-NX2.nro"
+    }
+  ],
+  "needs": "Your own copy of Test Drive Unlimited 2 (Xbox 360) and its title update 2",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental, made for the Switch 2",
+  "reviewed": "2026-12-30"
+}

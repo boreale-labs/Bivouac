@@ -24,6 +24,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `rest.html` | the part of a sheet written once for every language |
 | `all.html` | every name of a console, for who has no script and for search engines |
 | `assets/once.js`, `assets/sheet.js`, `assets/inflate.js` | what is written once, put in the page's language; the rest of a sheet or an author; what opens it in an old Safari |
+| `takedown.html` | removal and copyright (DMCA) requests: what the site holds, what can be removed, how to ask and how to contest |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality grade, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what changed lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
@@ -34,6 +35,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `formats.html`, `assets/formats.js`, `assets/formats-reader.js`, `assets/formats.css` | the page of the files and the words ([The files and the words](#the-files-and-the-words)): the page, how a file is known by its first bytes, with nothing of the page so that the tests run it, its look. Loaded there only |
 | `aside.html`, `assets/aside.js`, `assets/aside.css` | the pages beside the catalogue: the companions, which run on something else than a console, and the lab ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
+| `picks.html`, `pick.html`, `assets/picks.css` | the collections and each one ([Collections](#collections)) |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter (the authors, a console's homebrews), and the authors of one device |
 | `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from; the old address of a homebrew's own feed (`app/<id>/feed.xml`) goes to its sheet, and a sheet's address in a variant that has none to the one it reads ([Weight](#weight)) |
@@ -92,6 +94,10 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 
 - A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the grade and what changes the device the least are the other orders.
 - What a file for another device is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
+
+## Collections
+
+[`tools/picks_page.py`](../tools/picks_page.py) makes `collections/` and a page for each file of [`collections/`](../docs/collections.md), from the repository, not from the data branch. A card and a page are drawn at the hue of the first homebrew (`picks.css`); the page is a trail, its rows the lists' own with why each was picked. The home page shows three, one for each device first; a console's list names those for it. A homebrew no longer listed is left out, and a collection with none left has no page.
 
 ## Finding by need
 
@@ -194,15 +200,25 @@ The card is a postcard: the capture, before mountains of its icon's hue. The pag
 
 ## Comments
 
-A sheet's comments are the Discussions of Bivouac's repository: everyone reads them on the sheet without an account, and writes on GitHub with one. No server, no third party, nothing to pay, and a visitor's browser asks GitHub for nothing: [`tools/comments.py`](../tools/comments.py) reads the threads when the site is published, [`tools/comments_page.py`](../tools/comments_page.py) writes them into the sheet.
+A sheet's comments are a discussion of Bivouac's repository, shown on the sheet by [giscus](https://giscus.app): everyone reads them without an account, and writes there after signing in with GitHub. Free, no server of ours. The frame comes by itself, when the part nears the screen.
 
-- A sheet's thread is a discussion of the category **General** titled `app/<id>`. The sheet's button opens GitHub's form with both filled in: the thread is made by its first comment. Several threads of one title are read as one; another category or title is left alone.
-- **The author** is told apart by the account: the one that owns the repository the sheet is read from. An organisation writes nothing, so its members have no badge.
-- A comment is shown as the release notes are: no link, picture nor HTML, cut when long, and left out when it speaks of what [the rules](../docs/rules.md) refuse. Its date leads to it on GitHub. A sheet shows its six latest threads, those before in one line that opens.
-- **Moderation** is done on GitHub, on the discussion: delete or edit and the site is published again; hide, and the comment leaves with the next publication (at the latest the daily one). GitHub's own tools block an account.
-- While the repository's Discussions are off (Settings › General › Features), no sheet has the part.
-- A publication that cannot read them leaves the comment part off the sheets, and the next one puts it back.
-- Another use of the Discussions takes its own category, with the same `app/<id>` title: `gather()` of `tools/comments.py` reads the one category it is given, and its query is where reactions are asked for.
+- A sheet's discussion is titled `app/<id>`, in the category **Sheets** (its address `sheets`, of the Announcement format: only the maintainers and giscus open one there). giscus opens it at the first message or reaction. Other uses of the Discussions take their own category.
+- **The author** is told apart by the account that owns the repository the sheet is read from: the frame's theme writes « Author » after their name ([`assets/talk.css`](assets/talk.css), one file for each owner under `assets/talk/`). An organisation writes nothing, so its members have no badge.
+- [`assets/talk.js`](assets/talk.js) builds the frame: no script of giscus.app runs in the page, whose policy only lets that site be framed. giscus.app, and GitHub through it, then see the visit, as any frame's site does. Signing in comes back to the sheet with a session, which `frame.js` keeps in the browser and takes out of the address before the counter reads it.
+- [`giscus.json`](../giscus.json) lets only bivouac.boreale.dev open the repository's discussions.
+- [`tools/comments.py`](../tools/comments.py) asks GitHub for the two ids the frame needs when the site is published. Without Discussions or without the category, no sheet has the part.
+- **To turn it on**: the repository's Discussions (Settings › General › Features), the category, and the [giscus app](https://github.com/apps/giscus) installed on this repository alone; then publish the site.
+- **Moderation** is done on GitHub, on the discussion: what is hidden or deleted leaves the sheet at once.
+
+## Announcements
+
+What the maintainers write in the category **Announcements** of the Discussions, where GitHub lets them alone open one, shows on the site. While there is none, nothing shows.
+
+- **The news page** (`news/#announcements`) has the ten latest, the latest open and the others behind « Earlier announcements ». « React or reply » opens giscus's frame on that discussion, when asked for only; reading needs no account.
+- **The home page** shows the latest one for 30 days, on its way to the news.
+- **Direct**: [`announcements.yml`](../.github/workflows/announcements.yml) writes them in `announcements.json` on the branch `announcements` at each change, and the browser reads that file ([`assets/announcements.js`](assets/announcements.js)): the site is not published again, and one shows a few minutes after it is written.
+- [`tools/announcements.py`](../tools/announcements.py) keeps a few harmless tags of GitHub's rendering and https links: no picture, no table. The title and text are shown as written, in English.
+- **To write one**: Discussions › New discussion › Announcements. **To take it off the site**: close it (it leaves at the daily run, or at once with *Run workflow*), or delete it.
 
 ## Without internet
 

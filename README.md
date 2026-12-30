@@ -15,14 +15,14 @@ An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U, Wi
 [![daily](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml/badge.svg)](https://github.com/boreale-labs/Bivouac/actions/workflows/daily.yml)
 [![license: AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue.svg)](LICENSE)
 
-[Website](https://bivouac.boreale.dev/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality grade](docs/quality.md) · [Popularity](docs/popularity.md) · [Relations](docs/relations.md) · [Formats](docs/format.md) · [Open format of a source](docs/source.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://bivouac.boreale.dev/yours/)
+[Website](https://bivouac.boreale.dev/) · [The table, made every day](https://github.com/boreale-labs/Bivouac/tree/data#readme) · [Rules](docs/rules.md) · [Quality grade](docs/quality.md) · [Popularity](docs/popularity.md) · [Relations](docs/relations.md) · [Formats](docs/format.md) · [Open format of a source](docs/source.md) · [For other programs](docs/interoperability.md) · [Propose, correct or withdraw a homebrew](https://bivouac.boreale.dev/yours/) · [Removal requests (DMCA)](https://bivouac.boreale.dev/takedown/)
 
 > [!NOTE]
 > **Early preview.** The site and the data are public and updated every day. The index is young, and a field can still be added.
 
 The site can also [read your console's memory card](https://bivouac.boreale.dev/card/), a Switch's, a Wii U's, a Wii's, a 3DS's or a PSP's: it says which homebrews are on it, which are behind and what can replace those left alone. The browser reads the card by itself, and nothing of it is sent.
 
-Each sheet has its comments, kept in this repository's [Discussions](https://github.com/boreale-labs/Bivouac/discussions): read on the site without an account, written on GitHub with one, the homebrew's author marked as such ([how](site/README.md#comments)).
+Each sheet has its comments, kept in this repository's [Discussions](https://github.com/boreale-labs/Bivouac/discussions): read on the sheet without an account, written there with a GitHub one, the homebrew's author marked as such ([how](site/README.md#comments)).
 
 ## Use the data
 

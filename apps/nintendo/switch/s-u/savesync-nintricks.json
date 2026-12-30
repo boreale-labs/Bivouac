@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "savesync-nintricks",
+  "name": "SaveSync",
+  "summary": "Syncs game saves between your consoles, through your own server or directly",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1513164082,
+    "name": "NinTricks/sync-saves"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "savesync.nro"
+    }
+  ],
+  "needs": "Your own server on a Linux machine, or a second console nearby",
+  "know": "Its author says it was programmed by an AI with only human review: back up your saves first",
+  "reviewed": "2026-12-30"
+}
