@@ -68,6 +68,13 @@ jobs:
           python3 tools/collect.py out --only "${ids[@]}" || status=$?
           if [ -f out/README.md ]; then cat out/README.md >> "$GITHUB_STEP_SUMMARY"; fi
           exit "$status"
+      # A homebrew a collection gains is looked after, as the last daily run says (docs/collections.md).
+      - name: Look after what the collections gained
+        run: |
+          git diff --quiet HEAD^1 HEAD -- collections && exit 0
+          git fetch --quiet --depth 1 origin data
+          git show FETCH_HEAD:index.json > "$RUNNER_TEMP/index.json"
+          python3 tools/picks.py --added HEAD^1 "$RUNNER_TEMP/index.json"
       # New releases for real, when what looks for them changes: a few of those found are read too.
       - name: Look for new releases
         env:
@@ -104,7 +111,7 @@ jobs:
           fetch-depth: 2
       - id: diff
         run: |
-          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|companions/|lab/|tools/[a-z]+_site\.py$|tools/(aside|aside_page|camp_page|card_page|colours|comments|comments_page|notes|expected|formats_page|how_page|journal|lists|news_page|once|open_data|own_source|quality|quality_page|relations|relations_page|releases|sheet_page|share|search_index|site_art|site_parts|source|starting|whole)\.py$|\.github/workflows/site)'; then
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(site/|library/|collections/|companions/|lab/|tools/[a-z]+_site\.py$|tools/(aside|aside_page|camp_page|card_page|colours|comments|comments_page|notes|expected|formats_page|how_page|journal|lists|news_page|once|open_data|own_source|picks|picks_page|quality|quality_page|relations|relations_page|releases|sheet_page|share|search_index|site_art|site_parts|source|starting|whole)\.py$|\.github/workflows/site)'; then
             echo "site=true" >> "$GITHUB_OUTPUT"
           fi
 

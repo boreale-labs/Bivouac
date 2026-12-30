@@ -9,6 +9,9 @@ import json
 import sys
 from pathlib import Path
 
+import aside
+import picks
+import quality
 import sheets
 
 
@@ -31,7 +34,9 @@ def withdraw(name: str, issue: int, root: Path = sheets.ROOT) -> None:
     if repository not in {entry["repository"] for entry in listed["withdrawn"]}:
         listed["withdrawn"].append({"repository": repository, "issue": issue})
         write(root / "withdrawn.json", listed)
-    used = {text for sheet in sheets.load(root / "apps") for text in sheets.told(sheet)}
+    picks.forget(name, root)
+    used = ({text for sheet in sheets.load(root / "apps") for text in sheets.told(sheet)} | {text for part in aside.PARTS for sheet in aside.load(part, root) for text in aside.told(sheet)}
+            | {text for one in picks.load(root) for text in picks.told(one)} | set(quality.told()))
     for file in sorted((root / "site" / "summaries").glob("*.json")):
         words = json.loads(file.read_text(encoding="utf-8"))
         if set(words) - used:

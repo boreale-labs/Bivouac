@@ -1,0 +1,58 @@
+/* The collections (tools/picks_page.py): a card for each, drawn at its first homebrew's hue, and each one's page, a trail
+   from one homebrew to the next. Loaded after site.css, on these pages, the home page and the consoles' lists. */
+
+/* ---- The drawing of a collection: its own mountains and sun, night or dawn like the page. */
+:is(.coll, .coll-land) {
+  --c: var(--soft, 1);
+  --own-1: oklch(0.21 calc(0.05 * var(--c)) var(--hue)); --own-2: oklch(0.4 calc(0.095 * var(--c)) var(--hue));
+  --own-far: oklch(0.32 calc(0.075 * var(--c)) var(--hue)); --own-near: oklch(0.235 calc(0.055 * var(--c)) var(--hue)); --own-sun: oklch(0.93 0.03 var(--hue)); --own-front: oklch(0.17 calc(0.04 * var(--c)) var(--hue));
+}
+@media (prefers-color-scheme: light) {
+  :is(.coll, .coll-land) { --own-1: oklch(0.87 calc(0.06 * var(--c)) var(--hue)); --own-2: oklch(0.96 calc(0.028 * var(--c)) var(--hue)); --own-far: oklch(0.79 calc(0.075 * var(--c)) var(--hue)); --own-near: oklch(0.64 calc(0.1 * var(--c)) var(--hue)); --own-sun: #fff; --own-front: oklch(0.5 calc(0.09 * var(--c)) var(--hue)); }
+}
+:is(.coll, .coll-land) .coll-art { display: block; width: 100%; height: 100%; background: linear-gradient(var(--own-1), var(--own-2)); }
+:is(.coll, .coll-land) .l-far { fill: var(--own-far); } :is(.coll, .coll-land) .l-near { fill: var(--own-near); } :is(.coll, .coll-land) .l-sun { fill: var(--own-sun); opacity: 0.8; }
+:is(.coll, .coll-land) .l-front { fill: var(--own-front); } :is(.coll, .coll-land) .l-lamp { fill: var(--accent); }
+
+/* ---- The cards. */
+.colls { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.coll a { display: grid; grid-template-rows: auto 1fr; height: 100%; overflow: hidden; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-decoration: none; }
+.coll a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.coll-cover { display: grid; height: 156px; }
+.coll-cover > * { grid-area: 1 / 1; min-height: 0; }
+.coll-icons { position: relative; display: flex; align-self: end; justify-self: start; gap: 8px; padding: 0 18px 14px; }
+.coll-icons .tile { width: 48px; height: 48px; border-radius: 13px; box-shadow: 0 6px 16px rgb(5 11 26 / 0.35); transition: translate 0.25s cubic-bezier(0.3, 0, 0.1, 1); }
+.coll-icons .tile.logo { background: #eef3fb; }
+.coll-said { display: grid; align-content: start; gap: 8px; padding: 18px 20px 20px; }
+.coll-said :is(h2, h3) { font: 600 1.3125rem/1.25 var(--display); letter-spacing: -0.02em; }
+.coll-what { color: var(--muted); text-wrap: pretty; }
+.coll-said small { color: var(--muted); font-size: 0.9375rem; }
+@media (hover: hover) {
+  .coll a:hover { box-shadow: inset 0 0 0 1px var(--muted); }
+  .coll a:hover .tile { translate: 0 -4px; } .coll a:hover .tile:nth-child(even) { transition-delay: 0.04s; }
+}
+@media (prefers-reduced-motion: reduce) { .coll-icons .tile { transition: none; } .coll a:hover .tile { translate: none; } }
+
+.section-head + .colls { margin-top: clamp(20px, 2.4vw, 28px); }
+
+/* ---- A collection's page. */
+.coll-for { color: var(--muted); font-weight: 600; }
+.coll-land { width: calc(100% - var(--gutter-l) - var(--gutter-r)); max-width: 1180px; height: clamp(120px, 18vw, 200px); margin: 8px auto 0; overflow: hidden; border-radius: var(--round); }
+.apps.trail { counter-reset: stop; }
+.apps.trail .app { counter-increment: stop; padding-left: 52px; }
+.apps.trail .app::before { content: counter(stop); position: absolute; top: 30px; left: 0; z-index: 1; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--surface); box-shadow: inset 0 0 0 1px var(--edge); font: 600 0.9375rem var(--display); font-variant-numeric: tabular-nums; }
+/* The path from one stop to the next. */
+.apps.trail .app:not(:last-child)::after { content: ""; position: absolute; top: 66px; bottom: -26px; left: 15px; border-left: 2px dashed var(--edge); }
+.apps.trail .app a::after { inset: 0 -16px 0 44px; }
+.coll-why { position: relative; max-width: 72ch; margin-top: 8px; color: var(--text); font-weight: 500; }
+@media (max-width: 47.5em) {
+  .apps.trail .app { padding-left: 40px; }
+  .apps.trail .app::before { top: 30px; width: 28px; height: 28px; font-size: 0.875rem; }
+  .apps.trail .app:not(:last-child)::after { top: 62px; bottom: -28px; left: 13px; }
+  .apps.trail .app a::after { inset: 0 -12px 0 36px; }
+}
+
+/* ---- Under the title of a console's list: the collections for it. */
+.coll-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.coll-links span { color: var(--muted); }
+.coll-links a { display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; }
