@@ -17,7 +17,11 @@
 .showcase span.app-cover.h-grey { --sky: 0.9 0.012; --far: 0.79 0.015; --near: 0.5 0.02; }
 .showcase span.app-cover::before, .showcase span.app-cover::after { content: ""; position: absolute; inset: 0; mask-size: 100% 100%; mask-repeat: no-repeat; }
 .showcase span.app-cover::before { background: oklch(var(--far) var(--hue, 250)); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath d='M0 118L48 82L92 112L146 70L204 116L254 88L320 122V180H0Z'/%3E%3C/svg%3E"); }
-.showcase span.app-cover::after { background: oklch(var(--near) var(--hue, 250)); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath d='M0 150Q160 138 320 150V180H0ZM22 118l8 17h-4l7 14H11l7-14h-4zM40 130l6 12h-3l5 10H32l5-10h-3zM292 122l8 17h-4l7 14h-22l7-14h-4zM262 147l14-24 14 24z'/%3E%3C/svg%3E"); }
+.showcase span.app-cover::after { background: oklch(var(--near) var(--hue, 250)); mask-image: var(--motif, none), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath d='M0 150Q160 138 320 150V180H0ZM22 118l8 17h-4l7 14H11l7-14h-4zM40 130l6 12h-3l5 10H32l5-10h-3zM302 122l8 17h-4l7 14h-22l7-14h-4z'/%3E%3C/svg%3E"); }
+/* The thing of its category (motifs.py adds them here when the site is built), and its light above. */
+.showcase span.app-cover i { position: absolute; z-index: 1; inset: 0; pointer-events: none; background: var(--motif-lit, none) 0 0 / 100% 100% no-repeat; }
+/* A stand-in already shows that thing: once is enough on a card. */
+.showcase span.app-cover:has(+ .tile.standin) { --motif: none; --motif-lit: none; }
 .showcase .app .tile { position: absolute; top: calc(28.125cqw - 40px); left: calc(50% - 40px); width: 80px; height: 80px; padding: 8px; border-radius: 20px; box-shadow: 0 10px 22px -10px rgb(6 12 28 / 0.65); }
 .showcase .app .tile.logo { padding: 4px; background: #fff; }
 .showcase .app img.app-cover ~ .tile { top: calc(56.25cqw - 36px); left: 16px; width: 52px; height: 52px; padding: 5px; border-radius: 14px; }

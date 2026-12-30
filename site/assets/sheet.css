@@ -39,7 +39,7 @@
 .others li a { display: inline-block; padding: 6px 12px 6px 0; font-weight: 600; }
 .others li span { color: var(--muted); }
 .l-stars { fill: #fff; opacity: 0.55; }
-.l-far { fill: var(--own-far); } .l-near { fill: var(--own-near); } .l-tent { fill: var(--own-tent); } .l-tree { fill: var(--own-tree); }
+.l-far { fill: var(--own-far); } .l-near { fill: var(--own-near); } .l-camp { fill: var(--own-tent); } .l-camp-line { fill: none; stroke: var(--own-tent); } .l-lit { fill: #ffc86a; } .l-lit-line { fill: none; stroke: #ffc86a; } .l-tree { fill: var(--own-tree); }
 .l-ground { fill: var(--bg); }
 
 /* ---- Who it is: the icon stands on the ground, the name beside it. */
