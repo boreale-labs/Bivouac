@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nora2-semi-untethered",
+  "name": "Nora 2 Semi-Untethered",
+  "summary": "Starts kaiHEN from the console alone, through the Nora 2 demo",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "repository": {
+    "id": 1517425916,
+    "name": "gqqcsu/nora2-semi-untethered"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nora2-semi-untethered-v*.zip"
+    }
+  ],
+  "needs": "The Nora 2 demo, a Switch 2 on system 23.0.1 and kaiHEN",
+  "know": "Experimental: its author warns of save corruption and data loss. Back up your saves first.",
+  "reviewed": "2026-12-30"
+}

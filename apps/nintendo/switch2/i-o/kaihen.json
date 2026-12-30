@@ -16,11 +16,11 @@
   "files": [
     {
       "console": "switch2",
-      "file": "kaiHEN-*.zip"
+      "file": "kaihen_*.zip"
     }
   ],
-  "know": "Still in progress. A malicious homebrew could make the console unusable, and fake copies circulate: take it here only.",
-  "reviewed": "2026-12-25",
+  "know": "Still in progress. A malicious homebrew could brick the console: take it here only. Since 1.0.0, loaders other than SmileBASIC 4 may need an update.",
+  "reviewed": "2026-12-30",
   "touches": {
     "read": "94ad64a5ee27e68bcd3e2f5610e97c1947a8873f",
     "changes": [
