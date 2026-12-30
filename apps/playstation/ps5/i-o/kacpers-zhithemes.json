@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kacpers-zhithemes",
+  "name": "Kacpers ZhiThemes",
+  "summary": "Theme manager for the home screen",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1512515179,
+    "name": "KacperFR/ZhiThemes-14xx"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Kacpers-ZhiThemes.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "warns": [
+    "fetches"
+  ],
+  "know": "A port of ZhiThemes for firmware 14.xx, made for 14.23 with ElNino",
+  "reviewed": "2026-12-30"
+}

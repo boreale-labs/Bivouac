@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "omnipad-ce-switch2",
+  "name": "OmniPad CE (Switch 2 fork)",
+  "summary": "Plays on the PS5 with Xbox, 8BitDo, Switch and other controllers",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1516422181,
+    "name": "pv-oliveira/OmniPad-CE"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OmniPad-CE-*-fw14-Switch2.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Fork that adds the Switch 2 Pro Controller by USB cable; its documentation calls this support experimental",
+  "reviewed": "2026-12-30"
+}

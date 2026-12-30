@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fournaise",
+  "name": "Fournaise",
+  "summary": "Stresses the PS4's processor, graphics and memory to check it after a repair",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1510899087,
+    "name": "sharingankid/ps4-stresstest"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "stresstest-slim.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "This file is the Slim package; fat and Pro ones are in the same release, not yet run on those models",
+  "reviewed": "2026-12-30"
+}

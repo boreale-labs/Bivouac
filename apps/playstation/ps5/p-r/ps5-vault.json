@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-vault",
+  "name": "PS5 Vault",
+  "summary": "Browses, deletes and backs up captures and saves from a web page",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "screenshot-sharing",
+    "cloud-storage"
+  ],
+  "repository": {
+    "id": 1513490266,
+    "name": "ssfly33/ps5-vault"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5Vault.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Its pages are in Chinese",
+  "reviewed": "2026-12-30"
+}

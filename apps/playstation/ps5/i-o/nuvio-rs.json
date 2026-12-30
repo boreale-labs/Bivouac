@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nuvio-rs",
+  "name": "Nuvio RS",
+  "summary": "Browses a film library and plays the streams you choose",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1512244421,
+    "name": "mutexfs/nuvio-rs-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Nuvio-RS-PS5-v*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, kstuff and an ELF loader",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-30"
+}

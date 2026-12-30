@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pscloud-ps3",
+  "name": "PS Cloud",
+  "summary": "Opens VK Play Cloud or Yandex cloud gaming in the console's browser, or shows a QR code",
+  "category": "launchers",
+  "repository": {
+    "id": 1513454195,
+    "name": "nespi4ka/pscloud"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "pscloud.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Custom firmware or PS3HEN, and webMAN MOD",
+  "know": "The two services do not run on the PS3 itself: its browser is too old to play them. The app is in Russian",
+  "reviewed": "2026-12-30"
+}

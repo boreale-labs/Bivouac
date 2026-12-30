@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "trophyvault",
+  "name": "TrophyVault",
+  "summary": "Backs up, restores and unlocks the trophies of your games",
+  "category": "saves",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1513703080,
+    "name": "ibmk15uchiha-dev/TrophyVault"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "TrophyVault.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Close the game before changing its trophies, and restore the originals before going online",
+  "reviewed": "2026-12-30"
+}

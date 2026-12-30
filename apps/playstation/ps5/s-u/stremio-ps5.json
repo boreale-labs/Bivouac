@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "stremio-ps5",
+  "name": "Stremio (unofficial PS5 port)",
+  "summary": "Client for Stremio, with your add-ons and library",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1406306920,
+    "name": "Sp9nky/unofficial-stremio-ps5-port"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA77711.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and kstuff",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-30"
+}

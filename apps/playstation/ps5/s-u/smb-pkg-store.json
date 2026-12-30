@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "smb-pkg-store",
+  "name": "SMB PKG Store",
+  "summary": "Installs your own packages from a network share, without copying them first",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1511659892,
+    "name": "solderandshell/ps5-smb-pkg-store"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "smb-pkg-store.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader, pkg-manager and an SMB share",
+  "know": "Its web page has no password: use it only on a network you trust",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "baseps5-framegen",
+  "name": "BasePS5-FrameGen",
+  "summary": "Adds generated frames and picture settings to a game, from a menu in it",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1477541227,
+    "name": "bornaradusin/BasePS5-FrameGen"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "BasePS5-FrameGen.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "The game PPSA38500 01.002.001, your Lossless Scaling 3.2.2.0 Lossless.dll and an ELF loader",
+  "reviewed": "2026-12-30"
+}

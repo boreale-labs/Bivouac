@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "udpfs-wan",
+  "name": "UDPFS v2 for PS2",
+  "summary": "Plays disc images from a server on your network or over the internet",
+  "category": "launchers",
+  "purposes": [
+    "game-mounter",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1490506660,
+    "name": "ramseymcgrath/ps2-udpfs-wan"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "ps2-udpfs-wan-*.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A computer running the project's server, and your own game images",
+  "warns": [
+    "copies"
+  ],
+  "know": "Experimental: back up your memory cards. Tested on a fat PS2, not on slim models",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sims-ps5",
+  "name": "The Sims",
+  "summary": "Plays The Sims with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1514272189,
+    "name": "tibelchior/Sims-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Sims-PS5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Your own copy of The Sims Legacy Collection (Steam)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

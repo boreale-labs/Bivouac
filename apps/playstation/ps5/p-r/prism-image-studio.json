@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "prism-image-studio",
+  "name": "PRISM",
+  "summary": "Makes pictures with Stable Diffusion on the console",
+  "category": "system",
+  "purposes": [
+    "image-generator"
+  ],
+  "repository": {
+    "id": 1512151519,
+    "name": "m7md301/PRISM"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99377.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rind-rush",
+  "name": "Rind Rush",
+  "summary": "Sixty party games for one to four players",
+  "category": "games",
+  "repository": {
+    "id": 1513754131,
+    "name": "roieeedouek/rind-rush"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA91640-title.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "Only tried on firmware 13.60",
+  "reviewed": "2026-12-30"
+}

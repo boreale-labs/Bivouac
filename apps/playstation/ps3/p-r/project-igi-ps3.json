@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "project-igi-ps3",
+  "name": "Project I.G.I. PS3",
+  "summary": "Port of Project I.G.I. to the PS3",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1516519358,
+    "name": "Garyx2018/project-igi-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "igi-ps3-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files of your own PC copy of Project I.G.I.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "morrowind-hd",
+  "name": "Morrowind HD",
+  "summary": "Morrowind on the PS3, powered by the OpenMW engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1514486373,
+    "name": "kevums/Morrowind-HD"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "Morrowind-HD-PS3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The Data Files folder of your own copy of Morrowind Game of the Year Edition",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "httpsense",
+  "name": "HTTPSense",
+  "summary": "Puts the web pages of your payloads behind one HTTPS address with a password",
+  "category": "network",
+  "repository": {
+    "id": 1515869351,
+    "name": "psychowood/ps5-httpsense"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "httpsense.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-30"
+}

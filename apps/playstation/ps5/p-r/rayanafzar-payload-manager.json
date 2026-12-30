@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rayanafzar-payload-manager",
+  "name": "RAYAN AFZAR Payload Manager",
+  "summary": "Stores and starts payloads, with a performance overlay and fan profiles",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher",
+    "fan-control",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1515262416,
+    "name": "RaminEisapoor/RayanAfzar-PS5-Payload-Manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pldmgr.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-30"
+}
