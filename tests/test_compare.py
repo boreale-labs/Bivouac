@@ -105,6 +105,13 @@ class Facts(unittest.TestCase):
 
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
 class Page(Building):
+    def test_a_sheet_leads_there_alone(self):
+        import compare_page
+        lamp, torch, moth = rated("lamp"), rated("torch"), rated("moth", files=[file("wii")])
+        way = compare_page.start(lamp, {"apps": [lamp, torch, moth]}, "../../", {"cmp_do": "Compare"})
+        self.assertIn('href="../../compare/#switch=lamp"', way)
+        self.assertEqual("", compare_page.start(moth, {"apps": [lamp, torch, moth]}, "", {"cmp_do": "Compare"}))
+
     def test_the_page_in_every_language(self):
         import build_site
         import compare_page

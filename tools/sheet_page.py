@@ -13,6 +13,7 @@ from itertools import groupby
 from urllib.parse import quote
 
 import comments_page
+import compare_page
 import formats_page
 import quality
 import sheets
@@ -653,7 +654,7 @@ def near(app: dict, index: dict, language: str, catalog: dict, home: str) -> str
 
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
-TOP = ("trail", "keep", "numbers", "shots", "hand")
+TOP = ("trail", "keep", "numbers", "compare", "shots", "hand")
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     """What a page holds in its own language, for site/sheet.html: what it is, its grade, what to know first, its file, what it does
@@ -683,6 +684,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
     return {
         "trail": trail(app, catalog, home),
         "keep": keep(app, catalog),
+        "compare": compare_page.start(app, index, home, catalog),
         "hand": hand(app, catalog),
         "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + formats_page.learn(app, catalog, home) + figures(app, index, language, catalog),
         "shots": shots(app, site_root(home, language), language, catalog),

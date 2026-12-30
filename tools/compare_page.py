@@ -36,6 +36,15 @@ def way(app: dict, others: list) -> str:
     return max(found, key=lambda one: one.count(","), default="")
 
 
+def start(app: dict, index: dict, home: str, catalog: dict) -> str:
+    """On a sheet: the way to put it beside another, chosen on the page it leads to. For the first of its consoles that has one."""
+    for file in app["files"]:
+        console = file["console"]
+        if any(one["id"] != app["id"] and any(other["console"] == console for other in one["files"]) for one in index["apps"]):
+            return f'<a class="compare-from" href="{home}compare/#{console}={app["id"]}">{art.BESIDE}<span>{catalog["cmp_do"]}</span></a>'
+    return ""
+
+
 def page(index: dict, language: str, catalog: dict) -> dict:
     words = {key: catalog[key] for key in WORDS}
     words |= {f"rule_q_{rule}": catalog[f"rule_q_{rule}"] for rule in RULES}

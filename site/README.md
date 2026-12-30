@@ -181,7 +181,7 @@ The card is a postcard: the capture, before mountains of its icon's hue. The pag
 
 ## Comparing
 
-`compare/` puts two or three homebrews of one console side by side. A sheet leads there from those like it and from what can take its place, a list from its "Compare side by side" button.
+`compare/` puts two or three homebrews of one console side by side. A sheet leads there from a row under its download, with itself already chosen (it comes with the rest of the sheet, `TOP` in `tools/sheet_page.py`: it needs a script, as the page does), and with a second one from those like it and from what can take its place. A list leads there from its "Compare side by side" button.
 
 - **It names no winner.** It says what sets them apart, always in the same order: what each changes on the console, its grade, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
 - **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A grade an unknown answer may move is said to be so. A documented risk is in the table and sets nobody behind; none does not mean no risk, and the page says it.
