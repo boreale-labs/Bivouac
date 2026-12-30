@@ -20,6 +20,7 @@ from urllib.parse import unquote, urlparse
 import aside  # noqa: I001
 import assets
 import build_site  # noqa: I001  (it finds library/boreale-site)
+import announcements_page
 import boreale_site as boreale
 from boreale_site import check
 import open_data
@@ -101,6 +102,15 @@ def answered(errors: list) -> list:
     return [error for error in errors if not ANSWERED.match(error)]
 
 
+# The home page and the news also read the announcements (assets/announcements.js): that host, there, and nothing more.
+ANNOUNCED = re.compile(rf"^([\w-]+/)?(news/)?index\.html: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(announcements_page.HOST)}, not ")
+
+
+def announced(errors: list) -> list:
+    """The errors, without those of a page that shows the announcements for the host they come from."""
+    return [error for error in errors if not ANNOUNCED.match(error)]
+
+
 # The pictures are served apart (docs/assets.md). The one other thing a page may show from elsewhere is a game's cover,
 # which is not ours to copy: from IGDB or Steam through wsrv.nl, as Atlas draws them.
 COVER = re.compile(r": loads https://wsrv\.nl/\?url=https%3A%2F%2F(images\.igdb\.com|shared\.fastly\.steamstatic\.com)%2F[^ &]+&w=144&h=192&fit=cover&output=webp&q=75 from another site$")
@@ -174,7 +184,7 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found = answered(misled(out, apart(counted(found)) + whole_ones.result()))
+        found = answered(announced(misled(out, apart(counted(found)) + whole_ones.result())))
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
     warnings += long

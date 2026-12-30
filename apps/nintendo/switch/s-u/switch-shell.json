@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-shell",
+  "name": "Switch Shell",
+  "summary": "SSH terminal and SFTP client with several sessions at once",
+  "category": "network",
+  "purposes": [
+    "remote-shell",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1482120613,
+    "name": "TrueBad0ur/switch-shell"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-shell.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

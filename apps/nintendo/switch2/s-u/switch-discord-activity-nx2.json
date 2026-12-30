@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "switch-discord-activity-nx2",
+  "name": "Switch Discord Activity for Switch 2",
+  "summary": "Shows on Discord the game you are playing, without a computer",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1504251137,
+    "name": "Pyro1992/switch2-discord-activity"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "switch-discord-activity-switch2-v*.zip"
+    }
+  ],
+  "needs": "A Discord account",
+  "know": "The overlay is experimental and needs Ultrahand for Switch 2",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "artemis-444",
+  "name": "Artemis-444",
+  "summary": "Plays a computer's games over the network with Sunshine, with full-colour 4:4:4 video",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1498206570,
+    "name": "kingtacos/Artemis-444"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Artemis-444.nro"
+    }
+  ],
+  "needs": "A computer running Sunshine",
+  "know": "4:4:4 needs its modified Sunshine shaders on the computer. Its author says nobody else has tested it",
+  "reviewed": "2026-12-30"
+}

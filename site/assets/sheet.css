@@ -388,6 +388,9 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .instead li:first-child { border-top: 0; }
 .instead .left-too { flex: 1 1 100%; margin: 0 0 6px; color: var(--text); font-weight: 500; }
 .instead small { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; color: var(--muted); font-size: 0.9375rem; }
+.in-colls { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.in-colls span { color: var(--muted); }
+.in-colls a { display: inline-flex; align-items: center; min-height: 32px; color: var(--text); font-weight: 600; }
 .fork-of { color: var(--muted); }
 .fork-of strong { color: var(--text); font-weight: 600; }
 .fork-of strong::after { content: " ·"; color: var(--muted); font-weight: 400; }

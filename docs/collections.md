@@ -50,8 +50,11 @@ Boréale's apps included.
 
 ## Afterwards
 
+The sheet of a homebrew leads to the collections that picked it.
+
 A homebrew archived after it was picked does not break anything: its line says it is no longer
-maintained, and a person replaces it when there is a better one. One whose repository is gone is
+maintained, and a person replaces it when there is a better one. The run that first finds it
+archived, unmaintained or gone says so in the `data-alert` issue, with the collections to look at. One whose repository is gone is
 left out of the page. One [withdrawn](rules.md) by its author is taken out of the file by
 `tools/withdraw.py`, and a collection left with fewer than two goes with it. A page whose
 homebrews are all gone is not built.

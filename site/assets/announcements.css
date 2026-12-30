@@ -1,0 +1,24 @@
+/* The announcements (site/README.md, "Announcements"): the home page's and the news'. */
+:is(#announcement, #announcements)[hidden] { display: none; }
+.ann-latest.section { padding-block: 24px 0; }
+.ann-card { display: grid; justify-items: start; gap: 8px; padding: clamp(18px, 2.4vw, 30px); border: 1px solid var(--edge); border-inline-start: 4px solid var(--link); border-radius: var(--round-card); background: var(--surface); }
+.ann-kind { color: var(--link); font-weight: 600; font-size: 0.875rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.ann-card h2 { max-width: 40ch; margin: 0; font: 600 clamp(1.375rem, 2.2vw, 1.75rem)/1.25 var(--display); letter-spacing: -0.025em; overflow-wrap: anywhere; }
+.ann-card h2 a { color: inherit; text-decoration: none; }
+@media (hover: hover) { .ann-card h2 a:hover { text-decoration: underline; } }
+.ann-when { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--muted); font-size: 0.9375rem; }
+.ann-first { display: -webkit-box; max-width: 76ch; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; }
+.ann-card .button { margin-top: 4px; }
+.ann-list { display: grid; gap: 16px; max-width: 860px; min-width: 0; }
+.ann-post { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: clamp(18px, 2.4vw, 30px); border-radius: var(--round-card); background: var(--surface); scroll-margin-top: 16px; }
+.ann-post h3 { font: 600 clamp(1.25rem, 2vw, 1.5rem)/1.3 var(--display); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.ann-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; overflow-wrap: anywhere; }
+.ann-body :is(h3, h4) { margin-top: 6px; font: 600 1.0625rem/1.35 var(--display); }
+.ann-body :is(ul, ol) { display: grid; gap: 4px; margin: 0; padding-inline-start: 1.4em; }
+.ann-body blockquote { margin: 0; padding-inline-start: 14px; border-inline-start: 3px solid var(--line); color: var(--muted); }
+.ann-body pre { max-width: 100%; margin: 0; padding: 12px 14px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; overflow-wrap: normal; }
+.ann-post .actions { align-items: center; margin-top: 6px; }
+.ann-there { display: inline-block; min-height: 24px; }
+.ann-older > summary { min-height: 44px; padding: 10px 0; font-weight: 600; cursor: pointer; }
+.ann-older > .ann-post { margin-top: 12px; }
+.ann-post .talk iframe { width: 100%; min-height: 160px; border: 0; color-scheme: auto; }

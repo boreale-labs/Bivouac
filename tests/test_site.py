@@ -745,9 +745,9 @@ class Site(Building):
         for path in ("app/lamp/index.html", "index.html", "camp/index.html"):
             policy = re.search(r'Content-Security-Policy" content="([^"]+)"', (out / path).read_text(encoding="utf-8"))[1]
             self.assertIn("img-src 'self' data: assets.bivouac.boreale.dev https://wsrv.nl;", policy, path)
-            # A sheet also reads the answers of "Works for me" (assets/works.js).
-            answers = " https://raw.githubusercontent.com" if path.startswith("app/") else ""
-            self.assertIn(f"connect-src 'self' https://gateway.umami.is{answers};", policy, path)
+            # The home page also reads the announcements (assets/announcements.js), a sheet the answers of "Works for me" (assets/works.js).
+            read = " https://raw.githubusercontent.com" if path == "index.html" or path.startswith("app/") else ""
+            self.assertIn(f"connect-src 'self' https://gateway.umami.is{read};", policy, path)
         self.assertIn('data-assets="https://assets.bivouac.boreale.dev/"', (out / "index.html").read_text(encoding="utf-8"))
         self.assertIn('"assets":"https://assets.bivouac.boreale.dev/"', (out / "frame.js").read_text(encoding="utf-8"))
         for script in ("sw.js", "assets/offline.js"):

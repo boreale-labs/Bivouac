@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gambonanza-nx",
+  "name": "Gambonanza",
+  "summary": "Plays the Android version of Gambonanza on the console, from the user's own APK",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1494667298,
+    "name": "lucarchives/Gambonanza-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Gambonanza-NX-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Gambonanza (Android)",
+  "warns": [
+    "game"
+  ],
+  "know": "Needs the APK of version 1.5.7. Start it by holding R on a game, not from the album. The new touch controls are not fully tested",
+  "reviewed": "2026-12-30"
+}

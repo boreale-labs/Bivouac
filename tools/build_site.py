@@ -36,6 +36,7 @@ import camp_page  # noqa: E402
 import card_page  # noqa: E402
 import comments  # noqa: E402
 import comments_page  # noqa: E402
+import announcements_page  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
@@ -158,7 +159,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
         "new": by_console(apps, language, catalog, known, home),
         "needs": needs(apps, language, catalog, home), "mine": attribute(catalog["mine_new"]),
         "start": landscape.rows((catalog[f"start_{key}"], catalog[f"start_{key}_text"]) for key in ("open", "cost")),
-        "answers": how_page.answers(catalog),
+        "answers": how_page.answers(catalog), "announcement": announcements_page.latest(catalog, home),
     }
 
 
@@ -309,7 +310,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
 
 
 # The looks a page has of its own, after the site's.
-STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks"), "apps": ("home",), "camp": ("camp",), "news": ("camp",), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks"), "sheet": ("sheet",), "archived": ("home",), "aside": ("aside",), "sky": ("sky",)}
+STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks"), "sheet": ("sheet",), "archived": ("home",), "aside": ("aside",), "sky": ("sky",)}
 
 
 # What a slim page loads in one file, slim.css, in this order.
@@ -319,6 +320,10 @@ SLIM_STYLES = ("boreale", "landscape", "site", "search", "sheet")
 @functools.lru_cache(maxsize=None)
 def template(name: str) -> str:
     return (SITE / name).read_text(encoding="utf-8") if (SITE / name).exists() else ""
+
+
+# The pages that show the announcements: what their policy may reach for it, and their scripts.
+ANNOUNCING = {"home": "", "news": " frame-src https://giscus.app;"}
 
 
 def frame(site: boreale.Site, versions: dict, page: str, path: str, language: str, catalog: dict, values: dict, title: str, description: str) -> str:
@@ -335,8 +340,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     image = values.get("share_image") or (share.card(f"{site.url}assets/social/{language}.jpg") if slim else site.share_image(language, catalog["title_home"]))
     own = {
         **values, "assets": site_parts.ASSETS, "assets_host": urlparse(site_parts.ASSETS).netloc, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root,
-        # A sheet alone reads the answers of "Works for me" (assets/works.js).
-        "answers": f" {works_page.HOST}" if page == "sheet" else "", "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
+        "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": image,
         "indexing": indexing, "theme": landscape.theme(root if page in ("home", "lost") else None),
@@ -345,7 +349,9 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         # What was asked for, before lang.js leads to the same page in the visitor's language.
         # lost.js is told which variants read another language's sheets (SHARED), by their folders.
         "before": f'<script src="{root}assets/lost.js" data-shared="{" ".join(f"{folder(code)[:-1]}={folder(near)[:-1]}" for code, near in SHARED.items())}"></script>\n' if lost and not folder(language) else "",
-        "extra": values.get("extra", ""), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
+        # A sheet reads the answers of "Works for me" (assets/works.js), a page of ANNOUNCING the announcements.
+        "answers": f" {works_page.HOST}" if page == "sheet" else f" {announcements_page.HOST}" if page in ANNOUNCING else "", "framed": ANNOUNCING.get(page, ""),
+        "extra": values.get("extra", "") + "".join(f'\n<script src="{root}assets/{name}.js" defer></script>' for name in (["talk", "announcements"] if page == "news" else ["announcements"] if page == "home" else [])), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
     }

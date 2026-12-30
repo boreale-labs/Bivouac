@@ -223,6 +223,16 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 - The form's free text is not copied to the sheet: each answer leads to GitHub.
 - **Moderation**: delete the discussion and it leaves within minutes; close it and it leaves with the daily run.
 
+## Announcements
+
+What the maintainers write in the category **Announcements** of the Discussions, where GitHub lets them alone open one, shows on the site. While there is none, nothing shows.
+
+- **The news page** (`news/#announcements`) has the ten latest, the latest open and the others behind « Earlier announcements ». « React or reply » opens giscus's frame on that discussion, when asked for only; reading needs no account.
+- **The home page** shows the latest one for 30 days, on its way to the news.
+- **Direct**: [`announcements.yml`](../.github/workflows/announcements.yml) writes them in `announcements.json` on the branch `announcements` at each change, and the browser reads that file ([`assets/announcements.js`](assets/announcements.js)): the site is not published again, and one shows a few minutes after it is written.
+- [`tools/announcements.py`](../tools/announcements.py) keeps a few harmless tags of GitHub's rendering and https links: no picture, no table. The title and text are shown as written, in English.
+- **To write one**: Discussions › New discussion › Announcements. **To take it off the site**: close it (it leaves at the daily run, or at once with *Run workflow*), or delete it.
+
 ## Without internet
 
 A visitor's camp opens without internet, with the sheets they have opened: the console is often far from the Wi-Fi, and the answer needed there is what a homebrew is, its version and its risks.

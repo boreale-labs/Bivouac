@@ -272,6 +272,17 @@ class Collect(unittest.TestCase):
             path.write_text(json.dumps({"schema": 2, "apps": [{"id": "lamp"}]}))
             self.assertEqual(collect.previous(Path(folder)), {})
 
+    def test_a_run_after_an_index_written_before_the_archive(self):
+        with tempfile.TemporaryDirectory() as name:
+            folder = Path(name)
+            self.run_main(folder, [SHEET])
+            path = folder / "last" / "index.json"
+            index = json.loads(path.read_text(encoding="utf-8"))
+            del index["archived"]                                               # The same schema: the key was added to it.
+            path.write_text(json.dumps(index), encoding="utf-8")
+            index = self.run_main(folder, [SHEET])[1]
+            self.assertEqual(([one["id"] for one in index["apps"]], index["archived"]), (["lamp"], []))
+
     def test_a_sheet_its_author_withdrew_is_left_out_at_once(self):
         for asked, read in (({}, ["someone/lamp"]), ({"lamp": 12}, [])):
             with tempfile.TemporaryDirectory() as folder, mock.patch("sys.argv", ["collect.py", folder + "/out"]), \

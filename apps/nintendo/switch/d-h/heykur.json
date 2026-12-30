@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "heykur",
+  "name": "HeyKur",
+  "summary": "Installs the user's own packages in batch from a list on a USB drive",
+  "category": "files",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1516329198,
+    "name": "heyaliriza/heykur"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "toplu-yukleyici.nro"
+    }
+  ],
+  "needs": "A USB drive with a dock or an OTG adapter",
+  "know": "The app is in Turkish. It is in development, and version 0.9.4 has not yet been tried on a real console",
+  "reviewed": "2026-12-30"
+}

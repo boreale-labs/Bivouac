@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "supermariowar-nx-brendongl",
+  "name": "Super Mario War NX",
+  "summary": "Fights for several players in the style of Super Mario Bros., made by fans",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1428442438,
+    "name": "brendongl/supermariowar-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SuperMarioWar-NX-v*.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Up to four players on one console; there is no online play",
+  "reviewed": "2026-12-30"
+}
