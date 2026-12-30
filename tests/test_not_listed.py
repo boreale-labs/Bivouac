@@ -14,7 +14,7 @@ LIBRARY = ROOT / "library" / "boreale-site"
 sys.path.insert(0, str(LIBRARY))
 
 ENTRY = {"id": "closed", "name": "Closed", "author": "someone", "repository": 1, "consoles": ["ps4"],
-         "why": "no-source", "summary": "Does a thing.", "unlocks": True, "shop": False, "read": "2026-12-30"}
+         "why": "no-source", "summary": "Does a thing.", "unlocks": True, "shop": False, "stated": True, "read": "2026-12-30"}
 LEFT = [{"repository": 1, "why": "no-source"}]
 
 
@@ -29,6 +29,14 @@ class TheFile(unittest.TestCase):
         self.assertTrue(not_listed.problems([ENTRY], {1}, LEFT))
         self.assertTrue(not_listed.problems([ENTRY], set(), [{"repository": 1, "why": "rules"}]))
         self.assertTrue(not_listed.problems([{**ENTRY, "url": "x"}], set(), LEFT))
+
+    @unittest.skipUnless((LIBRARY / "boreale_site").is_dir(), "library/boreale-site is not checked out")
+    def test_only_an_author_who_says_it_is_said_to_keep_the_source(self):
+        catalog = json.loads((ROOT / "site" / "i18n" / "en-US.json").read_text(encoding="utf-8"))
+        self.assertIn(catalog["out_why"], not_listed.card(ENTRY, "en-US", catalog, {}))
+        silent = not_listed.card({**ENTRY, "stated": False}, "en-US", catalog, {})
+        self.assertIn(catalog["out_repo"], silent)
+        self.assertNotIn(catalog["out_why"], silent)
 
     @unittest.skipUnless((LIBRARY / "boreale_site").is_dir(), "library/boreale-site is not checked out")
     def test_the_page_links_to_nothing(self):

@@ -29,13 +29,14 @@ A tool accepted for its main use can stay when it can also do something refused:
 
 ## Named, not listed
 
-Some homebrew is well known and its source code is not public. It has no sheet. It can be named on [a page of its own](https://bivouac.boreale.dev/not-listed/), and by the search, so that who looks for it learns why it is not there ([`not-listed.json`](../not-listed.json)):
+Some homebrew is published without its source code. It has no sheet. It can be named on [a page of its own](https://bivouac.boreale.dev/not-listed/), and by the search, so that who looks for it learns why it is not there ([`not-listed.json`](../not-listed.json)):
 
+- **Say only what is known.** When the author writes that the source is not public, the page says so (`stated`). Otherwise it says that the repository holds no source code, and that the code may be public elsewhere. A project whose own pages point to its source is not named there.
 - **Only for that reason.** What is refused for what it holds or does (keys, firmware, sigpatches, tickets, copied games, shops of them, malware) is not named: a name is enough to find it. So is a program whose source is closed and that comes with the address of such a shop, unless the maintainer decides otherwise for one that many people look for: its entry then says it (`shop`), and never gives the address. DBI is the only one (decision of 2026-12-30).
 - **No link**: not to the project, not to a file, not to a proof. The entry has a name, its author, a device, what it does and the day its repository was read.
 - **A warning first**: nobody can check what it does. One that unlocks a console says so too.
 - **A person opens its repository first.** It is in no list, count or comparison, and no app reads it.
-- An author who asks is removed, as from the index.
+- An author who asks is removed, as from the index. The page links to [how to say that something is wrong](https://bivouac.boreale.dev/takedown/#wrong).
 
 ## A port of a commercial game
 

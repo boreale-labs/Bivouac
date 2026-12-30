@@ -499,7 +499,7 @@ def in_language(language: str) -> None:
         write("aside", f"{part}/", lambda home: aside_page.page(index, part, language, catalog, words, home), f'{catalog[f"{key}_title"]} · Bivouac', catalog[f"{key}_lede"])   # noqa: B023
     for console in aside_page.served(index):
         write("aside", f"companions/{console}/", lambda home: aside_page.device_page(index, console, language, catalog, words, home), f'{CONSOLES[console]} · {catalog["mates_title"]} · Bivouac', catalog["mates_lede"])   # noqa: B023
-    write("notlisted", "not-listed/", lambda home: not_listed.page(language, catalog, words), f'{catalog["out_title"]} · Bivouac', catalog["out_lede"])
+    write("notlisted", "not-listed/", lambda home: not_listed.page(language, catalog, words, home), f'{catalog["out_title"]} · Bivouac', catalog["out_lede"])
     root = lambda home: site_parts.site_root(home, language)   # noqa: E731
     write("picks", "collections/", lambda home: picks_page.all_page(index, language, catalog, words, home, root(home)), f'{catalog["picks_title"]} · Bivouac', catalog["picks_lede"])
     for held in picks_page.shown(index):
