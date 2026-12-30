@@ -66,6 +66,11 @@ UNLOCKING = ("bootloader", "custom-firmware", "exploit-launcher", "homebrew-enab
 # What a sheet warns of before its download, in the site's own words (site/i18n/, `warns_*`): what it may fetch, read or
 # hold that belongs to others. No app installs the file of such a homebrew.
 WARNS = ("game", "copies", "emulates", "fetches", "firmware", "keys", "borrowed", "others", "discs", "sources", "channels")
+# A game whose `needs` names the game's own files asks for the user's copy of it: it says `game`, or one of the warns that
+# already say whose files they are. What is free to get is no one's copy to bring.
+OWN_COPY = re.compile(r"\b(?:data |original game's )?files? (?:of|from) (?!a solarus)|\b(?:data files|your (?:own )?(?:pc )?copy)\b", re.IGNORECASE)
+FREE = re.compile(r"\bfree\b|its page links to", re.IGNORECASE)
+COPIED = ("game", "copies", "discs", "borrowed")
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.
@@ -253,6 +258,10 @@ def problems(name: str, sheet: dict) -> list[str]:
         wrong.append("`unlocks` is true or absent")
     if "warns" in sheet and not warned(sheet["warns"]):
         wrong.append(f"`warns` is a list of {', '.join(WARNS)}, each once")
+    needs = sheet.get("needs")
+    if (sheet["category"] == "games" and isinstance(needs, str) and OWN_COPY.search(needs) and not FREE.search(needs)
+            and not any(kind in COPIED for kind in sheet.get("warns") or [])):
+        wrong.append("`warns` must say `game`: its `needs` asks for a game's own files")
     purposes = sheet.get("purposes")
     if "unlocks" not in sheet and isinstance(purposes, list) and any(purpose in UNLOCKING for purpose in purposes):
         wrong.append("`unlocks` is missing: what its `purposes` say needs the warning on its sheet")

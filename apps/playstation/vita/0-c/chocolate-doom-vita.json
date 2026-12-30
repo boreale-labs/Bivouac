@@ -19,6 +19,9 @@
     }
   ],
   "needs": "The data files of Doom",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f6f460bfa0130c691099e11f48ff1cdc6632c2ce",

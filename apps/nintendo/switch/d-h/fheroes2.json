@@ -27,6 +27,9 @@
     }
   ],
   "needs": "The data files of the game or of its demo",
+  "warns": [
+    "game"
+  ],
   "features": [
     "High-resolution graphics and an improved interface",
     "Stronger computer opponents and many fixes",

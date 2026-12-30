@@ -19,6 +19,9 @@
     }
   ],
   "needs": "The data files of Doom",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Runs large mods, such as Brutal Doom",
     "Vulkan or OpenGL display"

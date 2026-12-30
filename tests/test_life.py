@@ -98,6 +98,18 @@ class Pictures(unittest.TestCase):
         # Another picture was chosen since: the old one goes.
         self.assertIsNone(self.make({"logo": "b.png"}, None, made))
 
+    def test_a_toolkit_s_default_icon_is_no_icon(self):
+        for number, template in enumerate(pictures.TEMPLATES):
+            path = self.out.parent / f"template-{number}.png"
+            pictures.Image.frombytes("RGB", (8, 8), template).resize((256, 256), pictures.Image.NEAREST).save(path)
+            self.assertIsNone(self.make({}, path.read_bytes()), number)
+        # One the last run published goes too, when its program is not opened again.
+        old = self.out.parent / "template-0.png"
+        (self.last / "pictures/lamp").mkdir(parents=True)
+        pictures.icon(old.read_bytes(), self.last / "pictures/lamp/icon.webp")
+        self.assertIsNone(self.make({}, None, {"icon": {"file": "pictures/lamp/icon.webp", "source": None, "hue": 20}}))
+        self.assertIsNotNone(self.make({}, self.red))
+
     def test_a_capture_says_where_when_and_which_version(self):
         shot = self.make({"shots": [{"path": "a b.png", "version": "v1"}]}, answer=self.red, days={"a b.png": "2026-05-02"})["shots"][0]
         self.assertEqual((shot["source"], shot["page"], shot["by"], shot["version"], shot["taken"]),

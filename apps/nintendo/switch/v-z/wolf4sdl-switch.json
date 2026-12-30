@@ -18,6 +18,9 @@
     }
   ],
   "needs": "The data files of Wolfenstein 3D",
+  "warns": [
+    "game"
+  ],
   "know": "The sound crackles.",
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/keeganatorr/Wolf4SDL-Switch#readme",

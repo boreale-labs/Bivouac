@@ -20,6 +20,9 @@
     }
   ],
   "needs": "The files of the game",
+  "warns": [
+    "game"
+  ],
   "know": "The release has another file for OpenArena, a free game. The release has a version for the Homebrew Launcher too.",
   "reviewed": "2026-12-25",
   "touches": {

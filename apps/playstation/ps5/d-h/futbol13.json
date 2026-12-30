@@ -22,6 +22,9 @@
     }
   ],
   "needs": "ShadowMountPlus, kstuff and your own PC copy of the game",
+  "warns": [
+    "game"
+  ],
   "know": "It runs your own copy of the game, which it does not provide.",
   "features": [
     "Installs the game without changing your copy",

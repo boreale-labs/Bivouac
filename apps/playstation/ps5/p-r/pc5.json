@@ -3,7 +3,7 @@
   "id": "pc5",
   "name": "PC5",
   "summary": "Runs the PC games you own on the PS5",
-  "category": "emulators",
+  "category": "launchers",
   "purposes": [
     "windows-games"
   ],
@@ -19,6 +19,9 @@
     }
   ],
   "needs": "ShadowMountPlus",
+  "warns": [
+    "game"
+  ],
   "know": "The project provides no games and downloads none.",
   "features": [
     "Installs games from a USB drive",

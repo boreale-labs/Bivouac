@@ -22,6 +22,9 @@
     }
   ],
   "needs": "ShadowMountPlus, kstuff and the .jar file of your copy of the game",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Picture in 4K, in the original proportions",
     "Vibration, and settings for the speed and the brightness"

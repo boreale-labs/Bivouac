@@ -115,8 +115,45 @@ def hue(image) -> int | None:
     return 10 * max(range(36), key=lambda i: wheel[i - 1] + 2 * wheel[i] + wheel[(i + 1) % 36])
 
 
-def icon(data: bytes, path: Path) -> int | None:
-    """Writes the icon, square, and gives its hue."""
+# The icons a toolkit gives a program whose author drew none, as 8×8 RGB pictures: they say nothing about the program,
+# so Bivouac's own tile stands in their place.
+TEMPLATES = tuple(bytes.fromhex(picture) for picture in (
+    # devkitPro, 3DS
+    "2121210000000000000000000000000000000000001d1d1d000000000000b0ededacf6f9b6fafab1edee000000000000"
+    "00000000000029c8f20fcbfd60e5fd30c9f300000022222211111111111124404720424a20424a244047111111111111"
+    "c23232c64646c33232c23232c23232c33232c33536c33232d11615e88e8e97435226b4e225b4e2964251e06866d21a19"
+    "cf0b0adc51508b495b03c5fc02c5fd8b495ad11312cd0100cc1a19d0110fcd0706ce1111ce1111cd0706cd0100cc1a19",
+    # libnx, Switch
+    "ced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5de"
+    "cad1db9fa6b28086928187938187938086929ea4b1cad1dbbbc2cc585c6d4246537578818d8f964347535b5f6fbbc1cc"
+    "bdc3ce6c70815458686569786366765457686b6f7fbdc3cecbd2dbadb4bf9ba1ad9ba1ad9ba1ad9ba1adadb3bfcbd2db"
+    "ced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5deced5de",
+    # devkitPro, DS
+    "abababb9b9b9789ba0779ba47399a384a1a5b9b9b99b9b9bb0b5b5e4efee60a4c84284bd4284bd87bed1e5eeeeb0b5b4"
+    "aeb4b3e0eeea5ba0c54284bd5199b783bdc6e1edebaeb5b3cacacaeeefe6b1d7dea8d3dbacd3dbb8d6daf9f9f9bbbbbb"
+    "cbcbcbeeece4b7dbe0b7dce4b4d9e3cde5e6e3f0eea7b1b0a7b1b0c9e3e160a4c84284bc6298c693c5d5dfece9adb4b2"
+    "adb4b2e0edea5ba0c4468abb5ea3b983bdc7eaf1efb7b8b7a0a6a5b7b8b873989f749aa37197a07e9aa0b9b9b99b9b9b",
+    # BlocksDS, DS
+    "a4a4a4dadadab8b4bbaba4afa49baab8b4bbdadadaa4a4a4cbcbcbd1d1d195859e47285b26053f8d7d99d1d1d1cbcbcb"
+    "cbcbcbd2d2d28e7c992d0b45482a5a9a90a1d1d1d1cbcbcbcdcdcde1e1e1e1e1e1cfcfd0dddcdde1e0e0e0e0e0c1c9bd"
+    "b2b2b2b6b6b6c3c3c3b3b3b3bebdbebcbcbcb6b6b6a9aea7b8b8b8a9a9a97b69872d0b464e3160756380b5b5b5b7b7b7"
+    "cacacac6c6c67b69874e316134114b715f7dc0c0c0cacacaa0a0a0cececea5a2a88e86938b819199959cc0c0c0a0a0a0",
+    # PSL1GHT, PS3
+    "fffffffffffffffffffcf7eef6efe0fbf9f6ffffffffffffffffffffffffffffffe4d57bfce869e8dac1ffffffffffff"
+    "fffffffffffffefefee4d7a4eadb95eeeae3ffffffffffffb6b6b6dcdcdcfffffff0f0f0dfdfdfb6b6b6eeeeeeebebeb"
+    "878787989898e3e3e3d6d6d6b4b4b4a5a5a5a0a0a0888888cbcbcbe5e5e5c7c7c7c2c2c2dbdbdbcacacaf6f6f6f6f6f6"
+    "ffffffffffffefefef959596cccccce6e6e6e5e5e5e6e6e6ffffffffffffffffffffffffffffffffffffffffffffffff",
+    # Visual Studio, Xbox One
+    "9b9b9b4242423c3c3c3c3c3c3c3c3c3c3c3c4242429b9b9b424242545454060606000000000000060606545454424242"
+    "3c3c3c0606065454540606060606065454540606063c3c3c3c3c3c0000000606065454545454540606060000003c3c3c"
+    "3c3c3c0000000606065454545454540606060000003c3c3c3c3c3c0606065454540606060606065454540606063c3c3c"
+    "4242425454540606060000000000000606065454544242429b9b9b4242423c3c3c3c3c3c3c3c3c3c3c3c4242429b9b9b",
+))
+NEAR_TEMPLATE = 5      # the mean difference of a byte, out of 255, under which a picture is that one
+
+
+def squared(data: bytes):
+    """The icon a picture makes: cropped to what it draws, square, at the size it is written."""
     image = opened(data)
     if box := image.getchannel("A").getbbox():
         image = image.crop(box)
@@ -126,7 +163,19 @@ def icon(data: bytes, path: Path) -> int | None:
     side = max(image.size)
     square = Image.new("RGBA", (side, side))
     square.paste(image, ((side - image.width) // 2, (side - image.height) // 2))
-    square = square.resize((ICON, ICON), Image.LANCZOS)
+    return square.resize((ICON, ICON), Image.LANCZOS)
+
+
+def template(data: bytes) -> bool:
+    """Whether a picture is a toolkit's default icon."""
+    square = squared(data)
+    flat = Image.alpha_composite(Image.new("RGBA", square.size, "black"), square).convert("RGB").resize((8, 8), Image.BOX).tobytes()
+    return any(sum(abs(a - b) for a, b in zip(flat, one)) < NEAR_TEMPLATE * len(one) for one in TEMPLATES)
+
+
+def icon(data: bytes, path: Path) -> int | None:
+    """Writes the icon, square, and gives its hue."""
+    square = squared(data)
     path.parent.mkdir(parents=True, exist_ok=True)
     square.save(path, "WEBP", quality=84, method=6)
     return hue(square)
@@ -219,10 +268,14 @@ def make(sheet: dict, app: dict, carried: bytes | None, commit: str | None, out:
         source = logo or None                                # None: the program's own.
         old = kept.get("icon")
         try:
+            if data and template(data):
+                data, old = None, None
             chosen = {"file": f"{folder}/icon.webp", "source": source, "hue": icon(data, out / folder / "icon.webp")} if data else None
         except (OSError, ValueError, Image.DecompressionBombError):
             chosen = None
-        chosen = chosen or (again(old) if old and old.get("source") == source else None)
+        # The last run's, unless it was a default icon.
+        if not chosen and old and old.get("source") == source and last and (last / old["file"]).is_file() and not template((last / old["file"]).read_bytes()):
+            chosen = again(old)
     shots = [entry for number, one in enumerate(map(sheets.shot, sheet.get("shots", [])), 1) if (entry := published(number, one))]
     if own is not None and Image:
         for number, path in enumerate(own["files"], 1):

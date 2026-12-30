@@ -20,6 +20,9 @@
     }
   ],
   "needs": "Your own TV list, or a Plex server",
+  "warns": [
+    "sources"
+  ],
   "know": "It provides no channels.",
   "features": [
     "Programme guide, recording and several channels at once",

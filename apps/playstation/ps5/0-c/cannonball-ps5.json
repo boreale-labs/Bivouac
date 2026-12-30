@@ -22,6 +22,9 @@
     }
   ],
   "needs": "ShadowMountPlus and the files of the arcade game",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Widescreen, at 60 frames per second",
     "Automatic or manual gears"

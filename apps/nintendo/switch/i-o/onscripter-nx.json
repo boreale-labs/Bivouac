@@ -18,6 +18,9 @@
     }
   ],
   "needs": "The files of your own games",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Works with buttons and touch",
     "Keeps the picture in its first shape, 4:3"

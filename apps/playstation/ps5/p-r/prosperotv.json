@@ -20,6 +20,9 @@
     }
   ],
   "needs": "A console that already runs homebrew",
+  "warns": [
+    "sources"
+  ],
   "know": "It comes with no channel.",
   "features": [
     "Search, favorites and recent channels",

@@ -36,6 +36,9 @@
     }
   ],
   "needs": "The data files of a classic Tomb Raider game",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/XProger/OpenLara#readme",
   "touches": {

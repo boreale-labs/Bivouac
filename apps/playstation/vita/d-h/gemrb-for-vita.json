@@ -20,6 +20,9 @@
     }
   ],
   "needs": "The files of one of these games, and rePatch or FdFix",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "bf11ca317b406f683ac8a06b348133d61564fe95",

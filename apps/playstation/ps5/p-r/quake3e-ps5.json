@@ -19,6 +19,9 @@
     }
   ],
   "needs": "The data files of Quake III Arena",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Split screen for two to four players",
     "Aims by moving the controller"

@@ -18,6 +18,9 @@
     }
   ],
   "needs": "The data files of Cave Story",
+  "warns": [
+    "game"
+  ],
   "know": "The project provides no game data.",
   "features": [
     "Plays the free 2004 version of the game, and Cave Story+",

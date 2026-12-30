@@ -2,10 +2,11 @@
   "schema": 1,
   "id": "spotify-switch-remote",
   "name": "spotify-switch",
-  "summary": "Controls the Spotify that plays on another device",
+  "summary": "Plays Spotify on the console, or controls it on another device",
   "category": "media",
   "purposes": [
-    "remote-control"
+    "remote-control",
+    "music-player"
   ],
   "repository": {
     "id": 1283891920,
@@ -17,8 +18,7 @@
       "file": "spotify-switch.nro"
     }
   ],
-  "needs": "A Spotify account",
-  "know": "It plays no music itself.",
+  "needs": "A Spotify Premium account",
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3929dc6864e80dfecdf939eea5fb02d39d349982",
