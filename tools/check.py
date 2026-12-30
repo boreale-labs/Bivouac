@@ -10,6 +10,7 @@ from pathlib import Path
 
 import aside
 import discover
+import not_listed
 import relations
 import sheets
 
@@ -99,6 +100,7 @@ def main() -> int:
     wrong += [f"left-out.json: {entry} is not {{repository, why}}" for entry in out
               if set(entry) != {"repository", "why"} or not isinstance(entry["repository"], int) or entry["why"] not in discover.REASONS]
     wrong += [f"left-out.json: {number} has a sheet, {repositories[number]}" for number in sorted({entry.get("repository") for entry in out} & set(repositories))]
+    wrong += [f"not-listed.json: {problem}" for problem in not_listed.problems(not_listed.load(), set(repositories), out)]
     print("\n".join(wrong) or f"{len(repositories)} sheets, nothing wrong")
     return 1 if wrong else 0
 

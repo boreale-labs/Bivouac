@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "id": "dbi",
+      "name": "DBI",
+      "author": "rashevskyv",
+      "repository": 305369415,
+      "consoles": [
+        "switch"
+      ],
+      "why": "no-source",
+      "summary": "Installs games and manages files and saves on a Switch.",
+      "unlocks": false,
+      "shop": true,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "goldhen",
+      "name": "GoldHEN",
+      "author": "GoldHEN",
+      "repository": 412169605,
+      "consoles": [
+        "ps4"
+      ],
+      "why": "no-source",
+      "summary": "Enables homebrew on a PS4.",
+      "unlocks": true,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "author": "aydencharles",
+      "repository": 1306169582,
+      "consoles": [
+        "ps5"
+      ],
+      "why": "no-source",
+      "summary": "HEN and toolbox for a PS5 that is already unlocked.",
+      "unlocks": true,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "save-cloud-nx",
+      "name": "Save Cloud",
+      "author": "save-cloud",
+      "repository": 784752051,
+      "consoles": [
+        "switch"
+      ],
+      "why": "no-source",
+      "summary": "Backs up the saves of a Switch, on the SD card or on a cloud drive.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "xbox360-peer-pressure",
+      "name": "Peer Pressure Softmod",
+      "author": "grimdoomer",
+      "repository": 1270993067,
+      "consoles": [
+        "xbox360"
+      ],
+      "why": "no-source",
+      "summary": "A softmod that permanently unlocks the Xbox 360.",
+      "unlocks": true,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "project-stellar",
+      "name": "Project Stellar",
+      "author": "MakeMHz",
+      "repository": 518309955,
+      "consoles": [
+        "xbox"
+      ],
+      "why": "no-source",
+      "summary": "A replacement system for the first Xbox, made for the Stellar add-on chip.",
+      "unlocks": true,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "sega-rally-wrapper",
+      "name": "Sega Rally Championship Emulation Wrapper",
+      "author": "wanszai",
+      "repository": 1310394360,
+      "consoles": [
+        "xbox360",
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "Runs the arcade game Sega Rally Championship on Xbox with your own ROM.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "ridge-racer-collection",
+      "name": "Ridge Racer Collection",
+      "author": "wanszai",
+      "repository": 1334311924,
+      "consoles": [
+        "xbox360",
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "Emulates the arcade Ridge Racer games on Xbox.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "scud-race",
+      "name": "Scud Race",
+      "author": "wanszai",
+      "repository": 1439181126,
+      "consoles": [
+        "xbox360",
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "The arcade racing game Scud Race on Xbox.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "daytona-usa-2",
+      "name": "Daytona USA 2: Power Edition",
+      "author": "wanszai",
+      "repository": 1474936429,
+      "consoles": [
+        "xbox360",
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "The arcade racing game Daytona USA 2 on Xbox.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "virtua-racing",
+      "name": "Virtua Racing",
+      "author": "wanszai",
+      "repository": 1298534375,
+      "consoles": [
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "Runs the arcade game Virtua Racing on Xbox with your own ROM.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "virtua-fighter",
+      "name": "Virtua Fighter",
+      "author": "wanszai",
+      "repository": 1290200694,
+      "consoles": [
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "Runs the arcade game Virtua Fighter on Xbox with your own ROM.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "sega-rally-1995",
+      "name": "Sega Rally Championship (1995)",
+      "author": "wanszai",
+      "repository": 1489063440,
+      "consoles": [
+        "xbox360",
+        "xboxone"
+      ],
+      "why": "no-source",
+      "summary": "A native version of the 1995 arcade Sega Rally Championship for Xbox.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "port0r",
+      "name": "Port0r",
+      "author": "jacquesdupontd",
+      "repository": 1407249620,
+      "consoles": [
+        "switch"
+      ],
+      "why": "no-source",
+      "summary": "Ports of arcade classics, among them Sega Rally for the Switch.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "resa-psp-dx",
+      "name": "ReSA-PSP-DX",
+      "author": "hobbo91",
+      "repository": 1509235018,
+      "consoles": [
+        "psp"
+      ],
+      "why": "no-source",
+      "summary": "A port of GTA San Andreas for the PSP, made from your own PS2 copy.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "revc-psp-dx",
+      "name": "ReVC-PSP-DX",
+      "author": "hobbo91",
+      "repository": 1490518737,
+      "consoles": [
+        "psp"
+      ],
+      "why": "no-source",
+      "summary": "A port of GTA Vice City for the PSP, made from your own PC copy.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "sv3ds",
+      "name": "SV3DS",
+      "author": "gonzalo-araoz",
+      "repository": 1419969672,
+      "consoles": [
+        "n3ds"
+      ],
+      "why": "no-source",
+      "summary": "An unofficial version of Stardew Valley for the 3DS, without the game's files.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    },
+    {
+      "id": "celeste-3ds",
+      "name": "Celeste 3DS",
+      "author": "alberdura",
+      "repository": 1470481309,
+      "consoles": [
+        "n3ds"
+      ],
+      "why": "no-source",
+      "summary": "A version of Celeste for the 3DS that asks for your own PC copy.",
+      "unlocks": false,
+      "shop": false,
+      "read": "2026-12-30"
+    }
+  ]
+}

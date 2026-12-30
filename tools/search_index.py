@@ -15,6 +15,7 @@ from pathlib import Path
 
 import devices
 import formats_page
+import not_listed
 import quality
 import site_art as art
 from boreale_site import attribute, html_lang
@@ -63,7 +64,7 @@ def facts(index: dict) -> dict:
     apps = ordered(index)
     uses = sorted({one for app in apps for one in app.get("purposes") or []})
     kept = sorted({app["category"] for app in apps})
-    return {"schema": SCHEMA, "stamp": stamp(apps), "consoles": {key: name for key, name in CONSOLES.items() if on(apps, key)},
+    return {"schema": SCHEMA, "stamp": stamp(apps), "out": [[one["id"], one["name"], one["author"]] for one in not_listed.load()], "consoles": {key: name for key, name in CONSOLES.items() if on(apps, key)},
             "devices": {"": devices.ALL, **{key: devices.DRAWN.get(key, devices.OTHER) for key in CONSOLES if on(apps, key)}},
             "categories": {key: art.TILES.get(key, art.TILES["system"]) for key in kept}, "purposes": uses,
             "apps": [[app["id"], app["name"], app["repository"]["name"].split("/")[0], app["category"], picture(app),
@@ -89,6 +90,7 @@ def words(index: dict, language: str, catalog: dict, english: dict, known: dict,
         for purpose in best if f"need_{category}" in catalog else ():
             asked[purpose] = [*asked.get(purpose, []), catalog[f"need_{category}"]]
     return {"schema": SCHEMA, "stamp": stamp(apps), "words": {key: catalog[key] for key in WORDS},
+            "out": {"title": catalog["out_title"], "why": catalog["out_why"]},
             "needs": {key: [catalog.get(f"need_{key}", ""), catalog.get(f"cat_{key}", key), near(key)]
                       for key in (*needs, *sorted({app["category"] for app in apps} - set(needs))) if any(app["category"] == key for app in apps)},
             "purposes": [asked.get(key, [key.replace("-", " ")]) for key in sorted({one for app in apps for one in app.get("purposes") or []})],

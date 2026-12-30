@@ -187,6 +187,16 @@
     link.append(element("strong", "", name), element("span", "", what));
     return [link];
   };
+  // A name that Bivouac says and does not list: why it is not there, and no link to it.
+  const barred = (query) => {
+    const asked = engine.plain(query);
+    return (asked.length < 3 ? [] : facts.out ?? []).filter(([, name]) => engine.plain(name).includes(asked)).map(([id, name]) => {
+      const link = element("a", "find-guide");
+      link.href = `${home}not-listed/#${id}`;
+      link.append(element("strong", "", `${name} · ${told.out.title}`), element("span", "", told.out.why));
+      return link;
+    });
+  };
   const propose = () => { const link = element("a", "find-add", told.words.find_missing); link.href = `${home}yours/`; return link; };
   const hints = () => {
     const line = element("p", "find-keys");
@@ -244,7 +254,7 @@
     }
     if (apps.length) {
       if (close) status.replaceChildren(told.words.find_close); else { say(apps.length); status.append(element("span", "find-order", told.words.find_order)); }
-      body.replaceChildren(...guide(query), ...(slip ? [mean(found)] : []), list, ...after, propose());
+      body.replaceChildren(...barred(query), ...guide(query), ...(slip ? [mean(found)] : []), list, ...after, propose());
       return;
     }
     status.replaceChildren(told.words.none_title);
@@ -258,18 +268,18 @@
         button.addEventListener("click", () => { for (const one of picks.querySelectorAll("input")) one.checked = one.value === key; if (!touch.matches) field.focus(); show(); });
         others.append(button);
       }
-      body.replaceChildren(...guide(query), element("p", "find-mean", told.words.find_other.replace("{n}", total)), others, propose());
+      body.replaceChildren(...barred(query), ...guide(query), element("p", "find-mean", told.words.find_other.replace("{n}", total)), others, propose());
       return;
     }
     if (found.words.length) {
       const first = element("ul", "hits");
       first.append(...found.apps.slice(0, 3).map((app) => row(app, found.lit, console)));
-      body.replaceChildren(...guide(query), mean(found), first, start(found.needs), propose());
+      body.replaceChildren(...barred(query), ...guide(query), mean(found), first, start(found.needs), propose());
       return;
     }
     const none = element("div", "find-none");
     none.append(drawing(TENT, "tent dark"), element("p", "", told.words.find_none));
-    body.replaceChildren(...guide(query), none, start(found.needs), propose());
+    body.replaceChildren(...barred(query), ...guide(query), none, start(found.needs), propose());
   }
 
   function open(query = "", console = "") {
