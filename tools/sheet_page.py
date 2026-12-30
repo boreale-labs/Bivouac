@@ -188,7 +188,7 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
     for at, shot in enumerate(found, 1):
         label = catalog["s_shot"].replace("{name}", text(app["name"])).replace("{n}", str(at))
         file, small = pictured(shot["file"]), pictured(shot["small"])
-        sizes = f'srcset="{small} 640w, {file} {shot["width"]}w" sizes="(max-width: 760px) 84vw, 380px" ' if small != file else ""
+        sizes = f'srcset="{small} 640w, {file} {shot["width"]}w" sizes="(max-width: 900px) 92vw, 720px" ' if small != file else ""
         # The first is on the phone's first screen; the others come as one swipes.
         late = "" if at == 1 else ' loading="lazy"'
         lines.append(f'<li><a class="shot" href="{file}"><img src="{small}" {sizes}'
@@ -197,6 +197,11 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
     more = f'    <p class="elsewhere"><a class="textlink" href="{link(elsewhere)}">{catalog["s_elsewhere"]}</a></p>\n' if elsewhere else ""
     said = " ".join(f'data-{name}="{attribute(catalog[key])}"' for name, key in (("close", "s_close"), ("before", "s_before"), ("next", "s_next")))
     return f'<section class="section shots" id="shots" {said}>\n    <h2 class="sr">{catalog["s_shots"]}</h2>\n{row}{more}  </section>'
+
+
+def no_shot(app: dict, catalog: dict) -> str:
+    """In the captures' place on a sheet with none; nothing for one nobody looks after: none will come."""
+    return "" if left(app) else f'<p class="no-shot">{catalog["s_no_shot"]}</p>'
 
 
 def own_level(app: dict, catalog: dict, home: str) -> str:
@@ -266,7 +271,9 @@ def origin(app: dict, catalog: dict) -> str:
 
 
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
-    """The top, less what sheet.js puts in it: the trail (its place is there), the camp's button, the numbers."""
+    """The top, less what sheet.js puts in it: the trail (its place is there), the captures, the camp's button, the numbers. Who it is,
+    then what it is, then one card with all that leads to its file, then its captures and what it does: the order of a phone, and on a
+    wider screen the card stands to the right of the others (sheet.css)."""
     file, root = newest(app), site_root(home, language)
     early = f' <em>{catalog["early"]}</em>' if file["prerelease"] else ""
     needs = f'<p class="wanted">{catalog["needs"].replace("{what}", said(app, known, language, "needs"))}</p>' if app.get("needs") else ""
@@ -280,8 +287,9 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)}{early} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span></p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}{in_collections(app, index, language, catalog, known, home)}</div>
-    <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{built_mark(app, catalog)}{read_on(app, index, language, catalog)}</div>{after}
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{in_collections(app, index, language, catalog, known, home)}{after}</div>
+    <div class="sheet-get">{before}{quality_page.before(app, language, catalog, known)}{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{built_mark(app, catalog)}{read_on(app, index, language, catalog)}</div>
+    <div class="sheet-main"><div class="sheet-media{" has" if (app.get("pictures") or {}).get("shots") else ""}"></div>{does(app, known, language, catalog, split=False)}</div>
   </section>'''
 
 
@@ -296,7 +304,7 @@ def key_caps(press: str, catalog: dict) -> str:
     return catalog["s_hold"].replace("{key}", caps) if hold else caps
 
 
-def does(app: dict, known: dict, language: str, catalog: dict) -> str:
+def does(app: dict, known: dict, language: str, catalog: dict, split: bool = True) -> str:
     """Its features, what to know first, its buttons and its manual."""
     tell = lambda line: said({"line": line}, known, language, "line")   # noqa: E731
     parts = []
@@ -309,7 +317,7 @@ def does(app: dict, known: dict, language: str, catalog: dict) -> str:
         parts.append(f'<div><h3>{catalog["s_controls"]}</h3><dl class="keys">{keys}</dl></div>')
     if app.get("docs"):
         parts.append(f'<p><a class="button" href="{link(app["docs"])}">{catalog["s_manual"]}</a></p>')
-    return section("does", catalog["s_does"], f'<div class="does">{"".join(parts)}</div>') if parts else ""
+    return section("does", catalog["s_does"], f'<div class="does">{"".join(parts)}</div>', split=split) if parts else ""
 
 
 # ---- What it touches on the console.
@@ -709,7 +717,6 @@ def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     return {
         "sky": sky(app),
         "hero": hero(app, index, language, catalog, known, home),
-        "does": does(app, known, language, catalog),
         "forks": relations_page.forks(app, index, language, catalog, known, home),
         # In English alone: the others get what these do from sheet.json (told()).
         "others": f'<section class="section others"><h2>{title}</h2><ul>{names}</ul></section>' if names and language == "en-US" else "",
@@ -731,7 +738,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "compare": compare_page.start(app, index, home, catalog),
         "hand": hand(app, catalog),
         "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + formats_page.learn(app, catalog, home) + figures(app, index, language, catalog),
-        "shots": shots(app, site_root(home, language), language, catalog),
+        "shots": shots(app, site_root(home, language), language, catalog) or no_shot(app, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
         "device": on_device(app, language, catalog),
         "life": lives(app, index, language, catalog, follow and f'<details class="follow tight" open><summary>{catalog["follow_title"]}</summary><p>{catalog["follow_text"]}</p>{follow}</details>'),

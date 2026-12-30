@@ -149,7 +149,27 @@
       document.startViewTransition(() => { picture.style.viewTransitionName = ""; change(); to().style.viewTransitionName = "shot"; })
         .finished.finally(() => { to().style.viewTransitionName = ""; });
     };
-    viewer.addEventListener("close", () => links[at].focus({ preventScroll: true }));
+    // At the top of a sheet, one is shown in large: a small one under it takes its place.
+    let pick = () => {};
+    if (links.length > 1 && document.body.dataset.page === "sheet") {
+      const thumbs = make("div", { className: "thumbs" });
+      const small = links.map((link, index) => {
+        const one = make("button", { type: "button" });
+        one.setAttribute("aria-label", link.firstElementChild.alt);
+        one.append(make("img", { src: link.firstElementChild.getAttribute("src"), alt: "", loading: "lazy", decoding: "async" }));
+        one.addEventListener("click", () => pick(index));
+        thumbs.append(one);
+        return one;
+      });
+      pick = (index) => links.forEach((link, other) => {
+        link.parentElement.classList.toggle("on", other === index);
+        small[other].setAttribute("aria-pressed", String(other === index));
+      });
+      shots.classList.add("picks");
+      links[0].closest("ul").after(thumbs);
+      pick(0);
+    }
+    viewer.addEventListener("close", () => { pick(at); links[at].focus({ preventScroll: true }); });
     links.forEach((link, index) => link.addEventListener("click", (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
       event.preventDefault();
