@@ -71,7 +71,7 @@ const joined = (items, between_) => items.flatMap((item, at) => (at ? [between_,
 const tile = (app) => {
   if (!app.icon) {
     // The frame the pages draw for it (tile() in site_parts.py).
-    const none = element("span", "tile standin");
+    const none = element("span", `tile standin c-${app.category}`);
     none.ariaHidden = "true";
     none.dataset.initial = [...app.name][0].toUpperCase();
     return none;
