@@ -204,6 +204,18 @@ A sheet's comments are the Discussions of Bivouac's repository: everyone reads t
 - A publication that cannot read them leaves the comment part off the sheets, and the next one puts it back.
 - Another use of the Discussions takes its own category, with the same `app/<id>` title: `gather()` of `tools/comments.py` reads the one category it is given, and its query is where reactions are asked for.
 
+## Works for me
+
+Visitors say how a homebrew ran for them: console, version tried, system version and result. The sheet counts the answers and never concludes: no percentage, no mark, nothing that the [grade](../docs/rules.md) reads.
+
+- An answer is a discussion of the category **Show and tell** titled `app/<id>`, made with the form [`.github/DISCUSSION_TEMPLATE/show-and-tell.yml`](../.github/DISCUSSION_TEMPLATE/show-and-tell.yml). It is one of the categories GitHub makes with the Discussions: nothing else to set up. [`tools/works.py`](../tools/works.py) reads it with the comments, [`tools/works_page.py`](../tools/works_page.py) writes it into the sheet.
+- The form's labels and choices are what is read: a test holds them to `tools/works.py`. A new console goes in both.
+- An answer without a console, a version or a result is left aside. So is one for a console the homebrew's programs do not run on. One account counts once for a console and a version: its latest answer.
+- The version the sheet shows today is counted on its own; others are listed apart and never added to it.
+- The form's free text is not copied to the sheet: each answer leads to GitHub.
+- **Moderation**: delete the discussion, or close it, and it no longer counts.
+- While the Discussions are off, or when they cannot be read, no sheet has the part.
+
 ## Without internet
 
 A visitor's camp opens without internet, with the sheets they have opened: the console is often far from the Wi-Fi, and the answer needed there is what a homebrew is, its version and its risks.

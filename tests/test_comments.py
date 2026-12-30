@@ -71,7 +71,7 @@ class Showing(Building):
     def said(self, *nodes, language="en-US", **more) -> str:
         """The part of the lamp's sheet, built with these messages in its thread."""
         sheets = comments.gather([thread(*nodes[1:], **nodes[0])]) if nodes else {}
-        with mock.patch.object(comments, "read", lambda data: sheets):
+        with mock.patch.object(comments, "read", lambda data, kind="sheets": sheets if kind == "sheets" else None):
             page = whole.page(self.build(app(**more)), "app/lamp/", language)
         return page.split('id="comments"')[1].split("</details>\n")[0] if 'id="comments"' in page else ""
 

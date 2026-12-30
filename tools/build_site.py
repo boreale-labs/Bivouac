@@ -106,6 +106,7 @@ def read(data: Path) -> dict:
     index["archived"] = [entry for entry in index.get("archived") or [] if entry["id"] not in listed and re.fullmatch(r"[a-z0-9-]+", entry["id"])]
     index["journal"] = journal.read(data, index)
     index["comments"] = once.clean(comments.read(data))
+    index["works"] = once.clean(comments.read(data, "works"))
     return index
 
 

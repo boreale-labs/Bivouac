@@ -13,6 +13,7 @@ from itertools import groupby
 from urllib.parse import quote
 
 import comments_page
+import works_page
 import formats_page
 import quality
 import sheets
@@ -693,6 +694,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
+        "works": works_page.part(app, index.get("works"), language, catalog),
         "comments": comments_page.part(app, index.get("comments"), language, catalog, written),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),

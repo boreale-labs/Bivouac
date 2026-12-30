@@ -453,3 +453,33 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
   .talk-replies { grid-column: 1 / -1; padding-left: 10px; }
 }
 @media (forced-colors: active) { .talk-said, .talk-badge, .talk-face { border: 1px solid CanvasText; } }
+
+/* ---- "Works for me" (tools/works_page.py): what was answered, counted by console. Each answer has its own shape as
+   well as its colour. */
+.wk-works { --wk: oklch(0.76 0.15 155); }
+.wk-partly { --wk: oklch(0.8 0.14 80); }
+.wk-fails { --wk: oklch(0.72 0.16 28); }
+@media (prefers-color-scheme: light) { .wk-works { --wk: oklch(0.52 0.13 155); } .wk-partly { --wk: oklch(0.55 0.12 70); } .wk-fails { --wk: oklch(0.52 0.18 28); } }
+.wk-cards, .wk-tally, .wk-lines { margin: 0; padding: 0; list-style: none; }
+.wk-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 14px; }
+.wk-card { min-width: 0; padding: 14px 16px 16px; border-radius: var(--radius); background: color-mix(in srgb, var(--text) 5%, transparent); }
+.fold-in .wk-console { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; margin: 0; }
+.wk-console span, .fold-in .wk-what, .fold-in .wk-count, .fold-in .wk-one { color: var(--muted); font-size: 0.9375rem; }
+.fold-in .wk-count { margin: 0 0 10px; }
+.fold-in .wk-one { margin: 12px 0 0; }
+.wk-tally { display: grid; gap: 10px; margin-top: 8px; }
+.wk-row { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: 4px 8px; align-items: center; }
+.wk-zero { color: var(--muted); }
+.wk-mark { flex: none; box-sizing: border-box; width: 20px; height: 20px; padding: 3px; border-radius: 50%; background: var(--wk); fill: none; stroke: var(--bg); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.wk-zero .wk-mark { background: var(--muted); }
+.wk-bar { grid-column: 2 / -1; display: block; width: 100%; height: 6px; border-radius: 999px; }
+.wk-track { fill: color-mix(in srgb, var(--text) 10%, transparent); }
+.wk-bar rect:not(.wk-track) { fill: var(--wk); }
+.wk-lines { display: grid; margin-top: 14px; }
+.wk-lines li { display: flex; gap: 12px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
+.wk-lines li > div { min-width: 0; }
+.wk-lines .wk-mark { margin-top: 3px; }
+.fold-in .wk-lines p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; margin: 0; }
+.ta-pole { fill: color-mix(in srgb, var(--text) 45%, transparent); }
+.talk-earlier .wk-cards { margin-bottom: 14px; }
+@media (forced-colors: active) { .wk-card, .wk-mark { border: 1px solid CanvasText; } .wk-bar rect:not(.wk-track) { fill: CanvasText; } }
