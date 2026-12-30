@@ -34,6 +34,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `formats.html`, `assets/formats.js`, `assets/formats-reader.js`, `assets/formats.css` | the page of the files and the words ([The files and the words](#the-files-and-the-words)): the page, how a file is known by its first bytes, with nothing of the page so that the tests run it, its look. Loaded there only |
 | `aside.html`, `assets/aside.js`, `assets/aside.css` | the pages beside the catalogue: the companions, which run on something else than a console, and the lab ([Beside the catalogue](#beside-the-catalogue)): the page, the choice of a device and of a need, its look |
 | `sky.html`, `assets/sky.js`, `assets/sky-map.js`, `assets/sky.css` | the whole catalogue as a night sky ([The sky](#the-sky)): the page, what draws it and answers the fingers, where each star goes, with nothing of the page so that the tests run it, its look |
+| `picks.html`, `pick.html`, `assets/picks.css` | the collections and each one ([Collections](#collections)) |
 | `compare.html`, `assets/compare.js`, `assets/compare-facts.js`, `assets/compare.css` | the page that puts two or three homebrews side by side ([Comparing](#comparing)): the page, what it shows, what is compared, with nothing of the page so that the tests run it, its look |
 | `assets/names.js` | the field that finds a name among those put by letter (the authors, a console's homebrews), and the authors of one device |
 | `assets/lost.js` | on the page of an address that leads nowhere (`404.html`, written by `build_site.py`): keeps what was asked for before the visitor's language takes its place, for the search there to start from; the old address of a homebrew's own feed (`app/<id>/feed.xml`) goes to its sheet, and a sheet's address in a variant that has none to the one it reads ([Weight](#weight)) |
@@ -92,6 +93,10 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 
 - A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the grade and what changes the device the least are the other orders.
 - What a file for another device is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
+
+## Collections
+
+[`tools/picks_page.py`](../tools/picks_page.py) makes `collections/` and a page for each file of [`collections/`](../docs/collections.md), from the repository, not from the data branch. A card and a page are drawn at the hue of the first homebrew (`picks.css`); the page is a trail, its rows the lists' own with why each was picked. The home page shows three, one for each device first; a console's list names those for it. A homebrew no longer listed is left out, and a collection with none left has no page.
 
 ## Finding by need
 

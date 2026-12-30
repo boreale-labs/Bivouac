@@ -23,6 +23,7 @@ import build_site  # noqa: I001  (it finds library/boreale-site)
 import boreale_site as boreale
 from boreale_site import check
 import open_data
+import picks
 import quality
 import sheets
 import site_parts
@@ -42,7 +43,7 @@ GROWS = ("app", "apps", "author", "authors", "badge", "api", "search")
 
 def untranslated() -> list:
     """[(language, the English texts it has no words for)], and what is left of a sheet that changed or went."""
-    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)} | {text for part in aside.PARTS for sheet in aside.load(part) for text in aside.told(sheet)} | set(quality.told())
+    wanted = {text for sheet in sheets.load() for text in sheets.told(sheet)} | {text for part in aside.PARTS for sheet in aside.load(part) for text in aside.told(sheet)} | set(quality.told()) | {text for one in picks.load() for text in picks.told(one)}
     return [(code, sorted(wanted - set(words))) for code, words in build_site.summaries().items() if code != "en-US" and wanted - set(words)]
 
 
