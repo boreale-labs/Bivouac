@@ -200,6 +200,7 @@ A sheet's comments are the Discussions of Bivouac's repository: everyone reads t
 - **The author** is told apart by the account: the one that owns the repository the sheet is read from. An organisation writes nothing, so its members have no badge.
 - A comment is shown as the release notes are: no link, picture nor HTML, cut when long, and left out when it speaks of what [the rules](../docs/rules.md) refuse. Its date leads to it on GitHub. A sheet shows its six latest threads, those before in one line that opens.
 - **Moderation** is done on GitHub, on the discussion: delete or edit and the site is published again; hide, and the comment leaves with the next publication (at the latest the daily one). GitHub's own tools block an account.
+- While the repository's Discussions are off (Settings › General › Features), no sheet has the part.
 - A publication that cannot read them leaves the comment part off the sheets, and the next one puts it back.
 - Another use of the Discussions takes its own category, with the same `app/<id>` title: `gather()` of `tools/comments.py` reads the one category it is given, and its query is where reactions are asked for.
 

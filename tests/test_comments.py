@@ -47,11 +47,12 @@ class Reading(unittest.TestCase):
         self.assertEqual([one["body"] for one in found["comments"]], ["Works", "Still here"])
 
     def test_every_page_is_asked_for_and_an_error_is_one(self):
-        def page(nodes, more):
-            return {"data": {"repository": {"discussions": {"nodes": nodes, "pageInfo": {"hasNextPage": more, "endCursor": "next"}}}}}
+        def page(nodes, more, enabled=True):
+            return {"data": {"repository": {"hasDiscussionsEnabled": enabled, "discussions": {"nodes": nodes, "pageInfo": {"hasNextPage": more, "endCursor": "next"}}}}}
 
         answers = iter([page([1], True), page([2], False)])
         self.assertEqual(comments.fetch(lambda *_: next(answers)), [1, 2])
+        self.assertIsNone(comments.fetch(lambda *_: page([], False, enabled=False)))
         with self.assertRaises(ValueError):
             comments.fetch(lambda *_: {"errors": [{"message": "no"}]})
 

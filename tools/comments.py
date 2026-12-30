@@ -21,7 +21,7 @@ TITLE = re.compile(r"app/([a-z0-9-]+)")
 SAID = "author{login} body createdAt url"
 # A page of 25 threads, each with its latest 50 comments and their first 20 answers: what is older or further is
 # counted, and read on GitHub.
-QUERY = """query($owner:String!,$name:String!,$after:String){repository(owner:$owner,name:$name){
+QUERY = """query($owner:String!,$name:String!,$after:String){repository(owner:$owner,name:$name){hasDiscussionsEnabled
   discussions(first:25,after:$after,orderBy:{field:CREATED_AT,direction:ASC}){pageInfo{hasNextPage endCursor}
     nodes{title category{slug} %s comments(last:50){totalCount nodes{%s isMinimized deletedAt
       replies(first:20){totalCount nodes{%s isMinimized deletedAt}}}}}}}}""" % (SAID, SAID, SAID)
@@ -63,13 +63,16 @@ def gather(discussions: list) -> dict:
     return found
 
 
-def fetch(ask=github.ask) -> list:
+def fetch(ask=github.ask) -> list | None:
+    """Every thread; None while the repository has no Discussions: a sheet then has no button that leads nowhere."""
     owner, name = github.PROJECT.split("/")
     found, after = [], None
     while True:
         answer = ask(f"{github.API}/graphql", {"query": QUERY, "variables": {"owner": owner, "name": name, "after": after}})
         if answer.get("errors"):
             raise ValueError(answer["errors"][0].get("message"))
+        if not answer["data"]["repository"]["hasDiscussionsEnabled"]:
+            return None
         page = answer["data"]["repository"]["discussions"]
         found += page["nodes"]
         if not page["pageInfo"]["hasNextPage"]:
@@ -89,7 +92,11 @@ def read(data: Path) -> dict | None:
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    sheets = gather(fetch())
+    if (threads := fetch()) is None:
+        Path(sys.argv[1]).write_text("{}\n", encoding="utf-8")
+        print("::notice::the repository has no Discussions: no comment part on the sheets")
+        return
+    sheets = gather(threads)
     kept = {"schema": SCHEMA, "read": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sheets": sheets}
     Path(sys.argv[1]).write_text(json.dumps(kept, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"comments: {sum(len(one['comments']) for one in sheets.values())} on {len(sheets)} sheets")
