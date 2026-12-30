@@ -32,8 +32,20 @@ class Kept(unittest.TestCase):
         found = announcements.posts([discussion(1, "2026-12-01T00:00:00Z"), discussion(3, "2026-12-03T00:00:00Z", closed=True), discussion(2, "2026-12-02T00:00:00Z")])
         self.assertEqual([one["number"] for one in found], [2, 1])
 
+    def test_the_category_is_found_in_the_list(self):
+        repository = {"id": "R", "hasDiscussionsEnabled": True, "discussionCategories": {"nodes": [{"id": "A", "slug": "announcements", "name": "Announcements"}]}}
+
+        def ask(url, asked):
+            if "discussionCategories" in asked["query"]:
+                return {"data": {"repository": repository}}
+            self.assertEqual(asked["variables"]["category"], "A")
+            return {"data": {"repository": {"discussions": {"nodes": [discussion(1, "2026-12-01T00:00:00Z")]}}}}
+
+        found = announcements.fetch(ask)
+        self.assertEqual((found["category"], [one["number"] for one in found["posts"]]), ("A", [1]))
+
     def test_without_the_category_there_is_no_announcement(self):
-        answer = {"data": {"repository": {"id": "R", "hasDiscussionsEnabled": True, "discussionCategory": None}}}
+        answer = {"data": {"repository": {"id": "R", "hasDiscussionsEnabled": True, "discussionCategories": {"nodes": [{"id": "C", "slug": "sheets", "name": "Sheets"}]}}}}
         self.assertEqual(announcements.fetch(lambda url, query: answer), {"schema": 1, "posts": []})
 
 
