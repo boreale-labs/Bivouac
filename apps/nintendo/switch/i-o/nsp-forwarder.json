@@ -18,6 +18,9 @@
     }
   ],
   "needs": "The keys of your own console, in a file",
+  "warns": [
+    "keys"
+  ],
   "threads": [
     {
       "url": "https://gbatemp.net/threads/switch-nsp-forwarder-generate-forwarders-directly-on-your-switch.663615/",

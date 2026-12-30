@@ -20,6 +20,9 @@
     }
   ],
   "needs": "The files of your copy of Morrowind",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d44863a1eb3eea611aea8eb7b02670a999193da8",

@@ -19,6 +19,9 @@
     }
   ],
   "needs": "The data files of Flashback",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "2e71296ce17eb35852b97aa4214a919dbb8c0249",

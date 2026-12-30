@@ -18,6 +18,9 @@
     }
   ],
   "needs": "The files of your own games",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Shows the games by their covers",
     "Tested by its author on one game only"

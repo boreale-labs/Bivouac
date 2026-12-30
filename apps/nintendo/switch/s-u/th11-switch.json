@@ -22,6 +22,9 @@
     }
   ],
   "needs": "The files of the game",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "085668b174145a96849532f87dc3b6d0f2eb4acf",

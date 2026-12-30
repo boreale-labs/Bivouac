@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "ps5-app-dumper",
   "name": "PS5 App Dumper",
-  "summary": "Copies the user's own games and apps to a USB drive",
+  "summary": "Copies the user's own games and apps to a drive, the console or a network share",
   "category": "files",
   "purposes": [
     "game-dumper"
@@ -24,7 +24,6 @@
     }
   ],
   "needs": "An ELF loader",
-  "know": "It writes to a USB drive only.",
   "features": [
     "Controlled from a web page",
     "Copies several titles in a row"

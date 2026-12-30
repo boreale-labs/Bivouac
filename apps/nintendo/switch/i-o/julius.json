@@ -30,6 +30,9 @@
     }
   ],
   "needs": "The data files of Caesar III",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Plays in widescreen",
     "Opens the saved games of the original"

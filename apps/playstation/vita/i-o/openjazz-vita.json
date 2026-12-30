@@ -19,6 +19,9 @@
     }
   ],
   "needs": "The data files of Jazz Jackrabbit",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "7c275cfad97a92401d3078c19240729bc301fb35",

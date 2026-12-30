@@ -20,6 +20,9 @@
     }
   ],
   "needs": "The data files of Gish",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "609af99e213aef74d9eb320dd9882b9b158d3773",

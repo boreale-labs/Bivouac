@@ -38,6 +38,9 @@
     }
   ],
   "needs": "The data files of Diablo or of its shareware version",
+  "warns": [
+    "game"
+  ],
   "features": [
     "Widescreen, and optional health and experience bars",
     "Plays the Hellfire expansion with its data files",

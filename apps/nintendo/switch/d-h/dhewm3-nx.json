@@ -18,6 +18,9 @@
     }
   ],
   "needs": "The data files of Doom 3",
+  "warns": [
+    "game"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "920e7593da5b329e2b976edbcef004412ffc0f51",

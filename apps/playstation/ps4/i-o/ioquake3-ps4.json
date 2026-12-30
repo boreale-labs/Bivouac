@@ -19,6 +19,9 @@
     }
   ],
   "needs": "The data files of Quake III Arena",
+  "warns": [
+    "game"
+  ],
   "know": "The release has a file of its own for Team Arena, Open Arena and Elite Force.",
   "features": [
     "Online play",

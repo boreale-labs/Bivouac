@@ -23,6 +23,9 @@
     }
   ],
   "needs": "The data files of Caesar III",
+  "warns": [
+    "game"
+  ],
   "know": "Its saved games do not open in Caesar III or in Julius.",
   "features": [
     "Orders goods for each market and stores less in a warehouse",
