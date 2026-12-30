@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-vice-radio-fm",
+  "name": "PS5 Vice Radio FM",
+  "summary": "Adds a station to GTA VI's radio for Spotify, YouTube Music, web radios and your files",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "internet-radio",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1516491795,
+    "name": "guygrinberger/PS5-Vice-Radio-FM"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "gta6-vice-radio-fm.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "GTA VI 1.003 or later, an ELF loader and an internet connection",
+  "know": "Needs firmware 14.42 or later",
+  "reviewed": "2026-12-30"
+}

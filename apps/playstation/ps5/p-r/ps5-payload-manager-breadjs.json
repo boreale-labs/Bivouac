@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ps5-payload-manager-breadjs",
+  "name": "PS5 Payload Manager (BreadJS fork)",
+  "summary": "Stores payloads and starts them, from a web page",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1515304802,
+    "name": "BreadJS/ps5-payload-manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pldmgr-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Fork that adds categories, autoload presets and editing of payload names and icons",
+  "reviewed": "2026-12-30"
+}

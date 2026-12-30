@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "forfes-firstperson",
+  "name": "ForFes-firstperson",
+  "summary": "Switches GTA VI's story mode to first person",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1514811964,
+    "name": "ForFe23/ForFes-firstperson"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ForFes-firstperson_*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "GTA VI PPSA01547 01.003.001 and an ELF loader",
+  "know": "Only for firmware 14.40 and that game build, in offline story mode; tested on a PS5 Slim",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "forever-launcher-dorupopacaliman",
+  "name": "Forever Launcher",
+  "summary": "Runs Battle.net and World of Warcraft, with add-ons installed from ZIP files too",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1502224584,
+    "name": "dorupopacaliman/ps5-forever"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA99030.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMount+ and a Battle.net account with an authenticator",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Alpha software; only World of Warcraft is supported, and using it with an online game is at your risk",
+  "reviewed": "2026-12-30"
+}

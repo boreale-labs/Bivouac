@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sci-ps3",
+  "name": "SCI-PS3",
+  "summary": "Runs the arcade game Special Criminal Investigation on the PS3",
+  "category": "emulators",
+  "purposes": [
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1514016868,
+    "name": "fendimaharsi0-sketch/SCI-PS3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "sci-ps3-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Your own sci.zip ROM set",
+  "reviewed": "2026-12-30"
+}

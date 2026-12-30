@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rdr2-ps5-port",
+  "name": "RDR2 PS5 PORT",
+  "summary": "Adds 60 fps, full 4K, adaptive triggers and a story mode menu to Red Dead Redemption 2",
+  "category": "mods",
+  "purposes": [
+    "game-patches",
+    "frame-rate",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1513029070,
+    "name": "theghostonline1/RDR2-PS5-PORT"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "RDR2-PS5-PORT-PPSA*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Red Dead Redemption 2 with its plain 1.32 update, ShadowMount+ and an ELF loader",
+  "know": "Story mode only; the author has tested the European copy (CUSA08519), not the American one",
+  "reviewed": "2026-12-30"
+}

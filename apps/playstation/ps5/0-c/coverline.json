@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "coverline",
+  "name": "Coverline: Pier 9",
+  "summary": "Cover shooter aimed with the DualSense's motion sensors, for one to four players",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1511870830,
+    "name": "roieeedouek/coverline-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Coverline-PS5-*-beta.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "Beta. Three and four players have only been tested on a PC, by bots",
+  "reviewed": "2026-12-30"
+}

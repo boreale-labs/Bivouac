@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mario-kart-double-dash-ps5",
+  "name": "Mario Kart: Double Dash!! on PS5",
+  "summary": "Port of Mario Kart: Double Dash!!, with split screen and online races",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1509415954,
+    "name": "CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA94042-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Your own North American GameCube disc image (GM4E01) of the game, and ShadowMount+",
+  "warns": [
+    "game"
+  ],
+  "know": "Sends reports and game screenshots, and allows live viewing by the author, unless you turn it off",
+  "reviewed": "2026-12-30"
+}

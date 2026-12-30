@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "blur5",
+  "name": "Blur5",
+  "summary": "Runs the PC version of the racing game Blur on the PS5, from your own copy",
+  "category": "games",
+  "purposes": [
+    "windows-games",
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1428654475,
+    "name": "bornaradusin/Blur5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA11016.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Your Blur folder from a PC install, ShadowMount+, an FTP server and an ELF loader",
+  "warns": [
+    "game",
+    "fetches"
+  ],
+  "know": "The original SecuROM-protected exe (disc or old Steam release) does not work",
+  "reviewed": "2026-12-30"
+}

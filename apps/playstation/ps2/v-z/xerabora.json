@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "xerabora",
+  "name": "xeRAbora",
+  "summary": "Earns RetroAchievements in games on a real PS2, with a patched Open PS2 Loader",
+  "category": "launchers",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1347587327,
+    "name": "hacan359/xerabora"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPL-RA.ELF",
+      "kind": "ee"
+    }
+  ],
+  "needs": "A PS2 network adapter, a computer or Android phone running the xeRAbora client, and a RetroAchievements account",
+  "warns": [
+    "copies"
+  ],
+  "know": "Turn off Hardcore mode in the settings before starting a game",
+  "reviewed": "2026-12-30"
+}

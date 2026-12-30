@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xs-bo3-zombies",
+  "name": "XS BO3 Zombies",
+  "summary": "Mod menu for the Zombies mode of Call of Duty: Black Ops III, offline",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1513461658,
+    "name": "XyraL/XS-BO3-Zombies-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "xyral-bo3-zm-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Your copy of Call of Duty: Black Ops III for PS4 (CUSA02290), version 01.00, and a computer",
+  "know": "Offline and solo only, tested on firmware 14.40. Send the file again at the main menu before every match",
+  "reviewed": "2026-12-30"
+}

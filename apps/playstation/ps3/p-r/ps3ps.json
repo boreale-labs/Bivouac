@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps3ps",
+  "name": "PS3PS",
+  "summary": "Runs 2D physics scenes designed on a PC on the console's SPUs",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1513811317,
+    "name": "prycedise/PS3PS"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "ps3ps-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Custom firmware, and the PS3PS designer on a Windows PC",
+  "know": "The connection has no password or encryption: use it only on a network you trust",
+  "reviewed": "2026-12-30"
+}

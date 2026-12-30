@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "zhithemes-14xx",
+  "name": "ZhiThemes 14.XX",
+  "summary": "Theme manager for the home screen",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1514036961,
+    "name": "Paloxa/ZhiThemes-14.XX"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ZhiThemes.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and kstuff",
+  "warns": [
+    "fetches"
+  ],
+  "know": "ZhiThemes rebuilt for firmware 14.xx. Do not run it with etaHEN or another HEN",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5share",
+  "name": "PS5Share",
+  "summary": "Shares your screenshots and clips with phones and computers on your home network",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing"
+  ],
+  "repository": {
+    "id": 1516006718,
+    "name": "SuitedTom/PS5Share"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5Share.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "No password: anyone on your network can see and download your captures while it runs",
+  "reviewed": "2026-12-30"
+}

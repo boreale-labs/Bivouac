@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-nexus-loader",
+  "name": "PS5 Nexus Loader",
+  "summary": "Loads the payloads listed on a USB drive or the console, or opens a manager",
+  "category": "launchers",
+  "purposes": [
+    "payload-loader"
+  ],
+  "repository": {
+    "id": 1488008919,
+    "name": "Edigax/PS5-Nexus-Loader"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-nexus-loader-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vicetuner-zh",
+  "name": "ViceTuner 简体中文版",
+  "summary": "Adds generated frames to Grand Theft Auto VI and lifts its frame rate limit",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1493708867,
+    "name": "lzq960605/ViceTuner-zh"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ViceTuner_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "A copy of ViceTuner that adds a Simplified Chinese interface",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hekate-pro",
+  "name": "hekate pro",
+  "summary": "Fork of the hekate bootloader that adds emuMMC and emulated SD card options on the internal storage",
+  "category": "system",
+  "purposes": [
+    "bootloader"
+  ],
+  "repository": {
+    "id": 1512944122,
+    "name": "NaGaa95/hekate-pro"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "hekate_pro_*_Nyx_*.zip"
+    }
+  ],
+  "unlocks": true,
+  "know": "Unofficial: do not report its problems to CTCaer. Some features need the Atmosphere-Pro fork",
+  "reviewed": "2026-12-30"
+}

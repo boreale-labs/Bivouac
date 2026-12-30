@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps5-usb-c-dp",
+  "name": "PS5 USB-C to DisplayPort",
+  "summary": "Sends the picture to a screen through the front USB-C port, with DisplayPort",
+  "category": "system",
+  "repository": {
+    "id": 1511786805,
+    "name": "Los-Santos-Online/PS5-USB-C-to-DP"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-USB-C-DP-*.zip",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and a USB-C to DisplayPort adapter",
+  "know": "Keep HDMI plugged in for recovery. Only one adapter is built in: others need their ID in a config file",
+  "reviewed": "2026-12-30"
+}

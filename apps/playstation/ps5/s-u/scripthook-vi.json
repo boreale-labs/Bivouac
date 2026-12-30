@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "scripthook-vi",
+  "name": "ScriptHook VI",
+  "summary": "Loads native mods into Grand Theft Auto VI, in story mode",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1495430554,
+    "name": "T0PGLitch3r/scripthook-vi-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ScriptHookVI_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Your copy of Grand Theft Auto VI, version 01.002.001, an FTP server and a mod image built for it",
+  "know": "Story mode only, offline. The release holds the loader alone: the mod is built and copied by you",
+  "reviewed": "2026-12-30"
+}

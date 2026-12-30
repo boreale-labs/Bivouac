@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps5-net-mcp",
+  "name": "ps5-net-mcp",
+  "summary": "Shows an AI agent the PS5's network state, over the home network",
+  "category": "network",
+  "repository": {
+    "id": 1513351032,
+    "name": "renan-marcel/ps5-net-mcp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-netd.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Made for AI agents. Traffic capture and the proxy run in a second program on a PC",
+  "reviewed": "2026-12-30"
+}

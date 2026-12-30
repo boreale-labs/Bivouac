@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "slx",
+  "name": "slx",
+  "summary": "Runs unmodified Linux x86-64 programs on the PS5",
+  "category": "system",
+  "purposes": [
+    "linux"
+  ],
+  "repository": {
+    "id": 1492372734,
+    "name": "ZackBeal/slx-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "slx.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Set up in a text file that names the program. A program that needs a missing libc function stops",
+  "reviewed": "2026-12-30"
+}

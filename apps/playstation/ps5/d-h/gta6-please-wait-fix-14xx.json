@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gta6-please-wait-fix-14xx",
+  "name": "GTA VI Please Wait Fix 14.xx",
+  "summary": "Gets Grand Theft Auto VI past an endless “Please wait” screen",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1513159588,
+    "name": "simscorpbs/gta6-please-wait-fix-14xx"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA38500-please-wait-fix-14xx.elf",
+      "kind": "elf"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "For firmware 14.xx, or 12.40 and later with the same error. This file is for PPSA38500; the release has another for PPSA01547",
+  "reviewed": "2026-12-30"
+}

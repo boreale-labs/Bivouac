@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wopl-new-ui",
+  "name": "wOPL-new-ui",
+  "summary": "Starts PS2 games and homebrew from drives and network shares",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1367738129,
+    "name": "DarthMotzkus/wOPL-new-ui"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "OPL.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "know": "A personal build of wOPL with an interface made for 4:3 screens",
+  "reviewed": "2026-12-30"
+}

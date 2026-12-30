@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ps5-restart",
+  "name": "ps5-restart",
+  "summary": "Restarts the console, for example when started from another computer",
+  "category": "system",
+  "purposes": [
+    "power-menu"
+  ],
+  "repository": {
+    "id": 1516389350,
+    "name": "cbsplinter/ps5-restart"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-restart.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "It does not ask first: unsaved progress is lost, and the jailbreak is gone after the restart",
+  "reviewed": "2026-12-30"
+}

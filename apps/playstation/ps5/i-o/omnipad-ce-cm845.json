@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "omnipad-ce-cm845",
+  "name": "OmniPad CE (CM845 fork)",
+  "summary": "Plays on the PS5 with Xbox, 8BitDo, Switch and other controllers",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1514300836,
+    "name": "alejandrotrevi/OmniPad-CE"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "OmniPad-CE.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Fork that adds the UGREEN CM845 Bluetooth adapter; it updates from its own repository, not from OmniPad CE",
+  "reviewed": "2026-12-30"
+}

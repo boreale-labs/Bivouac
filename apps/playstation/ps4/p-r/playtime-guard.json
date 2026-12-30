@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "playtime-guard",
+  "name": "Playtime Guard",
+  "summary": "Limits play time, then closes the game or turns the console off",
+  "category": "system",
+  "purposes": [
+    "parental-control",
+    "timer"
+  ],
+  "repository": {
+    "id": 1483543831,
+    "name": "hmz4z/ps4-playtime-guard"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "PlaytimeGuard-PS4.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-30"
+}

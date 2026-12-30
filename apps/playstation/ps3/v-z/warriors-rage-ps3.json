@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "warriors-rage-ps3",
+  "name": "Warriors Rage PS3",
+  "summary": "Port of Samurai Shodown 64: Warriors Rage to the PS3",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1515959466,
+    "name": "fendimaharsi0-sketch/warriors-rage-ps3"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "samurecomp2-ps3-byog-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "Your own sams64_2.zip and hng64.zip ROM sets",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

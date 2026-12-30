@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xs-bo2-zombies",
+  "name": "XS BO2 Zombies",
+  "summary": "Mod menu for the Zombies mode of Call of Duty: Black Ops II, offline",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1511981033,
+    "name": "XyraL/XS-BO2-Zombies-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "xyral-bo2-zm-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Your copy of Call of Duty: Black Ops II for PS5, version 01.010.000, kstuff and a computer",
+  "know": "Offline only. Tested on firmware 14.40, and not every map and option has been tried",
+  "reviewed": "2026-12-30"
+}
