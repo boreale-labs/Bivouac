@@ -30,17 +30,16 @@
       "to": [
         "ps4debug-ng"
       ],
-      "quote": "Official PlayStation 4 version [ps4debug-NG](https://github.com/Pharaoh2k/ps4debug-NG)",
-      "source": "https://github.com/Pharaoh2k/ps5debug-NG/blob/48631043209685aa9f761e262517990fbd4da848/README.md?plain=1#L14"
+      "quote": "Looking for the PlayStation 4 edition? See **[ps4debug-NG](https://github.com/Pharaoh2k/ps4debug-NG)**.",
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG/blob/68ed18722f35fb15b47e58c380e87c2466813be5/README.md?plain=1#L33"
     },
     {
       "kind": "needs",
       "to": [
-        "elfldr",
-        "etahen"
+        "elfldr"
       ],
-      "quote": "elfldr from etaHEN-class loaders).",
-      "source": "https://github.com/Pharaoh2k/ps5debug-NG/blob/48631043209685aa9f761e262517990fbd4da848/README.md?plain=1#L373"
+      "quote": "using a compatible `umtx`-based ELF loader (such as `elfldr`).",
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG/blob/68ed18722f35fb15b47e58c380e87c2466813be5/README.md?plain=1#L51"
     }
   ],
   "touches": {
