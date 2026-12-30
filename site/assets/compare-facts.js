@@ -33,7 +33,8 @@ export const facts = (app, console, marked, downloads = null) => {
   const state = app.upkeep?.state;
   // What stops it is an answer nobody has, never a rule it does not follow: its level could be higher.
   const next = Object.values(rules).filter((one) => one.level === LEVELS[level + 1]);
-  const open = next.some((one) => one.status === "unknown") && !next.some((one) => one.status === "missing");
+  // `current` holds nothing back when unknown (tools/quality.py, OPEN).
+  const open = next.some((one) => one.status === "unknown" && one.id !== "current") && !next.some((one) => one.status === "missing");
   const given = rules.answers?.value?.split("/").map(Number);
   return {
     id: app.id, name: app.name, summary: app.summary, category: app.category, icon: app.pictures?.icon?.file ?? null,

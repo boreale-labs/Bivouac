@@ -37,6 +37,14 @@ class Scale(unittest.TestCase):
                           ("answers", app() | {"life": None}), ("reports", app() | {"life": None})):
             self.assertEqual(self.rule(name, one), "unknown", name)
 
+    def test_a_file_that_cannot_be_looked_inside_holds_nothing_back(self):
+        one = app([{"status": "not-verifiable"}])
+        self.assertEqual(quality.quality(one, TODAY)["level"], "summit")
+        self.assertEqual(quality.grade({"quality": quality.quality(app([{"status": "not-verifiable"}], repository={"license": None}), TODAY)}), 2)
+
+    def test_the_system_versions_are_asked_at_the_summit(self):
+        self.assertEqual(quality.quality(app([{"console": "ps5", "status": None}]), TODAY)["level"], "ridge")
+
     def test_a_console_whose_system_no_longer_changes(self):
         for console in quality.SETTLED:
             one = app([{"console": console, "status": None}])

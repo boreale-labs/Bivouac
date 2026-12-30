@@ -51,8 +51,8 @@ const USE = 0, PART = 1;
 
 /** What the search needs of search/index.json and search/<language>.json. */
 export function prepare(facts, told) {
-  const apps = facts.apps.map(([id, name, author, category, icon, consoles, grade, deep, reach, downloads, changes, uses, left], at) => ({
-    id, name, author, category, icon, consoles, grade, deep: Boolean(deep), reach, downloads, changes, uses, left: Boolean(left),
+  const apps = facts.apps.map(([id, name, author, category, icon, consoles, grade, deep, reach, downloads, changes, uses, left, points = 0], at) => ({
+    id, name, author, category, icon, consoles, grade, deep: Boolean(deep), reach, downloads, points, changes, uses, left: Boolean(left),
     summary: told.apps[at][0], features: told.apps[at][1], english: Boolean(told.apps[at][2]), plain: plain(name),
   }));
   // word: the homebrews it is in, each as place * 4 + its number of the kind above.
@@ -173,10 +173,10 @@ export const mayCrash = (app, console) => (console ? app.consoles[console] === "
  * How much a homebrew is used, in powers of ten. Each of these takes one away,
  * as if ten times fewer people used it: nobody looks after it, its file may crash, it answers beside its main use.
  */
-const worth = (app, console, beside) => Math.log10(1 + app.downloads) - Number(app.left) - Number(mayCrash(app, console)) - Number(beside);
+const worth = (app, console, beside) => Math.log10(1 + app.points) - Number(app.left) - Number(mayCrash(app, console)) - Number(beside);
 
 /**
- * The homebrews that answer, the closest first, then the most used; then the best rated, then what changes the least. A risk its author documents counts for nothing.
+ * The homebrews that answer, the closest first, then the most followed and used (tools/popularity.py); then the best rated, then what changes the least. A risk its author documents counts for nothing.
  * `close`: none has every word, these have the most of them. `counts`: how many on each console, whichever is asked.
  */
 export function search(ready, query, console = "") {

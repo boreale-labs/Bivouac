@@ -4,20 +4,21 @@ and the grade they give, what a homebrew does that asks for care, and the docume
 Everything here is worked out from what the index already says of a homebrew:
 no opinion, no weight, no average. A rule has one of four answers. MET and
 EXEMPT climb. MISSING stops, and so does UNKNOWN, which is shown as our own
-ignorance and never as a fault.
+ignorance and never as a fault. One rule (OPEN) does not stop while unknown.
 """
 import datetime
 
 MET, MISSING, EXEMPT, UNKNOWN = "met", "missing", "exempt", "unknown"
-SCALE = 1                   # raised when a rule changes: the levels that move that day are our doing (journal.py)
+SCALE = 2                   # raised when a rule changes: the levels that move that day are our doing (journal.py)
 LEVELS = ("valley", "trail", "ridge", "summit")
 # Each rule: the level that asks for it, and what it is about. In the order shown.
 RULES = {
     "fingerprint": ("ridge", "security"), "built": ("summit", "security"), "guarded": ("summit", "security"),
-    "current": ("trail", "compatibility"), "firmware": ("ridge", "compatibility"), "stable": ("trail", "compatibility"),
+    "current": ("trail", "compatibility"), "firmware": ("summit", "compatibility"), "stable": ("trail", "compatibility"),
     "reports": ("trail", "upkeep"), "tended": ("ridge", "upkeep"), "answers": ("summit", "upkeep"),
     "license": ("trail", "openness"), "notes": ("ridge", "openness"),
 }
+OPEN = ("current",)           # shown as unknown, but holds nothing back: a file we cannot look inside (a payload, an archive) would never have a grade
 AREAS = ("security", "compatibility", "upkeep", "openness")
 MARKED = ("switch", "switch2")
 SETTLED = ("n3ds", "nds", "wiiu", "wii", "gamecube", "ps2", "psp", "xbox", "xbox360")   # their system has stopped changing, or never changed: no version to ask an author for
@@ -140,12 +141,17 @@ def notes(app: dict) -> dict:
 
 # ---- The level, the reach and the risks.
 
+def stops(one: dict) -> bool:
+    """Whether this answer keeps a homebrew under the level that asks for it."""
+    return one["status"] == MISSING or (one["status"] == UNKNOWN and one["id"] not in OPEN)
+
+
 def quality(app: dict, today: str) -> dict:
     """The level, and every rule's answer."""
     found = {rule: globals()[rule](app, today) if rule == "tended" else globals()[rule](app) for rule in RULES}
     level = LEVELS[0]
     for name in LEVELS[1:]:
-        if any(found[rule]["status"] in (MISSING, UNKNOWN) for rule, (asked, _) in RULES.items() if asked == name):
+        if any(stops({"id": rule, **found[rule]}) for rule, (asked, _) in RULES.items() if asked == name):
             break
         level = name
     return {"level": level, "rules": [{"id": rule, "level": RULES[rule][0], "area": RULES[rule][1], **found[rule]} for rule in RULES]}
@@ -168,7 +174,7 @@ def grade(app: dict) -> int | None:
     at = LEVELS.index(found["level"])
     if at:
         return at + 2
-    asked = [one["status"] for one in found["rules"] if one["level"] == LEVELS[1]]
+    asked = [one["status"] for one in found["rules"] if one["level"] == LEVELS[1] and (one["status"] == MISSING or stops(one))]
     missing = asked.count(MISSING)
     return 1 if missing > 1 else 2 if missing and UNKNOWN not in asked else 0
 

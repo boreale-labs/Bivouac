@@ -15,6 +15,7 @@ LONGEST = 300               # seconds given to them: the run also has every home
 FEW = 5                     # stars: with fewer, nothing is asked. It is also the fewest new ones that make a homebrew rise
 NEW = 10                    # what a new star counts for, against 1 for an old one
 DOWNLOADS = 100             # as many as a star
+ARCHIVED = 4                # an archived repository has its points divided by this: nobody there will fix it
 CALM = 20                   # added to the older stars, so that a handful of new ones on none does not outrun all the rest
 
 # A release file for a system Bivouac does not list, by its name. One that does not say is taken for the console's.
@@ -116,4 +117,6 @@ def points(one: dict, part: float, known: dict, today: datetime.date) -> dict:
     here, fresh = stars * part, (new or 0) * part
     points = here + (NEW - 1) * fresh + min((one.get("life") or {}).get("downloads", 0) / DOWNLOADS, stars)
     rising = fresh / (here - fresh + CALM) ** .5 if fresh >= FEW else 0
+    if one["repository"].get("archived"):
+        points /= ARCHIVED
     return {"points": round(points), "share": part, "recent": new, "rising": round(rising, 2), **known}

@@ -34,6 +34,10 @@ class Counting(unittest.TestCase):
         self.assertEqual(add(repository(("lamp-1.nro", 90000)))["popularity"]["points"], 200)
         self.assertEqual(add(repository(("lamp-1.nro", 1000)))["popularity"]["points"], 110)
 
+    def test_an_archived_project_comes_after(self):
+        one = {"repository": {"stars": 100, "archived": True}}
+        self.assertEqual(popularity.points(one, 1, {}, datetime.date(2026, 12, 30))["points"], 25)
+
     def test_new_stars_count_more_and_follow_the_days(self):
         days = [0] * 26 + [20, 10]
         first = add(repository(("lamp-1.nro", 0)), days)

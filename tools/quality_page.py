@@ -95,7 +95,7 @@ def scale(app: dict, language: str, catalog: dict, home: str) -> str:
     areas.append(f'<div class="area-none"><span>{catalog["area_performance"]}</span><p>{catalog["qual_performance"]}</p></div>')
     under = f'{out_of(grade, catalog)} · {catalog[f"qual_{name}"]}' if grade else ""
     why = catalog[f"qual_{name}_text"] if grade else catalog["grade_0_text"]
-    asked = [one for one in rules if at + 1 < len(quality.LEVELS) and one["level"] == quality.LEVELS[at + 1] and one["status"] in ("missing", "unknown")]
+    asked = [one for one in rules if at + 1 < len(quality.LEVELS) and one["level"] == quality.LEVELS[at + 1] and quality.stops(one)]
     lacks = ""
     if asked:
         title = catalog["grade_next"].replace("{grade}", out_of(at + 3, catalog))
