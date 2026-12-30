@@ -16,14 +16,14 @@ on:
 permissions:
   contents: read
 
-# The latest of those that wait reads everything: none before it is missed.
-concurrency:
-  group: works
-  cancel-in-progress: false
-
 jobs:
   answers:
     if: ${{ github.event_name != 'discussion' || startsWith(github.event.discussion.title, 'app/') }}
+    # On the job, not on the workflow: a run that is skipped must not take the place of one that waits.
+    # The latest of those that wait reads everything: none before it is missed.
+    concurrency:
+      group: works
+      cancel-in-progress: false
     runs-on: ubuntu-slim
     timeout-minutes: 5
     permissions:
