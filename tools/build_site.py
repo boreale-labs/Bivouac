@@ -40,6 +40,7 @@ import announcements_page  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
+import motifs  # noqa: E402
 import formats_page  # noqa: E402
 import how_page  # noqa: E402
 import not_listed  # noqa: E402
@@ -428,7 +429,7 @@ def sheets_once(part: tuple) -> set:
         (out / path).mkdir(parents=True, exist_ok=True)
         parts = sheet_page.rest(app, index, once.EVERY, words, once.HOME, site.url, releases.address(followed(app), words))
         rest = fill(template("rest.html"), ChainMap({**parts, "home": once.HOME, "root": once.ROOT}, words))
-        lists.write_small(out / path / "sheet.json.gz", {"land": art.land(app["id"], lit(app)), "top": {name: linked(parts[name]) for name in sheet_page.TOP if parts[name]}, "rest": linked(rest), "said": sheet_page.told(app, index, known)})
+        lists.write_small(out / path / "sheet.json.gz", {"land": art.land(app["id"], lit(app), app["category"]), "top": {name: linked(parts[name]) for name in sheet_page.TOP if parts[name]}, "rest": linked(rest), "said": sheet_page.told(app, index, known)})
     return words.used
 
 
@@ -608,6 +609,8 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
     comments_page.looks(out / "assets", index["apps"], {comments_page.FRAMED.get(boreale.html_lang(code), boreale.html_lang(code)): catalog for code, catalog in catalogs.items()})
+    with (out / "assets" / "showcase.css").open("a", encoding="utf-8") as sheet:
+        sheet.write(motifs.styles())
     (out / "assets" / "slim.css").write_text("\n".join((out / "assets" / f"{name}.css").read_text(encoding="utf-8") for name in SLIM_STYLES), encoding="utf-8")
     shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
     shared = pictures(out, index, data, held)

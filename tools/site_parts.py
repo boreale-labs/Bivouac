@@ -324,10 +324,12 @@ def tile(app: dict, root: str, css: str = "") -> str:
 
 def cover(app: dict) -> str:
     """The top of a homebrew's card in a console's list: its first capture, or else a landscape in its colour, which
-    showcase.css draws. The list shows neither when it is read as rows."""
+    showcase.css draws with the thing of its category (motifs.py), lit when it is up to date. The list shows neither when
+    it is read as rows."""
     shots = (app.get("pictures") or {}).get("shots")
     if not shots:
-        return f'<span class="app-cover {tint(app)}" aria-hidden="true"></span>'
+        light = "<i></i>" if lit(app) else ""
+        return f'<span class="app-cover {tint(app)} motif-{app["category"]}" aria-hidden="true">{light}</span>'
     return f'<img class="app-cover" src="{pictured(shots[0].get("small") or shots[0]["file"])}" alt="" loading="lazy" decoding="async">'
 
 

@@ -8,6 +8,8 @@ import random
 
 from boreale_site import landscape
 
+import motifs
+
 GROUND = landscape.HORIZON
 
 
@@ -111,19 +113,24 @@ def ridges(name: str) -> tuple:
     return path(far), path(near)
 
 
-def land(name: str, bright: bool) -> str:
-    """The mountains of one homebrew, always the same for the same name, and its tent: lit when it is up to date."""
+def land(name: str, bright: bool, category: str) -> str:
+    """The mountains of one homebrew, always the same for the same name, and the thing of its category (motifs.py):
+    lit when it is up to date."""
     stars, far, near, rolls = mountains(name)
     stars = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in stars)
     pines = "".join(landscape.pine(x, height).replace("s-build-2", "l-tree").replace("s-build", "l-tree") for x, height in
                     ((774 - rolls.randint(0, 14), rolls.randint(46, 62)), (798, rolls.randint(28, 38)), (972 + rolls.randint(0, 16), rolls.randint(38, 56))))
     pines = f'<g transform="translate(0 {LAND - GROUND})">{pines}</g>'
-    light = (f'<circle class="b-halo" cx="884" cy="{LAND - 26}" r="96" fill="url(#l-glow)"/>', f'<path class="s-window" d="M871 {LAND}Q881 {LAND - 26} 884 {LAND - 50}Q887 {LAND - 26} 897 {LAND}Z"/>') if bright else ("", "")
+    thing, light = motifs.MOTIFS[category]
+    line = 'class="{}" stroke-linecap="round" stroke-linejoin="round"'
+    camp = motifs.shapes(thing, 'class="l-camp"', line.format("l-camp-line"))
+    # Unlit, what would shine stays there, as cold as the rest.
+    camp += motifs.shapes(light, f'class="{"l-lit" if bright else "l-camp"}"', line.format("l-lit-line" if bright else "l-camp-line"))
+    halo = f'<circle class="b-halo" cx="884" cy="{LAND - 26}" r="96" fill="url(#l-glow)"/>' if bright else ""
     return ('<svg class="land" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
             '<defs><radialGradient id="l-glow"><stop class="s-glow-in"/><stop class="s-glow-out" offset="1"/></radialGradient></defs>'
-            f'<g class="l-stars">{stars}</g><path class="l-far" d="{path(far)}"/><path class="l-near" d="{path(near)}"/>{pines}{light[0]}'
-            f'<path class="l-tent" d="M832 {LAND + 4}Q868 {LAND - 28} 884 {LAND - 66}Q900 {LAND - 28} 936 {LAND + 4}Z"/>'
-            f'<path class="l-tree" d="M882.800 {LAND - 74}h2.400v11h-2.400z"/>{light[1]}'
+            f'<g class="l-stars">{stars}</g><path class="l-far" d="{path(far)}"/><path class="l-near" d="{path(near)}"/>{pines}{halo}'
+            f'<g transform="{motifs.placed(884, LAND + 4, 2.8)}">{camp}</g>'
             f'<path class="l-ground" d="M-200 360V{LAND + 16}Q60 {LAND + 26} 330 {LAND + 14}T884 {LAND}T1640 {LAND + 22}V360Z"/></svg>')
 
 
