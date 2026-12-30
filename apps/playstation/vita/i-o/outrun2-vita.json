@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "outrun2-vita",
+  "name": "OutRun 2006: Coast 2 Coast for PS Vita",
+  "summary": "Native port of the racing game OutRun 2006: Coast 2 Coast",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1513035158,
+    "name": "frangarcj/outrun2_vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "OutRun2-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Steam copy of OutRun 2006: Coast 2 Coast, prepared in a web browser, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "A beta: nobody has played the whole game on it yet",
+  "reviewed": "2026-12-30"
+}

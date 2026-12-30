@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rotk-vita-aeterna",
+  "name": "Vita Aeterna",
+  "summary": "Plays The Return of the King, rewritten for the console, from the user's own disc",
+  "category": "games",
+  "repository": {
+    "id": 1510373215,
+    "name": "maxxieheart/rotk-vita-aeterna"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ROTK.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Xbox disc (USA) of The Return of the King, prepared on a computer, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "17 of the 18 levels can be played. Heavy levels often run at 30 frames a second.",
+  "reviewed": "2026-12-30"
+}

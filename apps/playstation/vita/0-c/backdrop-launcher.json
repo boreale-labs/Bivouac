@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "backdrop-launcher",
+  "name": "Backdrop",
+  "summary": "Console-style launcher for games and homebrew, with full-screen art behind each one",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "game-images"
+  ],
+  "repository": {
+    "id": 1508515611,
+    "name": "gavidoc01/Backdrop-Vita-Launcher"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Backdrop.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "It needs unsafe homebrew enabled, and RetroArch for ROMs",
+  "reviewed": "2026-12-30"
+}

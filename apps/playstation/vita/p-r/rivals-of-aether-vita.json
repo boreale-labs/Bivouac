@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rivals-of-aether-vita",
+  "name": "Rivals of Aether",
+  "summary": "Runs the PC version of Rivals of Aether, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1483601168,
+    "name": "Botarguirix/RoAVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "RivalsVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Rivals of Aether, the CapUnlocker and DMR plugins and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Alpha for Steam build 18481652. Matches with four fighters run well below 60 fps",
+  "reviewed": "2026-12-30"
+}

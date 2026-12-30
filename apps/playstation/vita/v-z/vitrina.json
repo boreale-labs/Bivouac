@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitrina",
+  "name": "Vitrina",
+  "summary": "Home screen that shows games and apps as shelves of covers",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1507492629,
+    "name": "pilikan/Vitrina"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Vitrina.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Its menus are in Russian.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "warthog",
+  "name": "Warthog",
+  "summary": "A-10 Warthog flight simulator with campaign missions and training lessons",
+  "category": "games",
+  "repository": {
+    "id": 1502710973,
+    "name": "erinthegato/warthog"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "warthog.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "The author calls it a work in progress",
+  "reviewed": "2026-12-30"
+}

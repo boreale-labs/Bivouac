@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "duckynerdball-tweaks",
+  "name": "DuckyNerdball's PS Vita and PS TV Tweaks",
+  "summary": "System plugins and apps for PS TV and PS Vita: 720p output, more game memory and startup tweaks",
+  "category": "system",
+  "purposes": [
+    "kernel-patches",
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1514232150,
+    "name": "DuckyNerdball/DuckyNerdballsPSVitaAndPsVitaTvTweaks-Releases"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PlayStationTV-Unlocks-v*.zip",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Developed and tested on one PS TV (3.65) and one PS Vita (3.60); kernel plugins can stop a console from starting",
+  "reviewed": "2026-12-30"
+}

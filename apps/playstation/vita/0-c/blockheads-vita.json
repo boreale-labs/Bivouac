@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "blockheads-vita",
+  "name": "Blockheads Vita",
+  "summary": "Runs the Android version of The Blockheads offline, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1510668713,
+    "name": "Thousandsum4452/blockheads-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "blockheads-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own APK of The Blockheads 1.7.6 for Android, kubridge and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "An early version: back up your worlds before installing a new one",
+  "reviewed": "2026-12-30"
+}

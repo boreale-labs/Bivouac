@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pce4vita",
+  "name": "PCE4VITA",
+  "summary": "PC Engine and TurboGrafx-16 emulator, built on Geargrafx",
+  "category": "emulators",
+  "purposes": [
+    "emulator-pc-engine"
+  ],
+  "repository": {
+    "id": 1512613973,
+    "name": "theheroGAC/PCE4VITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PCE4VITA.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

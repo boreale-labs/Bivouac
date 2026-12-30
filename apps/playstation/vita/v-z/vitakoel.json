@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vitakoel",
+  "name": "VitaKoel",
+  "summary": "Plays the music of your own Koel server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1514055730,
+    "name": "MakeInLab/VitaKoel"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaKoel.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Koel server reachable over HTTPS",
+  "know": "Experimental version: its author warns that errors may remain, especially on the console.",
+  "reviewed": "2026-12-30"
+}

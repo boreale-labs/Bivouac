@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "absorb-vita",
+  "name": "Absorb Vita",
+  "summary": "Plays the audiobooks of your Audiobookshelf server, and reads its comics and books",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1513511385,
+    "name": "psychomantium/absorb-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "absorb_vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "An Audiobookshelf server, and libshacccg.suprx",
+  "reviewed": "2026-12-30"
+}

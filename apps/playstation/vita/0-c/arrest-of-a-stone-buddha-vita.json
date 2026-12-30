@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "arrest-of-a-stone-buddha-vita",
+  "name": "Arrest of a stone Buddha",
+  "summary": "Runs the PC version of Arrest of a stone Buddha, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1515557654,
+    "name": "Botarguirix/ABuddhaVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ABuddhaVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Arrest of a stone Buddha and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Made for Steam build 5830773. Nobody has yet played the whole game on it",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vitasnap",
+  "name": "VitaSnap",
+  "summary": "Shows the console's screenshots, photos and videos on a phone or computer over Wi-Fi",
+  "category": "media",
+  "purposes": [
+    "screenshot-sharing",
+    "file-server"
+  ],
+  "repository": {
+    "id": 1512195545,
+    "name": "Heshamiscoding/vitasnap"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "vitasnap.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "The connection is not encrypted: use it on your home Wi-Fi only",
+  "reviewed": "2026-12-30"
+}

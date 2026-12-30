@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cube-dash",
+  "name": "CubeDash",
+  "summary": "Arcade game in 3D where a cube runs through levels or an endless track",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1515425376,
+    "name": "DarthZephyrus/Cube-Dash-VITA"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "CubeDash-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

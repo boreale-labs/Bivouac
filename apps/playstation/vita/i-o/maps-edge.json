@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "maps-edge",
+  "name": "Maps Edge",
+  "summary": "Offline maps with search and routes by car, on foot or by bike",
+  "category": "system",
+  "repository": {
+    "id": 1514036104,
+    "name": "beckettzero/Maps-Edge-PSVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MAPSEDGE.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A map made with its Windows program",
+  "know": "A 3G Vita uses its own GPS; a Wi-Fi Vita needs a phone that sends its position",
+  "reviewed": "2026-12-30"
+}

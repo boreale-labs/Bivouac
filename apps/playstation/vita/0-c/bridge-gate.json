@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bridge-gate",
+  "name": "Bridge;Gate",
+  "summary": "Plays a Windows computer's games remotely, with the console as the controller",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1470753796,
+    "name": "Bu3n4sT4rd3s/BridgeGate"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "BridgeGate-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "A Windows computer that runs Bridge;Gate",
+  "know": "The PS Vita version is a beta and signs in to an account on the project's server",
+  "reviewed": "2026-12-30"
+}

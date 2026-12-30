@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "checkers-embedded",
+  "name": "Checkers",
+  "summary": "Checkers against the computer, with eight variants of the rules",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1514594763,
+    "name": "joyrider3774/checkers_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_Checkers.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_Checkers.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "Vita_Checkers.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_Checkers.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_Checkers.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "gamecube",
+      "file": "GameCube_Checkers.dol",
+      "kind": "cube"
+    },
+    {
+      "console": "ps2",
+      "file": "PS2_Checkers.zip",
+      "kind": "ee"
+    },
+    {
+      "console": "switch",
+      "file": "Switch_Checkers.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

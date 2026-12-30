@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vitanetview",
+  "name": "VitaNetView",
+  "summary": "Web browser based on NetSurf",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1513802199,
+    "name": "radi7777/VitaNetView"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaNetView.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "There is no JavaScript, so pages that depend on it do not work or are incomplete",
+  "reviewed": "2026-12-30"
+}

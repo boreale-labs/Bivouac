@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ring-pilot",
+  "name": "Ring Pilot",
+  "summary": "Small flying game: pass through the rings and keep away from the storms",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1516796256,
+    "name": "wonmor/ring-pilot"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "ring-pilot.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "Tried in the Vita3K emulator only, not yet on a real PS Vita",
+  "reviewed": "2026-12-30"
+}

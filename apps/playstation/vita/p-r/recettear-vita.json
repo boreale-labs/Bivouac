@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "recettear-vita",
+  "name": "Recettear-Vita",
+  "summary": "A port of Recettear: An Item Shop's Tale, played with the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1509151947,
+    "name": "Tolstovku/recettear-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Recettear-Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Recettear, the English PC version",
+  "warns": [
+    "game"
+  ],
+  "know": "Nobody has yet played it through from start to finish on a console",
+  "reviewed": "2026-12-30"
+}

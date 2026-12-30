@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "youvita",
+  "name": "YouVita",
+  "summary": "Client for YouTube",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1515854383,
+    "name": "vitaenterprise/youvita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "youvita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "No live streams, no Shorts, no Google sign-in",
+  "reviewed": "2026-12-30"
+}

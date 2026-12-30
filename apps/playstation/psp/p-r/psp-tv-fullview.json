@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "psp-tv-fullview",
+  "name": "PSP TV FullView",
+  "summary": "Stretches the PSP's TV output to fill the whole screen",
+  "category": "system",
+  "repository": {
+    "id": 1515707750,
+    "name": "r57zone/PSPTVFullView"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP.TV.FullView.*.zip",
+      "kind": "prx"
+    }
+  ],
+  "know": "Composite cable only, no 480p. Works on a PSP-3000 09g with 6.61; some other models may be incompatible or are untested",
+  "reviewed": "2026-12-30"
+}

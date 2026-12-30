@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "friends-of-ringo-ishikawa-vita",
+  "name": "The Friends of Ringo Ishikawa",
+  "summary": "Runs the PC version of The Friends of Ringo Ishikawa, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1508872407,
+    "name": "Botarguirix/TFORIVita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "TFORIVita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of The Friends of Ringo Ishikawa and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "know": "Made for Steam build 24302590. Nobody has yet played the whole game on it",
+  "reviewed": "2026-12-30"
+}

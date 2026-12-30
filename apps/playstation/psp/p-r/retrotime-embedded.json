@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "retrotime-embedded",
+  "name": "RetroTime",
+  "summary": "Eight games based on arcade classics, in three game modes",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1514588012,
+    "name": "joyrider3774/retrotime_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_RetroTime.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_RetroTime.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "Vita_RetroTime.vpk",
+      "kind": "vpk"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_RetroTime.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_RetroTime.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "gamecube",
+      "file": "GameCube_RetroTime.dol",
+      "kind": "cube"
+    },
+    {
+      "console": "ps2",
+      "file": "PS2_RetroTime.zip",
+      "kind": "ee"
+    },
+    {
+      "console": "switch",
+      "file": "Switch_RetroTime.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

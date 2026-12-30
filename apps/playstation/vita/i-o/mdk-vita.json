@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mdk-vita",
+  "name": "MDK Vita",
+  "summary": "A port of the PC game MDK, played with the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1513122526,
+    "name": "SuperVitaKDM/mdk-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "MDK_Vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of MDK from Steam or GOG, and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

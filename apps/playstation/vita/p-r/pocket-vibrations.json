@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pocket-vibrations",
+  "name": "Pocket Vibrations",
+  "summary": "Plays your own music files, with playlists and an equaliser",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1515735483,
+    "name": "kosmro/PocketVibrations_Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "PocketVibrations-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

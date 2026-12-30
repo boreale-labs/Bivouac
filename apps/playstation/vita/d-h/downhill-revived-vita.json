@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "downhill-revived-vita",
+  "name": "Downhill Revived for PS Vita",
+  "summary": "Native port of the PS2 racing game Downhill Domination",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1484711393,
+    "name": "josephinoo/downhill-revived-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "DownhillRevived-vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own dump of the USA Downhill Domination disc (SCUS-97177)",
+  "warns": [
+    "game"
+  ],
+  "know": "Early version: a whole race and saves are untested, and movies are skipped",
+  "reviewed": "2026-12-30"
+}

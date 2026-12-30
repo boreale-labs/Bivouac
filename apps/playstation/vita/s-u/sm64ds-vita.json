@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sm64ds-vita",
+  "name": "Super Mario 64 DS for PS Vita",
+  "summary": "Native port of Super Mario 64 DS, built from its decompilation",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1453164984,
+    "name": "JackRuss9/sm64ds-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "sm64ds-vita-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Super Mario 64 DS ROM, European version",
+  "warns": [
+    "game"
+  ],
+  "know": "Without libshacccg.suprx it uses a much slower renderer",
+  "reviewed": "2026-12-30"
+}

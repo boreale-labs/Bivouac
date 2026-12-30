@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "psp-netfront-tls",
+  "name": "PSP NetFront TLS",
+  "summary": "Plugin that adds TLS 1.2 and 1.3 to the PSP's own web browser and RSS Channel",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1511979298,
+    "name": "pierrelouys/psp_netfront_tls"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "psp_netfront_tls_*.zip",
+      "kind": "prx"
+    }
+  ],
+  "know": "Set the PSP's clock first. Early, tested mainly on a PSP-1000; firmware other than 6.61 may freeze. Not for banking or important passwords",
+  "reviewed": "2026-12-30"
+}

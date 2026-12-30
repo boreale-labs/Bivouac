@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kuru-kuru-kururin-vita",
+  "name": "Kuru Kuru Kururin",
+  "summary": "Runs the GBA version of Kuru Kuru Kururin, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1513833948,
+    "name": "CursedTolonos/kururin-vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "Kururin-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own European cartridge dump of Kuru Kuru Kururin",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

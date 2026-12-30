@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "vitarps5",
+  "name": "VitaRPS5",
+  "summary": "Plays your PS4 or PS5 on the console, with Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1003469611,
+    "name": "mauricio-gg/vitaki-vitarps5"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaRPS5-v*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

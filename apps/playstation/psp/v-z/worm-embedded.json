@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "worm-embedded",
+  "name": "Worm",
+  "summary": "Copter game: hold a button to climb and fly through an endless cave",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1513284024,
+    "name": "joyrider3774/worm_embedded"
+  },
+  "files": [
+    {
+      "console": "psp",
+      "file": "PSP_Worm.PBP",
+      "kind": "pbp"
+    },
+    {
+      "console": "ps3",
+      "file": "PS3_Worm.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "n3ds",
+      "file": "3DS_Worm.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "nds",
+      "file": "NDS_Worm.nds",
+      "kind": "nds"
+    },
+    {
+      "console": "gamecube",
+      "file": "GameCube_Worm.dol",
+      "kind": "cube"
+    },
+    {
+      "console": "ps2",
+      "file": "PS2_Worm.zip",
+      "kind": "ee"
+    },
+    {
+      "console": "switch",
+      "file": "Switch_Worm.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
