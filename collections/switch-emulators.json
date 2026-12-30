@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "switch-emulators",
+  "title": "Switch emulators",
+  "summary": "Portables, home consoles and arcades, with the games you already own",
+  "homebrews": [
+    {
+      "id": "mgba",
+      "why": "For Game Boy, Game Boy Color and Game Boy Advance games"
+    },
+    {
+      "id": "noods",
+      "why": "For DS games, which it can draw in a higher resolution"
+    },
+    {
+      "id": "flycast",
+      "why": "For Dreamcast games and the Naomi and Atomiswave arcade boards"
+    },
+    {
+      "id": "ppsspp-switch-community",
+      "why": "For PSP games, in a recent build of PPSSPP made by a player"
+    },
+    {
+      "id": "pfbneo",
+      "why": "For arcade games, with covers and lists"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
