@@ -200,15 +200,15 @@ The card is a postcard: the capture, before mountains of its icon's hue. The pag
 
 ## Comments
 
-A sheet's comments are the Discussions of Bivouac's repository: everyone reads them on the sheet without an account, and writes on GitHub with one. No server, no third party, nothing to pay, and a visitor's browser asks GitHub for nothing: [`tools/comments.py`](../tools/comments.py) reads the threads when the site is published, [`tools/comments_page.py`](../tools/comments_page.py) writes them into the sheet.
+A sheet's comments are a discussion of Bivouac's repository, shown on the sheet by [giscus](https://giscus.app): everyone reads them without an account, and writes there after signing in with GitHub. Free, no server of ours. The frame comes by itself, when the part nears the screen.
 
-- A sheet's thread is a discussion of the category **General** titled `app/<id>`. The sheet's button opens GitHub's form with both filled in: the thread is made by its first comment. Several threads of one title are read as one; another category or title is left alone.
-- **The author** is told apart by the account: the one that owns the repository the sheet is read from. An organisation writes nothing, so its members have no badge.
-- A comment is shown as the release notes are: no link, picture nor HTML, cut when long, and left out when it speaks of what [the rules](../docs/rules.md) refuse. Its date leads to it on GitHub. A sheet shows its six latest threads, those before in one line that opens.
-- **Moderation** is done on GitHub, on the discussion: delete or edit and the site is published again; hide, and the comment leaves with the next publication (at the latest the daily one). GitHub's own tools block an account.
-- While the repository's Discussions are off (Settings › General › Features), no sheet has the part.
-- A publication that cannot read them leaves the comment part off the sheets, and the next one puts it back.
-- Another use of the Discussions takes its own category, with the same `app/<id>` title: `gather()` of `tools/comments.py` reads the one category it is given, and its query is where reactions are asked for.
+- A sheet's discussion is titled `app/<id>`, in the category **Sheets** (its address `sheets`, of the Announcement format: only the maintainers and giscus open one there). giscus opens it at the first message or reaction. Other uses of the Discussions take their own category.
+- **The author** is told apart by the account that owns the repository the sheet is read from: the frame's theme writes « Author » after their name ([`assets/talk.css`](assets/talk.css), one file for each owner under `assets/talk/`). An organisation writes nothing, so its members have no badge.
+- [`assets/talk.js`](assets/talk.js) builds the frame: no script of giscus.app runs in the page, whose policy only lets that site be framed. giscus.app, and GitHub through it, then see the visit, as any frame's site does. Signing in comes back to the sheet with a session, which `frame.js` keeps in the browser and takes out of the address before the counter reads it.
+- [`giscus.json`](../giscus.json) lets only bivouac.boreale.dev open the repository's discussions.
+- [`tools/comments.py`](../tools/comments.py) asks GitHub for the two ids the frame needs when the site is published. Without Discussions or without the category, no sheet has the part.
+- **To turn it on**: the repository's Discussions (Settings › General › Features), the category, and the [giscus app](https://github.com/apps/giscus) installed on this repository alone; then publish the site.
+- **Moderation** is done on GitHub, on the discussion: what is hidden or deleted leaves the sheet at once.
 
 ## Without internet
 
