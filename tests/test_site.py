@@ -483,6 +483,17 @@ class Site(Building):
         self.assertNotIn("releases/download", page)
         self.assertNotIn("torch/wiki", page)
 
+    def test_an_archived_homebrew_says_where_else_to_look(self):
+        entry = {"id": "torch", "name": "Torch", "summary": "Lights the way", "category": "system", "purposes": [], "consoles": ["switch"],
+                 "repository": {"name": "example/torch", "url": "https://github.com/example/torch"}, "reason": "gone", "since": "2026-12-20",
+                 "archives": [{"name": "Software Heritage", "url": "https://archive.softwareheritage.org/x"}],
+                 "copy": {"name": "someone/torch", "url": "https://github.com/someone/torch"}}
+        near = app(category="system", repository={**app()["repository"], "stars": 3})
+        page = (self.build(near, archived=[entry]) / "app" / "torch" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://archive.softwareheritage.org/x" rel="noreferrer"', page)
+        self.assertIn('href="https://github.com/someone/torch" rel="noreferrer"', page)
+        self.assertIn("Others of the same kind", page)
+
     def test_each_mark_of_the_real_sheet_leads_to_its_words(self):
         page = (self.build(self.rated()) / "how" / "index.html").read_text(encoding="utf-8")
         for name in ("words", "quality", "station", "rules", "camp", "steps", "data"):          # Addresses given elsewhere.

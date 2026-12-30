@@ -703,13 +703,39 @@ def archived(wanted: list[dict], wrong: list[dict], found: list[dict], before: d
         kept = last or was.get("kept") or lost.get(name)
         files = (kept or {}).get("files") or []
         version = {"version": files[0]["version"], "released": files[0]["date"]} if files else {key: was[key] for key in ("version", "released") if key in was}
+        was = {key: value for key, value in was.items() if key != "copy"}                # The sheet's, today.
+        copy = {"copy": {"name": sheet["copy"], "url": f"https://github.com/{sheet['copy']}"}} if sheet.get("copy") else {}
         entries.append({
-            **was, "id": name, "name": sheet["name"], "summary": sheet["summary"], "category": sheet["category"], "purposes": sheet.get("purposes", []),
+            **was, **copy, "id": name, "name": sheet["name"], "summary": sheet["summary"], "category": sheet["category"], "purposes": sheet.get("purposes", []),
             "consoles": [file["console"] for file in sheet["files"]],
             "repository": {"name": sheet["repository"]["name"], "url": f"https://github.com/{sheet['repository']['name']}"},
             "reason": why.get(name, was.get("reason")), "since": sheet.get("gone") or was.get("since") or today, **version, **({"kept": kept} if kept else {}),
         })
     return entries
+
+
+def answer(url: str) -> dict:
+    """What an archive says of an address: nothing when it has none, or does not answer."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Bivouac"}), timeout=30) as told:
+            return json.loads(told.read())
+    except (OSError, ValueError):
+        return {}
+
+
+def elsewhere(entries: list[dict], ask=answer) -> None:
+    """The public archives that do hold the code of an archived homebrew, asked until both do. One found stays."""
+    for entry in entries:
+        found = {one["name"]: one["url"] for one in entry.get("archives") or []}
+        repository = entry["repository"]["url"]
+        if "Wayback Machine" not in found:
+            snapshot = ask(f"https://archive.org/wayback/available?url={repository}").get("archived_snapshots", {}).get("closest", {})
+            if snapshot.get("available"):
+                found["Wayback Machine"] = snapshot["url"].replace("http://", "https://", 1)
+        if "Software Heritage" not in found and ask(f"https://archive.softwareheritage.org/api/1/origin/{repository}/visit/latest/?require_snapshot=true").get("snapshot"):
+            found["Software Heritage"] = f"https://archive.softwareheritage.org/browse/origin/directory/?origin_url={repository}"
+        if found:
+            entry["archives"] = [{"name": name, "url": url} for name, url in found.items()]
 
 
 def carry(entries: list[dict], out: Path, last: Path | None) -> None:
@@ -862,6 +888,8 @@ def main() -> int:
     day = whole(options.last)["date"] if changed else today         # The day every repository was last looked at.
     kept = archived(wanted, wrong, found, before, previous(options.last, "index.json", "archived"), today)
     carry(kept, options.out, options.last)
+    if not options.only:
+        elsewhere(kept)
     put(options.out, {"schema": SCHEMA, "date": day, "apps": found, "archived": kept, **beside}, len(wanted), wrong, options.last, before, now, read)
     return 1 if options.only and not all(map(expected, wrong)) else 0
 
