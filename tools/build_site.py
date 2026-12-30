@@ -35,6 +35,7 @@ import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
 import card_page  # noqa: E402
 import comments  # noqa: E402
+import comments_page  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
@@ -233,6 +234,22 @@ def yours_page(index: dict, catalog: dict, home: str) -> dict:
     }
 
 
+def takedown_page(catalog: dict, home: str) -> dict:
+    """What can be asked to be removed, how, and how to contest it. Every request is an issue, or goes to GitHub."""
+    guides = "https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-"
+    said = lambda *keys: landscape.rows((catalog[f"tk_{key}"], catalog[f"tk_{key}_text"]) for key in keys)   # noqa: E731
+    plain = {name: catalog[f"tk_{key}"] for name, key in (("holds_title", "holds_title"), ("can_title", "can_title"), ("ask_title", "ask_title"), ("ask_text", "ask_text"), ("ask_button", "ask_button"),
+                                                          ("ask_public", "public"), ("next_title", "next_title"), ("next_text", "next_text"), ("dmca_title", "github_title"), ("dmca_text", "github_text"),
+                                                          ("dmca_button", "github_button"), ("wrong_title", "wrong_title"), ("wrong_text", "wrong_text"), ("wrong_button", "wrong_button"), ("counter_button", "counter_button"))}
+    return {
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["tk_title"]}</h1>\n    <p class="lede">{catalog["tk_lede"]}</p>\n  </section>',
+        **plain,
+        "holds": said("no_file", "sheet", "pictures"), "can": said("can", "cannot"), "ask": said("which", "what", "proof", "remove"),
+        "ask_form": form("withdraw"), "notice": f"{guides}takedown-notice", "counter": f"{guides}counter-notice",
+        "contest": f"{GITHUB}/issues/new?title=Contest%3A+",
+    }
+
+
 def data_page(index: dict, catalog: dict, site: boreale.Site, home: str, root: str) -> dict:
     """For those who write programs: every address, and an example of each badge."""
     url, api = site.url, site.url + open_data.API
@@ -271,7 +288,7 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
         landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
             (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["picks_title"], f"{home}collections/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["arch_title"], f"{home}archive/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
-                                         (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
+                                         (catalog["data_title"], f"{home}data/"), (catalog["tk_link"], f"{home}takedown/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
 
 
 def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dict) -> str:
@@ -287,7 +304,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
            "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}, **{f"dv-{console}": devices.whole(console) for console in CONSOLES}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
-           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "works.js", "sheet.js"]}
+           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "works.js", "talk.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
@@ -498,6 +515,7 @@ def in_language(language: str) -> None:
     write("data", "data/", lambda home: data_page(index, catalog, site, home, site_parts.site_root(home, language)), f'{catalog["data_title"]} · Bivouac', catalog["open_lede"],
           extra=open_data.dataset(index, language, catalog, site))
     write("yours", "yours/", lambda home: yours_page(index, catalog, home), catalog["title_own"], catalog["own_lede"])
+    write("takedown", "takedown/", lambda home: takedown_page(catalog, home), f'{catalog["tk_title"]} · Bivouac', catalog["tk_lede"])
     write("lost", "", lambda home: lost_page(catalog, home), catalog["lost_page_title"], catalog["lost_text"], "404.html")
     write("authors", "authors/", lambda home: relations_page.authors_page(index, language, catalog, home), f'{catalog["aut_title"]} · Bivouac', catalog["aut_lede"])
     # A variant with no sheets of its own: its closest language's are read in it (near_pages).
@@ -579,6 +597,7 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
+    comments_page.looks(out / "assets", index["apps"], {comments_page.FRAMED.get(boreale.html_lang(code), boreale.html_lang(code)): catalog for code, catalog in catalogs.items()})
     (out / "assets" / "slim.css").write_text("\n".join((out / "assets" / f"{name}.css").read_text(encoding="utf-8") for name in SLIM_STYLES), encoding="utf-8")
     shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
     shared = pictures(out, index, data, held)
@@ -609,7 +628,7 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
     count = len(slim_pages(index))
     beside(lambda run: sum(run(near_pages, [(at, at + SOME) for at in range(0, count, SOME)])))
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), "lab/", "collections/", *(f"collections/{held[0]['id']}/" for held in picks_page.shown(index)), "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "authors/", "archive/",
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), "lab/", "collections/", *(f"collections/{held[0]['id']}/" for held in picks_page.shown(index)), "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "takedown/", "authors/", "archive/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{entry['id']}/" for entry in [*index["apps"], *index.get("archived", [])])]
     sitemaps(out, site, paths)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")

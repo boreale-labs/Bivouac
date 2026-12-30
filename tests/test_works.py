@@ -6,13 +6,17 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import comments  # noqa: E402
 import works  # noqa: E402
+from tests.test_comments import PLACE  # noqa: E402
 from tests.test_site import LIBRARY, Building, app, file  # noqa: E402
 if LIBRARY:
     import check_site
+    import whole
     import works_page
     from site_parts import CONSOLES
 
@@ -94,7 +98,10 @@ class Counting(unittest.TestCase):
 @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
 class Showing(Building):
     def test_the_sheet_has_the_way_to_answer_and_no_answer_of_its_own(self):
-        page = self.sheet(app("lamp", file(version="1.0.0")))
+        with mock.patch.object(comments, "read", lambda _: PLACE):
+            out = self.build(app("lamp", file(version="1.0.0")))
+        page = whole.page(out, "app/lamp/", "en-US")
+        self.assertLess(page.index('id="works"'), page.index('class="talk"'))
         self.assertIn('<div class="wk" id="works" hidden', page)
         self.assertIn("discussions/new?category=works-for-me&amp;title=app%2Flamp", page)
         self.assertIn(works_page.ANSWERS, page)

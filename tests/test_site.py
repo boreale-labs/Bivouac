@@ -142,6 +142,14 @@ class Site(Building):
         for template in ("propose", "correct", "withdraw"):
             self.assertIn(f'<a class="button" href="https://github.com/boreale-labs/Bivouac/issues/new?template={template}.yml"', page)
 
+    def test_removal_requests_have_their_page_and_are_led_to(self):
+        out = self.build(app())
+        page = (out / "takedown" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://github.com/boreale-labs/Bivouac/issues/new?template=withdraw.yml"', page)
+        self.assertIn('id="wrong"', page)
+        self.assertIn('takedown/', (out / "yours" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('takedown/', self.sheet(app()))
+
     def test_text_of_the_index_is_escaped(self):
         self.assertIn("Lights the &lt;lamp&gt;", self.sheet(app()))
 

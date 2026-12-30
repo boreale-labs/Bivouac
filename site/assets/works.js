@@ -68,7 +68,7 @@
       const console = app.consoles.find((known) => known.id === one.console);
       const what = [console.name, filled("version", one.version), one.firmware ? filled("system", one.firmware) : ""].filter(Boolean).join(" · ");
       return make("li", "", mark(one.result), make("div", "",
-        make("p", "", way(String(one.url), "talk-name", one.author), String(one.author).toLowerCase() === app.owner ? make("span", "talk-badge", words.author) : null, make("span", "wk-said", words[one.result])),
+        make("p", "", way(String(one.url), "wk-name", one.author), String(one.author).toLowerCase() === app.owner ? make("span", "wk-badge", words.author) : null, make("span", "wk-said", words[one.result])),
         make("p", "wk-what", `${what} · `, when)));
     };
     const found = [];
@@ -78,10 +78,10 @@
       const latest = now.flatMap((group) => group.reports).sort((a, b) => String(b.at).localeCompare(String(a.at))).slice(0, SHOWN);
       found.push(make("ul", "wk-lines", ...latest.map(line)));
     } else {
-      found.push(make("div", "talk-none", part.querySelector(".wk-art").content.cloneNode(true), make("p", "", words.empty)));
+      found.push(make("div", "wk-none", part.querySelector(".wk-art").content.cloneNode(true), make("p", "", words.empty)));
     }
     if (older) {
-      found.push(make("details", "talk-earlier", make("summary", "", filled("others", number(older))),
+      found.push(make("details", "wk-older", make("summary", "", filled("others", number(older))),
         make("ul", "wk-cards", ...before.slice(0, OLDER).map(({ console, version, reports: group }) => make("li", "wk-card", head(console, version), tally(group))))));
     }
     part.querySelector(".wk-found").replaceChildren(...found);

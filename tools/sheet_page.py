@@ -696,11 +696,11 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
-        "works": works_page.block(app, catalog),
-        "comments": comments_page.part(app, index.get("comments"), language, catalog, written),
+        "comments": comments_page.part(app, index.get("comments"), catalog, works_page.block(app, catalog)),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),
         "also": relations_page.similar(app, index, language, catalog, {}, home),
         "near": near(app, index, language, catalog, home),
+        "takedown": f"{home}takedown/",
         "fix": form("correct", title=f"Correct: {app['name']}", id=app["id"]), "remove": form("withdraw", title=f"Withdraw: {app['name']}", id=app["id"]),
     }

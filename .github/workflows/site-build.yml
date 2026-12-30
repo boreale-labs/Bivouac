@@ -19,8 +19,8 @@ permissions:
   contents: read
 
 jobs:
-  # The sheets' comments (tools/comments.py), read once here with the one right they ask for: the pages show them,
-  # and a visitor's browser asks GitHub for nothing.
+  # Where the sheets' comments are kept (tools/comments.py): two ids, asked for once here with the one right that
+  # takes. The messages themselves are read by each sheet's frame.
   comments:
     runs-on: ubuntu-slim
     timeout-minutes: 5
