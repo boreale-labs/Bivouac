@@ -222,10 +222,9 @@ def page(index: dict, language: str, catalog: dict, known: dict, home: str, site
              f'<details class="tucked"><summary>{catalog["s_more"].replace("{n}", str(len(there)))}</summary><dl class="rows feeds">{each}</dl></details></div>')
     risks = folded([danger(*one, language, catalog, known, home) for one in dangers(index)], RISKS, "apps", catalog)
     days_told = "".join(one_week(those, index, language, catalog, known, home, not at) for at, those in enumerate(weeks(index)))
-    drawings, risks, days_told = art.shared(risks, days_told)   # A tile weighs 380 bytes, hundreds of times over.
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["nav_new"]}</h1>\n    <p class="lede">{catalog["news_lede"]}</p>\n  </section>',
         "news_picks": devices.choice(index["apps"], catalog, every=True),
         "risks": f'<section class="section" id="risks">\n    <div class="section-head"><h2>{catalog["news_risks"]}</h2><p>{catalog["news_risks_text"]}</p></div>\n    {risks}\n  </section>' if dangers(index) else "",
-        "days": days_told, "feeds": feeds, "announcements": announcements_page.every(catalog), "drawings": devices.symbols("all") + drawings,
+        "days": days_told, "feeds": feeds, "announcements": announcements_page.every(catalog), "drawings": devices.symbols("all"),
     }

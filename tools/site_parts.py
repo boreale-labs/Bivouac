@@ -313,10 +313,11 @@ def pictured(path: str) -> str:
 
 
 def tile(app: dict, root: str, css: str = "") -> str:
-    """A homebrew's icon, or its category's drawing when it has none to show."""
+    """A homebrew's icon, or when it has none to show a stand-in that looks like one: the initial of its name before a
+    tent, in a dashed frame (site.css)."""
     icon = (app.get("pictures") or {}).get("icon")
     if not icon:
-        return art.tile(app["category"], css)
+        return f'<span class="tile standin{" " + css if css else ""}" data-initial="{text(app["name"][:1].upper())}" aria-hidden="true"></span>'
     side, late = (128, "") if css else (56, ' loading="lazy"')
     return f'<img class="tile logo{" " + css if css else ""}" src="{pictured(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
 

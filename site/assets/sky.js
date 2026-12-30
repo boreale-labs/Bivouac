@@ -225,7 +225,12 @@ const step = (by, sign, label) => {
   return button;
 };
 const tile = (app) => {
-  if (!app.icon) return drawing("0 0 56 56", facts.categories[app.category], `tile c-${app.category}`);
+  if (!app.icon) {
+    // The frame the pages draw for it (tile() in site_parts.py).
+    const none = Object.assign(element("span", "tile standin"), { ariaHidden: "true" });
+    none.dataset.initial = [...app.name][0].toUpperCase();
+    return none;
+  }
   return Object.assign(element("img", "tile logo"), { alt: "", width: 56, height: 56, src: assets + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon) });
 };
 const listOf = (category) => `${home}apps/${console_ ? `${console_}/` : ""}?category=${category}`;

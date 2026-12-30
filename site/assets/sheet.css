@@ -58,7 +58,7 @@
 .who > div { flex: 1 1 10.5rem; min-width: 0; padding-top: 66px; }
 .sheet :is(p, h2) { overflow-wrap: anywhere; }
 .tile.large { width: 128px; height: 128px; padding: 12px; border-radius: 30px; box-shadow: 0 0 0 5px var(--bg); }
-.tile.logo.large { padding: 0; }
+.tile.logo.large { padding: 5px; }
 .who h1 { max-width: none; font-size: clamp(1.9rem, 4.2vw, 3.25rem); line-height: 1.06; overflow-wrap: anywhere; hyphens: manual; }
 .who p { margin-top: 8px; color: var(--muted); }
 .who-for { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; }
@@ -427,7 +427,6 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .forks small { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; color: var(--muted); font-size: 0.9375rem; }
 .mate { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; color: var(--text); font-weight: 600; text-decoration-color: var(--edge); text-underline-offset: 0.2em; }
 .mate .tile { width: 36px; height: 36px; padding: 3px; border-radius: 10px; }
-.mate .tile.logo { padding: 0; }
 .mate small { color: var(--muted); font-weight: 400; font-size: 0.9375rem; }
 .mates { display: flex; flex-wrap: wrap; gap: 4px 32px; margin: 0; padding: 0; list-style: none; }
 .games { display: grid; gap: 10px; max-width: 36rem; }

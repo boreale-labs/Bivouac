@@ -104,7 +104,11 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 
 /* ---- A homebrew's category, drawn. */
 .tile { flex: none; display: block; width: 56px; height: 56px; padding: 5px; border-radius: 14px; background: oklch(var(--tile) var(--hue, 250)); color: oklch(var(--tile-ink) var(--hue, 250)); }
-.tile.logo { padding: 0; background: none; object-fit: contain; }
+/* One frame for every homebrew's icon. Without one, the frame is dashed, with a tent and its initial: plainly a stand-in. */
+.tile.logo { padding: 3px; background: #fff; box-shadow: 0 6px 16px -9px rgb(6 12 28 / 0.55); object-fit: contain; }
+.tile.standin { position: relative; padding: 0; border: 2px dashed var(--muted); background: var(--surface); color: var(--text); container-type: size; }
+.tile.standin::before { content: ""; position: absolute; inset: 12%; background: var(--muted); opacity: 0.45; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M8 36 24 10l16 26M5 36h38' fill='none' stroke='%23000' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+.tile.standin::after { content: attr(data-initial); position: absolute; inset: 0; display: grid; place-items: center; padding-top: 10cqh; font: 700 44cqh/1 var(--display); }
 .c-controllers { --hue: 300; } .c-emulators { --hue: 275; } .c-files { --hue: 85; } .c-games { --hue: 20; } .c-launchers { --hue: 200; }
 .c-media { --hue: 340; } .c-mods { --hue: 145; } .c-network { --hue: 230; } .c-overlays { --hue: 185; } .c-saves { --hue: 165; }
 .c-stores { --hue: 55; } .c-streaming { --hue: 320; } .c-system { --hue: 250; } .c-themes { --hue: 35; }

@@ -260,18 +260,6 @@ def tile(category: str, css: str = "") -> str:
     return f'<svg class="tile c-{category}{" " + css if css else ""}" viewBox="0 0 56 56" aria-hidden="true">{drawing}</svg>'
 
 
-def shared(*parts: str) -> tuple:
-    """The parts of a page that repeats the categories' tiles, each drawing in it once: (the drawings, *the parts)."""
-    met = [name for name in TILES if any(tile(name).split(">", 1)[1] in part for part in parts)]
-    done = []
-    for part in parts:
-        for name in met:
-            part = part.replace(f"{TILES[name]}</svg>", f'<use href="#tile-{name}"/></svg>')
-        done.append(part)
-    symbols = "".join(f'<symbol id="tile-{name}" viewBox="0 0 56 56">{TILES[name]}</symbol>' for name in met)
-    return (f'<svg class="defs" width="0" height="0" aria-hidden="true"><defs>{symbols}</defs></svg>' if met else "", *done)
-
-
 def lost() -> str:
     """The place of a page that is not there: a signpost whose arms point nowhere, and a tent with nobody in it."""
     x = 690

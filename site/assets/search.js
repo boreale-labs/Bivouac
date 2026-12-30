@@ -111,8 +111,14 @@
 
   // ---- What it shows.
   const put = (into, text, words) => { for (const [piece, found] of engine.marked(text, words)) into.append(found ? element("mark", "", piece) : piece); return into; };
+  // Without an icon, the frame the pages draw for it (tile() in site_parts.py).
+  const standIn = (app) => {
+    const none = Object.assign(element("span", "tile standin"), { ariaHidden: "true" });
+    none.dataset.initial = [...app.name][0].toUpperCase();
+    return none;
+  };
   const tile = (app) => {
-    if (!app.icon) return drawing(`viewBox="0 0 56 56">${facts.categories[app.category]}`, `tile c-${app.category}`);
+    if (!app.icon) return standIn(app);
     const icon = Object.assign(element("img", "tile logo"), { alt: "", width: 48, height: 48, loading: "lazy", decoding: "async" });
     icon.src = assets + (app.icon === 1 ? `pictures/${app.id}/icon.webp` : app.icon);
     return icon;

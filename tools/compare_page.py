@@ -55,8 +55,7 @@ def page(index: dict, language: str, catalog: dict) -> dict:
     words |= {f"kind_{kind}": catalog[f"kind_{kind}"] for kind in KINDS}
     consoles = [(key, name) for key, name in CONSOLES.items() if on(index["apps"], key)]
     label = attribute(catalog["find_label"])
-    drawn = {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, "deep": art.DEEP, "note": art.NOTE, **{f"sign-{status}": quality_page.sign(status) for status in quality_page.SIGNS},
-             **{f"tile-{category}": art.tile(category) for category in sorted({app["category"] for app in index["apps"]})}}
+    drawn = {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, "deep": art.DEEP, "note": art.NOTE, **{f"sign-{status}": quality_page.sign(status) for status in quality_page.SIGNS}}
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["cmp_title"]}</h1>\n    <p class="lede">{catalog["cmp_lede"]}</p>\n  </section>',
         "words": attribute(json.dumps(words, ensure_ascii=False)), "consoles": attribute(json.dumps(dict(consoles), ensure_ascii=False)), "marked": " ".join(MARKED),

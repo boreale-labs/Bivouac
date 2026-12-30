@@ -69,7 +69,13 @@ const sheet = (id, name, css = "") => { const link = element("a", css, name); li
 const stack = (...lines) => { const group = document.createDocumentFragment(); group.append(...lines.filter(Boolean).map((line) => element("p", "", line))); return group; };
 const joined = (items, between_) => items.flatMap((item, at) => (at ? [between_, item] : [item]));
 const tile = (app) => {
-  if (!app.icon) return drawing(`tile-${app.category}`);
+  if (!app.icon) {
+    // The frame the pages draw for it (tile() in site_parts.py).
+    const none = element("span", "tile standin");
+    none.ariaHidden = "true";
+    none.dataset.initial = [...app.name][0].toUpperCase();
+    return none;
+  }
   const picture = Object.assign(new Image(56, 56), { className: "tile logo", alt: "", decoding: "async", src: assets + app.icon });
   return picture;
 };
