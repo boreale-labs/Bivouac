@@ -140,20 +140,31 @@ def postcard(name: str) -> str:
             f'<path class="l-far" d="{line(96, 90, 210)}"/><path class="l-near" d="{line(80, 24, 96)}"/></svg>')
 
 
-# The five summits of the quality grade, from 1 to 5, each higher than the one before, and the valleys between them.
-RIDGE = ((0, 112), (60, 84), (120, 104), (180, 68), (240, 98), (300, 52), (360, 88), (420, 36), (480, 76), (540, 14), (600, 112))
+# The five camps of the quality grade, from 1 to 5, each higher than the one before: where each stands.
+CAMPS = ((34, 150), (102, 126), (170, 101), (238, 73), (310, 38))
 
 
-def ascent() -> str:
-    """The grades as a climb, their numbers under their summits and a flag on the last."""
-    line = lambda some: "L".join(f"{x:g} {y:g}" for x, y in some)   # noqa: E731
-    towards = lambda here, there: (here[0] + (there[0] - here[0]) * 0.28, here[1] + (there[1] - here[1]) * 0.28)   # noqa: E731
-    caps = "".join(f'M{line((towards(RIDGE[at], RIDGE[at - 1]), RIDGE[at], towards(RIDGE[at], RIDGE[at + 1])))}Z' for at in range(1, len(RIDGE) - 1, 2))
-    numbers = "".join(f'<text x="{RIDGE[at][0]}" y="130">{at // 2 + 1}</text>' for at in range(1, len(RIDGE) - 1, 2))
-    return ('<svg class="ascent" viewBox="0 0 600 134" aria-hidden="true">'
-            '<path class="back" d="M0 112L50 78L110 96L200 58L260 90L350 46L420 76L500 40L600 92V112Z"/>'
-            f'<path class="front" d="M{line(RIDGE)}Z"/><path class="caps" d="{caps}"/>'
-            f'<path class="pole" d="M540 14V1"/><path class="flag" d="M541 1l15 4.5-15 4.5z"/>{numbers}</svg>')
+def camps(grade: int = 0, counts: list | None = None, label: str = "", gone: bool = False) -> str:
+    """One mountain, its five camps and their numbers. A sheet pitches a tent at its `grade`, a flag left on the summit
+    above it; the page of the scale says how many are at each (`counts`); an archived sheet has a cold fire (`gone`)."""
+    inside = ""
+    if gone:
+        inside = ('<ellipse class="pit" cx="170" cy="101" rx="20" ry="4"/><path class="log" d="M162 96l17 5M179 95l-17 6"/>'
+                  '<g class="stone"><circle cx="156" cy="100" r="4"/><circle cx="166" cy="103" r="4"/><circle cx="177" cy="102" r="4"/><circle cx="185" cy="99" r="3"/></g>'
+                  '<path class="smoke" d="M171 90c-5-10 7-16 0-28"/>')
+    elif grade:
+        x, y = CAMPS[grade - 1]
+        flag = '<path class="pole" d="M310 38V16"/><path class="flag" d="M311 16l16 6-16 6z"/>' if grade < len(CAMPS) else ""
+        inside = f'{flag}<path class="tent" d="M{x - 17} {y}L{x} {y - 24}L{x + 17} {y}z"/><path class="door" d="M{x - 6} {y}L{x} {y - 14}L{x + 6} {y}z"/>'
+    numbers = "" if gone else "".join(f'<text class="camp{" on" if at == grade else ""}" x="{x}" y="{y + (34 if at == len(CAMPS) else 22)}">{at}</text>' for at, (x, y) in enumerate(CAMPS, 1))
+    numbers += "".join(f'<text class="many" x="{x}" y="{y - 10}">{many}</text>' for (x, y), many in zip(CAMPS, counts or ()))
+    said = f'role="img" aria-label="{label}"' if label else 'aria-hidden="true"'
+    return (f'<svg class="camps" viewBox="0 0 350 190" {said}><path class="night" d="M0 0h350v190H0z"/>'
+            '<path class="back" d="M0 118L48 84l44 28 58-46 56 38 56-52 38 32 50-26v132H0z"/>'
+            '<path class="front" d="M0 162l34-12h34l34-24h34l34-25h34l34-28h34l38-35 40 24v128H0z"/>'
+            '<path class="snow" d="M294 55l16-17 19 11-11-1-8 8-7-6z"/>'
+            '<g class="star"><circle cx="52" cy="30" r="1.5"/><circle cx="120" cy="18" r="1"/><circle cx="196" cy="36" r="1.5"/><circle cx="90" cy="56" r="1"/></g>'
+            f'{inside}{numbers}</svg>')
 
 
 def clearing() -> str:

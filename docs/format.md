@@ -37,6 +37,7 @@ An app that shows or installs homebrew reads the same facts cut in small files, 
 | `unlocks` | `true` on what unlocks a console, starts it another way or works before its system does ([the rule](rules.md#what-unlocks-a-console)): the sheet warns before the download, and no app installs the file. Asked for by the purposes `bootloader`, `custom-firmware`, `exploit-launcher` and `homebrew-enabler` |
 | `warns` | what its sheet warns of before the download, a list ([what each says](rules.md#what-a-sheet-warns-of)): `game`, `copies`, `emulates`, `fetches`, `firmware`, `keys`, `borrowed`, `others`, `discs`, `sources`, `channels`. The words are the site's, in every language, and no app installs the file. A companion and a project of the lab can have it too |
 | `reviewed` | the day a person last read it |
+| `gone` | the day its repository was seen to be gone, when a person has confirmed it: the sheet stays, the homebrew is archived, and no check fails for it. Absent otherwise. |
 
 These are optional too. A person writes them from the project's own repository, and leaves out what it does not say:
 
@@ -101,7 +102,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 ## `index.json`, on the `data` branch
 
-`{schema, date, apps}`. `date` is the day every repository was last looked at ([what a run reads](#what-a-run-reads)); a homebrew's own `read` is the day it was last read in full. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `warns`, `know`, `features`, `controls`, `docs`, `purposes`, `authors`, `threads` and `reviewed`, and:
+`{schema, date, apps, archived}`. `date` is the day every repository was last looked at ([what a run reads](#what-a-run-reads)); a homebrew's own `read` is the day it was last read in full. Each of `apps` has its sheet's `id`, `name`, `summary`, `category`, `needs`, `ours`, `unlocks`, `warns`, `know`, `features`, `controls`, `docs`, `purposes`, `authors`, `threads` and `reviewed`, and:
 
 | Field | Content |
 |---|---|
@@ -172,6 +173,8 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 
 The journal tells what happened to a homebrew, not to us: a grade that moves because an answer was unknown, or because the way it is given changed (`SCALE` in `tools/quality.py`, raised with any rule), is not in it, nor is a risk only worded again. What is undone the same day is forgotten. A homebrew that leaves the index leaves the journal.
 
+`archived` lists the homebrews whose repository is gone, renamed or taken by another: `id`, `name`, `summary`, `category`, `purposes`, `consoles`, `repository` (`name`, `url`), `reason` (`gone`, `renamed`, `taken`), `since` (the day it was seen) and, when known, the last `version` and the day it was `released`. They are not in `apps` and have no file; the site keeps their page and lists them. One goes back to `apps` by itself the day its repository is read again. An author who asks to be left out is in neither (withdrawn.json).
+
 `report.json` is `{schema, date, sheets, problems, overdue, read}`: how many sheets were asked for, those with a problem (`id`, `problem`, `shown`: whether the last facts are still in the index). `tried`, for a homebrew that could not be read, is when its newest file was sent: `watch` waits for another before it tries again. `read` says, for each homebrew, when it was last read without a problem (`at`) and a digest of its sheet that day (`sheet`); what stands beside the catalogue is there as `companions/<id>` and `lab/<id>`. `overdue` counts those no run came to for more than seven days, the ones with a problem aside: 0 when the runs go round the catalogue as they should.
 
 ### What a run reads
@@ -183,7 +186,7 @@ A run's length does not follow the size of the catalogue: it looks at every repo
 - **No homebrew goes a week without a full reading.** The share of a day is what a sixth of the catalogue asks for, less what was read in full since twenty hours (for a release, after a merge), and never less than what was not read for six days: a day without a run is caught up by the next ones. One that no run came to for more than seven days is counted in `report.json` (`overdue`) and said in the `data-alert` issue, once.
 - **After a merge**, the sheets that were added or changed since they were read, and nothing else: no repository is looked at. The others keep their facts, with their grades worked out again. `index.json` keeps its `date`; when that day is older than yesterday, the merge's run does what a scheduled one does.
 - **A run that lasts too long** (35 minutes of reading, 48 in all), or that has nearly spent GitHub's allowance, stops reading and writes what it has. A sheet not reached keeps its last facts, or waits for the next run when it is new.
-- **A request GitHub fails to answer** leaves its repositories as they were, for the next run; the others are read. A repository GitHub says is gone or renamed is asked for a second time, by its number, before its homebrew is hidden: an answer GitHub could not finish says the same of one that is still there.
+- **A request GitHub fails to answer** leaves its repositories as they were, for the next run; the others are read. A repository GitHub says is gone or renamed is asked for a second time, by its number, before its homebrew is archived: an answer GitHub could not finish says the same of one that is still there.
 - **The companions and the lab** follow the same rhythm: a sixth of them a day, and after a merge those it changed, ten repositories a question.
 - **When**: at 1:23 and 7:23 UTC, and whenever [`watch`](#between-two-daily-runs) sees that the day's share is not read, since GitHub skips most of the schedules it is given. One run is enough for a day; a second one finds little left.
 

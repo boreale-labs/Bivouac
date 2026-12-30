@@ -21,6 +21,12 @@ def app(files=({},), life=(), repository=(), **more) -> dict:
 
 
 class Scale(unittest.TestCase):
+    def test_an_open_door_counts_on_a_ps4_and_a_ps5_alone(self):
+        door = {"read": READ, "changes": [], "listens": {"how": "open", "where": "a.c#L1"}}
+        for console, points in (("ps4", 1), ("ps5", 1), ("switch", 0), ("webos", 0)):
+            rules = quality.quality(app([{"console": console}], touches=door), TODAY)["rules"]
+            self.assertEqual(next(one["weight"] for one in rules if one["id"] == "guarded"), points, console)
+
     def rule(self, name: str, one: dict) -> str:
         return next(rule["status"] for rule in quality.quality(one, TODAY)["rules"] if rule["id"] == name)
 

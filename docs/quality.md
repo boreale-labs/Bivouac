@@ -23,6 +23,8 @@ Eight rules count for one or two points. The grade is the share of the points fo
 | 1 | `reports`, `built`, `stable`, `notes` |
 | 0, told on the sheet | `fingerprint`, `firmware`, `guarded` |
 
+One rule weighs more where its risk is bigger: `guarded` counts for 1 point for a homebrew with a PS4 or PS5 file, where an open door gives away an unlocked console. Each console has its own criteria: `current` is asked on Switch and Switch 2 alone, and the page of the scale shows for each console what counts there.
+
 | Grade | Word | When |
 |---|---|---|
 | 5 | Excellent | every known point followed, `built` included |

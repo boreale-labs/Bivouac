@@ -8,7 +8,7 @@ Three more facts are told on a sheet and weigh nothing.
 import datetime
 
 MET, MISSING, EXEMPT, UNKNOWN = "met", "missing", "exempt", "unknown"
-SCALE = 2                   # raised when a rule changes: the levels that move that day are our doing (journal.py)
+SCALE = 3                   # raised when a rule changes: the levels that move that day are our doing (journal.py)
 LEVELS = ("valley", "trail", "ridge", "summit")
 # Each rule: the points it counts for (0: told on the sheet, out of the grade), and what it is about. In the order shown.
 RULES = {
@@ -17,7 +17,8 @@ RULES = {
     "reports": (1, "upkeep"), "tended": (2, "upkeep"), "answers": (2, "upkeep"),
     "license": (2, "openness"), "notes": (1, "openness"),
 }
-TOTAL = sum(weight for weight, _ in RULES.values())
+# A rule weighs more where what it is about is a bigger risk: {rule: (the consoles, the points there)}.
+MORE_THERE = {"guarded": (("ps4", "ps5"), 1)}      # what an open door gives away on an unlocked PS4 or PS5
 # `level` of a rule and of a homebrew: words the open format published before the points (docs/source.md), kept for those who read them.
 FORMER = {"fingerprint": "ridge", "built": "summit", "guarded": "summit", "current": "trail", "firmware": "ridge", "stable": "trail",
           "reports": "trail", "tended": "ridge", "answers": "summit", "license": "trail", "notes": "ridge"}
@@ -56,6 +57,16 @@ def proof(app: dict, where: str, read: str) -> str:
     path, _, line = where.partition("#")
     plain = "?plain=1" if path.lower().endswith(".md") else ""
     return f"{app['repository']['url']}/blob/{read}/{path}{plain}{f'#{line}' if line else ''}"
+
+
+def weight(rule: str, consoles) -> int:
+    """The points a rule counts for, for a homebrew with a file for each of `consoles`."""
+    there, more = MORE_THERE.get(rule, ((), 0))
+    return more if set(there) & set(consoles) else RULES[rule][0]
+
+
+def consoles(app: dict) -> set:
+    return {file.get("console") for file in app.get("files") or []}
 
 
 # ---- The rules. With a file for each of two consoles, both must follow it.
@@ -149,7 +160,7 @@ def notes(app: dict) -> dict:
 def quality(app: dict, today: str) -> dict:
     """Every rule's answer, the grade they give and the word that stands for it."""
     found = {rule: globals()[rule](app, today) if rule == "tended" else globals()[rule](app) for rule in RULES}
-    rules = [{"id": rule, "level": FORMER[rule], "area": area, "weight": weight, **found[rule]} for rule, (weight, area) in RULES.items()]
+    rules = [{"id": rule, "level": FORMER[rule], "area": area, "weight": weight(rule, consoles(app)), **found[rule]} for rule, (_, area) in RULES.items()]
     given = grade({**app, "quality": {"rules": rules}})
     return {"level": LEVELS[max(0, given - 2)], "grade": given, "rules": rules}
 
@@ -159,7 +170,7 @@ def restate(app: dict) -> None:
     since they changed is shown as the others are."""
     if rules := (app.get("quality") or {}).get("rules"):
         said = {one["id"]: one for one in rules}
-        rules = [{**said[rule], "level": FORMER[rule], "area": area, "weight": weight} for rule, (weight, area) in RULES.items() if rule in said]
+        rules = [{**said[rule], "level": FORMER[rule], "area": area, "weight": weight(rule, consoles(app))} for rule, (_, area) in RULES.items() if rule in said]
         given = grade({**app, "quality": {"rules": rules}})
         app["quality"] = {"level": LEVELS[max(0, given - 2)], "grade": given, "rules": rules}
 
@@ -175,7 +186,8 @@ def reach(app: dict) -> str | None:
 def points(app: dict) -> tuple[int, int]:
     """(followed, known): the points of the rules that were answered yes, and of those answered yes or no."""
     said = {one["id"]: one["status"] for one in (app.get("quality") or {}).get("rules") or []}
-    counted = lambda *some: sum(weight for rule, (weight, _) in RULES.items() if said.get(rule) in some)   # noqa: E731
+    there = consoles(app)
+    counted = lambda *some: sum(weight(rule, there) for rule in RULES if said.get(rule) in some)   # noqa: E731
     return counted(MET), counted(MET, MISSING)
 
 

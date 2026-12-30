@@ -441,10 +441,21 @@ class Site(Building):
             self.assertIn(words, page)
         self.assertEqual(page.count("<h1"), 1)
 
-    def test_the_best_grade_comes_first_with_how_many_have_it(self):
+    def test_the_best_grade_comes_first_and_each_camp_says_how_many(self):
         page = (self.build(self.rated()) / "quality" / "index.html").read_text(encoding="utf-8")
-        steps = re.findall(r'<li class="grade-(\d)">.*?</p>(?:<small>(\d+)</small>)?</li>', page)
-        self.assertEqual(steps, [("5", "0"), ("4", "1"), ("3", "0"), ("2", "0"), ("1", "0"), ("0", "0")])
+        self.assertEqual(re.findall(r'<li class="grade-(\d)">', page), ["5", "4", "3", "2", "1", "0"])
+        # One mountain for the console: how many are at each of its five camps.
+        self.assertEqual(re.findall(r'<text class="many" [^>]*>(\d+)</text>', page), ["0", "0", "0", "1", "0"])
+
+    def test_an_archived_homebrew_keeps_its_address_and_offers_no_file(self):
+        entry = {"id": "torch", "name": "Torch", "summary": "Lights the way", "category": "system", "purposes": [], "consoles": ["switch"],
+                 "repository": {"name": "example/torch", "url": "https://github.com/example/torch"}, "reason": "gone", "since": "2026-12-20"}
+        out = self.build(app(), archived=[entry])
+        page = (out / "app" / "torch" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Its repository is no longer on GitHub.", page)
+        self.assertNotIn("releases/download", page)
+        self.assertIn('app/torch/"', (out / "archive" / "index.html").read_text(encoding="utf-8"))
+        self.assertNotIn("Torch", (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
     def test_each_mark_of_the_real_sheet_leads_to_its_words(self):
         page = (self.build(self.rated()) / "how" / "index.html").read_text(encoding="utf-8")

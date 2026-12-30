@@ -249,7 +249,7 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .found b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
 .picks { display: flex; flex-wrap: wrap; gap: 8px 20px; min-width: 0; margin-top: 12px; padding: 14px 18px; border-radius: var(--round-card); background: var(--surface); }
 .sort { display: inline-flex; flex-wrap: wrap; min-width: 0; align-items: center; gap: 10px; color: var(--muted); }
-.sort select { max-width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
+.sort select { max-width: 100%; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
 .filters:not(.ready) > * { display: none; }          /* Without script: the list, no filter that does nothing. */
 .apps-break { padding: 24px 0 28px; border-top: 1px solid var(--line); }
 .apps-break[hidden] { display: none; }
@@ -508,11 +508,27 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 
 /* ---- The grade (tools/quality_page.py): each grade and what it asks for, then the points of each criterion. */
 .grade-steps, .criteria { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.section-head + :is(.grade-steps, .criteria, .ascent) { margin-top: 24px; }
-.ascent { display: block; width: min(100%, 40rem); height: auto; margin: 0 auto 20px; }
-.ascent .back { fill: var(--surface); } .ascent .front { fill: color-mix(in srgb, var(--accent) 30%, var(--surface)); }
-.ascent .caps { fill: var(--accent); } .ascent .pole { stroke: var(--muted); stroke-width: 2; } .ascent .flag { fill: var(--risk); }
-.ascent text { fill: var(--muted); font: 600 15px var(--display); text-anchor: middle; }
+.section-head + :is(.grade-steps, .criteria) { margin-top: 24px; }
+/* One mountain for the grade: the night sky, two ridges, a tent at its camp. */
+.camps { display: block; width: min(100%, 36rem); height: auto; margin: 0 auto; border-radius: 20px; }
+.camps .night { fill: var(--surface); } .camps .back { fill: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.camps .front { fill: color-mix(in srgb, var(--accent) 26%, var(--surface)); }
+.camps .snow { fill: #eef3fb; } .camps .star { fill: var(--muted); }
+.camps .pole { stroke: var(--muted); stroke-width: 2; } .camps .flag { fill: var(--accent); }
+.camps .tent { fill: var(--risk); } .camps .door { fill: color-mix(in srgb, var(--risk) 35%, #000); }
+.camps .pit { fill: var(--surface); } .camps .log { stroke: var(--muted); stroke-width: 3; stroke-linecap: round; fill: none; }
+.camps .stone { fill: var(--muted); } .camps .smoke { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; opacity: .6; }
+.camps text { fill: var(--muted); font: 700 13px var(--display); text-anchor: middle; }
+.camps .camp.on { fill: var(--risk); } .camps .many { fill: var(--text); font-size: 14px; }
+/* The console chosen on the page of the scale: a radio each, and what it shows. */
+.consoles { display: flex; flex-wrap: wrap; gap: 8px; max-width: 40rem; margin: 0 auto; }
+.consoles label { display: inline-flex; align-items: center; order: 1; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 0.875rem; font-weight: 600; cursor: pointer; }
+.consoles input:checked + label { border-color: var(--accent); background: var(--accent); color: var(--surface); }
+.consoles input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
+.console-panel { display: none; order: 2; flex-basis: 100%; margin-top: 12px; }
+.console-panel .camps + p { margin-top: 12px; }
+.consoles input:checked + label + .console-panel { display: block; }
+.console-panel h3 { margin: 28px 0 12px; } .console-panel h4 { margin: 24px 0 4px; }
 .grade-steps li { display: grid; grid-template-columns: 14rem minmax(0, 1fr) auto; align-items: center; gap: 6px 24px; padding: 18px 22px; border-radius: 20px; background: var(--surface); }
 .grade-steps .level { font: 600 1.25rem/1.3 var(--display); gap: 14px; } .grade-steps .crests { width: 56px; height: 20px; }
 .grade-steps .level small, .grade-steps > li > small { display: block; color: var(--muted); font: 400 0.9375rem var(--body); font-variant-numeric: tabular-nums; }
@@ -529,3 +545,6 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .kept-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 22px; border: 1px solid var(--risk); border-radius: 22px; }
 .kept p { flex: 1 1 32ch; max-width: 72ch; } .kept strong { font-weight: 600; }
 .kept .button { min-height: 44px; padding: 0 18px; font-size: 1rem; }
+.archived-why { max-width: 36rem; margin: 20px auto 0; padding: 20px 22px; border: 1px solid var(--line); border-radius: 20px; }
+.archived-why h2 { margin: 0 0 8px; font-size: 1.375rem; }
+.criteria.archive li { flex-wrap: wrap; justify-content: flex-start; gap: 4px 32px; } .criteria.archive p:first-child { min-width: 12rem; }
