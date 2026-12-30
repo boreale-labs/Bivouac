@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "th16-switch",
+  "name": "Touhou 16 for Switch",
+  "summary": "Hidden Star in Four Seasons, a shooter by ZUN, on rebuilt code",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1511769308,
+    "name": "saekaze/th16-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "touhou16.nro"
+    }
+  ],
+  "needs": "The files of the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

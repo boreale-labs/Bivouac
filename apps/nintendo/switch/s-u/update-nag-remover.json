@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "update-nag-remover",
+  "name": "Update nag remover",
+  "summary": "Hides the update prompt of games started offline by editing the console's version list",
+  "category": "system",
+  "purposes": [
+    "update-blocker"
+  ],
+  "repository": {
+    "id": 1516428902,
+    "name": "McApakat/Switch-Update-notify-gone"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "UpdateHinweisWeg.nro"
+    }
+  ],
+  "needs": "An emuMMC",
+  "know": "Back up your saves first. Going online brings the prompt back. The new 2.0 interface is not yet confirmed on a console",
+  "reviewed": "2026-12-30"
+}

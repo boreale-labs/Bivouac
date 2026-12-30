@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hotsuma-nx",
+  "name": "Shinobi",
+  "summary": "Plays Shinobi with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1511612672,
+    "name": "dimadibil1337-a11y/Shinobi-Switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Hotsuma-NX-*-Launcher.nro"
+    }
+  ],
+  "needs": "Your own copy of Shinobi (PlayStation 2)",
+  "warns": [
+    "game"
+  ],
+  "know": "Needs the USA disc (SLUS-20459). Start it by holding R on a game, not from the album. Parts of the game are not yet tested on a console",
+  "reviewed": "2026-12-30"
+}

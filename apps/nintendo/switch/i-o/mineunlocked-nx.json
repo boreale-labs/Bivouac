@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mineunlocked-nx",
+  "name": "Mine Unlocked",
+  "summary": "Turns on Vibrant Visuals in Minecraft and sets its graphics options",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1515643644,
+    "name": "Dorokee/MineUnlocked-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MineUnlocked.nro"
+    }
+  ],
+  "needs": "Minecraft Bedrock 1.26.71",
+  "know": "Only for Minecraft 1.26.71 on a first-generation Switch; the render distance setting does not work in this version",
+  "reviewed": "2026-12-30"
+}

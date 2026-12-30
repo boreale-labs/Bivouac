@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "cars-fast-nx",
+  "name": "Cars: Fast as Lightning",
+  "summary": "Plays Cars: Fast as Lightning from the user's own copy of the Android game",
+  "category": "games",
+  "purposes": [
+    "racing-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1511730724,
+    "name": "muhilhammau/Cars-Fast-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cars_nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Cars: Fast as Lightning (Android APK and data files), and sphaira 1.1.3 or newer",
+  "warns": [
+    "game"
+  ],
+  "know": "A 32-bit program: start it from sphaira, not from the Album or hbmenu",
+  "reviewed": "2026-12-30"
+}

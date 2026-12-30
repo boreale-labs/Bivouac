@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "dusksync",
+  "name": "Dusksync",
+  "summary": "Keeps one Twilight Princess save in step between Wii, New 3DS and Switch",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1515121691,
+    "name": "agarat/dusksync"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "dusksync-wii-*.zip",
+      "kind": "dol"
+    },
+    {
+      "console": "n3ds",
+      "file": "dusksync-3ds-*.zip",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own Twilight Princess and a computer or NAS running its server",
+  "know": "A beta: copy your save to a computer first. On a 3DS it needs a New 3DS or New 2DS XL",
+  "reviewed": "2026-12-30"
+}

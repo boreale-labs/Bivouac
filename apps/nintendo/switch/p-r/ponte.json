@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ponte",
+  "name": "Ponte",
+  "summary": "Gets files from a computer over the network and installs them",
+  "category": "network",
+  "purposes": [
+    "file-transfer",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1516929701,
+    "name": "davidwstt/Ponte"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ponte.nro"
+    }
+  ],
+  "needs": "A computer running FTP Everything",
+  "know": "New and little tested on real consoles; installing NSP files was only tested on a simulated one",
+  "reviewed": "2026-12-30"
+}

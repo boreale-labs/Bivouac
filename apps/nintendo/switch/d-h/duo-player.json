@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "duo-player",
+  "name": "Duo",
+  "summary": "Plays Nintendo DS games",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1516368105,
+    "name": "yasingunaydiin/duo-player"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Duo-switch.zip"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

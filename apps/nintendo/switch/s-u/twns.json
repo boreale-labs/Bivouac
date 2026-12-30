@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "twns",
+  "name": "TWNS",
+  "summary": "Twitch client with chat",
+  "category": "streaming",
+  "purposes": [
+    "video-sites",
+    "chat"
+  ],
+  "repository": {
+    "id": 1514003432,
+    "name": "vanchyk-i/TWNS"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TWNS.nro"
+    }
+  ],
+  "needs": "A Twitch account",
+  "know": "Does not check server certificates: use it on networks you trust. Made for touch and a detached Joy-Con",
+  "reviewed": "2026-12-30"
+}

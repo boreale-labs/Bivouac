@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "fear2-nx2",
+  "name": "F.E.A.R. 2 for Switch 2",
+  "summary": "Plays F.E.A.R. 2 with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1504102690,
+    "name": "Hostility554/FEAR2-Recomp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "FEAR2-switch2-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of F.E.A.R. 2: Project Origin (PC, Steam)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

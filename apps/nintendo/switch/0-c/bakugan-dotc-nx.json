@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bakugan-dotc-nx",
+  "name": "Bakugan: Defenders of the Core",
+  "summary": "Plays Bakugan: Defenders of the Core with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1511735991,
+    "name": "notrealryan/bakugandotc-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "bakugan.nro"
+    }
+  ],
+  "needs": "Your own copy of Bakugan: Defenders of the Core (Xbox 360, USA)",
+  "warns": [
+    "game"
+  ],
+  "know": "A web page builds the package from your disc. Start it over a game (hold R), not from the Album",
+  "reviewed": "2026-12-30"
+}

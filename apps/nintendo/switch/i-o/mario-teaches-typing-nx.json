@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mario-teaches-typing-nx",
+  "name": "Mario Teaches Typing NX",
+  "summary": "Plays Mario Teaches Typing with controller buttons, from the user's own MS-DOS files",
+  "category": "games",
+  "purposes": [
+    "for-children"
+  ],
+  "repository": {
+    "id": 1516292126,
+    "name": "Bonanno1234/Mario-Teaches-Typing-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MarioTypingNX-v*-Switch-Clean.zip"
+    }
+  ],
+  "needs": "Your own copy of Mario Teaches Typing 1.1 (MS-DOS)",
+  "warns": [
+    "game",
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}
