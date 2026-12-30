@@ -19,7 +19,35 @@ permissions:
   contents: read
 
 jobs:
+  # The sheets' comments (tools/comments.py), read once here with the one right they ask for: the pages show them,
+  # and a visitor's browser asks GitHub for nothing.
+  comments:
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      discussions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+      # Out of reach, the site is built all the same, with no comment part on its sheets.
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir comments
+          python3 tools/comments.py comments/comments.json \
+            || { echo '{}' > comments/comments.json; echo "::warning::the comments could not be read: the sheets are published without them."; }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: comments
+          path: comments/
+          retention-days: 1
+          overwrite: true
+
   build:
+    needs: comments
     permissions:
       contents: read
       pages: read   # asked by the reusable workflow (the site's address)
@@ -27,6 +55,8 @@ jobs:
     with:
       ref: ${{ inputs.ref }}
       address: url
+      download_artifact: comments
+      download_path: comments
       # A pull request is built with the companions it adds too (tools/expected.py).
       # have.json says which pictures are online where they are served (docs/assets.md): the pages name no other.
       # Pillow puts the icons a memory card is read with on one picture for each console (tools/card_page.py).
@@ -35,6 +65,7 @@ jobs:
         # Out of reach, the site is built all the same, and names every picture of the data.
         curl -fsS -m 60 --retry 3 "https://assets.bivouac.boreale.dev/have.json" -o "$RUNNER_TEMP/have.json" \
           || { rm -f "$RUNNER_TEMP/have.json"; echo "::warning::have.json could not be read: the pages name every picture of the data."; }
+        mv comments/comments.json "$RUNNER_TEMP/data/" && rmdir comments
         if [ "$GITHUB_EVENT_NAME" = pull_request ]; then python3 tools/expected.py "$RUNNER_TEMP/data"; fi
         python3 -m venv "$RUNNER_TEMP/pillow"
         "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
