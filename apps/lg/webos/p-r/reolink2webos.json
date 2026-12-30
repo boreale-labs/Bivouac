@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "reolink2webos",
+  "name": "Reolink2WebOS",
+  "summary": "Shows your Reolink recorder's cameras live, in a grid or full screen",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1482462211,
+    "name": "itsjustdeepred/Reolink2WebOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel and a Reolink NVR",
+  "know": "Install it with the project's script from a root shell: the app alone does not bring its video service",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sameboy-gc",
+  "name": "SameBoy GC",
+  "summary": "Game Boy and Game Boy Color emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1508755428,
+    "name": "999sian/sameboy-gc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "sameboy-gc-*.zip",
+      "kind": "cube"
+    }
+  ],
+  "know": "Still a work in progress; not every feature has been checked on a real GameCube",
+  "reviewed": "2026-12-30"
+}

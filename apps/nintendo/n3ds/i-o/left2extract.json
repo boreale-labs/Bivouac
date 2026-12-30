@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "left2extract",
+  "name": "Left2Extract",
+  "summary": "Shooting game against zombies, seen from above",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1516442911,
+    "name": "MulletModder/Left2Extract"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Left2Extract.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}

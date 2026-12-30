@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "folio",
+  "name": "Folio",
+  "summary": "Organizer with calendar, to-dos, notes, contacts, passwords, clocks and small games",
+  "category": "system",
+  "purposes": [
+    "text-editor",
+    "clocks",
+    "calculator"
+  ],
+  "repository": {
+    "id": 1515988755,
+    "name": "ChloeZoey/Folio"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Folio.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Tested on a New 3DS XL only; its author says the security features have not been audited",
+  "reviewed": "2026-12-30"
+}

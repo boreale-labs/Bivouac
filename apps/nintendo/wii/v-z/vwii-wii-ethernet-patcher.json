@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vwii-wii-ethernet-patcher",
+  "name": "(v)Wii Ethernet Patcher",
+  "summary": "Patches the Wii's IOS so that newer USB Ethernet adapters work",
+  "category": "system",
+  "purposes": [
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1451517106,
+    "name": "Hi5Glaceon/vWii-Wii-Ethernet-Patcher"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "*Wii-Ethernet-Patcher-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "A USB Ethernet adapter with an AX88772B, C or D, or an AX88179 or AX88179A chip",
+  "warns": [
+    "firmware"
+  ],
+  "know": "Beta that writes to the console's NAND: make a NAND backup first and read its known issues",
+  "reviewed": "2026-12-30"
+}

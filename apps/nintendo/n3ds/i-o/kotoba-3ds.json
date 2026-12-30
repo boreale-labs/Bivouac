@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kotoba-3ds",
+  "name": "Kotoba3DS",
+  "summary": "Reads the Japanese text of a game on screen and looks up its words",
+  "category": "overlays",
+  "purposes": [
+    "dictionary"
+  ],
+  "repository": {
+    "id": 1428278181,
+    "name": "icebreaker2718/kotoba-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Kotoba3DS-SD.zip",
+      "kind": "3gx"
+    }
+  ],
+  "know": "Luma3DS loads one plugin at a time, so it cannot run with a cheat plugin",
+  "reviewed": "2026-12-30"
+}

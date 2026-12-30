@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "conchiglia-3ds",
+  "name": "Conchiglia 3DS",
+  "summary": "Launcher for DS, DSi and GBA games that manages their saves and cheats",
+  "category": "launchers",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1510307317,
+    "name": "getconchiglia/conchiglia-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "conchiglia-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2026-12-30"
+}

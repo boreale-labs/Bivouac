@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "octet-3ds",
+  "name": "Octet",
+  "summary": "Title manager that shows installed sizes and deletes titles in batches",
+  "category": "files",
+  "purposes": [
+    "title-manager",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1514305695,
+    "name": "DotNetttt/octet"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Octet.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Its author says it is untested on physical hardware",
+  "reviewed": "2026-12-30"
+}

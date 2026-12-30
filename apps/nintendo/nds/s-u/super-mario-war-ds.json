@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "super-mario-war-ds",
+  "name": "Super Mario War DS",
+  "summary": "Fan game: several Marios jump on each other's heads",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1513216698,
+    "name": "rockenrooster/SuperMarioWar-DS"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "SuperMarioWar.nds",
+      "kind": "nds"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Tested in the melonDS emulator, not yet on a real DS",
+  "reviewed": "2026-12-30"
+}

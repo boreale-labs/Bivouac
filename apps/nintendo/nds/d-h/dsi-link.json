@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dsi-link",
+  "name": "DSi Link",
+  "summary": "Sends and receives files over Wi-Fi with LocalSend on another device",
+  "category": "network",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1515027686,
+    "name": "Wh0ba/DsiLink"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSiLink-*.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "LocalSend on another device",
+  "know": "It only runs on a DSi. Experimental and unencrypted: use a trusted private network",
+  "reviewed": "2026-12-30"
+}

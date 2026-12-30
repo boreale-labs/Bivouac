@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dualink",
+  "name": "Dualink",
+  "summary": "Shows the console's screens on a PC, or turns the console into its touchpad and controller",
+  "category": "streaming",
+  "purposes": [
+    "remote-control",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1514232100,
+    "name": "DualinkHQ/Dualink"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Dualink.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A Windows PC running Dualink",
+  "know": "Streaming the screens needs Luma3DS 13 or later with its plugin loader",
+  "reviewed": "2026-12-30"
+}

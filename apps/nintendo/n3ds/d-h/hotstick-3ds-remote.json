@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hotstick-3ds-remote",
+  "name": "Hotstick 3DS Remote",
+  "summary": "Remote control for an Amazon Fire TV that can show the TV's screen",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1516529827,
+    "name": "MulletModder/FireTVRemote3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "HotstickRemote.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An Amazon Fire TV on the same Wi-Fi",
+  "know": "Showing the TV's screen needs the project's PC app and ADB debugging on the TV.",
+  "reviewed": "2026-12-30"
+}

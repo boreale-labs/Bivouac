@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hdr10plus-to-dolby-vision",
+  "name": "HDR10+ to Dolby Vision",
+  "summary": "Turns HDR10+ videos into Dolby Vision while they play",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1515968661,
+    "name": "VladFlorinIlie/WebOS-HDR10plus-DV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.hdr10plusdv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Dolby Vision",
+  "know": "Made for webOS 25 and 26; webOS 4 to 6 and TVs without Dolby Vision are not supported",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "vanilla-nx2",
+  "name": "Vanilla-NX2",
+  "summary": "Uses a Switch 2 as a Wii U GamePad, for the Cemu emulator on a PC or for a Wii U",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1507628283,
+    "name": "JULEKYO/Vanilla-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Vanilla-NX2.nro"
+    },
+    {
+      "console": "wiiu",
+      "file": "Vanilla-NX2-*-WiiU-Aroma-Deploy.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer, or its plugins on a Wii U",
+  "know": "The Wii U link is experimental and not yet tested on a console",
+  "reviewed": "2026-12-30"
+}

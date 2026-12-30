@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dsi-music",
+  "name": "DSi Music",
+  "summary": "Plays the music on the SD card",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1510869814,
+    "name": "xyozzz/dsi-music"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsi-music.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi.",
+  "reviewed": "2026-12-30"
+}

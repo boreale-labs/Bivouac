@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "redbeard-racers",
+  "name": "Redbeard Racers",
+  "summary": "Pirate island sandbox built from the bricks and characters of LEGO Racers",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1506144698,
+    "name": "kristoffer-trolle/RedbeardRacers"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-brw.3dsx",
+      "kind": "3dsx"
+    },
+    {
+      "console": "wii",
+      "file": "wii-boot.dol",
+      "kind": "dol"
+    }
+  ],
+  "needs": "Your own copy of LEGO Racers (PC)",
+  "warns": [
+    "game",
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

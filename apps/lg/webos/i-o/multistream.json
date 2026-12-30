@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "multistream",
+  "name": "Multistream",
+  "summary": "Loads videos in the TV's web browser over several connections, so they stop less often",
+  "category": "media",
+  "purposes": [
+    "web-browser",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1513662368,
+    "name": "DIGIALLL/lg-multistream"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.digialll.multistream_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Tested on one TV only, an LG QNED813RE on webOS 10.3.1",
+  "reviewed": "2026-12-30"
+}

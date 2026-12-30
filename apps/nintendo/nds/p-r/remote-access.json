@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "remote-access",
+  "name": "Remote Access",
+  "summary": "Puzzle platformer: draw shapes with the stylus, pick their material and let physics do the rest",
+  "category": "games",
+  "purposes": [
+    "puzzle-game",
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1515669245,
+    "name": "DangerBlack/remote-access"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "remote-access.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Still being worked on, says its author, and tested on a single model of R4 flashcard",
+  "reviewed": "2026-12-30"
+}

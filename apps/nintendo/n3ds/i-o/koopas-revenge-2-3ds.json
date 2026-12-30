@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "koopas-revenge-2-3ds",
+  "name": "A Koopa's Revenge 2 3DS",
+  "summary": "The Mario fan game A Koopa's Revenge 2, recompiled for the console",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1513230653,
+    "name": "bavrumov/koopas-revenge-2-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "koopas_revenge_2_3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

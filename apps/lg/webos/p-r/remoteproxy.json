@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "remoteproxy",
+  "name": "RemoteProxy",
+  "summary": "Uses Apple Siri Remotes to control the TV, an Apple TV and HDMI devices",
+  "category": "controllers",
+  "purposes": [
+    "remote-control",
+    "button-remapping",
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1511811026,
+    "name": "chochb/webos-remoteproxy"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.chochb.remoteproxy_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel and an Apple Siri Remote",
+  "know": "Needs a TV with a MediaTek Bluetooth chip; tested on an LG CX and C5",
+  "reviewed": "2026-12-30"
+}

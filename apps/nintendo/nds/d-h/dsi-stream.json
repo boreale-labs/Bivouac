@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dsi-stream",
+  "name": "dsi-stream",
+  "summary": "Streams a Linux PC's screen and sound to a DSi, which controls the PC's games",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1510639342,
+    "name": "xyozzz/dsi-stream"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsistream.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a DSi. The computer needs Linux",
+  "reviewed": "2026-12-30"
+}

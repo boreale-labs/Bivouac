@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "yandex-music-3ds",
+  "name": "Yandex Music 3DS",
+  "summary": "Unofficial Yandex Music client",
+  "category": "streaming",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1511703453,
+    "name": "mobik228/yandex-music-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "yandex-music-3ds-v*.zip",
+      "kind": "3dsx"
+    }
+  ],
+  "needs": "An account with the service",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-30"
+}

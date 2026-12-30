@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wiiu-presence",
+  "name": "WiiU Presence",
+  "summary": "Shows the game being played on Discord",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1512621021,
+    "name": "Heivoli-dev/WiiU-Presence"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "WiiU-Presence.zip",
+      "kind": "wps"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "Experimental, says its author, with tests on a console still to be done",
+  "reviewed": "2026-12-30"
+}

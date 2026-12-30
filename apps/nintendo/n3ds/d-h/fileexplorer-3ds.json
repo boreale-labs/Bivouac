@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fileexplorer-3ds",
+  "name": "FileExplorer3DS",
+  "summary": "File manager with a text viewer and downloads from QR codes",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1505523385,
+    "name": "DawGamingYT/FileExplorer-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "FileExplorer3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kgb-3ds",
+  "name": "KGB",
+  "summary": "Manages titles, saves, files and music, on the console or from a browser over Wi-Fi",
+  "category": "files",
+  "purposes": [
+    "title-manager",
+    "file-manager",
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1505968933,
+    "name": "haritos90/kgb-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "kgb.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "fetches",
+    "firmware"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bento",
+  "name": "BENTO",
+  "summary": "Small desktop with windows, apps and packages",
+  "category": "launchers",
+  "purposes": [
+    "file-manager",
+    "text-editor"
+  ],
+  "repository": {
+    "id": 1483133215,
+    "name": "sp00nznet/bento-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "bento.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

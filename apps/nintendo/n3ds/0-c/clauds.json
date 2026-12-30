@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "clauds",
+  "name": "ClauDS",
+  "summary": "Uses Claude Code on your computer from the console, by text, voice or camera",
+  "category": "network",
+  "purposes": [
+    "chat",
+    "programming",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1515741834,
+    "name": "aaronyaml/ClauDS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "ClauDS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A Mac or Linux computer running its bridge and Claude Code, signed in to your own plan",
+  "reviewed": "2026-12-30"
+}

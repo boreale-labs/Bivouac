@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "irokira",
+  "name": "Irokira",
+  "summary": "Counts shiny hunting encounters in Pokémon Ultra Sun and Ultra Moon",
+  "category": "mods",
+  "purposes": [
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1514431858,
+    "name": "X-Baxinator-X/irokira"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Irokira.3gx",
+      "kind": "3gx"
+    }
+  ],
+  "needs": "Pokémon Ultra Sun or Ultra Moon with update 1.2",
+  "know": "Its author has not tested it with Ultra Moon or on the older 3DS models",
+  "reviewed": "2026-12-30"
+}

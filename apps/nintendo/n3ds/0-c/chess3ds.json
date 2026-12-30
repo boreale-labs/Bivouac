@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chess3ds",
+  "name": "Chess3DS",
+  "summary": "Chess with offline puzzles, game analysis and Lichess play",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1515109034,
+    "name": "danixbs/Chess3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Chess3DS-*.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "Release candidate; its author says online play is not verified end to end",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pksm-psyduck-yellow",
+  "name": "PKSM for Psyduck Yellow",
+  "summary": "PKSM that also edits the saves of the ROM hack Pokémon Psyduck Yellow",
+  "category": "saves",
+  "purposes": [
+    "pokemon-tools",
+    "save-editor",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1463959985,
+    "name": "Doctor-Pokemon/PKSM"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "PKSM-Psyduck-Yellow-*.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "centipede-3ds",
+  "name": "Centipede 3DS",
+  "summary": "A remake of the arcade game Centipede, with stereoscopic 3D",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1512748773,
+    "name": "Cuki-01/Centipede-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "centipede-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}
