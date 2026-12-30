@@ -35,6 +35,7 @@ import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
 import card_page  # noqa: E402
 import comments  # noqa: E402
+import comments_page  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
@@ -284,7 +285,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
            "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}, **{f"dv-{console}": devices.whole(console) for console in CONSOLES}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
-           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "sheet.js"]}
+           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "talk.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
@@ -568,6 +569,7 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
         shutil.rmtree(out)
     shutil.copytree(SITE / "assets", out / "assets")
     boreale.copy_assets(out)
+    comments_page.looks(out / "assets", index["apps"], {comments_page.FRAMED.get(boreale.html_lang(code), boreale.html_lang(code)): catalog for code, catalog in catalogs.items()})
     (out / "assets" / "slim.css").write_text("\n".join((out / "assets" / f"{name}.css").read_text(encoding="utf-8") for name in SLIM_STYLES), encoding="utf-8")
     shutil.copy(SITE / "sw.js", out / "sw.js")       # at the root: a worker only sees the pages under it
     shared = pictures(out, index, data, held)
