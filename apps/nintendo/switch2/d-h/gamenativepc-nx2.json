@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "gamenativepc-nx2",
+  "name": "GameNativePC NX2",
+  "summary": "Runs Windows games you own, without the Steam client",
+  "category": "games",
+  "warns": [
+    "copies"
+  ],
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1515578849,
+    "name": "MEGASLAVMAN/GameNativePC-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "GameNativePC-NX2-*-SD.zip"
+    }
+  ],
+  "needs": "kaiHEN and your own copies of the games",
+  "know": "Experimental: few games work, and only pre-releases are published.",
+  "reviewed": "2026-12-30"
+}

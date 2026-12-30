@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "rpynx-switch2",
+  "name": "rpynx-switch2",
+  "summary": "Plays visual novels made with the Ren'Py engine, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1513656777,
+    "name": "Tiomehsh/rpynx-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "rpynx-switch2-*-sd.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Its launcher is in simplified Chinese. Start it from hbmenu opened over a game, not from the Album.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "rpynx"
+      ],
+      "adds": "Also runs on the Switch 2",
+      "quote": "基于 [nixentric/rpynx](https://github.com/nixentric/rpynx) 面向 Nintendo Switch 2",
+      "source": "https://github.com/Tiomehsh/rpynx-switch2/blob/cc25d5b078da2f55960952b5499f805cc8983af9/README.md?plain=1#L25"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

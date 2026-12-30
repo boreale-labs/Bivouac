@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "warmswitch",
+  "name": "WarmSwitch",
+  "summary": "Tints the screen red to cut blue light while you play",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1514587942,
+    "name": "hpr/warmswitch"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "warmswitch-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2026-12-30"
+}
