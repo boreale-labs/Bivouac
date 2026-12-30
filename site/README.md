@@ -100,7 +100,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 
 ## Collections
 
-[`tools/picks_page.py`](../tools/picks_page.py) makes `collections/` and a page for each file of [`collections/`](../docs/collections.md), from the repository, not from the data branch. A card and a page are drawn at the hue of the first homebrew (`picks.css`); the page is a trail, its rows the lists' own with why each was picked. The home page shows three, one for each device first; a console's list names those for it. A homebrew no longer listed is left out, and a collection with none left has no page.
+[`tools/picks_page.py`](../tools/picks_page.py) makes `collections/` and a page for each file of [`collections/`](../docs/collections.md), from the repository, not from the data branch. A card and a page are a poster (`picks.css`): mountains drawn from the collection's name, a tent, the thing of the category most of its homebrews are in ([`tools/motifs.py`](../tools/motifs.py)) and their icons, the words in the open sky above; the hue is the first homebrew's, turned when another collection already has it; the page is a trail, its rows the lists' own with why each was picked. The home page shows three, one for each device first; a console's list shows the posters of those for it, in one row. A homebrew no longer listed is left out, and a collection with none left has no page.
 
 ## Finding by need
 

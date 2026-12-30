@@ -93,6 +93,15 @@ class Pages(Building):
         for path in ("index.html", "collections/index.html", "apps/switch/index.html"):
             self.assertIn("collections/evening/", (out / path).read_text(encoding="utf-8"), path)
 
+    def test_two_collections_never_wear_the_same_colour(self):
+        index = {"apps": [app("lamp"), app("torch")]}
+        found = picks_page.shown(index, [one(), one("lamp", "torch", id="pair"), one("torch", "lamp", id="third")])
+        self.assertEqual(len(set(picks_page.hues(found).values())), 3)
+
+    def test_the_camp_shows_what_most_of_a_collection_does(self):
+        self.assertEqual(picks_page.theme([({"category": "saves"}, ""), ({"category": "files"}, ""), ({"category": "files"}, "")]), "files")
+        self.assertIn("coll-art", (self.built(one()) / "collections" / "evening" / "index.html").read_text(encoding="utf-8"))
+
     def test_a_sheet_leads_to_the_collections_that_picked_it(self):
         out = self.built(one(), one("torch", "lamp", id="pair", title="A pair"))
         page = (out / "app" / "lamp" / "index.html").read_text(encoding="utf-8")
