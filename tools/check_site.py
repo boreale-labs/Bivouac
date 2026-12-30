@@ -47,7 +47,8 @@ def untranslated() -> list:
 
 def together(out: Path, site) -> list:
     """The slim pages as a browser completes them: every sheet in English; in each other language, one."""
-    errors, sheets_ = [], sorted(path.name for path in (out / "app").iterdir())
+    # An archived homebrew's page is a whole one: nothing completes it (tools/archive_page.py).
+    errors, sheets_ = [], sorted(path.name for path in (out / "app").iterdir() if (path / "sheet.json.gz").exists())
     authors = sorted(path.name for path in (out / "author").iterdir()) if (out / "author").is_dir() else []
     wanted = [("en-US", f"app/{name}/") for name in sheets_] + [(code, f"app/{sheets_[at % len(sheets_)]}/") for at, code in enumerate(build_site.CODES)]
     wanted += [("en-US", f"author/{name}/") for name in authors if "http-equiv=\"refresh\"" not in (out / "author" / name / "index.html").read_text(encoding="utf-8")]

@@ -424,6 +424,29 @@ class Collect(unittest.TestCase):
             self.assertFalse(Path(folder, "out").exists())
 
 
+class Archived(unittest.TestCase):
+    SHEET = {**SHEET, "name": "Lamp", "summary": "Lights the lamp", "category": "system", "gone": "2026-12-20"}
+    GONE = {"id": SHEET["id"], "problem": "its repository is gone", "shown": False, "gone": "gone"}
+
+    def test_a_gone_repository_keeps_a_page_with_its_reason_and_no_file(self):
+        before = {SHEET["id"]: {"files": [{"version": "v2", "date": "2026-12-01"}]}}
+        entry, = collect.archived([self.SHEET], [self.GONE], [], before, {}, "2026-12-30")
+        self.assertEqual((entry["reason"], entry["since"], entry["version"], "files" in entry), ("gone", "2026-12-20", "v2", False))
+        # A later run that did not try it keeps what was said.
+        self.assertEqual(collect.archived([self.SHEET], [], [], {}, {entry["id"]: entry}, "2027-01-02"), [entry])
+
+    def test_one_that_is_read_again_is_no_longer_archived(self):
+        old = {SHEET["id"]: {"id": SHEET["id"], "reason": "gone", "since": "2026-12-20"}}
+        self.assertEqual(collect.archived([self.SHEET], [], [{"id": SHEET["id"]}], {}, old, "2026-12-30"), [])
+
+    def test_one_never_listed_is_asked_for_again_before_it_is_archived(self):
+        sheet = {key: value for key, value in self.SHEET.items() if key != "gone"}
+        with mock.patch.object(collect, "gone", return_value=False):
+            self.assertEqual(collect.archived([sheet], [self.GONE], [], {}, {}, "2026-12-30"), [])
+        with mock.patch.object(collect, "gone", return_value=True):
+            self.assertEqual(collect.archived([sheet], [self.GONE], [], {}, {}, "2026-12-30")[0]["since"], "2026-12-30")
+
+
 class Table(unittest.TestCase):
     def test_a_text_stays_in_its_cell(self):
         data = nro()

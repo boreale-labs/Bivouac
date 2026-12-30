@@ -95,9 +95,9 @@ GLANCE = """r%d:repository(owner:%s,name:%s){databaseId nameWithOwner isArchived
 
 
 class Problem(Exception):
-    """A homebrew whose facts cannot be read; `gone` when its sheet needs a person."""
+    """A homebrew whose facts cannot be read; `gone` when its sheet needs a person, and then why (archived())."""
 
-    def __init__(self, text: str, gone: bool = False):
+    def __init__(self, text: str, gone: str = ""):
         super().__init__(text)
         self.gone = gone
 
@@ -387,12 +387,12 @@ def fill(found: list[dict], seconds: float) -> int:
 def app(sheet: dict, repository: dict | None, before: dict | None, icons: list[bytes] | None = None) -> dict:
     """What the index says of one homebrew. The icons its files carry are added to `icons`."""
     if not repository:
-        raise Problem("its repository is gone", gone=True)
+        raise Problem("its repository is gone", gone="gone")
     known = sheet["repository"]
     if repository["databaseId"] != known["id"]:
-        raise Problem("another repository took its name", gone=True)
+        raise Problem("another repository took its name", gone="taken")
     if repository["nameWithOwner"].lower() != known["name"].lower():
-        raise Problem(f"its repository is now {repository['nameWithOwner']}", gone=True)
+        raise Problem(f"its repository is now {repository['nameWithOwner']}", gone="renamed")
     last = {entry["console"]: entry for entry in (before or {}).get("files", [])}
     licence = (repository["licenseInfo"] or {}).get("spdxId")
     kept = {key: sheet[key] for key in sheets.SHOWN if key in sheet}
@@ -570,8 +570,8 @@ def keep(sheet: dict, before: dict, out: Path, last: Path | None) -> dict:
 def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, folder: Path | None = None,
             captures: Path | None = None, fresh: int = FRESH, seconds: float | None = None, waiting: list[str] | None = None) -> tuple[list[dict], list[dict]]:
     """The homebrews read, and the problems met. A file that could not be read
-    today leaves the last run's facts; a repository gone or renamed hides the
-    homebrew until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`.
+    today leaves the last run's facts; a repository gone or renamed archives the
+    homebrew (archived()) until a person has looked at its sheet. Pictures go to `out`; the last run's are in `folder`.
     After `seconds`, or when GitHub's allowance is nearly spent, the ids of those not read are put in `waiting`."""
     found, wrong, began = [], [], time.monotonic()
     took = lambda what: print(f"{what}: {time.monotonic() - began:.0f} s since the start", flush=True)   # noqa: E731
@@ -616,7 +616,7 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
         except Problem as problem:
             kept = before if before and not problem.gone else None
             tried = {"tried": newest(facts[name])} if facts.get(name) else {}
-            wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept), **tried})
+            wrong.append({"id": sheet["id"], "problem": str(problem), "shown": bool(kept), **tried, **({"gone": problem.gone} if problem.gone else {})})
             if kept:
                 enrich(sheet, kept, None, lives, kept, out, folder, *more)
                 found.append(kept)
@@ -627,9 +627,36 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     return found, wrong
 
 
+def archived(wanted: list[dict], wrong: list[dict], found: list[dict], before: dict[str, dict], old: dict[str, dict], today: str) -> list[dict]:
+    """The homebrews whose repository is gone, renamed or taken: what stays said of each, with no file to download. One
+    goes back to the catalogue by itself the day its repository is read again."""
+    why = {problem["id"]: problem["gone"] for problem in wrong if problem.get("gone")}
+    read, entries = {one["id"] for one in found}, []
+    for sheet in wanted:
+        name, was, last = sheet["id"], old.get(sheet["id"], {}), before.get(sheet["id"], {})
+        if name in read or (name not in why and not was):
+            continue
+        # Never listed nor archived, and no person says it is gone: GitHub is asked again, by the repository's number.
+        if not was and not last and not sheet.get("gone") and not gone(sheet):
+            continue
+        files = last.get("files") or []
+        version = {"version": files[0]["version"], "released": files[0]["date"]} if files else {key: was[key] for key in ("version", "released") if key in was}
+        entries.append({
+            **was, "id": name, "name": sheet["name"], "summary": sheet["summary"], "category": sheet["category"], "purposes": sheet.get("purposes", []),
+            "consoles": [file["console"] for file in sheet["files"]],
+            "repository": {"name": sheet["repository"]["name"], "url": f"https://github.com/{sheet['repository']['name']}"},
+            "reason": why.get(name, was.get("reason")), "since": sheet.get("gone") or was.get("since") or today, **version,
+        })
+    return entries
+
+
 def reread(wanted: list[dict], found: list[dict], wrong: list[dict], again) -> tuple[list[dict], list[dict]]:
     """What a pull request's reading becomes once the few sheets that failed were read `again`, some minutes later: an author
     may have been replacing a file just then. One that is truly missing still fails."""
+    # A repository a person has marked as gone is as expected: nothing to wait for.
+    marked = {sheet["id"] for sheet in wanted if sheet.get("gone")}
+    settled = [problem for problem in wrong if problem.get("gone") and problem["id"] in marked]
+    wrong = [problem for problem in wrong if problem not in settled]
     for wait in REREAD:
         failed = {problem["id"] for problem in wrong}
         if not 0 < len(failed) <= FEW:
@@ -639,7 +666,7 @@ def reread(wanted: list[dict], found: list[dict], wrong: list[dict], again) -> t
         more, wrong = again([sheet for sheet in wanted if sheet["id"] in failed])
         found = [one for one in found if one["id"] not in failed] + more
     place = {sheet["id"]: at for at, sheet in enumerate(wanted)}
-    return sorted(found, key=lambda one: place[one["id"]]), wrong
+    return sorted(found, key=lambda one: place[one["id"]]), wrong + settled
 
 
 def complete(found: list[dict], wanted: list[dict], before: dict[str, dict], today: str) -> None:
@@ -667,7 +694,7 @@ def put(out: Path, index: dict, asked: int, wrong: list[dict], last: Path | None
     slow = (f"- **{len(behind)} not read in full for more than {OLDEST} days**, `{behind[0]}` first: the runs no longer go round the catalogue.\n"
             if behind and not report(last).get("overdue") else "")
     (out / "new.md").write_text("".join(
-        f"- **{problem['id']}**: {problem['problem']} ({'its last facts are kept' if problem['shown'] else 'hidden'})\n"
+        f"- **{problem['id']}**: {problem['problem']} ({'its last facts are kept' if problem['shown'] else 'archived' if problem.get('gone') else 'hidden'})\n"
         for problem in wrong if told(problem) not in known) + slow, encoding="utf-8")
     (out / "README.md").write_text(table.page(index["apps"], index["date"]), encoding="utf-8")
 
@@ -718,10 +745,13 @@ def main() -> int:
     for entry in found:
         for file in entry["files"]:
             print(line(entry["id"], file))
+    # A sheet where a person wrote that its repository is gone is as it should be.
+    marked = {sheet["id"] for sheet in wanted if sheet.get("gone")}
+    expected = lambda problem: bool(problem.get("gone")) and problem["id"] in marked   # noqa: E731
     for problem in wrong:
-        print(f"::{'error' if options.only else 'warning'} title={problem['id']}::{problem['problem']}")
+        print(f"::{'error' if options.only and not expected(problem) else 'warning'} title={problem['id']}::{problem['problem']}")
     count = len(tried if len(tried) >= min(100, len(wanted)) else wanted)       # Among a few, one that fails says nothing of the source.
-    if count - len(wrong) < KEEP * count:
+    if count - sum(not expected(problem) for problem in wrong) < KEEP * count:
         print("too many sheets failed: nothing written")
         return 1
     today = now.strftime("%Y-%m-%d")
@@ -756,8 +786,9 @@ def main() -> int:
         there, looked = {f"{part}/{one['id']}" for part, those in beside.items() for one in those}, {sheet["id"] for sheet in looked}
         wrong += unsure + [problem for name, problem in previous(options.last, "report.json", "problems").items() if name in there - looked]
     day = whole(options.last)["date"] if changed else today         # The day every repository was last looked at.
-    put(options.out, {"schema": SCHEMA, "date": day, "apps": found, **beside}, len(wanted), wrong, options.last, before, now, read)
-    return 1 if options.only and wrong else 0
+    kept = archived(wanted, wrong, found, before, previous(options.last, "index.json", "archived"), today)
+    put(options.out, {"schema": SCHEMA, "date": day, "apps": found, "archived": kept, **beside}, len(wanted), wrong, options.last, before, now, read)
+    return 1 if options.only and not all(map(expected, wrong)) else 0
 
 
 def history(found: list[dict], last: Path | None, today: str) -> dict:
