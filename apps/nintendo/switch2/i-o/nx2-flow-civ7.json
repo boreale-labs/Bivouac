@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "nx2-flow-civ7",
+  "name": "nx2-flow for Civilization VII",
+  "summary": "Starts Switch 2 games from their files over Civilization VII",
+  "category": "launchers",
+  "warns": [
+    "copies"
+  ],
+  "purposes": [
+    "game-picker",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1493999545,
+    "name": "superzeldalink/nx2-flow"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-flow-*-civ7-*.zip"
+    }
+  ],
+  "needs": "Civilization VII and the author's fork of kaiHEN",
+  "know": "Experimental, tried on one console. Back up your saves first.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx2-flow"
+      ],
+      "adds": "Runs games when Civilization VII is the only game to start from",
+      "quote": "Fork of [Olmectron/nx2-flow](https://github.com/Olmectron/nx2-flow) (0.7.3): the menu, and the game loader that runs a game",
+      "source": "https://github.com/superzeldalink/nx2-over-civ7/blob/257a8dc8adef33fb88ed5e04fc068d97e5ec9a06/README.md?plain=1#L21"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

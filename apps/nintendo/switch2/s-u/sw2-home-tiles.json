@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "sw2-home-tiles",
+  "name": "sw2-home-tiles",
+  "summary": "Gives each homebrew its own tile on the HOME Menu",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1515081354,
+    "name": "ItsNerisma/sw2-home-tiles"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2-home-tiles.nso"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 or later",
+  "know": "Experimental, system 23.0.1 only: it patches the system and writes to the console's title database. Keep backups.",
+  "touches": {
+    "read": "50b2574e23f238573ec71907d24cbfadda464451",
+    "changes": [
+      {
+        "what": "titles",
+        "where": "src/mounter/registry.c#L377"
+      }
+    ]
+  },
+  "reviewed": "2026-12-30"
+}

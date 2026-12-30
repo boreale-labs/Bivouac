@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sw2-notify-lib",
+  "name": "sw2-notify-lib",
+  "summary": "Demo of a library that shows homebrew notifications over HOME or a game",
+  "category": "system",
+  "purposes": [
+    "demo",
+    "system-libraries"
+  ],
+  "repository": {
+    "id": 1516335381,
+    "name": "ItsNerisma/sw2-notify-lib"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2-notify-showcase.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "For developers: the file only tries the library's notifications. Tested on system 23.0.1 only.",
+  "reviewed": "2026-12-30"
+}

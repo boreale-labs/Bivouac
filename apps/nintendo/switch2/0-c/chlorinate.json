@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chlorinate",
+  "name": "Chlorinate",
+  "summary": "Keeps the console's error history on the SD card while kaiHEN runs",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 1514679827,
+    "name": "Ben216k/Chlorinate"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "chlorinate.nso"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 or later",
+  "know": "Redirects on the exFAT system 23.0.1 only. After removing it, restart the console before you delete /kaihen/erpt.",
+  "reviewed": "2026-12-30"
+}

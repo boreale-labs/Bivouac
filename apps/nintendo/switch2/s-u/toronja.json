@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "toronja",
+  "name": "Toronja",
+  "summary": "Nintendo 3DS emulator, with a second console as one of the two screens",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1462253130,
+    "name": "Olmectron/toronja"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "toronja-switch2.nro"
+    },
+    {
+      "console": "switch",
+      "file": "toronja-switch1.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2 or Atmosphère on a Switch",
+  "reviewed": "2026-12-30"
+}

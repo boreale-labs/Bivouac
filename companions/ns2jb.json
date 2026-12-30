@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ns2jb",
+  "name": "ns2jb",
+  "summary": "Starts kaiHEN on a Switch 2 from a computer, through SmileBASIC",
+  "category": "system",
+  "repository": {
+    "id": 1485034562,
+    "name": "ouncebrew/ns2jb"
+  },
+  "reviewed": "2026-12-30",
+  "files": [
+    {
+      "runs_on": "windows"
+    },
+    {
+      "runs_on": "macos"
+    },
+    {
+      "runs_on": "linux"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "SmileBASIC 4, an SD card and Node.js 22 or later",
+  "know": "Bricks have been reported: after a failed attempt, hold Power for 12 seconds, as its page says."
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "kaihen-manager",
+  "name": "KaiHEN Manager",
+  "summary": "Installs, updates and backs up kaiHEN and its plugins from the console",
+  "category": "system",
+  "purposes": [
+    "module-manager",
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1516774033,
+    "name": "kusan-reveur/kaihen-manager"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-manager.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Beta, tried on its author's console only. Block Nintendo's servers in the DNS before the console goes online.",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "It is beta software that can break the console",
+      "protect": "Copy the card's kaihen folder to a computer before you use it",
+      "quote": "Beta software. It can break your console. Use it at your own risk",
+      "source": "https://github.com/kusan-reveur/kaihen-manager/blob/14de2d5563ed969c47aa95544548f58fa444455d/README.md?plain=1#L8",
+      "date": "2026-12-30"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

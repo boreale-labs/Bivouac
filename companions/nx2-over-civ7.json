@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "nx2-over-civ7",
+  "name": "nx2-over-civ7",
+  "summary": "Prepares your NUP files to run over Civilization VII",
+  "category": "files",
+  "repository": {
+    "id": 1494001363,
+    "name": "superzeldalink/nx2-over-civ7"
+  },
+  "reviewed": "2026-12-30",
+  "files": [
+    {
+      "runs_on": "windows"
+    },
+    {
+      "runs_on": "macos"
+    },
+    {
+      "runs_on": "linux"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "Python, your own NUP files and Civilization VII",
+  "warns": [
+    "copies"
+  ],
+  "goes_with": [
+    "nx2-flow-civ7"
+  ]
+}

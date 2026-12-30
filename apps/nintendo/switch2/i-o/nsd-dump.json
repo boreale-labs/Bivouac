@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "nsd-dump",
+  "name": "nsd-dump",
+  "summary": "Dumps a game you own to the SD card, in the NSD format",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1516155946,
+    "name": "Ben216k/NSD"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nsd-dump.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Run it over the game to dump, with that game's mods off.",
+  "reviewed": "2026-12-30"
+}
