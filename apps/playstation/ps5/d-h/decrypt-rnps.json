@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "decrypt-rnps",
+  "name": "decrypt_rnps",
+  "summary": "Decrypts the React Native bundles of the console's system apps",
+  "category": "system",
+  "purposes": [
+    "debugger"
+  ],
+  "repository": {
+    "id": 1514519120,
+    "name": "aydencharles/DecryptRnps"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "decrypt_rnps.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-trophy-manager",
+  "name": "PS5 Trophy Manager",
+  "summary": "Shows, unlocks and locks the trophies of your games",
+  "category": "saves",
+  "purposes": [
+    "achievements"
+  ],
+  "repository": {
+    "id": 1514374388,
+    "name": "tmghd272/PS5-Trophy-Manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5_trophy_server.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Changing trophies can get your account or console banned",
+  "reviewed": "2026-12-30"
+}

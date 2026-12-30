@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "panda-store-ps5",
+  "name": "Panda Store",
+  "summary": "Adds a shop to the story mode of GTA VI to buy cars, garages, homes and businesses",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1509748468,
+    "name": "abhi245y/ps5-panda-store"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-panda-store.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "GTA VI 01.002.001, an ELF loader and ps5debug-NG",
+  "know": "Early alpha: it can crash the game or the console, so back up your saves; story mode only",
+  "reviewed": "2026-12-30"
+}

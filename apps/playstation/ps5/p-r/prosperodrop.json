@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prosperodrop",
+  "name": "ProsperoDrop PS5",
+  "summary": "Downloads files from links, debrid services or torrents, and installs packages",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "torrent-client",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1512801733,
+    "name": "G8Faelz/ProsperoDrop"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ProsperoDrop-PS5-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "For firmware 13.00 to 14.42; live-tested on 14.00, 14.10, 14.23 and 14.42",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "pc5-miyazaki",
+  "name": "PC5 (miyazaki-wq)",
+  "summary": "Runs the PC games you own on the PS5, with a redone interface",
+  "category": "launchers",
+  "purposes": [
+    "windows-games"
+  ],
+  "repository": {
+    "id": 1509033243,
+    "name": "miyazaki-wq/PC5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA11018.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "warns": [
+    "game"
+  ],
+  "know": "An unofficial copy of PC5 with its own changes, mostly described in French",
+  "reviewed": "2026-12-30"
+}

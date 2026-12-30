@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "vice-machine",
+  "name": "Vice Machine",
+  "summary": "Starts Grand Theft Auto VI with a chosen graphics profile, after loading the exploit and payloads",
+  "category": "launchers",
+  "purposes": [
+    "exploit-launcher",
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1511784933,
+    "name": "ThePajaXD/vice-machine"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ViceMachine_WebKit_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Your copy of Grand Theft Auto VI, and PS5 Payload Manager or a computer to install it",
+  "warns": [
+    "fetches"
+  ],
+  "unlocks": true,
+  "know": "The stable version is made for firmware 3.00 to 13.60, and was tested on 13.60",
+  "reviewed": "2026-12-30"
+}

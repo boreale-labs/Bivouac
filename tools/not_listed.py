@@ -65,7 +65,7 @@ def card(one: dict, language: str, catalog: dict, known: dict) -> str:
             f'<p class="aside-know">{art.NOTE}<span><strong>{catalog["out_why"]}</strong><br>{catalog["out_note"]}</span></p>{warns}</div></details></li>')
 
 
-def page(language: str, catalog: dict, known: dict) -> dict:
+def page(language: str, catalog: dict, known: dict, home: str) -> dict:
     import aside_page
     import devices
     from site_parts import CONSOLES
@@ -73,7 +73,7 @@ def page(language: str, catalog: dict, known: dict) -> dict:
     projects = load()
     under = {console: cards for console in CONSOLES if (cards := [card(one, language, catalog, known) for one in projects if one["consoles"][0] == console])}
     return {
-        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["out_title"]}</h1>\n    <p class="lede">{catalog["out_lede"]}</p>\n  </section>',
+        "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["out_title"]}</h1>\n    <p class="lede">{catalog["out_lede"]}</p>\n    <p class="hero-note"><a class="early" href="{home}takedown/#wrong">{catalog["out_contest"]}</a></p>\n  </section>',
         "drawings": devices.symbols("all"),
         "all": "".join(aside_page.group(console, cards, catalog) for console, cards in under.items()),
     }

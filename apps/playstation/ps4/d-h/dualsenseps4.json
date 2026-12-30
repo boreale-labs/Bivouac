@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dualsenseps4",
+  "name": "DualSensePS4",
+  "summary": "Makes the DualSense work over Bluetooth like a DualShock 4, headphone jack included",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1474961098,
+    "name": "yousefwael0/DualSensePS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "dualsenseps4.bin",
+      "kind": "bin"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "DualSense only, on PS4 firmware 9.00 to 13.52; no microphone or controller speaker over Bluetooth",
+  "reviewed": "2026-12-30"
+}

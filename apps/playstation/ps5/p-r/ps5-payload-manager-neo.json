@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ps5-payload-manager-neo",
+  "name": "PS5 Payload Manager Neo",
+  "summary": "Keeps payloads updated and starts them, from a web page",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1423515256,
+    "name": "coenflict/ps5-payload-manager-neo"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "pldmgr_v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2026-12-30"
+}

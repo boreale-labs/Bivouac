@@ -287,10 +287,11 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
     return search_index.into(landscape.header(site, language, catalog, root, path, latest=versions, github=GITHUB,
                             links=[("nav_apps", f"{home}apps/"), ("nav_new", f"{home}news/"), ("nav_camp", f"{home}camp/", {"class": "nav-camp"}), ("nav_how", f"{home}how/")],
                             cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "compare": "nav_apps", "authors": "nav_apps", "aside": "nav_apps", "picks": "nav_apps", "pick": "nav_apps", "notlisted": "nav_apps", "sky": "nav_apps", "news": "nav_new", "camp": "nav_camp", "card": "nav_camp", "how": "nav_how", "formats": "nav_how"}.get(page)), search_index.button(catalog, home)), \
-        landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"], columns=[
+        landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"],
+                         takedown=(catalog["chrome_takedown"], f"{home}takedown/"), columns=[
             (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["picks_title"], f"{home}collections/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["out_title"], f"{home}not-listed/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["arch_title"], f"{home}archive/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
-                                         (catalog["data_title"], f"{home}data/"), (catalog["tk_link"], f"{home}takedown/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
+                                         (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
 
 
 def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dict) -> str:
@@ -500,7 +501,7 @@ def in_language(language: str) -> None:
         write("aside", f"{part}/", lambda home: aside_page.page(index, part, language, catalog, words, home), f'{catalog[f"{key}_title"]} · Bivouac', catalog[f"{key}_lede"])   # noqa: B023
     for console in aside_page.served(index):
         write("aside", f"companions/{console}/", lambda home: aside_page.device_page(index, console, language, catalog, words, home), f'{CONSOLES[console]} · {catalog["mates_title"]} · Bivouac', catalog["mates_lede"])   # noqa: B023
-    write("notlisted", "not-listed/", lambda home: not_listed.page(language, catalog, words), f'{catalog["out_title"]} · Bivouac', catalog["out_lede"])
+    write("notlisted", "not-listed/", lambda home: not_listed.page(language, catalog, words, home), f'{catalog["out_title"]} · Bivouac', catalog["out_lede"])
     root = lambda home: site_parts.site_root(home, language)   # noqa: E731
     write("picks", "collections/", lambda home: picks_page.all_page(index, language, catalog, words, home, root(home)), f'{catalog["picks_title"]} · Bivouac', catalog["picks_lede"])
     for held in picks_page.shown(index):

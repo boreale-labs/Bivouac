@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bar-tool-ng",
+  "name": "Bar-tool NG",
+  "summary": "Extracts the files of a console backup on a USB drive",
+  "category": "files",
+  "purposes": [
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1283790233,
+    "name": "chibsaabji/Bar-tool-NG"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "bar-tool-ng.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Your console backup on a USB drive, and an ELF loader",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-screenshot-studio",
+  "name": "PS5 Screenshot Studio",
+  "summary": "Takes screenshots of the PS5 from a web page",
+  "category": "system",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1515172497,
+    "name": "popking159/PS5-Screenshot-Studio"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PS5-Screenshot-Studio.zip",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fntv-ps5",
+  "name": "fntv for PS5",
+  "summary": "Client for fnOS, Jellyfin and Emby media servers",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1504565942,
+    "name": "Blaine-Li/fntv-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "fntv-ps5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMount+ and an fnOS, Jellyfin or Emby server",
+  "reviewed": "2026-12-30"
+}

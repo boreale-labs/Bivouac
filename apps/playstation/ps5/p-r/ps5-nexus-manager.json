@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps5-nexus-manager",
+  "name": "PS5 Nexus Manager",
+  "summary": "Payload manager and autoload editor that stays offline, used from a browser",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1488008560,
+    "name": "Edigax/PS5-Nexus-Manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ps5-nexus-manager-v*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "reviewed": "2026-12-30"
+}

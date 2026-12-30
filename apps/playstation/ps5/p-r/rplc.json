@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "rplc",
+  "name": "rplc",
+  "summary": "Keeps a controller connected to the console working during Remote Play",
+  "category": "controllers",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1513088225,
+    "name": "Blitzedzz-3/ps5-remoteplay-local-controller"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "rplc.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader and a computer to choose its mode",
+  "warns": [
+    "firmware"
+  ],
+  "know": "For firmware 14.23; with no mode chosen it copies system modules from memory: choose nodisconnect",
+  "reviewed": "2026-12-30"
+}

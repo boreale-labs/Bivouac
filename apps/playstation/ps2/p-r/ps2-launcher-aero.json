@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "ps2-launcher-aero",
+  "name": "PS2 Launcher Aero",
+  "summary": "Lists the games of all your storage devices in one place and starts them",
+  "category": "launchers",
+  "purposes": [
+    "rom-library",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1506181574,
+    "name": "fatihmerta/PS2-Launcher-Aero"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "PS2L.ELF",
+      "kind": "ee"
+    }
+  ],
+  "warns": [
+    "copies",
+    "fetches"
+  ],
+  "know": "Based on Open PS2 Loader",
+  "reviewed": "2026-12-30"
+}

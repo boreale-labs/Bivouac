@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bo2-zombies-custom-maps",
+  "name": "BO2 Zombies Custom Maps",
+  "summary": "Adds custom maps, Gun Game and a mod menu to Black Ops II Zombies, offline",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1517139788,
+    "name": "stilton2/bo2-zombies-ps5-custom-maps"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "worlds-smallest-map.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Your copy of Call of Duty: Black Ops II for PS5, version 01.011, and a computer to send the file",
+  "know": "Each mode is a file of its own. Only World's Smallest Map is built in; other maps come from their authors",
+  "reviewed": "2026-12-30"
+}
