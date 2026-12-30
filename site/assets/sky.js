@@ -227,7 +227,7 @@ const step = (by, sign, label) => {
 const tile = (app) => {
   if (!app.icon) {
     // The frame the pages draw for it (tile() in site_parts.py).
-    const none = Object.assign(element("span", "tile standin"), { ariaHidden: "true" });
+    const none = Object.assign(element("span", `tile standin c-${app.category}`), { ariaHidden: "true" });
     none.dataset.initial = [...app.name][0].toUpperCase();
     return none;
   }

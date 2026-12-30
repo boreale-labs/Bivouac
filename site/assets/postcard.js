@@ -30,7 +30,10 @@ const picture = (address) => new Promise((done) => {
 });
 // A homebrew's icon, or its category's drawing in its colours, as the page has it.
 const flag = async (tile) => {
-  if (tile?.matches(".standin")) return { initial: tile.dataset.initial, ground: "#e8eef7" };
+  if (tile?.matches(".standin")) {
+    const [, camp] = /url\("(.+)"\)/.exec(getComputedStyle(tile).backgroundImage) ?? [];
+    return { initial: tile.dataset.initial, image: camp ? await picture(camp) : null, ground: "#e8eef7" };
+  }
   if (!tile?.matches("img, svg")) return null;
   if (tile.matches("img")) return { image: await picture(tile.src), ground: "#e8eef7" };
   const { color, backgroundColor } = getComputedStyle(tile);
@@ -107,20 +110,27 @@ export async function draw(canvas, { homes, words, land, mark }) {
     pen.restore();
     const { image, initial, ground: under } = (!rest && flags[at]) || {};
     if (initial) {
-      // A homebrew without an icon: its initial in a dashed frame, as on the page.
-      const side = wide * 0.33, top = y - high - wide * 0.225;
+      // A homebrew without an icon: the camp of its category, stitched round, and its initial, as on the page.
+      const side = wide * 0.33, left = x + wide * 0.03, top = y - high - wide * 0.225;
       pen.save();
-      box(x + wide * 0.03, top, side, side, side * 0.24);
+      box(left, top, side, side, side * 0.24);
+      pen.clip();
       pen.fillStyle = under;
-      pen.fill();
-      pen.setLineDash([side * 0.12, side * 0.08]);
-      pen.strokeStyle = "#5d76a3";
-      pen.lineWidth = 3;
+      pen.fillRect(left, top, side, side);
+      if (image) pen.drawImage(image, left, top, side, side);
+      box(left + side * 0.05, top + side * 0.05, side * 0.9, side * 0.9, side * 0.2);
+      pen.setLineDash([side * 0.07, side * 0.05]);
+      pen.strokeStyle = "rgb(255 255 255 / 0.85)";
+      pen.lineWidth = 2;
       pen.stroke();
+      pen.beginPath();
+      pen.arc(left + side * 0.755, top + side * 0.755, side * 0.165, 0, 2 * Math.PI);
+      pen.fillStyle = "#fff";
+      pen.fill();
       pen.textAlign = "center";
       pen.fillStyle = "#0e1a33";
-      pen.font = `700 ${Math.round(side * 0.5)}px ${display}`;
-      pen.fillText(initial, x + wide * 0.03 + side / 2, top + side * 0.67);
+      pen.font = `700 ${Math.round(side * 0.22)}px ${display}`;
+      pen.fillText(initial, left + side * 0.755, top + side * 0.83);
       pen.restore();
     } else if (image) {
       const side = wide * 0.33, top = y - high - wide * 0.225;

@@ -4,6 +4,7 @@ tile that stands for its category (docs of the look: boreale-site's design.md).
 Flat shapes, coloured by the classes of boreale-site's landscape.css and of
 site/assets/site.css, so that they follow the visitor's theme.
 """
+import motifs
 import random
 
 from boreale_site import landscape
@@ -265,6 +266,38 @@ TILES = {
 def tile(category: str, css: str = "") -> str:
     drawing = TILES.get(category, TILES["system"])
     return f'<svg class="tile c-{category}{" " + css if css else ""}" viewBox="0 0 56 56" aria-hidden="true">{drawing}</svg>'
+
+
+# ---- The stand-ins: a homebrew without an icon gets a small camp of its category, a picture of its own that its frame
+# shows (.tile.standin in site.css, which adds the stitched edge and the initial). Flat, day and night.
+
+# The hue of each category, the one of its .c-<category> in site.css.
+HUES = {"controllers": 300, "emulators": 275, "files": 85, "games": 20, "launchers": 200, "media": 340, "mods": 145,
+        "network": 230, "overlays": 185, "saves": 165, "stores": 55, "streaming": 320, "system": 250, "themes": 35}
+
+def _pine(x: float, y: float, height: float) -> str:
+    return (f'<path class="near" d="M{x} {y - height}l{height * .32:.1f} {height * .5:.1f}h{-height * .12:.1f}l{height * .2:.1f} {height * .42:.1f}'
+            f'h{-height * .8:.1f}l{height * .2:.1f} {-height * .42:.1f}h{-height * .12:.1f}Z"/>')
+
+
+def standin(category: str) -> str:
+    """The stand-in of a category, an SVG file that follows the visitor's light or dark, with the category's thing in
+    it (motifs.py)."""
+    thing, light = motifs.MOTIFS.get(category, motifs.MOTIFS["system"])
+    hue = HUES.get(category, HUES["system"])
+
+    def colours(sky: float, chroma: float, far: float, near: float, ink: float, lit: str, orb: str) -> str:
+        return (f".sk{{fill:oklch({sky} {chroma} {hue})}}.far{{fill:oklch({far} .07 {hue})}}.near{{fill:oklch({near} .075 {hue})}}"
+                f".i{{fill:oklch({ink} .07 {hue})}}.s{{stroke:oklch({ink} .07 {hue})}}.l{{fill:{lit}}}.sl{{stroke:{lit}}}.orb{{fill:{orb}}}")
+
+    stars = "".join(f'<circle cx="{x}" cy="{y}" r=".8"/>' for x, y in ((9, 10), (19, 6), (36, 9), (49, 23), (8, 24)))
+    style = (f"{colours(.86, .065, .76, .60, .30, '#fff0b8', '#fff6cf')}.stars{{display:none}}.s,.sl{{fill:none;stroke-linecap:round;stroke-linejoin:round}}"
+             f"@media (prefers-color-scheme:dark){{{colours(.30, .055, .38, .21, .80, '#ffc86a', '#e8eef7')}.stars{{display:inline;fill:#e8eef7}}}}")
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="112" height="112"><style>{style}</style>'
+            f'<path class="sk" d="M0 0h56v56H0z"/><g class="stars">{stars}</g><circle class="orb" cx="45" cy="11" r="4.500"/>'
+            '<path class="far" d="M0 36l13-13 9 8 12-12 22 19v18H0z"/><path class="near" d="M0 43q28-7 56 0v13H0z"/>'
+            f'{_pine(7, 45, 15)}{_pine(50, 44, 12)}'
+            f'<g transform="{motifs.placed(25, 44, .9)}">{motifs.shapes(thing, 'class="i"', 'class="s"')}{motifs.shapes(light, 'class="l"', 'class="sl"')}</g></svg>')
 
 
 def lost() -> str:

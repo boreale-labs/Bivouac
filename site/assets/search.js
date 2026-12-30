@@ -113,7 +113,7 @@
   const put = (into, text, words) => { for (const [piece, found] of engine.marked(text, words)) into.append(found ? element("mark", "", piece) : piece); return into; };
   // Without an icon, the frame the pages draw for it (tile() in site_parts.py).
   const standIn = (app) => {
-    const none = Object.assign(element("span", "tile standin"), { ariaHidden: "true" });
+    const none = Object.assign(element("span", `tile standin c-${app.category}`), { ariaHidden: "true" });
     none.dataset.initial = [...app.name][0].toUpperCase();
     return none;
   };
