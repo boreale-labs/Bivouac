@@ -130,7 +130,7 @@ class Site(Building):
         many = [app(f"app{at}", category="saves" if at % 2 else "media", purposes=["save-manager" if at % 2 else "video-player"], quality=graded("ridge"),
                     life={**self.LIFE, "downloads": 9000 - at}) for at in range(12)]
         page = (self.build(*many) / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
-        rows = re.search(r'<ul class="apps" data-begin="(\d+)">(.*)', page, re.S)
+        rows = re.search(r'<ul class="apps showcase" data-begin="(\d+)">(.*)', page, re.S)
         before = rows[2].split('<li class="apps-break">')[0]
         self.assertEqual(before.count('<li class="app"'), int(rows[1]))
         self.assertLess(page.index('class="filters-bar"'), page.index('<li class="app"'))
@@ -668,7 +668,7 @@ class Site(Building):
         self.assertFalse((out / "apps" / "switch2").exists())
         self.assertIn('name="state"', read("apps/switch/index.html"))
         self.assertNotIn('name="state"', read("apps/ps4/index.html"))
-        self.assertNotIn("Up to date", re.search(r'<ul class="apps".*?</ul>', read("apps/ps4/index.html"), re.S)[0])
+        self.assertNotIn("Up to date", re.search(r'<ul class="apps[ "].*?</ul>', read("apps/ps4/index.html"), re.S)[0])
         self.assertEqual(re.findall(r'<li id="(\w+)"><a href="../apps/\1/"', read("apps/index.html")), ["switch", "ps4", "ps5"])
         self.assertEqual(read("how/index.html").count('class="camp"'), 1)
 

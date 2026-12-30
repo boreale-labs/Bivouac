@@ -435,6 +435,22 @@
   const refine = filters.querySelector(".refine");
   refine.addEventListener("click", () => refine.setAttribute("aria-expanded", String(filters.classList.toggle("open"))));
 
+  // Cards or rows, kept for the next visit: cards until the visitor asks for rows.
+  const view = filters.querySelector(".view");
+  const lay = (name) => {
+    list.classList.toggle("showcase", name !== "list");
+    for (const button of view.children) button.setAttribute("aria-pressed", String((button.dataset.view === "list") === (name === "list")));
+  };
+  try { lay(localStorage.getItem("bivouac-view")); } catch { /* Not kept. */ }
+  view.hidden = false;
+  view.addEventListener("click", (event) => {
+    const name = event.target.closest("button")?.dataset.view;
+    if (!name) return;
+    lay(name);
+    window.borealeCount?.("filter", `view=${name}`);
+    try { localStorage.setItem("bivouac-view", name); } catch { /* Not kept. */ }
+  });
+
   kept.set(filters.dataset.console);
   reset(new URLSearchParams(location.search));
   // Never seen and then gone, for who comes with something asked.

@@ -137,6 +137,8 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 
 /* ---- The homebrews, one to a row. */
 .apps { padding: 0; list-style: none; }
+/* The top of a card (showcase.css): a list of rows has none. */
+.app-cover { display: none; }
 .app { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr) clamp(176px, 18vw, 216px) 150px; align-items: center; gap: 4px 24px; padding: 18px 0; border-top: 1px solid var(--line); }
 .app:last-child { border-bottom: 1px solid var(--line); }
 .app[hidden] { display: none; }

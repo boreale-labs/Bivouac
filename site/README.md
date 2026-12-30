@@ -29,6 +29,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `news.html`, `camp.html`, `data.html` | what changed lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
+| `assets/showcase.css` | a console's list as cards, the way it is first shown: the capture, or else a landscape drawn by the style sheet in the homebrew's colour. The visitor may ask for rows instead (`bivouac-view`, `site.js`). Loaded on these lists only |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
 | `card.html`, `assets/card.js`, `assets/card-reader.js`, `assets/card.css` | the page that reads a memory card ([The card](#the-card)): the page, how it opens and recognises the files, with nothing of the page so that the tests run it, its look. Loaded there only |

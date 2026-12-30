@@ -1,0 +1,58 @@
+/* A console's list as cards: the capture, or a drawn landscape in the homebrew's own colour, then the same words as
+   in a row. The markup is the list's own, so that filters, sorts, camp and comparison answer both. */
+.showcase { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.showcase > .apps-break { grid-column: 1 / -1; }
+.showcase > .app, .showcase > .app.with-pitch, .showcase.choosing > .app { container-type: inline-size; display: flex; flex-direction: column; align-items: stretch; gap: 8px; min-width: 0; padding: 0 0 14px; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: var(--card-shadow); }
+.showcase > .app > :is(.app-what, .app-state, .app-version) { margin: 0; padding-inline: 16px; }
+.showcase .app a::after { inset: 0; border-radius: 19px; }
+.showcase .app a:focus-visible::after { outline-offset: -3px; }
+.showcase .app-what p { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
+.showcase .app-state { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.showcase :is(.level, .deep) { flex-wrap: wrap; row-gap: 0; min-width: 0; }
+.showcase .app-version { display: flex; flex-wrap: wrap; gap: 0 8px; justify-content: start; margin-top: auto; text-align: left; }
+
+/* ---- The cover. */
+.showcase .app-cover { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 8px; overflow: hidden; object-fit: cover; }
+.showcase span.app-cover { --sky: 0.9 0.055; --far: 0.79 0.065; --near: 0.5 0.08; background: radial-gradient(circle at 18% 26%, #fff3c4 0 6.5%, transparent 7%), oklch(var(--sky) var(--hue, 250)); }
+.showcase span.app-cover.h-grey { --sky: 0.9 0.012; --far: 0.79 0.015; --near: 0.5 0.02; }
+.showcase span.app-cover::before, .showcase span.app-cover::after { content: ""; position: absolute; inset: 0; mask-size: 100% 100%; mask-repeat: no-repeat; }
+.showcase span.app-cover::before { background: oklch(var(--far) var(--hue, 250)); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath d='M0 118L48 82L92 112L146 70L204 116L254 88L320 122V180H0Z'/%3E%3C/svg%3E"); }
+.showcase span.app-cover::after { background: oklch(var(--near) var(--hue, 250)); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' preserveAspectRatio='none'%3E%3Cpath d='M0 150Q160 138 320 150V180H0ZM22 118l8 17h-4l7 14H11l7-14h-4zM40 130l6 12h-3l5 10H32l5-10h-3zM292 122l8 17h-4l7 14h-22l7-14h-4zM262 147l14-24 14 24z'/%3E%3C/svg%3E"); }
+.showcase .app .tile { position: absolute; top: calc(28.125cqw - 40px); left: calc(50% - 40px); width: 80px; height: 80px; padding: 8px; border-radius: 20px; box-shadow: 0 10px 22px -10px rgb(6 12 28 / 0.65); }
+.showcase .app .tile.logo { padding: 4px; background: #fff; }
+.showcase .app img.app-cover ~ .tile { top: calc(56.25cqw - 36px); left: 16px; width: 52px; height: 52px; padding: 5px; border-radius: 14px; }
+.showcase .app img.app-cover ~ .tile.logo { padding: 3px; }
+.showcase .app img.app-cover ~ .app-what { padding-top: 16px; }
+
+/* ---- The tent, and the choice to compare, on the cover's corner. */
+.showcase .app.with-pitch .pitch, .showcase.choosing .take { position: absolute; top: 10px; right: 10px; z-index: 1; background: var(--surface); border-radius: 50%; }
+.showcase .pitch[aria-pressed="true"] { background: #14233f; }
+.showcase.choosing .take::after { position: fixed; content: none; }
+.showcase.choosing .app:has(.take[aria-pressed="true"]) { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+/* ---- Cards or rows. */
+.view { display: flex; gap: 2px; margin-left: auto; padding: 2px; border: 1px solid var(--edge); border-radius: 24px; }
+.view[hidden] { display: none; }
+.view button { min-height: 40px; padding: 0 16px; border: 0; border-radius: 20px; background: none; color: var(--text); font: 500 1rem var(--body); cursor: pointer; }
+.view button[aria-pressed="true"] { background: var(--action); color: var(--action-text); }
+
+@media (max-width: 62em) { .showcase { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 37.5em) {
+  .showcase { gap: 10px; }
+  .showcase > .app, .showcase > .app.with-pitch, .showcase.choosing > .app { gap: 6px; padding-bottom: 10px; border-radius: 16px; font-size: 0.875rem; }
+  .showcase > .app > :is(.app-what, .app-state, .app-version) { padding-inline: 10px; }
+  .showcase.apps .app :is(h2, h3) { font-size: 1rem; }
+  .showcase .app-what p { -webkit-line-clamp: 3; line-clamp: 3; }
+  .showcase .app-state { gap: 2px 10px; }
+  .showcase .app small { font-size: 0.8125rem; }
+  .showcase .app .tile { top: calc(28.125cqw - 27px); left: calc(50% - 27px); width: 54px; height: 54px; border-radius: 14px; }
+  .showcase .app img.app-cover ~ .tile { top: calc(56.25cqw - 26px); left: 10px; width: 38px; height: 38px; border-radius: 10px; }
+  .showcase .app.with-pitch .pitch, .showcase.choosing .take { top: 4px; right: 4px; width: 40px; height: 40px; }
+}
+@media (max-width: 21em) { .showcase { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-color-scheme: dark) {
+  .showcase span.app-cover { --sky: 0.26 0.055; --far: 0.35 0.06; --near: 0.18 0.04; background: radial-gradient(circle at 18% 26%, #e8eef7 0 5.5%, transparent 6%), radial-gradient(1.5px 1.5px at 12% 18%, #e8eef7 50%, transparent), radial-gradient(1px 1px at 34% 9%, #e8eef7 50%, transparent), radial-gradient(1.5px 1.5px at 62% 22%, #e8eef7 50%, transparent), radial-gradient(1px 1px at 72% 7%, #e8eef7 50%, transparent), oklch(var(--sky) var(--hue, 250)); }
+  .showcase span.app-cover.h-grey { --sky: 0.26 0.012; --far: 0.35 0.015; --near: 0.18 0.01; }
+}
+@media (forced-colors: active) { .view button[aria-pressed="true"] { outline: 2px solid Highlight; } }
+@media print { .view { display: none; } }

@@ -321,6 +321,15 @@ def tile(app: dict, root: str, css: str = "") -> str:
     return f'<img class="tile logo{" " + css if css else ""}" src="{pictured(icon["file"])}" width="{side}" height="{side}" alt=""{late} decoding="async">'
 
 
+def cover(app: dict) -> str:
+    """The top of a homebrew's card in a console's list: its first capture, or else a landscape in its colour, which
+    showcase.css draws. The list shows neither when it is read as rows."""
+    shots = (app.get("pictures") or {}).get("shots")
+    if not shots:
+        return f'<span class="app-cover {tint(app)}" aria-hidden="true"></span>'
+    return f'<img class="app-cover" src="{pictured(shots[0].get("small") or shots[0]["file"])}" alt="" loading="lazy" decoding="async">'
+
+
 def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "") -> str:
     """A homebrew's row after its icon."""
     file = newest(app, console)
@@ -331,13 +340,13 @@ def facts_row(app: dict, language: str, catalog: dict, known: dict, home: str, l
             f'<small class="app-version"><b>{text(file["version"])}</b> {when(file["date"], language)}</small>')
 
 
-def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "", more: str = "", data: dict = None) -> str:
+def row(app: dict, language: str, catalog: dict, known: dict, home: str, level: int = 3, console: str = "", more: str = "", data: dict = None, card: bool = False) -> str:
     """A homebrew in a list: in a console's own, only what is said of its file for that console. `more` comes under it,
-    `data` with its attributes; camp.js keeps it by its `key`. What a list is sorted and searched by is in rows.json (lists.py)."""
+    `data` with its attributes, `card` gives it the top of a card (cover); camp.js keeps it by its `key`. What a list is sorted and searched by is in rows.json (lists.py)."""
     file = newest(app, console)
     data = {"id": app["id"], "key": f'{app["id"]}@{file["console"]}', "version": file["version"], **(data or {})}
     attributes = "".join(f' data-{key}="{text(value)}"' for key, value in data.items())
-    return (f'<li class="app"{attributes}>{tile(app, site_root(home, language))}{facts_row(app, language, catalog, known, home, level, console)}'
+    return (f'<li class="app"{attributes}>{cover(app) if card else ""}{tile(app, site_root(home, language))}{facts_row(app, language, catalog, known, home, level, console)}'
             f'{f'<div class="app-more">{more}</div>' if more else ""}</li>')
 
 

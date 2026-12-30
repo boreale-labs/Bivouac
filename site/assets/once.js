@@ -70,6 +70,7 @@ window.once = (() => {
         make: (level = "h2", drawn = null) => {
           const row = Object.assign(document.createElement("li"), { className: "app" });
           Object.assign(row.dataset, { id: app.id, key, version: app.version });
+          if (app.cover) row.append(made(tell(app.cover)));
           row.append(drawn ?? made(tell(app.tile)), made(tell(app.row).replaceAll("h2>", `${level}>`)));
           document.dispatchEvent(new CustomEvent("rows", { detail: row }));
           return row;
