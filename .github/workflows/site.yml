@@ -1,8 +1,6 @@
 # Bivouac's website (site/README.md) on GitHub Pages, its source GitHub
 # Actions (Settings › Pages). Made again after each successful daily run (the
-# data changed), at each push to main touching the site, when a sheet's comments
-# change (a discussion titled app/<id>), and on demand. A comment only hidden by a
-# moderator sends no event: it leaves with the next run.
+# data changed), at each push to main touching the site, and on demand.
 name: site
 
 on:
@@ -12,10 +10,6 @@ on:
   workflow_run:
     workflows: [daily]
     types: [completed]
-  discussion:
-    types: [created, edited, deleted, transferred, category_changed]
-  discussion_comment:
-    types: [created, edited, deleted]
   workflow_dispatch:
 
 permissions:
@@ -24,7 +18,7 @@ permissions:
 # A run that began goes to its end, and only the latest of those that wait follows: a day of
 # merges, each closer to the next than a build is long, would otherwise publish nothing.
 concurrency:
-  group: site-${{ github.ref }}${{ github.event.discussion && !startsWith(github.event.discussion.title, 'app/') && '-aside' || '' }}
+  group: site-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -33,9 +27,7 @@ jobs:
   # no token, or when it takes too long, the build goes on without them: the next one shows them.
   pictures:
     # After a daily run, only one that succeeded on main.
-    if: >-
-      (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
-      && (!github.event.discussion || startsWith(github.event.discussion.title, 'app/'))
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-slim
     timeout-minutes: 20
     # Holds the one secret, and only for main: ASSETS_PUBLISH_TOKEN, which may start a workflow of
@@ -78,9 +70,7 @@ jobs:
   build:
     needs: pictures
     # Whatever became of the pictures. After a daily run, only one that succeeded on main.
-    if: >-
-      always() && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
-      && (!github.event.discussion || startsWith(github.event.discussion.title, 'app/'))
+    if: always() && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
     permissions:
       contents: read
       pages: read

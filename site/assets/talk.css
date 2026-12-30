@@ -1,0 +1,56 @@
+/* The look of the comments' frame (giscus): its two themes in the site's colours (boreale-site's landscape.css) and
+   the badge of the homebrew's author. It is read by giscus.app, not by the site's pages. tools/comments_page.py
+   adds the word « Author » of each language, and one file for each owner under talk/. */
+@import url("https://giscus.app/themes/light.css") (prefers-color-scheme: light);
+@import url("https://giscus.app/themes/dark.css") (prefers-color-scheme: dark), (prefers-color-scheme: no-preference);
+
+@font-face { font-family: "Figtree"; src: url("fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+
+main {
+  --bg: #0b1424; --surface: #101d36; --text: #eef3fb; --muted: #a9b8d0; --line: #243655; --link: #6fd0ff; --accent: #3fe0bd; --on-accent: #0b1424;
+}
+@media (prefers-color-scheme: light) {
+  main { --bg: #f3f7fc; --surface: #ffffff; --text: #0e1a33; --muted: #465673; --line: #d3deec; --link: #00608a; --accent: #006b56; --on-accent: #ffffff; }
+}
+main {
+  --color-fg-default: var(--text);
+  --color-fg-muted: var(--muted);
+  --color-fg-subtle: var(--muted);
+  --color-canvas-default: var(--surface);
+  --color-canvas-overlay: var(--surface);
+  --color-canvas-inset: var(--bg);
+  --color-canvas-subtle: var(--bg);
+  --color-border-default: var(--line);
+  --color-border-muted: var(--line);
+  --color-accent-fg: var(--link);
+  --color-accent-emphasis: var(--accent);
+  --color-accent-muted: color-mix(in srgb, var(--accent) 40%, transparent);
+  --color-accent-subtle: color-mix(in srgb, var(--accent) 12%, transparent);
+  --color-btn-text: var(--text);
+  --color-btn-bg: var(--bg);
+  --color-btn-border: var(--line);
+  --color-btn-hover-bg: var(--surface);
+  --color-btn-hover-border: var(--muted);
+  --color-btn-active-bg: var(--surface);
+  --color-btn-selected-bg: var(--surface);
+  --color-btn-primary-text: var(--on-accent);
+  --color-btn-primary-bg: var(--accent);
+  --color-btn-primary-border: transparent;
+  --color-btn-primary-hover-bg: color-mix(in srgb, var(--accent) 85%, var(--text));
+  --color-btn-primary-selected-bg: var(--accent);
+  --color-btn-primary-disabled-text: var(--muted);
+  --color-btn-primary-disabled-bg: color-mix(in srgb, var(--accent) 18%, var(--surface));
+  --color-btn-primary-disabled-border: transparent;
+  --color-segmented-control-bg: var(--bg);
+  --color-segmented-control-button-bg: var(--surface);
+  font-family: "Figtree", "Segoe UI", system-ui, sans-serif;
+  font-size: 16px;
+}
+
+/* Softer shapes, as the site's. */
+main :is(.gsc-comment > div, .gsc-comment-box) { border-radius: 16px; }
+main :is(.btn, .btn-primary, .form-control, .gsc-comment-box-textarea) { border-radius: 10px; }
+
+/* The homebrew's author: the word comes after their name, by the file of their account under talk/. */
+a.gsc-comment-author-avatar::after, .gsc-reply-author a::after { margin-left: 8px; padding: 1px 10px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 12px; font-weight: 700; line-height: 18px; white-space: nowrap; }
+@media (forced-colors: active) { a.gsc-comment-author-avatar::after, .gsc-reply-author a::after { border: 1px solid CanvasText; } }
