@@ -14,6 +14,7 @@ from urllib.parse import quote
 
 import comments_page
 import compare_page
+import works_page
 import formats_page
 import quality
 import sheets
@@ -738,7 +739,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
-        "comments": comments_page.part(app, index.get("comments"), catalog),
+        "comments": comments_page.part(app, index.get("comments"), catalog, works_page.block(app, catalog)),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),
         "also": relations_page.similar(app, index, language, catalog, {}, home),

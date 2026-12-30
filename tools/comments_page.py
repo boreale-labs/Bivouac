@@ -16,14 +16,15 @@ def owner(app: dict) -> str:
     return app["repository"]["name"].split("/")[0]
 
 
-def part(app: dict, place: dict | None, catalog: dict) -> str:
-    """The sheet's part; nothing while the discussions have no place."""
+def part(app: dict, place: dict | None, catalog: dict, above: str = "") -> str:
+    """The sheet's part, with `above` (« Works for me », tools/works_page.py) over the frame; nothing while the
+    discussions have no place."""
     if not place:
         return ""
     wanted = {"term": f"app/{app['id']}", "repo": place["repo"], "category": place["category"], "name": place["name"],
               "owner": owner(app).lower(), "count": catalog["com_count"], "none": catalog["com_none"], "down": catalog["com_down"]}
     data = " ".join(f'data-{key}="{attribute(value)}"' for key, value in wanted.items())
-    said = f'<div class="talk" {data}></div><p class="talk-how">{catalog["com_how"]} <a href="{link(f"{GITHUB}/discussions")}">{catalog["com_github"]}</a></p>'
+    said = f'{above}<div class="talk" {data}></div><p class="talk-how">{catalog["com_how"]} <a href="{link(f"{GITHUB}/discussions")}">{catalog["com_github"]}</a></p>'
     return fold("comments", catalog["com_title"], said, "<span data-talk-count></span>", f'<p>{catalog["com_text"]}</p>', opened=True)
 
 

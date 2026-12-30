@@ -58,6 +58,7 @@ import share  # noqa: E402
 import site_art as art  # noqa: E402
 import site_parts  # noqa: E402
 import sheet_page  # noqa: E402
+import works_page  # noqa: E402
 import sky_page  # noqa: E402
 import starting  # noqa: E402
 from boreale_site import CODES, attribute, fill, folder, html_lang, landscape  # noqa: E402
@@ -304,7 +305,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
            "drawn": {**{f"crests-{at}": art.crests(at) for at in range(quality.BEST + 1)}, **{f"tile-{name}": drawing for name, drawing in art.TILES.items()}, **{f"dv-{console}": devices.whole(console) for console in CONSOLES}}, "audience": site.audience("@root@"),
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
-           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "talk.js", "sheet.js"]}
+           "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "works.js", "talk.js", "sheet.js"]}
     return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
@@ -338,7 +339,8 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
     indexing = site.indexing(language, path, hidden) if hidden or not path.startswith(SLIM_PATHS) else alternates(site, path) if language == "en-US" else f'<link rel="canonical" href="{site.address(language, path)}">'
     image = values.get("share_image") or (share.card(f"{site.url}assets/social/{language}.jpg") if slim else site.share_image(language, catalog["title_home"]))
     own = {
-        **values, "assets": site_parts.ASSETS, "assets_host": urlparse(site_parts.ASSETS).netloc, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root, "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
+        **values, "assets": site_parts.ASSETS, "assets_host": urlparse(site_parts.ASSETS).netloc, "lang": html_lang(language), "thousands": number(1000, language)[1:-3], "root": root,
+        "home": home, "sheets": site_parts.sheets_home(home, language), "page": page, "first": first, "github": GITHUB,
         "title": text(title), "description": text(description), "url": site.address(language, "" if lost else path),
         "og_locale": boreale.OG_LOCALES[language], "share_image": image,
         "indexing": indexing, "theme": landscape.theme(root if page in ("home", "lost") else None),
@@ -347,7 +349,8 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         # What was asked for, before lang.js leads to the same page in the visitor's language.
         # lost.js is told which variants read another language's sheets (SHARED), by their folders.
         "before": f'<script src="{root}assets/lost.js" data-shared="{" ".join(f"{folder(code)[:-1]}={folder(near)[:-1]}" for code, near in SHARED.items())}"></script>\n' if lost and not folder(language) else "",
-        "answers": f" {announcements_page.HOST}" if page in ANNOUNCING else "", "framed": ANNOUNCING.get(page, ""),
+        # A sheet reads the answers of "Works for me" (assets/works.js), a page of ANNOUNCING the announcements.
+        "answers": f" {works_page.HOST}" if page == "sheet" else f" {announcements_page.HOST}" if page in ANNOUNCING else "", "framed": ANNOUNCING.get(page, ""),
         "extra": values.get("extra", "") + "".join(f'\n<script src="{root}assets/{name}.js" defer></script>' for name in (["talk", "announcements"] if page == "news" else ["announcements"] if page == "home" else [])), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),

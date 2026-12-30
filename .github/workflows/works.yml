@@ -1,0 +1,46 @@
+# "Works for me" (site/README.md): the answers given in the Discussions, written in one file on the branch
+# `works`, which a visitor's browser reads. No build, no publication of the site: an answer shows a few
+# minutes after it is given. A discussion only closed sends no event: it leaves with the daily run.
+name: works
+
+on:
+  discussion:
+    types: [created, edited, deleted, transferred, category_changed]
+  schedule:
+    - cron: "41 2 * * *"
+  push:
+    branches: [main]
+    paths: [ "tools/works.py", ".github/workflows/works.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# The latest of those that wait reads everything: none before it is missed.
+concurrency:
+  group: works
+  cancel-in-progress: false
+
+jobs:
+  answers:
+    if: ${{ github.event_name != 'discussion' || startsWith(github.event.discussion.title, 'app/') }}
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      discussions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/works.py "$RUNNER_TEMP/works.json"
+      # One commit, replaced each time, and left alone when nothing changed.
+      - run: |
+          blob=$(git hash-object -w "$RUNNER_TEMP/works.json")
+          tree=$(printf '100644 blob %s\tworks.json\n' "$blob" | git mktree)
+          if git fetch -q --depth 1 origin works 2>/dev/null && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            echo "nothing changed"
+            exit 0
+          fi
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$tree" -m "works: the answers")
+          git push --force origin "$commit:refs/heads/works"
