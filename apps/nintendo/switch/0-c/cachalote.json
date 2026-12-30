@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "cachalote",
+  "name": "Cachalote",
+  "summary": "Plays your own GameCube, Wii and Wii U games from their files",
+  "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii",
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1512624582,
+    "name": "Olmectron/cachalote"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cachalote-*-switch.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "cachalote-*-switch2.zip"
+    }
+  ],
+  "warns": [
+    "fetches",
+    "keys"
+  ],
+  "know": "A young project: expect faults. Wii U games are still in the making, and the Switch 2 version is experimental",
+  "reviewed": "2026-12-30"
+}

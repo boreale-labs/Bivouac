@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "chrysalis-nx",
+  "name": "Chrysalis-NX",
+  "summary": "Replaces the HOME menu with one with game artwork and a music player",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1512839869,
+    "name": "sakata32/Chrysalis-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Chrysalis-NX-v*.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "Modifies the HOME menu: it turns itself off after three starts that fail, says its author",
+  "reviewed": "2026-12-30"
+}

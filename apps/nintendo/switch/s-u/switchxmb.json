@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "switchxmb",
+  "name": "SwitchXMB",
+  "summary": "Homebrew and game launcher in the style of the PS3 menu, which can replace the HOME menu",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "home-replacement",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1503411078,
+    "name": "rainhoop/SwitchXMB"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SwitchXMB.nro"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "Replacing the HOME menu is experimental: back up the SD card first",
+  "reviewed": "2026-12-30"
+}

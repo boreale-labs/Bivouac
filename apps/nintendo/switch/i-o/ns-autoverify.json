@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ns-autoverify",
+  "name": "ns-autoverify",
+  "summary": "Clears the corrupted data prompt left after Super Smash Bros. Ultimate closes unexpectedly",
+  "category": "system",
+  "purposes": [
+    "message-blocker"
+  ],
+  "repository": {
+    "id": 1463273003,
+    "name": "crashbandicode/switch-ns-autoverify"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "exefs.nsp"
+    }
+  ],
+  "needs": "Super Smash Bros. Ultimate",
+  "know": "Tested with Super Smash Bros. Ultimate 13.0.5 on firmware 23.6.0 and Atmosphère 1.12.3",
+  "reviewed": "2026-12-30"
+}

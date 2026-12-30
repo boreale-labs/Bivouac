@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "nfsu-switch",
+  "name": "Need for Speed: Underground",
+  "summary": "Plays Need for Speed: Underground on a new engine, from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1385577920,
+    "name": "Horraizer/nfsu_switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "UG-Builder-*.zip"
+    },
+    {
+      "console": "n3ds",
+      "file": "UG-Builder-*.zip",
+      "kind": "3dsx"
+    },
+    {
+      "console": "vita",
+      "file": "UG-Builder-*.zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed: Underground (PC, PlayStation 2, GameCube or Xbox)",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental, not verified on real consoles. A Windows computer with Python builds it from your own game. On 3DS, New 3DS only",
+  "reviewed": "2026-12-30"
+}

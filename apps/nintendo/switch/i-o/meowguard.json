@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "meowguard",
+  "name": "MeoWGuard",
+  "summary": "Installs the user's own packages over USB, copies game cards, backs up saves and manages files",
+  "category": "files",
+  "purposes": [
+    "package-installer",
+    "usb-transfer",
+    "game-dumper",
+    "save-manager",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1450060799,
+    "name": "MeoWDev-MOD/MeoWGuard"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MeoWGuard.zip"
+    }
+  ],
+  "know": "The app is in Portuguese. To install NSZ or XCZ files, open the homebrew menu from a game, not from the Album",
+  "reviewed": "2026-12-30"
+}

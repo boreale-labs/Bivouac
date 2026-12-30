@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "openpak-home",
+  "name": "OpenPak HOME",
+  "summary": "Installs a Switch 2 style HOME menu with OpenPak buttons",
+  "category": "themes",
+  "purposes": [
+    "home-themes"
+  ],
+  "repository": {
+    "id": 1507770825,
+    "name": "tiderunner/OpenPak-Home"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "openpak-home.nro"
+    }
+  ],
+  "needs": "System version 22.5.0, 23.0.1, 23.5.0 or 23.6.0",
+  "warns": [
+    "firmware",
+    "keys"
+  ],
+  "know": "The OpenPak buttons need the OpenPak Switch Patcher",
+  "reviewed": "2026-12-30"
+}

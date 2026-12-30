@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flappyswitch",
+  "name": "FlappySwitch",
+  "summary": "A Flappy Bird style game with a retro monochrome look and three difficulty levels",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1268864213,
+    "name": "leleletus/FlappySwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "FlappySwitch.nro"
+    }
+  ],
+  "know": "The in-game text is in Spanish",
+  "reviewed": "2026-12-30"
+}

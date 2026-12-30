@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cfw-doctor",
+  "name": "CFW Doctor",
+  "summary": "Read-only diagnostics of an Atmosphère setup and its crash reports, with an exportable report",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "system-log"
+  ],
+  "repository": {
+    "id": 1514154698,
+    "name": "MehdiAani/cfw-doctor"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cfw-doctor.nro"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

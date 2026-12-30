@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "project-cars-nx2",
+  "name": "Project CARS for Switch 2",
+  "summary": "Plays Project CARS with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1515128243,
+    "name": "Hostility554/ProjectCars-Recomp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ProjectCARS-switch2-v*.zip"
+    }
+  ],
+  "needs": "Your own copy of Project CARS (PC, Steam)",
+  "warns": [
+    "game"
+  ],
+  "know": "An early version: heavy traffic runs below 30 FPS on battery, and online features are offline",
+  "reviewed": "2026-12-30"
+}

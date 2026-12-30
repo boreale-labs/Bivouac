@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nyxdock",
+  "name": "NyxDock",
+  "summary": "Shows hekate on a TV through the dock, and the console's screen in a Windows PC window",
+  "category": "system",
+  "purposes": [
+    "bootloader",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1516455402,
+    "name": "anto-scar/NyxDock"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "NyxDock-*-SD.zip"
+    }
+  ],
+  "needs": "hekate 6.5.6",
+  "unlocks": true,
+  "know": "For first-model (Erista) consoles only. It replaces hekate's nyx.bin, used at boot: back up your SD card",
+  "reviewed": "2026-12-30"
+}

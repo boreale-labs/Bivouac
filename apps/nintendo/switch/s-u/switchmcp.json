@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "switchmcp",
+  "name": "switchMCP",
+  "summary": "Lets an AI agent on your computer see and control the console over the network",
+  "category": "network",
+  "purposes": [
+    "remote-control",
+    "debugger"
+  ],
+  "repository": {
+    "id": 1312642209,
+    "name": "AboveColin/switchMCP"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "switch-agentd-v*.zip"
+    }
+  ],
+  "needs": "A computer running its MCP server",
+  "know": "Read-only until you raise its access level. It softly bricked a console three times in development, says its author",
+  "reviewed": "2026-12-30"
+}
