@@ -1033,5 +1033,18 @@
   "gw_fingerprint": "Fingerprint (SHA-256)",
   "gw_fingerprint_text": "A long number worked out from a file. If yours has the same one as the author's, the two files are identical.",
   "gw_libnx": "libnx",
-  "gw_libnx_text": "The library that Switch homebrew is built on. Since system 21.0.0, Bivouac looks for its mark in the file to say “up to date” or “may crash”."
+  "gw_libnx_text": "The library that Switch homebrew is built on. Since system 21.0.0, Bivouac looks for its mark in the file to say “up to date” or “may crash”.",
+  "com_title": "Comments",
+  "com_text": "Written by visitors on GitHub, not by Bivouac.",
+  "com_count": "Messages: {n}",
+  "com_answered": "the author replied",
+  "com_none": "none yet",
+  "com_empty": "Nobody has written here yet. A question, a setting that helps, how it went: go ahead.",
+  "com_write": "Write a comment",
+  "com_how": "You need a GitHub account. The message is public, and shows here a few minutes later.",
+  "com_keep": "Leave the title as it is: it ties your message to this sheet.",
+  "com_author": "Author",
+  "com_gone": "deleted account",
+  "com_earlier": "Earlier messages: {n}",
+  "com_more": "More messages on GitHub: {n}"
 }
