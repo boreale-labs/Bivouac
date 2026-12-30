@@ -237,6 +237,32 @@ def file_names(app: dict, language: str, catalog: dict) -> str:
     return "" if not different else f'<ul class="files">{"".join(f"<li><code>{text(one["name"])}</code> {size(one["size"], language)}</li>" for one in different.values())}</ul>'
 
 
+def provenance(app: dict) -> list:
+    """The files whose build GitHub signed, the signature checked when they were read (collect.py)."""
+    return [file for file in app["files"] if file.get("url") and file.get("provenance")]
+
+
+def built_mark(app: dict, catalog: dict) -> str:
+    """Beside the download, only when it holds for every file offered: where it comes from, and that it says no more."""
+    offered = [file for file in app["files"] if file.get("url")]
+    if not offered or len(provenance(app)) < len(offered):
+        return ""
+    code = f'{app["repository"]["url"]}/tree/{offered[0]["provenance"]["commit"]}'
+    return (f'<p class="built"><a href="{link(code)}">{catalog["built_mark"]}</a> <span>{catalog["built_mark_text"]}</span></p>')
+
+
+def origin(app: dict, catalog: dict) -> str:
+    """What the signature says, then for each file the code it was built from and the run that built it."""
+    signed = provenance(app)
+    different = {file["url"]: file for file in signed}
+    named = len({file["url"] for file in app["files"]}) > 1
+    rows = "".join(
+        f'<p>{f"<strong>{CONSOLES[file['console']]}</strong> " if named else ""}'
+        f'<a href="{link(app["repository"]["url"] + "/tree/" + file["provenance"]["commit"])}">{catalog["built_code"]}</a> · '
+        f'<a href="{link(file["provenance"]["run"])}">{catalog["built_run"]}</a></p>' for file in different.values())
+    return f'<p>{catalog["attested_text"]}</p>{rows}'
+
+
 def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> str:
     """The top, less what sheet.js puts in it: the trail (its place is there), the camp's button, the numbers."""
     file, root = newest(app), site_root(home, language)
@@ -253,7 +279,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)}{early} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span></p>{relations_page.versions(app, index, catalog, home)}</div></div>
     <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{before}{quality_page.before(app, language, catalog, known)}</div>
-    <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{read_on(app, index, language, catalog)}</div>{after}
+    <div class="sheet-get">{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{built_mark(app, catalog)}{read_on(app, index, language, catalog)}</div>{after}
   </section>'''
 
 
@@ -527,8 +553,8 @@ def facts_of(app: dict, language: str, catalog: dict) -> list:
     if not stored:
         found.append((catalog["hash"].replace("SHA-256", '<span class="whole">SHA-256</span>'), "".join(hash_row(file, catalog, name(file)) for file in different.values())
                   + f'<p>{catalog["hash_given" if closed else "hash_same" if same else "hash_own"]}</p>'))
-    if all(file.get("attested") for file in files):
-        found.append((catalog["attested"], catalog["attested_text"]))
+    if provenance(app):
+        found.append((catalog["attested"], origin(app, catalog)))
     licence = repository["license"]
     found.append((catalog["licence"], text(licence) if licence and licence != "other" else catalog["licence_other" if licence else "licence_none"]))
     upkeep = catalog["upkeep_text"].replace("{release}", when(newest(app)["date"], language)).replace("{code}", when(repository["pushed"], language))

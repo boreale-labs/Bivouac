@@ -25,6 +25,7 @@ import hashlib
 import json
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -188,16 +189,58 @@ def download(url: str) -> bytes:
     raise AssertionError
 
 
-def attested(repository: str, digest: str) -> bool | None:
-    """Whether GitHub holds a build attestation for the file; None when it did not say, or was not asked."""
+def attested(repository: str, digest: str, url: str, data: bytes | None = None) -> dict | bool | None:
+    """What GitHub signed of how the file was built, once its signature is checked: `commit`, the code it was built from,
+    and `run`, the workflow run that built it. False when GitHub holds no build attestation for it (the one it makes of
+    an immutable release says nothing of a build); None when it did not say, was not asked, or one could not be checked."""
     if not room():
         return None
     try:
-        return bool(ask(f"{API}/repos/{repository}/attestations/sha256:{digest}", tries=1).get("attestations"))
+        held = ask(f"{API}/repos/{repository}/attestations/sha256:{digest}?predicate_type=provenance", tries=1).get("attestations")
     except urllib.error.HTTPError as error:
         return False if error.code == 404 else None
     except (OSError, ValueError):
         return None
+    if not held:
+        return False
+    try:
+        data = download(url) if data is None else data
+    except Problem:
+        return None
+    if hashlib.sha256(data).hexdigest() != digest:
+        return None
+    return verified(repository, data, [one["bundle"] for one in held if one.get("bundle")])
+
+
+def verified(repository: str, data: bytes, bundles: list) -> dict | None:
+    """`gh attestation verify` on the file and the bundles GitHub holds for it, so nothing more is asked of the API: the
+    signature, the SHA-256 of the file, the repository it was built from, and that GitHub's own machines ran the build.
+    The recipe may be shared by another repository of GitHub (a reusable workflow): the code is still this one's."""
+    if not bundles:
+        return None
+    with tempfile.TemporaryDirectory() as folder:
+        file, held = Path(folder) / "file", Path(folder) / "bundles.jsonl"
+        file.write_bytes(data)
+        held.write_text("".join(json.dumps(bundle) + "\n" for bundle in bundles), encoding="utf-8")
+        try:
+            done = subprocess.run(["gh", "attestation", "verify", str(file), "--repo", repository, "--bundle", str(held),
+                                   "--deny-self-hosted-runners",
+                                   "--cert-identity-regex", r"^https://github\.com/", "--format", "json"], capture_output=True, timeout=120)
+            if done.returncode:
+                return None
+            signed = json.loads(done.stdout)[0]["verificationResult"]["signature"]["certificate"]
+            commit, run = signed["sourceRepositoryDigest"], signed["runInvocationURI"]
+        except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, IndexError, TypeError):
+            return None
+    if not re.fullmatch(r"[0-9a-f]{40}", commit) or not run.startswith(f"https://github.com/{signed['githubWorkflowRepository']}/actions/runs/"):
+        return None
+    return {"commit": commit, "run": run}
+
+
+def proof(repository: str, digest: str, url: str, data: bytes | None = None) -> dict:
+    """What a file says of its build: `attested`, and `provenance` when it was checked."""
+    found = attested(repository, digest, url, data)
+    return {"attested": None if found is None else bool(found), **({"provenance": found} if isinstance(found, dict) else {})}
 
 
 def by_workflow(repository: str, tag: str, name: str) -> bool | None:
@@ -262,7 +305,7 @@ def opener(entry: dict, name: str):
 def station(entry: dict, repository: dict, asset: dict, published: str | None, icons: list[bytes]) -> dict:
     """What is read in a file for a device other than a Switch. The mark that tells a Switch homebrew that may crash has no
     equal there: no status. A file too large to be downloaded has the SHA-256 GitHub gives, and is not opened."""
-    digest, opened, known = published, asset["size"] <= LARGEST, {}
+    digest, opened, known, data = published, asset["size"] <= LARGEST, {}, None
     if opened:
         data = download(asset["downloadUrl"])
         digest = hashlib.sha256(data).hexdigest()
@@ -279,7 +322,7 @@ def station(entry: dict, repository: dict, asset: dict, published: str | None, i
             known = {"known_by": cards.read(entry["console"], asset["name"], data)}
     elif not published:
         raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
-    return {"sha256": digest, "digest_published": bool(published), "attested": attested(repository["nameWithOwner"], digest),
+    return {"sha256": digest, "digest_published": bool(published), **proof(repository["nameWithOwner"], digest, asset["downloadUrl"], data),
             "wanted": None, "status": None, "programs": [], "inside": None, "opened": opened, "reader": READER, **known}
 
 
@@ -308,7 +351,7 @@ def plugin(facts: dict, repository: dict, asset: dict, before: dict | None) -> d
         raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
     else:
         digest = published or hashlib.sha256(download(asset["downloadUrl"])).hexdigest()
-    return {**facts, "sha256": digest, "digest_published": bool(published), "attested": attested(repository["nameWithOwner"], digest),
+    return {**facts, "sha256": digest, "digest_published": bool(published), **proof(repository["nameWithOwner"], digest, asset["downloadUrl"]),
             "wanted": None, "status": None, "programs": [], "inside": None, "opened": False, "reader": READER}
 
 
@@ -326,8 +369,11 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
              "versions": versions(repository["releases"]["nodes"], entry["file"]), **({"model": entry["model"]} if "model" in entry else {})}
     same = ("url", "size", "updated")
     if before and before.get("reader") == READER and before.get("wanted") == entry.get("programs") and all(before.get(key) == facts[key] for key in same):
-        known, proof = before.get("by_workflow"), before.get("attested")         # None: GitHub did not say, it is asked again.
-        return {**{key: value for key, value in before.items() if key != "model"}, **facts, "attested": attested(repository["nameWithOwner"], before["sha256"]) if proof is None else proof,
+        known = before.get("by_workflow")                   # None: GitHub did not say, it is asked again.
+        built = {key: before[key] for key in ("attested", "provenance") if key in before}
+        if built.get("attested") is None or (built["attested"] and "provenance" not in built):     # Said before it was checked.
+            built = proof(repository["nameWithOwner"], before["sha256"], asset["downloadUrl"])
+        return {**{key: value for key, value in before.items() if key not in ("model", "attested", "provenance")}, **facts, **built,
                 "by_workflow": by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"]) if known is None else known}
     facts["by_workflow"] = by_workflow(repository["nameWithOwner"], release["tagName"], asset["name"])
     if entry["console"] == sheets.DECK:
@@ -337,7 +383,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     if asset["size"] > LARGEST:       # Its mark is not read: whether it may crash is not known.
         if not published:
             raise Problem("a file is too large to be read, and GitHub gives no SHA-256 for it")
-        return {**facts, "sha256": published, "digest_published": True, "attested": attested(repository["nameWithOwner"], published),
+        return {**facts, "sha256": published, "digest_published": True, **proof(repository["nameWithOwner"], published, asset["downloadUrl"]),
                 "wanted": entry.get("programs"), "status": NOT_VERIFIABLE, "programs": [], "inside": None, "opened": False, "reader": READER}
     data = download(asset["downloadUrl"])
     digest = hashlib.sha256(data).hexdigest()
@@ -359,7 +405,7 @@ def look(entry: dict, repository: dict, before: dict | None, icons: list[bytes])
     if icon:
         icons.append(icon)
     return {**facts, "sha256": digest, "digest_published": bool(published),
-            "attested": attested(repository["nameWithOwner"], digest), "wanted": wanted,
+            **proof(repository["nameWithOwner"], digest, asset["downloadUrl"], data), "wanted": wanted,
             "status": status(found), "programs": found, "inside": held, "reader": READER}
 
 
@@ -510,6 +556,12 @@ def first(wanted: list[dict], last: dict[str, dict], known: dict[str, dict], sha
     if share:
         old = old[:max(share([sheet["id"] for sheet in old]), sum(sheet["id"] in moved for sheet in old))]
     return (fresh + old)[:SHEETS]
+
+
+def unproven(last: dict[str, dict]) -> set[str]:
+    """Those whose facts say a build attestation that was never checked: read at once, not at their turn.
+    To remove after 15 January 2027, once every file has been read again."""
+    return {name for name, app in last.items() if any(file.get("attested") and "provenance" not in file for file in app.get("files", []))}
 
 
 def same(sheet: dict, repository: dict | None) -> bool:
@@ -733,6 +785,7 @@ def main() -> int:
     # After a merge, its sheets only. Else every repository is looked at, and the day's share read in full.
     seen, moved = ({}, set()) if options.only or changed else glance(wanted, last)
     moved |= set() if options.only or changed else pictured(last, pictures.captured(options.captures))
+    moved |= set() if options.only else unproven(last)
     share = (lambda names: 0) if changed else (lambda names: owed(known, names, now)) if options.due or options.changed else None
     asked_for = wanted if options.only else first(wanted, before, known, share, moved)
     print(f"{len(asked_for)} homebrews to read, of {len(wanted)}")
