@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "gta6-ingame-console",
+  "name": "GTA 6 In-Game Console",
+  "summary": "Plays SNES, PlayStation and PlayStation 2 games on the in-game screen of GTA 6",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes",
+    "emulator-playstation",
+    "emulator-ps2"
+  ],
+  "repository": {
+    "id": 1503124426,
+    "name": "QuacksOnWelfare/GTA56-Ingame-Console-SNES-PS1-PS2"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "mvfg120-console5e.elf",
+      "kind": "elf",
+      "firmware": {
+        "min": "13.60",
+        "max": "13.60",
+        "source": "Jailbroken PS5 on **Firmware 13.60**"
+      }
+    }
+  ],
+  "needs": "GTA 6 (PPSA38500), Payload Manager, and your own games and BIOS files",
+  "know": "Its author calls PlayStation 2 support a beta, with a very low frame rate.",
+  "features": [
+    "Shows the games on the in-game TV or in full screen",
+    "SNES, PlayStation and, in beta, PlayStation 2"
+  ],
+  "controls": [
+    {
+      "press": "Touchpad",
+      "does": "Opens or closes the console's menu"
+    },
+    {
+      "press": "Circle",
+      "does": "Goes back a menu"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

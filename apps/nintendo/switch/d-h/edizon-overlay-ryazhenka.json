@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "edizon-overlay-ryazhenka",
+  "name": "EdiZon Overlay (Ryazhenka)",
+  "summary": "Overlay that turns loaded cheats on and off and shows system readings",
+  "category": "overlays",
+  "purposes": [
+    "cheats",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1122678518,
+    "name": "Dimasick-git/EdiZon"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "EdiZon-Overlay.zip"
+    }
+  ],
+  "needs": "Atmosphère and Ryazhahand-Overlay",
+  "features": [
+    "Turns loaded cheats on and off",
+    "Shows temperatures, clock speeds and the network connection",
+    "Russian and English, following the language of Ryazhahand"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "edizon-overlay"
+      ],
+      "adds": "A Russian interface and a live blurred background",
+      "quote": "Основано на [EdiZon-Overlay](https://github.com/proferabg/EdiZon-Overlay)",
+      "source": "https://github.com/Dimasick-git/EdiZon/blob/4c2a6c44934208a84c37426e8981f46605b9268b/README.md?plain=1#L28"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

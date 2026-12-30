@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lily-skate-gamecube",
+  "name": "Lily Skate for GameCube",
+  "summary": "The skating game Lily Skate, made for the GameCube",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1182277371,
+    "name": "xOx-Liy-Codez-XD-oXo/lilyskategc"
+  },
+  "files": [
+    {
+      "console": "gamecube",
+      "file": "lysk_r*.zip",
+      "kind": "cube"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

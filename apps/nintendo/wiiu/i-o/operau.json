@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "operau",
+  "name": "Opera U",
+  "summary": "3DO emulator for the Wii U, built on the Opera core",
+  "category": "emulators",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1462237851,
+    "name": "caofseg/OperaU"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "OperaU-*.wuhb",
+      "kind": "wuhb"
+    }
+  ],
+  "needs": "Aroma, and images of your 3DO discs",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Its author says speed is still being tuned: heavy games ran below full speed.",
+  "features": [
+    "Opens CHD, ISO and BIN with CUE disc images",
+    "Game library that can download box covers",
+    "Save states, ten slots for each game",
+    "Starts without a BIOS file, with the free Opera Boot"
+  ],
+  "reviewed": "2026-12-30"
+}

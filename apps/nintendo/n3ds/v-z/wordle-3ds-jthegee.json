@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wordle-3ds-jthegee",
+  "name": "Wordle 3DS",
+  "summary": "Word guessing game with a touch keyboard",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1350369662,
+    "name": "Jthegee/Wordle3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "wordle3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "features": [
+    "Accuracy rating at the end of each round",
+    "Saved leaderboard"
+  ],
+  "reviewed": "2026-12-30"
+}

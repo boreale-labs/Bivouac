@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "hola-mundo-nds",
+  "name": "Hola Mundo NDS",
+  "summary": "Hello world for the Nintendo DS, written with BlocksDS",
+  "category": "system",
+  "repository": {
+    "id": 1492316808,
+    "name": "CarlosEmmanuel777/Hola-mundo-en-una-NDS"
+  },
+  "reviewed": "2026-12-30",
+  "consoles": [
+    "nds"
+  ],
+  "missing": [
+    "Any use beyond the demonstration"
+  ],
+  "quote": "Esto es un Hola mundo en una Nintendo DS",
+  "source": "https://github.com/CarlosEmmanuel777/Hola-mundo-en-una-NDS/blob/51bc1016f4d09348d22082941ee72452b68ce45c/source/main.c#L13"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "vitaanki",
+  "name": "VitaAnki",
+  "summary": "Flashcard app that imports Anki decks, offline or through AnkiConnect",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1436702149,
+    "name": "Evangetsroms/VitaAnki"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "VitaAnki-*-Public-Preview.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "know": "An alpha: keep backups of your decks. It does not sync with AnkiWeb.",
+  "features": [
+    "Imports .apkg and tab-separated .tsv decks",
+    "Reviews offline, with limits for new cards on each deck",
+    "Sends and receives decks with an Android phone over Wi-Fi",
+    "Reviews a deck of Anki Desktop through AnkiConnect"
+  ],
+  "reviewed": "2026-12-30"
+}

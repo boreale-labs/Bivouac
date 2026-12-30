@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "lily-skate",
+  "name": "Lily Skate",
+  "summary": "Skating game: shake the Wii Remote, or press R on a GameCube pad, to do tricks",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1098040264,
+    "name": "xOx-Liy-Codez-XD-oXo/lilyskate"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "lilyskate-*.zip",
+      "kind": "dol"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

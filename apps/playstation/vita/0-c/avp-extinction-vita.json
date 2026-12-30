@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "avp-extinction-vita",
+  "name": "AvP: Extinction",
+  "summary": "Port of the Xbox strategy game Aliens versus Predator: Extinction, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1489961517,
+    "name": "omgparkingspace/AvP-Extinction-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "AvP-Extinction-Vita-v*[0-9].zip",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "Your own Xbox copy of the game, a Windows PC, the fourth CPU core unlocked and libshacccg.suprx",
+  "warns": [
+    "game"
+  ],
+  "features": [
+    "The Marine, Predator and Alien campaigns",
+    "Widescreen or the original 4:3 view",
+    "Saves, autosaves and the game's movies"
+  ],
+  "reviewed": "2026-12-30"
+}

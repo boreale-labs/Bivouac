@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "youtube-revanced-xbox",
+  "name": "YouTube ReVanced for Xbox",
+  "summary": "YouTube's television view, without ads or Shorts, with SponsorBlock",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1490664365,
+    "name": "RenTulu/YouTube-uwp"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "YouTubeReVanced-Xbox.zip",
+      "kind": "msix"
+    }
+  ],
+  "needs": "An Xbox in Developer Mode",
+  "features": [
+    "Skips sponsored segments, with SponsorBlock",
+    "Hides Shorts from the feed",
+    "Favorites and a Watch Later list that keeps the position"
+  ],
+  "controls": [
+    {
+      "press": "View",
+      "does": "Opens the menu"
+    },
+    {
+      "press": "Right stick click",
+      "does": "Opens the Favorites menu"
+    },
+    {
+      "press": "B",
+      "does": "Goes back"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
