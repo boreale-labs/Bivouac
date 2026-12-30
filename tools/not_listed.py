@@ -53,6 +53,19 @@ def problems(projects: list, listed: set, left_out: list) -> list:
     return wrong
 
 
+# Every card has the same tile: drawn once on the page and repeated by name, so that a long page stays light.
+TILE = '<svg class="tile c-system" viewBox="0 0 56 56" aria-hidden="true"><use href="#out-tile"/></svg>'
+
+
+def symbol() -> str:
+    """The tile the cards repeat."""
+    import site_art as art
+
+    drawing = art.tile("system")
+    inside = drawing[drawing.index(">") + 1:drawing.rindex("</svg>")]
+    return f'<svg width="0" height="0" aria-hidden="true" focusable="false"><symbol id="out-tile" viewBox="0 0 56 56">{inside}</symbol></svg>'
+
+
 def card(one: dict, language: str, catalog: dict, known: dict) -> str:
     # What draws a page needs library/boreale-site, which the check of the file must do without.
     import site_art as art
@@ -62,7 +75,7 @@ def card(one: dict, language: str, catalog: dict, known: dict) -> str:
     consoles = ", ".join(CONSOLES[console] for console in one["consoles"])
     warns = "".join(f'<p class="aside-know">{art.NOTE}<span>{catalog[f"out_{flag}"]}</span></p>' for flag in ("shop", "unlocks") if one[flag])
     why, note = ("out_why", "out_note") if one["stated"] else ("out_repo", "out_repo_note")
-    return (f'<li class="aside" id="{attribute(one["id"])}"><details><summary>{art.tile("system")}'
+    return (f'<li class="aside" id="{attribute(one["id"])}"><details><summary>{TILE}'
             f'<div><h3>{text(one["name"])}</h3><p>{text(known.get(one["summary"], one["summary"]))}</p><small class="aside-for">{consoles}</small></div></summary>'
             f'<div class="aside-in"><p class="aside-by">{catalog["by"].replace("{author}", text(one["author"]))}</p>'
             f'<p class="aside-know">{art.NOTE}<span><strong>{catalog[why]}</strong><br>{catalog[note]}</span></p>{warns}<p class="aside-by">{catalog["out_read"].replace("{date}", text(one["read"]))}</p></div></details></li>')
@@ -77,6 +90,6 @@ def page(language: str, catalog: dict, known: dict, home: str) -> dict:
     under = {console: cards for console in CONSOLES if (cards := [card(one, language, catalog, known) for one in projects if one["consoles"][0] == console])}
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{catalog["out_title"]}</h1>\n    <p class="lede">{catalog["out_lede"]}</p>\n    <p class="hero-note"><a class="early" href="{home}takedown/#wrong">{catalog["out_contest"]}</a></p>\n  </section>',
-        "drawings": devices.symbols("all"),
+        "drawings": devices.symbols("all") + symbol(),
         "all": "".join(aside_page.group(console, cards, catalog) for console, cards in under.items()),
     }
