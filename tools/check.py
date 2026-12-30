@@ -11,6 +11,7 @@ from pathlib import Path
 import aside
 import discover
 import not_listed
+import picks
 import relations
 import sheets
 
@@ -96,6 +97,7 @@ def main() -> int:
     if aimless := [name for name, sheet in linked.items() if not sheet.get("purposes")]:
         print(f"::warning::no `purposes`, so nothing similar to show: {', '.join(aimless)}")
     wrong += aside.check(repositories, set(linked))
+    wrong += picks.check(set(linked))
     out = json.loads((sheets.ROOT / "left-out.json").read_text(encoding="utf-8"))["left_out"]
     wrong += [f"left-out.json: {entry} is not {{repository, why}}" for entry in out
               if set(entry) != {"repository", "why"} or not isinstance(entry["repository"], int) or entry["why"] not in discover.REASONS]

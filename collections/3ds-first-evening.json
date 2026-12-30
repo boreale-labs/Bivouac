@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "3ds-first-evening",
+  "title": "First evening on 3DS",
+  "summary": "A menu, a store, your saves, your files and a new theme",
+  "homebrews": [
+    {
+      "id": "3ds-hbmenu",
+      "why": "The menu that lists and starts what you put on the SD card"
+    },
+    {
+      "id": "universal-updater",
+      "why": "Find, install and update homebrew on the console itself"
+    },
+    {
+      "id": "checkpoint",
+      "why": "Back up your game saves before trying anything else"
+    },
+    {
+      "id": "ftpd",
+      "why": "Send files from your computer without taking the SD card out"
+    },
+    {
+      "id": "anemone3ds",
+      "why": "Change the HOME menu's theme and the start-up picture"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
