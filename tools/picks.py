@@ -8,7 +8,7 @@ checks that what the collections gained since <commit> is looked after, as the i
 What holds without the network is in check.py.
 
 A homebrew that is archived after it was picked breaks nothing: its collection says so, or
-shows the others.
+shows the others, and the run that finds it says so once, in the `data-alert` issue.
 """
 import json
 import re
@@ -100,6 +100,16 @@ def neglected(before: list, now: list, index: dict) -> list[str]:
     held, gone = {(one["id"], entry["id"]) for one in before for entry in one["homebrews"]}, left(index)
     return [f"collections/{one['id']}.json: {entry['id']} is archived or no longer maintained, pick another"
             for one in now for entry in one["homebrews"] if (one["id"], entry["id"]) not in held and entry["id"] in gone]
+
+
+def fallen(collections: list, last: dict, index: dict) -> list[str]:
+    """Those picked that nobody looks after since the last run: said the day it starts (new.md)."""
+    held = {}
+    for one in collections:
+        for entry in one["homebrews"]:
+            held.setdefault(entry["id"], []).append(f"collections/{one['id']}.json")
+    return [f"- **{name}**: archived, unmaintained or gone, and picked in {', '.join(held[name])}: pick another\n"
+            for name in sorted((left(index) - left(last)) & set(held))]
 
 
 def at(commit: str, root: Path = sheets.ROOT) -> list[dict]:
