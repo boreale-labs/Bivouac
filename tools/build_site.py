@@ -34,6 +34,7 @@ import assets  # noqa: E402
 import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
 import card_page  # noqa: E402
+import comments  # noqa: E402
 import compare_page  # noqa: E402
 import devices  # noqa: E402
 import finds  # noqa: E402
@@ -105,6 +106,7 @@ def read(data: Path) -> dict:
     listed = {app["id"] for app in index["apps"]}
     index["archived"] = [entry for entry in index.get("archived") or [] if entry["id"] not in listed and re.fullmatch(r"[a-z0-9-]+", entry["id"])]
     index["journal"] = journal.read(data, index)
+    index["comments"] = once.clean(comments.read(data))
     return index
 
 
