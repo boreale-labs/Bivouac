@@ -152,6 +152,12 @@ class Site(Building):
         self.assertEqual(footer.count('takedown/"'), 1)
         self.assertIn('takedown/', self.sheet(app()))
 
+    def test_the_top_is_one_card_then_captures_and_what_it_does(self):
+        page = self.sheet(app(features=["Shines"]))
+        order = [page.index(mark) for mark in ('class="sheet-what"', 'class="sheet-get"', 'class="sheet-media', 'id="does"', '<main id="main">')]
+        self.assertEqual(order, sorted(order))
+        self.assertIn('<p class="no-shot">', page)
+
     def test_text_of_the_index_is_escaped(self):
         self.assertIn("Lights the &lt;lamp&gt;", self.sheet(app()))
 
