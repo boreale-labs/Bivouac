@@ -67,6 +67,7 @@ import xbox
 from github import API, ask, find, room
 
 SCHEMA = 1
+RECOVERED = Path(__file__).resolve().parent.parent / "recovered"
 READER = 1                          # raised when more is read of a file: each is then opened again
 BATCH = 5                           # repositories in one request: with more, GitHub leaves files out ("Resource limits for this query exceeded")
 RELEASES = 20                       # the last ones looked at, to find a file for each console
@@ -680,11 +681,17 @@ def collect(wanted: list[dict], last: dict[str, dict], out: Path | None = None, 
     return found, wrong
 
 
+def recovered() -> dict[str, dict]:
+    """The last facts of the homebrews archived before an entry kept them, by id, from data of 27 December and before.
+    A one-time reprise: recovered/ and this go once the published index has their `kept`."""
+    return previous(RECOVERED, "kept.json")
+
+
 def archived(wanted: list[dict], wrong: list[dict], found: list[dict], before: dict[str, dict], old: dict[str, dict], today: str) -> list[dict]:
     """The homebrews whose repository is gone, renamed or taken: what stays said of each, with no file to download. One
     goes back to the catalogue by itself the day its repository is read again."""
     why = {problem["id"]: problem["gone"] for problem in wrong if problem.get("gone")}
-    read, entries = {one["id"] for one in found}, []
+    read, entries, lost = {one["id"] for one in found}, [], recovered()
     for sheet in wanted:
         name, was, last = sheet["id"], old.get(sheet["id"], {}), before.get(sheet["id"], {})
         if name in read or (name not in why and not was):
@@ -692,15 +699,26 @@ def archived(wanted: list[dict], wrong: list[dict], found: list[dict], before: d
         # Never listed nor archived, and no person says it is gone: GitHub is asked again, by the repository's number.
         if not was and not last and not sheet.get("gone") and not gone(sheet):
             continue
-        files = last.get("files") or []
+        # All that was last read of it, for its page to keep showing.
+        kept = last or was.get("kept") or lost.get(name)
+        files = (kept or {}).get("files") or []
         version = {"version": files[0]["version"], "released": files[0]["date"]} if files else {key: was[key] for key in ("version", "released") if key in was}
         entries.append({
             **was, "id": name, "name": sheet["name"], "summary": sheet["summary"], "category": sheet["category"], "purposes": sheet.get("purposes", []),
             "consoles": [file["console"] for file in sheet["files"]],
             "repository": {"name": sheet["repository"]["name"], "url": f"https://github.com/{sheet['repository']['name']}"},
-            "reason": why.get(name, was.get("reason")), "since": sheet.get("gone") or was.get("since") or today, **version,
+            "reason": why.get(name, was.get("reason")), "since": sheet.get("gone") or was.get("since") or today, **version, **({"kept": kept} if kept else {}),
         })
     return entries
+
+
+def carry(entries: list[dict], out: Path, last: Path | None) -> None:
+    """The pictures of the archived homebrews, from the last run's data to this one's."""
+    for entry in entries:
+        for folder in filter(None, [last, RECOVERED]):
+            if (folder / "pictures" / entry["id"]).is_dir():
+                shutil.copytree(folder / "pictures" / entry["id"], out / "pictures" / entry["id"], dirs_exist_ok=True)
+                break
 
 
 def reread(wanted: list[dict], found: list[dict], wrong: list[dict], again) -> tuple[list[dict], list[dict]]:
@@ -843,6 +861,7 @@ def main() -> int:
         wrong += unsure + [problem for name, problem in previous(options.last, "report.json", "problems").items() if name in there - looked]
     day = whole(options.last)["date"] if changed else today         # The day every repository was last looked at.
     kept = archived(wanted, wrong, found, before, previous(options.last, "index.json", "archived"), today)
+    carry(kept, options.out, options.last)
     put(options.out, {"schema": SCHEMA, "date": day, "apps": found, "archived": kept, **beside}, len(wanted), wrong, options.last, before, now, read)
     return 1 if options.only and not all(map(expected, wrong)) else 0
 

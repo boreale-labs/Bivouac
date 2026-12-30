@@ -1,0 +1,4731 @@
+{
+ "schema": 1,
+ "apps": [
+  {
+   "id": "3dash-ds",
+   "name": "3Dash DS",
+   "summary": "Jumps over obstacles in time with the music",
+   "category": "games",
+   "reviewed": "2026-12-26",
+   "owner": {
+    "id": 364968482,
+    "login": "XamixGd",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1505929191,
+    "name": "XamixGd/3Dash-DS",
+    "url": "https://github.com/XamixGd/3Dash-DS",
+    "archived": false,
+    "pushed": "2026-12-26",
+    "stars": 1,
+    "license": null
+   },
+   "files": [
+    {
+     "console": "nds",
+     "kind": "nds",
+     "firmware": null,
+     "install": null,
+     "version": "Test",
+     "date": "2026-12-23",
+     "prerelease": false,
+     "page": "https://github.com/XamixGd/3Dash-DS/releases/tag/Test",
+     "name": "3Dash.nds",
+     "url": "https://github.com/XamixGd/3Dash-DS/releases/download/Test/3Dash.nds",
+     "size": 180588544,
+     "updated": "2026-12-23T14:44:28Z",
+     "described": true,
+     "notes": "Music Broke",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Music Broke"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "Test",
+       "date": "2026-12-23",
+       "prerelease": false,
+       "page": "https://github.com/XamixGd/3Dash-DS/releases/tag/Test"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "06403dcd85d89b2e10a36845f974d681a497b91bc4edfafbdfabb9f8f9930638",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "quality": {
+    "level": "valley",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/XamixGd/3Dash-DS/releases/tag/Test"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/XamixGd/3Dash-DS/releases/tag/Test"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "Test",
+      "source": "https://github.com/XamixGd/3Dash-DS/releases/tag/Test"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-26",
+      "source": "https://github.com/XamixGd/3Dash-DS/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "missing",
+      "source": "https://github.com/XamixGd/3Dash-DS"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "Test",
+      "source": "https://github.com/XamixGd/3Dash-DS/releases/tag/Test"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 1,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "kirikou-ds"
+     },
+     {
+      "id": "spelunky-ds"
+     },
+     {
+      "id": "spirits-ds"
+     },
+     {
+      "id": "super-mario-war-ds-plus"
+     },
+     {
+      "id": "super-mario-world-nds"
+     },
+     {
+      "id": "supertux-ds"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "purposes": [
+    "platform-game"
+   ]
+  },
+  {
+   "id": "annelids-vita",
+   "name": "Annelids: Online Battle",
+   "summary": "Runs the Android version of Annelids: Online Battle, from the user's own copy",
+   "category": "games",
+   "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+   "warns": [
+    "game"
+   ],
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 364657638,
+    "login": "Sunvalley24",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1482959754,
+    "name": "Sunvalley24/Annelids-Vita",
+    "url": "https://github.com/Sunvalley24/Annelids-Vita",
+    "archived": true,
+    "pushed": "2026-12-04",
+    "stars": 0,
+    "license": null
+   },
+   "files": [
+    {
+     "console": "vita",
+     "kind": "vpk",
+     "firmware": null,
+     "install": null,
+     "version": "v0.1-alpha",
+     "date": "2026-12-04",
+     "prerelease": true,
+     "page": "https://github.com/Sunvalley24/Annelids-Vita/releases/tag/v0.1-alpha",
+     "name": "Annelids.vpk",
+     "url": "https://github.com/Sunvalley24/Annelids-Vita/releases/download/v0.1-alpha/Annelids.vpk",
+     "size": 897467,
+     "updated": "2026-12-04T03:52:24Z",
+     "described": true,
+     "notes": "Initial experimental build (v0.1-alpha) of the PS Vita port loader for Annelids: Online Battle by Michal Šrajer (GDMT).\nNote: Built with AI assistance as an experimental hobby project. Game data files (libannelids.so and assets/) are not included.\nQuick Setup\n1. Install Annelids.vpk via VitaShell.\n2. Copy your own ARMv7 libannelids.so and assets/ folder into ux0:data/annelids/ on your PS Vita.\n3. Ensure kubridge.skprx, fd_fix.skprx, and libshacccg.suprx are installed.",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Initial experimental build ("
+        },
+        {
+         "text": "v0.1-alpha",
+         "style": "code"
+        },
+        {
+         "text": ") of the PS Vita port loader for "
+        },
+        {
+         "text": "Annelids: Online Battle",
+         "style": "strong"
+        },
+        {
+         "text": " by Michal Šrajer (GDMT)."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Note:",
+         "style": "strong"
+        },
+        {
+         "text": " Built with AI assistance as an experimental hobby project. Game data files ("
+        },
+        {
+         "text": "libannelids.so",
+         "style": "code"
+        },
+        {
+         "text": " and "
+        },
+        {
+         "text": "assets/",
+         "style": "code"
+        },
+        {
+         "text": ") are not included."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "Quick Setup"
+        }
+       ]
+      },
+      {
+       "kind": "step",
+       "number": 1,
+       "spans": [
+        {
+         "text": "Install "
+        },
+        {
+         "text": "Annelids.vpk",
+         "style": "code"
+        },
+        {
+         "text": " via "
+        },
+        {
+         "text": "VitaShell",
+         "style": "strong"
+        },
+        {
+         "text": "."
+        }
+       ]
+      },
+      {
+       "kind": "step",
+       "number": 2,
+       "spans": [
+        {
+         "text": "Copy your own ARMv7 "
+        },
+        {
+         "text": "libannelids.so",
+         "style": "code"
+        },
+        {
+         "text": " and "
+        },
+        {
+         "text": "assets/",
+         "style": "code"
+        },
+        {
+         "text": " folder into "
+        },
+        {
+         "text": "ux0:data/annelids/",
+         "style": "code"
+        },
+        {
+         "text": " on your PS Vita."
+        }
+       ]
+      },
+      {
+       "kind": "step",
+       "number": 3,
+       "spans": [
+        {
+         "text": "Ensure "
+        },
+        {
+         "text": "kubridge.skprx",
+         "style": "code"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "fd_fix.skprx",
+         "style": "code"
+        },
+        {
+         "text": ", and "
+        },
+        {
+         "text": "libshacccg.suprx",
+         "style": "code"
+        },
+        {
+         "text": " are installed."
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v0.1-alpha",
+       "date": "2026-12-04",
+       "prerelease": true,
+       "page": "https://github.com/Sunvalley24/Annelids-Vita/releases/tag/v0.1-alpha"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "bc2da559715db322455986f6708d37b77db1837312d666e07f4d23c516d92553",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "quality": {
+    "level": "valley",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita/releases/tag/v0.1-alpha"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita/releases/tag/v0.1-alpha"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "exempt",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "missing",
+      "value": "v0.1-alpha",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita/releases/tag/v0.1-alpha"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "missing",
+      "value": "2026-12-04",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "missing",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "v0.1-alpha",
+      "source": "https://github.com/Sunvalley24/Annelids-Vita/releases/tag/v0.1-alpha"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 0,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "archived",
+    "crashes": false
+   },
+   "links": {
+    "replacements": [
+     {
+      "id": "brothersinarms2-vita",
+      "how": "alternative",
+      "computed": true
+     },
+     {
+      "id": "carnivores-dh-vita",
+      "how": "alternative",
+      "computed": true
+     },
+     {
+      "id": "carnivores-iceage-vita",
+      "how": "alternative",
+      "computed": true
+     },
+     {
+      "id": "gangstarmiami-vita",
+      "how": "alternative",
+      "computed": true
+     }
+    ],
+    "similar": [
+     {
+      "id": "brothersinarms2-vita"
+     },
+     {
+      "id": "carnivores-dh-vita"
+     },
+     {
+      "id": "carnivores-iceage-vita"
+     },
+     {
+      "id": "gangstarmiami-vita"
+     },
+     {
+      "id": "monstershooter-vita"
+     },
+     {
+      "id": "swampattack-vita"
+     },
+     {
+      "id": "afterburner-vita"
+     },
+     {
+      "id": "alephone-vita"
+     },
+     {
+      "id": "asphalt5-vita"
+     },
+     {
+      "id": "asphalt6-vita"
+     },
+     {
+      "id": "bgda-vita"
+     },
+     {
+      "id": "bc2-vita"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "touches": {
+    "read": "9491bc0b0768f1abe2bfc707088a8ee01d962c40",
+    "changes": [],
+    "reach": "files",
+    "listens": {
+     "how": "no"
+    }
+   },
+   "purposes": [
+    "android-games",
+    "shooter-game"
+   ]
+  },
+  {
+   "id": "any-engine-psp",
+   "name": "ANY ENGINE",
+   "summary": "Wireless screen and controller for a computer, with sound",
+   "category": "streaming",
+   "needs": "The project's program on a Windows computer",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 112498141,
+    "login": "NovXog24",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1510365385,
+    "name": "NovXog24/any-engine-psp",
+    "url": "https://github.com/NovXog24/any-engine-psp",
+    "archived": false,
+    "pushed": "2026-12-24",
+    "stars": 0,
+    "license": "Apache-2.0"
+   },
+   "files": [
+    {
+     "console": "psp",
+     "kind": "pbp",
+     "firmware": null,
+     "install": null,
+     "version": "v6.4.1",
+     "date": "2026-12-24",
+     "prerelease": false,
+     "page": "https://github.com/NovXog24/any-engine-psp/releases/tag/v6.4.1",
+     "name": "any-engine-psp-app.zip",
+     "url": "https://github.com/NovXog24/any-engine-psp/releases/download/v6.4.1/any-engine-psp-app.zip",
+     "size": 848367,
+     "updated": "2026-12-24T18:38:00Z",
+     "described": true,
+     "notes": "Use a Sony PSP as an encrypted wireless screen and controller for a Windows PC, with sound, the web and local AI. Designed and built by Novid Atkinson.\nStart here: download any-engine.zip, unpack it and follow the setup, step by step.\n• any-engine.zip · the full kit: PSP app, PC side and start files · a PSP with custom firmware and WPA2, Windows 11, Python 3.14 or 3.13\n• any-engine-psp-app.zip · only the PSP app. Unpack it onto the memory card · a PSP with custom firmware\n• any-engine-relay.zip · only the PC side, in Python · Windows 11, Python 3.14 or 3.13\n• SHA256SUMS.txt · checksums of the three files\nNew in 6.4.1: only the PC side changed, and the PSP app is still 6.4. If you have 6.4 already, close the relay's window, unpack this to the same place and start start.bat again. Your settings and keys stay.\n…",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Use a Sony PSP as an encrypted wireless screen and controller for a Windows PC, with sound, the web and local AI. Designed and built by Novid Atkinson."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Start here:",
+         "style": "strong"
+        },
+        {
+         "text": " download "
+        },
+        {
+         "text": "any-engine.zip",
+         "style": "code"
+        },
+        {
+         "text": ", unpack it and follow the setup, step by step."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "any-engine.zip",
+         "style": "code"
+        },
+        {
+         "text": " · the full kit: PSP app, PC side and start files · a PSP with custom firmware and WPA2, Windows 11, Python 3.14 or 3.13"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "any-engine-psp-app.zip",
+         "style": "code"
+        },
+        {
+         "text": " · only the PSP app. Unpack it onto the memory card · a PSP with custom firmware"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "any-engine-relay.zip",
+         "style": "code"
+        },
+        {
+         "text": " · only the PC side, in Python · Windows 11, Python 3.14 or 3.13"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "SHA256SUMS.txt",
+         "style": "code"
+        },
+        {
+         "text": " · checksums of the three files"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "New in 6.4.1:",
+         "style": "strong"
+        },
+        {
+         "text": " only the PC side changed, and the PSP app is still 6.4. If you have 6.4 already, close the relay's window, unpack this to the same place and start "
+        },
+        {
+         "text": "start.bat",
+         "style": "code"
+        },
+        {
+         "text": " again. Your settings and keys stay."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v6.4.1",
+       "date": "2026-12-24",
+       "prerelease": false,
+       "page": "https://github.com/NovXog24/any-engine-psp/releases/tag/v6.4.1"
+      },
+      {
+       "version": "v6.4",
+       "date": "2026-12-24",
+       "prerelease": false,
+       "page": "https://github.com/NovXog24/any-engine-psp/releases/tag/v6.4"
+      }
+     ],
+     "by_workflow": true,
+     "sha256": "d28ee9b079b2a9221349f2796f3b75b92c905fe652bd3b06bdf283a6f5aa76ae",
+     "digest_published": true,
+     "attested": true,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1,
+     "known_by": [
+      {
+       "path": "PSP/GAME/ANY_ENGINE/EBOOT.PBP",
+       "kind": "pbp",
+       "size": 1976413,
+       "sha256": "26d97d8dc1e2e2d4275af30fa2b14a0ffd5fe4db7eff2ae18e746ab827f2d820",
+       "said": {
+        "name": "ANY Engine v6.4",
+        "author": null,
+        "version": null
+       },
+       "title": null
+      }
+     ]
+    }
+   ],
+   "life": {
+    "read": "2026-12-26",
+    "created": "2026-12-24",
+    "forks": 0,
+    "people": 1,
+    "commits_year": 6,
+    "issues": 0,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [
+     {
+      "name": "Python",
+      "share": 0.633
+     },
+     {
+      "name": "C",
+      "share": 0.327
+     }
+    ],
+    "origin": null,
+    "downloads": 12,
+    "releases": [
+     {
+      "version": "v6.4.1",
+      "date": "2026-12-24",
+      "prerelease": false,
+      "downloads": 9
+     },
+     {
+      "version": "v6.4",
+      "date": "2026-12-24",
+      "prerelease": false,
+      "downloads": 3
+     }
+    ]
+   },
+   "pictures": {
+    "icon": {
+     "file": "pictures/any-engine-psp/icon.webp",
+     "source": null,
+     "hue": 340
+    },
+    "shots": []
+   },
+   "quality": {
+    "level": "summit",
+    "grade": 5,
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "weight": 0,
+      "status": "met",
+      "source": "https://github.com/NovXog24/any-engine-psp/releases/tag/v6.4.1"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "weight": 1,
+      "status": "met",
+      "source": "https://github.com/NovXog24/any-engine-psp/actions"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "weight": 0,
+      "status": "exempt",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "weight": 0,
+      "status": "exempt"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 1,
+      "status": "met",
+      "value": "v6.4.1",
+      "source": "https://github.com/NovXog24/any-engine-psp/releases/tag/v6.4.1"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "weight": 1,
+      "status": "met",
+      "source": "https://github.com/NovXog24/any-engine-psp/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "met",
+      "value": "2026-12-24",
+      "source": "https://github.com/NovXog24/any-engine-psp/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "weight": 2,
+      "status": "met",
+      "value": "Apache-2.0",
+      "source": "https://github.com/NovXog24/any-engine-psp"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "weight": 1,
+      "status": "met",
+      "value": "v6.4.1",
+      "source": "https://github.com/NovXog24/any-engine-psp/releases/tag/v6.4.1"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 0,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "psp-rpi-car"
+     },
+     {
+      "id": "psp-cast"
+     },
+     {
+      "id": "pspstream"
+     },
+     {
+      "id": "atticpad"
+     },
+     {
+      "id": "psp-kodi-remote"
+     },
+     {
+      "id": "moonlight-psp-k4idyn"
+     },
+     {
+      "id": "niwpsptopc"
+     },
+     {
+      "id": "psp-deck"
+     },
+     {
+      "id": "psp-go-remote"
+     },
+     {
+      "id": "psp-remote-3dprint"
+     },
+     {
+      "id": "pspstream-phone"
+     },
+     {
+      "id": "psp-streamdeck"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "touches": {
+    "read": "70bd5c0304153d4014ed2cb6f4c05db660ee4fdf",
+    "changes": [],
+    "reach": "files",
+    "listens": {
+     "how": "no"
+    }
+   },
+   "purposes": [
+    "pc-streaming",
+    "remote-control"
+   ]
+  },
+  {
+   "id": "bu-iptv",
+   "name": "Bu IPTV",
+   "summary": "Plays the channels, films and series of your IPTV subscription",
+   "category": "media",
+   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+   "warns": [
+    "sources"
+   ],
+   "know": "It comes without any channel.",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 347766585,
+    "login": "cocabin",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1476574762,
+    "name": "cocabin/BUIPTV",
+    "url": "https://github.com/cocabin/BUIPTV",
+    "archived": false,
+    "pushed": "2026-12-18",
+    "stars": 1,
+    "license": "GPL-3.0"
+   },
+   "files": [
+    {
+     "console": "webos",
+     "kind": "ipk",
+     "firmware": null,
+     "install": null,
+     "version": "v1.0.0",
+     "date": "2026-11-30",
+     "prerelease": false,
+     "page": "https://github.com/cocabin/BUIPTV/releases/tag/v1.0.0",
+     "name": "BUIPTV-1.0.0-webos.ipk",
+     "url": "https://github.com/cocabin/BUIPTV/releases/download/v1.0.0/BUIPTV-1.0.0-webos.ipk",
+     "size": 69296,
+     "updated": "2026-12-08T12:18:54Z",
+     "described": true,
+     "notes": "BUIPTV 1.0.0: a light IPTV player for LG webOS, Android TV and Windows. It plays your own Xtream Codes or M3U subscription; it comes with no channels or content.\n• BUIPTV-1.0.0-windows-x64.zip · Windows 10/11, 64-bit. Unzip and run BUIPTV.exe; nothing to install.\n• BUIPTV-1.0.0-android.apk · Android TV boxes (Android 7.0+). Install with adb install or a file manager.\n• BUIPTV-1.0.0-webos.ipk · LG webOS 4.x+ TVs in Developer Mode or rooted with Homebrew Channel (see README).\n…",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "BUIPTV 1.0.0: a light IPTV player for "
+        },
+        {
+         "text": "LG webOS",
+         "style": "strong"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "Android TV",
+         "style": "strong"
+        },
+        {
+         "text": " and "
+        },
+        {
+         "text": "Windows",
+         "style": "strong"
+        },
+        {
+         "text": ". It plays your own Xtream Codes or M3U subscription; it comes with no channels or content."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "BUIPTV-1.0.0-windows-x64.zip",
+         "style": "code"
+        },
+        {
+         "text": " · Windows 10/11, 64-bit. Unzip and run "
+        },
+        {
+         "text": "BUIPTV.exe",
+         "style": "code"
+        },
+        {
+         "text": "; nothing to install."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "BUIPTV-1.0.0-android.apk",
+         "style": "code"
+        },
+        {
+         "text": " · Android TV boxes (Android 7.0+). Install with "
+        },
+        {
+         "text": "adb install",
+         "style": "code"
+        },
+        {
+         "text": " or a file manager."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "BUIPTV-1.0.0-webos.ipk",
+         "style": "code"
+        },
+        {
+         "text": " · LG webOS 4.x+ TVs in Developer Mode or rooted with Homebrew Channel (see README)."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v1.0.0",
+       "date": "2026-11-30",
+       "prerelease": false,
+       "page": "https://github.com/cocabin/BUIPTV/releases/tag/v1.0.0"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "dbfd28854906784eecce2dd5d13a5855c56d852092531ac0b46bae3de7cbcc43",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "life": {
+    "read": "2026-12-25",
+    "created": "2026-11-29",
+    "forks": 0,
+    "people": 1,
+    "commits_year": 2,
+    "issues": 0,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [
+     {
+      "name": "JavaScript",
+      "share": 0.573
+     },
+     {
+      "name": "Java",
+      "share": 0.14
+     },
+     {
+      "name": "Python",
+      "share": 0.11
+     },
+     {
+      "name": "C#",
+      "share": 0.1
+     }
+    ],
+    "origin": null,
+    "downloads": 44,
+    "releases": [
+     {
+      "version": "v1.0.0",
+      "date": "2026-11-30",
+      "prerelease": false,
+      "downloads": 44
+     }
+    ]
+   },
+   "pictures": {
+    "icon": {
+     "file": "pictures/bu-iptv/icon.webp",
+     "source": null,
+     "hue": 270
+    },
+    "shots": []
+   },
+   "quality": {
+    "level": "trail",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/cocabin/BUIPTV/releases/tag/v1.0.0"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/cocabin/BUIPTV/releases/tag/v1.0.0"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "exempt",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/cocabin/BUIPTV"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "v1.0.0",
+      "source": "https://github.com/cocabin/BUIPTV/releases/tag/v1.0.0"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "met",
+      "source": "https://github.com/cocabin/BUIPTV/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-18",
+      "source": "https://github.com/cocabin/BUIPTV/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "met",
+      "value": "GPL-3.0",
+      "source": "https://github.com/cocabin/BUIPTV"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "v1.0.0",
+      "source": "https://github.com/cocabin/BUIPTV/releases/tag/v1.0.0"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 1,
+    "share": 0.917,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "livetv-plus"
+     },
+     {
+      "id": "lisaiptv"
+     },
+     {
+      "id": "potato-iptv"
+     },
+     {
+      "id": "qoder-iptv"
+     },
+     {
+      "id": "sierus"
+     },
+     {
+      "id": "webos-iptv-player"
+     },
+     {
+      "id": "plxnative-cable"
+     },
+     {
+      "id": "plxnative-livetv"
+     },
+     {
+      "id": "anyonetv"
+     },
+     {
+      "id": "bestiptv-player"
+     },
+     {
+      "id": "coffee-iptv"
+     },
+     {
+      "id": "dispatcharr-tv"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "touches": {
+    "read": "acb1c2f984dd262877f06599766a510b327477ed",
+    "changes": [],
+    "reach": "files",
+    "listens": {
+     "how": "no"
+    }
+   },
+   "purposes": [
+    "live-tv"
+   ]
+  },
+  {
+   "id": "des-vita",
+   "name": "Demon's Souls demo for Vita",
+   "summary": "Plays the first level of Demon's Souls on an engine written for the console",
+   "category": "games",
+   "needs": "The files of your copy of Demon's Souls, converted on a computer",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 19938514,
+    "login": "irxd",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1506636150,
+    "name": "irxd/des-vita",
+    "url": "https://github.com/irxd/des-vita",
+    "archived": false,
+    "pushed": "2026-12-27",
+    "stars": 42,
+    "license": "MIT"
+   },
+   "files": [
+    {
+     "console": "vita",
+     "kind": "vpk",
+     "firmware": null,
+     "install": null,
+     "version": "v0.1",
+     "date": "2026-12-22",
+     "prerelease": false,
+     "page": "https://github.com/irxd/des-vita/releases/tag/v0.1",
+     "name": "DeS_Demo.vpk",
+     "url": "https://github.com/irxd/des-vita/releases/download/v0.1/DeS_Demo.vpk",
+     "size": 1104970,
+     "updated": "2026-12-22T16:53:22Z",
+     "described": true,
+     "notes": "The first demo: the tutorial level of Demon's Souls on a PS Vita at 30 fps, in a new engine that plays the data of your own game disc.\nIn the demo: character creation, the whole tutorial with its fights, the Vanguard, the Dragon God, and four saved games.\nInstall\n1. Make the data files from your own disc (US version, BLUS30443) with the web converter, in Chrome or Edge.\n2. Copy the folder data it gives you to the top of the Vita's memory card.\n3. Install DeS_Demo.vpk below with VitaShell. You also need libshacccg.suprx.\nThe README has every step, the controls and help when something goes wrong.\nGood to know\n• Tested on a PS Vita Slim with firmware 3.65, without overclocking. Other models and firmwares should work but are not tested.\n• PS TV: it has its own controls for a DualShock 3 or 4, but I haven't tried it on a real one yet. If you do, please tell me how it went.\n…",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "The first demo: the tutorial level of "
+        },
+        {
+         "text": "Demon's Souls",
+         "style": "strong"
+        },
+        {
+         "text": " on a "
+        },
+        {
+         "text": "PS Vita",
+         "style": "strong"
+        },
+        {
+         "text": " at 30 fps, in a new engine that plays the data of your own game disc."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "In the demo:",
+         "style": "strong"
+        },
+        {
+         "text": " character creation, the whole tutorial with its fights, the Vanguard, the Dragon God, and four saved games."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "Install"
+        }
+       ]
+      },
+      {
+       "kind": "step",
+       "number": 1,
+       "spans": [
+        {
+         "text": "Make the data files from your own disc (US version, "
+        },
+        {
+         "text": "BLUS30443",
+         "style": "strong"
+        },
+        {
+         "text": ") with the web converter, in Chrome or Edge."
+        }
+       ]
+      },
+      {
+       "kind": "step",
+       "number": 2,
+       "spans": [
+        {
+         "text": "Copy the folder "
+        },
+        {
+         "text": "data",
+         "style": "code"
+        },
+        {
+         "text": " it gives you to the top of the Vita's memory card."
+        }
+       ]
+      },
+      {
+       "kind": "step",
+       "number": 3,
+       "spans": [
+        {
+         "text": "Install "
+        },
+        {
+         "text": "DeS_Demo.vpk",
+         "style": "code"
+        },
+        {
+         "text": " below with VitaShell. You also need "
+        },
+        {
+         "text": "libshacccg.suprx",
+         "style": "code"
+        },
+        {
+         "text": "."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "The README has every step, the controls and help when something goes wrong."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "Good to know"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Tested on a PS Vita Slim with firmware 3.65, without overclocking. Other models and firmwares should work but are not tested."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "PS TV:",
+         "style": "strong"
+        },
+        {
+         "text": " it has its own controls for a DualShock 3 or 4, but I haven't tried it on a real one yet. If you do, please tell me how it went."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v0.1",
+       "date": "2026-12-22",
+       "prerelease": false,
+       "page": "https://github.com/irxd/des-vita/releases/tag/v0.1"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "11d8553eebd3e6005b2ca72cd03b25cfa4fb4cc79260b836f127af0b41145a5b",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "life": {
+    "read": "2026-12-28",
+    "created": "2026-12-22",
+    "forks": 1,
+    "people": 1,
+    "commits_year": 13,
+    "issues": 0,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [],
+    "origin": null,
+    "downloads": 881,
+    "releases": [
+     {
+      "version": "v0.1",
+      "date": "2026-12-22",
+      "prerelease": false,
+      "downloads": 881
+     },
+     {
+      "version": "v0.2.1",
+      "date": "2026-12-27",
+      "prerelease": false,
+      "downloads": null
+     },
+     {
+      "version": "v0.2",
+      "date": "2026-12-27",
+      "prerelease": false,
+      "downloads": null
+     }
+    ]
+   },
+   "pictures": {
+    "icon": {
+     "file": "pictures/des-vita/icon.webp",
+     "source": null,
+     "hue": 20
+    },
+    "shots": []
+   },
+   "quality": {
+    "level": "trail",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/irxd/des-vita/releases/tag/v0.1"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/irxd/des-vita/releases/tag/v0.1"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/irxd/des-vita"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "v0.1",
+      "source": "https://github.com/irxd/des-vita/releases/tag/v0.1"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "met",
+      "source": "https://github.com/irxd/des-vita/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-27",
+      "source": "https://github.com/irxd/des-vita/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "met",
+      "value": "MIT",
+      "source": "https://github.com/irxd/des-vita"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "v0.1",
+      "source": "https://github.com/irxd/des-vita/releases/tag/v0.1"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 429,
+    "share": 1,
+    "recent": 42,
+    "rising": 9.39,
+    "read": "2026-12-28",
+    "stars": 42,
+    "days": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     14,
+     2,
+     4,
+     4,
+     3,
+     0
+    ]
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "gemrb-for-vita"
+     },
+     {
+      "id": "hardrpg"
+     },
+     {
+      "id": "opensk-vita"
+     },
+     {
+      "id": "vitawind"
+     },
+     {
+      "id": "dothack-imoq-vita"
+     },
+     {
+      "id": "babel-recomp"
+     },
+     {
+      "id": "deltarune-vita"
+     },
+     {
+      "id": "devilutionx"
+     },
+     {
+      "id": "fallout3vitas"
+     },
+     {
+      "id": "funger2-vita"
+     },
+     {
+      "id": "khrevita"
+     },
+     {
+      "id": "openfmv"
+     }
+    ]
+   },
+   "read": "2026-12-28",
+   "purposes": [
+    "role-playing-game",
+    "game-engine"
+   ]
+  },
+  {
+   "id": "gta6-sky-fix-pssr",
+   "name": "GTA VI Sky Fix",
+   "summary": "Stops the sky from flashing in Grand Theft Auto VI on PS5 Pro",
+   "category": "mods",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 157291633,
+    "login": "Maksio2019",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1504376962,
+    "name": "Maksio2019/gta6-sky-fix-pssr",
+    "url": "https://github.com/Maksio2019/gta6-sky-fix-pssr",
+    "archived": false,
+    "pushed": "2026-12-20",
+    "stars": 6,
+    "license": "GPL-3.0"
+   },
+   "files": [
+    {
+     "console": "ps5",
+     "kind": "elf",
+     "firmware": null,
+     "install": null,
+     "version": "v1.0.0",
+     "date": "2026-12-20",
+     "prerelease": false,
+     "page": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/tag/v1.0.0",
+     "name": "gta6-sky-fix-pssr.elf",
+     "url": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/download/v1.0.0/gta6-sky-fix-pssr.elf",
+     "size": 112024,
+     "updated": "2026-12-20T13:07:42Z",
+     "described": true,
+     "notes": "Stops the sky flashing in GTA VI on PS5 Pro while keeping PSSR on. For 01.002.001 and 01.003.001.\nSend gta6-sky-fix-pssr.elf to port 9021 once after each reboot, then start the game.\nSHA-256: 4b2acda15195437433f33f81a3c12487691124def155639c583934924ca30361",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Stops the sky flashing in GTA VI on PS5 Pro while keeping PSSR on. For 01.002.001 and 01.003.001."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Send "
+        },
+        {
+         "text": "gta6-sky-fix-pssr.elf",
+         "style": "code"
+        },
+        {
+         "text": " to port 9021 once after each reboot, then start the game."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "SHA-256: "
+        },
+        {
+         "text": "4b2acda15195437433f33f81a3c12487691124def155639c583934924ca30361",
+         "style": "code"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v1.0.0",
+       "date": "2026-12-20",
+       "prerelease": false,
+       "page": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/tag/v1.0.0"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "4b2acda15195437433f33f81a3c12487691124def155639c583934924ca30361",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "life": {
+    "read": "2026-12-25",
+    "created": "2026-12-20",
+    "forks": 0,
+    "people": 1,
+    "commits_year": 1,
+    "issues": 0,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [
+     {
+      "name": "C",
+      "share": 0.975
+     }
+    ],
+    "origin": null,
+    "downloads": 86,
+    "releases": [
+     {
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "prerelease": false,
+      "downloads": 86
+     }
+    ]
+   },
+   "quality": {
+    "level": "trail",
+    "grade": 3,
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "weight": 0,
+      "status": "met",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/tag/v1.0.0"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "weight": 1,
+      "status": "missing",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/tag/v1.0.0"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "weight": 0,
+      "status": "exempt",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "weight": 0,
+      "status": "unknown",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 1,
+      "status": "met",
+      "value": "v1.0.0",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/tag/v1.0.0"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "weight": 1,
+      "status": "met",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "met",
+      "value": "2026-12-20",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "weight": 2,
+      "status": "met",
+      "value": "GPL-3.0",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "weight": 1,
+      "status": "met",
+      "value": "v1.0.0",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/releases/tag/v1.0.0"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 61,
+    "share": 1,
+    "recent": 6,
+    "rising": 1.34,
+    "read": "2026-12-26",
+    "stars": 5,
+    "days": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "ps-patch-system"
+     },
+     {
+      "id": "gt7-enhanced-edition"
+     },
+     {
+      "id": "vicetuner"
+     },
+     {
+      "id": "gta6-please-wait-fix"
+     },
+     {
+      "id": "leonida-enhanced-edition"
+     },
+     {
+      "id": "fps60"
+     }
+    ]
+   },
+   "read": "2026-12-29",
+   "touches": {
+    "read": "457ed27d401fdfdbe38a63ba08760f0e7777c8e5",
+    "changes": [
+     {
+      "what": "memory",
+      "where": "main.c#L84",
+      "source": "https://github.com/Maksio2019/gta6-sky-fix-pssr/blob/457ed27d401fdfdbe38a63ba08760f0e7777c8e5/main.c#L84"
+     }
+    ],
+    "reach": "running",
+    "listens": {
+     "how": "no"
+    }
+   },
+   "purposes": [
+    "game-patches"
+   ]
+  },
+  {
+   "id": "guitar-hero-vita",
+   "name": "Guitar Hero for Vita",
+   "summary": "Plays the first Guitar Hero with an engine rebuilt for the console, from the user's own files",
+   "category": "games",
+   "warns": [
+    "game"
+   ],
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 19938514,
+    "login": "irxd",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1452269384,
+    "name": "irxd/guitar-hero-vita",
+    "url": "https://github.com/irxd/guitar-hero-vita",
+    "archived": false,
+    "pushed": "2026-12-26",
+    "stars": 25,
+    "license": "other"
+   },
+   "files": [
+    {
+     "console": "vita",
+     "kind": "vpk",
+     "firmware": null,
+     "install": null,
+     "version": "v0.4.1",
+     "date": "2026-12-11",
+     "prerelease": false,
+     "page": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.1",
+     "name": "ghvita-v0.4.1.vpk",
+     "url": "https://github.com/irxd/guitar-hero-vita/releases/download/v0.4.1/ghvita-v0.4.1.vpk",
+     "size": 4589136,
+     "updated": "2026-12-11T06:53:15Z",
+     "described": true,
+     "notes": "GH Vita v0.4.1\nGH Vita is a homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005). This update makes\nthe band play in Clone Hero songs.\nBased on Guitar Dream Engine,\n(gd01 1.1.16). Not affiliated with or endorsed by the Guitar Hero trademark owners or the Guitar Dream Engine maintainer.\nSongs are fully playable. Career mode and the tutorials are only partly tested, and two-player is not supported yet (see Known issues). Please report bugs with your ghvita.log.\nChanges since v0.4.0\n• The band plays in Clone Hero songs. The bassist and the drummer stood still for the whole song. They now follow their own parts if the song includes them (otherwise they play all the way through), the guitarist plays along with the guitar notes, and the singer sings along with the lyrics.\n…",
+     "notes_blocks": [
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "GH Vita v0.4.1"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "GH Vita is a homebrew PS Vita port of Guitar Dream Engine's reimplementation of Guitar Hero (PlayStation 2, 2005). This update makes"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "the band play in Clone Hero songs."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Based on Guitar Dream Engine,"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "(gd01 1.1.16). Not affiliated with or endorsed by the Guitar Hero trademark owners or the Guitar Dream Engine maintainer."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Songs are fully playable. Career mode and the tutorials are only partly tested, and two-player is not supported yet (see Known issues). Please report bugs with your "
+        },
+        {
+         "text": "ghvita.log",
+         "style": "code"
+        },
+        {
+         "text": "."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "Changes since v0.4.0"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "The band plays in Clone Hero songs.",
+         "style": "strong"
+        },
+        {
+         "text": " The bassist and the drummer stood still for the whole song. They now follow their own parts if the song includes them (otherwise they play all the way through), the guitarist plays along with the guitar notes, and the singer sings along with the lyrics."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v0.4.1",
+       "date": "2026-12-11",
+       "prerelease": false,
+       "page": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.1"
+      },
+      {
+       "version": "v0.4.0",
+       "date": "2026-12-11",
+       "prerelease": false,
+       "page": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.0"
+      },
+      {
+       "version": "v0.3.3",
+       "date": "2026-12-11",
+       "prerelease": false,
+       "page": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.3.3"
+      },
+      {
+       "version": "v0.3.2",
+       "date": "2026-12-10",
+       "prerelease": false,
+       "page": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.3.2"
+      },
+      {
+       "version": "v0.3.1",
+       "date": "2026-12-10",
+       "prerelease": false,
+       "page": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.3.1"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "07bd9bae811280db0976aa6868bdcda3848552f222794465156aa957d9659130",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "pictures": {
+    "icon": {
+     "file": "pictures/guitar-hero-vita/icon.webp",
+     "source": null,
+     "hue": null
+    },
+    "shots": []
+   },
+   "quality": {
+    "level": "valley",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.1"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.1"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "exempt",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/irxd/guitar-hero-vita"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "v0.4.1",
+      "source": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.1"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-26",
+      "source": "https://github.com/irxd/guitar-hero-vita/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "met",
+      "source": "https://github.com/irxd/guitar-hero-vita"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "v0.4.1",
+      "source": "https://github.com/irxd/guitar-hero-vita/releases/tag/v0.4.1"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 79,
+    "share": 1,
+    "recent": 6,
+    "rising": 0.96,
+    "read": "2026-12-26",
+    "stars": 25,
+    "days": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "fnfvita"
+     },
+     {
+      "id": "rof-vita"
+     },
+     {
+      "id": "dancing-every-night"
+     },
+     {
+      "id": "guitarrocktour-vita"
+     },
+     {
+      "id": "guitarrocktour2-vita"
+     },
+     {
+      "id": "mania-vita"
+     },
+     {
+      "id": "osu-octave"
+     },
+     {
+      "id": "stepmania-vita"
+     },
+     {
+      "id": "ttr-vita"
+     },
+     {
+      "id": "vitamania"
+     },
+     {
+      "id": "arcaea-vita"
+     },
+     {
+      "id": "vitaarc"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "touches": {
+    "read": "29e0812b7c29e60967c2dbb221d0982c3591fcba",
+    "changes": [],
+    "reach": "files",
+    "listens": {
+     "how": "no"
+    }
+   },
+   "purposes": [
+    "rhythm-game"
+   ]
+  },
+  {
+   "id": "kacpers-vicetuner",
+   "name": "Kacpers ViceTuner",
+   "summary": "Adds generated frames to Grand Theft Auto VI, up to a limit you set",
+   "category": "mods",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 248687627,
+    "login": "KacperFR",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1509301564,
+    "name": "KacperFR/Kacpers-ViceTuner",
+    "url": "https://github.com/KacperFR/Kacpers-ViceTuner",
+    "archived": false,
+    "pushed": "2026-12-26",
+    "stars": 1,
+    "license": "GPL-3.0"
+   },
+   "files": [
+    {
+     "console": "ps5",
+     "kind": "elf",
+     "firmware": null,
+     "install": null,
+     "version": "v2.7.3",
+     "date": "2026-12-26",
+     "prerelease": false,
+     "page": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.7.3",
+     "name": "KacpersViceTuner_v2.7.3.elf",
+     "url": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.7.3/KacpersViceTuner_v2.7.3.elf",
+     "size": 1220016,
+     "updated": "2026-12-26T21:56:10Z",
+     "described": true,
+     "notes": "FGNG Frame Gen on Kacper's ViceTuner (v2.7.3)\nFGNG (Swordpdf/ps5-fgng) is the best frame gen out there for GTA VI on PS5, and it's now built straight into Kacper's ViceTuner — tested and working on GTA VI 01.003.001 & 01.000–01.002 (Base PS5 & PS5 Pro, FW 14.00–14.42 / ElNino).\nWhat's New\n• FGNG Frame Gen is now Tab #1: Opens directly on the FGNG tab in the Web UI (http://<PS5-IP>:6160) with 1-click presets (MOTION 40→120, FSR 3.1 40→120, MOTION 30→60, FSR 3.1 30→60, MOTION 60→120, Unlocked).\n• MOTION & AMD FSR 3.1 (live switchable): Switch between native motion-vector + depth interpolation (MOTION) and AMD FidelityFX FSR 3.1 live in-game.\n…",
+     "notes_blocks": [
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "FGNG Frame Gen on Kacper's ViceTuner ("
+        },
+        {
+         "text": "v2.7.3",
+         "style": "code"
+        },
+        {
+         "text": ")"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "FGNG",
+         "style": "strong"
+        },
+        {
+         "text": " (Swordpdf/ps5-fgng) is the best frame gen out there for GTA VI on PS5, and it's now built straight into Kacper's ViceTuner — tested and working on "
+        },
+        {
+         "text": "GTA VI ",
+         "style": "strong"
+        },
+        {
+         "text": "01.003.001",
+         "style": "code"
+        },
+        {
+         "text": " & ",
+         "style": "strong"
+        },
+        {
+         "text": "01.000–01.002",
+         "style": "code"
+        },
+        {
+         "text": " (Base PS5 & PS5 Pro, "
+        },
+        {
+         "text": "FW 14.00–14.42 / ElNino",
+         "style": "strong"
+        },
+        {
+         "text": ")."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "What's New"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "FGNG Frame Gen is now Tab #1:",
+         "style": "strong"
+        },
+        {
+         "text": " Opens directly on the FGNG tab in the Web UI ("
+        },
+        {
+         "text": "http://<PS5-IP>:6160",
+         "style": "code"
+        },
+        {
+         "text": ") with 1-click presets ("
+        },
+        {
+         "text": "MOTION 40→120",
+         "style": "code"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "FSR 3.1 40→120",
+         "style": "code"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "MOTION 30→60",
+         "style": "code"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "FSR 3.1 30→60",
+         "style": "code"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "MOTION 60→120",
+         "style": "code"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "Unlocked",
+         "style": "code"
+        },
+        {
+         "text": ")."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "MOTION & AMD FSR 3.1 (live switchable):",
+         "style": "strong"
+        },
+        {
+         "text": " Switch between native motion-vector + depth interpolation ("
+        },
+        {
+         "text": "MOTION",
+         "style": "strong"
+        },
+        {
+         "text": ") and "
+        },
+        {
+         "text": "AMD FidelityFX FSR 3.1",
+         "style": "strong"
+        },
+        {
+         "text": " live in-game."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v2.7.3",
+       "date": "2026-12-26",
+       "prerelease": false,
+       "page": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.7.3"
+      },
+      {
+       "version": "v2.6.0",
+       "date": "2026-12-25",
+       "prerelease": false,
+       "page": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.6.0"
+      },
+      {
+       "version": "v2.5.4",
+       "date": "2026-12-24",
+       "prerelease": false,
+       "page": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.5.4"
+      },
+      {
+       "version": "v2.5.1",
+       "date": "2026-12-24",
+       "prerelease": false,
+       "page": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.5.1"
+      },
+      {
+       "version": "v2.5.0",
+       "date": "2026-12-23",
+       "prerelease": false,
+       "page": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.5.0"
+      }
+     ],
+     "by_workflow": true,
+     "sha256": "6fff74ad2c785ade6363fc763ee62dcb9522c440fa120a42017edd87dd486e38",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "life": {
+    "read": "2026-12-27",
+    "created": "2026-12-23",
+    "forks": 0,
+    "people": 2,
+    "commits_year": 41,
+    "issues": 2,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [
+     {
+      "name": "C",
+      "share": 0.866
+     },
+     {
+      "name": "HTML",
+      "share": 0.069
+     },
+     {
+      "name": "Assembly",
+      "share": 0.054
+     }
+    ],
+    "origin": null,
+    "downloads": 982,
+    "releases": [
+     {
+      "version": "v2.5.0",
+      "date": "2026-12-23",
+      "prerelease": false,
+      "downloads": 107
+     },
+     {
+      "version": "v2.4.1",
+      "date": "2026-12-23",
+      "prerelease": false,
+      "downloads": 34
+     },
+     {
+      "version": "v2.5.4",
+      "date": "2026-12-24",
+      "prerelease": false,
+      "downloads": 370
+     },
+     {
+      "version": "v2.5.1",
+      "date": "2026-12-24",
+      "prerelease": false,
+      "downloads": 20
+     },
+     {
+      "version": "v2.6.0",
+      "date": "2026-12-25",
+      "prerelease": false,
+      "downloads": 277
+     },
+     {
+      "version": "v2.7.3",
+      "date": "2026-12-26",
+      "prerelease": false,
+      "downloads": 174
+     }
+    ]
+   },
+   "quality": {
+    "level": "trail",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.7.3"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/actions"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/blob/30e91871b52331448104f1418e0d717e8d12c3c1/src/vt/vt_web.c#L59",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "v2.7.3",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.7.3"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "met",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-26",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "met",
+      "value": "GPL-3.0",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "v2.7.3",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/tag/v2.7.3"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 2,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "common-fps-ps5"
+     },
+     {
+      "id": "ps5-fgng"
+     },
+     {
+      "id": "floridaperf"
+     },
+     {
+      "id": "gta6-please-wait-fix"
+     },
+     {
+      "id": "gta6-sky-fix-pssr"
+     },
+     {
+      "id": "neoenabler"
+     },
+     {
+      "id": "ps-patch-system"
+     },
+     {
+      "id": "ps5-freesync-vrr-unlock"
+     },
+     {
+      "id": "ps5-fsr-framegen"
+     },
+     {
+      "id": "gt7-enhanced-edition"
+     },
+     {
+      "id": "ps5-videomode"
+     },
+     {
+      "id": "fps60"
+     }
+    ],
+    "fork_of": [
+     {
+      "id": "vicetuner",
+      "adds": "An exact limit for the frame rate, generated frames included",
+      "quote": "Adaptive FG Output FPS Cap",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/blob/039f7194cf2467c313c4348caeef0ccf91b2b57a/README.md?plain=1#L55"
+     }
+    ]
+   },
+   "read": "2026-12-27",
+   "touches": {
+    "read": "30e91871b52331448104f1418e0d717e8d12c3c1",
+    "changes": [
+     {
+      "what": "memory",
+      "where": "src/core/ps5_sys.c#L274",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/blob/30e91871b52331448104f1418e0d717e8d12c3c1/src/core/ps5_sys.c#L274"
+     },
+     {
+      "what": "shortcut",
+      "where": "src/vt/vt_mediatile.c#L95",
+      "source": "https://github.com/KacperFR/Kacpers-ViceTuner/blob/30e91871b52331448104f1418e0d717e8d12c3c1/src/vt/vt_mediatile.c#L95"
+     }
+    ],
+    "reach": "storage",
+    "listens": {
+     "how": "open",
+     "where": "src/vt/vt_web.c#L59"
+    }
+   },
+   "purposes": [
+    "frame-rate",
+    "game-patches"
+   ]
+  },
+  {
+   "id": "lokix",
+   "name": "LOKIX",
+   "summary": "Translates games: takes out their texts and puts the translation back",
+   "category": "mods",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 351005629,
+    "login": "tekinberkay53-pixel",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1508324936,
+    "name": "tekinberkay53-pixel/LOK-X",
+    "url": "https://github.com/tekinberkay53-pixel/LOK-X",
+    "archived": false,
+    "pushed": "2026-12-28",
+    "stars": 3,
+    "license": null
+   },
+   "files": [
+    {
+     "console": "ps5",
+     "kind": "elf",
+     "firmware": null,
+     "install": null,
+     "version": "LOKİX",
+     "date": "2026-12-23",
+     "prerelease": false,
+     "page": "https://github.com/tekinberkay53-pixel/LOK-X/releases/tag/LOK%C4%B0X",
+     "name": "LOKIX.elf",
+     "url": "https://github.com/tekinberkay53-pixel/LOK-X/releases/download/LOK%C4%B0X/LOKIX.elf",
+     "size": 53888496,
+     "updated": "2026-12-27T19:43:14Z",
+     "described": false,
+     "notes": null,
+     "notes_blocks": [],
+     "versions": [
+      {
+       "version": "LOKİX",
+       "date": "2026-12-23",
+       "prerelease": false,
+       "page": "https://github.com/tekinberkay53-pixel/LOK-X/releases/tag/LOK%C4%B0X"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "a06fc89f6ec564118ce9ea9b443e43ed5b0e679756ad383ca66d882cf2874174",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "life": {
+    "read": "2026-12-27",
+    "created": "2026-12-23",
+    "forks": 0,
+    "people": 1,
+    "commits_year": 75,
+    "issues": 0,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [
+     {
+      "name": "C",
+      "share": 0.48
+     },
+     {
+      "name": "HTML",
+      "share": 0.317
+     },
+     {
+      "name": "JavaScript",
+      "share": 0.194
+     }
+    ],
+    "origin": null,
+    "downloads": 0,
+    "releases": [
+     {
+      "version": "LOKİX",
+      "date": "2026-12-23",
+      "prerelease": false,
+      "downloads": 0
+     }
+    ]
+   },
+   "quality": {
+    "level": "valley",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X/releases/tag/LOK%C4%B0X"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X/releases/tag/LOK%C4%B0X"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "LOKİX",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X/releases/tag/LOK%C4%B0X"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "met",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-28",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "missing",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "missing",
+      "value": "LOKİX",
+      "source": "https://github.com/tekinberkay53-pixel/LOK-X/releases/tag/LOK%C4%B0X"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 3,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {},
+   "read": "2026-12-27",
+   "purposes": [
+    "game-translation"
+   ]
+  },
+  {
+   "id": "pocky-3ds",
+   "name": "Pocky",
+   "summary": "Chooses which mods each game uses",
+   "category": "mods",
+   "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+   "reviewed": "2026-12-26",
+   "owner": {
+    "id": 103864356,
+    "login": "sadxpc",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 909820265,
+    "name": "sadxpc/Pocky",
+    "url": "https://github.com/sadxpc/Pocky",
+    "archived": false,
+    "pushed": "2026-05-10",
+    "stars": 6,
+    "license": "GPL-3.0"
+   },
+   "files": [
+    {
+     "console": "n3ds",
+     "kind": "cia",
+     "firmware": null,
+     "install": null,
+     "version": "1.0.2",
+     "date": "2025-01-01",
+     "prerelease": false,
+     "page": "https://github.com/sadxpc/Pocky/releases/tag/1.0.2",
+     "name": "Pocky.cia",
+     "url": "https://github.com/sadxpc/Pocky/releases/download/1.0.2/Pocky.cia",
+     "size": 299968,
+     "updated": "2025-01-01T01:25:03Z",
+     "described": true,
+     "notes": "1.0.2 Release, yayy.\nFixes a bug where you couldn't scroll down to other mods\nAdded a indicator to the specific mod that you have enabled.",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "1.0.2 Release, yayy."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Fixes a bug where you couldn't scroll down to other mods"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Added a indicator to the specific mod that you have enabled."
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "1.0.2",
+       "date": "2025-01-01",
+       "prerelease": false,
+       "page": "https://github.com/sadxpc/Pocky/releases/tag/1.0.2"
+      },
+      {
+       "version": "1.0.1",
+       "date": "2024-12-30",
+       "prerelease": false,
+       "page": "https://github.com/sadxpc/Pocky/releases/tag/1.0.1"
+      },
+      {
+       "version": "1.0.0",
+       "date": "2024-12-30",
+       "prerelease": false,
+       "page": "https://github.com/sadxpc/Pocky/releases/tag/1.0.0"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "c11fc3d08e3bb85ae9a61bc0935d22a21722d2566b1e32b292bfa8d5cd2e1b60",
+     "digest_published": false,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1,
+     "known_by": [
+      {
+       "path": "Pocky.cia",
+       "kind": "cia",
+       "size": 299968,
+       "sha256": "c11fc3d08e3bb85ae9a61bc0935d22a21722d2566b1e32b292bfa8d5cd2e1b60",
+       "said": {
+        "name": "Pocky",
+        "author": "YoPhlox",
+        "version": null
+       },
+       "title": "000400000A12CD00"
+      }
+     ]
+    }
+   ],
+   "pictures": {
+    "icon": {
+     "file": "pictures/pocky-3ds/icon.webp",
+     "source": null,
+     "hue": 10
+    },
+    "shots": []
+   },
+   "quality": {
+    "level": "valley",
+    "grade": 0,
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "weight": 0,
+      "status": "unknown",
+      "source": "https://github.com/sadxpc/Pocky/releases/tag/1.0.2"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "weight": 1,
+      "status": "missing",
+      "source": "https://github.com/sadxpc/Pocky/releases/tag/1.0.2"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "weight": 0,
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "weight": 0,
+      "status": "exempt"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 1,
+      "status": "met",
+      "value": "1.0.2",
+      "source": "https://github.com/sadxpc/Pocky/releases/tag/1.0.2"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "weight": 1,
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "met",
+      "value": "2026-05-10",
+      "source": "https://github.com/sadxpc/Pocky/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "weight": 2,
+      "status": "met",
+      "value": "GPL-3.0",
+      "source": "https://github.com/sadxpc/Pocky"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "weight": 1,
+      "status": "met",
+      "value": "1.0.2",
+      "source": "https://github.com/sadxpc/Pocky/releases/tag/1.0.2"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 6,
+    "share": 1,
+    "recent": 0,
+    "rising": 0,
+    "read": "2026-12-26",
+    "stars": 6,
+    "days": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "oot3d-randomizer"
+     },
+     {
+      "id": "minecraft3d"
+     },
+     {
+      "id": "terraria3d"
+     },
+     {
+      "id": "albw-randomizer"
+     },
+     {
+      "id": "ctgp-7-launcher"
+     },
+     {
+      "id": "ctgp-7-mod-manager"
+     },
+     {
+      "id": "mc3ds-mac"
+     },
+     {
+      "id": "oot3d-randomizer-hylianfreddy"
+     },
+     {
+      "id": "smz3-universe"
+     },
+     {
+      "id": "hotswap-3ds"
+     },
+     {
+      "id": "layerforge"
+     },
+     {
+      "id": "minecraft3d-numc"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "purposes": [
+    "game-mods"
+   ]
+  },
+  {
+   "id": "ps5-tools",
+   "name": "PS5-Tools",
+   "summary": "Backs up saves, manages files and starts payloads",
+   "category": "system",
+   "features": [
+    "From the console, a phone or a computer",
+    "Saves to a cloud, a USB drive or a server"
+   ],
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 6025299,
+    "login": "maxjivi05",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1478147645,
+    "name": "maxjivi05/PS5-Tools",
+    "url": "https://github.com/maxjivi05/PS5-Tools",
+    "archived": false,
+    "pushed": "2026-12-28",
+    "stars": 114,
+    "license": "GPL-3.0"
+   },
+   "files": [
+    {
+     "console": "ps5",
+     "kind": "elf",
+     "firmware": null,
+     "install": null,
+     "version": "v1.3.4",
+     "date": "2026-12-26",
+     "prerelease": false,
+     "page": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.4",
+     "name": "ps5-tools.elf",
+     "url": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.3.4/ps5-tools.elf",
+     "size": 11416264,
+     "updated": "2026-12-26T07:27:56Z",
+     "described": true,
+     "notes": "A small update with fixes for remote access and file handling on the PS5.\nFixes\n• Remote access no longer crashes PS5-Tools when a Tailscale relay drops the connection. It could happen when the relay closed in the middle of a message. If you use remote access, please update.\n• Failed file operations are reported as errors. A bug in the PS5 SDK made some of them look like they had worked. Over SFTP, for example, reading a link could return junk instead of an error.\n• Kraken jailbreak on 14.00 and 14.10: it accepts the same wider memory range as Kraken's latest version. We can't test this one, because our PS5 is on 13.20.\nThanks to phantomptr (PS5Upload) for the Tailscale fix, MotoSquid (Kraken), and the developer who reported the SDK bug.\nNew in 1.3.3: Fix Disc Drive gets past its second stage on Windows. See what's new in 1.3.3.\nDownloads\n…",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "A small update with fixes for remote access and file handling on the PS5."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "Fixes"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Remote access no longer crashes PS5-Tools when a Tailscale relay drops the connection.",
+         "style": "strong"
+        },
+        {
+         "text": " It could happen when the relay closed in the middle of a message. If you use remote access, please update."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Failed file operations are reported as errors.",
+         "style": "strong"
+        },
+        {
+         "text": " A bug in the PS5 SDK made some of them look like they had worked. Over SFTP, for example, reading a link could return junk instead of an error."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Kraken jailbreak on 14.00 and 14.10:",
+         "style": "strong"
+        },
+        {
+         "text": " it accepts the same wider memory range as Kraken's latest version. We can't test this one, because our PS5 is on 13.20."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Thanks to phantomptr (PS5Upload) for the Tailscale fix, MotoSquid (Kraken), and the developer who reported the SDK bug."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "New in 1.3.3: Fix Disc Drive gets past its second stage on Windows. See what's new in 1.3.3."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "Downloads"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v1.3.4",
+       "date": "2026-12-26",
+       "prerelease": false,
+       "page": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.4"
+      },
+      {
+       "version": "v1.3.3",
+       "date": "2026-12-26",
+       "prerelease": false,
+       "page": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.3"
+      },
+      {
+       "version": "v1.3.2",
+       "date": "2026-12-26",
+       "prerelease": false,
+       "page": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.2"
+      },
+      {
+       "version": "v1.3.1",
+       "date": "2026-12-25",
+       "prerelease": false,
+       "page": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.1"
+      },
+      {
+       "version": "v1.3.0",
+       "date": "2026-12-25",
+       "prerelease": false,
+       "page": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.0"
+      }
+     ],
+     "by_workflow": true,
+     "sha256": "959bbe18cd9a8b832af5856f06ba04908011348cb5df028dd3d528d75e950aa8",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": true,
+     "reader": 1
+    }
+   ],
+   "life": {
+    "read": "2026-12-26",
+    "created": "2026-11-30",
+    "forks": 2,
+    "people": 1,
+    "commits_year": 273,
+    "issues": 1,
+    "discussions": false,
+    "answered": {
+     "asked": 0,
+     "given": 0
+    },
+    "languages": [
+     {
+      "name": "C",
+      "share": 0.475
+     },
+     {
+      "name": "Python",
+      "share": 0.25
+     },
+     {
+      "name": "Kotlin",
+      "share": 0.17
+     },
+     {
+      "name": "JavaScript",
+      "share": 0.063
+     }
+    ],
+    "origin": null,
+    "downloads": 3343,
+    "releases": [
+     {
+      "version": "v1.0.50",
+      "date": "2026-12-12",
+      "prerelease": false,
+      "downloads": 264
+     },
+     {
+      "version": "v1.0.54",
+      "date": "2026-12-13",
+      "prerelease": false,
+      "downloads": 351
+     },
+     {
+      "version": "v1.0.53",
+      "date": "2026-12-13",
+      "prerelease": false,
+      "downloads": 14
+     },
+     {
+      "version": "v1.0.56",
+      "date": "2026-12-16",
+      "prerelease": false,
+      "downloads": 153
+     },
+     {
+      "version": "v1.0.55",
+      "date": "2026-12-16",
+      "prerelease": false,
+      "downloads": 76
+     },
+     {
+      "version": "v1.0.59",
+      "date": "2026-12-17",
+      "prerelease": false,
+      "downloads": 32
+     },
+     {
+      "version": "v1.0.58",
+      "date": "2026-12-17",
+      "prerelease": false,
+      "downloads": 7
+     },
+     {
+      "version": "v1.0.57",
+      "date": "2026-12-17",
+      "prerelease": false,
+      "downloads": 9
+     },
+     {
+      "version": "v1.0.60",
+      "date": "2026-12-18",
+      "prerelease": false,
+      "downloads": 208
+     },
+     {
+      "version": "v1.1.0",
+      "date": "2026-12-20",
+      "prerelease": false,
+      "downloads": 375
+     },
+     {
+      "version": "v1.0.61",
+      "date": "2026-12-20",
+      "prerelease": false,
+      "downloads": 60
+     },
+     {
+      "version": "v1.2.0",
+      "date": "2026-12-22",
+      "prerelease": false,
+      "downloads": 326
+     },
+     {
+      "version": "v1.3.1",
+      "date": "2026-12-25",
+      "prerelease": false,
+      "downloads": 241
+     },
+     {
+      "version": "v1.3.0",
+      "date": "2026-12-25",
+      "prerelease": false,
+      "downloads": 179
+     },
+     {
+      "version": "v1.3.4",
+      "date": "2026-12-26",
+      "prerelease": false,
+      "downloads": 876
+     },
+     {
+      "version": "v1.3.3",
+      "date": "2026-12-26",
+      "prerelease": false,
+      "downloads": 136
+     },
+     {
+      "version": "v1.3.2",
+      "date": "2026-12-26",
+      "prerelease": false,
+      "downloads": 36
+     }
+    ]
+   },
+   "pictures": {
+    "icon": null,
+    "shots": [],
+    "elsewhere": "https://github.com/maxjivi05/PS5-Tools#readme"
+   },
+   "quality": {
+    "level": "trail",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.4"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/maxjivi05/PS5-Tools/actions"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "unknown",
+      "source": "https://github.com/maxjivi05/PS5-Tools"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "v1.3.4",
+      "source": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.4"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "met",
+      "source": "https://github.com/maxjivi05/PS5-Tools/issues"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-28",
+      "source": "https://github.com/maxjivi05/PS5-Tools/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "exempt"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "met",
+      "value": "GPL-3.0",
+      "source": "https://github.com/maxjivi05/PS5-Tools"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "v1.3.4",
+      "source": "https://github.com/maxjivi05/PS5-Tools/releases/tag/v1.3.4"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 833,
+    "share": 0.701,
+    "recent": 114,
+    "rising": 17.87,
+    "read": "2026-12-26",
+    "stars": 85,
+    "days": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     12,
+     9,
+     0,
+     17,
+     4,
+     3,
+     3,
+     1,
+     8,
+     7,
+     3,
+     3,
+     2,
+     12,
+     0
+    ]
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "bfpilot"
+     },
+     {
+      "id": "haul"
+     },
+     {
+      "id": "prospero-manager"
+     },
+     {
+      "id": "elf-launcher"
+     },
+     {
+      "id": "fileden"
+     },
+     {
+      "id": "garlic-save-companion"
+     },
+     {
+      "id": "garlic-savemgr"
+     },
+     {
+      "id": "gta6-save-transfer"
+     },
+     {
+      "id": "machetesvg"
+     },
+     {
+      "id": "plmgr-autoupdate"
+     },
+     {
+      "id": "ps5-payload-manager-ng"
+     },
+     {
+      "id": "payloader"
+     }
+    ]
+   },
+   "read": "2026-12-28",
+   "touches": {
+    "read": "68ad36378acf1c87bdd5f67da98916a651614003",
+    "changes": [
+     {
+      "what": "memory",
+      "where": "src/platform/ingame_ps5.c#L291",
+      "source": "https://github.com/maxjivi05/PS5-Tools/blob/68ad36378acf1c87bdd5f67da98916a651614003/src/platform/ingame_ps5.c#L291"
+     },
+     {
+      "what": "shortcut",
+      "where": "src/platform/platform_ps5.c#L85",
+      "source": "https://github.com/maxjivi05/PS5-Tools/blob/68ad36378acf1c87bdd5f67da98916a651614003/src/platform/platform_ps5.c#L85"
+     },
+     {
+      "what": "settings",
+      "where": "src/platform/platform_ps5.c#L561",
+      "source": "https://github.com/maxjivi05/PS5-Tools/blob/68ad36378acf1c87bdd5f67da98916a651614003/src/platform/platform_ps5.c#L561"
+     }
+    ],
+    "reach": "storage"
+   },
+   "purposes": [
+    "save-manager",
+    "file-manager",
+    "payload-launcher"
+   ]
+  },
+  {
+   "id": "switchess",
+   "name": "SwitChess",
+   "summary": "A chess game for the Switch",
+   "category": "games",
+   "reviewed": "2026-12-25",
+   "owner": {
+    "id": 365774134,
+    "login": "lucarchives",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1506534271,
+    "name": "lucarchives/SwitChess",
+    "url": "https://github.com/lucarchives/SwitChess",
+    "archived": false,
+    "pushed": "2026-12-22",
+    "stars": 0,
+    "license": "other"
+   },
+   "files": [
+    {
+     "console": "switch",
+     "kind": null,
+     "firmware": null,
+     "install": null,
+     "version": "V2.4.0",
+     "date": "2026-12-22",
+     "prerelease": false,
+     "page": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0",
+     "name": "SwitChess-2.4.0.zip",
+     "url": "https://github.com/lucarchives/SwitChess/releases/download/V2.4.0/SwitChess-2.4.0.zip",
+     "size": 9710210,
+     "updated": "2026-12-22T16:27:58Z",
+     "described": true,
+     "notes": "Learn from your own games: they are now kept, and your mistakes come back as puzzles.\nNew\nMy mistakes: blunders, mistakes and missed chances from your games become puzzles. They come back after 1, 3, 7, 16 then 35 days, until you have understood them. My games: your last 1,000 finished games are kept with their review, and can be exported as PGN to the SD card. My profile: estimated Elo, wins, draws and losses, accuracy over time, best openings and results against each bot. Touch the card at the top of the home screen. Against the clock: as many puzzles as you can in 3 or 5 minutes, or in survival mode. Three mistakes end the run. In Puzzles. Opening review: a lesson played from memory comes back when it is time to review it. In Openings. 16 famous games: watch them with comments, or guess the great players' moves. In Lessons. Built-in updates: Settings → Update finds the next release…",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "Learn from your own games: they are now kept, and your mistakes come back as puzzles."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "New"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "My mistakes: blunders, mistakes and missed chances from your games become puzzles. They come back after 1, 3, 7, 16 then 35 days, until you have understood them. My games: your last 1,000 finished games are kept with their review, and can be exported as PGN to the SD card. My profile: estimated Elo, wins, draws and losses, accuracy over time, best openings and results against each bot. Touch the card at the top of the home screen. Against the clock: as many puzzles as you can in 3 or 5 minutes, or in survival mode. Three mistakes end the run. In Puzzles. Opening review: a lesson played from memory comes back when it is time to review it. In Openings. 16 famous games: watch them with comments, or guess the great players' moves. In Lessons. Built-in updates: Settings → Update finds the next release…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "V2.4.0",
+       "date": "2026-12-22",
+       "prerelease": false,
+       "page": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0"
+      },
+      {
+       "version": "V2.3.0",
+       "date": "2026-12-22",
+       "prerelease": false,
+       "page": "https://github.com/lucarchives/SwitChess/releases/tag/V2.3.0"
+      },
+      {
+       "version": "V2.2.0",
+       "date": "2026-12-22",
+       "prerelease": false,
+       "page": "https://github.com/lucarchives/SwitChess/releases/tag/V2.2.0"
+      },
+      {
+       "version": "V2.1.0",
+       "date": "2026-12-22",
+       "prerelease": false,
+       "page": "https://github.com/lucarchives/SwitChess/releases/tag/V2.1.0"
+      },
+      {
+       "version": "V2.0.0",
+       "date": "2026-12-22",
+       "prerelease": false,
+       "page": "https://github.com/lucarchives/SwitChess/releases/tag/V2.0.0"
+      }
+     ],
+     "by_workflow": false,
+     "sha256": "48786850aa7a872ab30b913b69aa3f5e83795caf4f2f9e996f8d06db6b82cc0c",
+     "digest_published": true,
+     "attested": false,
+     "wanted": null,
+     "status": "up-to-date",
+     "programs": [
+      {
+       "path": "switch/switchess.nro",
+       "format": "nro",
+       "mark": "current",
+       "switch2": false,
+       "size": 18016163,
+       "sha256": "eeedde2aab1cee3d4ca4fece18ee46474ed91bb84ebbb705499955f453536556",
+       "said": {
+        "name": "SwitChess",
+        "author": "lucarchives",
+        "version": "2.4.0"
+       }
+      }
+     ],
+     "inside": {
+      "said": {
+       "name": "SwitChess",
+       "author": "lucarchives",
+       "version": "2.4.0"
+      },
+      "languages": [
+       "de",
+       "en",
+       "es",
+       "it",
+       "ja",
+       "ko",
+       "nl",
+       "pt",
+       "pt-BR",
+       "ru",
+       "zh-Hans",
+       "zh-Hant"
+      ],
+      "access": [
+       "network"
+      ],
+      "everything": false,
+      "modules": [],
+      "places": [
+       {
+        "path": "INSTALL.txt",
+        "files": 1,
+        "size": 2447
+       },
+       {
+        "path": "switch/switchess.nro",
+        "files": 1,
+        "size": 18016163
+       },
+       {
+        "path": "SwitChess-info/",
+        "files": 7,
+        "size": 79661
+       }
+      ],
+      "files": 9,
+      "unpacked": 18098271
+     },
+     "reader": 1
+    }
+   ],
+   "pictures": {
+    "icon": {
+     "file": "pictures/switchess/icon.webp",
+     "source": null,
+     "hue": 130
+    },
+    "shots": []
+   },
+   "quality": {
+    "level": "valley",
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "status": "met",
+      "source": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "status": "missing",
+      "source": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "status": "exempt",
+      "date": "2026-12-25"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "source": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "status": "exempt"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "status": "met",
+      "value": "V2.4.0",
+      "source": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "status": "met",
+      "value": "2026-12-22",
+      "source": "https://github.com/lucarchives/SwitChess/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "status": "met",
+      "source": "https://github.com/lucarchives/SwitChess"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "status": "met",
+      "value": "V2.4.0",
+      "source": "https://github.com/lucarchives/SwitChess/releases/tag/V2.4.0"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 0,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {
+    "similar": [
+     {
+      "id": "fheroes2"
+     },
+     {
+      "id": "ra2-engine"
+     },
+     {
+      "id": "rehomm4"
+     },
+     {
+      "id": "slay-the-switch"
+     },
+     {
+      "id": "war1gus-nx-modern"
+     },
+     {
+      "id": "wargus-nx-modern"
+     },
+     {
+      "id": "openfodder-switch"
+     },
+     {
+      "id": "openaok"
+     },
+     {
+      "id": "shasciw"
+     },
+     {
+      "id": "augustus"
+     },
+     {
+      "id": "julius"
+     },
+     {
+      "id": "openrct2-switch"
+     }
+    ]
+   },
+   "read": "2026-12-26",
+   "touches": {
+    "read": "36ba925cc48f1340436bc1dc407b107251650053",
+    "changes": [],
+    "reach": "files",
+    "listens": {
+     "how": "no"
+    }
+   },
+   "purposes": [
+    "strategy-game"
+   ]
+  },
+  {
+   "id": "wifi-optimizer-streaming",
+   "name": "WiFi Optimizer Streaming",
+   "summary": "Sets Wi-Fi for streaming and online games",
+   "category": "network",
+   "root": true,
+   "reviewed": "2026-12-26",
+   "owner": {
+    "id": 222824909,
+    "login": "bassobr",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1322060906,
+    "name": "bassobr/Decky-Wifi-Streaming-Optimizer",
+    "url": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer",
+    "archived": false,
+    "pushed": "2026-11-08",
+    "stars": 2,
+    "license": "BSD-3-Clause"
+   },
+   "files": [
+    {
+     "console": "deck",
+     "kind": null,
+     "firmware": null,
+     "install": null,
+     "version": "v0.15.1",
+     "date": "2026-09-06",
+     "prerelease": false,
+     "page": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.1",
+     "name": "wifi-optimizer-streaming-0.15.1.zip",
+     "url": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/download/v0.15.1/wifi-optimizer-streaming-0.15.1.zip",
+     "size": 537655,
+     "updated": "2026-09-06T07:18:14Z",
+     "described": true,
+     "notes": "What's Changed\n• Repo hardening: SHA-pinned actions, Dependabot config, security policy\n• Bump the actions group with 5 updates\n• Bump the npm-dependencies group with 7 updates\nNew Contributors\n• @dependabot[bot] made their first contribution",
+     "notes_blocks": [
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "What's Changed"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Repo hardening: SHA-pinned actions, Dependabot config, security policy"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Bump the actions group with 5 updates"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Bump the npm-dependencies group with 7 updates"
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "New Contributors"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "@dependabot[bot] made their first contribution"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v0.15.1",
+       "date": "2026-09-06",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.1"
+      },
+      {
+       "version": "v0.15.0",
+       "date": "2026-09-05",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.0"
+      },
+      {
+       "version": "v0.14.1",
+       "date": "2026-09-05",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.14.1"
+      },
+      {
+       "version": "v0.14.0",
+       "date": "2026-09-05",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.14.0"
+      },
+      {
+       "version": "v0.13.0",
+       "date": "2026-09-05",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.13.0"
+      }
+     ],
+     "by_workflow": null,
+     "sha256": "aa9dbf2aa399593a6da26f9698cafc5fc7d493cf5ed6dafbadbf00ebe6674257",
+     "digest_published": true,
+     "attested": null,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": false,
+     "reader": 1
+    }
+   ],
+   "quality": {
+    "level": "valley",
+    "grade": 0,
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "weight": 0,
+      "status": "met",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.1"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "weight": 1,
+      "status": "unknown",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.1"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "weight": 0,
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "weight": 0,
+      "status": "unknown",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 1,
+      "status": "met",
+      "value": "v0.15.1",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.1"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "weight": 1,
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "met",
+      "value": "2026-11-08",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "weight": 2,
+      "status": "met",
+      "value": "BSD-3-Clause",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "weight": 1,
+      "status": "met",
+      "value": "v0.15.1",
+      "source": "https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer/releases/tag/v0.15.1"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 2,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {},
+   "read": "2026-12-27"
+  },
+  {
+   "id": "wow-addons-bassobr",
+   "name": "WoW Addons",
+   "summary": "Installs and updates World of Warcraft addons",
+   "category": "mods",
+   "reviewed": "2026-12-26",
+   "owner": {
+    "id": 222824909,
+    "login": "bassobr",
+    "kind": "person"
+   },
+   "repository": {
+    "id": 1385202033,
+    "name": "bassobr/decky-wowup",
+    "url": "https://github.com/bassobr/decky-wowup",
+    "archived": false,
+    "pushed": "2026-12-10",
+    "stars": 0,
+    "license": "MIT"
+   },
+   "files": [
+    {
+     "console": "deck",
+     "kind": null,
+     "firmware": null,
+     "install": null,
+     "version": "v0.2.0",
+     "date": "2026-09-26",
+     "prerelease": false,
+     "page": "https://github.com/bassobr/decky-wowup/releases/tag/v0.2.0",
+     "name": "wow-addons-0.2.0.zip",
+     "url": "https://github.com/bassobr/decky-wowup/releases/download/v0.2.0/wow-addons-0.2.0.zip",
+     "size": 549444,
+     "updated": "2026-09-26T13:09:40Z",
+     "described": true,
+     "notes": "A central full-screen view, removing addons, and sorted addon suggestions.\nWhat's new\n• Central full-screen view (Quick Access menu → Open WoW Addons), laid out like Steam's settings:\n• Installed: update, check, or remove addons for each WoW version.\n• Get addons: search and suggestions.\n• WoW versions, Undo, WowUp-CF and Notes (warnings and diagnostics).\nThe Quick Access menu keeps an overview, Update all (now for every WoW version at once) and the plugin update.\n• Remove addons: deletes their folders and WowUp records like WowUp does.\n• Required dependencies that no other addon needs can be removed along with an addon.\n• Folders another addon still uses are kept.\n• Folders WowUp does not manage can be removed too.\n• A snapshot is taken first, and Undo puts removed addons back.\n…",
+     "notes_blocks": [
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "A central full-screen view, removing addons, and sorted addon suggestions."
+        }
+       ]
+      },
+      {
+       "kind": "title",
+       "spans": [
+        {
+         "text": "What's new"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Central full-screen view",
+         "style": "strong"
+        },
+        {
+         "text": " (Quick Access menu → Open WoW Addons), laid out like Steam's settings:"
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Installed",
+         "style": "strong"
+        },
+        {
+         "text": ": update, check, or remove addons for each WoW version."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Get addons",
+         "style": "strong"
+        },
+        {
+         "text": ": search and suggestions."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "WoW versions",
+         "style": "strong"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "Undo",
+         "style": "strong"
+        },
+        {
+         "text": ", "
+        },
+        {
+         "text": "WowUp-CF",
+         "style": "strong"
+        },
+        {
+         "text": " and "
+        },
+        {
+         "text": "Notes",
+         "style": "strong"
+        },
+        {
+         "text": " (warnings and diagnostics)."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "The Quick Access menu keeps an overview, "
+        },
+        {
+         "text": "Update all",
+         "style": "strong"
+        },
+        {
+         "text": " (now for every WoW version at once) and the plugin update."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Remove addons",
+         "style": "strong"
+        },
+        {
+         "text": ": deletes their folders and WowUp records like WowUp does."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Required dependencies that no other addon needs can be removed along with an addon."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Folders another addon still uses are kept."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "Folders WowUp does not manage can be removed too."
+        }
+       ]
+      },
+      {
+       "kind": "point",
+       "spans": [
+        {
+         "text": "A snapshot is taken first, and "
+        },
+        {
+         "text": "Undo",
+         "style": "strong"
+        },
+        {
+         "text": " puts removed addons back."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "spans": [
+        {
+         "text": "…"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      {
+       "version": "v0.2.0",
+       "date": "2026-09-26",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/decky-wowup/releases/tag/v0.2.0"
+      },
+      {
+       "version": "v0.1.1",
+       "date": "2026-09-26",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/decky-wowup/releases/tag/v0.1.1"
+      },
+      {
+       "version": "v0.1.0",
+       "date": "2026-09-24",
+       "prerelease": false,
+       "page": "https://github.com/bassobr/decky-wowup/releases/tag/v0.1.0"
+      }
+     ],
+     "by_workflow": null,
+     "sha256": "ab6aa56ebc118f23a683842cf59ae1d040577cdbdcabcb7bd096351c630b2134",
+     "digest_published": true,
+     "attested": null,
+     "wanted": null,
+     "status": null,
+     "programs": [],
+     "inside": null,
+     "opened": false,
+     "reader": 1
+    }
+   ],
+   "quality": {
+    "level": "valley",
+    "grade": 0,
+    "rules": [
+     {
+      "id": "fingerprint",
+      "level": "ridge",
+      "area": "security",
+      "weight": 0,
+      "status": "met",
+      "source": "https://github.com/bassobr/decky-wowup/releases/tag/v0.2.0"
+     },
+     {
+      "id": "built",
+      "level": "summit",
+      "area": "security",
+      "weight": 1,
+      "status": "unknown",
+      "source": "https://github.com/bassobr/decky-wowup/releases/tag/v0.2.0"
+     },
+     {
+      "id": "guarded",
+      "level": "summit",
+      "area": "security",
+      "weight": 0,
+      "status": "unknown"
+     },
+     {
+      "id": "current",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 2,
+      "status": "exempt"
+     },
+     {
+      "id": "firmware",
+      "level": "ridge",
+      "area": "compatibility",
+      "weight": 0,
+      "status": "unknown",
+      "source": "https://github.com/bassobr/decky-wowup"
+     },
+     {
+      "id": "stable",
+      "level": "trail",
+      "area": "compatibility",
+      "weight": 1,
+      "status": "met",
+      "value": "v0.2.0",
+      "source": "https://github.com/bassobr/decky-wowup/releases/tag/v0.2.0"
+     },
+     {
+      "id": "reports",
+      "level": "trail",
+      "area": "upkeep",
+      "weight": 1,
+      "status": "unknown"
+     },
+     {
+      "id": "tended",
+      "level": "ridge",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "met",
+      "value": "2026-12-10",
+      "source": "https://github.com/bassobr/decky-wowup/commits"
+     },
+     {
+      "id": "answers",
+      "level": "summit",
+      "area": "upkeep",
+      "weight": 2,
+      "status": "unknown"
+     },
+     {
+      "id": "license",
+      "level": "trail",
+      "area": "openness",
+      "weight": 2,
+      "status": "met",
+      "value": "MIT",
+      "source": "https://github.com/bassobr/decky-wowup"
+     },
+     {
+      "id": "notes",
+      "level": "ridge",
+      "area": "openness",
+      "weight": 1,
+      "status": "met",
+      "value": "v0.2.0",
+      "source": "https://github.com/bassobr/decky-wowup/releases/tag/v0.2.0"
+     }
+    ]
+   },
+   "risks": [],
+   "popularity": {
+    "points": 0,
+    "share": 1,
+    "recent": null,
+    "rising": 0
+   },
+   "upkeep": {
+    "state": "active",
+    "crashes": false
+   },
+   "links": {},
+   "read": "2026-12-27"
+  }
+ ]
+}

@@ -483,6 +483,25 @@ class Archived(unittest.TestCase):
         # A later run that did not try it keeps what was said.
         self.assertEqual(collect.archived([self.SHEET], [], [], {}, {entry["id"]: entry}, "2027-01-02"), [entry])
 
+    def test_the_last_facts_stay_in_the_entry_with_their_pictures(self):
+        last = {"id": SHEET["id"], "files": [{"version": "v2", "date": "2026-12-01"}], "pictures": {"icon": {"file": f"pictures/{SHEET['id']}/icon.webp"}}}
+        entry, = collect.archived([self.SHEET], [self.GONE], [], {SHEET["id"]: last}, {}, "2026-12-30")
+        self.assertEqual(entry["kept"], last)
+        self.assertEqual(collect.archived([self.SHEET], [], [], {}, {entry["id"]: entry}, "2027-01-02"), [entry])
+        with tempfile.TemporaryDirectory() as name:
+            before, out = Path(name, "last"), Path(name, "out")
+            (before / "pictures" / SHEET["id"]).mkdir(parents=True)
+            (before / "pictures" / SHEET["id"] / "icon.webp").write_bytes(b"icon")
+            collect.carry([entry], out, before)
+            self.assertEqual((out / "pictures" / SHEET["id"] / "icon.webp").read_bytes(), b"icon")
+
+    def test_one_archived_without_its_facts_takes_them_back(self):
+        lost = {"id": SHEET["id"], "files": [{"version": "v1", "date": "2026-12-01"}]}
+        old = {SHEET["id"]: {"id": SHEET["id"], "reason": "gone", "since": "2026-12-20"}}
+        with mock.patch.object(collect, "recovered", return_value={SHEET["id"]: lost}):
+            entry, = collect.archived([self.SHEET], [], [], {}, old, "2026-12-30")
+        self.assertEqual((entry["kept"], entry["version"]), (lost, "v1"))
+
     def test_one_that_is_read_again_is_no_longer_archived(self):
         old = {SHEET["id"]: {"id": SHEET["id"], "reason": "gone", "since": "2026-12-20"}}
         self.assertEqual(collect.archived([self.SHEET], [], [{"id": SHEET["id"]}], {}, old, "2026-12-30"), [])

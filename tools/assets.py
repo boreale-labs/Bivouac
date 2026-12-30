@@ -43,7 +43,8 @@ def pictures(index: dict, data: Path, online=lambda path: True) -> list[str]:
     """Each homebrew's pictures cut down to those that are in `data`, and `online`: one that is not there is not shown.
     Their paths."""
     paths = []
-    for app in index["apps"]:
+    # An archived homebrew keeps showing its own.
+    for app in [*index["apps"], *(entry["kept"] for entry in index.get("archived") or [] if entry.get("kept"))]:
         found = app.get("pictures") or {}
         there = lambda one: one and all(re.fullmatch(NAME, one[key]) and (data / one[key]).is_file() and online(one[key])   # noqa: E731
                                         for key in ("file", "small") if key in one)

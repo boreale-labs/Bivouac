@@ -467,6 +467,16 @@ class Site(Building):
         self.assertIn('app/torch/"', (out / "archive" / "index.html").read_text(encoding="utf-8"))
         self.assertNotIn("Torch", (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
 
+    def test_an_archived_homebrew_still_shows_what_was_read_of_it(self):
+        kept = app(id="torch", name="Torch", features=["Shines in the dark"], docs="https://github.com/example/torch/wiki")
+        entry = {"id": "torch", "name": "Torch", "summary": "Lights the way", "category": "system", "purposes": [], "consoles": ["switch"],
+                 "repository": kept["repository"], "reason": "gone", "since": "2026-12-20", "kept": kept}
+        page = (self.build(app(), archived=[entry]) / "app" / "torch" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Shines in the dark", page)
+        self.assertIn(kept["files"][0]["sha256"], page)
+        self.assertNotIn("releases/download", page)
+        self.assertNotIn("torch/wiki", page)
+
     def test_each_mark_of_the_real_sheet_leads_to_its_words(self):
         page = (self.build(self.rated()) / "how" / "index.html").read_text(encoding="utf-8")
         for name in ("words", "quality", "station", "rules", "camp", "steps", "data"):          # Addresses given elsewhere.
