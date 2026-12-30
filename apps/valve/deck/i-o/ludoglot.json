@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ludoglot",
+  "name": "Ludoglot",
+  "summary": "Translates the text on the screen",
+  "category": "overlays",
+  "purposes": [
+    "game-translation"
+  ],
+  "repository": {
+    "id": 1515706353,
+    "name": "facste95/ludoglot"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Ludoglot-*-Steam-Deck-Decky-Loader.zip"
+    }
+  ],
+  "know": "Offline games only, from English. Screen capture can make some SteamOS versions unstable",
+  "reviewed": "2026-12-30"
+}

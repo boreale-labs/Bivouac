@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-opencode-lan",
+  "name": "Decky OpenCode LAN",
+  "summary": "Runs OpenCode Web on the console, to open from a phone on the same network",
+  "category": "network",
+  "repository": {
+    "id": 1512575920,
+    "name": "RCompanyX/decky-opencode-lan"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-opencode-lan-v*.zip"
+    }
+  ],
+  "needs": "OpenCode",
+  "reviewed": "2026-12-30"
+}

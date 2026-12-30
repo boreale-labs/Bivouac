@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "origin-patched-webos",
+  "name": "Origin (patched)",
+  "summary": "Origin for Stremio add-ons, with sharper pictures and better choice of the sound track",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1496840788,
+    "name": "PatrykLan/origin-webos-patched"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.betterstremio.origin_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Unofficial build: the Nuvio sign-in does not work, and there is no built-in TMDB key.",
+  "reviewed": "2026-12-30"
+}

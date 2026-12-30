@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "zencast-humble-learner",
+  "name": "Zencast (humble-learner)",
+  "summary": "Receives videos and photos cast from a phone over DLNA",
+  "category": "streaming",
+  "repository": {
+    "id": 1512049023,
+    "name": "humble-learner/zencast"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "org.zencast.tv-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Based on crazynomad's Zencast, with changes such as a fix for a black screen after the TV is turned off and on",
+  "reviewed": "2026-12-30"
+}

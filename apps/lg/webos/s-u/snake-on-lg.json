@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "snake-on-lg",
+  "name": "Snake on LG",
+  "summary": "Snake with adventure levels and several camera views, inspired by Snake III",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1504732731,
+    "name": "Sam4000der2/snake_on_lg"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "de.local.snakeonlg_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A beta not yet checked on a real TV, says its author. Its interface is in German.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "frame-ktv",
+  "name": "Frame KTV",
+  "summary": "Karaoke from your own server, with phones as microphones",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1512785267,
+    "name": "LeiYi1196/frame-ktv-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "FrameKTV-*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and your own server with Docker, a domain and HTTPS",
+  "know": "Needs Tizen 9 or newer. No songs are included. The interface is in Chinese.",
+  "reviewed": "2026-12-30"
+}

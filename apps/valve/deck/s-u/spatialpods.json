@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "spatialpods",
+  "name": "SpatialPods",
+  "summary": "Virtual surround sound for AirPods and headphones, with head tracking",
+  "category": "system",
+  "purposes": [
+    "bluetooth-audio"
+  ],
+  "repository": {
+    "id": 1512693263,
+    "name": "domainus/decky-spatial-pods"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "SpatialPods-Decky.zip"
+    }
+  ],
+  "needs": "AirPods or other wireless headphones",
+  "know": "Head tracking needs AirPods",
+  "root": true,
+  "reviewed": "2026-12-30"
+}

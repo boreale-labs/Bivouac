@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "homescreen-fveracoechea",
+  "name": "Homescreen",
+  "summary": "A home screen with app shortcuts and a guide to films and series",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1456354030,
+    "name": "fveracoechea/homescreen"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homescreen.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for the LG C3. The release asks its author's server for film data: for your own, build the app with its address",
+  "reviewed": "2026-12-30"
+}

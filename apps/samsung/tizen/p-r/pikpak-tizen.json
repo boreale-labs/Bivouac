@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pikpak-tizen",
+  "name": "PikPak for Tizen",
+  "summary": "Plays the videos of your PikPak cloud drive",
+  "category": "media",
+  "purposes": [
+    "cloud-storage",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1513696864,
+    "name": "titlog/pikpak-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "pikpak-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, a computer or phone to install it from, and a PikPak account",
+  "know": "Needs Tizen 5.0 or newer. PikPak is not available in every region.",
+  "reviewed": "2026-12-30"
+}

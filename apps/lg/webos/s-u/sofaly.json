@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sofaly",
+  "name": "Sofaly",
+  "summary": "Plays films and series from your own Xtream-compatible server",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1450823508,
+    "name": "mohcineyahia/sofaly-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mohcineyahia.sofaly_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Tested on an LG C5 only. It provides no content or subscription",
+  "reviewed": "2026-12-30"
+}

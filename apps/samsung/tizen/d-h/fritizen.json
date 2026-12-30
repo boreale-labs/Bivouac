@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fritizen",
+  "name": "Fritizen",
+  "summary": "Live cable TV and radio from a FRITZ!Box Cable, with programme guide and teletext",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1510594580,
+    "name": "45054/fritizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "fritizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Needs a FRITZ!Box Cable. German interface. Tested on one TV, with Tizen 6.5",
+  "reviewed": "2026-12-30"
+}

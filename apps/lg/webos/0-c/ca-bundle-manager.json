@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ca-bundle-manager",
+  "name": "CA Bundle Manager",
+  "summary": "Updates the certificate authorities the TV trusts, from Mozilla, Chrome or your own file",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1441151173,
+    "name": "alpinesox/lg-homebrew-ca-bundle-updater"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.alpinesox.cabundlemanager.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-30"
+}

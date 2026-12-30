@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "snes-tizen",
+  "name": "SNES Tizen",
+  "summary": "Super Nintendo emulator that also downloads games from addresses you type",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1512819158,
+    "name": "zastrich/snes-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "SnesTizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Its interface is in Portuguese. It needs Tizen 6.5 or newer",
+  "reviewed": "2026-12-30"
+}

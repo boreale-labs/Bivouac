@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "sysdvr-webos",
+  "name": "SysDVR WebOS",
+  "summary": "Shows a Nintendo Switch's picture and sound on the TV over the network",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1380692163,
+    "name": "laurorual/sysdvr-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.laurorual.sysdvrwebos.client_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Beta. Needs webOS 4 or newer and a Switch on the same network running SysDVR or Switch Frame Tap",
+  "reviewed": "2026-12-30"
+}

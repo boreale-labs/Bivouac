@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "afnon-lg",
+  "name": "Afnon LG",
+  "summary": "Home screen around prayer: times, adhan, Quran radio and your apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1431211786,
+    "name": "alequab/afnon-lg"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.afnon.launcher_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "The release has no adhan recordings: the adhan is silent until you add them.",
+  "reviewed": "2026-12-30"
+}

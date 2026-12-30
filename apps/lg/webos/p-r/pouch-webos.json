@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "pouch-webos",
+  "name": "Pouch",
+  "summary": "File manager for USB drives and network folders, which opens ZIP, 7z and TAR archives",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "archive-extractor"
+  ],
+  "repository": {
+    "id": 1508546298,
+    "name": "tolgakurtuluss/pouch-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.pouch_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Version 0.1.1 ran on a real TV. Later versions were not tested on a TV, says its author.",
+  "reviewed": "2026-12-30"
+}

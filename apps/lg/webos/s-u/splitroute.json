@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "splitroute",
+  "name": "SplitRoute",
+  "summary": "Gets around DPI blocking and runs a VPN for the TV, managed from a phone",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1512661378,
+    "name": "sobolevcode/SplitRoute"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.splitroute_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in Russian.",
+  "reviewed": "2026-12-30"
+}

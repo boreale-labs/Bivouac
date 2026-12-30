@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "neondeck",
+  "name": "NeonDeck",
+  "summary": "A console-style home screen with video wallpapers and a homebrew shop",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1474208412,
+    "name": "helldragonpz/neondeck-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.neondeck.setup_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel, and CleanYourTV set as its home screen",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Tested on one TV, the LG 55UR73003LA with webOS 25. It needs a 64-bit kernel and Node 16.20 or later",
+  "reviewed": "2026-12-30"
+}

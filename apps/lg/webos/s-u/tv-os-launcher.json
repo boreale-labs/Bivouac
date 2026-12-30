@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tv-os-launcher",
+  "name": "TV OS",
+  "summary": "Calm home screen with your apps, a live background and the weather",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1484196995,
+    "name": "RishvanthAmsaraj/TVOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "TV.OS.for.LG.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "TV.OS.for.Samsung.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

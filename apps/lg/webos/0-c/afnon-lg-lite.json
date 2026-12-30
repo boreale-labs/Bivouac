@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "afnon-lg-lite",
+  "name": "Afnon LG Lite",
+  "summary": "Shows the prayer times and the Qibla, plays the adhan and Quran radio",
+  "category": "media",
+  "repository": {
+    "id": 1429751467,
+    "name": "alequab/afnon-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.afnon.lg_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

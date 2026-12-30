@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "hd-tv-menu",
+  "name": "HD TV Menu",
+  "summary": "Game-style menu that opens the TV's streaming apps",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1513761246,
+    "name": "SebastianKarpeta/hd-tv-menu"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "HackerDungeonTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Made for a TV with Tizen 5.5. Its list of apps is fixed, with services used in Poland.",
+  "reviewed": "2026-12-30"
+}

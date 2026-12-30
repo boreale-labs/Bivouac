@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vesper",
+  "name": "Vesper",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1515326883,
+    "name": "mountaincastle47/Vesper"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mountaincastle47.vesper_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "For webOS 6 or newer",
+  "reviewed": "2026-12-30"
+}

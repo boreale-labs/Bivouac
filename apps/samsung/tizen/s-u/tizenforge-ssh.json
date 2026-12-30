@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tizenforge-ssh",
+  "name": "TizenForge SSH",
+  "summary": "SSH server with SFTP for the TV",
+  "category": "network",
+  "purposes": [
+    "remote-shell",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1506638127,
+    "name": "TizenForge/sshd"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.sshd.user.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a Linux computer with the TizenForge CLI",
+  "know": "The release has a second file, SSH (Root), for rooted TVs.",
+  "reviewed": "2026-12-30"
+}

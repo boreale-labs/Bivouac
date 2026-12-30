@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "tater-tube-retro",
+  "name": "Tater Tube Retro",
+  "summary": "Plays the shows, music, live TV and games of your Tater Tube Server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1274816449,
+    "name": "TaterTotterson/Tater-Tube-Retro"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Tater-Tube-Retro-*-xbox.zip",
+      "kind": "xbe"
+    },
+    {
+      "console": "xbox360",
+      "file": "Tater-Tube-Retro-*-xbox360.xex",
+      "kind": "xex"
+    }
+  ],
+  "needs": "A Tater Tube Server on a computer or a NAS",
+  "warns": [
+    "copies",
+    "sources"
+  ],
+  "reviewed": "2026-12-30"
+}

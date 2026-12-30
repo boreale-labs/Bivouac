@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-xess",
+  "name": "decky-xess",
+  "summary": "Runs XeSS on the XMX units of Intel Xe2 and Xe3 graphics, game by game",
+  "category": "mods",
+  "repository": {
+    "id": 1504595467,
+    "name": "Mezigore/decky-xess"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-xess.zip"
+    }
+  ],
+  "needs": "An Intel Xe2 or Xe3 GPU, and Bazzite",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Early version, tested on one device only",
+  "reviewed": "2026-12-30"
+}

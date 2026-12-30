@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "usbdsec-multi",
+  "name": "usbdsec-multi",
+  "summary": "Lets several unapproved USB controllers play at the same time",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1502340223,
+    "name": "manoel0810/usbdsec-multi"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "UsbdMultiPatch.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "Dashlaunch",
+  "know": "The fix for several controllers is for the retail 17559 kernel only",
+  "reviewed": "2026-12-30"
+}

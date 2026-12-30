@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tvclean",
+  "name": "Nettoyeur TV",
+  "summary": "Shows memory, processor and storage use, closes apps and empties some caches",
+  "category": "system",
+  "purposes": [
+    "system-monitor",
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1516290026,
+    "name": "GSM100411/tvclean"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "fr.tvclean.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in French. Tested on one TV, with webOS 5.6.2",
+  "reviewed": "2026-12-30"
+}

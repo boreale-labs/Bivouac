@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "deambient-music",
+  "name": "DeAmbient Music",
+  "summary": "Shows art, photos and videos, with the track playing on your Music Assistant",
+  "category": "media",
+  "purposes": [
+    "screensaver",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1510269401,
+    "name": "Carlgpgames/DeAmbient-Music"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "DeAmbient-Music-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

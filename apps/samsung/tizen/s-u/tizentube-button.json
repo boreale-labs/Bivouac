@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizentube-button",
+  "name": "TizenTube Button",
+  "summary": "Makes the remote's YouTube button open TizenTube, without root",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1508969693,
+    "name": "Pranay-a-1/tizentube-button"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenTubeButton.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, a computer to install it from, and TizenTube",
+  "know": "Its author used a Partner certificate, and tested it on one Samsung monitor.",
+  "reviewed": "2026-12-30"
+}

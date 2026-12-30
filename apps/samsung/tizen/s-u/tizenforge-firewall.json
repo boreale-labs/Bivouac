@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizenforge-firewall",
+  "name": "TizenForge Firewall",
+  "summary": "Chooses which apps of the TV can connect to the internet",
+  "category": "network",
+  "purposes": [
+    "tv-privacy"
+  ],
+  "repository": {
+    "id": 1506638190,
+    "name": "TizenForge/firewall"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.firewall.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "A rooted TV, and a Linux computer with the TizenForge CLI",
+  "know": "It filters outgoing traffic only, and starts switched off.",
+  "reviewed": "2026-12-30"
+}

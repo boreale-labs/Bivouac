@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-mod-manager",
+  "name": "Decky Mod Manager",
+  "summary": "Installs and removes mods of installed games, with uploads from another device",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1512117575,
+    "name": "renyumeng1/decky-mod-manager"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-mod-manager.zip"
+    }
+  ],
+  "know": "Its interface is in Chinese",
+  "reviewed": "2026-12-30"
+}

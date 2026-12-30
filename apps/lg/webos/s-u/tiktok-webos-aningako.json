@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tiktok-webos-aningako",
+  "name": "TikTok (unofficial)",
+  "summary": "TikTok client",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1461092628,
+    "name": "aningako/tiktok-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homebrew.tiktok_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

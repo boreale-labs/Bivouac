@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "oda-tizen",
+  "name": "Oda",
+  "summary": "Home screen and screensaver with your photos, music, weather and shortcuts",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1504775430,
+    "name": "dx616b/Oda"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Oda-[1-9].*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

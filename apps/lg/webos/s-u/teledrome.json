@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "teledrome",
+  "name": "Teledrome",
+  "summary": "Plays the music and radio of your Navidrome server",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1478896444,
+    "name": "TheoGal/teledrome"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.theogal.teledrome_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs Navidrome 0.65.0 or newer.",
+  "reviewed": "2026-12-30"
+}

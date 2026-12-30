@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "isle-webos",
+  "name": "LEGO Island for webOS",
+  "summary": "Plays LEGO Island with its own code rebuilt for the TV, from your own files",
+  "category": "games",
+  "repository": {
+    "id": 1516685053,
+    "name": "tolgakurtuluss/isle-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.isle_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, a computer to install it from, and your own copy of LEGO Island 1.1 (English)",
+  "warns": [
+    "game"
+  ],
+  "know": "A test build, tried only on a webOS 5 TV.",
+  "reviewed": "2026-12-30"
+}

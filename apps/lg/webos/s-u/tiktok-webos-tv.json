@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tiktok-webos-tv",
+  "name": "TikTok for LG webOS TV",
+  "summary": "Opens TikTok's website full screen on the TV",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1466938363,
+    "name": "dor2500/tiktok-webos-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.dorp.tiktok.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

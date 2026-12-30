@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "notflix-webos",
+  "name": "Notflix",
+  "summary": "Plays films and series through your Stremio add-ons and media servers",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1511645938,
+    "name": "passshare7-art/notflix-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Notflix-webOS-v*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Made for webOS 25.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nexora-radio",
+  "name": "Nexora Radio",
+  "summary": "Plays internet radio stations from every country",
+  "category": "media",
+  "purposes": [
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1498968884,
+    "name": "nexoraDV/nexora-radio"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.nexora.radio_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "A public beta. So far the only real TV it has been used on is an LG G4 with webOS 26.",
+  "reviewed": "2026-12-30"
+}

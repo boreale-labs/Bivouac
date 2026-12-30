@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "perfectdark-webos",
+  "name": "Perfect Dark for webOS",
+  "summary": "Plays Perfect Dark with its own code rebuilt for the TV, from your own ROM",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1516685966,
+    "name": "tolgakurtuluss/perfectdark-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.perfectdark_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, a computer to install it from, and your own US Perfect Dark ROM (version 1.1)",
+  "warns": [
+    "game"
+  ],
+  "know": "A test build, tried on one TV with webOS 5. A gamepad is recommended.",
+  "reviewed": "2026-12-30"
+}

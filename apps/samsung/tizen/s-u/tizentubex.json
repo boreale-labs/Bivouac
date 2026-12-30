@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizentubex",
+  "name": "TizenTubeX",
+  "summary": "YouTube without ads, with SponsorBlock and a sleep timer",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1481600308,
+    "name": "REFFIXX/TizenTubeX"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenTubeXCobalt.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For Samsung TVs with Tizen 6 to 10.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "famelack-tv",
+  "name": "Famelack TV",
+  "summary": "Unofficial client for Famelack's public live TV channels and radio stations",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1513114793,
+    "name": "nathanigor/famelack-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "FamelackTV.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "channels"
+  ],
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "youtube-ultra",
+  "name": "YouTube Ultra",
+  "summary": "Native YouTube app with its own layouts, downloads and SponsorBlock",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1513555485,
+    "name": "dancikb/YouTube-Ultra"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.dancikb.ultra_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs webOS 4 or newer.",
+  "reviewed": "2026-12-30"
+}

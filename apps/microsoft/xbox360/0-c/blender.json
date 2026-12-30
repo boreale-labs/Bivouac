@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "blender",
+  "name": "Blender 2.26",
+  "summary": "3D modelling and rendering, a port of Blender 2.26 without Python",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1513010835,
+    "name": "LeonHard0s/blender-2.26-xbox360-ps3"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "blender360.xex",
+      "kind": "xex"
+    },
+    {
+      "console": "ps3",
+      "file": "blender-ps3.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "On a PS3, PS3HEN or a custom firmware",
+  "know": "A beta: saving is untested, and on a real PS3 the keyboard and rendering are not confirmed",
+  "reviewed": "2026-12-30"
+}

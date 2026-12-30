@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "xb-diskbench",
+  "name": "XB DiskBench",
+  "summary": "Measures the speed of the drive, the file cache and kernel memory",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1516832999,
+    "name": "dust08-create/xb-diskbench"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "default.xbe",
+      "kind": "xbe"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

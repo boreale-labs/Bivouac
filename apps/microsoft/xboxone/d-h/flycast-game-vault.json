@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "flycast-game-vault",
+  "name": "Flycast for Game Vault",
+  "summary": "Dreamcast and arcade emulator, built on Flycast",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast",
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1449922103,
+    "name": "skitzellez/Flycast-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "FlycastForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "know": "Made for Xbox Series X|S, as the emulator of the Game Vault launcher",
+  "reviewed": "2026-12-30"
+}

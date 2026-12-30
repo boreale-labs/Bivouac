@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "palco-receiver",
+  "name": "Palco LouvorJA",
+  "summary": "Shows on the TV what the PIANO LouvorJA app projects",
+  "category": "streaming",
+  "repository": {
+    "id": 1337803156,
+    "name": "Piano-Louvor-JA/palco-receiver"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "com.piano.louvorja.palco_*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "It needs the PIANO LouvorJA app on a phone or a computer.",
+  "reviewed": "2026-12-30"
+}

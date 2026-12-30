@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lisinho-tv",
+  "name": "Lisinho TV",
+  "summary": "A home screen with weather, popular films, sports scores, news and your apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1489094335,
+    "name": "littlerogger/lisinho-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.lisinho.lg_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Its interface is in Portuguese. Taking over the Home button needs a rooted TV with Home Chooser",
+  "reviewed": "2026-12-30"
+}

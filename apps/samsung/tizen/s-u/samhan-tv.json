@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "samhan-tv",
+  "name": "Samhan TV",
+  "summary": "Sadu-style home screen with prayer times, weather, football matches and cameras",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1496260558,
+    "name": "algnaas20/sdu"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "sdu-*.wgt",
+      "kind": "wgt"
+    },
+    {
+      "console": "webos",
+      "file": "sdu-lg-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The LG version is an app, not the Home screen, and has never been tried on a real LG TV",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "remove-decky-warnings",
+  "name": "Remove Decky Warnings",
+  "summary": "Skips Decky Loader's warnings before installing third-party plugins or a custom store",
+  "category": "system",
+  "repository": {
+    "id": 1440346296,
+    "name": "JDLKMR/Remove-Decky-Warnings"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Remove-Decky-Warnings.zip"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

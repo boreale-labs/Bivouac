@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "xkeen-ui-webos",
+  "name": "XKeen webOS",
+  "summary": "Controls XKeen on a Keenetic router: cores, proxy groups, ping and logs",
+  "category": "network",
+  "repository": {
+    "id": 1515901836,
+    "name": "Skmlnv/XKeen-UI-webOS"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.xkeenui.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs XKeen UI on the router. The router's address is written in the code: change it and rebuild if yours differs.",
+  "reviewed": "2026-12-30"
+}

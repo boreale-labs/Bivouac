@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "elegantframe",
+  "name": "ElegantFrame",
+  "summary": "Home screen for The Frame TVs, with a clock, lunar calendar, weather and your apps",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1511990779,
+    "name": "alfrededison/ElegantFrame"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "ElegantFrame-*[0-9].wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

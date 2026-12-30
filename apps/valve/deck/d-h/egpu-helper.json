@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "egpu-helper",
+  "name": "eGPU Helper",
+  "summary": "Shows the state of an AMD external graphics card and restarts the game session",
+  "category": "system",
+  "repository": {
+    "id": 1372517011,
+    "name": "M15t/decky-egpu-helper"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-egpu-helper.zip"
+    }
+  ],
+  "needs": "An AMD external graphics card: RX 6600, 6800, 6900 XT or 9070",
+  "know": "Restarting the session can close games and restart Steam: save first",
+  "reviewed": "2026-12-30"
+}

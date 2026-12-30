@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hdr-manager",
+  "name": "HDR Manager",
+  "summary": "Remembers HDR on or off for each game",
+  "category": "system",
+  "purposes": [
+    "screen-colours"
+  ],
+  "repository": {
+    "id": 1515823011,
+    "name": "jdobes/decky-hdr-manager"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-hdr-manager.zip"
+    }
+  ],
+  "needs": "An external HDR screen",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "bazar-tv",
+  "name": "Bazar TV",
+  "summary": "Installs and updates homebrew from many repositories, on the TV or from a phone",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1510380997,
+    "name": "JoseKill09/bazar-tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "bazar-tv.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Made for webOS 26; webOS 22 to 25 are still being tested. Some apps in its catalogue need a rooted TV",
+  "reviewed": "2026-12-30"
+}

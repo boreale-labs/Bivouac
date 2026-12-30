@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "family-hub",
+  "name": "Family Hub",
+  "summary": "Home screen with photos, weather, reminders and an AI assistant for the family",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1516707028,
+    "name": "tuansun/tizen-family-hub"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TramGiaDinh_v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The interface is in Vietnamese. The assistant needs your own Gemini API key.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "lgtv-video-screensaver",
+  "name": "Video Screensaver",
+  "summary": "Plays your own videos from a USB drive as the TV's screen saver",
+  "category": "system",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1515412265,
+    "name": "kwanLeeFrmVi/lgtv-video-screensaver"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.kwanleefrmvi.videoscreensaver_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Tested on one TV only, with webOS 6.5.3. It runs as root, and each video needs an audio track",
+  "reviewed": "2026-12-30"
+}

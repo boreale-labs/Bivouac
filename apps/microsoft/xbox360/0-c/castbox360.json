@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "castbox360",
+  "name": "CastBox360",
+  "summary": "Shows the screen of a phone or computer, or one video, on the console",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1512603257,
+    "name": "underplayer100/CastBox360"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "CastBox360-xbox.zip",
+      "kind": "xex"
+    }
+  ],
+  "needs": "An Android phone, or a computer with Chrome, Edge or Opera",
+  "reviewed": "2026-12-30"
+}

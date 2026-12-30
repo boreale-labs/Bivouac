@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "roomdeck-music-tv",
+  "name": "RoomDeck Music TV",
+  "summary": "Plays YouTube Music on the TV, through its companion app on an Android phone",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1510514023,
+    "name": "zzu6404-crypto/roomdeck-music"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "RoomDeck-Music-TV-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, a computer to install it from, and its app on an Android phone",
+  "know": "Its interface is in German",
+  "reviewed": "2026-12-30"
+}

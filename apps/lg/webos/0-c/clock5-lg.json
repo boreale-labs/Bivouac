@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "clock5-lg",
+  "name": "Clock5 for LG TV",
+  "summary": "Full-screen clock made to spare OLED screens, with holidays in English, German and Polish",
+  "category": "themes",
+  "purposes": [
+    "screensaver",
+    "clocks"
+  ],
+  "repository": {
+    "id": 1511625674,
+    "name": "ostrowto/lg-tv-clock5"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.antigravity.clock5lgtv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

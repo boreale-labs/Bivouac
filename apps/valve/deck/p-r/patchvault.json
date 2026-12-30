@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "patchvault",
+  "name": "PatchVault",
+  "summary": "Finds, installs and removes patches of Steam games, many of them adult ones",
+  "category": "mods",
+  "purposes": [
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1514185099,
+    "name": "domainus/PatchVault"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "PatchVault-decky.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "Its patches are for adult (18+) content of games you own",
+  "reviewed": "2026-12-30"
+}

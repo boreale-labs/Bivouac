@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "f1tv-webos-arnoldderuiter",
+  "name": "F1 TV",
+  "summary": "Opens F1 TV full screen and can fill in your sign-in",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1343546940,
+    "name": "ArnoldDeRuiter/f1tv-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "nl.arnolderuiter.f1tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs your own F1 TV subscription.",
+  "reviewed": "2026-12-30"
+}

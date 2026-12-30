@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "replay-chat",
+  "name": "Replay Chat",
+  "summary": "Plays past Twitch streams with their chat replayed in step",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1514234013,
+    "name": "Medbrat4669/twitch-replay-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.local.vodchat_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Alpha version, tested on one TV. Its interface is in Russian",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "devilutionx-webos",
+  "name": "DevilutionX for webOS",
+  "summary": "Diablo and Hellfire on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1516690971,
+    "name": "tolgakurtuluss/devilutionx-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tk.devilutionx_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, a computer to install it from, and Diablo's files, full or shareware",
+  "warns": [
+    "game"
+  ],
+  "know": "An early test build, tried on one TV with webOS 5.",
+  "reviewed": "2026-12-30"
+}

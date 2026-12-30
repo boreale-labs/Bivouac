@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nnbuild-webos",
+  "name": "NNBuild for webOS",
+  "summary": "Duke Nukem 3D with online matches, on the NNBuild engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1503785019,
+    "name": "RF1705/webos-duke3d"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.rf1705.nnbuild_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, a computer to install it from, and your own copy of Duke Nukem 3D",
+  "warns": [
+    "game"
+  ],
+  "know": "Tested on one rooted TV. Other TV models and installs in Developer Mode still need testing.",
+  "reviewed": "2026-12-30"
+}

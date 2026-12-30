@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "settle-rust",
+  "name": "Settle Rust",
+  "summary": "Native home screen with a dock, weather, and films and series to discover",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1494481214,
+    "name": "d0null/settle-rust"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "SettleRs01-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For Tizen 8, 9 and 10. Making it the Home screen needs Vetro",
+  "reviewed": "2026-12-30"
+}

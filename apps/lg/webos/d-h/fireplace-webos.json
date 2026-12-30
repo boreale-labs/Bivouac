@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "fireplace-webos",
+  "name": "Fireplace",
+  "summary": "Plays a full-screen fireplace video from YouTube, looping",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1505461014,
+    "name": "pabsi/lg-webos-fireplace"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.fireplace.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The video comes from YouTube and may show ads.",
+  "reviewed": "2026-12-30"
+}

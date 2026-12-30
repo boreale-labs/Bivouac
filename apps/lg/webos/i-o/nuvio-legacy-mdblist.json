@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "nuvio-legacy-mdblist",
+  "name": "Nuvio Legacy with MDBList",
+  "summary": "Nuvio in a native app, with playback tracked on MDBList",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1410897490,
+    "name": "Rukeru/nuvio-native-legacy-mdblist"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "space.nuvio.native.legacy_*_mdblist_arm.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Nuvio-*-MDBList-Tizen8-unsigned.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "The Samsung file is for Tizen 8 and is not signed: sign it for your TV.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "xbox-wireless-helper",
+  "name": "Xbox Wireless Helper",
+  "summary": "Resets the Xbox Wireless Adapter after sleep and lets a controller wake the console",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers"
+  ],
+  "repository": {
+    "id": 1403708790,
+    "name": "m2aadhil/decky-xbox-wireless-helper"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-xbox-wireless-helper.zip"
+    }
+  ],
+  "needs": "An Xbox Wireless Adapter",
+  "root": true,
+  "reviewed": "2026-12-30"
+}

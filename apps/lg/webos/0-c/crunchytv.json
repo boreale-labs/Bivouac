@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "crunchytv",
+  "name": "CrunchyTV",
+  "summary": "Unofficial Crunchyroll client, for your own account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1510457966,
+    "name": "highparadox/CrunchyTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.crunchytv.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for webOS 25 and newer. It needs a Crunchyroll account",
+  "reviewed": "2026-12-30"
+}

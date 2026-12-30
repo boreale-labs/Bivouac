@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "decky-add-dict",
+  "name": "Decky Add-Dict",
+  "summary": "Adds a microphone key to Steam's keyboard, for dictation without internet",
+  "category": "system",
+  "repository": {
+    "id": 1506591131,
+    "name": "gtoast/decky-add-dict"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-add-dict.zip"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

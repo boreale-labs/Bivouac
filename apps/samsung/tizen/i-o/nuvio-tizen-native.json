@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nuvio-tizen-native",
+  "name": "Nuvio TV for Tizen (native)",
+  "summary": "Plays films and series from the Stremio add-ons you add, in a native app",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1502512306,
+    "name": "jeangraff30/nuvio-tizen-samsung"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "com.nuvio.tv.tizen-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Only for Tizen 9 and 10",
+  "reviewed": "2026-12-30"
+}

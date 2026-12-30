@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "plumber-buttons",
+  "name": "Plumber Buttons",
+  "summary": "Remaps the special buttons of handheld consoles, through InputPlumber",
+  "category": "controllers",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1515702640,
+    "name": "fmenezes/decky-plumber-buttons"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-plumber-buttons.zip"
+    }
+  ],
+  "needs": "InputPlumber",
+  "root": true,
+  "reviewed": "2026-12-30"
+}

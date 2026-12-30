@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "xone-driver-manager-riesi",
+  "name": "Xone Driver Manager",
+  "summary": "Installs the drivers of Xbox controllers, xpadneo for Bluetooth included",
+  "category": "controllers",
+  "repository": {
+    "id": 1438713982,
+    "name": "Riesi/xone-decky-plugin"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "xone-driver-manager-v*.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-30"
+}

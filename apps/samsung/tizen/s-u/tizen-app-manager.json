@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizen-app-manager",
+  "name": "Tizen App Manager",
+  "summary": "Installs, updates and removes apps from GitHub releases, a USB stick or your phone's browser",
+  "category": "stores",
+  "purposes": [
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1180246021,
+    "name": "KrX3D/TizenAppManager"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenAppManager.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The first install goes through its desktop version, on a computer or an Android phone.",
+  "reviewed": "2026-12-30"
+}

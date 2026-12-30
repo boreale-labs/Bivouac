@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openbor-game-vault",
+  "name": "Game Vault: OpenBOR",
+  "summary": "Plays the street-fighting games made with OpenBOR",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1444963695,
+    "name": "skitzellez/OpenBOR-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "OpenBORForGameVault_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "needs": "Game Vault",
+  "know": "Made for Xbox Series X|S, as the emulator of the Game Vault launcher",
+  "reviewed": "2026-12-30"
+}

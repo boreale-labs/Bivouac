@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "live-tv-markysmarky",
+  "name": "Live TV",
+  "summary": "Live TV channels from the iptv-org lists and radio stations, made for the remote",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1504839199,
+    "name": "MarkySmarky/live-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "LiveTV.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "channels"
+  ],
+  "know": "Made for webOS 5 or newer; webOS 4 is experimental and not yet tried on a real TV",
+  "reviewed": "2026-12-30"
+}

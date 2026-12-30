@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "netbird-webos",
+  "name": "NetBird Manager",
+  "summary": "Connects the TV to a NetBird network, with its devices and exit nodes",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1504535417,
+    "name": "Valnjes/LG-WebOS-NetBird"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.netbird.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "reviewed": "2026-12-30"
+}

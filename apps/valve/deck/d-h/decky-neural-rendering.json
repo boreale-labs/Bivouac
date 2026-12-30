@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-neural-rendering",
+  "name": "Decky Neural Rendering",
+  "summary": "Adds DLSS 5 Neural Rendering to games on Radeon RX 9000 graphics cards",
+  "category": "mods",
+  "repository": {
+    "id": 1512595559,
+    "name": "5vi5t/decky-neural-rendering"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-neural-rendering-v*.zip"
+    }
+  ],
+  "needs": "An AMD Radeon RX 9000 graphics card",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Not for the Steam Deck or the Steam Machine. Never use it in online games or with anti-cheat",
+  "reviewed": "2026-12-30"
+}

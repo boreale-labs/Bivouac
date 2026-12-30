@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "youtube-webos-nicholasbly",
+  "name": "youtube-webos (NicholasBly)",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 990910034,
+    "name": "NicholasBly/youtube-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "webOS 1 and 2 are not supported. Uninstall the official YouTube app first.",
+  "reviewed": "2026-12-30"
+}

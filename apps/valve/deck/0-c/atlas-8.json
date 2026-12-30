@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "atlas-8",
+  "name": "Atlas 8",
+  "summary": "Controls the fans, lights and vibration of the Acer Predator Atlas 8",
+  "category": "system",
+  "purposes": [
+    "fan-control",
+    "console-lights"
+  ],
+  "repository": {
+    "id": 1512594890,
+    "name": "Mezigore/decky-atlas8"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-atlas8-*.zip"
+    }
+  ],
+  "needs": "An Acer Predator Atlas 8",
+  "know": "Fan control needs a kernel that stock systems do not have yet",
+  "root": true,
+  "reviewed": "2026-12-30"
+}

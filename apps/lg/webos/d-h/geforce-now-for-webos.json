@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "geforce-now-for-webos",
+  "name": "GFN for webOS",
+  "summary": "Plays GeForce NOW on older LG TVs that lack the official app",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1515823160,
+    "name": "jongstra/geforce-now-for-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "GFN-webOS.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Needs a GeForce NOW account and a controller. webOS 4 or newer, tested on the LG C9 of 2019",
+  "reviewed": "2026-12-30"
+}

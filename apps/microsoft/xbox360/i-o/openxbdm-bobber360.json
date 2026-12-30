@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openxbdm-bobber360",
+  "name": "OpenXBDM (bobber360)",
+  "summary": "Debug monitor plugin that lets a computer watch the console's load, memory and temperatures",
+  "category": "system",
+  "purposes": [
+    "debugger",
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1509993834,
+    "name": "bobber360/OpenXBDM"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "xbdm.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "DashLaunch, to load the plugin",
+  "know": "Not for JRPC2. XBDM has no password: anyone on your network can read and write the console's files and memory",
+  "reviewed": "2026-12-30"
+}

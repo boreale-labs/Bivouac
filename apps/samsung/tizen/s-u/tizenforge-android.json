@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tizenforge-android",
+  "name": "Android Translation Layer for Tizen",
+  "summary": "Runs Android TV apps on a Samsung TV",
+  "category": "system",
+  "repository": {
+    "id": 1506637911,
+    "name": "TizenForge/android-translation-layer"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.atl.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a Linux computer with the TizenForge CLI",
+  "know": "Apps that need Google Play Services, or only have 64-bit code, do not work.",
+  "reviewed": "2026-12-30"
+}

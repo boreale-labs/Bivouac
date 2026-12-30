@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nuvio-dr",
+  "name": "Nuvio DR",
+  "summary": "Plays films and series from the Stremio add-ons its user adds",
+  "category": "streaming",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1495924170,
+    "name": "Dfroberts86/nuvio-dr-xbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "NuvioXbox_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-30"
+}
