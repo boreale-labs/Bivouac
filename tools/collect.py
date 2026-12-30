@@ -442,7 +442,7 @@ def previous(folder: Path | None, name: str = "index.json", field: str = "apps")
         data = json.loads((folder / name).read_text(encoding="utf-8")) if folder else {}
     except (OSError, ValueError):
         return {}
-    return {entry["id"]: entry for entry in data[field]} if data.get("schema") == SCHEMA else {}
+    return {entry["id"]: entry for entry in data.get(field, [])} if data.get("schema") == SCHEMA else {}    # A key added since is not there yet.
 
 
 def whole(folder: Path | None) -> dict:
