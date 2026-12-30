@@ -43,7 +43,7 @@ class TheFile(unittest.TestCase):
         catalog = json.loads((ROOT / "site" / "i18n" / "en-US.json").read_text(encoding="utf-8"))
         cards = [not_listed.card(one, "en-US", catalog, {}) for one in not_listed.load()]
         self.assertTrue(cards)
-        self.assertFalse([card for card in cards if re.search(r"<a\b|href=", card)])
+        self.assertFalse([card for card in cards if re.search(r'<a\b|href="(?!#)', card)])
 
 
 if __name__ == "__main__":

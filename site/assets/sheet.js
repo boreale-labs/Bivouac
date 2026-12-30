@@ -75,7 +75,7 @@
     add(".keep", keep, (part) => actions.append(part));
     add(".figures", numbers, (part) => (document.querySelector(".sheet-get .files") ?? actions).after(part));
     add(".compare-from", compare, (part) => actions.parentElement.append(part));
-    add("#shots", shots, (part) => document.querySelector("#main").prepend(part));
+    add("#shots, .no-shot", shots, (part) => (document.querySelector(".sheet-media") ?? document.querySelector("#main")).prepend(part));
     add(".at-hand", hand, (part) => atHand(part, actions));
     document.body.dataset.whole = "";
     const inside = made(told(sheet.rest, words, known));
