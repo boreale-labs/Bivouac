@@ -24,8 +24,9 @@ def part(app: dict, place: dict | None, catalog: dict, above: str = "") -> str:
     wanted = {"term": f"app/{app['id']}", "repo": place["repo"], "category": place["category"], "name": place["name"],
               "owner": owner(app).lower(), "count": catalog["com_count"], "none": catalog["com_none"], "down": catalog["com_down"]}
     data = " ".join(f'data-{key}="{attribute(value)}"' for key, value in wanted.items())
-    said = f'{above}<div class="talk" {data}></div><p class="talk-how">{catalog["com_how"]} <a href="{link(f"{GITHUB}/discussions")}">{catalog["com_github"]}</a></p>'
-    return fold("comments", catalog["com_title"], said, "<span data-talk-count></span>", f'<p>{catalog["com_text"]}</p>', opened=True)
+    said = f'{above}<div class="talk" {data}></div><p class="talk-how">{catalog["likes_how"]} {catalog["com_how"]} <a href="{link(f"{GITHUB}/discussions")}">{catalog["com_github"]}</a></p>'
+    gist = f'<span data-likes="{attribute(app["id"])}" data-word="{attribute(catalog["likes_count"])}"></span> <span data-talk-count></span>'
+    return fold("comments", catalog["com_title"], said, gist, f'<p>{catalog["com_text"]}</p>', opened=True)
 
 
 def looks(assets: Path, apps: list, catalogs: dict) -> None:

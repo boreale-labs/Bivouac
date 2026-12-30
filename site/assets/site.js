@@ -387,7 +387,8 @@
     const matching = apps.filter((app) => fits(app, now) && (!place || place.has(app.id)));
     const shown = new Set(matching.filter((app) => !now.category || app.category === now.category));
     const order = { name: (a, b) => a.name.localeCompare(b.name, lang), date: (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.index - b.index),
-      level: (a, b) => b.grade - a.grade || a.index - b.index, least: (a, b) => a.depth - b.depth || a.index - b.index, rising: (a, b) => b.rising - a.rising || a.index - b.index }[now.sort]
+      level: (a, b) => b.grade - a.grade || a.index - b.index, least: (a, b) => a.depth - b.depth || a.index - b.index, rising: (a, b) => b.rising - a.rising || a.index - b.index,
+      likes: (a, b) => (window.likes?.of(b.id) ?? 0) - (window.likes?.of(a.id) ?? 0) || a.index - b.index }[now.sort]
       ?? (place ? (a, b) => place.get(a.id) - place.get(b.id) : (a, b) => a.index - b.index);
     // The first ones, then all: several hundred rows are heavy for a phone.
     list.replaceChildren(...[...shown].sort(order).slice(0, most).map(rowOf));
@@ -426,6 +427,9 @@
       if (field) field.value = [...field.options].some((one) => one.value === query.get(name)) ? query.get(name) : "";
     }
   }
+
+  // The recommendations may come after the list was sorted by them (likes.js).
+  document.addEventListener("likes", () => { if (filters.elements.sort.value === "likes") update(); });
 
   // The grade, what it changes and the order wait behind a button: the list comes first.
   const refine = filters.querySelector(".refine");

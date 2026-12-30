@@ -93,8 +93,9 @@ def counted(errors: list) -> list:
     return [error for error in errors if not (error.endswith("no Umami tracker (assets/umami.js)") and re.match(r"([\w-]+/)?(app|author)/", error))]
 
 
-# A sheet also reads the answers of "Works for me" (assets/works.js): that host, on a sheet, and nothing more.
-ANSWERED = re.compile(rf"^([\w-]+/)?app/\S*( \(whole\))?: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(works_page.HOST)}, not ")
+# A sheet also reads the answers of "Works for me" (assets/works.js), and a sheet and a list the recommendations
+# (assets/likes.js): that host, there, and nothing more.
+ANSWERED = re.compile(rf"^([\w-]+/)?(app/\S*( \(whole\))?|apps/[\w-]+/index\.html): its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(works_page.HOST)}, not ")
 
 
 def answered(errors: list) -> list:

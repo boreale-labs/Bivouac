@@ -22,7 +22,7 @@ An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U, Wi
 
 The site can also [read your console's memory card](https://bivouac.boreale.dev/card/), a Switch's, a Wii U's, a Wii's, a 3DS's or a PSP's: it says which homebrews are on it, which are behind and what can replace those left alone. The browser reads the card by itself, and nothing of it is sent.
 
-Each sheet has its comments, kept in this repository's [Discussions](https://github.com/boreale-labs/Bivouac/discussions): read on the sheet without an account, written there with a GitHub one, the homebrew's author marked as such ([how](site/README.md#comments)). A sheet also counts what visitors say of their own try, console by console and version by version ([Works for me](site/README.md#works-for-me)); it is not part of the grade.
+Each sheet has its comments, kept in this repository's [Discussions](https://github.com/boreale-labs/Bivouac/discussions): read on the sheet without an account, written there with a GitHub one, the homebrew's author marked as such. A 👍 above them recommends the homebrew: lists show the count and can be sorted by it, and it changes no grade ([how](site/README.md#recommendations)). A sheet also counts what visitors say of their own try, console by console and version by version ([Works for me](site/README.md#works-for-me)); it is not part of the grade.
 
 ## Use the data
 

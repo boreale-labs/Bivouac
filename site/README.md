@@ -211,6 +211,16 @@ A sheet's comments are a discussion of Bivouac's repository, shown on the sheet 
 - **To turn it on**: the repository's Discussions (Settings › General › Features), the category, and the [giscus app](https://github.com/apps/giscus) installed on this repository alone; then publish the site.
 - **Moderation** is done on GitHub, on the discussion: what is hidden or deleted leaves the sheet at once.
 
+## Recommendations
+
+A visitor recommends a homebrew with the 👍 above its sheet's [comments](#comments): a GitHub reaction on the discussion `app/<id>`, which giscus opens at the first one. None is opened in advance and there is no other category.
+
+- **The count** shows on the rows of a console's list and at the head of a sheet's comments; « Most recommended » sorts a list by it, the usual order between equals. A homebrew with none shows nothing: it is not a low mark.
+- **It counts in no grade** ([rules](../docs/rules.md)) and in no other order: a reaction is easy to give many times over, with many accounts.
+- **No publication**: GitHub sends no event for a reaction, so [`likes.yml`](../.github/workflows/likes.yml) counts them every hour and [`tools/likes.py`](../tools/likes.py) writes `likes.json` (`schema` 1) on the branch `likes`, which the browser reads from `raw.githubusercontent.com` ([`assets/likes.js`](assets/likes.js)). On a sheet, the comments' frame also says the number as it is at that moment.
+- Out of reach, or a file of another `schema`: no count, and the sort leaves the usual order.
+- **To take one away**: the reaction is its account's; a maintainer can close and delete the discussion, with its messages.
+
 ## Works for me
 
 Visitors say how a homebrew ran for them: console, version tried, system version and result. The sheet counts the answers and never concludes: no percentage, no mark, nothing that the [grade](../docs/rules.md) reads. It sits at the top of the sheet's [comments](#comments), with no fold of its own.

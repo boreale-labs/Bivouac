@@ -1,0 +1,42 @@
+# Recommendations (site/README.md): the 👍 of each sheet's discussion, written in one file on the branch `likes`,
+# which a visitor's browser reads. No build, no publication of the site. GitHub sends no event for a reaction:
+# they are counted every hour.
+name: likes
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    branches: [main]
+    paths: [ "tools/likes.py", ".github/workflows/likes.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: likes
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      discussions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/likes.py "$RUNNER_TEMP/likes.json"
+      # One commit, replaced each time, and left alone when nothing changed.
+      - run: |
+          blob=$(git hash-object -w "$RUNNER_TEMP/likes.json")
+          tree=$(printf '100644 blob %s\tlikes.json\n' "$blob" | git mktree)
+          if git fetch -q --depth 1 origin likes 2>/dev/null && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            echo "nothing changed"
+            exit 0
+          fi
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$tree" -m "likes: the counts")
+          git push --force origin "$commit:refs/heads/likes"

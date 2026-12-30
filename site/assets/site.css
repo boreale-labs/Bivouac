@@ -548,3 +548,8 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 .archived-why { max-width: 36rem; margin: 20px auto 0; padding: 20px 22px; border: 1px solid var(--line); border-radius: 20px; }
 .archived-why h2 { margin: 0 0 8px; font-size: 1.375rem; }
 .criteria.archive li { flex-wrap: wrap; justify-content: flex-start; gap: 4px 32px; } .criteria.archive p:first-child { min-width: 12rem; }
+
+/* Recommendations (likes.js): a thumb and a number, in the text's quiet colour, never a mark for who has none. */
+.liked { display: inline-flex; align-items: center; justify-content: end; gap: 5px; color: var(--muted); font-size: 0.875rem; font-weight: 400; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.liked .thumb { width: 13px; height: 13px; fill: currentColor; }
+.gist .liked { margin-inline-end: 8px; vertical-align: -0.1em; }
