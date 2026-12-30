@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "abrar",
+  "name": "Abrar (أبرار)",
+  "summary": "Prayer times with adhan, the Quran with commentary, radio and daily remembrances",
+  "category": "media",
+  "purposes": [
+    "timer",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1491834465,
+    "name": "abdok30303-coder/abrar"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "abrar-v*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

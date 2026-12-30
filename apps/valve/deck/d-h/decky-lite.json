@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "decky-lite",
+  "name": "Decky Lite",
+  "summary": "Closes Steam and the Decky plugins during marked games, to free memory",
+  "category": "system",
+  "repository": {
+    "id": 1511898230,
+    "name": "markuusbrdev/steam-lite"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyLite-v*.zip"
+    }
+  ],
+  "know": "Made for CachyOS Handheld on the AMD BC-250. Its interface is in Portuguese",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "novatunnel-tv",
+  "name": "NovaTunnel TV",
+  "summary": "Runs a VPN for the whole TV, with your own servers or free public ones",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1512636413,
+    "name": "dinamovskiy55-svg/NovaTunnel-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.novatunnel.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Wi-Fi and 32-bit TVs are experimental.",
+  "reviewed": "2026-12-30"
+}

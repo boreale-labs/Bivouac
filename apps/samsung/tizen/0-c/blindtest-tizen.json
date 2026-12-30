@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "blindtest-tizen",
+  "name": "Blind Test",
+  "summary": "Music quiz: the TV plays and everyone answers on a phone",
+  "category": "games",
+  "purposes": [
+    "local-play"
+  ],
+  "repository": {
+    "id": 1512692563,
+    "name": "glime32/blindtest"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "BlindTest-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV and a computer or phone to install it from; players join with a phone's browser",
+  "know": "In French. The music is streamed from Deezer and iTunes previews, so the TV needs internet",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "aerial-glass",
+  "name": "Aerial Glass",
+  "summary": "Home screen over aerial scenes, with a clock and a glass dock of apps and HDMI inputs",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1507884930,
+    "name": "baba2077/aerial-glass-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.aerialglass.home_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

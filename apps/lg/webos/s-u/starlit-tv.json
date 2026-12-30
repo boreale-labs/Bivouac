@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "starlit-tv",
+  "name": "Starlit TV",
+  "summary": "Plays films and series from the sources you add",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1476060874,
+    "name": "starlit-tv/starlit-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "Starlit-WebOS-*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Starlit-Tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Developer previews, not fully verified on real TVs. The LG version targets webOS 5 or newer.",
+  "reviewed": "2026-12-30"
+}

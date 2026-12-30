@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "btpad",
+  "name": "btpad",
+  "summary": "Connects Bluetooth controllers through a USB dongle",
+  "category": "controllers",
+  "purposes": [
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1505935447,
+    "name": "manoel0810/btpad"
+  },
+  "files": [
+    {
+      "console": "xbox360",
+      "file": "btpad.xex",
+      "kind": "plugin"
+    }
+  ],
+  "needs": "Dashlaunch",
+  "know": "Tested by its author on a retail 17559 kernel, with controllers in DualShock 4 mode",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-proton-fsr",
+  "name": "Decky Proton FSR",
+  "summary": "Sets FSR, frame generation, OptiScaler and the performance overlay for each game",
+  "category": "mods",
+  "repository": {
+    "id": 1499181963,
+    "name": "sunim87/decky-proton-fsr"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky-Proton-FSR-v*.zip"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "Files added to a game can get its player banned in online games",
+  "reviewed": "2026-12-30"
+}

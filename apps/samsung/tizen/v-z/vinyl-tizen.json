@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "vinyl-tizen",
+  "name": "Vinyl",
+  "summary": "Plays your Navidrome music as a record player on the TV",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1512764648,
+    "name": "LeiYi1196/vinyl-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Vinyl-*-unsigned.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, a computer to install it from, and a Navidrome server",
+  "know": "Needs Tizen 9 or newer. The interface is in Chinese.",
+  "reviewed": "2026-12-30"
+}

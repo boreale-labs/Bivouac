@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "myhome-lite",
+  "name": "MyHome Lite",
+  "summary": "Home screen with remappable remote app keys and a wallpaper that follows the season and time of day",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1508175393,
+    "name": "1e1/lgtv-debloat"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.1e1.lghome.standalone_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel and LG Input Hook",
+  "know": "It needs webOS 5 or newer.",
+  "reviewed": "2026-12-30"
+}

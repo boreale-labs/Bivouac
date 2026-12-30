@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "openxcloud",
+  "name": "OpenXCloud",
+  "summary": "Plays Xbox Cloud Gaming and games streamed from your own Xbox",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming",
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1498262362,
+    "name": "batjeciftci/openxcloud"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.batjeciftci.openxcloud_*_arm.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "OpenXCloud_*_tizen.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs an Xbox Cloud Gaming account. On Samsung TVs it is a preview, not yet validated on a real one.",
+  "reviewed": "2026-12-30"
+}

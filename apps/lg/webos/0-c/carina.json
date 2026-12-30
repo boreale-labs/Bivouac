@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "carina",
+  "name": "Carina",
+  "summary": "Home screen with a turning Milky Way, panes of glass, a dock and your sources",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1516621684,
+    "name": "vamosxp/carina"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.carina.home.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel and Home Chooser",
+  "know": "Install both .ipk files with its install.sh, as root. Tried on one TV, an LG CX with webOS 5.6",
+  "reviewed": "2026-12-30"
+}

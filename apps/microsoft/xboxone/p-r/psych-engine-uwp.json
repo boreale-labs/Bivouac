@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "psych-engine-uwp",
+  "name": "Psych Engine UWP",
+  "summary": "Psych Engine, a version of Friday Night Funkin' made for mods",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1514663019,
+    "name": "ISAAI02/Psych-Engine-Multi-platform"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "FNF-PsychEngine-UWP_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

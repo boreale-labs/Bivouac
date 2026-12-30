@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "audio-companion-tv",
+  "name": "Audio Companion TV",
+  "summary": "Shows the audio format, channels and output the TV reports while you watch",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1512599100,
+    "name": "elforeign/glasshouse-audio-companion"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.tvweb.addon.audio-companion-tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel and Glasshouse",
+  "know": "It needs Glasshouse 0.198.0 or later.",
+  "reviewed": "2026-12-30"
+}

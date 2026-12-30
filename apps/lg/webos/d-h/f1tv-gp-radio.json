@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "f1tv-gp-radio",
+  "name": "F1TV + GP Radio",
+  "summary": "Watches F1 TV while Grand Prix Radio comments, with your own subscription",
+  "category": "media",
+  "purposes": [
+    "video-sites",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1404322582,
+    "name": "ArnoldDeRuiter/f1tv-gpradio-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "nl.arnolderuiter.f1tvgpradio_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs your own F1 TV subscription.",
+  "reviewed": "2026-12-30"
+}

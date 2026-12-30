@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "coax",
+  "name": "Coax",
+  "summary": "Live TV from your own playlists, with a TV guide and several channels at once",
+  "category": "media",
+  "purposes": [
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1515993079,
+    "name": "404Developer/coax"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "app.coaxtv.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "On a real TV it has only been tried briefly.",
+  "reviewed": "2026-12-30"
+}

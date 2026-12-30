@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vplayer-mod",
+  "name": "vplayer-mod",
+  "summary": "Video player built on VLC's engine, with a grid view, colour themes and subtitle styles",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1474621262,
+    "name": "etix-git/vplayer-mod"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.sostk.vplayer_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It installs over Pylon, the app it is made from, and keeps its settings.",
+  "reviewed": "2026-12-30"
+}

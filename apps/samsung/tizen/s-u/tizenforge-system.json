@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizenforge-system",
+  "name": "TizenForge System",
+  "summary": "Chooses the TV's Home app and the services that start with it",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement"
+  ],
+  "repository": {
+    "id": 1506637840,
+    "name": "TizenForge/system"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.system.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a Linux computer with the TizenForge CLI",
+  "know": "Changing the Home app needs root and the second file of the release.",
+  "reviewed": "2026-12-30"
+}

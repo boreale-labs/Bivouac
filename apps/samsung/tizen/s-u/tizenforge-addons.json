@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizenforge-addons",
+  "name": "TizenForge Add-ons",
+  "summary": "Adds HDMI audio passthrough or USB Ethernet to a rooted Samsung TV",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1506638240,
+    "name": "TizenForge/addons"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "io.github.tizenforge.addons.hdmi.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "A rooted TV with TizenForge System, and a Linux computer with the TizenForge CLI",
+  "know": "Experimental, not tested with the intended hardware. HDMI passthrough is for the S90C with Tizen 7.0.",
+  "reviewed": "2026-12-30"
+}

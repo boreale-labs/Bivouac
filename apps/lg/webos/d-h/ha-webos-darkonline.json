@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ha-webos-darkonline",
+  "name": "Home Assistant for webOS",
+  "summary": "Client for Home Assistant that shows your dashboards and reports the TV as a device",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1154996976,
+    "name": "darkonline/ha-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.hawebos.app_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "An early version.",
+  "reviewed": "2026-12-30"
+}

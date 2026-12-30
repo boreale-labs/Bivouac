@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mytv-manager",
+  "name": "MyTV",
+  "summary": "Family home screen with NAS films and viewing time that parents approve from a phone",
+  "category": "launchers",
+  "purposes": [
+    "home-replacement",
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1513801123,
+    "name": "toughCSB/my-LG-TV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.private.onair_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the project's server on a NAS at home. Its interface is in Korean.",
+  "reviewed": "2026-12-30"
+}

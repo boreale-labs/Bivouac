@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "uwpdf",
+  "name": "uwPDF",
+  "summary": "Reads PDF files",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1408213731,
+    "name": "A-BenLi06/uwPDF"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "uwPDF_*_x64.appx",
+      "kind": "msix"
+    }
+  ],
+  "know": "On Xbox it only reads, and its author says it still needs checking on a console",
+  "reviewed": "2026-12-30"
+}

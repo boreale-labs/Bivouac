@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tizenbrew-palmbeach05",
+  "name": "TizenBrew (palmbeach05)",
+  "summary": "TizenBrew with a log page and fixes to how modules start",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "homebrew-loader"
+  ],
+  "repository": {
+    "id": 1514577768,
+    "name": "palmbeach05/TizenBrew"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenBrewStandalone.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "From Tizen 7, the app must be signed with your own Samsung certificate.",
+  "reviewed": "2026-12-30"
+}

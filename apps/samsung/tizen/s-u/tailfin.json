@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "tailfin",
+  "name": "Tailfin",
+  "summary": "Watches your Jellyfin server from anywhere over Tailscale",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "vpn"
+  ],
+  "repository": {
+    "id": 1513552218,
+    "name": "samuelhaunschmid-web/tailfin"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Tailfin-*.wgt",
+      "kind": "wgt"
+    },
+    {
+      "console": "webos",
+      "file": "Tailfin-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, an Android phone to install it from, a Tailscale account and a Jellyfin server",
+  "know": "Not yet tried on a real TV. LG TVs also need a free LG developer account.",
+  "reviewed": "2026-12-30"
+}

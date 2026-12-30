@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "stremio-tvos-tizen",
+  "name": "Stremio for Samsung TV",
+  "summary": "Plays films and series through the Stremio add-ons you choose",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1515399564,
+    "name": "danillovsky/stremio-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Stremio-Tizen.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "A preview, not yet tested on a real Samsung TV",
+  "reviewed": "2026-12-30"
+}

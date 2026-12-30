@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "museum-frame-tv",
+  "name": "Museum Frame",
+  "summary": "Shows public-domain paintings in gallery frames, as a slideshow",
+  "category": "media",
+  "purposes": [
+    "picture-viewer",
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1506906254,
+    "name": "azizinsaudi/museum-frame-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "MuseumFrame.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

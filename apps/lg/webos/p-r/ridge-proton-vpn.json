@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ridge-proton-vpn",
+  "name": "Ridge for Proton VPN",
+  "summary": "Switches between your Proton VPN servers with the remote",
+  "category": "network",
+  "purposes": [
+    "vpn"
+  ],
+  "repository": {
+    "id": 1509299060,
+    "name": "Diederiki/ridge-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.diederiki.ridge_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs your own Proton VPN account. Only webOS 5 has been verified.",
+  "reviewed": "2026-12-30"
+}

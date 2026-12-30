@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "quark-webos-player",
+  "name": "Quark Drive player (Calvino.top)",
+  "summary": "Plays the videos of your Quark cloud drive, with subtitles in two languages",
+  "category": "media",
+  "purposes": [
+    "cloud-storage",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1513710726,
+    "name": "zcpua/quark-webos-player"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.quarktv.player_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Sign-in goes through a third-party service, api.extscreen.com",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "overlay-clock",
+  "name": "Overlay Clock",
+  "summary": "Shows a 24-hour clock over every app and HDMI input",
+  "category": "overlays",
+  "purposes": [
+    "clocks"
+  ],
+  "repository": {
+    "id": 1508969852,
+    "name": "Pranay-a-1/tizen-overlay-clock"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "OverlayClock.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Needs Tizen 9 or newer, and a Samsung certificate with the Partner option.",
+  "reviewed": "2026-12-30"
+}

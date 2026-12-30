@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deckyrgb",
+  "name": "DeckyRGB",
+  "summary": "Controls RGB lights with OpenRGB, and shows download progress on them",
+  "category": "system",
+  "purposes": [
+    "console-lights"
+  ],
+  "repository": {
+    "id": 1513665673,
+    "name": "Cyangata/DeckyRGB"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyRGB.zip"
+    }
+  ],
+  "root": true,
+  "reviewed": "2026-12-30"
+}

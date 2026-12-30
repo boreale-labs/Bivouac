@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "galaxy-box",
+  "name": "Galaxy-Box",
+  "summary": "Runs Super Mario Galaxy natively, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1511993445,
+    "name": "TechProGabe/Galaxy-Box"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "Galaxy-Box-?.?.?.zip",
+      "kind": "xbe"
+    }
+  ],
+  "needs": "Your own disc of Super Mario Galaxy (USA, RMGE01), dumped as an .rvz file",
+  "warns": [
+    "game"
+  ],
+  "know": "An early version: not every stage has been played on a console",
+  "reviewed": "2026-12-30"
+}

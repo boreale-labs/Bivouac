@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "woscap",
+  "name": "woscap",
+  "summary": "Shows the TV's HDMI input or screen in a browser, with sound and remote control",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1494580173,
+    "name": "woscap/woscap"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "org.webosbrew.woscap_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "You watch it in a browser at woscap.github.io. Tested only on the LG B5",
+  "reviewed": "2026-12-30"
+}

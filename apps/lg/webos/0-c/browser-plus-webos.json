@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "browser-plus-webos",
+  "name": "Browser Plus",
+  "summary": "Web browser with an ad blocker, tabs and a floating live TV window",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1512541692,
+    "name": "aningako/browser-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.homebrew.browser_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Tried on one TV only, an LG 50UR7550 with webOS 10.3.1.",
+  "reviewed": "2026-12-30"
+}

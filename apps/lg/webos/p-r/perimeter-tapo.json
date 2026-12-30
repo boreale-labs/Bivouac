@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "perimeter-tapo",
+  "name": "Perimeter",
+  "summary": "Shows the live picture of your Tapo cameras, up to ten at once",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1507329899,
+    "name": "ByteThis/webos-tapo-camera"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.cmiguel.perimeter_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "It needs webOS 10 or later and a 64-bit TV.",
+  "reviewed": "2026-12-30"
+}

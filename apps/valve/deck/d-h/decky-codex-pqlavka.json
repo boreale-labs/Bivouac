@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "decky-codex-pqlavka",
+  "name": "Decky Codex",
+  "summary": "Chats with Codex from the quick access menu, by typing or dictation",
+  "category": "system",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1512913511,
+    "name": "PQlavka/decky-codex"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "DeckyCodex.zip"
+    }
+  ],
+  "needs": "An account with Codex access",
+  "reviewed": "2026-12-30"
+}

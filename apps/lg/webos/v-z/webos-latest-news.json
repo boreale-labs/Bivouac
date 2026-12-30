@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webos-latest-news",
+  "name": "Laatste Journaal",
+  "summary": "Plays the latest NOS Journaal news broadcast",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1470800724,
+    "name": "kapoko/webos-latest-news"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "nl.kapoko.latestnews_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "The broadcasts are Dutch. Availability may vary",
+  "reviewed": "2026-12-30"
+}

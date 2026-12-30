@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ooka-reels",
+  "name": "Ooka Reels",
+  "summary": "Opens Facebook, Instagram and X reels in the TV's browser",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1509147362,
+    "name": "ayman-mamdoh/ooka-reels"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "OokaReels.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Arabic interface. You sign in to each site in the TV's browser",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "highdrift",
+  "name": "Highdrift",
+  "summary": "Plays Apple's aerial videos full screen, with internet radio and a clock",
+  "category": "themes",
+  "purposes": [
+    "screensaver",
+    "internet-radio"
+  ],
+  "repository": {
+    "id": 1500004375,
+    "name": "maniac75/highdrift"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "highdrift.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "The videos come from Apple's servers, so the TV needs internet.",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "telegram-tizen",
+  "name": "Telegram videos for Tizen",
+  "summary": "Plays the videos of your Telegram groups and channels",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "chat"
+  ],
+  "repository": {
+    "id": 1423832651,
+    "name": "titlog/telegram-tizen"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "telegram-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, a computer to install it from, and a Telegram account",
+  "know": "Needs Tizen 5.0 or newer.",
+  "reviewed": "2026-12-30"
+}

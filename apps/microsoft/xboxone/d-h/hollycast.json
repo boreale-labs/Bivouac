@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "hollycast",
+  "name": "Hollycast",
+  "summary": "Dreamcast and arcade emulator, built on Flycast",
+  "category": "emulators",
+  "purposes": [
+    "emulator-dreamcast",
+    "emulator-arcade"
+  ],
+  "repository": {
+    "id": 1372343749,
+    "name": "nexus382/Hollycast"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Hollycast-*uwp-x64.*",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

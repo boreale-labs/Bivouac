@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "systemtools-webos",
+  "name": "Systemtools",
+  "summary": "Shows the load and how the TV started, reboots it and sets what opens at start-up",
+  "category": "system",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1510176767,
+    "name": "page437/webos-systemtools"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.page437.systemtools_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel",
+  "know": "Its interface is in German.",
+  "reviewed": "2026-12-30"
+}

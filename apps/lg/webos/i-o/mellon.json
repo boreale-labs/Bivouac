@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mellon",
+  "name": "mellon",
+  "summary": "YouTube without an account or ads, synced with OpenTubeX on your other devices",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1515026626,
+    "name": "djordanfilms/mellon"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.djordanfilms.mellon_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Early test phase: tried on one TV only, an LG C2 with webOS 26.",
+  "reviewed": "2026-12-30"
+}

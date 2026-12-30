@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "simpledeckytdp-msi-claw",
+  "name": "SimpleDeckyTDP-MSI-Claw",
+  "summary": "Sets power limits, fans and performance profiles",
+  "category": "system",
+  "purposes": [
+    "fan-control"
+  ],
+  "repository": {
+    "id": 1496409989,
+    "name": "IOTech17/SimpleDeckyTDP-MSI-Claw"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "simpledeckytdp-msi-claw.zip"
+    }
+  ],
+  "needs": "An MSI Claw 8 EX AI+",
+  "know": "Do not run it with SimpleDeckyTDP or another power limit tool",
+  "root": true,
+  "reviewed": "2026-12-30"
+}

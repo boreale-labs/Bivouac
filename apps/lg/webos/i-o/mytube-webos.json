@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mytube-webos",
+  "name": "MyTube",
+  "summary": "YouTube without ads, laid out like YouTube on TV",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1513319362,
+    "name": "Ducnguyen141224/MyTube"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.mytube.tv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Made for webOS 22 to 26.",
+  "reviewed": "2026-12-30"
+}

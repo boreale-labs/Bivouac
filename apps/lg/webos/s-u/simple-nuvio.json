@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "simple-nuvio",
+  "name": "Nuvio for LG webOS",
+  "summary": "Plays films and series from your Nuvio add-ons, on LG TVs from webOS 3",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1504561887,
+    "name": "try-except-pass/simple-nuvio"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "space.nuvio.native.legacy_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "reviewed": "2026-12-30"
+}

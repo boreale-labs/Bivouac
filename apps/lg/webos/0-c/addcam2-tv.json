@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "addcam2-tv",
+  "name": "AddCam 2 TV",
+  "summary": "Shows on the TV the pictures of Android phones used as cameras",
+  "category": "streaming",
+  "repository": {
+    "id": 1511693630,
+    "name": "ostrowto/addcam2-suite"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.antigravity.addcamlgtv_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs the project's host app on an Android phone or a computer, and Android phones as cameras.",
+  "reviewed": "2026-12-30"
+}

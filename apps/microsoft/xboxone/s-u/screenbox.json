@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "screenbox",
+  "name": "Screenbox",
+  "summary": "Plays video and music files from drives and the network",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player"
+  ],
+  "repository": {
+    "id": 447153396,
+    "name": "huynhsontung/Screenbox"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "Screenbox_*_neutral.msixbundle",
+      "kind": "msix"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

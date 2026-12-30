@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "origins-plus",
+  "name": "Origins+",
+  "summary": "Plays the add-ons of your Stremio account and your IPTV subscription, with a programme guide",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1499756291,
+    "name": "achcha83-wq/origins-plus-releases"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "tv.stremioorigin.iptv_*_arm.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "Origins-Plus-*-Samsung-TV.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "The Samsung file is not signed: sign it with your own certificate.",
+  "reviewed": "2026-12-30"
+}

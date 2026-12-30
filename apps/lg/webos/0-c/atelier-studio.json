@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "atelier-studio",
+  "name": "Atelier Studio",
+  "summary": "Turns the TV into a studio backdrop, fill light, chroma key screen or ambient clock",
+  "category": "media",
+  "purposes": [
+    "screensaver",
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1513994925,
+    "name": "SiLka96/atelier-studio-tv"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.atelier.studio_*_all.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "AtelierStudio-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Some modes and presets need the paid Pro version.",
+  "reviewed": "2026-12-30"
+}

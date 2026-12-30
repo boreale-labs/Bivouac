@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "afterglow-tizen",
+  "name": "Afterglow",
+  "summary": "Makes an LED strip behind the TV follow the picture, through an ESP32 board",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1514292839,
+    "name": "xstiff/afterglow"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "afterglow-tv.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, a computer to install it from, and an ESP32-S3 board with an LED strip",
+  "know": "Its author tested it on a Samsung S85F of 2025",
+  "reviewed": "2026-12-30"
+}

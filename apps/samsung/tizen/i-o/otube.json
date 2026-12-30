@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "otube",
+  "name": "OTube",
+  "summary": "YouTube without ads, in 4K HDR",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1511848639,
+    "name": "HammarNa/otube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "otube-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested on Tizen 6.5",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "input-rate",
+  "name": "Input Rate",
+  "summary": "Sets how often Steam Input reads the controllers, from 500 Hz to 8 kHz",
+  "category": "controllers",
+  "repository": {
+    "id": 1516830652,
+    "name": "tomkimberlin/decky-input-rate"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-input-rate.zip"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

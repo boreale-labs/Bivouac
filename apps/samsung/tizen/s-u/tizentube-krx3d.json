@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tizentube-krx3d",
+  "name": "TizenTube (KrX3D)",
+  "summary": "YouTube without ads, with more filters for the feed",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1127957754,
+    "name": "KrX3D/TizenTube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TizenTube.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Set the Developer Mode Host PC IP to 127.0.0.1. Tested mostly on Tizen 5.5 and 6.5.",
+  "reviewed": "2026-12-30"
+}

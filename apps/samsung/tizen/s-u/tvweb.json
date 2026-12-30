@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tvweb",
+  "name": "TV Web",
+  "summary": "Web browser for older Samsung TVs, with an ad blocker and a remote-driven pointer",
+  "category": "media",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1512620062,
+    "name": "KaiserGcmn/tvweb"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "TVWeb.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Tested on one TV only, with Tizen 4.0.",
+  "reviewed": "2026-12-30"
+}

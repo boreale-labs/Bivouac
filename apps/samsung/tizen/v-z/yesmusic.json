@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "yesmusic",
+  "name": "YesMusic",
+  "summary": "YouTube Music without ads, with lyrics and a visualizer",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "music-player"
+  ],
+  "repository": {
+    "id": 1510031853,
+    "name": "sarthakpan/YesMusic"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "org.yesmusic.app-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Needs Tizen 6 or newer.",
+  "reviewed": "2026-12-30"
+}

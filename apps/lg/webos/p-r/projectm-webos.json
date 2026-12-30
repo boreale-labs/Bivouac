@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "projectm-webos",
+  "name": "projectM",
+  "summary": "Draws MilkDrop visuals to whatever the TV is playing",
+  "category": "media",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1412911863,
+    "name": "daredoes/projectm-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.daredoes.projectm_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cavea-star",
+  "name": "Cavea Star",
+  "summary": "Client for the Cavea Plus streaming service, with your own account",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1493748053,
+    "name": "dimosaur/cavea-star-webos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.dimosaur.caveastar_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Tested on webOS 26 only.",
+  "reviewed": "2026-12-30"
+}

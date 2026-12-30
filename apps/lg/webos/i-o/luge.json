@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "luge",
+  "name": "Luge",
+  "summary": "Client for a Silo media server, which plays the original files with two subtitle tracks",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1514398916,
+    "name": "altheus/Luge"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.altheus.luge_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs a Silo server. Release candidates only: the newest is for LG CX and GX TVs that forget the sign-in.",
+  "reviewed": "2026-12-30"
+}

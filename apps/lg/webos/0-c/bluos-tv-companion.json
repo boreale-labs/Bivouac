@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bluos-tv-companion",
+  "name": "TV Companion for BluOS",
+  "summary": "Shows what your BluOS player plays, with lyrics, credits and stories about the music",
+  "category": "media",
+  "repository": {
+    "id": 1484754577,
+    "name": "tuvalo/tv-companion-for-bluos"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.tuvalo.bluoscompanion_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs a BluOS music player. AI stories need your own Google Gemini key.",
+  "reviewed": "2026-12-30"
+}

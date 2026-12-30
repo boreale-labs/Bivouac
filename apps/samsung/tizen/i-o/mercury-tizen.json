@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "mercury-tizen",
+  "name": "Mercury",
+  "summary": "Shares the TV's Developer Mode on your network, with diagnostics and a button mapper",
+  "category": "system",
+  "purposes": [
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1512702345,
+    "name": "QuarkLabsHQ/Project-Mercury"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "com.quarklabs.mercury-*-tizen9.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Each Tizen version has its own file: the one linked here is for Tizen 9.",
+  "reviewed": "2026-12-30"
+}

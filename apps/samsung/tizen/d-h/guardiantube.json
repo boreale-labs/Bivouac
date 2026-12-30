@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "guardiantube",
+  "name": "GuardianTube",
+  "summary": "YouTube with parental controls: blocked channels, videos and words, with a profile per child",
+  "category": "media",
+  "purposes": [
+    "youtube",
+    "parental-control"
+  ],
+  "repository": {
+    "id": 1503500471,
+    "name": "neil-bh/guardiantube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "GuardianTube.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "For TVs from 2021 on. The file for older TVs is untested.",
+  "reviewed": "2026-12-30"
+}

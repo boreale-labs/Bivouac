@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tizemulator",
+  "name": "Tizemulator",
+  "summary": "Emulates the NES, SNES, Master System, Game Gear and Atari 2600",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes",
+    "emulator-nes",
+    "emulator-atari"
+  ],
+  "repository": {
+    "id": 1509323531,
+    "name": "N4ND0ML/Tizemulator"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Tizemulator.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "A beta, tested on one TV with Tizen 5.5. No games are included.",
+  "reviewed": "2026-12-30"
+}

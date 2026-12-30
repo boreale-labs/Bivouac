@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ikemen-go-game-vault",
+  "name": "Game Vault: Ikemen GO",
+  "summary": "Plays the characters and stages made for MUGEN",
+  "category": "games",
+  "purposes": [
+    "fighting-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1472424825,
+    "name": "skitzellez/IkemenGO-GameVault"
+  },
+  "files": [
+    {
+      "console": "xboxone",
+      "file": "IkemenGOForGameVault_*_x64.msix",
+      "kind": "msix"
+    }
+  ],
+  "needs": "Game Vault",
+  "know": "Made for Xbox Series X|S, as the emulator of the Game Vault launcher",
+  "reviewed": "2026-12-30"
+}

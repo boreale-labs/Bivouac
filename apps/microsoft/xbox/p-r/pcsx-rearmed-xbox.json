@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pcsx-rearmed-xbox",
+  "name": "PCSX-ReARMed for Xbox",
+  "summary": "PlayStation emulator, a port of PCSX-ReARMed",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1271697426,
+    "name": "FJCFJC123/PCSX_Rearmed_Xbox"
+  },
+  "files": [
+    {
+      "console": "xbox",
+      "file": "PCSX-ReARMed-Xbox-*.zip",
+      "kind": "xbe"
+    }
+  ],
+  "know": "A work in progress: its compatibility list says which games were tested",
+  "reviewed": "2026-12-30"
+}

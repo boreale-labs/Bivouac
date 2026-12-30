@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "forgetube",
+  "name": "forgetube",
+  "summary": "Native YouTube app without ads, with SponsorBlock and 4K HDR",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1456766297,
+    "name": "selvarajrajkanna/forgeTube"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "forgetube-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Needs Tizen 10 or newer.",
+  "reviewed": "2026-12-30"
+}

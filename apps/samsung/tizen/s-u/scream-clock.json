@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "scream-clock",
+  "name": "Scream Clock",
+  "summary": "Shows a clock and the weather over Munch's The Scream",
+  "category": "themes",
+  "purposes": [
+    "clocks",
+    "weather"
+  ],
+  "repository": {
+    "id": 1506819542,
+    "name": "viktorbk/scream-clock"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "ScreamClock.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Its author tested it on one TV, a 2026 The Frame. It needs Tizen 6.0 or newer",
+  "reviewed": "2026-12-30"
+}

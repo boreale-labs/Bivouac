@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "camdeck",
+  "name": "CamDeck for Reolink",
+  "summary": "Shows the live picture of your Reolink cameras",
+  "category": "media",
+  "purposes": [
+    "home-automation"
+  ],
+  "repository": {
+    "id": 1511105310,
+    "name": "zioperek/camdeck"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "pl.dom.kamery_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Needs an H.264 stream. Tested with simulated cameras only",
+  "reviewed": "2026-12-30"
+}

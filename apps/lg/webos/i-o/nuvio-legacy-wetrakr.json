@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nuvio-legacy-wetrakr",
+  "name": "Nuvio native legacy (WeTrakr)",
+  "summary": "Plays films and series from the sources you add, in a native app with WeTrakr tracking",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1511284640,
+    "name": "PranjalPandey/nuvio-native-legacy"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "space.nuvio.native.legacy_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Its built-in update check looks at the original app's releases, not at this version's.",
+  "reviewed": "2026-12-30"
+}

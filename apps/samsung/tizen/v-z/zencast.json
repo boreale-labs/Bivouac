@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "zencast",
+  "name": "Zencast",
+  "summary": "Receives videos and photos cast from a phone over DLNA",
+  "category": "streaming",
+  "repository": {
+    "id": 1481626632,
+    "name": "crazynomad/zencast"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "org.zencast.tv-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "reviewed": "2026-12-30"
+}

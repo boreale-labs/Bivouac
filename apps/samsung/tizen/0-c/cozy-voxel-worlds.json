@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cozy-voxel-worlds",
+  "name": "Cozy Voxel Worlds TV",
+  "summary": "Screensaver of animated voxel scenes with ambient sounds and a clock",
+  "category": "themes",
+  "purposes": [
+    "screensaver"
+  ],
+  "repository": {
+    "id": 1514802047,
+    "name": "SiLka96/cozy-voxel-worlds-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "CozyVoxelWorlds-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "3 of its 14 scenes are free: the others are part of its author's paid Pro.",
+  "reviewed": "2026-12-30"
+}

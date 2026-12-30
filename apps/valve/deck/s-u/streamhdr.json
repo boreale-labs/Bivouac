@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "streamhdr",
+  "name": "StreamHDR",
+  "summary": "Adds HDR, upscaling and frame generation to Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1470132707,
+    "name": "gyuholee-dev/decky-stream-hdr"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "decky-stream-hdr-*.zip"
+    }
+  ],
+  "needs": "An HDR screen, and a computer running Steam",
+  "reviewed": "2026-12-30"
+}

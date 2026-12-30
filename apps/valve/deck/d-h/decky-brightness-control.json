@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "decky-brightness-control",
+  "name": "Decky Brightness Control",
+  "summary": "Sets the brightness of an external monitor or TV from the quick access menu",
+  "category": "system",
+  "purposes": [
+    "system-settings"
+  ],
+  "repository": {
+    "id": 1512425022,
+    "name": "Cyangata/Decky-Brightness-Control"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Decky.Brightness.Control.zip"
+    }
+  ],
+  "needs": "DDC/CI turned on in the screen's menu",
+  "root": true,
+  "reviewed": "2026-12-30"
+}

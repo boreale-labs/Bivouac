@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "overscan",
+  "name": "Overscan",
+  "summary": "Makes Philips Hue lights follow the picture of a Samsung TV",
+  "category": "media",
+  "purposes": [
+    "ambient-lighting"
+  ],
+  "repository": {
+    "id": 1369253942,
+    "name": "burkben/Overscan"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Overscan-*.tpk",
+      "kind": "tpk"
+    }
+  ],
+  "needs": "Developer Mode on the TV, and a computer to install it from",
+  "know": "Needs a Philips Hue Bridge. A prerelease for testing: if the TV becomes unstable, stop the sync and leave it off",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "outplay",
+  "name": "Outplay",
+  "summary": "Plays films, music, photos and PDFs from USB drives and network shares",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1501870226,
+    "name": "dasunNimantha/outplay"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "com.dasun.outplay_*_arm.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "It needs webOS 5 or newer.",
+  "reviewed": "2026-12-30"
+}

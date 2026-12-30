@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "kinovna",
+  "name": "Kinovna",
+  "summary": "Plays films and series from your own Kinovna media server",
+  "category": "media",
+  "purposes": [
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1477579741,
+    "name": "Kinovna/kinovna-clients"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "kinovna-webos-*.ipk",
+      "kind": "ipk"
+    },
+    {
+      "console": "tizen",
+      "file": "kinovna-tizen-*.wgt",
+      "kind": "wgt"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Needs a Kinovna server, and a TV from 2019 (Samsung, Tizen 5) or 2020 (LG, webOS 5) or newer",
+  "reviewed": "2026-12-30"
+}

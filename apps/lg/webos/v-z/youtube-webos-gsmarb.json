@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "youtube-webos-gsmarb",
+  "name": "YouTube AdFree (GSMARB fork)",
+  "summary": "YouTube without ads, which also skips sponsored segments",
+  "category": "media",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1514746248,
+    "name": "gsmarb1/youtube-webos-gsmarb"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "youtube.leanback.v4_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "know": "Uninstall the official YouTube app first. On 2022 and newer TVs, the release has a lighter file with webOS22+ in its name",
+  "reviewed": "2026-12-30"
+}

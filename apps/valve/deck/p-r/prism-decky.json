@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prism-decky",
+  "name": "Prism Decky",
+  "summary": "Controls the Prism Music player from the quick access menu",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1516758270,
+    "name": "chewygander/Prism-Decky"
+  },
+  "files": [
+    {
+      "console": "deck",
+      "file": "Prism-Decky-*.zip"
+    }
+  ],
+  "needs": "The unofficial Prism Music Flatpak that its release notes name",
+  "reviewed": "2026-12-30"
+}

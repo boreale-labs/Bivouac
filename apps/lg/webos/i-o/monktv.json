@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "monktv",
+  "name": "MonkTV",
+  "summary": "Plays films, series and live TV from your own playlists, media servers and add-ons",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "live-tv"
+  ],
+  "repository": {
+    "id": 1479121059,
+    "name": "getmonktv/MonkTV"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "MonkTV-webos.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
+  "warns": [
+    "sources"
+  ],
+  "know": "Early alpha. It provides no content: you add your own sources",
+  "reviewed": "2026-12-30"
+}
