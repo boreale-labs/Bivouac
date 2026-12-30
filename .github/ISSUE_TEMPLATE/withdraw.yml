@@ -3,6 +3,10 @@ description: For its author or a rights holder. No reason is needed from its aut
 title: "Withdraw: "
 labels: [withdrawal]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public: write no postal address, phone number, email address or identity document. [How removal and copyright requests are handled](https://bivouac.boreale.dev/takedown/).
   - type: input
     id: id
     attributes:
@@ -18,6 +22,18 @@ body:
       options: [Its author, A rights holder]
     validations:
       required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What is yours, and where it can be checked
+      description: For a rights holder. The work or the right, whether you own it or act for its owner, and a public page that shows it. An author leaves this empty.
+  - type: dropdown
+    id: remove
+    attributes:
+      label: What to remove
+      description: For a rights holder.
+      multiple: true
+      options: [The sheet, A link, A picture]
   - type: textarea
     id: more
     attributes:

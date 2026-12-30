@@ -31,7 +31,7 @@ python3 tools/capture.py out --data data --only fake-08     # needs Pillow, xvfb
 
 ## Take down a sheet
 
-To take down a sheet, `python3 tools/withdraw.py <id> <issue>`: it removes the sheet and its translations, and keeps its repository out. The pull request closes the issue.
+What can be asked, and how, is on [the site](https://bivouac.boreale.dev/takedown/). To take down a sheet, `python3 tools/withdraw.py <id> <issue>`: it removes the sheet and its translations, and keeps its repository out. The pull request closes the issue.
 
 Titles are [conventional commits](https://www.conventionalcommits.org) with a scope: `feat(apps): add Lamp`, `fix(apps): …`, `fix(collect): …`. Pull requests are squashed.
 
