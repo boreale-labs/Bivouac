@@ -24,6 +24,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `rest.html` | the part of a sheet written once for every language |
 | `all.html` | every name of a console, for who has no script and for search engines |
 | `assets/once.js`, `assets/sheet.js`, `assets/inflate.js` | what is written once, put in the page's language; the rest of a sheet or an author; what opens it in an old Safari |
+| `takedown.html` | removal and copyright (DMCA) requests: what the site holds, what can be removed, how to ask and how to contest |
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality grade, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what changed lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
