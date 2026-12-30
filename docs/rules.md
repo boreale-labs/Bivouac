@@ -27,6 +27,16 @@ Everything else is accepted when its source code is public, with [a warning](#wh
 
 A tool accepted for its main use can stay when it can also do something refused: Awoo Installer offers to fetch sigpatches, Apollo saves other people share. Its sheet does not present that function, and Bivouac never links to the files.
 
+## Named, not listed
+
+Some homebrew is well known and its source code is not public. It has no sheet. It can be named on [a page of its own](https://bivouac.boreale.dev/not-listed/), and by the search, so that who looks for it learns why it is not there ([`not-listed.json`](../not-listed.json)):
+
+- **Only for that reason.** What is refused for what it holds or does (keys, firmware, sigpatches, tickets, copied games, shops of them, malware) is not named: a name is enough to find it. So is a program whose source is closed and that comes with the address of such a shop, unless the maintainer decides otherwise for one that many people look for: its entry then says it (`shop`), and never gives the address. DBI is the only one (decision of 2026-12-30).
+- **No link**: not to the project, not to a file, not to a proof. The entry has a name, its author, a device, what it does and the day its repository was read.
+- **A warning first**: nobody can check what it does. One that unlocks a console says so too.
+- **A person opens its repository first.** It is in no list, count or comparison, and no app reads it.
+- An author who asks is removed, as from the index.
+
 ## A port of a commercial game
 
 A game rebuilt for another console, from its own code (decompiled, recompiled) or on an engine written anew, is accepted when the user brings their own copy of the game. The published file may hold the game's rebuilt code. The same rule holds for every console and every television:
