@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "comando-ps4",
+  "name": "Comando PS4",
+  "summary": "Installs and launches packages on the console from a computer on the home network",
+  "category": "network",
+  "purposes": [
+    "package-installer",
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1512251331,
+    "name": "PapaGeekLab/Comando-Orbis"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "Comando-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "No password: while it is open, anyone on the network can install or launch packages",
+  "reviewed": "2026-12-30"
+}

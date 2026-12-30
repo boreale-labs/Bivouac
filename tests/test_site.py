@@ -148,6 +148,8 @@ class Site(Building):
         self.assertIn('href="https://github.com/boreale-labs/Bivouac/issues/new?template=withdraw.yml"', page)
         self.assertIn('id="wrong"', page)
         self.assertIn('takedown/', (out / "yours" / "index.html").read_text(encoding="utf-8"))
+        footer = page.split('<footer class="footer">')[1]
+        self.assertEqual(footer.count('takedown/"'), 1)
         self.assertIn('takedown/', self.sheet(app()))
 
     def test_text_of_the_index_is_escaped(self):

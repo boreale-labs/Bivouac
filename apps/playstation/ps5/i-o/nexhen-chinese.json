@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nexhen-chinese",
+  "name": "nexHEN Chinese",
+  "summary": "Homebrew enabler for the PS5 with its interface in Simplified Chinese",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1513713808,
+    "name": "Zha0yuE/nexHEN-Chinese"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "nexHEN-zh-CN-PS5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An exploit, and kstuff loaded first",
+  "unlocks": true,
+  "know": "This release has not been tested on a real PS5",
+  "reviewed": "2026-12-30"
+}

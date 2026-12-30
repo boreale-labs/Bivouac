@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "gpu-screen-snes",
+  "name": "GPU Screen SNES",
+  "summary": "Super Nintendo emulator, a port of Snes9x",
+  "category": "emulators",
+  "purposes": [
+    "emulator-snes"
+  ],
+  "repository": {
+    "id": 1512462481,
+    "name": "PapaGeekLab/GPUScreen-Orbis"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "GPUScreen-SNES-v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "know": "No game menu: it starts the file named in jeu.txt, or else the first of the folder",
+  "reviewed": "2026-12-30"
+}

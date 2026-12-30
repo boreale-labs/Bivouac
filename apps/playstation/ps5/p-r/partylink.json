@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "partylink",
+  "name": "PartyLink",
+  "summary": "Joins PlayStation Network voice parties and chats with friends",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1512531235,
+    "name": "PXVLOMUSIC/partylink-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PartyLink-v*-PPSA99501.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "A PlayStation Network account, and Itemzflow or a homebrew launcher",
+  "know": "It signs in to your PSN account from a jailbroken console: the author says nobody can promise you will not be banned",
+  "reviewed": "2026-12-30"
+}

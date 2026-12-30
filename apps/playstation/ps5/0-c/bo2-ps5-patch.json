@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bo2-ps5-patch",
+  "name": "Black Ops 2 PS5 Patch",
+  "summary": "Raises the resolution and frame rate of Call of Duty: Black Ops 2, up to 4K or 120 fps",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1515747887,
+    "name": "aryansx/bo2-ps5-patch"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "bo2-patch4k60.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "Call of Duty: Black Ops 2 for PS5 (PPSA34502) version 1.010, and an ELF loader",
+  "know": "Writes to kernel memory, so a crash is possible; use it offline; 120 fps is a beta",
+  "reviewed": "2026-12-30"
+}

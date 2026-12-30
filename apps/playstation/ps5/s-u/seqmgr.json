@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "seqmgr",
+  "name": "SEQMGR",
+  "summary": "Starts a list of payloads by itself",
+  "category": "launchers",
+  "purposes": [
+    "payload-launcher"
+  ],
+  "repository": {
+    "id": 1514744059,
+    "name": "natedogg118/ps5-seqmgr"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "seqmgr.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "PS5 Payload Manager",
+  "know": "Only tested on PS5 firmware 13.42",
+  "reviewed": "2026-12-30"
+}

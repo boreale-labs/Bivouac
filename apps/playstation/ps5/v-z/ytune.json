@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ytune",
+  "name": "YTune",
+  "summary": "Plays YouTube Music in the PS5's own Music card, in the background over games",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "youtube"
+  ],
+  "repository": {
+    "id": 1512046526,
+    "name": "Tonitsu-oss/YTune"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ytune-menu.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "kstuff, a DNS payload such as nanoDNS and a YouTube account",
+  "know": "Experimental: developed on firmware 13.20, and player controls on 14.x are still being fixed",
+  "reviewed": "2026-12-30"
+}

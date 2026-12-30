@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ps4-120hz-unlock",
+  "name": "PS4 120Hz Unlock",
+  "summary": "Runs chosen games at 1080p 120 Hz and caps their frame rate",
+  "category": "system",
+  "purposes": [
+    "frame-rate"
+  ],
+  "repository": {
+    "id": 1512670405,
+    "name": "i-snake-z/PS4-120Hz-Unlock"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN and a screen that takes 1080p at 120 Hz",
+  "reviewed": "2026-12-30"
+}

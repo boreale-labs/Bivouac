@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "backsound",
+  "name": "BackSound",
+  "summary": "Plays audio files in the background, even while a game runs",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1492108050,
+    "name": "Mikadolebg/BackSound"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IV0000-BKSN00001_00-BACKSOUND0000000.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-30"
+}

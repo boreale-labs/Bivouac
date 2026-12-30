@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xinput2ps5",
+  "name": "XInput2PS5",
+  "summary": "Connects Xbox controllers to the PS5, over USB or Bluetooth",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers"
+  ],
+  "repository": {
+    "id": 1513310474,
+    "name": "Nexas-Developer/XInputPS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "anycontroller.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Based on AnyController. Tested on firmware 14.42",
+  "reviewed": "2026-12-30"
+}

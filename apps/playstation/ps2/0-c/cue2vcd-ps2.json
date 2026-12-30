@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "cue2vcd-ps2",
+  "name": "CUE2VCD-PS2",
+  "summary": "Turns PlayStation 1 CUE and BIN images into VCD files for POPS",
+  "category": "files",
+  "purposes": [
+    "game-images"
+  ],
+  "repository": {
+    "id": 1513775225,
+    "name": "Nathan-js458/cue2vcd-ps2"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "cue2vcd.elf",
+      "kind": "ee"
+    }
+  ],
+  "know": "Reads file names from POPS/cue2vcd.txt or GAME.CUE; no file browser, one track only",
+  "reviewed": "2026-12-30"
+}

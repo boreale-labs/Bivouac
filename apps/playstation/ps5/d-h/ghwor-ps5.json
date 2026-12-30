@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ghwor-ps5",
+  "name": "GHWoR: Ultimate Edition for PS5",
+  "summary": "Port of Guitar Hero: Warriors of Rock Ultimate Edition, for a DualSense or a guitar",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1512994555,
+    "name": "gangouskhan/GHWoR-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "GHWoR-PS5-v*-native.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "Your own Xbox 360 disc image of Guitar Hero: Warriors of Rock",
+  "warns": [
+    "game"
+  ],
+  "know": "Plays offline; guitar support still needs testing on a PS5",
+  "reviewed": "2026-12-30"
+}

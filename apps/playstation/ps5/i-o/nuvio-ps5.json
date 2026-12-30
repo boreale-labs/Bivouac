@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nuvio-ps5",
+  "name": "Nuvio PS5",
+  "summary": "Plays films and series from your Nuvio add-ons, in 4K HDR",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1493321953,
+    "name": "theghostonline1/Nuvio-PS5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "nuvio-ps5.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "A Nuvio account",
+  "warns": [
+    "sources"
+  ],
+  "know": "Torrents do not stream directly: an add-on's torrent links play through a debrid service",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "veyra-manager",
+  "name": "Veyra Manager",
+  "summary": "Manages each profile's picture, name, saves and trophies",
+  "category": "saves",
+  "purposes": [
+    "save-manager",
+    "achievements",
+    "profile-pictures"
+  ],
+  "repository": {
+    "id": 1513056315,
+    "name": "odevnicolas/veyra-manager"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "VeyraManager.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Test version, used on firmware 14.23 only. Back up first. Unlocked trophies cannot be locked again, and Sony may ban the account or console",
+  "reviewed": "2026-12-30"
+}

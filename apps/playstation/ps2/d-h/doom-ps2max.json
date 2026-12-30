@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "doom-ps2max",
+  "name": "Doom on maxsdk (PS2)",
+  "summary": "Port of Doom built on PrBoom+, played from your own game data",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1447427197,
+    "name": "ps2max32/doom"
+  },
+  "files": [
+    {
+      "console": "ps2",
+      "file": "doom-ps2max.zip",
+      "kind": "ee"
+    }
+  ],
+  "needs": "mx OS from ps2max, and the game data (IWAD) from your own copy of Doom",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

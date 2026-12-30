@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dgg-ps5",
+  "name": "DGG",
+  "summary": "Shows destiny.gg's stream and live chat side by side",
+  "category": "streaming",
+  "purposes": [
+    "video-sites",
+    "chat"
+  ],
+  "repository": {
+    "id": 1511679675,
+    "name": "HulkHogan420/dgg-ps5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA93947.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus",
+  "know": "The chat login key is stored on the PS5, where anyone who can reach its open FTP server can read it",
+  "reviewed": "2026-12-30"
+}

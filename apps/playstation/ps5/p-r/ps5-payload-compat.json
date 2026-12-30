@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ps5-payload-compat",
+  "name": "PS5 Payload Compatibility",
+  "summary": "Makes a fixed copy of some payloads built for older 14.xx firmware, from a browser",
+  "category": "system",
+  "repository": {
+    "id": 1512171058,
+    "name": "gangouskhan/ps5-payload-compat"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "payload-compat-auto*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader or Payload Manager",
+  "know": "One conversion rule, for firmware 14.00 to 14.42; not a universal converter",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "jelly5-zoniboy00",
+  "name": "Jelly5 (ZoniBoy00)",
+  "summary": "Client for a Jellyfin or Emby server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1514029522,
+    "name": "ZoniBoy00/Jelly5"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "Jelly5-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "ShadowMountPlus and a Jellyfin or Emby server",
+  "know": "An unofficial build of Jelly5 0.9.1 that fixes a black screen at launch on screens without 120 Hz",
+  "reviewed": "2026-12-30"
+}

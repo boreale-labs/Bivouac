@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "il-bunker",
+  "name": "Il Bunker",
+  "summary": "First-person horror game where you escape from a bunker",
+  "category": "games",
+  "repository": {
+    "id": 1512663540,
+    "name": "TheGoatRickyGoFast/Il-Bunker-PS4"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "IlBunker_v*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "know": "The game's text is in Italian only",
+  "reviewed": "2026-12-30"
+}

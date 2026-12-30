@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prosperosunshine-ps4",
+  "name": "ProsperoSunshine for PS4",
+  "summary": "Streams the PS4 to Moonlight on another device",
+  "category": "streaming",
+  "purposes": [
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1463406552,
+    "name": "thejswaggart/ProsperoSunshine"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "prospero_sunshine_ps4.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader, and Moonlight on another device",
+  "know": "Early version, 720p60. Tested on firmware 9.00, 13.52 and 14.00. The console's Remote Play is off while it runs",
+  "reviewed": "2026-12-30"
+}

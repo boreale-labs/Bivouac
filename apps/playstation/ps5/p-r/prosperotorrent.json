@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prosperotorrent",
+  "name": "ProsperoTorrent",
+  "summary": "Downloads torrents on the PS5, from the controller or a phone, and installs homebrew from a ZIP",
+  "category": "network",
+  "purposes": [
+    "torrent-client",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1512385518,
+    "name": "x-1de/ProsperoTorrent"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "ProsperoTorrent.elf",
+      "kind": "elf"
+    }
+  ],
+  "know": "Only version 0.1.1 has been confirmed on a console, a PS5 Slim on firmware 14.42",
+  "reviewed": "2026-12-30"
+}

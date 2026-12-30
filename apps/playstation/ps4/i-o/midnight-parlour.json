@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "midnight-parlour",
+  "name": "Midnight Parlour",
+  "summary": "Card and table games for pretend money, aboard a 1920s night train",
+  "category": "games",
+  "repository": {
+    "id": 1515872623,
+    "name": "KhageshVaidya/midnight-parlour"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "MidnightParlour-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "GoldHEN",
+  "reviewed": "2026-12-30"
+}

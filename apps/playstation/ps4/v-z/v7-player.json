@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "v7-player",
+  "name": "V7 Player Lite",
+  "summary": "Player for Stremio add-ons, IPTV playlists, Jellyfin and local files",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "live-tv",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1411070585,
+    "name": "realityofai32-stack/PS4-IPTV-STREMIO"
+  },
+  "files": [
+    {
+      "console": "ps4",
+      "file": "V7-Player-Lite-*.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "know": "Lite is free; a paid Premium edition adds motion smoothing",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "klogsrv-gangouskhan",
+  "name": "klogsrv (14.42 build)",
+  "summary": "Sends the system's log over the network, rebuilt for firmware 14.42",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 1511879656,
+    "name": "gangouskhan/klogsrv"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "klogsrv-ps5-fw*.elf",
+      "kind": "elf"
+    }
+  ],
+  "needs": "An ELF loader",
+  "know": "Only tested on firmware 14.42; the log port has no authentication",
+  "reviewed": "2026-12-30"
+}
