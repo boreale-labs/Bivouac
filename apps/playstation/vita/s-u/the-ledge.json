@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "the-ledge",
+  "name": "The Ledge",
+  "summary": "Short narrative game, five to ten minutes, based on Donald Honig's story Man With A Problem",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1419842431,
+    "name": "beaufortribbons/The-Ledge-Vita"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "The-Ledge-Vita-*.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Content warning from its author: suicide, death and disturbing imagery.",
+  "reviewed": "2026-12-30"
+}

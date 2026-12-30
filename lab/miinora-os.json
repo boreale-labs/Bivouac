@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "miinora-os",
+  "name": "MiiNora OS",
+  "summary": "Debian Linux for the original Nintendo 3DS, with an installer that copies it to the SD card",
+  "repository": {
+    "id": 1468616239,
+    "name": "sl4m3d/miinoraOS"
+  },
+  "reviewed": "2026-12-30",
+  "consoles": [
+    "n3ds"
+  ],
+  "works": [
+    "An installer that copies the Linux boot files to the SD card"
+  ],
+  "missing": [
+    "A boot tested on a real console",
+    "A desktop using both screens",
+    "Changes kept after a restart"
+  ],
+  "quote": "No hardware-boot success is claimed before a real-device test.",
+  "source": "https://github.com/sl4m3d/miinoraOS/blob/main/MiiNora-OS-0.2.2-alpha-SOURCE.zip"
+}

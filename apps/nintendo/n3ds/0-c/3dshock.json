@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "3dshock",
+  "name": "3DShock",
+  "summary": "Controls OpenShock shockers from a Nintendo 3DS",
+  "category": "network",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 959309063,
+    "name": "ComputerElite/3DShock"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3DShock.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An OpenShock shocker and an API token, loaded as a QR code",
+  "know": "Its author has moved the project to Codeberg: its releases on GitHub may no longer follow.",
+  "controls": [
+    {
+      "press": "L / R",
+      "does": "Choose a shocker"
+    },
+    {
+      "press": "D-pad up / down",
+      "does": "Set the intensity"
+    },
+    {
+      "press": "D-pad left / right",
+      "does": "Set the duration"
+    },
+    {
+      "press": "Y / X / B",
+      "does": "Vibrate, sound or shock"
+    },
+    {
+      "press": "SELECT",
+      "does": "Reload the shockers"
+    },
+    {
+      "press": "START",
+      "does": "Quit"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

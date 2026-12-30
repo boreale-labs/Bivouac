@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "pokemmo-nx",
+  "name": "PokeMMO-NX",
+  "summary": "Runs the online game PokeMMO, whose client it downloads from its makers",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1404996370,
+    "name": "Petit-Prince-dev/PokeMMO-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PokeMMO-NX-1.*.zip",
+      "programs": "switch/PokeMMO/PokeMMO.nro"
+    }
+  ],
+  "needs": "Your own game ROMs, and an internet connection",
+  "warns": [
+    "game",
+    "fetches"
+  ],
+  "know": "Start it in application mode: hold R while launching a game. PokeMMO's client is not open source.",
+  "features": [
+    "Downloads and updates the PokeMMO client",
+    "1280x720 in handheld mode, 1920x1080 when docked",
+    "Touch screen and a cursor moved with the stick"
+  ],
+  "reviewed": "2026-12-30"
+}

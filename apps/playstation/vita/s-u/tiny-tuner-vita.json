@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "tiny-tuner-vita",
+  "name": "Tiny Tuner",
+  "summary": "Basic guitar tuner",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1242359300,
+    "name": "Borris-ta/Vita-Guitar-Tuner"
+  },
+  "files": [
+    {
+      "console": "vita",
+      "file": "tiny_tuner.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "controls": [
+    {
+      "press": "START",
+      "does": "Quit"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

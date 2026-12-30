@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "paperboat3ds",
+  "name": "PaperBoat3DS",
+  "summary": "Port of PaperBoat to the Nintendo 3DS, from the user's own game files",
+  "repository": {
+    "id": 1376551970,
+    "name": "alexis-jayden824/PaperBoat3DS"
+  },
+  "reviewed": "2026-12-30",
+  "consoles": [
+    "n3ds"
+  ],
+  "works": [
+    "Title screen, file select and a first part of Toad Town, says its author"
+  ],
+  "missing": [
+    "Sound",
+    "Proof that it runs on a real console",
+    "The rest of the game"
+  ],
+  "quote": "M13 remains a playtest candidate until the hardware checklist",
+  "source": "https://github.com/alexis-jayden824/PaperBoat3DS/blob/cursor/paperboat3ds-refolded-97df/README.md"
+}

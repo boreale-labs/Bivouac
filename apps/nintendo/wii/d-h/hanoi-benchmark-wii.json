@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "hanoi-benchmark-wii",
+  "name": "Hanoi Benchmark",
+  "summary": "Times the Wii's processor on the Towers of Hanoi with 25 disks",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1187630122,
+    "name": "Fridsco/Wii_Homebrew"
+  },
+  "files": [
+    {
+      "console": "wii",
+      "file": "Hanoi-Native.zip",
+      "kind": "dol"
+    }
+  ],
+  "know": "Its author warns that it is a stress test, run at your own risk.",
+  "controls": [
+    {
+      "press": "HOME",
+      "does": "Quit"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

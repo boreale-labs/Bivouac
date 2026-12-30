@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "project-hollow",
+  "name": "Project Hollow",
+  "summary": "3D survival game: repair the generators and escape, or play the killer",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1460695379,
+    "name": "YourAverageIdiot12/PROJECT-HOLLOW-3ds-port-"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "project_hollow.cia",
+      "kind": "cia"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

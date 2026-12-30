@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "hexen-ii-ps3",
+  "name": "Hexen II",
+  "summary": "Port of Hexen II and Portal of Praevus, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1504679974,
+    "name": "annonymous4004/Hexen-II---Hammer-of-Thyrion---PS3-Port"
+  },
+  "files": [
+    {
+      "console": "ps3",
+      "file": "glhexen2.pkg",
+      "kind": "pkg"
+    }
+  ],
+  "needs": "The files pak0.pak and pak1.pak of your copy of Hexen II",
+  "warns": [
+    "game"
+  ],
+  "know": "Single player only: its author says there is no network play.",
+  "features": [
+    "Runs the mission pack Portal of Praevus, when you add its files",
+    "Loads custom map packs",
+    "720p, in 4:3 or widescreen"
+  ],
+  "reviewed": "2026-12-30"
+}

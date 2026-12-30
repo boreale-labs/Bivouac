@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "kvas-fox",
+  "name": "Kvas Fox",
+  "summary": "Role-playing game in Russian and English, ported from RPG Maker MZ by its author",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1474407281,
+    "name": "bobik3760-sudo/Fixes-kvaslisa-port-for-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "KvasFox.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Without the console's DSP firmware dump (dspfirm.cdc) the game has no sound.",
+  "features": [
+    "Russian and English, changed at any time",
+    "Touch menu on the bottom screen",
+    "Three save slots"
+  ],
+  "controls": [
+    {
+      "press": "A",
+      "does": "Talk or confirm"
+    },
+    {
+      "press": "B",
+      "does": "Back"
+    },
+    {
+      "press": "Y (hold)",
+      "does": "Sprint"
+    },
+    {
+      "press": "SELECT",
+      "does": "Change language"
+    },
+    {
+      "press": "START",
+      "does": "Save menu"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
