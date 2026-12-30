@@ -36,6 +36,7 @@
       place.classList.add("talk-here");
       clearTimeout(late);
       if (resizeHeight) frame.style.height = `${resizeHeight}px`;
+      if (discussion?.reactions) place.dispatchEvent(new CustomEvent("liked", { bubbles: true, detail: discussion.reactions.THUMBS_UP?.count ?? 0 }));
       if (discussion) counted?.((discussion.totalCommentCount + discussion.totalReplyCount).toLocaleString(lang));
       if (error?.includes("Discussion not found")) missing?.();
       // A session that no longer opens anything: without it, reading goes on.
