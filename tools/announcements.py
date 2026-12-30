@@ -17,8 +17,9 @@ import github
 CATEGORY = "announcements"      # GitHub's own « Announcements » category
 SCHEMA = 1
 SHOWN = 10                      # the latest ones; the others stay on GitHub
-QUERY = """query($owner:String!,$name:String!,$category:String!){repository(owner:$owner,name:$name){
-  id hasDiscussionsEnabled discussionCategory(slug:$category){id name}}}"""
+# The categories as a list, as comments.py asks: the workflow's own token finds no « announcements » by its address alone.
+QUERY = """query($owner:String!,$name:String!){repository(owner:$owner,name:$name){
+  id hasDiscussionsEnabled discussionCategories(first:25){nodes{id slug name}}}}"""
 LIST = """query($owner:String!,$name:String!,$category:ID!){repository(owner:$owner,name:$name){
   discussions(first:30,categoryId:$category,orderBy:{field:CREATED_AT,direction:DESC}){
     nodes{number title closed createdAt url bodyHTML}}}}"""
@@ -98,17 +99,18 @@ def fetch(ask=github.ask) -> dict:
     """The file the browser reads; without Discussions or without the category, no announcement."""
     owner, name = github.PROJECT.split("/")
 
-    def asked(query: str, category: str) -> dict:
-        answer = ask(f"{github.API}/graphql", {"query": query, "variables": {"owner": owner, "name": name, "category": category}})
+    def asked(query: str, **more) -> dict:
+        answer = ask(f"{github.API}/graphql", {"query": query, "variables": {"owner": owner, "name": name, **more}})
         if answer.get("errors"):
             raise ValueError(answer["errors"][0].get("message"))
         return answer["data"]["repository"]
 
-    repository = asked(QUERY, CATEGORY)
-    category = repository["hasDiscussionsEnabled"] and repository["discussionCategory"]
+    repository = asked(QUERY)
+    listed = repository["discussionCategories"]["nodes"] if repository["hasDiscussionsEnabled"] else []
+    category = next((one for one in listed if one["slug"] == CATEGORY), None)
     if not category:
         return {"schema": SCHEMA, "posts": []}
-    found = asked(LIST, category["id"])["discussions"]["nodes"]
+    found = asked(LIST, category=category["id"])["discussions"]["nodes"]
     return {"schema": SCHEMA, "repo": repository["id"], "category": category["id"], "name": category["name"], "posts": posts(found)}
 
 
