@@ -47,6 +47,17 @@ body:
     validations:
       required: true
   - type: dropdown
+    id: tried
+    attributes:
+      label: How far did you go?
+      description: A change is a system setting, files or an install on the console. A game’s own saves and settings are not one.
+      options:
+        - "I only opened it"
+        - "I used it, without changing the console"
+        - "I used it to change something on the console"
+    validations:
+      required: true
+  - type: dropdown
     id: result
     attributes:
       label: Result

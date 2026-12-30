@@ -223,11 +223,12 @@ A visitor recommends a homebrew with the 👍 above its sheet's [comments](#comm
 
 ## Works for me
 
-Visitors say how a homebrew ran for them: console, version tried, system version and result. The sheet counts the answers and never concludes: no percentage, no mark, nothing that the [grade](../docs/rules.md) reads. It sits at the top of the sheet's [comments](#comments), with no fold of its own.
+Visitors say how a homebrew ran for them: console, version tried, system version, how far they went and result. The sheet counts the answers and never concludes: no percentage, no mark, nothing that the [grade](../docs/rules.md) reads. It sits at the top of the sheet's [comments](#comments), with no fold of its own.
 
 - An answer is a discussion of the category **Works for me** (`works-for-me`, an open-ended discussion) titled `app/<id>`, made with the form [`.github/DISCUSSION_TEMPLATE/works-for-me.yml`](../.github/DISCUSSION_TEMPLATE/works-for-me.yml).
 - **No publication**: [`works.yml`](../.github/workflows/works.yml) runs on each answer, and [`tools/works.py`](../tools/works.py) writes them all in `works.json` (`schema` 1) on the branch `works`. The sheet reads it from `raw.githubusercontent.com` when it is opened ([`assets/works.js`](assets/works.js)): an answer shows a few minutes later. GitHub sees the address of who reads, as for any file it serves.
 - While the Discussions are off, the category is missing or the file is out of reach, no sheet shows the part.
+- How far the try went is kept as `tried` in `works.json`: `opened`, `used` (nothing on the console changed) or `changed` (a system setting, files, an install). The sheet does not show it. An answer without it, as all those given before 2026-12-30, is read as before and never counts as a change tried.
 - The form's labels and choices are what is read: a test holds them to `tools/works.py`. A new console goes in both.
 - An answer without a console, a version or a result is left aside. So is one for a console the homebrew's programs do not run on. One account counts once for a console and a version: its latest answer.
 - The version the sheet shows today is counted on its own; others are listed apart and never added to it.

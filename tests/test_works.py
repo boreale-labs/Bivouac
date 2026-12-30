@@ -37,11 +37,11 @@ class Reading(unittest.TestCase):
     @unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
     def test_the_form_asks_what_is_read(self):
         form = (ROOT / ".github/DISCUSSION_TEMPLATE" / f"{works.CATEGORY}.yml").read_text(encoding="utf-8")
-        for label in (*works.FIELDS.values(), *works.RESULTS):
+        for label in (*works.FIELDS.values(), works.TRIED_FIELD, *works.TRIED, *works.RESULTS):
             self.assertIn(label, form)
         self.assertEqual(works.NAMES, {name.replace("\u00a0", " "): console for console, name in CONSOLES.items()})
         offered = re.findall(r'^        - "?([^"\n]+?)"?$', form, re.M)
-        self.assertEqual(offered, [name.replace("\u00a0", " ") for name in CONSOLES.values()] + list(works.RESULTS))
+        self.assertEqual(offered, [name.replace("\u00a0", " ") for name in CONSOLES.values()] + list(works.TRIED) + list(works.RESULTS))
 
     def test_an_answer_badly_filled_is_left_aside(self):
         bad = ["", "it works", answered(console="Toaster"), answered(version="latest"), answered(version="1.0 <b>"),
@@ -62,6 +62,13 @@ class Reading(unittest.TestCase):
         self.assertEqual(works.report(answered(firmware="19.0.1 (Atmosphere)"))["firmware"], "19.0.1")
         self.assertEqual(works.report(answered(firmware="11.17.0-50E"))["firmware"], "11.17.0-50E")
         self.assertEqual(works.report(answered(firmware="the last one"))["firmware"], "")
+
+    def test_how_far_the_try_went_is_kept_when_said(self):
+        for answer, tried in works.TRIED.items():
+            self.assertEqual(works.report(f"{answered()}\n\n### {works.TRIED_FIELD}\n\n{answer}")["tried"], tried)
+        # An answer given before the question, or left empty, says nothing of a change to the console.
+        for body in (answered(), f"{answered()}\n\n### {works.TRIED_FIELD}\n\n_No response_"):
+            self.assertNotIn("tried", works.report(body))
 
     def test_one_answer_counts_for_a_person_a_console_and_a_version(self):
         found = works.gather([thread(answered(result="It does not work", version="v1.0.0"), at="2026-12-22T10:00:00Z", author="Visitor"),

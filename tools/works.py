@@ -26,6 +26,11 @@ TITLE = re.compile(r"app/([a-z0-9-]+)")
 # The form's labels and answers, in English: a test holds the form to them.
 FIELDS = {"console": "Console", "version": "Version tried", "firmware": "System version", "result": "Result"}
 RESULTS = {"It works": "works", "It works, with problems": "partly", "It does not work": "fails"}
+# How far the try went: "changed" alone says that something was written to the console. Asked since
+# 2026-12-30: an older answer has no TRIED_FIELD heading, and says nothing of it.
+TRIED_FIELD = "How far did you go?"
+TRIED = {"I only opened it": "opened", "I used it, without changing the console": "used",
+         "I used it to change something on the console": "changed"}
 # The names the form offers: the site's (site_parts.CONSOLES, a test holds them together). comments.py runs without the site's library.
 NAMES = {
     "Switch": "switch", "Switch 2": "switch2", "3DS": "n3ds", "DS": "nds", "Wii U": "wiiu", "Wii": "wii", "GameCube": "gamecube",
@@ -54,13 +59,17 @@ def version_of(written: str) -> str:
 
 def report(body: str) -> dict | None:
     """What a discussion's first message reports; None without a console, a version and a result."""
-    said = {key: answers(body).get(label, "") for key, label in FIELDS.items()}
+    given = answers(body)
+    said = {key: given.get(label, "") for key, label in FIELDS.items()}
     console, result = NAMED.get(said["console"].lower()), RESULTS.get(said["result"])
     version = re.sub(r"^([vV])\.? +(?=\d)", r"\1", said["version"])
     if not console or not result or not VERSION.fullmatch(version) or notes.REFUSED.search(version):
         return None
     firmware = SYSTEM.match(said["firmware"])
-    return {"console": console, "version": version, "result": result, "firmware": firmware[0] if firmware else ""}
+    found = {"console": console, "version": version, "result": result, "firmware": firmware[0] if firmware else ""}
+    if tried := TRIED.get(given.get(TRIED_FIELD, "")):
+        found["tried"] = tried
+    return found
 
 
 def gather(discussions: list) -> dict:
