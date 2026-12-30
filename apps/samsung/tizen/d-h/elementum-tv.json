@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "elementum-tv",
+  "name": "Elementum TV",
+  "summary": "Browses films and shows on your own Elementum server and plays them on the TV",
+  "category": "media",
+  "purposes": [
+    "video-player"
+  ],
+  "repository": {
+    "id": 1448135628,
+    "name": "ElementumOrg/elementum-tv"
+  },
+  "files": [
+    {
+      "console": "tizen",
+      "file": "Elementum-*.wgt",
+      "kind": "wgt"
+    },
+    {
+      "console": "webos",
+      "file": "Elementum-*.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "Elementum 0.1.124 or later on a machine of your network",
+  "warns": [
+    "sources"
+  ],
+  "know": "The author has not tried it on a real LG TV yet",
+  "reviewed": "2026-12-30"
+}
