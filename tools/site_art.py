@@ -74,6 +74,8 @@ def crests(grade: int) -> str:
 # What asks for care: the board of a console, and what a page wants to be read. Neither is an alarm.
 DEEP = ('<svg class="deep-sign" viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="4.5" width="11" height="11" rx="2.5"/>'
         '<path d="M8 1.5v3M12 1.5v3M8 15.5v3M12 15.5v3M1.5 8h3M1.5 12h3M15.5 8h3M15.5 12h3"/></svg>')
+# Two summits side by side: the way to compare.
+BESIDE = '<svg viewBox="0 0 34 20" aria-hidden="true"><path d="M0 20 8.5 4 17 20Z M17 20 25.5 0 34 20Z"/></svg>'
 NOTE = '<svg class="note-sign" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6v.1"/></svg>'
 
 
