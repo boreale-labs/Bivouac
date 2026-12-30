@@ -12,6 +12,7 @@ from datetime import date
 from itertools import groupby
 from urllib.parse import quote
 
+import comments_page
 import compare_page
 import formats_page
 import quality
@@ -678,7 +679,7 @@ def told(app: dict, index: dict, known: dict) -> dict:
 
 def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: str = "", follow: str = "") -> dict:
     """What is written once for every language (once.py): TOP, the parts that sheet.js puts in the page's own half, then those
-    of site/rest.html: the scale, what it changes and touches, its life, its notes, its file. `url` is the site's address,
+    of site/rest.html: the scale, what it changes and touches, its life, its notes, its comments, its file. `url` is the site's address,
     `follow` its feed's."""
     return {
         "trail": trail(app, catalog, home),
@@ -694,6 +695,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
+        "comments": comments_page.part(app, index.get("comments"), language, catalog, written),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),
         "also": relations_page.similar(app, index, language, catalog, {}, home),

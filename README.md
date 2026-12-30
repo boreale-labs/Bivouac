@@ -22,6 +22,8 @@ An index of homebrew for Nintendo consoles (Switch, Switch 2, 3DS, DS, Wii U, Wi
 
 The site can also [read your console's memory card](https://bivouac.boreale.dev/card/), a Switch's, a Wii U's, a Wii's, a 3DS's or a PSP's: it says which homebrews are on it, which are behind and what can replace those left alone. The browser reads the card by itself, and nothing of it is sent.
 
+Each sheet has its comments, kept in this repository's [Discussions](https://github.com/boreale-labs/Bivouac/discussions): read on the site without an account, written on GitHub with one, the homebrew's author marked as such ([how](site/README.md#comments)).
+
 ## Use the data
 
 The homebrew built before system 21.0.0's change, with the version read:
