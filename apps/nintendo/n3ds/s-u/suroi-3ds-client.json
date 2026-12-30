@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "suroi-3ds-client",
+  "name": "Suroi 3DS Client",
+  "summary": "Unofficial client for Suroi, a 2D battle royale played online",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1510845696,
+    "name": "occiedaocelot/SUROI3DSCLIENT"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "SUROI3DSCLIENT.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "reviewed": "2026-12-30"
+}

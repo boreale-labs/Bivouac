@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bomb-defusal",
+  "name": "Bomb Defusal",
+  "summary": "Puzzle game: step on every tile before the fuse burns out",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1515521757,
+    "name": "multicolor-rgb/Bomb-Defusal-U"
+  },
+  "files": [
+    {
+      "console": "wiiu",
+      "file": "BombDefusal-WiiU-sd-card.zip",
+      "kind": "wuhb"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Its port has not been run on a Wii U by its author",
+  "reviewed": "2026-12-30"
+}

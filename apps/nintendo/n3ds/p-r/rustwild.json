@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rustwild",
+  "name": "Rustwild",
+  "summary": "Tactics game between two teams of animal-shaped mechs that move at the same time",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1511861018,
+    "name": "jacksonhcnz/rustwild"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "rustwild.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}

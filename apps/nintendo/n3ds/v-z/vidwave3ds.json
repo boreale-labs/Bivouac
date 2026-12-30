@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vidwave3ds",
+  "name": "VidWave3DS",
+  "summary": "Watches the videos of VidWave",
+  "category": "streaming",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1511787889,
+    "name": "hdelgado20/VidWave3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "vidwave3ds.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "New 3DS and New 2DS only",
+  "reviewed": "2026-12-30"
+}

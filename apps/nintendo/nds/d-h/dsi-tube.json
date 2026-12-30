@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dsi-tube",
+  "name": "dsi-tube",
+  "summary": "Watches YouTube on a DSi, with a PC that finds and converts the videos",
+  "category": "streaming",
+  "purposes": [
+    "youtube"
+  ],
+  "repository": {
+    "id": 1514443540,
+    "name": "xyozzz/dsi-tube"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "dsitube.nds",
+      "kind": "nds"
+    }
+  ],
+  "needs": "A program of the project on the computer",
+  "know": "It only runs on a DSi. The computer needs Linux",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kingfisher",
+  "name": "Kingfisher",
+  "summary": "IRC chat client",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1511919466,
+    "name": "littlejug7964/kingfisher"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "kingfisher.cia",
+      "kind": "cia"
+    },
+    {
+      "console": "nds",
+      "file": "kingfisher.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "On a DS or DS Lite, it only joins open or WEP Wi-Fi networks.",
+  "reviewed": "2026-12-30"
+}

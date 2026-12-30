@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tilawah-3ds",
+  "name": "Tilawah 3DS",
+  "summary": "Reader for the Quran, with recitation",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1516063763,
+    "name": "deavega/tilawah-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Tilawah.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "In Indonesian; the recitation audio is a separate download",
+  "reviewed": "2026-12-30"
+}

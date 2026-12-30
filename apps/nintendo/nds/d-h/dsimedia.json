@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "dsimedia",
+  "name": "DSiMedia",
+  "summary": "Plays MP3 and AAC music from folders and shows photos",
+  "category": "media",
+  "purposes": [
+    "music-player",
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1515067321,
+    "name": "Wh0ba/DSiMedia"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "DSiMedia-*.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "Open it in DSi mode: the camera's photos cannot be read otherwise",
+  "reviewed": "2026-12-30"
+}

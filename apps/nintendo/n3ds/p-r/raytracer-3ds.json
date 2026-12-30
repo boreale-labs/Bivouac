@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "raytracer-3ds",
+  "name": "Ray Tracer 3D",
+  "summary": "Real-time ray-traced scenes in stereoscopic 3D",
+  "category": "games",
+  "purposes": [
+    "demo"
+  ],
+  "repository": {
+    "id": 1510702975,
+    "name": "he60/raytracer-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "raytracer.3dsx",
+      "kind": "3dsx"
+    }
+  ],
+  "know": "The release also has Ember, a short story game made for the New 3DS, and Ray Forest",
+  "reviewed": "2026-12-30"
+}

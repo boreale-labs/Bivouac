@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "rex3ds",
+  "name": "Rex3DS",
+  "summary": "Terminal for Rex sessions running on a computer, over Tailscale",
+  "category": "network",
+  "purposes": [
+    "remote-shell"
+  ],
+  "repository": {
+    "id": 1515362154,
+    "name": "dimapanov/Rex3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Rex3DS.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "A computer running Rex, and a Tailscale account",
+  "reviewed": "2026-12-30"
+}

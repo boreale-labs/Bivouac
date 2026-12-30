@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "tamadesk-and-friends",
+  "name": "TamaDesk and Friends",
+  "summary": "Emulates virtual pets such as Tamagotchi, from the user's own firmware files",
+  "category": "emulators",
+  "purposes": [
+    "emulator-tamagotchi"
+  ],
+  "repository": {
+    "id": 1514070789,
+    "name": "AveyCole/TamaDesk-and-Friends"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "TamaDS-Link.zip",
+      "kind": "cia"
+    },
+    {
+      "console": "wii",
+      "file": "WiiTama-Link.zip",
+      "kind": "dol"
+    }
+  ],
+  "needs": "The firmware files of your own virtual pets",
+  "warns": [
+    "borrowed"
+  ],
+  "know": "Its author calls the newer cores experimental",
+  "reviewed": "2026-12-30"
+}

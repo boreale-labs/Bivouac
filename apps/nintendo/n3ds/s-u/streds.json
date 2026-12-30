@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "streds",
+  "name": "STREDS",
+  "summary": "Plays movies, series and YouTube, with the add-ons you choose",
+  "category": "streaming",
+  "purposes": [
+    "video-player",
+    "youtube",
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1510671751,
+    "name": "Jeeoo/STREDS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "STREDS.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "sources"
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}

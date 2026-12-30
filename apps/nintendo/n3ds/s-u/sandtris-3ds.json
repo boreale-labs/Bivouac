@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sandtris-3ds",
+  "name": "Sandtris3DS",
+  "summary": "Falling-block puzzle game where the blocks turn to sand",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1514130024,
+    "name": "saucekid/Sandtris3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "sandtris.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2026-12-30"
+}

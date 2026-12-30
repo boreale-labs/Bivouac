@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fontswap-3ds",
+  "name": "FontSwap",
+  "summary": "Gives each game a font with the letters of its region",
+  "category": "system",
+  "purposes": [
+    "game-language"
+  ],
+  "repository": {
+    "id": 1504215868,
+    "name": "hamsterb0t/fontswap-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "fontswap-3ds-v*.zip",
+      "kind": "3gx"
+    }
+  ],
+  "warns": [
+    "firmware"
+  ],
+  "know": "Few consoles and systems have been tested, says its author",
+  "reviewed": "2026-12-30"
+}

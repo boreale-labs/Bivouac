@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "3ds-ocr",
+  "name": "3DS OCR",
+  "summary": "Plugin that reads Japanese text in games, looks up words and translates it",
+  "category": "overlays",
+  "purposes": [
+    "game-translation",
+    "dictionary",
+    "game-plugins"
+  ],
+  "repository": {
+    "id": 1464948216,
+    "name": "mchurcher92/3ds-ocr"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "3ds-ocr-installer.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "An internet connection",
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}

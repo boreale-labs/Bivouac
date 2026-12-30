@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "diag-3ds",
+  "name": "Diag 3DS",
+  "summary": "Tests the buttons, sticks, screens and speakers and shows system details",
+  "category": "system",
+  "purposes": [
+    "controller-tester",
+    "screen-test",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1516916116,
+    "name": "HandRust/diag-3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "diag.cia",
+      "kind": "cia"
+    }
+  ],
+  "know": "Tested on a New 2DS XL only",
+  "reviewed": "2026-12-30"
+}

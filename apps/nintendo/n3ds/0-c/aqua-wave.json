@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "aqua-wave",
+  "name": "Aqua-Wave",
+  "summary": "Music player with lyrics, themes and visualizers",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1514112990,
+    "name": "shakyrattle/Aqua-Wave"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "aqua-wave.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "fetches"
+  ],
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}

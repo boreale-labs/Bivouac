@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "melee-ps5-recomp",
+  "name": "Super Smash Bros. Melee on PS5",
+  "summary": "Port of Super Smash Bros. Melee, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "fighting-game"
+  ],
+  "repository": {
+    "id": 1512072303,
+    "name": "CallMeBrado/Super-Smash-Bros-Melee-PS5-Recomp"
+  },
+  "files": [
+    {
+      "console": "ps5",
+      "file": "PPSA98994-*.zip",
+      "kind": "app"
+    }
+  ],
+  "needs": "The American GameCube disc of Super Smash Bros. Melee",
+  "warns": [
+    "game"
+  ],
+  "know": "By default it sends logs and game screenshots and lets its maintainer watch live; this can be turned off",
+  "reviewed": "2026-12-30"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "pukey-3ds",
+  "name": "Pukey 3DS",
+  "summary": "Unofficial port of the game PUKEY GODDESS SHOT TRICK",
+  "category": "games",
+  "repository": {
+    "id": 1509468800,
+    "name": "KaliLugu/PUKEY_GODDESS_3ds"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "pukey-3ds.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own copy of PUKEY GODDESS SHOT TRICK (PC)",
+  "warns": [
+    "game"
+  ],
+  "know": "Its author presents it as an early version. The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}

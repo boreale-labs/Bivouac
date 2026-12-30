@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "puzzle-and-bugs",
+  "name": "Puzzle and Bugs",
+  "summary": "Puzzle game: lay leaf paths so that ladybugs can cross the garden",
+  "category": "games",
+  "purposes": [
+    "puzzle-game"
+  ],
+  "repository": {
+    "id": 1512744111,
+    "name": "marimfontoura-commits/puzzle-and-bugs-3ds-port"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "puzzle-and-bugs.cia",
+      "kind": "cia"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2026-12-30"
+}

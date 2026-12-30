@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "armagetron-advanced-dsi",
+  "name": "Armagetron Advanced DSi",
+  "summary": "The 3D light cycle game Armagetron Advanced, against the computer or online",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1512695549,
+    "name": "dozer8383/armagetronad-ndsi"
+  },
+  "files": [
+    {
+      "console": "nds",
+      "file": "armagetronad-dsi.nds",
+      "kind": "nds"
+    }
+  ],
+  "know": "It only runs on a DSi. Its author calls the port a work in progress",
+  "reviewed": "2026-12-30"
+}

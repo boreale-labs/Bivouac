@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "parlorcade",
+  "name": "Parlorcade",
+  "summary": "Client for RomM, your own server of old games",
+  "category": "files",
+  "purposes": [
+    "rom-library",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1512964053,
+    "name": "parlorcade/parlorcade"
+  },
+  "files": [
+    {
+      "console": "webos",
+      "file": "io.github.parlorcade.webos_*_all.ipk",
+      "kind": "ipk"
+    }
+  ],
+  "needs": "A rooted TV with Homebrew Channel and a RomM 5.5 or newer server",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Made for webOS 11; webOS 8 to 10 is experimental and older versions are not supported yet",
+  "reviewed": "2026-12-30"
+}

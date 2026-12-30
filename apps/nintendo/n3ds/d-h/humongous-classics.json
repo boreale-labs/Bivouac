@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "humongous-classics",
+  "name": "Humongous Classics",
+  "summary": "Starts your own Humongous Entertainment games from a 3D carousel, with ScummVM",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1514175716,
+    "name": "thetalldutchie/Humongous-Classics-3DS"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "Humongous-Classics-v*.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Game files from your own copy of a supported Humongous Entertainment game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2026-12-30"
+}

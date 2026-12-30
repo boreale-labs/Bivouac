@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "circleclick",
+  "name": "CircleClick",
+  "summary": "Unofficial port of osu! that plays your own beatmaps",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1500164074,
+    "name": "n-ivan/circleclick"
+  },
+  "files": [
+    {
+      "console": "n3ds",
+      "file": "circleclick.cia",
+      "kind": "cia"
+    }
+  ],
+  "needs": "Your own songs and beatmaps",
+  "know": "The release has a version for the Homebrew Launcher too.",
+  "reviewed": "2026-12-30"
+}
