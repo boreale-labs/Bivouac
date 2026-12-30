@@ -1,17 +1,18 @@
 """« Works for me »: what is read of an answer, and what a sheet counts of it."""
+import json
 import re
+import shutil
+import subprocess
 import sys
 import unittest
 from pathlib import Path
-from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-import comments  # noqa: E402
 import works  # noqa: E402
 from tests.test_site import LIBRARY, Building, app, file  # noqa: E402
 if LIBRARY:
-    import whole
+    import works_page
     from site_parts import CONSOLES
 
 URL = "https://github.com/boreale-labs/Bivouac/discussions/9"
@@ -22,7 +23,7 @@ def answered(console="Switch", version="1.0.0", firmware="19.0.1", result="It wo
             f"### Result\n\n{result}\n\n### Anything to add?\n\n_No response_")
 
 
-def thread(body=None, author="visitor", at="2026-12-20T10:00:00Z", title="app/lamp", category="show-and-tell", **more) -> dict:
+def thread(body=None, author="visitor", at="2026-12-20T10:00:00Z", title="app/lamp", category="works-for-me", **more) -> dict:
     return {"title": title, "category": {"slug": category}, "author": {"login": author} if author else None, "createdAt": at,
             "url": URL, "body": answered() if body is None else body, "closed": False, **more}
 
@@ -43,6 +44,15 @@ class Reading(unittest.TestCase):
         self.assertEqual(works.gather([thread(body) for body in bad]), {})
         self.assertEqual(works.gather([thread(title="lamp"), thread(category="general"), thread(author=None), thread(closed=True)]), {})
 
+    def test_nowhere_to_answer_is_said(self):
+        def page(enabled=True, category={"id": "1"}):
+            return lambda *_: {"data": {"repository": {"hasDiscussionsEnabled": enabled, "discussionCategory": category,
+                                                       "discussions": {"nodes": [thread()], "pageInfo": {"hasNextPage": False, "endCursor": None}}}}}
+
+        self.assertEqual(works.kept(works.fetch(page()))["open"], True)
+        for closed in (page(enabled=False), page(category=None)):
+            self.assertEqual(works.kept(works.fetch(closed)), {"schema": 1, "open": False, "sheets": {}})
+
     def test_the_system_version_is_optional_and_short(self):
         self.assertEqual(works.report(answered(firmware="19.0.1 (Atmosphere)"))["firmware"], "19.0.1")
         self.assertEqual(works.report(answered(firmware="11.17.0-50E"))["firmware"], "11.17.0-50E")
@@ -55,39 +65,42 @@ class Reading(unittest.TestCase):
                          [("switch", "0.9", "works"), ("switch", "v1.0.0", "fails"), ("switch2", "1.0.0", "works")])
 
 
-@unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
-class Showing(Building):
-    def part(self, *threads, language="en-US") -> str:
-        found = works.gather(list(threads))
-        with mock.patch.object(comments, "read", lambda data, kind="sheets": found if kind == "works" else {}):
-            page = whole.page(self.build(app("lamp", file(version="1.0.0"))), "app/lamp/", language)
-        return page.split('id="works"')[1].split('id="comments"')[0]
+NODE = shutil.which("node")
+SCRIPT = ROOT / "site" / "assets" / "works.js"
 
-    def test_without_an_answer_the_way_to_give_one(self):
-        part = self.part()
-        self.assertIn("discussions/new?category=show-and-tell&amp;title=app%2Flamp", part)
-        self.assertIn("no answer for this version", part)
 
-    def test_one_answer_concludes_nothing(self):
-        part = self.part(thread())
-        self.assertIn("A single answer", part)
-        self.assertNotIn("%", re.sub(r"<[^>]*>", "", part))
+@unittest.skipUnless(NODE, "node is not installed")
+class Counting(unittest.TestCase):
+    def count(self, reports, versions=("1.0.0",)) -> dict:
+        app = {"id": "lamp", "owner": "example", "consoles": [{"id": console, "name": console, "versions": list(versions)} for console in ("switch", "switch2")]}
+        script = (f"await import({json.dumps(SCRIPT.as_uri())});"
+                  f"console.log(JSON.stringify(globalThis.works.count({json.dumps(reports)}, {json.dumps(app)})));")
+        done = subprocess.run([NODE, "--input-type=module", "-e", script], capture_output=True, text=True, check=True)
+        return json.loads(done.stdout)
 
     def test_an_older_version_is_counted_apart(self):
-        part = self.part(thread(), thread(answered(version="v1.0.0", result="It works, with problems"), author="other"),
-                         thread(answered(version="0.9", result="It does not work"), author="third"))
-        self.assertNotIn("A single answer", part)
-        self.assertIn("Answers: 2", part)
-        now, older = part.split("Other versions, answers: 1")
-        self.assertNotIn("third", now)
-        self.assertIn("0.9", older)
+        found = self.count(works.gather([thread(), thread(answered(version="v1.0.0", console="Switch 2"), author="other"),
+                                         thread(answered(version="0.9", result="It does not work"), author="third")])["lamp"])
+        self.assertEqual((found["total"], found["older"]), (2, 1))
+        self.assertEqual([group["console"]["id"] for group in found["now"]], ["switch", "switch2"])
+        self.assertEqual([group["version"] for group in found["before"]], ["0.9"])
 
     def test_a_console_it_does_not_run_on_is_left_out(self):
-        self.assertIn("no answer for this version", self.part(thread(answered(console="PS5"))))
-        self.assertIn("Answers: 1", self.part(thread(answered(console="Switch 2"))))
+        self.assertEqual(self.count(works.gather([thread(answered(console="PS5"))])["lamp"])["total"], 0)
+        self.assertEqual(self.count(None)["total"], 0)
 
-    def test_without_the_reports_there_is_no_part(self):
-        self.assertNotIn('id="works"', self.sheet(app()))
+
+@unittest.skipUnless(LIBRARY, "library/boreale-site is not checked out")
+class Showing(Building):
+    def test_the_sheet_has_the_way_to_answer_and_no_answer_of_its_own(self):
+        page = self.sheet(app("lamp", file(version="1.0.0")))
+        self.assertIn('<div class="wk" id="works" hidden', page)
+        self.assertIn("discussions/new?category=works-for-me&amp;title=app%2Flamp", page)
+        self.assertIn(works_page.ANSWERS, page)
+
+    def test_a_newer_console_runs_what_was_made_for_the_one_before(self):
+        facts = works_page.facts(app("lamp", file(version="1.0.0")))
+        self.assertEqual([one["id"] for one in facts["consoles"]], ["switch", "switch2"])
 
 
 if __name__ == "__main__":

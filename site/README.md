@@ -181,7 +181,7 @@ The card is a postcard: the capture, before mountains of its icon's hue. The pag
 
 ## Comparing
 
-`compare/` puts two or three homebrews of one console side by side. A sheet leads there from those like it and from what can take its place, a list from its "Compare side by side" button.
+`compare/` puts two or three homebrews of one console side by side. A sheet leads there from a row under its download, with itself already chosen (it comes with the rest of the sheet, `TOP` in `tools/sheet_page.py`: it needs a script, as the page does), and with a second one from those like it and from what can take its place. A list leads there from its "Compare side by side" button.
 
 - **It names no winner.** It says what sets them apart, always in the same order: what each changes on the console, its grade, its upkeep, the current system, its size. Then the facts, line by line, in that order too.
 - **What nobody has read is told as unknown**, and counts neither for nor against: a homebrew with an unknown value is named beside the ones ahead. A grade an unknown answer may move is said to be so. A documented risk is in the table and sets nobody behind; none does not mean no risk, and the page says it.
@@ -208,13 +208,14 @@ A sheet's comments are the Discussions of Bivouac's repository: everyone reads t
 
 Visitors say how a homebrew ran for them: console, version tried, system version and result. The sheet counts the answers and never concludes: no percentage, no mark, nothing that the [grade](../docs/rules.md) reads.
 
-- An answer is a discussion of the category **Show and tell** titled `app/<id>`, made with the form [`.github/DISCUSSION_TEMPLATE/show-and-tell.yml`](../.github/DISCUSSION_TEMPLATE/show-and-tell.yml). It is one of the categories GitHub makes with the Discussions: nothing else to set up. [`tools/works.py`](../tools/works.py) reads it with the comments, [`tools/works_page.py`](../tools/works_page.py) writes it into the sheet.
+- An answer is a discussion of the category **Works for me** (`works-for-me`, an open-ended discussion) titled `app/<id>`, made with the form [`.github/DISCUSSION_TEMPLATE/works-for-me.yml`](../.github/DISCUSSION_TEMPLATE/works-for-me.yml).
+- **No publication**: [`works.yml`](../.github/workflows/works.yml) runs on each answer, and [`tools/works.py`](../tools/works.py) writes them all in `works.json` (`schema` 1) on the branch `works`. The sheet reads it from `raw.githubusercontent.com` when it is opened ([`assets/works.js`](assets/works.js)): an answer shows a few minutes later. GitHub sees the address of who reads, as for any file it serves.
+- While the Discussions are off, the category is missing or the file is out of reach, no sheet shows the part.
 - The form's labels and choices are what is read: a test holds them to `tools/works.py`. A new console goes in both.
 - An answer without a console, a version or a result is left aside. So is one for a console the homebrew's programs do not run on. One account counts once for a console and a version: its latest answer.
 - The version the sheet shows today is counted on its own; others are listed apart and never added to it.
 - The form's free text is not copied to the sheet: each answer leads to GitHub.
-- **Moderation**: delete the discussion, or close it, and it no longer counts.
-- While the Discussions are off, or when they cannot be read, no sheet has the part.
+- **Moderation**: delete the discussion and it leaves within minutes; close it and it leaves with the daily run.
 
 ## Without internet
 

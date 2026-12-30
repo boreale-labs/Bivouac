@@ -1,4 +1,4 @@
-"""The comments of the sheets, and their "Works for me" reports (works.py): the Discussions of Bivouac's repository (site/README.md, "Comments").
+"""The comments of the sheets: the Discussions of Bivouac's repository (site/README.md, "Comments").
 
 A sheet's thread is a discussion of the category CATEGORY titled app/<id>; its first message and
 what answers it are the sheet's comments. Several threads of one title are read as one. What a
@@ -14,7 +14,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import github
-import works
 
 SCHEMA = 1
 CATEGORY = "general"            # the category's address on GitHub; other categories are for something else
@@ -24,7 +23,7 @@ SAID = "author{login} body createdAt url"
 # counted, and read on GitHub.
 QUERY = """query($owner:String!,$name:String!,$after:String){repository(owner:$owner,name:$name){hasDiscussionsEnabled
   discussions(first:25,after:$after,orderBy:{field:CREATED_AT,direction:ASC}){pageInfo{hasNextPage endCursor}
-    nodes{title closed category{slug} %s comments(last:50){totalCount nodes{%s isMinimized deletedAt
+    nodes{title category{slug} %s comments(last:50){totalCount nodes{%s isMinimized deletedAt
       replies(first:20){totalCount nodes{%s isMinimized deletedAt}}}}}}}}""" % (SAID, SAID, SAID)
 
 
@@ -81,14 +80,13 @@ def fetch(ask=github.ask) -> list | None:
         after = page["pageInfo"]["endCursor"]
 
 
-def read(data: Path, kind: str = "sheets") -> dict | None:
-    """The sheets' threads kept in `data`, or their "works" reports (works.py); None when they were not read, which is not
-    the same as there being none."""
+def read(data: Path) -> dict | None:
+    """The sheets' threads kept in `data`; None when they were not read, which is not the same as there being none."""
     try:
         kept = json.loads((data / "comments.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return None
-    return kept.get(kind) if kept.get("schema") == SCHEMA else None
+    return kept["sheets"] if kept.get("schema") == SCHEMA else None
 
 
 def main() -> None:
@@ -99,7 +97,7 @@ def main() -> None:
         print("::notice::the repository has no Discussions: no comment part on the sheets")
         return
     sheets = gather(threads)
-    kept = {"schema": SCHEMA, "read": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sheets": sheets, "works": works.gather(threads)}
+    kept = {"schema": SCHEMA, "read": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sheets": sheets}
     Path(sys.argv[1]).write_text(json.dumps(kept, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"comments: {sum(len(one['comments']) for one in sheets.values())} on {len(sheets)} sheets")
 

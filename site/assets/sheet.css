@@ -26,9 +26,9 @@
 /* The camp needs a script: no button without one, and its place kept until camp.js is there. The same for what comes
    with the rest of the sheet at the top: nothing under it moves when it is there. */
 .js body:not([data-whole]) .sheet-get .actions::after { content: ""; flex: 1 1 auto; width: 13rem; height: 48px; }
-.js body:not([data-whole]) .sheet-get::after { content: ""; order: 1; display: block; height: 190px; }
-@media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 230px; } }
-.js body:not([data-whole]) .sheet-get:has(> .each)::after { height: 150px; }
+.js body:not([data-whole]) .sheet-get::after { content: ""; order: 1; display: block; height: 250px; }
+@media (max-width: 37.5em) { .js body:not([data-whole]) .sheet-get::after { height: 290px; } }
+.js body:not([data-whole]) .sheet-get:has(> .each)::after { height: 210px; }
 .keep[hidden] { display: none; }
 .js .keep[hidden] { display: inline-flex; visibility: hidden; }
 /* Those like it, by name: what a page has of them before its rest, or without a script. */
@@ -77,6 +77,11 @@
 /* In this order, whichever comes first: the buttons, the file and how it is opened, the numbers, where the answer comes from. */
 .sheet-get { display: flex; flex-direction: column; scroll-margin-top: 24px; }
 .sheet-get .read { order: 2; margin-top: 16px; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+/* Beside another: last under the download, a whole row to press. */
+.compare-from { order: 3; display: flex; align-items: center; gap: 12px; min-height: 52px; margin-top: 18px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--round-card); color: var(--text); font-weight: 600; text-decoration: none; }
+.compare-from svg { flex: none; width: 34px; height: 20px; fill: var(--muted); }
+.compare-from::after { content: ""; flex: none; width: 8px; height: 8px; margin-left: auto; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
+@media (hover: hover) { .compare-from:hover { border-color: var(--edge); background: var(--surface); } }
 .opens { margin-top: 10px; font-size: 1rem; line-height: 1.5; }
 .opens b { font-weight: 600; }
 .learn { margin-top: 6px; color: var(--muted); font-size: 0.9375rem; line-height: 1.6; } .learn a { display: inline-block; min-width: 24px; min-height: 24px; color: var(--muted); } .learn a:hover { color: var(--text); }
@@ -463,10 +468,10 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .wk-cards, .wk-tally, .wk-lines { margin: 0; padding: 0; list-style: none; }
 .wk-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 14px; }
 .wk-card { min-width: 0; padding: 14px 16px 16px; border-radius: var(--radius); background: color-mix(in srgb, var(--text) 5%, transparent); }
-.fold-in .wk-console { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; margin: 0; }
-.wk-console span, .fold-in .wk-what, .fold-in .wk-count, .fold-in .wk-one { color: var(--muted); font-size: 0.9375rem; }
-.fold-in .wk-count { margin: 0 0 10px; }
-.fold-in .wk-one { margin: 12px 0 0; }
+.wk .wk-console { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; margin: 0; }
+.wk-console span, .wk .wk-what, .wk .wk-count, .wk .wk-one { color: var(--muted); font-size: 0.9375rem; }
+.wk .wk-count { margin: 0 0 10px; }
+.wk .wk-one { margin: 12px 0 0; }
 .wk-tally { display: grid; gap: 10px; margin-top: 8px; }
 .wk-row { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: 4px 8px; align-items: center; }
 .wk-zero { color: var(--muted); }
@@ -479,7 +484,18 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .wk-lines li { display: flex; gap: 12px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
 .wk-lines li > div { min-width: 0; }
 .wk-lines .wk-mark { margin-top: 3px; }
-.fold-in .wk-lines p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; margin: 0; }
+.wk .wk-lines p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; margin: 0; }
 .ta-pole { fill: color-mix(in srgb, var(--text) 45%, transparent); }
 .talk-earlier .wk-cards { margin-bottom: 14px; }
 @media (forced-colors: active) { .wk-card, .wk-mark { border: 1px solid CanvasText; } .wk-bar rect:not(.wk-track) { fill: CanvasText; } }
+.wk[hidden] { display: none; }
+.wk { margin-bottom: 28px; }
+.wk h3 { margin: 0 0 4px; }
+.wk .wk-lede { margin: 0 0 14px; color: var(--muted); }
+.wk-found { margin-bottom: 14px; }
+.wk p { margin: 0; }
+.wk .wk-lede { margin-bottom: 14px; }
+.wk .wk-count { margin-bottom: 10px; }
+.wk .wk-one { margin-top: 12px; }
+.wk .talk-how { margin-top: 10px; font-size: 0.9375rem; }
+.wk .talk-name { margin: 0; }

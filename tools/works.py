@@ -2,14 +2,26 @@
 
 A report is a discussion of the category CATEGORY titled app/<id>, made with the form of
 .github/DISCUSSION_TEMPLATE/: GitHub writes each of its fields as a "### label" heading with the answer
-under it. comments.py reads the threads; this takes the reports among them. A report that cannot be read
-is left aside, and one account counts once for a console and a version: its latest answer.
-"""
-import re
+under it. A report that cannot be read is left aside, and one account counts once for a console and a
+version: its latest answer. .github/workflows/works.yml writes them in one file on the branch `works`,
+which a visitor's browser reads (site/assets/works.js): the site is not published again for an answer.
 
+Usage: tools/works.py <out.json>     (GITHUB_TOKEN must read this repository's discussions)
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import github
 import notes
 
-CATEGORY = "show-and-tell"      # one of the categories GitHub makes with the Discussions: nothing to set up
+CATEGORY = "works-for-me"       # « Works for me », an open-ended discussion category made by hand
+SCHEMA = 1
+QUERY = """query($owner:String!,$name:String!,$category:String!,$after:String){repository(owner:$owner,name:$name){
+  hasDiscussionsEnabled discussionCategory(slug:$category){id}
+  discussions(first:100,after:$after,orderBy:{field:CREATED_AT,direction:ASC}){pageInfo{hasNextPage endCursor}
+    nodes{title closed createdAt url body author{login} category{slug}}}}}"""
 TITLE = re.compile(r"app/([a-z0-9-]+)")
 # The form's labels and answers, in English: a test holds the form to them.
 FIELDS = {"console": "Console", "version": "Version tried", "firmware": "System version", "result": "Result"}
@@ -63,3 +75,37 @@ def gather(discussions: list) -> dict:
             key = (author.lower(), one["console"], version_of(one["version"]))
             found.setdefault(named[1], {})[key] = {"author": author, "at": thread["createdAt"], "url": thread["url"], **one}
     return {name: sorted(reports.values(), key=lambda one: one["at"]) for name, reports in found.items()}
+
+
+def fetch(ask=github.ask) -> list | None:
+    """Every discussion; None while there is nowhere to answer: the Discussions are off, or lack the category."""
+    owner, name = github.PROJECT.split("/")
+    found, after = [], None
+    while True:
+        answer = ask(f"{github.API}/graphql", {"query": QUERY, "variables": {"owner": owner, "name": name, "category": CATEGORY, "after": after}})
+        if answer.get("errors"):
+            raise ValueError(answer["errors"][0].get("message"))
+        repository = answer["data"]["repository"]
+        if not repository["hasDiscussionsEnabled"] or not repository["discussionCategory"]:
+            return None
+        found += repository["discussions"]["nodes"]
+        if not repository["discussions"]["pageInfo"]["hasNextPage"]:
+            return found
+        after = repository["discussions"]["pageInfo"]["endCursor"]
+
+
+def kept(discussions: list | None) -> dict:
+    """The file the browser reads."""
+    return {"schema": SCHEMA, "open": discussions is not None, "sheets": gather(discussions or [])}
+
+
+def main() -> None:
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    found = kept(fetch())
+    Path(sys.argv[1]).write_text(json.dumps(found, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    print(f"works: {sum(len(one) for one in found['sheets'].values())} answers on {len(found['sheets'])} sheets" if found["open"] else "works: nowhere to answer yet")
+
+
+if __name__ == "__main__":
+    main()
