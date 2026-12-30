@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ps5-first-evening",
+  "title": "First evening on PS5",
+  "summary": "Start your tools, move your files, keep your saves and play older games",
+  "homebrews": [
+    {
+      "id": "ps5-payload-manager",
+      "why": "Stores your payloads and starts them from a web page"
+    },
+    {
+      "id": "ps5-web-file-manager",
+      "why": "Manage the console's files from the browser of another device"
+    },
+    {
+      "id": "ps5upload",
+      "why": "Send files and homebrew from a computer or a phone, with each transfer checked"
+    },
+    {
+      "id": "garlic-savemgr",
+      "why": "Open your saves from a web page and back them up"
+    },
+    {
+      "id": "ps5-retroarch",
+      "why": "Older consoles in one place; it comes without games or BIOS files"
+    }
+  ],
+  "reviewed": "2026-12-30"
+}
