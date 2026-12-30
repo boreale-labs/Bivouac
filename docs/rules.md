@@ -56,6 +56,8 @@ Some homebrew can fetch, read or hold what belongs to others. It gets in, and it
 | `sources` | plays the sources its user adds |
 | `channels` | comes with a list of public links to channels |
 
+An emulator on its own says neither `copies` nor `firmware`, even when it runs the copies its user made or asks for the console's BIOS: it holds neither, and its user brings them. It says `emulates` for a console still on sale, and another kind when the emulator itself does what that kind names, such as downloading system software or reading keys.
+
 No app installs such a file from here: in [the open source](source.md) it has no `install`, and an app opens the project's page. The sheet never explains how to get copies, and links to no page that offers them. A risk its author documents, such as a ban, is shown besides, with its proof. A ban is spoken of only for a console whose maker still runs an online service: not for the DS, the GameCube, the PlayStation 2 or the first Xbox.
 
 ## What unlocks a console
