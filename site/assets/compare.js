@@ -63,6 +63,14 @@ const unsure = (text = words.cmp_unknown) => element("span", "unsure", drawing("
 const deep = () => element("span", "deep", drawing("deep"), words.deep_mark);
 const levelOf = (app) => (app.level === null ? unsure() : element("span", app.grade ? "level" : "level unrated", drawing(`crests-${app.grade}`), words[`grade_${app.grade}`]));
 const answer = (status) => element("span", `answer-sign ${status}`, drawing(`sign-${status}`), words[`qual_${status}`]);
+// A rule that is not followed, or not known, is said in its own words: the line's name with a cross would read as a yes.
+const rule = (app, name) => {
+  const status = app.status(name);
+  const said = { missing: "no", unknown: "unknown" }[status];
+  if (!said) return answer(status);
+  const key = `rule_${said}_${name}`;
+  return element("span", `answer-sign ${status}`, drawing(`sign-${status}`), (app.several && words[`${key}_many`]) || words[key]);
+};
 const system = (state) => element("span", `state ${state}`, element("i"), words[`state_${state}`]);
 const list = (items, css) => element("ul", css, ...items.map((item) => element("li", "", item)));
 const sheet = (id, name, css = "") => { const link = element("a", css, name); link.href = `${sheets}app/${id}/`; return link; };
@@ -99,7 +107,7 @@ const lines = (own_) => [
   ]],
   [words.qual_title, [
     { name: words.qual_word, cell: (app) => stack(levelOf(app), app.grade && element("small", "", words.grade_of.replace("{n}", app.grade)), app.open && element("small", "", words.cmp_open)) },
-    ...["fingerprint", "built", "guarded", "stable", "reports", "notes"].map((rule) => ({ name: words[`rule_q_${rule}`], same: (app) => app.status(rule), cell: (app) => answer(app.status(rule)) })),
+    ...["fingerprint", "built", "guarded", "stable", "reports", "notes"].map((id) => ({ name: words[`rule_q_${id}`], long: true, same: (app) => app.status(id), cell: (app) => rule(app, id) })),
   ]],
   [words.area_upkeep, [
     { name: words.upkeep, cell: (app) => ({ active: () => words.cmp_active, finished: () => words.cmp_finished, archived: () => stack(element("span", "left", element("i"), words.rel_left), words.upkeep_archived),

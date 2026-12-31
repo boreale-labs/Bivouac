@@ -20,6 +20,8 @@ def stop(language: str) -> str:
     return "。" if language[:2] in ("ja", "zh") else "."
 
 
+# The sentences that speak of "the file": with several, one of them is enough for the answer (site/assets/compare.js too).
+MANY = {"missing": ("built", "current", "stable"), "unknown": ("fingerprint", "built", "current", "firmware")}
 BANS = ("copies", "others")         # what a sheet warns of that has made makers ban a console or an account
 
 
@@ -63,14 +65,30 @@ def before(app: dict, language: str, catalog: dict, known: dict) -> str:
     return f'<div class="before"><h2>{catalog["before_title"]}</h2><ul>{"".join(lines)}</ul></div>' if lines else ""
 
 
-def rule(one: dict, language: str, catalog: dict) -> str:
+def told(one: dict, app: dict) -> str:
+    """The key of the sentence that says an answer. A rule that is not followed, or not known, is said as such: the sentence
+    of what is followed, with a cross beside it, reads as a yes."""
+    name, status = one["id"], one["status"]
+    if status not in ("missing", "unknown"):
+        return f"rule_q_{name}"
+    key = f"rule_{'no' if status == 'missing' else 'unknown'}_{name}"
+    if name == "tended" and status == "missing" and app["repository"]["archived"]:     # Its last change may be recent.
+        return f"{key}_archived"
+    several = MANY[status]
+    return f"{key}_many" if name in several and len(app["files"]) > 1 else key
+
+
+def rule(one: dict, app: dict, language: str, catalog: dict) -> str:
     value = one.get("value", "")
     # A last change is a day; the rest is a version, a licence or a count, as its source writes it.
     value = (when(value, language) if one["id"] == "tended" else text(value.replace("/", " / "))) if value else ""
-    proof = f'<a href="{link(one["source"])}">{catalog["qual_proof"]}<span class="sr">: {catalog[f"rule_q_{one['id']}"]}</span></a>' if one.get("source") else ""
+    title = catalog[told(one, app)]
+    proof = f'<a href="{link(one["source"])}">{catalog["qual_proof"]}<span class="sr">: {title}</span></a>' if one.get("source") else ""
     read = when(one["date"], language) if one.get("date") and one["status"] != "exempt" else ""
-    more = " · ".join(filter(None, (f'<b>{catalog[f"qual_{one['status']}"]}</b>', value, proof, read)))
-    return f'<li class="{one["status"]}">{sign(one["status"])}<div><p>{catalog[f"rule_q_{one['id']}"]}</p><small>{more}</small></div></li>'
+    # A sentence that says no, or that nobody knows, needs no word after it to say so again.
+    word = "" if one["status"] in MANY else f'<b>{catalog[f"qual_{one['status']}"]}</b>'
+    more = " · ".join(filter(None, (word, value, proof, read)))
+    return f'<li class="{one["status"]}">{sign(one["status"])}<div><p>{title}</p>{f"<small>{more}</small>" if more else ""}</div></li>'
 
 
 def sign(status: str) -> str:
@@ -93,7 +111,7 @@ def scale(app: dict, language: str, catalog: dict, home: str) -> str:
     bar = "".join(f'<i class="{status} w{weigh(one)}"></i>' for status in ("met", "missing", "unknown") for one in having(status))
     meter = f'<div class="meter"><span class="bar" role="img" aria-label="{attribute(said_points)}">{bar}</span><p>{said_points}</p></div>'
     group = lambda title, some, opened=False: (f'<details class="group"{" open" if opened else ""}><summary><span>{catalog[title]}</span><small>{len(some)}</small></summary>'   # noqa: E731
-                                               f'<ul class="rules">{"".join(rule(one, language, catalog) for one in some)}</ul></details>') if some else ""
+                                               f'<ul class="rules">{"".join(rule(one, app, language, catalog) for one in some)}</ul></details>') if some else ""
     groups = (group("qual_missing_title", having("missing"), True) + group("qual_met_title", having("met"), not having("missing"))
               + group("qual_unknown_title", having("unknown")) + group("qual_aside_title", [one for one in rules if not weigh(one) and one["status"] != "exempt"]))
     cap = f'<p class="capped">{catalog["qual_capped"]}</p>' if quality.capped(app) else ""

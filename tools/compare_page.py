@@ -48,6 +48,9 @@ def start(app: dict, index: dict, home: str, catalog: dict) -> str:
 def page(index: dict, language: str, catalog: dict) -> dict:
     words = {key: catalog[key] for key in WORDS}
     words |= {f"rule_q_{rule}": catalog[f"rule_q_{rule}"] for rule in RULES}
+    words |= {f"rule_{said}_{rule}": catalog[f"rule_{said}_{rule}"] for rule in RULES for said in ("no", "unknown") if f"rule_{said}_{rule}" in catalog}
+    words |= {f"rule_{said}_{rule}_many": catalog[f"rule_{said}_{rule}_many"] for status, said in (("missing", "no"), ("unknown", "unknown"))
+              for rule in quality_page.MANY[status] if rule in RULES}
     words |= {f"qual_{name}": catalog[f"qual_{name}"] for name in quality_page.SIGNS}
     words |= {f"chg_{what}": catalog[f"chg_{what}"] for what in quality.CHANGES}
     words |= {f"risk_{kind}": catalog[f"risk_{kind}"] for kind in quality.RISKS}
