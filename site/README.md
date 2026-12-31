@@ -104,7 +104,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 Small, and only where it says where something went. All of it goes away when the device asks for less motion.
 
 - From one page to the next, the icon of the homebrew opened goes to its sheet, and a collection's poster to its page, and both go back (`assets/morph.js` names them; a browser without cross-document view transitions just changes page). The page left writes its own address in `sessionStorage` (`bivouac-left`): under `no-referrer`, the history does not give it. A sheet waits for its content before its first drawing (`<link rel="expect">` in `slim.html`), or the icon would have nowhere to arrive.
-- A capture pressed grows to the whole page and goes back (`site.js`); the one chosen under the large one comes in.
+- A capture pressed grows to the whole page and goes back (`site.js`). The large one at the top of a sheet fades to the next every seven seconds while it is in sight and left alone; the pointer or the keyboard holds it, choosing one stops it, and a button pauses it. With less motion asked, it never turns by itself.
 - A card gives a little under the finger.
 
 ## Collections

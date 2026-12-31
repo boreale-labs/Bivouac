@@ -253,9 +253,27 @@ html:has(.at-hand) { scroll-padding-top: calc(var(--top) + 76px); }
 .sheet-media .shots ul[class] { grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; grid-auto-columns: auto; margin: 0; padding: 0; overflow: visible; }
 .sheet-media .shots .shot { border-radius: 18px; box-shadow: var(--card-shadow); }
 .sheet-media .shots img { max-height: 520px; object-fit: contain; }
-.sheet-media .shots.picks li:not(.on) { display: none; }
-/* The capture chosen under it comes in, instead of jumping. */
-@media (prefers-reduced-motion: no-preference) { .sheet-media .shots.picked li.on { animation: land 0.2s ease-out; } }
+/* All in one place, as tall as the tallest, so that nothing under them moves from one to the next; the captions share
+   the row under, and the arrows stay in the middle of the pictures' row. */
+.stage { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; }
+.sheet-media .shots.picks ul[class] { grid-area: 1 / 1 / 3 / 2; grid-template-rows: subgrid; row-gap: 0; touch-action: pan-y pinch-zoom; }
+.sheet-media .shots.picks li { grid-area: 1 / 1 / 3 / 2; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; align-self: stretch; visibility: hidden; opacity: 0; }
+.sheet-media .shots.picks li.on { visibility: visible; opacity: 1; }
+.sheet-media .shots.picks .shot { grid-row: 1; align-self: center; }
+.turn { grid-area: 1 / 1; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; margin: 10px; padding: 0; border: 0; border-radius: 50%; background: rgb(11 20 36 / 0.72); box-shadow: inset 0 0 0 1px rgb(238 243 251 / 0.4); color: #eef3fb; cursor: pointer; }
+.turn[hidden] { display: none; }
+.turn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+.turn .full { fill: currentColor; }
+.turn.before { align-self: center; justify-self: start; }
+.turn.next { align-self: center; justify-self: end; }
+.turn.play { align-self: end; justify-self: end; }
+@media (hover: hover) { .turn:hover { background: #0b1424; } }
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-media .shots.picks li { transition: opacity 0.45s ease, visibility 0.45s; }
+  .sheet-media .shots.picks li.on { transition: opacity 0.45s ease, visibility 0s; }
+  .turn { transition: scale 0.14s ease-out, background-color 0.14s ease; }
+  .turn:active { scale: 0.95; }
+}
 .thumbs { display: flex; gap: 10px; margin-top: 10px; }
 .thumbs button { flex: 0 1 150px; min-width: 0; min-height: 44px; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 0; border-radius: 10px; background: var(--surface); cursor: pointer; }
 .thumbs img { width: 100%; height: 100%; object-fit: cover; opacity: 0.65; }

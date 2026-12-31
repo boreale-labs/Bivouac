@@ -195,7 +195,7 @@ def shots(app: dict, root: str, language: str, catalog: dict) -> str:
                      f'width="{shot["width"]}" height="{shot["height"]}" alt="{attribute(label)}"{late} decoding="async"></a>{caption(shot, language, catalog)}</li>')
     row = f'    <ul class="shots-{len(found)}">{"".join(lines)}</ul>\n' if found else ""
     more = f'    <p class="elsewhere"><a class="textlink" href="{link(elsewhere)}">{catalog["s_elsewhere"]}</a></p>\n' if elsewhere else ""
-    said = " ".join(f'data-{name}="{attribute(catalog[key])}"' for name, key in (("close", "s_close"), ("before", "s_before"), ("next", "s_next")))
+    said = " ".join(f'data-{name}="{attribute(catalog[key])}"' for name, key in (("close", "s_close"), ("before", "s_before"), ("next", "s_next"), ("pause", "s_pause"), ("play", "s_play")))
     return f'<section class="section shots" id="shots" {said}>\n    <h2 class="sr">{catalog["s_shots"]}</h2>\n{row}{more}  </section>'
 
 
