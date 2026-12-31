@@ -76,6 +76,14 @@ In the browser, the camp is in `localStorage`, under `bivouac-camp`:
 
 Each key is `<id>@<console>`, each value the version last looked at. `looked` holds, for the same keys, the `at` of `changes.json` at that moment: a risk documented since is new to the visitor. Without it, what is new starts from the next visit. The site leaves a newer `schema` untouched. A browser keeps it for one address: a camp goes to another domain by its link.
 
+A visitor may back their camp up to a Gist of their own ([how](../site/README.md#backup)), in a file named `bivouac-camp.json`:
+
+```json
+{ "schema": 1, "apps": { "jksv@switch": "12/02/2025" }, "looked": {}, "marks": { "jksv@switch": 1, "edizon@switch": 2 } }
+```
+
+`apps` and `looked` are the browser's. `marks` counts, for each key, how often it went in or out of the camp: odd, it is in; even, it was taken out. Two camps are joined by keeping the higher mark of each key. A program that writes this file raises the mark of what it adds or removes, keeps the keys it does not know, and leaves a newer `schema` untouched. The browser's `bivouac-camp` holds `marks` too.
+
 ## A comparison
 
 ```

@@ -124,7 +124,7 @@ class CheckTest(unittest.TestCase):
         def error(name, hosts):
             return f"{name}: its policy's connect-src is {hosts}, not 'self' and Umami's alone"
 
-        ours = "'self' https://gateway.umami.is https://raw.githubusercontent.com"
+        ours = "'self' https://gateway.umami.is https://api.github.com https://raw.githubusercontent.com"
         self.assertEqual(check_site.answered([error("app/lamp/index.html", ours), error("fr/app/lamp/ (whole)", ours)]), [])
         kept = [error("author/sam/index.html", ours), error("index.html", ours), error("app/lamp/index.html", f"{ours} https://example.org")]
         self.assertEqual(check_site.answered(kept), kept)

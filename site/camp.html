@@ -32,6 +32,21 @@
     <form class="bring" novalidate><label for="bring">{{camp_bring}}</label><div class="finder-words"><input type="text" inputmode="url" id="bring" placeholder="{{camp_bring_text}}" aria-describedby="bring-said" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="button" type="submit">{{camp_bring_open}}</button></div><p id="bring-said" role="status"></p></form>
   </section>
 
+  <section class="section split" id="backup" data-words="{{save_words}}" hidden>
+    <div class="section-head"><h2>{{camp_save}}</h2><p>{{camp_save_text}}</p><p id="backup-said" role="status"></p></div>
+    <dl class="rows" data-when="off">
+      <div><dt>{{camp_save_public}}</dt><dd><p>{{camp_save_public_text}}</p></dd></div>
+      <div><dt>{{camp_save_token}}</dt><dd><p>{{camp_save_token_text}}</p><p><a class="button" href="https://github.com/settings/personal-access-tokens/new?name=Bivouac&amp;description=Camp+backup&amp;gists=write&amp;expires_in=366" target="_blank" rel="noreferrer">{{camp_save_token_make}}</a></p></dd></div>
+      <div><dt>{{camp_save_paste}}</dt><dd><div class="bring"><div class="finder-words"><input type="password" id="backup-token" placeholder="github_pat_…" aria-label="{{camp_save_field}}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="button" type="button" id="backup-on">{{camp_save_start}}</button></div></div><p>{{camp_save_paste_text}}</p></dd></div>
+    </dl>
+    <dl class="rows" data-when="on" hidden>
+      <div><dt>{{camp_save_gist}}</dt><dd><p>{{camp_save_public_text}}</p><p><a class="button" id="backup-see" target="_blank" rel="noreferrer">{{camp_save_see}}</a></p></dd></div>
+      <div><dt>{{camp_save_other}}</dt><dd><p>{{camp_save_other_text}}</p></dd></div>
+      <div><dt>{{camp_save_off}}</dt><dd><p>{{camp_save_off_text}}</p><p><button class="button" type="button" id="backup-off">{{camp_save_off}}</button></p></dd></div>
+      <div><dt>{{camp_save_erase}}</dt><dd><p>{{camp_save_erase_text}}</p><p><button class="button" type="button" id="backup-erase">{{camp_save_erase_button}}</button> <a class="button" href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noreferrer">{{camp_save_tokens}}</a></p></dd></div>
+    </dl>
+  </section>
+
   <section class="section split" id="carry" data-words="{{carry_words}}" hidden>
     <div class="section-head"><h2>{{camp_carry}}</h2><p>{{camp_carry_text}}</p></div>
     <dl class="rows">
@@ -42,3 +57,4 @@
     </dl>
   </section>
   <script type="module" src="{{root}}assets/carry.js"></script>
+  <script type="module" src="{{root}}assets/backup-page.js"></script>
