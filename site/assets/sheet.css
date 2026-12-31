@@ -254,6 +254,8 @@ html:has(.at-hand) { scroll-padding-top: calc(var(--top) + 76px); }
 .sheet-media .shots .shot { border-radius: 18px; box-shadow: var(--card-shadow); }
 .sheet-media .shots img { max-height: 520px; object-fit: contain; }
 .sheet-media .shots.picks li:not(.on) { display: none; }
+/* The capture chosen under it comes in, instead of jumping. */
+@media (prefers-reduced-motion: no-preference) { .sheet-media .shots.picked li.on { animation: land 0.2s ease-out; } }
 .thumbs { display: flex; gap: 10px; margin-top: 10px; }
 .thumbs button { flex: 0 1 150px; min-width: 0; min-height: 44px; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 0; border-radius: 10px; background: var(--surface); cursor: pointer; }
 .thumbs img { width: 100%; height: 100%; object-fit: cover; opacity: 0.65; }

@@ -62,26 +62,6 @@
     }
   };
 
-  // The tile of the homebrew opened goes to its sheet, and back.
-  const tiles = (inside) => {
-    if (page === "sheet") {
-      // From one sheet to another, the tile pressed takes the name that its own has until then.
-      for (const link of all(".near a, .app-what a", inside)) {
-        link.addEventListener("click", () => {
-          for (const tile of all(".tile")) tile.style.viewTransitionName = "none";
-          (link.closest(".app") ?? link).querySelector(".tile").style.viewTransitionName = "tile";
-        });
-      }
-      return;
-    }
-    for (const link of all(".app-what a", inside)) {
-      link.addEventListener("click", () => {
-        for (const tile of all(".app .tile")) tile.style.viewTransitionName = "";
-        link.closest(".app").querySelector(".tile").style.viewTransitionName = "tile";
-      });
-    }
-  };
-
   // The captures, whole, over the page: a row that a finger, the arrows or the keys move; a press beside one closes it.
   const captures = (inside) => {
     const shots = inside.querySelector("#shots");
@@ -157,7 +137,7 @@
         const one = make("button", { type: "button" });
         one.setAttribute("aria-label", link.firstElementChild.alt);
         one.append(make("img", { src: link.firstElementChild.getAttribute("src"), alt: "", loading: "lazy", decoding: "async" }));
-        one.addEventListener("click", () => pick(index));
+        one.addEventListener("click", () => { shots.classList.add("picked"); pick(index); });
         thumbs.append(one);
         return one;
       });
@@ -177,7 +157,7 @@
     }));
   };
 
-  const ready = (inside) => { recent(inside); copies(inside); tiles(inside); captures(inside); };
+  const ready = (inside) => { recent(inside); copies(inside); captures(inside); };
   ready(document);
   // What comes after the page: a row of a list, the rest of a sheet (once.js).
   document.addEventListener("rows", (event) => ready(event.detail));

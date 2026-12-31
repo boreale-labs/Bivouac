@@ -309,7 +309,8 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
            "head": f'{landscape.theme()}\n<link rel="icon" href="@root@assets/favicon.svg" type="image/svg+xml">',
            # In English the page has lang.js itself: it may send the visitor to another language before anything shows.
            "scripts": [*(["lang.js"] if folder(language) else []), "boreale.js", "chrome.js", "once.js", "site.js", "camp.js", "search.js", "works.js", "talk.js", "likes.js", "sheet.js"]}
-    return (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
+    morph = (SITE / "assets" / "morph.js").read_text(encoding="utf-8")       # once for a language, not a line in each page
+    return morph + (SITE / "frame.js").read_text(encoding="utf-8").replace("{{frame}}", json.dumps(own, ensure_ascii=False, separators=(",", ":")))
 
 
 # The looks a page has of its own, after the site's.

@@ -16,12 +16,18 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-bef
 :is(.deep, .noted, .left, .state, .refine, .camp-why) { overflow-wrap: anywhere; }
 .defs { position: absolute; }
 
-/* From one page to the next, a short fade; a homebrew's tile goes to its sheet (site.js names it). */
+/* From one page to the next, a short fade; a homebrew's tile goes to its sheet and back (morph.js names it). */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
   .tile.large { view-transition-name: tile; }
   ::view-transition-group(tile) { animation-duration: 0.32s; animation-timing-function: cubic-bezier(0.3, 0, 0.1, 1); }
   ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.18s; }
+}
+
+/* A card gives a little under the finger, as the buttons do. */
+@media (prefers-reduced-motion: no-preference) {
+  .showcase > .app, .coll a { transition: scale 0.16s ease-out; }
+  .showcase > .app:has(.app-what a:active), .coll a:active { scale: 0.98; }
 }
 
 /* ---- The home page's place: the fourth tent, which lights up now and then. */
