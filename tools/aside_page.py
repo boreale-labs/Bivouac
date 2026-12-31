@@ -4,7 +4,9 @@ A project is a line that opens. The companions' page has the few most followed o
 others behind a button. Each device has a page with all its companions: site/assets/aside.js takes from there those that a
 choice asks for, so the first page stays light whatever their number."""
 import json
+import sys
 
+import aside
 import devices
 import sheets
 import site_art as art
@@ -50,6 +52,8 @@ def card(one: dict, part: str, names: dict, language: str, catalog: dict, known:
         facts.append((catalog["cmp_changed"], when(repository["pushed"], language)))
         if one.get("released"):
             facts.append((catalog["mates_last"], f'<a href="{link(one["released"]["page"])}">{text(one["released"]["version"])}</a>, {when(one["released"]["date"], language)}'))
+    if one.get("page"):
+        actions.append(f'<a class="button" href="{own_page(one)}">{catalog["mates_page"]}<span class="sr">: {text(one["name"])}</span></a>')
     actions.append(f'<a class="button" href="{link(repository["url"])}">{catalog["source"]}<span class="sr">: {text(one["name"])}</span></a>')
     if one.get("docs"):
         actions.append(f'<a href="{link(one["docs"])}">{catalog["mates_docs"]}<span class="sr">: {text(one["name"])}</span></a>')
@@ -67,6 +71,13 @@ def card(one: dict, part: str, names: dict, language: str, catalog: dict, known:
             f'<div><h3>{text(one["name"])}</h3><p>{said(one, known, language)}</p>{where}{runs}</div></summary>'
             f'<div class="aside-in"><p class="aside-by">{owner}</p>{left}{warns}{know}{does}'
             f'<dl>{"".join(f"<div><dt>{name}</dt><dd>{what}</dd></div>" for name, what in facts)}</dl><p class="aside-to">{"".join(actions)}</p></div></details></li>')
+
+
+def own_page(one: dict) -> str:
+    """Its ready-made page, only on its author's GitHub Pages."""
+    if not aside.pages(one["page"], one["repository"]["name"]):
+        sys.exit(f"build_site: {one['page']} is not the GitHub Pages of {one['repository']['name']}")
+    return text(one["page"])
 
 
 def runs_on(one: dict, catalog: dict) -> str:
