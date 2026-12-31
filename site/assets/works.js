@@ -40,6 +40,7 @@
   if (typeof document === "undefined") return;
 
   const SHOWN = 6, OLDER = 8;
+  const byAuthor = (report, app) => Boolean(app.authors?.includes(String(report.author).toLowerCase()));
   const MARKS = { works: "M3.5 8.5l3 3 6-7", partly: "M8 3.5v5.5M8 12.2v.3", fails: "M4 4l8 8M12 4l-8 8" };
   const make = (tag, name, ...inside) => {
     const one = document.createElement(tag);
@@ -123,15 +124,20 @@
       const console = app.consoles.find((known) => known.id === one.console);
       const what = [console.name, versioned(one.version), one.firmware ? filled("system", one.firmware) : ""].filter(Boolean).join(" · ");
       return make("li", "", mark(one.result), make("div", "",
-        make("p", "", way(String(one.url), "wk-name", one.author), String(one.author).toLowerCase() === app.owner ? make("span", "wk-badge", words.author) : null, make("span", "wk-said", words[one.result])),
+        make("p", "", way(String(one.url), "wk-name", one.author), byAuthor(one, app) ? make("span", "wk-badge", words.author) : null, make("span", "wk-said", words[one.result])),
         make("p", "wk-what", `${what} · `, when)));
+    };
+    // An author's answer is counted with the others, and said: it is not a neutral one.
+    const authored = (group) => {
+      const many = group.filter((one) => byAuthor(one, app)).length;
+      return many ? make("p", "wk-authored", filled("author_said", number(many))) : null;
     };
     const found = [];
     if (total) {
       found.push(make("ul", "wk-cards", ...now.map(({ console, reports: group }) => make("li", "wk-card", head(console, console.versions.join(", ")),
-        make("p", "wk-count", filled("count", number(group.length))), tally(group), group.length === 1 ? make("p", "wk-one", words.one) : null))));
+        make("p", "wk-count", filled("count", number(group.length))), authored(group), tally(group), group.length === 1 ? make("p", "wk-one", words.one) : null))));
       const latest = now.flatMap((group) => group.reports).sort((a, b) => String(b.at).localeCompare(String(a.at))).slice(0, SHOWN);
-      found.push(make("ul", "wk-lines", ...latest.map(line)));
+      found.push(make("details", "wk-all", make("summary", "", words.see), make("ul", "wk-lines", ...latest.map(line))));
     } else {
       found.push(make("div", "wk-none", part.querySelector(".wk-art").content.cloneNode(true), make("p", "", words.empty)));
     }

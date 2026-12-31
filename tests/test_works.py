@@ -165,7 +165,7 @@ SCRIPT = ROOT / "site" / "assets" / "works.js"
 @unittest.skipUnless(NODE, "node is not installed")
 class Counting(unittest.TestCase):
     def count(self, reports, versions=("1.0.0",)) -> dict:
-        app = {"id": "lamp", "owner": "example", "consoles": [{"id": console, "name": console, "versions": list(versions)} for console in ("switch", "switch2")]}
+        app = {"id": "lamp", "authors": ["example"], "consoles": [{"id": console, "name": console, "versions": list(versions)} for console in ("switch", "switch2")]}
         script = (f"await import({json.dumps(SCRIPT.as_uri())});"
                   f"console.log(JSON.stringify(globalThis.works.count({json.dumps(reports)}, {json.dumps(app)})));")
         done = subprocess.run([NODE, "--input-type=module", "-e", script], capture_output=True, text=True, check=True)
@@ -211,8 +211,8 @@ class Showing(Building):
         with mock.patch.object(comments, "read", lambda _: PLACE):
             out = self.build(app("lamp", file(version="1.0.0")))
         page = whole.page(out, "app/lamp/", "en-US")
-        self.assertLess(page.index('id="works"'), page.index('class="talk"'))
         self.assertIn('<div class="wk" id="works" hidden', page)
+        self.assertNotIn('id="works"', page.split('id="comments"')[1])
         self.assertIn("discussions/new?category=works-for-me&amp;title=app%2Flamp", page)
         self.assertIn(works_page.ANSWERS, page)
 
