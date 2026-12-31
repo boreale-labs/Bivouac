@@ -10,7 +10,7 @@ on:
     - cron: "41 2 * * *"
   push:
     branches: [main]
-    paths: [ "tools/works.py", ".github/workflows/works.yml" ]
+    paths: [ "tools/works.py", "tools/systems.py", "tools/systems.json", ".github/workflows/works.yml" ]
   workflow_dispatch:
 
 permissions:
@@ -33,7 +33,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 tools/works.py "$RUNNER_TEMP/works.json"
+        # What each homebrew released, and what was read last time: an answer is held to the first.
+        run: |
+          if git fetch -q --depth 1 origin data; then git show FETCH_HEAD:index.json > "$RUNNER_TEMP/index.json"; fi
+          if git fetch -q --depth 1 origin works; then git show FETCH_HEAD:works.json > "$RUNNER_TEMP/before.json"; fi
+          python3 tools/works.py "$RUNNER_TEMP/works.json" --index "$RUNNER_TEMP/index.json" --before "$RUNNER_TEMP/before.json"
       # One commit, replaced each time, and left alone when nothing changed.
       - run: |
           blob=$(git hash-object -w "$RUNNER_TEMP/works.json")
