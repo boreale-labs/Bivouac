@@ -190,7 +190,7 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
         rows.insert(min(BEGIN, len(rows)), f'<li class="apps-break">{begin}</li>')
     only = f'<label class="only"><input type="checkbox" name="state" value="up"><span>{catalog["filter_up"]}</span></label>' if console in MARKED else ""
     return {
-        "hero": f'<section class="hero hero-inner">\n    <h1>{heading(console, catalog)}</h1>\n    <p class="lede">{lede} <a class="lede-more" href="{home}formats/?console={console}">{catalog["gd_list"]}</a></p>\n    {devices.links(console, index["apps"], catalog, home)}\n    {picks_page.links(index, console, language, catalog, known, home)}\n  </section>',
+        "hero": f'<section class="hero hero-inner">\n    <h1>{heading(console, catalog)}</h1>\n    <p class="lede">{lede} <a class="lede-more" href="{home}formats/?console={console}">{catalog["gd_list"]}</a></p>\n    {devices.links(console, index["apps"], catalog, home)}\n    {picks_page.beside(index, console, language, catalog, known, home, root)}\n  </section>',
         "console": console, "only": only, "search_field": search_field(catalog), "chips": choice,
         "quality_filters": quality_page.models(apps, console, catalog) + quality_page.filters(apps, catalog), "quality_sorts": quality_page.sorts(apps, catalog),
         "found_all": catalog["found"].replace("{n}", f"<b>{number(len(apps), language)}</b>"),
@@ -507,7 +507,7 @@ def in_language(language: str) -> None:
     write("picks", "collections/", lambda home: picks_page.all_page(index, language, catalog, words, home, root(home)), f'{catalog["picks_title"]} · Bivouac', catalog["picks_lede"])
     for held in picks_page.shown(index):
         one = held[0]
-        write("pick", f"collections/{one['id']}/", lambda home: picks_page.page(held, language, catalog, words, home, root(home)),   # noqa: B023
+        write("pick", f"collections/{one['id']}/", lambda home: picks_page.page(index, held, language, catalog, words, home, root(home)),   # noqa: B023
               f'{words.get(one["title"], one["title"])} · Bivouac', words.get(one["summary"], one["summary"]))   # noqa: B023
     write("sky", "sky/", lambda home: sky_page.page(index, language, catalog, home), f'{catalog["sky_title"]} · Bivouac', catalog["sky_invite"])
     write("news", "news/", lambda home: news_page.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"], extra=news)
