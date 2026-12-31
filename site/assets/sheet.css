@@ -509,7 +509,7 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .wk-picked { display: contents; }
 .wk-field { display: grid; gap: 4px; min-width: 0; font-size: 0.9375rem; font-weight: 600; }
 .wk-field[hidden] { display: none; }
-.wk-field select { width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); color: var(--text); font: inherit; font-weight: 400; }
+.wk-field select { width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); color: var(--text); font: inherit; font-size: 1rem; font-weight: 400; }
 .wk-form button { justify-self: start; min-height: 44px; }
 @media (max-width: 37.5em) { .wk-none { flex-direction: column; align-items: flex-start; gap: 12px; } }
 @media (forced-colors: active) { .wk-badge { border: 1px solid CanvasText; } }
