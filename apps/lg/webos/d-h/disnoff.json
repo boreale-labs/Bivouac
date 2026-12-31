@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "An early version.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "DisnOff requires **[Homebrew Channel](https://www.webosbrew.org/)** to be present and functional.",
+      "source": "https://github.com/Shantil-K/DisnOff/blob/701b9494e9d71e6c59d2d26821993086113573c7/README.md?plain=1#L18"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "701b9494e9d71e6c59d2d26821993086113573c7",

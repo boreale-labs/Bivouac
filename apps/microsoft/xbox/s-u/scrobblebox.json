@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The media center XBMC4Xbox",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "- Install ScrobbleBox to your scripts folder in XBMC4Xbox",
+      "source": "https://github.com/faithvoid/script.scrobblebox/blob/3d4efec0466aa8ec10fa90b9135cce583af6fcdc/README.md?plain=1#L13"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "3d4efec0466aa8ec10fa90b9135cce583af6fcdc",

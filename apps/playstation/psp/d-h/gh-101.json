@@ -19,5 +19,15 @@
     }
   ],
   "needs": "The ARK-4 custom firmware and a PSP-3000",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4"
+      ],
+      "quote": "> **GH-1.01 работает только на ARK-4.** Это не замена прошивки во flash-памяти, а системная оболочка (homebrew `EBOOT.PBP`), которая запускается поверх кастомной прошивки **ARK-4**.",
+      "source": "https://github.com/gothhg0d/GH-1.01/blob/89b8d5f15512d20ddd1182771142ccf48d8f030e/README.md?plain=1#L8"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

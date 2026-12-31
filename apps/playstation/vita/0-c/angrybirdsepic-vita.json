@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Install the [kubridge](https://github.com/bythos14/kubridge) 0.3.1 plugin: copy `kubridge.skprx` to `ur0:tai/` and add `ur0:tai/kubridge.skprx` under `*KERNEL` in `ur0:tai/config.txt`.",
+      "source": "https://github.com/DDGLyt/angry-birds-epic-vita/blob/b83bfb1d355acf46f13fa633975fd78bd4a053c5/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b83bfb1d355acf46f13fa633975fd78bd4a053c5",

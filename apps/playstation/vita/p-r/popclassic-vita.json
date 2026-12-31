@@ -22,5 +22,23 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. The **kubridge**, **FdFix** and **NoTrpDrm** plugins (see Installation).",
+      "source": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/blob/34c35b5b0f163f609e703ce60e82c2ba16b1c177/README.md?plain=1#L174"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "2. The **kubridge**, **FdFix** and **NoTrpDrm** plugins (see Installation).",
+      "source": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/blob/34c35b5b0f163f609e703ce60e82c2ba16b1c177/README.md?plain=1#L174"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

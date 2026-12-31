@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- Een geroote tv met [Homebrew Channel](https://www.webosbrew.org/)",
+      "source": "https://github.com/hiddevanbrussel/zachtlicht/blob/f03751ad57bed294a7b966d2f491adf2cb4e9ec4/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f03751ad57bed294a7b966d2f491adf2cb4e9ec4",

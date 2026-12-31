@@ -30,6 +30,16 @@
     "Installs the game without changing your copy",
     "Downloads nothing"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "and [ShadowMount+](https://github.com/drakmor/ShadowMountPlus) to install apps from",
+      "source": "https://github.com/7tg/futbol13/blob/ba3b7e98f92fcbaf6dcac16e786cabdd207d7474/README.md?plain=1#L45"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "12294b11f1a97b043e5d2eef82fd8fedeb5bd278",

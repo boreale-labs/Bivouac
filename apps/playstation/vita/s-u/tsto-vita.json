@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "[kubridge](https://github.com/bythos14/kubridge/releases) 0.3 or newer.",
+      "source": "https://github.com/Thousandsum4452/tsto-vita/blob/8f529f47f92e03e15a73ba042dfd386dbe17571b/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3233ac42afe153f7edf2a7ab93da64533fb70600",

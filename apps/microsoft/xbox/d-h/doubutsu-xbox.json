@@ -22,6 +22,16 @@
   "warns": [
     "borrowed"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "Animal Crossing inspired background music player for XBMC4Xbox.",
+      "source": "https://github.com/faithvoid/script.doubutsu/blob/6637d8a3a9a96f4200d55eb5346d8956efc263c3/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "6637d8a3a9a96f4200d55eb5346d8956efc263c3",

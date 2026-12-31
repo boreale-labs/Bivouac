@@ -25,6 +25,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Install the second file of the release too: the settings.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- An LG TV that is **rooted** with the [Homebrew Channel](https://www.webosbrew.org/) installed.",
+      "source": "https://github.com/SammySco/webos-av-overlay/blob/1bb3eacc3351038e329cde611fa1455f62314107/README.md?plain=1#L297"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "1bb3eacc3351038e329cde611fa1455f62314107",

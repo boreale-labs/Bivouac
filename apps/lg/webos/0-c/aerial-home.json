@@ -23,6 +23,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted TV with the [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)",
+      "source": "https://github.com/samyn92/aerial-home/blob/b454071dc0a9e4d04955a923ea3c7b93816297a0/README.md?plain=1#L39"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b454071dc0a9e4d04955a923ea3c7b93816297a0",

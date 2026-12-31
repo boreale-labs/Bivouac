@@ -26,5 +26,15 @@
     "Motion controls, button remapping and a profile per controller",
     "A setup app pairs and tests them on the console"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "1. Make sure your Switch 2 is running the **latest kaiHEN release**.",
+      "source": "https://github.com/rushinzz/OunceControl/blob/13107efe27e4fcd2da361255ad62a5ea21fee5f0/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-27"
 }

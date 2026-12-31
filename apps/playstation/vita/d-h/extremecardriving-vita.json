@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Download `kubridge.skprx`, **v0.3.1 or newer**, from the",
+      "source": "https://github.com/franciscoclou/extremecardriving-vita/blob/05f097ca9b8344232363eb817e1ddaac26565218/README.md?plain=1#L80"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "05f097ca9b8344232363eb817e1ddaac26565218",

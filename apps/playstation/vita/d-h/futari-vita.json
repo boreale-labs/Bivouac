@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "* **kubridge v0.3.1 Hotfix** installed (`ur0:tai/kubridge.skprx` listed under `\\*KERNEL` in `ur0:tai/config.txt`).",
+      "source": "https://github.com/nahucirujano/futari-vita/blob/b1661871adc9618b4c7b9ea20848aaaf1f7200d0/README.md?plain=1#L121"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b1661871adc9618b4c7b9ea20848aaaf1f7200d0",

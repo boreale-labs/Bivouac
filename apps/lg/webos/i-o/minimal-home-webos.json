@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "You need a **rooted LG webOS TV** with SSH and the Homebrew Channel, plus",
+      "source": "https://github.com/Pragalbha-Patil/webos-minimal-home/blob/3bf91a53ac3a1f9fd5cd709a72eb84fdaf8fef61/README.md?plain=1#L25"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

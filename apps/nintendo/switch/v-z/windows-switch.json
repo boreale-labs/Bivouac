@@ -20,5 +20,15 @@
   ],
   "needs": "hekate, your own copy of Windows and the drivers of the same release",
   "know": "A research project for developers, tested on one console only, an OLED model.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "hekate"
+      ],
+      "quote": "You need a Switch with Hekate (tested on Mariko only), a microSD card of 32 GB or more that may be",
+      "source": "https://github.com/DanilKhmyrov/windows-switch/blob/7aa72c702454db3e7566edef1ab0781bc6c0b874/README.md?plain=1#L187"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

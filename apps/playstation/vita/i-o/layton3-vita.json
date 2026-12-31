@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/layton3-vita/blob/d79fda450159cd241d0eaa649a06a7803c7ea76e/README.md?plain=1#L29"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/layton3-vita/blob/d79fda450159cd241d0eaa649a06a7803c7ea76e/README.md?plain=1#L29"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d79fda450159cd241d0eaa649a06a7803c7ea76e",

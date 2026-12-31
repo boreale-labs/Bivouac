@@ -33,5 +33,15 @@
     "screenshots/film.jpg",
     "screenshots/player.jpg"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "The official Stremio app for Android TV, running natively on a Switch 2 with kaiHEN. This is an unofficial port, not made or supported by Stremio.",
+      "source": "https://github.com/capibawa/nx2-stremio/blob/074bcfa98e63997a6b48f35a06915ab7db4e1a6b/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-27"
 }

@@ -24,6 +24,16 @@
     "Saves its settings to a USB drive"
   ],
   "shots_elsewhere": "https://github.com/gprot42/webos-launch-home#readme",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**Requirements:** rooted TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) and SSH.",
+      "source": "https://github.com/gprot42/webos-launch-home/blob/acb577c6394d390d6b55dac6c762ba23f813cf9e/README.md?plain=1#L84"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "acb577c6394d390d6b55dac6c762ba23f813cf9e",

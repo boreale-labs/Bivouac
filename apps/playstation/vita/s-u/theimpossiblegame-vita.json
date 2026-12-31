@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel",
+      "source": "https://github.com/MetalSyntax/The-Impossible-Game-vita/blob/aecd8b0d1966fe6fa6b10ec30571c9311cca2045/README.md?plain=1#L141"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "aecd8b0d1966fe6fa6b10ec30571c9311cca2045",

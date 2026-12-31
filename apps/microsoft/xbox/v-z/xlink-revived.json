@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The media center XBMC4Xbox, and XLink Kai on a computer",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "# XLink Revived - XLink Kai script for Xodi (formerly XBMC4Xbox)",
+      "source": "https://github.com/faithvoid/script.xlinkrevived/blob/55bc3d0ea637861da687b10932a70ede25e430fb/README.md?plain=1#L1"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "55bc3d0ea637861da687b10932a70ede25e430fb",

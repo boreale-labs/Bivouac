@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "kubridge 0.3.1 or newer in ur0:tai/config.txt under *KERNEL (required)",
+      "source": "https://github.com/Paxrisen/Raptor-Vita-Port/blob/6cdf7ed69a9dbb0dbcfe3c616ef2d63b14dbc500/README.md?plain=1#L68"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "6cdf7ed69a9dbb0dbcfe3c616ef2d63b14dbc500",

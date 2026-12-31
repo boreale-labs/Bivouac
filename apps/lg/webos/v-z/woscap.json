@@ -21,5 +21,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "You watch it in a browser at woscap.github.io. Tested only on the LG B5",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**The TV must be rooted and have [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)",
+      "source": "https://github.com/woscap/woscap/blob/a6ec85dbb0cb3bd440f9e5ebc0fd1ec308eb40b7/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

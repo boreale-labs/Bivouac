@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita or PS TV on Custom Firmware (**Enso 3.60 / 3.65** recommended) with [`kubridge`](https://github.com/bythos14/kubridge) under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Brain-Challenge-2-iOS-vita/blob/78fcb0cd151e4aa740193803cace00ff2239151b/README.md?plain=1#L144"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "78fcb0cd151e4aa740193803cace00ff2239151b",

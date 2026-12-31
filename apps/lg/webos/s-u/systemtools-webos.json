@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in German.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Eine kleine App für LG-Fernseher mit [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) und Root: Sie zeigt, **wie der Fernseher gestartet ist** und **wie stark CPU und RAM",
+      "source": "https://github.com/page437/webos-systemtools/blob/9f45a1ae08403ea97502fb57631e46f589377326/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

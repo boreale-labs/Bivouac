@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Install [kubridge](https://github.com/TheOfficialFloW/kubridge) and `libshacccg.suprx` ([ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) can install it).",
+      "source": "https://github.com/jwfeniello/regular-show-best-park-in-the-universe-vita/blob/9e8701a4863a4fbdc86794faf6a99ce8276e40f3/README.md?plain=1#L7"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "9e8701a4863a4fbdc86794faf6a99ce8276e40f3",

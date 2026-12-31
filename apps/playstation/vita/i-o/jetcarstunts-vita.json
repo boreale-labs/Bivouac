@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/jetcarstunts_vita/blob/bbb08c254ae4c5dfee11a81bd91214cd07a1239e/README.md?plain=1#L25"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/jetcarstunts_vita/blob/bbb08c254ae4c5dfee11a81bd91214cd07a1239e/README.md?plain=1#L25"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "bbb08c254ae4c5dfee11a81bd91214cd07a1239e",

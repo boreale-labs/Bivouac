@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) and",
+      "source": "https://github.com/reallootfury/soda-dungeon-vita/blob/0750a36790b104fc5bf657063d7a9a623d171d60/README.md?plain=1#L27"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0750a36790b104fc5bf657063d7a9a623d171d60",

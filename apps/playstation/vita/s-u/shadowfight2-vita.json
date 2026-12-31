@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Download `kubridge.skprx` from the",
+      "source": "https://github.com/franciscoclou/shadowfight2-vita/blob/04df7965e62346c06ea0419cacef48b664a62202/README.md?plain=1#L57"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f7171fe948b5db0e954b86169f914a111432b4fa",

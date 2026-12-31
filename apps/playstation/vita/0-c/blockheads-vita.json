@@ -23,5 +23,15 @@
     "game"
   ],
   "know": "An early version: back up your worlds before installing a new one",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "**[kubridge](https://github.com/bythos14/kubridge/releases) 0.3 or newer:** put `kubridge.skprx` in `ur0:tai/`, add the line `ur0:tai/kubridge.skprx` under `*KERNEL` in `ur0:tai/config.txt`, then",
+      "source": "https://github.com/Thousandsum4452/blockheads-vita/blob/6dff7e25e45ebd96a0293e51125d48c3b35e1274/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

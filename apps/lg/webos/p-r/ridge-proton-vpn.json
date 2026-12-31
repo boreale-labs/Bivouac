@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs your own Proton VPN account. Only webOS 5 has been verified.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG TV running webOS 5 with the Homebrew Channel root service, Node.js 8 or later at `/usr/bin/node`, and `/dev/net/tun`.",
+      "source": "https://github.com/Diederiki/ridge-webos/blob/2c2d94ecaf0eebcb8feafc822383a958d0f57fd4/README.md?plain=1#L13"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

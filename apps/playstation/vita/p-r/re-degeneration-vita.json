@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/bythos14/kubridge/releases) (the original",
+      "source": "https://github.com/Rinnegatamante/re-degeneration/blob/a5b4176a2695bbcfbc9317570ab8d433ac2ee2ea/README.md?plain=1#L44"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a5b4176a2695bbcfbc9317570ab8d433ac2ee2ea",

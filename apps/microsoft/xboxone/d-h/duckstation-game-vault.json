@@ -20,5 +20,15 @@
   ],
   "needs": "Game Vault",
   "know": "Made for Xbox Series X|S in Developer Mode",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "game-vault"
+      ],
+      "quote": "| **1** | Install [Game Vault](https://github.com/skitzellez/xbox-game-vault). Its setup adds this app, or press RT in Game Vault to add it with your phone. |",
+      "source": "https://github.com/skitzellez/PS1-GameVault/blob/c59f248a75420c4babf80536ea7bd3f21eb32db6/README.md?plain=1#L52"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

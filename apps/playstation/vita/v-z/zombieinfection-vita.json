@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita on Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Zombie-Infection-vita/blob/224d3867d4bd041ed8545ce5f0307b2459cf98f1/README.md?plain=1#L108"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "224d3867d4bd041ed8545ce5f0307b2459cf98f1",

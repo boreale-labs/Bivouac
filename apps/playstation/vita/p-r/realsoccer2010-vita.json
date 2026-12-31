@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Real-Soccer-2010-vita/blob/234a13b1390d7e60fe1289814f951f2cafcf5955/README.md?plain=1#L150"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "234a13b1390d7e60fe1289814f951f2cafcf5955",

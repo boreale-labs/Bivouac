@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/WolffsRoom/BeachBuggyRacing-Vita/blob/8382379853ef5cd4f0cee473ed95c296a0c81506/README.md?plain=1#L26"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/WolffsRoom/BeachBuggyRacing-Vita/blob/8382379853ef5cd4f0cee473ed95c296a0c81506/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8382379853ef5cd4f0cee473ed95c296a0c81506",

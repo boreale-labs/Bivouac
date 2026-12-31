@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel and a Reolink NVR",
   "know": "Install it with the project's script from a root shell: the app alone does not bring its video service",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**It needs a rooted TV** with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel).",
+      "source": "https://github.com/itsjustdeepred/Reolink2WebOS/blob/d7430ad2b86d4dd9f641bb92f4be847c1254233d/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

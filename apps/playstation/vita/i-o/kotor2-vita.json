@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [`kubridge.skprx`](https://github.com/bythos14/kubridge/releases) installed and",
+      "source": "https://github.com/pyjabox/VitaKotor2/blob/44d560dffc578060ec578aa295578c04eeb5e905/README.md?plain=1#L376"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "44d560dffc578060ec578aa295578c04eeb5e905",

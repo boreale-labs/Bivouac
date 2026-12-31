@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Tested on one TV only, with webOS 6.5.3. It runs as root, and each video needs an audio track",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Needs [Homebrew Channel](https://www.webosbrew.org/) with root.",
+      "source": "https://github.com/kwanLeeFrmVi/lgtv-video-screensaver/blob/53f3b892f48631ae540590cb0708a8c57af973eb/README.md?plain=1#L10"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

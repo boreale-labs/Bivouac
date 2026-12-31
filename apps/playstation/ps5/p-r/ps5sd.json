@@ -27,6 +27,16 @@
     "Downloads the models itself",
     "Can start from a picture, or change a part of it"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "- [etaHEN](https://github.com/LightningMods/etaHEN) and kstuff-lite",
+      "source": "https://github.com/Darkatek7/PS5SD/blob/e504a2c6903e586f820c74578c5ab92f429e9811/README.md?plain=1#L63"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/webui-pc-create.jpg",

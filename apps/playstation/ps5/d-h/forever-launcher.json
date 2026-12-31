@@ -41,6 +41,16 @@
       "date": "2026-12-25"
     }
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "- **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)**, in a version that lets",
+      "source": "https://github.com/bizkut/ps5-forever/blob/0b6abf0bb924954a58ae937ab23f4397a0c44c5f/README.md?plain=1#L69"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/bizkut/ps5-forever#readme"
 }

@@ -21,6 +21,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "For webOS 25 and 26 only.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel).",
+      "source": "https://github.com/jasonarends/webos-clock-wx/blob/1af6a6861542a8a00e1758d7ab96f32fb871b866/README.md?plain=1#L13"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "1af6a6861542a8a00e1758d7ab96f32fb871b866",

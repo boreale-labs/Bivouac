@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin.",
+      "source": "https://github.com/PKpro4/VectorVita/blob/1dae909981e56839afe3a56f16271f4f58771b47/README.md?plain=1#L48"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "1dae909981e56839afe3a56f16271f4f58771b47",

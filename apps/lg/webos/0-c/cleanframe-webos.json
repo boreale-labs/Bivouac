@@ -20,5 +20,15 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "[Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel); how to root a TV is its",
+      "source": "https://github.com/TheLord83/CleanFrame-webos/blob/8aeded9021f5e683f40570d08046579bc33aafa8/README.md?plain=1#L129"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

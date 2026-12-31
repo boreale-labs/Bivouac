@@ -20,5 +20,15 @@
   ],
   "needs": "ShadowMountPlus and kstuff",
   "know": "Made for firmware 14.42",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "1. Jailbreak your PS5, then load `kstuff` and `ShadowMountPlus`.",
+      "source": "https://github.com/SuitedTom/Folio/blob/a9ca5bd9c04f27ebdc6701cedd101800794e5724/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

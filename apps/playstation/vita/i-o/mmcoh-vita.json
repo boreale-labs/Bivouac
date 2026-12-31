@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/bythos14/kubridge/releases)",
+      "source": "https://github.com/Cardas26/psp2-mmcoh/blob/d0935bb7136e1a9fe52fd5eb75e4ecb6987c4d3a/README.md?plain=1#L18"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/). Don't install",
+      "source": "https://github.com/Cardas26/psp2-mmcoh/blob/d0935bb7136e1a9fe52fd5eb75e4ecb6987c4d3a/README.md?plain=1#L20"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d0935bb7136e1a9fe52fd5eb75e4ecb6987c4d3a",

@@ -27,6 +27,16 @@
     "Opens your book server, or a folder on the network",
     "Offers free books, such as Project Gutenberg's"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a Switch 2 with **kaiHEN** running (launch a game while holding",
+      "source": "https://github.com/mizuiroame/kaireader/blob/109e51e423fc25ca9c0f44ae7ad672f0a9b8fe63/README.md?plain=1#L65"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screenshots/library.png",

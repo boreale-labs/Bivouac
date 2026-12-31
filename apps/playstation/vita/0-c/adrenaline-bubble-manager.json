@@ -23,5 +23,15 @@
     "Chooses the icon, title and start page of each game",
     "Sets the driver and options of each game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "adrenaline"
+      ],
+      "quote": "1. Install **TheOfficialFloW Adrenaline v7** or **isage Adrenaline 8.0.2** and open Adrenaline at least once so it works.",
+      "source": "https://github.com/ONElua/AdrenalineBubbleManager/blob/e8a9b723144dc503f6ca441f1bd81ceb12af78cc/README.md?plain=1#L24"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

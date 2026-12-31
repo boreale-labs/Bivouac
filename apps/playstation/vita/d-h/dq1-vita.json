@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "* A PS Vita with [taiHEN](https://github.com/yifanlu/taiHEN) and **kubridge**: copy `kubridge.skprx` ([releases](https://github.com/bythos14/kubridge/releases/)) to `ux0:tai/`,",
+      "source": "https://github.com/frangarcj/dq1_vita/blob/806285dc79ec76ac8e0b9aacdfda49d456c38c74/README.md?plain=1#L18"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "291a1d75b691448b12982e1ba41d20d1eb69ee29",

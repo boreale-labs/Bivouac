@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- time as this port. kubridge v0.3.1 or newer is required to run the game!",
+      "source": "https://github.com/gm666q/lswtcs-vita/blob/467f19055c9add1225e897d4d18d923ed7d15d09/README.md?plain=1#L67"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/gm666q/lswtcs-vita/blob/467f19055c9add1225e897d4d18d923ed7d15d09/README.md?plain=1#L51"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "467f19055c9add1225e897d4d18d923ed7d15d09",

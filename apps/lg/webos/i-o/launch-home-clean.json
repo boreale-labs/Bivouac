@@ -30,6 +30,14 @@
       "adds": "Large clock in front of mountains",
       "quote": "with a large mountain-depth clock",
       "source": "https://github.com/comlight11/webos-launch-home-clean/blob/732cf462d1979c878d28ff3c406299caa7eb8d27/README.md?plain=1#L3"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Use an already-rooted TV with a working [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel).",
+      "source": "https://github.com/comlight11/webos-launch-home-clean/blob/732cf462d1979c878d28ff3c406299caa7eb8d27/README.md?plain=1#L22"
     }
   ]
 }

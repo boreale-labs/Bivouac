@@ -23,6 +23,16 @@
   "warns": [
     "sources"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "> **Needs a rooted LG TV** with **Homebrew Channel** (install the `.ipk` from it, or with `ares-install`). Steps and remote keys: **[webos/README.md](webos/README.md)**.",
+      "source": "https://github.com/shakhid/BestIPTV-player/blob/2888a111ae57add8e0b2b5a2dbbadf8e0791c1f2/README.md?plain=1#L82"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "ebc56cc3479f33fb641fa8e1cca0ffc0d604fbd8",

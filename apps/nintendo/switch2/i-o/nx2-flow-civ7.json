@@ -32,6 +32,14 @@
       "adds": "Runs games when Civilization VII is the only game to start from",
       "quote": "Fork of [Olmectron/nx2-flow](https://github.com/Olmectron/nx2-flow) (0.7.3): the menu, and the game loader that runs a game",
       "source": "https://github.com/superzeldalink/nx2-over-civ7/blob/257a8dc8adef33fb88ed5e04fc068d97e5ec9a06/README.md?plain=1#L21"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "**Install kaiHEN (`20261201` or newer).** For Whole RomFS or loading games from a USB drive / PC, also extract the matching `kaihen-nx2-fork` zip attached to the [nx2-flow",
+      "source": "https://github.com/superzeldalink/nx2-flow/blob/327cf9233d054936103c92ac536b2f7eb31eb925/README.md?plain=1#L27"
     }
   ],
   "reviewed": "2026-12-30"

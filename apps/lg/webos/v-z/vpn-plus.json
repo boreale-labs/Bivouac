@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Young software, tried on one TV so far, says its author.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel), showing root status **ok**",
+      "source": "https://github.com/Vaerik24/lgtv-vpn-plus/blob/db2949be85d311449b8fb3584dfb254dbb075dfa/README.md?plain=1#L25"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

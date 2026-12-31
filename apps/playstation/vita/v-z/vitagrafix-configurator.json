@@ -20,6 +20,16 @@
     }
   ],
   "needs": "The VitaGrafix plugin",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "vitagrafix"
+      ],
+      "quote": "This app requires the instalation of [VitaGrafix by Electry](https://github.com/Electry/VitaGrafix)",
+      "source": "https://github.com/Kirezar/VitaGrafixConfigurator/blob/d15b81659aa721da23419e1c09a1dda104abb9cf/README.md?plain=1#L8"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d15b81659aa721da23419e1c09a1dda104abb9cf",

@@ -24,5 +24,15 @@
     "Ad blocking, SponsorBlock and playback speed",
     "Updates itself from its releases"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt",
+      "source": "https://github.com/nyathea/ouncetube/blob/4c0522ab59509629912e16a38f8ef0678eeb0989/README.md?plain=1#L5"
+    }
+  ],
   "reviewed": "2026-12-27"
 }

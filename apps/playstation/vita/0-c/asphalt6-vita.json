@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) and",
+      "source": "https://github.com/MetalSyntax/Asphalt-6-Vita/blob/93d6581d601f44b51be3c867e8b321077e031ecc/README.md?plain=1#L133"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "[**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases) installed as",
+      "source": "https://github.com/MetalSyntax/Asphalt-6-Vita/blob/93d6581d601f44b51be3c867e8b321077e031ecc/README.md?plain=1#L134"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "93d6581d601f44b51be3c867e8b321077e031ecc",

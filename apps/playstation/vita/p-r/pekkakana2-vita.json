@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/Pekka-Kana-2-Vita/blob/8999b7411e7855e1803e883a6a56fcd2fecca493/README.md?plain=1#L22"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/Pekka-Kana-2-Vita/blob/8999b7411e7855e1803e883a6a56fcd2fecca493/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8999b7411e7855e1803e883a6a56fcd2fecca493",

@@ -23,5 +23,15 @@
     "game"
   ],
   "know": "Changed from the original: more coins, all worlds open, endless energy. Messages are in Spanish.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Necesitas HENkaku/Ensō, `kubridge.skprx`, `libshacccg.suprx` y unos 1.5 GB libres en `ux0:`.",
+      "source": "https://github.com/Masturbeto/abgo-187-vita/blob/12c1ba00aaf443094760ae5fd3787a7220e1ceb0/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

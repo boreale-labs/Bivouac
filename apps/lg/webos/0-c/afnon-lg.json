@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "The release has no adhan recordings: the adhan is silent until you add them.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- An LG TV with webOS 5 or newer, rooted, with Homebrew Channel and its root telnet on (the default; see",
+      "source": "https://github.com/alequab/afnon-lg/blob/ff446b624e07dd4cb04f4a512d2417479c7f3cbb/README.md?plain=1#L274"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

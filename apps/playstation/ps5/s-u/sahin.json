@@ -31,6 +31,16 @@
     "Installs the game without changing your copy",
     "Downloads the mods the game uses"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "and [ShadowMount+](https://github.com/drakmor/ShadowMountPlus) to install apps from",
+      "source": "https://github.com/7tg/sahin/blob/bbdfb0cd87082625ead51123793e48275b0a059e/README.md?plain=1#L57"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8e4c7e60e323f261cc3f06af8c065cf203cc007c",

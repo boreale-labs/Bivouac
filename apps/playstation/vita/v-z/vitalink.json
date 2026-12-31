@@ -21,5 +21,15 @@
   ],
   "needs": "A Windows PC, a USB data cable and the VitaStream plugin",
   "know": "The Windows program is in Simplified Chinese.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "vitastream"
+      ],
+      "quote": "**准备 / Requirements** — Windows x64 with Direct3D 11, a USB data cable, a taiHEN-enabled PS Vita and [VitaStream v2.5 Webcam](https://github.com/devnoname120/vitastream/releases/tag/v2.5).",
+      "source": "https://github.com/LittlePeachCN/VitaLink/blob/83ae2479e50274298b44d6add98d0a388eab3ee9/README.md?plain=1#L43"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

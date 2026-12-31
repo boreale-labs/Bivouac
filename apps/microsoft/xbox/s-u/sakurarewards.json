@@ -19,5 +19,15 @@
     }
   ],
   "needs": "The media center XBMC4Xbox and an Insignia account",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "<p align=\"center\"><b>Achievements system for XBMC4Xbox/XBMC4Gamers, powered by xb.live & Insignia.</b></p>",
+      "source": "https://github.com/faithvoid/script.sakuraRewards/blob/1aed3c6a6db935c3a06bfaff715cf363b0472adf/README.md?plain=1#L6"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

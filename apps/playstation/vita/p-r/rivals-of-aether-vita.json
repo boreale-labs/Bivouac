@@ -23,5 +23,15 @@
     "game"
   ],
   "know": "Alpha for Steam build 18481652. Matches with four fighters run well below 60 fps",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "capunlocker"
+      ],
+      "quote": "- Plugins **DMR** y **CapUnlocker**, y unos 600 MB libres en `ux0:`.",
+      "source": "https://github.com/Botarguirix/RoAVita/blob/90a207d816b9b13defa83aeb1fc352c5ff406273/README.md?plain=1#L89"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

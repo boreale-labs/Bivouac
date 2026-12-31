@@ -20,5 +20,23 @@
   ],
   "needs": "ShadowMountPlus, elfldr and kstuff",
   "know": "In active development: a game that worked may stop working from one version to the next.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "- **[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)** is running and scanning `/data/homebrew` so the app and game tiles can appear on Home.",
+      "source": "https://github.com/KPKev/WinBrew-11/blob/4cd0db095819c6c860daa2fa6a41ab20477503fc/README.md?plain=1#L41"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "elfldr"
+      ],
+      "quote": "- **[elfldr](https://github.com/ps5-payload-dev/elfldr)** is running on **port 9021** for the privileged filesystem helper. Your jailbreak loader may start it automatically.",
+      "source": "https://github.com/KPKev/WinBrew-11/blob/4cd0db095819c6c860daa2fa6a41ab20477503fc/README.md?plain=1#L42"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

@@ -22,5 +22,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel and an Apple Siri Remote",
   "know": "Needs a TV with a MediaTek Bluetooth chip; tested on an LG CX and C5",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "The TV has to be rooted and needs the [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel).",
+      "source": "https://github.com/chochb/webos-remoteproxy/blob/5076039ee064569628608414cfb11cdc4a97e877/README.md?plain=1#L89"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

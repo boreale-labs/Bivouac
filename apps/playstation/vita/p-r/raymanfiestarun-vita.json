@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. A PS Vita / PS TV console running Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/blob/6c46dd4b34ef5df25ea06ed4d332d2b9660ddff0/README.md?plain=1#L120"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "6c46dd4b34ef5df25ea06ed4d332d2b9660ddff0",

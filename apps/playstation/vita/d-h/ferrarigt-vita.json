@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. **`kubridge.skprx`** in `ur0:tai/config.txt` under `*KERNEL`.",
+      "source": "https://github.com/MetalSyntax/Ferrari-GT-Evolution-vita/blob/7c4ced07fd766420a2a51644c46c0a3340a52b37/README.md?plain=1#L133"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "7c4ced07fd766420a2a51644c46c0a3340a52b37",

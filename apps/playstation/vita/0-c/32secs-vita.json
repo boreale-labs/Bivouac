@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/32secs_vita/blob/3a1ffe1549d47f307a3d440d70df6b29e75cec69/README.md?plain=1#L24"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/32secs_vita/blob/3a1ffe1549d47f307a3d440d70df6b29e75cec69/README.md?plain=1#L24"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3a1ffe1549d47f307a3d440d70df6b29e75cec69",

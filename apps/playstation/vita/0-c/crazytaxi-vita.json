@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/TheOfficialFloW/crazytaxi_vita/blob/01b331ccc2ec6ce3e8cece7190ccd3afb459bb90/README.md?plain=1#L14"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/TheOfficialFloW/crazytaxi_vita/blob/01b331ccc2ec6ce3e8cece7190ccd3afb459bb90/README.md?plain=1#L14"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "01b331ccc2ec6ce3e8cece7190ccd3afb459bb90",

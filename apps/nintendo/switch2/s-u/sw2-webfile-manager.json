@@ -36,5 +36,15 @@
       "date": "2026-12-30"
     }
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a recent [kaiHEN](https://github.com/ouncebrew/kaihen) on the console. The plugin was tested with the `main` branch from 19 December 2026, not with the older `20261201.1` release.",
+      "source": "https://github.com/ItsNerisma/sw2-webfile-manager/blob/e9da64e81014779765ce1901816376d9041ab44e/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -29,5 +29,16 @@
     "Downloads files with resume and zip extraction",
     "Has an on-screen keyboard and remappable buttons"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "indigo",
+        "swiss"
+      ],
+      "quote": "CubeBrowser launches from Swiss or Indigo and renders pages with images,",
+      "source": "https://github.com/spencernorton/cubebrowser/blob/5d0a2df59af435a140a361437d9d005775ce7772/README.md?plain=1#L20"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

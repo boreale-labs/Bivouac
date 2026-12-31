@@ -21,5 +21,15 @@
   ],
   "needs": "ShadowMountPlus",
   "know": "The chat login key is stored on the PS5, where anyone who can reach its open FTP server can read it",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "You need a jailbroken PS5 with an FTP server and **ShadowMount** running.",
+      "source": "https://github.com/HulkHogan420/dgg-ps5/blob/9ccab99b7a7309a4797f369f979758fe06d5436b/README.md?plain=1#L62"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

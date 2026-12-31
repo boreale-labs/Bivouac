@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "An early version.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "HotsOff requires **[Homebrew Channel](https://www.webosbrew.org/)** to be present and functional.",
+      "source": "https://github.com/Shantil-K/HotsOff/blob/4b2ce9598e3b0d12d33b93cfe3fa01ee660fdc65/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "4b2ce9598e3b0d12d33b93cfe3fa01ee660fdc65",

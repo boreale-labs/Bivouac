@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [`kubridge.skprx`](https://github.com/bythos14/kubridge/releases) installed as a taiHEN plugin.",
+      "source": "https://github.com/ScoobyDouche/VitaKotor/blob/20f0fdaad1a0ad9d21511a5252d71747d124743e/README.md?plain=1#L60"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "20f0fdaad1a0ad9d21511a5252d71747d124743e",

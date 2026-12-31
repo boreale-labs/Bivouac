@@ -24,6 +24,16 @@
     "Reads USB drives",
     "Add-ons and skins"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a Switch 2 running kaiHEN with hbmenu.",
+      "source": "https://github.com/ignotusbucius/kodi-ns2/blob/8dc3d45623e104137ca3ba833493f1255c31cc4e/README.md?plain=1#L75"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/img/home-screen.png",

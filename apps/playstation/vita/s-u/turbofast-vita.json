@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/bythos14/kubridge) - kernel plugin required for RWX memory; must be installed on the target Vita.",
+      "source": "https://github.com/boazbee/Turbo-Fast-Vita-Port-Unofficial/blob/19c198388c12453c5914de2b91895afca7b1537c/README.md?plain=1#L32"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "19c198388c12453c5914de2b91895afca7b1537c",

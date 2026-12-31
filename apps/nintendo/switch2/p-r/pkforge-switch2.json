@@ -24,6 +24,16 @@
     "Opens the saves stored on the console",
     "Works with touch or a controller"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "- A Switch 2 running [kaiHEN](https://github.com/ouncebrew/kaihen), with the homebrew menu (hbmenu). Tested on",
+      "source": "https://github.com/silver115/PKForge-Switch2/blob/7c28b70412cdeda4073868fa4e99e4c6b86485d1/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/silver115/PKForge-Switch2#readme"
 }

@@ -21,5 +21,15 @@
   "needs": "hekate 6.5.6",
   "unlocks": true,
   "know": "For first-model (Erista) consoles only. It replaces hekate's nyx.bin, used at boot: back up your SD card",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "hekate"
+      ],
+      "quote": "- hekate **6.5.6**. An update of hekate brings back the original `nyx.bin`.",
+      "source": "https://github.com/anto-scar/NyxDock/blob/9364ca08db1a9d87b0ffb1cad66133c08046aecc/README.md?plain=1#L47"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -30,5 +30,15 @@
     "Removing it brings LG's home screen back"
   ],
   "shots_elsewhere": "https://github.com/lasharor/cleanyourtv-WebOS#screenshots",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "1. Root the TV and install the [Homebrew Channel](https://webosbrew.org).",
+      "source": "https://github.com/lasharor/cleanyourtv-WebOS/blob/b179b1c124d176b8d6bd8654036cd6c35fcb5878/README.md?plain=1#L44"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

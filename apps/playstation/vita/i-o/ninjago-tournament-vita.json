@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- A homebrew-enabled PS Vita with `kubridge.skprx` loaded.",
+      "source": "https://github.com/reallootfury/ninjago-tournament-vita/blob/0602d72b743e75a798e24b13ae6c12f8095be13e/README.md?plain=1#L17"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0602d72b743e75a798e24b13ae6c12f8095be13e",

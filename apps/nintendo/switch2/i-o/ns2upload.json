@@ -25,5 +25,15 @@
     "Can back up by itself after you close a game",
     "Sends files and folders to the SD card from a web page"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "<p align=\"center\">For Windows, macOS and Linux. Needs a Switch 2 with <a href=\"https://github.com/ouncebrew/kaihen\">kaiHEN</a>.</p>",
+      "source": "https://github.com/phantomptr/ns2upload/blob/a9050a95ca808e71323d036263459e0c6b913ab2/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-27"
 }

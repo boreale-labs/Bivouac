@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) and [**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases)",
+      "source": "https://github.com/MetalSyntax/N.O.V.A-2-vita/blob/61757ff078f91202578a217128d7cbdba0f70d5a/README.md?plain=1#L155"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) and [**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases)",
+      "source": "https://github.com/MetalSyntax/N.O.V.A-2-vita/blob/61757ff078f91202578a217128d7cbdba0f70d5a/README.md?plain=1#L155"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "61757ff078f91202578a217128d7cbdba0f70d5a",

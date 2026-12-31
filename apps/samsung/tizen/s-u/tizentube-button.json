@@ -20,5 +20,15 @@
   ],
   "needs": "Developer Mode on the TV, a computer to install it from, and TizenTube",
   "know": "Its author used a Partner certificate, and tested it on one Samsung monitor.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tizentube"
+      ],
+      "quote": "Makes the YouTube button on a Samsung remote open [TizenTube](https://github.com/reisxd/TizenTube) instead of Samsung's YouTube app. No root needed.",
+      "source": "https://github.com/Pranay-a-1/tizentube-button/blob/e6c7820f196fcbe00819179b92048f8b75c1eb5a/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

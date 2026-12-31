@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/relic-looter-vita/blob/835a84cbb223a819a66807a1a7139f33b3d4c900/README.md?plain=1#L23"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/relic-looter-vita/blob/835a84cbb223a819a66807a1a7139f33b3d4c900/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "835a84cbb223a819a66807a1a7139f33b3d4c900",

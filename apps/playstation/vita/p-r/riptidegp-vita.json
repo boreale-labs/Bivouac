@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) (`kubridge.skprx`) in `*KERNEL` of your taiHEN config (`ur0:tai/config.txt`).",
+      "source": "https://github.com/MetalSyntax/Riptide-GP-vita/blob/33e898a4f832a6c0bf19c07a37feeef82ae08792/README.md?plain=1#L166"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "33e898a4f832a6c0bf19c07a37feeef82ae08792",

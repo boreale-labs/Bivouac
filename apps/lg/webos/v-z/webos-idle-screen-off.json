@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Install the IPK through webOS Brew's Homebrew Channel.",
+      "source": "https://github.com/alexforster/webos-idle-screen-off/blob/88fb609e527fd53b962fcabe26b2e225630f96ae/README.md?plain=1#L31"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "88fb609e527fd53b962fcabe26b2e225630f96ae",

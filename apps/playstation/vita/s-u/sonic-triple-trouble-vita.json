@@ -24,6 +24,16 @@
   "warns": [
     "borrowed"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Before launching, enable [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) as a kernel plugin and install `libshacccg.suprx` in `ur0:data/` or `ur0:data/external/`.",
+      "source": "https://github.com/OtterGamingGH/Sonic-Triple-Trouble-16-Bit-Vita-Port/blob/0d902cee6b5e9fa52db55d42eee56ca9c1e17697/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0d902cee6b5e9fa52db55d42eee56ca9c1e17697",

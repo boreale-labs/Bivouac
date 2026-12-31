@@ -28,5 +28,15 @@
     "Quick settings panel"
   ],
   "shots_elsewhere": "https://github.com/ammar027/lumen-webos#screenshots",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "[Homebrew Channel](https://www.webosbrew.org/); a few features (screen off, restart, picture mode, the Home-button takeover) use its root service.",
+      "source": "https://github.com/ammar027/lumen-webos/blob/54cda43444af07dc645d502281f177fb7c8f26c0/README.md?plain=1#L8"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

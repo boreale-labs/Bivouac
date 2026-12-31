@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The ARK-4 custom firmware",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4"
+      ],
+      "quote": "A VSH kernel plugin for PSPs running **ARK-4 CFW** that makes the XMB",
+      "source": "https://github.com/beckerd/xmb_gamecache/blob/dd01bf24cdf0fc8ca8ae293d8e0d10df3317c91a/README.md?plain=1#L16"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "dd01bf24cdf0fc8ca8ae293d8e0d10df3317c91a",

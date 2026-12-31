@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/bythos14/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your taiHEN",
+      "source": "https://github.com/Rinnegatamante/hassey-collection/blob/04d5322badfecaac136b705a10d4352cdb1bf936/README.md?plain=1#L27"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/bythos14/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your taiHEN",
+      "source": "https://github.com/Rinnegatamante/hassey-collection/blob/04d5322badfecaac136b705a10d4352cdb1bf936/README.md?plain=1#L27"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "04d5322badfecaac136b705a10d4352cdb1bf936",

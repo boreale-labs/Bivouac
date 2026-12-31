@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Install [kubridge](https://github.com/TheOfficialFloW/kubridge) and `libshacccg.suprx` ([ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) can install it).",
+      "source": "https://github.com/jwfeniello/Castle-of-Illusion-Vita/blob/689972e9c3284ebb14e8c1c3f5144062f425f297/README.md?plain=1#L7"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "689972e9c3284ebb14e8c1c3f5144062f425f297",

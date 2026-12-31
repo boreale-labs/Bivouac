@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- ТВ с рутом через [rootmy.tv](https://rootmy.tv) и Homebrew Channel **0.7.0 или новее**: старые версии",
+      "source": "https://github.com/ildarin22/xraytv/blob/1e20a9b3b7646996cfb61640e845eafe056e6f4d/README.md?plain=1#L12"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "1e20a9b3b7646996cfb61640e845eafe056e6f4d",

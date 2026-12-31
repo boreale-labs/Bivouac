@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. **[kubridge.skprx](https://github.com/bythos14/kubridge/releases)** installed and enabled under `*KERNEL` in `ur0:tai/config.txt`.",
+      "source": "https://github.com/Lellosport/spaceflight-simulator-vita/blob/5c7323dc662536e826bdd833006eeb4ab72e1ba8/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "5c7323dc662536e826bdd833006eeb4ab72e1ba8",

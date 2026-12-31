@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. **`kubridge.skprx`** in `ur0:tai/config.txt` under `*KERNEL`.",
+      "source": "https://github.com/MetalSyntax/PES-2010-iOS-vita/blob/e3114d88bd2d21fedcb4bca72857aacdb7acdade/README.md?plain=1#L104"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e3114d88bd2d21fedcb4bca72857aacdb7acdade",

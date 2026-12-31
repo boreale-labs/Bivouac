@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/Aerofoil-Vita/blob/817402c98fdc36d89bdf00b0942e208cdee6dd3e/README.md?plain=1#L18"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/Aerofoil-Vita/blob/817402c98fdc36d89bdf00b0942e208cdee6dd3e/README.md?plain=1#L18"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "817402c98fdc36d89bdf00b0942e208cdee6dd3e",

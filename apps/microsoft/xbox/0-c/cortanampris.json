@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The media center XBMC4Xbox, and the project's program on a Linux computer",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "### MPRIS media notification + control utility for XBMC4Xbox",
+      "source": "https://github.com/faithvoid/plugin.music.cortanampris/blob/4b7651c4f8fc568e34ba3051a8f94c7f0f8ab86b/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "4b7651c4f8fc568e34ba3051a8f94c7f0f8ab86b",

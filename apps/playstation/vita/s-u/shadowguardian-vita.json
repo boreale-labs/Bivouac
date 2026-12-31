@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) and",
+      "source": "https://github.com/MetalSyntax/Shadow-Guardian-vita/blob/4acad000c02b330896db7a9ea8aaacc96d5df53c/README.md?plain=1#L113"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "[**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases) installed as",
+      "source": "https://github.com/MetalSyntax/Shadow-Guardian-vita/blob/4acad000c02b330896db7a9ea8aaacc96d5df53c/README.md?plain=1#L114"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "4acad000c02b330896db7a9ea8aaacc96d5df53c",

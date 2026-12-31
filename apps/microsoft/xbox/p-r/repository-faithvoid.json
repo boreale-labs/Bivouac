@@ -22,5 +22,15 @@
   "warns": [
     "fetches"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "faithvoid's XBMC4Xbox 4.0 add-on repository.",
+      "source": "https://github.com/faithvoid/repository.faithvoid/blob/24e1a29553e9a715616130c459db69d739ec1b6e/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

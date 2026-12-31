@@ -19,5 +19,15 @@
     }
   ],
   "needs": "Adrenaline",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "adrenaline"
+      ],
+      "quote": "PS Vita running a custom firmware with Adrenaline installed.",
+      "source": "https://github.com/theheroGAC/PBP-6.61-Inserter/blob/62a92ef0056fc4440fe5277f2fe7feff0f05ea00/README.md?plain=1#L21"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

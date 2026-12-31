@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs its app on the Android box.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Add the repository URL in **Homebrew Channel → Settings → Repositories → Add repository**:",
+      "source": "https://github.com/Shexovtsoff/magic-remote-bridge/blob/aac2c89aa5f365698e8b72dc1863610d8c89a0df/README.md?plain=1#L107"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "aac2c89aa5f365698e8b72dc1863610d8c89a0df",

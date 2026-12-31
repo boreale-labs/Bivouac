@@ -29,5 +29,15 @@
     "Saves its settings to a USB drive"
   ],
   "shots_elsewhere": "https://github.com/anned20/ember#readme",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**Requirements:** rooted TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) and SSH.",
+      "source": "https://github.com/anned20/ember/blob/ee37e33c73d2a685153c9cce1f08ce1e379b1d67/README.md?plain=1#L67"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

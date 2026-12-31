@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs your own Spectrum subscription.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "[Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) and its SSH server on.",
+      "source": "https://github.com/WR3CKINGBALL/spectrum-tv-webos/blob/1de1470570904bd02f9290af65690b15b4e38b7a/README.md?plain=1#L75"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

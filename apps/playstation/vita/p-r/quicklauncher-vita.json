@@ -19,6 +19,16 @@
     }
   ],
   "needs": "QuickMenuReborn",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "quickmenureborn"
+      ],
+      "quote": "This is a QuickMenuReborn plugin and as such requires QuickMenuReborn to be installed as per the instructions [here](https://github.com/Ibrahim778/QuickMenuReborn#plugin)",
+      "source": "https://github.com/Ibrahim778/QuickLauncher/blob/e590de761252646694e0bae5caed210498cb0e94/README.md?plain=1#L6"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e590de761252646694e0bae5caed210498cb0e94",

@@ -24,6 +24,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its author no longer develops it, and asks to use Halcyon instead.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- An LG TV on webOS, **rooted**, with the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) installed and its root service enabled.",
+      "source": "https://github.com/ipatek420/Lumen-Launcher/blob/1c7f7642884d23be8c0001dfefda7d97a40e0320/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "1c7f7642884d23be8c0001dfefda7d97a40e0320",

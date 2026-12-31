@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [kubridge.skprx](https://github.com/bythos14/kubridge/releases/) installed in your `taiHEN` config under `*KERNEL`.",
+      "source": "https://github.com/MetalSyntax/Zenonia4-psvita-port/blob/7c25067c77530d3813ae4a449e6966ba8be6d137/README.md?plain=1#L200"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "3. [fd_fix.skprx](https://github.com/TheOfficialFloW/FdFix/releases/) installed in your `taiHEN` config under `*KERNEL`.",
+      "source": "https://github.com/MetalSyntax/Zenonia4-psvita-port/blob/7c25067c77530d3813ae4a449e6966ba8be6d137/README.md?plain=1#L201"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "7c25067c77530d3813ae4a449e6966ba8be6d137",

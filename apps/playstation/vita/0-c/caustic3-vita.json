@@ -23,6 +23,16 @@
   "warns": [
     "copies"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- `kubridge.skprx`",
+      "source": "https://github.com/trappunk/caustic3-vita/blob/a56da4049647c406346ab6a80a59563092a1b207/README.md?plain=1#L194"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a56da4049647c406346ab6a80a59563092a1b207",

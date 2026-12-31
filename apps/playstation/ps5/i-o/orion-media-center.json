@@ -24,6 +24,16 @@
     "All in one library, with box art, favourites and your own tabs",
     "Used with the controller"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "- **ShadowMountPlus**, loaded after every jailbreak. It puts ORION (and your",
+      "source": "https://github.com/XeN-Made/Orion-Media-Center/blob/9538ec19e812c3cc2a0fc52b6b3fa140daa30c27/README.md?plain=1#L132"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screenshots/grid.jpg",

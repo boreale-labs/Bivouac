@@ -19,6 +19,16 @@
     }
   ],
   "needs": "webMAN MOD",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webman-mod"
+      ],
+      "quote": "Needs a console with custom firmware and webMAN MOD (written for the setup of the author: Evilnat 4.92.x). The app is in US English.",
+      "source": "https://github.com/orenatobr/hometidy-ps3/blob/aecfff766072f4be21991ce705d434903f222c61/README.md?plain=1#L21"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "920afa99ffb3e544f09d081919e1022211e246fe",

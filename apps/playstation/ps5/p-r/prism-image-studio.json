@@ -19,5 +19,15 @@
     }
   ],
   "needs": "ShadowMountPlus, etaHEN and kstuff",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "etahen"
+      ],
+      "quote": "- [etaHEN](https://github.com/LightningMods/etaHEN) and kstuff-lite",
+      "source": "https://github.com/m7md301/PRISM/blob/f2440ac1ab4d40b60d83befb280d206074a8e0b8/README.md?plain=1#L131"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -22,5 +22,15 @@
     "Can ask before it starts the disc",
     "Uses DKWDRV or PS1VModeNeg for PS1 discs when present"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "mechapwn"
+      ],
+      "quote": "A disc launcher for PlayStation 2 consoles patched with [MechaPwn](https://github.com/MatheusBond/MechaPwn), aimed at models where MechaPwn does not fully disable region locking — notably Japanese",
+      "source": "https://github.com/exalandru/Enhanced-PS2-Disc-Launcher/blob/1bc315fa8872f955aadcf2d127ae733c8cea7b09/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

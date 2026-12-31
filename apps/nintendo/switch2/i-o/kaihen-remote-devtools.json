@@ -37,5 +37,15 @@
       "date": "2026-12-30"
     }
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a recent [kaiHEN](https://github.com/ouncebrew/kaihen) on the console (preferably its latest `main`, at least commit",
+      "source": "https://github.com/ItsNerisma/kaihen-remote-devtools/blob/a5c5eab4f89163ebc12d5e38a4b5423ccdff173c/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -20,6 +20,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "In **Homebrew Channel → Settings → Add repository**, add the [catalog](https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/repo.json) and install **PanelComfort**.",
+      "source": "https://github.com/oddgadgets/panelcomfort-webos/blob/7dbf171ad92f623d887a9399934a90f4d34b4d00/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "eaf46dff385a20f262364cd43bfa31e017b12797",

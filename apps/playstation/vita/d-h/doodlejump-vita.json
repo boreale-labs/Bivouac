@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/bythos14/kubridge/releases): add",
+      "source": "https://github.com/RONIN0095/doodlejump-vita/blob/96ce1f488f1aa289d87a07627df70c51fe94dae5/README.md?plain=1#L29"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "96ce1f488f1aa289d87a07627df70c51fe94dae5",

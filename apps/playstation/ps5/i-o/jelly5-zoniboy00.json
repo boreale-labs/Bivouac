@@ -21,5 +21,15 @@
   ],
   "needs": "ShadowMountPlus and a Jellyfin or Emby server",
   "know": "An unofficial build of Jelly5 0.9.1 that fixes a black screen at launch on screens without 120 Hz",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "- A **jailbroken PS5** that can load payloads, with **ShadowMount+**:",
+      "source": "https://github.com/ZoniBoy00/Jelly5/blob/5491c1d1b22841a0301979bad9be27a38a53556c/README.md?plain=1#L84"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

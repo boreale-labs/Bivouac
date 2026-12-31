@@ -20,5 +20,15 @@
   ],
   "needs": "ShadowMountPlus",
   "know": "Beta. Three and four players have only been tested on a PC, by bots",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Needs a jailbroken console running [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus). It changes nothing on the system.",
+      "source": "https://github.com/roieeedouek/coverline-ps5/blob/a680af43fc4d81e2f62db2490774fda2a040e8b9/README.md?plain=1#L14"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

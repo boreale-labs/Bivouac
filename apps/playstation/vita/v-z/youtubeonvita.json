@@ -19,6 +19,16 @@
     }
   ],
   "needs": "kubridge",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- **kubridge v0.3.1 or newer** ([bythos14/kubridge](https://github.com/bythos14/kubridge/releases/latest)) in the `*KERNEL` section of `ur0:tai/config.txt`, then reboot.",
+      "source": "https://github.com/WolffsRoom/YouTubeOnVita/blob/54b89cecce1f4f1806094f062dc3fec524ec9d54/README.md?plain=1#L93"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "54b89cecce1f4f1806094f062dc3fec524ec9d54",

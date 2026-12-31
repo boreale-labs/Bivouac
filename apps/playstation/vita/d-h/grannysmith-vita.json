@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- The **kubridge** plugin (provides RWX memory, needed to load the `.so`).",
+      "source": "https://github.com/PKpro4/granny-smith/blob/9685214ade40f4f0a7c8545e7a83ebae8d5a72de/README.md?plain=1#L12"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "9685214ade40f4f0a7c8545e7a83ebae8d5a72de",

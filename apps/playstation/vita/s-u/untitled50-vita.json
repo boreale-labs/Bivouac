@@ -20,6 +20,24 @@
     }
   ],
   "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rocroverss/Untitled50-PSVita-android-port/blob/a77c007345117880cd65aabfa6005bf384bf978a/README.md?plain=1#L26"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rocroverss/Untitled50-PSVita-android-port/blob/a77c007345117880cd65aabfa6005bf384bf978a/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a77c007345117880cd65aabfa6005bf384bf978a",

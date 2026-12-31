@@ -23,6 +23,16 @@
   ],
   "needs": "kaiHEN",
   "know": "The project provides no games.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "1. Set up kaiHEN on your Switch 2 so that hbmenu runs.",
+      "source": "https://github.com/Rodpad/SW2SNES/blob/47699c6d0bd82378c872c956e3ff2eec8f7ab4b9/README.md?plain=1#L15"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/Rodpad/SW2SNES#readme",
   "touches": {

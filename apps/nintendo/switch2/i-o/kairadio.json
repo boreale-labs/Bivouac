@@ -27,6 +27,16 @@
     "Finds stations by country, on a globe",
     "Podcasts too"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a Switch 2 with **kaiHEN** running (launch a game while holding",
+      "source": "https://github.com/mizuiroame/kairadio/blob/95273925b5771399232d3673083d613b388b54a6/README.md?plain=1#L63"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screenshots/world.png",

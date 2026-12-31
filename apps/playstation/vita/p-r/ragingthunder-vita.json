@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "| [kubridge.skprx](https://github.com/TheOfficialFloW/kubridge) | Required, loaded in the taiHEN config (`*KERNEL`) |",
+      "source": "https://github.com/MetalSyntax/Raging-Thunder-vita/blob/24c0bd3bde60e00bf12757b87877a5b15f900edc/README.md?plain=1#L178"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "24c0bd3bde60e00bf12757b87877a5b15f900edc",

@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Requirements: a rooted webOS TV with the Homebrew Channel (it provides the root `exec` service the icon uses).",
+      "source": "https://github.com/lazybrar/webos-terminal-emulator/blob/37bbf3a24feffcfb80aacbcf3d99214be87ef59e/README.md?plain=1#L28"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

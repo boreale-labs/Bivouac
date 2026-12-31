@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge.skprx**](https://github.com/TheOfficialFloW/kubridge/releases) installed in `ur0:tai/config.txt`.",
+      "source": "https://github.com/MetalSyntax/Destinia-vita/blob/c0ed56a1f3739cb2e0bbe131e575d6fdf2d87de2/README.md?plain=1#L149"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "c0ed56a1f3739cb2e0bbe131e575d6fdf2d87de2",

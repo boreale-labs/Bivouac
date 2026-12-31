@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge.skprx](https://github.com/bythos14/kubridge/releases) in your `*KERNEL` taiHEN section",
+      "source": "https://github.com/ValencyLK/hardtime3-vita/blob/e66329e8a12835b5c11d40e6d9b490cf7ab711aa/README.md?plain=1#L30"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e66329e8a12835b5c11d40e6d9b490cf7ab711aa",

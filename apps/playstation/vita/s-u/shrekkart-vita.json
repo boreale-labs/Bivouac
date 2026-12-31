@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita on Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Shrek-Kart-vita/blob/034f09930711d5564ee6dbdcb5dbb194c7aeb1d2/README.md?plain=1#L107"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "034f09930711d5564ee6dbdcb5dbb194c7aeb1d2",

@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita on Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Block-Breaker-3-Unlimited-vita/blob/cc6e1d9233420fe0675971134f6a1cbfe2b2d9a5/README.md?plain=1#L123"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "cc6e1d9233420fe0675971134f6a1cbfe2b2d9a5",

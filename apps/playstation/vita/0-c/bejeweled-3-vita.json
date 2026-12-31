@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.",
+      "source": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/45f063fbaad31220a15dc736d2a1f75a4dd771f2/README.md?plain=1#L207"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "76fa74f3212dbbb3a85c0bbecde7009c82492021",

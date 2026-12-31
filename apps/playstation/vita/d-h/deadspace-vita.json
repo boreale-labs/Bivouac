@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying",
+      "source": "https://github.com/v-atamanenko/deadspace-vita/blob/3eaa3c4b8a0201eec746f7676e0bddcffc5d5638/README.md?plain=1#L51"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying",
+      "source": "https://github.com/v-atamanenko/deadspace-vita/blob/3eaa3c4b8a0201eec746f7676e0bddcffc5d5638/README.md?plain=1#L51"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3eaa3c4b8a0201eec746f7676e0bddcffc5d5638",

@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- kubridge.skprx: Recommended version: v0.3.1_hotfix (https://github.com/bythos14/kubridge/releases)",
+      "source": "https://github.com/MDashK/rof-vita/blob/84d73ce3275bb4b08b0ae75435ce12b1df60bdd6/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "84d73ce3275bb4b08b0ae75435ce12b1df60bdd6",

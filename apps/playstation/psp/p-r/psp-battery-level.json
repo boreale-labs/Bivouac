@@ -19,5 +19,15 @@
     }
   ],
   "needs": "The ARK-4 custom firmware",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4"
+      ],
+      "quote": "An ARK-4 plugin that shows **0%–100% beside the battery icon** in the XMB and the HOME menu opened during a game.",
+      "source": "https://github.com/scornface/psp-battery-level/blob/dd0596dcccbd3e4b5e7c7b7f37fb39c10c9b72be/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

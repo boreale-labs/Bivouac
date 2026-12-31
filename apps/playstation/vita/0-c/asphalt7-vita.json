@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/bythos14/kubridge/releases): `kubridge.skprx`,",
+      "source": "https://github.com/Giancaldo/Asphalt7---Android-Port-for-PSVita/blob/ffce72f749e3900d6daa973a25b90a65a8488e7f/README.md?plain=1#L54"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "ffce72f749e3900d6daa973a25b90a65a8488e7f",

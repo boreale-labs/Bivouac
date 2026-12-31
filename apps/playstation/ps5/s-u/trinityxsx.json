@@ -25,6 +25,16 @@
     "Backs up saves from a phone or a computer",
     "Early support for Xbox One games"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Any **jailbroken PS5 firmware** capable of running homebrew + `elfldr` + **ShadowMountPlus** + **kstuff** (commonly FW **4.xx – 10.xx** depending on active jailbreak/etaHEN support;",
+      "source": "https://github.com/grzegorz2047/TrinityXSX/blob/8fd7333c3c0273f16a335844af22bb3904d6ff45/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e295d5c162f1bdf60bf32c63d6af67f10c888bb2",

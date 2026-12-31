@@ -21,5 +21,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in French. Tested on one TV, with webOS 5.6.2",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- TV webOS avec accès développeur/root et **Homebrew Channel** installé (`org.webosbrew.hbchannel.service`).",
+      "source": "https://github.com/GSM100411/tvclean/blob/ed651b9a14f96e7c227b159dd8579c16b8c7eb17/README.md?plain=1#L70"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -23,6 +23,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "[Homebrew Channel](https://www.webosbrew.org/) installed. webOS 3.0-3.4 is refused by",
+      "source": "https://github.com/websterwh/local-screensaver-webos/blob/0a7818e552c43c1f1ae9a0efbc88e8b1bf4cca12/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0a7818e552c43c1f1ae9a0efbc88e8b1bf4cca12",

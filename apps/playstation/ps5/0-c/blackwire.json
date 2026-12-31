@@ -26,6 +26,16 @@
     "Keeps on the console only the files needed to start",
     "Needs no program on the computer"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Start your working jailbreak/Kstuff/ShadowMountPlus environment, then load the stored **`Blackwire.elf`** card once.",
+      "source": "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/blob/193d9109f39c0a02fcc954ad886efdf04bf09981/README.md?plain=1#L124"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "193d9109f39c0a02fcc954ad886efdf04bf09981",

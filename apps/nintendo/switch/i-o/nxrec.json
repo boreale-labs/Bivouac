@@ -20,5 +20,15 @@
   ],
   "needs": "Ultrahand or Tesla Menu, with nx-ovlloader",
   "know": "60 fps and high bit rate are experimental and change system settings. Some games block video capture",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "nx-ovlloader-werwolv"
+      ],
+      "quote": "- Ultrahand Overlay or Tesla Menu, with nx-ovlloader",
+      "source": "https://github.com/MZeeEccedent/NXRec/blob/241217b18479b3a571614cf653c6a752abf5d09c/README.md?plain=1#L41"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

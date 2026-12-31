@@ -28,5 +28,15 @@
       }
     ]
   },
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a recent [kaiHEN](https://github.com/ouncebrew/kaihen) `main` build. The `20261201.1` release is too old.",
+      "source": "https://github.com/ItsNerisma/sw2-home-tiles/blob/09f9eb37b3c9970eb1544aa31ee94c3915511ca3/README.md?plain=1#L24"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

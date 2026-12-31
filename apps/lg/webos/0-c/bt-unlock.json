@@ -24,5 +24,15 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- **A rooted TV with [Homebrew Channel](https://www.webosbrew.org/) installed.** BT Unlock does every privileged Bluetooth operation through Homebrew Channel's elevated `exec` service — it never",
+      "source": "https://github.com/lucaasdias/bt-unlock/blob/8d3c34b04010be1535e05c11504044f2240043ac/README.md?plain=1#L39"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

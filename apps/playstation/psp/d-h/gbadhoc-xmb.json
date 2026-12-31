@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The GBAdhoc emulator",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "gbadhoc"
+      ],
+      "quote": "- **The launcher starts your installed GBAdhoc** in its launch mode, with the ROM from",
+      "source": "https://github.com/ShoshinFauteux/GBAdhoc-XMB/blob/2680b0532333859906092b0630ad6033622109bd/README.md?plain=1#L241"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "2680b0532333859906092b0630ad6033622109bd",

@@ -19,6 +19,16 @@
     }
   ],
   "needs": "ARK-5",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-5"
+      ],
+      "quote": "- PSP (1000/2000/3000/Go/E1000) or PS Vita with **firmware 6.61** (or 6.60 — see below how to update) and **[ARK-5](https://github.com/PSP-Arkfive/ARK-5)**.",
+      "source": "https://github.com/feer41rus/psp_nemo_launcher/blob/0bbc58e1023d2bb835d29901ebadfa761ab5fca0/README.md?plain=1#L27"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0bbc58e1023d2bb835d29901ebadfa761ab5fca0",

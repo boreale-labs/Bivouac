@@ -30,5 +30,15 @@
       "date": "2026-12-30"
     }
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a Switch 2 that already runs kaiHEN: this app does not hack the console.",
+      "source": "https://github.com/kusan-reveur/kaihen-manager/blob/d9b33afe51d802661406c1b8b9f7e9b4b59f34d1/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with TizenForge System, and a Linux computer with the TizenForge CLI",
   "know": "Experimental, not tested with the intended hardware. HDMI passthrough is for the S90C with Tizen 7.0.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "tizenforge-system"
+      ],
+      "quote": "Both need root and [TizenForge System](https://github.com/TizenForge/system).",
+      "source": "https://github.com/TizenForge/addons/blob/4911cf5bc2fbc0bc46cbd933e8231f9b5201517e/README.md?plain=1#L5"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

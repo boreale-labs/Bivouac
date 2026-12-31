@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx`",
+      "source": "https://github.com/v-atamanenko/masseffect-vita/blob/fdd0641b568a12712e82df2102d8235b27a4cfb2/README.md?plain=1#L51"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx`",
+      "source": "https://github.com/v-atamanenko/masseffect-vita/blob/fdd0641b568a12712e82df2102d8235b27a4cfb2/README.md?plain=1#L51"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "fdd0641b568a12712e82df2102d8235b27a4cfb2",

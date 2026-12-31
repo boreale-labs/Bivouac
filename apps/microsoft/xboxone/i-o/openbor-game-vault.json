@@ -21,5 +21,15 @@
   ],
   "needs": "Game Vault",
   "know": "Made for Xbox Series X|S, as the emulator of the Game Vault launcher",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "game-vault"
+      ],
+      "quote": "| **1** | Install [Game Vault](https://github.com/skitzellez/xbox-game-vault). Its setup adds this app, or press RT in Game Vault to add it with your phone. |",
+      "source": "https://github.com/skitzellez/OpenBOR-GameVault/blob/0d7e88914cddde5702fc94394b8ca3177fbc369f/README.md?plain=1#L39"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -19,6 +19,16 @@
     }
   ],
   "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "- A Switch 2 running **kaiHEN** with the plugin folder layout",
+      "source": "https://github.com/Pyro1992/nx2-shield/blob/8febd2ed53633e4788693f6f027b87d065dda654/README.md?plain=1#L97"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8febd2ed53633e4788693f6f027b87d065dda654",

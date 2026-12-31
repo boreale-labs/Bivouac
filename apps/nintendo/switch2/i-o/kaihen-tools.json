@@ -18,6 +18,16 @@
     }
   ],
   "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "- A Switch 2 running **kaiHEN** with plugin actions and the plugin folder layout",
+      "source": "https://github.com/Pyro1992/kaihen-tools/blob/48e34c630f39cc32d30d95d974535abfcd6f91d7/README.md?plain=1#L53"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "48e34c630f39cc32d30d95d974535abfcd6f91d7",

@@ -14,13 +14,23 @@
   "files": [
     {
       "console": "vita",
-      "file": "MCSM-1.11.vpk",
+      "file": "MCSM-*.vpk",
       "kind": "vpk"
     }
   ],
   "needs": "The kubridge and FdFix plugins, and libshacccg.suprx",
   "warns": [
     "game"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) under `*KERNEL`",
+      "source": "https://github.com/LeZergan/mcsm-vita/blob/507fc6a2d9696d4515981c33e839ffe255ed4f29/README.md?plain=1#L21"
+    }
   ],
   "reviewed": "2026-12-25",
   "touches": {

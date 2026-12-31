@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The media center XBMC4Xbox",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "A hearthis.at Music plugin for the original Xbox using XBMC4Xbox (3.6+ as of v1.1).",
+      "source": "https://github.com/faithvoid/plugin.music.hearthisatX/blob/12509713477d966b91ff175552ce898828c119d0/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "12509713477d966b91ff175552ce898828c119d0",

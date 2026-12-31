@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Feanor-iOS-vita/blob/0c25eb3c4065c7e6d08d4eeed3d041331c0bf78a/README.md?plain=1#L122"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0c25eb3c4065c7e6d08d4eeed3d041331c0bf78a",

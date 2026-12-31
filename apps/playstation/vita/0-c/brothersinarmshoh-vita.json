@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin (`ur0:tai/config.txt` under `*KERNEL`):",
+      "source": "https://github.com/MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita/blob/dcc1b64213b4776ef127bc41126cb04d5d3c7e61/README.md?plain=1#L152"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "dcc1b64213b4776ef127bc41126cb04d5d3c7e61",

@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 6.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- An LG TV rooted with the [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel), with \"Block system updates\" on so the firmware stays the same.",
+      "source": "https://github.com/kiri11/webos-clean-home/blob/f4d7cd2ac345b103aaf674b53e1e14ed05bd8a48/README.md?plain=1#L21"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f4d7cd2ac345b103aaf674b53e1e14ed05bd8a48",

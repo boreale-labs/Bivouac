@@ -24,6 +24,16 @@
     "Changes the root password and the port"
   ],
   "shots_elsewhere": "https://github.com/ohmybahgosh/LG-WEBOS-SSH-DOCTOR#readme",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "It's a TV app for the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) on rooted LG webOS TVs ([RootMyTV](https://rootmy.tv),",
+      "source": "https://github.com/ohmybahgosh/LG-WEBOS-SSH-DOCTOR/blob/46b65e51fe97db6b56089dd01c98dec0a70e9c79/README.md?plain=1#L21"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "46b65e51fe97db6b56089dd01c98dec0a70e9c79",

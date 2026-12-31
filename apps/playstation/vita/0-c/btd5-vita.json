@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [`kubridge.skprx`](https://github.com/bythos14/kubridge).",
+      "source": "https://github.com/reallootfury/bloons-td-5-vita/blob/f7fb67aaae14f43d308757040dc0e3bdc0ddeec9/README.md?plain=1#L55"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f7fb67aaae14f43d308757040dc0e3bdc0ddeec9",

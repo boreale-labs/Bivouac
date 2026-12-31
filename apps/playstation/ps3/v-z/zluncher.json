@@ -23,5 +23,15 @@
   "warns": [
     "copies"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webman-mod"
+      ],
+      "quote": "Built by ZeeO. Title ID `ZLUN00001`. Requires webMAN MOD for network browsing and disc mounting.",
+      "source": "https://github.com/z330/zluncher/blob/6c7cd1f77876f8a9f7dc5be0b1a156ae31b5f416/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

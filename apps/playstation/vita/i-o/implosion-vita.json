@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. **`kubridge.skprx`** installed under `*KERNEL` in `ur0:tai/config.txt`.",
+      "source": "https://github.com/dtwnkhung/Implosion_psvita_port/blob/4007e4296563a8d0a6c637ec2cc07a1d2f363c16/README.md?plain=1#L60"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "4007e4296563a8d0a6c637ec2cc07a1d2f363c16",
