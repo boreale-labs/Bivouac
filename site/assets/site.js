@@ -129,30 +129,115 @@
       document.startViewTransition(() => { picture.style.viewTransitionName = ""; change(); to().style.viewTransitionName = "shot"; })
         .finished.finally(() => { to().style.viewTransitionName = ""; });
     };
-    // At the top of a sheet, one is shown in large: a small one under it takes its place.
+    // At the top of a sheet, one is shown in large: the arrows, a swipe or a small one under it change it, and so does
+    // time, until someone chooses one.
     let pick = () => {};
+    let stop = () => {};
+    let turn = () => {};
     if (links.length > 1 && document.body.dataset.page === "sheet") {
+      const list = links[0].closest("ul");
       const thumbs = make("div", { className: "thumbs" });
+      const stage = make("div", { className: "stage" });
+      // The large ones are asked for as their turn comes: until then, only the small one its thumbnail shows.
+      const large = links.map((link) => link.firstElementChild.getAttribute("srcset"));
+      links.slice(1).forEach((link) => link.firstElementChild.removeAttribute("srcset"));
+      const fetched = (index) => {
+        const picture = links[index].firstElementChild;
+        if (large[index] && !picture.hasAttribute("srcset")) picture.setAttribute("srcset", large[index]);
+      };
+      // It turns by itself only in sight and left alone: not under the pointer, the keyboard or the whole view,
+      // and never when the device asks for less motion.
+      let here = 0, playing = true, hovered = false, focused = false, seen = false, timer = 0;
+      turn = () => {
+        clearTimeout(timer);
+        if (playing && seen && !hovered && !focused && !still.matches && !document.hidden && !viewer.open) {
+          timer = setTimeout(() => { pick(here + 1); turn(); }, 7000);
+        }
+      };
+      const draw = (paths) => `<svg viewBox="0 0 24 24" aria-hidden="true">${paths}</svg>`;
+      const toggle = make("button", { type: "button", className: "turn play", hidden: still.matches });
+      const mark = () => {
+        toggle.setAttribute("aria-label", shots.dataset[playing ? "pause" : "play"]);
+        toggle.innerHTML = draw(playing ? '<path d="M9 6v12M15 6v12"/>' : '<path class="full" d="M8 5.5v13l11-6.5z"/>');
+      };
+      stop = () => { playing = false; mark(); turn(); };
+      const choose = (index) => { stop(); pick(index); };
+      const arrow = (name, path, step) => {
+        const one = make("button", { type: "button", className: `turn ${name}`, innerHTML: draw(path) });
+        one.setAttribute("aria-label", shots.dataset[name]);
+        one.addEventListener("click", () => choose(here + step));
+        return one;
+      };
       const small = links.map((link, index) => {
         const one = make("button", { type: "button" });
         one.setAttribute("aria-label", link.firstElementChild.alt);
         one.append(make("img", { src: link.firstElementChild.getAttribute("src"), alt: "", loading: "lazy", decoding: "async" }));
-        one.addEventListener("click", () => { shots.classList.add("picked"); pick(index); });
+        one.addEventListener("click", () => choose(index));
         thumbs.append(one);
         return one;
       });
-      pick = (index) => links.forEach((link, other) => {
-        link.parentElement.classList.toggle("on", other === index);
-        small[other].setAttribute("aria-pressed", String(other === index));
+      pick = (index) => {
+        here = (index + links.length) % links.length;
+        const held = list.contains(document.activeElement);
+        links.forEach((link, other) => {
+          link.parentElement.classList.toggle("on", other === here);
+          small[other].setAttribute("aria-pressed", String(other === here));
+        });
+        if (held) links[here].focus({ preventScroll: true });
+        fetched(here);
+        fetched((here + 1) % links.length);
+      };
+      toggle.addEventListener("click", () => {
+        playing = !playing;
+        // Asked to go on: it does, though the pointer or the keyboard is still on the button.
+        if (playing) hovered = focused = false;
+        mark();
+        turn();
       });
+      // A finger swiped across the large one goes to the next or the one before, without opening it.
+      let from = null, swiped = false;
+      list.addEventListener("pointerdown", (event) => { swiped = false; from = event.pointerType === "mouse" ? null : [event.clientX, event.clientY]; });
+      list.addEventListener("pointerup", (event) => {
+        if (!from) return;
+        const across = event.clientX - from[0], down = event.clientY - from[1];
+        from = null;
+        if (Math.abs(across) < 40 || Math.abs(across) < Math.abs(down) * 1.5) return;
+        swiped = true;
+        choose(here + (across < 0 ? 1 : -1));
+      });
+      list.addEventListener("click", (event) => {
+        if (!swiped) return;
+        swiped = false;
+        event.preventDefault();
+        event.stopPropagation();
+      }, true);
+      shots.addEventListener("keydown", (event) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+        if (!step || event.altKey || event.metaKey || event.ctrlKey || viewer.contains(event.target)) return;
+        event.preventDefault();
+        choose(here + step);
+      });
+      shots.addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse") { hovered = true; turn(); } });
+      shots.addEventListener("pointerleave", () => { hovered = false; turn(); });
+      shots.addEventListener("focusin", (event) => { if (event.target.matches(":focus-visible")) { focused = true; turn(); } });
+      shots.addEventListener("focusout", (event) => { if (!shots.contains(event.relatedTarget)) { focused = false; turn(); } });
+      document.addEventListener("visibilitychange", turn);
+      still.addEventListener("change", () => { toggle.hidden = still.matches; turn(); });
       shots.classList.add("picks");
-      links[0].closest("ul").after(thumbs);
+      list.before(stage);
+      stage.append(list, arrow("before", '<path d="M14.5 5.5 8 12l6.5 6.5"/>', -1), arrow("next", '<path d="M9.5 5.5 16 12l-6.5 6.5"/>', 1), toggle);
+      stage.after(thumbs);
+      mark();
       pick(0);
+      if (window.IntersectionObserver) {
+        new IntersectionObserver(([entry]) => { seen = entry.intersectionRatio >= 0.5; turn(); }, { threshold: 0.5 }).observe(stage);
+      }
     }
-    viewer.addEventListener("close", () => { pick(at); links[at].focus({ preventScroll: true }); });
+    viewer.addEventListener("close", () => { pick(at); links[at].focus({ preventScroll: true }); turn(); });
     links.forEach((link, index) => link.addEventListener("click", (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
       event.preventDefault();
+      stop();
       from(link.firstElementChild, () => { viewer.showModal(); go(index, false); }, () => pictures[index]);
     }));
   };
