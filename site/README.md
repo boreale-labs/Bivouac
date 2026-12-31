@@ -105,7 +105,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 Small, and only where it says where something went. All of it goes away when the device asks for less motion.
 
 - From one page to the next, the icon of the homebrew opened goes to its sheet, and a collection's poster to its page, and both go back (`assets/morph.js` names them; a browser without cross-document view transitions just changes page). The page left writes its own address in `sessionStorage` (`bivouac-left`): under `no-referrer`, the history does not give it. A sheet waits for its content before its first drawing (`<link rel="expect">` in `slim.html`), or the icon would have nowhere to arrive.
-- A capture pressed grows to the whole page and goes back (`site.js`); the one chosen under the large one comes in.
+- A capture pressed grows to the whole page and goes back (`site.js`). The large one at the top of a sheet fades to the next every seven seconds while it is in sight and left alone; the pointer or the keyboard holds it, choosing one stops it, and a button pauses it. With less motion asked, it never turns by itself.
 - A card gives a little under the finger.
 
 ## Collections
@@ -239,6 +239,9 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 
 - An answer is a discussion of the category **Works for me** (`works-for-me`, an open-ended discussion) titled `app/<id>`, made with the form [`.github/DISCUSSION_TEMPLATE/works-for-me.yml`](../.github/DISCUSSION_TEMPLATE/works-for-me.yml).
 - **No publication**: [`works.yml`](../.github/workflows/works.yml) runs on each answer, and [`tools/works.py`](../tools/works.py) writes them all in `works.json` (`schema` 1) on the branch `works`. The sheet reads it from `raw.githubusercontent.com` when it is opened ([`assets/works.js`](assets/works.js)): an answer shows a few minutes later. GitHub sees the address of who reads, as for any file it serves.
+- **The choices are made on the sheet**, and GitHub's form opens filled in: its fields are filled by their ids from the address. A form of GitHub has no list that depends on another answer, so the lists are the sheet's: the versions the homebrew has released, today's first, and the system versions its console's maker has released, the latest first. Either may be « I don't know ». How far the try went and the result start empty.
+- **The systems**: [`tools/systems.json`](../tools/systems.json) holds those already read, each with where; [`tools/systems.py`](../tools/systems.py) adds what has come out since, from the [Nintendo update reports](https://yls8.mtheall.com/ninupdates/reports.php) (Switch, Switch 2, 3DS, Wii U) and the lists Sony's consoles read (PS3, PS4, PS5, PS Vita), each time `works.yml` runs, so once a day at least. The list goes in `works.json` (`systems`). A console with no list is not asked its system.
+- **What is read is held to the lists**: an answer given since `CHECKED` (`tools/works.py`) keeps a version only if the homebrew released it, and a system only if the maker did. It still counts, apart from today's version. One given before is read as it was, and what was accepted once stays when a list no longer names it.
 - While the Discussions are off, the category is missing or the file is out of reach, no sheet shows the part.
 - How far the try went is kept as `tried` in `works.json`: `opened`, `used` (nothing on the console changed) or `changed` (a system setting, files, an install). The sheet does not show it. An answer without it, as all those given before 2026-12-30, is read as before and never counts as a change tried.
 - The form's labels and choices are what is read: a test holds them to `tools/works.py`. A new console goes in both.
