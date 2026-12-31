@@ -13651,5 +13651,18 @@
   "The YAMT settings menu of a PS Vita, in Simplified Chinese.": "PS VitaのYAMT設定メニュー（簡体字中国語）。",
   "A game that teaches C++ and PS Vita programming.": "C++とPS Vitaのプログラミングを学べるゲーム。",
   "A Russian interface and a live blurred background": "ロシア語の画面表示と、リアルタイムでぼかされる背景",
-  "Starts the game in its ROMS folder directly, without choosing a file": "ファイルを選ばずに、ROMSフォルダのゲームを直接起動する"
+  "Starts the game in its ROMS folder directly, without choosing a file": "ファイルを選ばずに、ROMSフォルダのゲームを直接起動する",
+  "Lets a child ask for more play time, which a parent grants from a phone": "子どもがプレイ時間の延長を申請し、保護者がスマートフォンから許可できる",
+  "PlayGuard with remote access, and the Parental Control panel": "リモートアクセスを有効にした PlayGuard と Parental Control パネル",
+  "With PlayGuard 1.4.0, its remote access must not use TLS. No app opens once the time is up, so ask before": "PlayGuard 1.4.0 ではリモートアクセスに TLS を使えません。時間切れ後はアプリを開けないので早めに申請を",
+  "Sends the request as a notification on the parent's phone": "申請を保護者のスマートフォンに通知として送る",
+  "The time is added by itself once the parent accepts": "保護者が承認すると時間が自動で追加される",
+  "Three requests a day at most": "申請は1日3回まで",
+  "Manages PlayGuard's play time limits from a phone or a computer, as a web page": "PlayGuard のプレイ時間の制限を、スマートフォンやパソコンのウェブページで管理する",
+  "PlayGuard 1.4.0 or later, its Boréale agent and a flespi account": "PlayGuard 1.4.0 以降、その Boréale エージェント、flespi アカウント",
+  "The console's link to the broker is not encrypted: whoever controls the network can read its token": "本体とブローカーの通信は暗号化されません。ネットワークを管理する人はトークンを読めます",
+  "Shows the time left and what was played": "残り時間とプレイした内容を表示する",
+  "Adds or takes away minutes, or stops play for today": "時間を増減したり、その日のプレイを止めたりする",
+  "Changes the daily limits and the bedtime": "1日の制限と就寝時刻を変更する",
+  "Manages several consoles": "複数の本体を管理する"
 }
