@@ -13,7 +13,8 @@
     for (const one of [...(Array.isArray(reports) ? reports : [])].sort((a, b) => String(b.at).localeCompare(String(a.at)))) {
       const console = here.get(one.console);
       if (!console || !RESULTS.includes(one.result)) continue;
-      const today = console.versions.some((version) => same(version) === same(one.version));
+      // An answer whose version is not known is counted apart, never with today's.
+      const today = one.version !== "" && console.versions.some((version) => same(version) === same(one.version));
       const [found, key] = today ? [now, one.console] : [before, `${one.console} ${same(one.version)}`];
       if (!found.has(key)) found.set(key, { console, version: one.version, reports: [] });
       found.get(key).reports.push(one);
@@ -23,7 +24,19 @@
     const sum = (groups) => groups.reduce((total, group) => total + group.reports.length, 0);
     return { now: sorted, before: [...before.values()], total: sum(sorted), older: sum([...before.values()]) };
   };
-  globalThis.works = { count, RESULTS };
+  // What a console's choices offer: the homebrew's releases, today's first, and the maker's systems, newest first.
+  const UNKNOWN = "unknown";
+  const offered = (console, systems) => ({
+    versions: [...new Set([...console.versions, ...(console.released ?? [])])].filter(Boolean),
+    systems: Array.isArray(systems?.[console.id]) ? systems[console.id].filter((one) => typeof one === "string") : [],
+  });
+  // GitHub fills its form from the address: each field by its id (.github/DISCUSSION_TEMPLATE/).
+  const address = (base, said, chosen) => {
+    const fields = { console: said.consoles[chosen.console], version: chosen.version || UNKNOWN, firmware: chosen.firmware || UNKNOWN,
+      tried: said.tried[chosen.tried], result: said.result[chosen.result] };
+    return `${base}&${Object.entries(fields).map(([key, value]) => `${key}=${encodeURIComponent(value)}`).join("&")}`;
+  };
+  globalThis.works = { count, offered, address, RESULTS };
   if (typeof document === "undefined") return;
 
   const SHOWN = 6, OLDER = 8;
@@ -48,7 +61,48 @@
     return one;
   };
 
-  const show = (part, app, reports) => {
+  // The console, version and system start at the first of their lists, the latest; how the try went is the visitor's to say.
+  const choices = (part, app, systems, words) => {
+    const form = part.querySelector(".wk-form");
+    if (!form) return;
+    const said = JSON.parse(form.dataset.said);
+    const field = (key, options, required) => {
+      const select = make("select", "", ...options.map(([value, name]) => {
+        const option = make("option", "", name);
+        option.value = value;
+        return option;
+      }));
+      select.name = key;
+      select.required = required;
+      return make("label", `wk-field wk-ask-${key}`, make("span", "", words[`ask_${key}`]), select);
+    };
+    const console = field("console", app.consoles.map((one) => [one.id, one.name]), true);
+    const picked = make("div", "wk-picked");
+    const fill = () => {
+      const one = app.consoles.find((known) => known.id === console.querySelector("select").value) ?? app.consoles[0];
+      const { versions, systems: listed } = offered(one, systems);
+      const unknown = ["", words.unknown];
+      const version = field("version", [...versions.map((name) => [name, name]), unknown], false);
+      const system = field("system", [...listed.map((name) => [name, name]), unknown], false);
+      // A console whose maker's versions are not listed is not asked for one.
+      system.hidden = listed.length === 0;
+      picked.replaceChildren(version, system);
+    };
+    const asked = (key, names) => field(key, [["", words.choose], ...names], true);
+    form.replaceChildren(console, picked,
+      asked("tried", Object.keys(said.tried).map((key) => [key, words[`tried_${key}`]])),
+      asked("result", RESULTS.map((key) => [key, words[key]])),
+      make("button", "button primary", words.continue));
+    console.querySelector("select").addEventListener("change", fill);
+    fill();
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const value = (name) => form.querySelector(`[name="${name}"]`).value;
+      location.assign(address(form.dataset.new, said, { console: value("console"), version: value("version"), firmware: value("system"), tried: value("tried"), result: value("result") }));
+    });
+  };
+
+  const show = (part, app, reports, systems) => {
     const lang = document.documentElement.lang || "en";
     const words = Object.fromEntries([...part.querySelector(".wk-words").content.querySelectorAll("[data-w]")].map((one) => [one.dataset.w, one.textContent]));
     const number = (value) => value.toLocaleString(lang);
@@ -60,13 +114,14 @@
         draw("svg", { class: "wk-bar", viewBox: "0 0 100 6", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" },
           draw("rect", { class: "wk-track", width: "100", height: "6" }), draw("rect", { class: `wk-${result}`, width: String(Math.round((100 * many) / group.length)), height: "6" })));
     }));
-    const head = (console, version) => make("p", "wk-console", make("b", "", console.name), make("span", "", filled("version", version)));
+    const versioned = (version) => (version ? filled("version", version) : words.unversioned);
+    const head = (console, version) => make("p", "wk-console", make("b", "", console.name), make("span", "", versioned(version)));
     const line = (one) => {
       const written = new Date(one.at);
       const when = make("time", "", Number.isNaN(written.getTime()) ? "" : written.toLocaleDateString(lang, { dateStyle: "medium" }));
       when.dateTime = String(one.at).slice(0, 10);
       const console = app.consoles.find((known) => known.id === one.console);
-      const what = [console.name, filled("version", one.version), one.firmware ? filled("system", one.firmware) : ""].filter(Boolean).join(" · ");
+      const what = [console.name, versioned(one.version), one.firmware ? filled("system", one.firmware) : ""].filter(Boolean).join(" · ");
       return make("li", "", mark(one.result), make("div", "",
         make("p", "", way(String(one.url), "wk-name", one.author), String(one.author).toLowerCase() === app.owner ? make("span", "wk-badge", words.author) : null, make("span", "wk-said", words[one.result])),
         make("p", "wk-what", `${what} · `, when)));
@@ -85,6 +140,7 @@
         make("ul", "wk-cards", ...before.slice(0, OLDER).map(({ console, version, reports: group }) => make("li", "wk-card", head(console, version), tally(group))))));
     }
     part.querySelector(".wk-found").replaceChildren(...found);
+    choices(part, app, systems, words);
   };
 
   const read = async (part) => {
@@ -95,7 +151,7 @@
       const file = await answer.json();
       // Nowhere to answer yet, or a file of another shape: the sheet stays as if there were no such part.
       if (file.schema !== 1 || !file.open) return;
-      show(part, app, file.sheets[app.id]);
+      show(part, app, file.sheets[app.id], file.systems);
       part.hidden = false;
       if (location.hash === "#works") {
         for (let one = part.closest("details"); one; one = one.parentElement.closest("details")) one.open = true;

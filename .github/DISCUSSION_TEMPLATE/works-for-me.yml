@@ -3,7 +3,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Tried a homebrew listed on [Bivouac](https://bivouac.boreale.dev/)? Say how it went. Keep the title as it is (`app/…`): it ties your answer to the sheet.
+        Tried a homebrew listed on [Bivouac](https://bivouac.boreale.dev/)? Say how it went. Keep the title as it is (`app/…`): it ties your answer to the sheet. A sheet fills this form in: only a version the homebrew released, and a system its console's maker released, are shown on it.
   - type: dropdown
     id: console
     attributes:
@@ -52,6 +52,7 @@ body:
       label: How far did you go?
       description: A change is a system setting, files or an install on the console. A game’s own saves and settings are not one.
       options:
+        - "Choose one"
         - "I only opened it"
         - "I used it, without changing the console"
         - "I used it to change something on the console"
@@ -62,6 +63,7 @@ body:
     attributes:
       label: Result
       options:
+        - "Choose one"
         - "It works"
         - "It works, with problems"
         - "It does not work"

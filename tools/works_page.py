@@ -10,11 +10,9 @@ from site_parts import CONSOLES, GITHUB, link, text
 # Where the branch `works` is read (.github/workflows/works.yml writes it).
 HOST = "https://raw.githubusercontent.com"
 ANSWERS = f"{HOST}/boreale-labs/Bivouac/works/works.json"
-# A console also runs what was made for the ones before it.
-RUNS = {"switch2": ("switch",), "wiiu": ("wii",), "wii": ("gamecube",), "ps5": ("ps4",), "n3ds": ("nds",),
-        "xbox360": ("xbox",), "xboxone": ("xbox360", "xbox")}
 # The texts works.js puts in: {n} and {version} are its to fill.
-WORDS = ("count", "empty", "one", "works", "partly", "fails", "system", "others")
+WORDS = ("count", "empty", "one", "works", "partly", "fails", "system", "others", "unversioned", "choose", "unknown",
+         "ask_console", "ask_version", "ask_system", "ask_tried", "ask_result", "tried_opened", "tried_used", "tried_changed", "continue")
 # A flag on a flat hill, the same drawing for every sheet nobody answered about.
 EMPTY = ('<svg class="wk-flag" viewBox="0 0 160 72" aria-hidden="true" focusable="false">'
          '<path class="wk-far" d="M0 72V50l30-20 28 18 32-32 34 30 16-10 20 14v22z"/><path class="wk-near" d="M0 72V64l46-16 40 14 38-12 36 13v9z"/>'
@@ -23,9 +21,7 @@ EMPTY = ('<svg class="wk-flag" viewBox="0 0 160 72" aria-hidden="true" focusable
 
 def current(app: dict, console: str) -> list | None:
     """The versions the sheet shows today for a report from this console; None when its programs do not run there."""
-    mine = [file for file in app["files"] if file["console"] == console]
-    if not mine:
-        mine = [file for file in app["files"] if file["console"] in RUNS.get(console, ())]
+    mine = works.files_for(app, console)
     return list(dict.fromkeys(file["version"] for file in mine)) or None
 
 
@@ -33,10 +29,18 @@ def new_report(app: dict) -> str:
     return f'{GITHUB}/discussions/new?category={works.CATEGORY}&title={quote("app/" + app["id"], safe="")}'
 
 
+def answers() -> dict:
+    """What the form of GitHub takes, by the name works.js knows it by: the consoles, then its two choices."""
+    return {"consoles": {console: name for name, console in works.NAMES.items()},
+            "result": {result: said for said, result in works.RESULTS.items()}, "tried": {tried: said for said, tried in works.TRIED.items()}}
+
+
 def facts(app: dict) -> dict:
-    """What the browser counts with: the consoles its programs run on, in the site's order, and today's versions there."""
+    """What the browser counts with and offers: the consoles its programs run on, in the site's order, today's
+    versions there and every version released for it."""
     return {"id": app["id"], "owner": app["repository"]["name"].split("/")[0].lower(),
-            "consoles": [{"id": console, "name": name, "versions": versions} for console, name in CONSOLES.items() if (versions := current(app, console))]}
+            "consoles": [{"id": console, "name": name, "versions": versions, "released": works.released(app, console)}
+                         for console, name in CONSOLES.items() if (versions := current(app, console))]}
 
 
 def block(app: dict, catalog: dict) -> str:
@@ -44,7 +48,9 @@ def block(app: dict, catalog: dict) -> str:
     fold: it goes at the top of the part where visitors speak."""
     words = "".join(f'<span data-w="{key}">{catalog[f"works_{key}"]}</span>' for key in WORDS)
     words += f'<span data-w="version">{catalog["version"]}</span><span data-w="author">{catalog["com_author"]}</span>'
-    way = (f'<div class="wk-write"><div class="actions"><a class="button primary" href="{link(new_report(app))}">{catalog["works_write"]}</a></div>'
+    # works.js puts the choices in the form, then opens GitHub's, filled in, at `data-new`.
+    way = (f'<div class="wk-write"><details class="wk-say"><summary class="button primary">{catalog["works_write"]}</summary>'
+           f'<form class="wk-form" data-new="{link(new_report(app))}" data-said="{text(json.dumps(answers(), ensure_ascii=False, separators=(",", ":")))}"></form></details>'
            f'<p class="talk-how">{catalog["works_how"]} {catalog["works_soon"]}</p></div>')
     return (f'<div class="wk" id="works" hidden data-app="{text(json.dumps(facts(app), ensure_ascii=False, separators=(",", ":")))}" data-answers="{ANSWERS}">'
             f'<h3>{catalog["works_title"]}</h3><p class="wk-lede">{catalog["works_text"]}</p>'
