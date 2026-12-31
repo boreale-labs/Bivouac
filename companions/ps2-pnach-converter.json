@@ -22,5 +22,8 @@
     "Converts cheats found inside comments too"
   ],
   "know": "Only patches to the EE memory are converted; IOP patches are ignored.",
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "goes_with": [
+    "open-ps2-loader"
+  ]
 }
