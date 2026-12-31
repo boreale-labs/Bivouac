@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "parental-control-panel",
+  "name": "Parental Control panel",
+  "summary": "Manages PlayGuard's play time limits from a phone or a computer, as a web page",
+  "repository": {
+    "id": 1518455468,
+    "name": "sobraghe/parental-control-panel"
+  },
+  "serves": [
+    "switch"
+  ],
+  "files": [
+    {
+      "runs_on": "web"
+    }
+  ],
+  "needs": "PlayGuard 1.4.0 or later, its Boréale agent and a flespi account",
+  "know": "The console's link to the broker is not encrypted: whoever controls the network can read its token",
+  "features": [
+    "Shows the time left and what was played",
+    "Adds or takes away minutes, or stops play for today",
+    "Changes the daily limits and the bedtime",
+    "Manages several consoles"
+  ],
+  "docs": "https://github.com/sobraghe/parental-control-panel/blob/main/docs/GUIDE.md",
+  "goes_with": [
+    "playguard"
+  ],
+  "reviewed": "2026-12-31"
+}

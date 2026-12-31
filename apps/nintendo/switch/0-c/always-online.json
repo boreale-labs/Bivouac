@@ -17,7 +17,17 @@
       "file": "Always-Online.nro"
     }
   ],
-  "reviewed": "2026-12-25",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "playguard"
+      ],
+      "quote": "I built it to go with [PlayGuard](https://github.com/boreale-labs/PlayGuard) by [JigSawFr](https://github.com/JigSawFr), using its remote access (Boréale agent).",
+      "source": "https://github.com/sobraghe/always-online/blob/3431dcb21925798a0de222c76e63bfe8a503a0e3/README.md?plain=1#L11"
+    }
+  ],
+  "reviewed": "2026-12-31",
   "touches": {
     "read": "770875fe0ab845ed9109c6ea9278f986f192fbc5",
     "changes": [

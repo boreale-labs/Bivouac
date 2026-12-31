@@ -18,5 +18,8 @@
       "file": "sysdvr-lite-linux-arm64-debian13.tar.gz"
     }
   ],
-  "needs": "An Orange Pi Zero 2W, and SysDVR or Frame Tap on the console"
+  "needs": "An Orange Pi Zero 2W, and SysDVR or Frame Tap on the console",
+  "goes_with": [
+    "sysdvr"
+  ]
 }

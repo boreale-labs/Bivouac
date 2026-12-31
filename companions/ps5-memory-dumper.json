@@ -19,5 +19,8 @@
     }
   ],
   "needs": "ps5debug-NG on the console",
-  "know": "Reading the kernel can restart the console."
+  "know": "Reading the kernel can restart the console.",
+  "goes_with": [
+    "ps5debug-ng"
+  ]
 }

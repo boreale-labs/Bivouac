@@ -18,5 +18,8 @@
   "serves": [
     "vita"
   ],
-  "needs": "The VitaPad homebrew on the Vita"
+  "needs": "The VitaPad homebrew on the Vita",
+  "goes_with": [
+    "vitapad-usb"
+  ]
 }

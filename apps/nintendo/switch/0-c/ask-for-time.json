@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "ask-for-time",
+  "name": "Ask for Time",
+  "summary": "Lets a child ask for more play time, which a parent grants from a phone",
+  "category": "system",
+  "purposes": [
+    "parental-control",
+    "for-children"
+  ],
+  "repository": {
+    "id": 1518454943,
+    "name": "sobraghe/ask-for-time"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Ask-for-Time.zip"
+    }
+  ],
+  "needs": "PlayGuard with remote access, and the Parental Control panel",
+  "know": "With PlayGuard 1.4.0, its remote access must not use TLS. No app opens once the time is up, so ask before",
+  "features": [
+    "Sends the request as a notification on the parent's phone",
+    "The time is added by itself once the parent accepts",
+    "Three requests a day at most"
+  ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "playguard"
+      ],
+      "quote": "without PlayGuard and its remote access it does nothing.",
+      "source": "https://github.com/sobraghe/ask-for-time/blob/ccfe1e43b3bdf4902f7264febdab53917899a351/README.md?plain=1#L11"
+    }
+  ],
+  "shots": [
+    {
+      "path": "docs/ask.png",
+      "version": "0.4.0"
+    }
+  ],
+  "reviewed": "2026-12-31"
+}
