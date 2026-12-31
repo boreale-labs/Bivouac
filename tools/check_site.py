@@ -21,6 +21,7 @@ import aside  # noqa: I001
 import assets
 import build_site  # noqa: I001  (it finds library/boreale-site)
 import announcements_page
+import camp_page
 import boreale_site as boreale
 from boreale_site import check
 import open_data
@@ -95,7 +96,7 @@ def counted(errors: list) -> list:
 
 # A sheet also reads the answers of "Works for me" (assets/works.js), and a sheet and a list the recommendations
 # (assets/likes.js): that host, there, and nothing more.
-ANSWERED = re.compile(rf"^([\w-]+/)?(app/\S*( \(whole\))?|apps/[\w-]+/index\.html): its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(works_page.HOST)}, not ")
+ANSWERED = re.compile(rf"^([\w-]+/)?(app/\S*( \(whole\))?|apps/[\w-]+/index\.html): its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)} {re.escape(works_page.HOST)}, not ")
 
 
 def answered(errors: list) -> list:
@@ -104,12 +105,21 @@ def answered(errors: list) -> list:
 
 
 # The home page and the news also read the announcements (assets/announcements.js): that host, there, and nothing more.
-ANNOUNCED = re.compile(rf"^([\w-]+/)?(news/)?index\.html: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(announcements_page.HOST)}, not ")
+ANNOUNCED = re.compile(rf"^([\w-]+/)?(news/)?index\.html: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)} {re.escape(announcements_page.HOST)}, not ")
 
 
 def announced(errors: list) -> list:
     """The errors, without those of a page that shows the announcements for the host they come from."""
     return [error for error in errors if not ANNOUNCED.match(error)]
+
+
+# Every page may back the camp up, for who turned that on (assets/backup.js): that host, and nothing more.
+BACKED = re.compile(rf": its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)}, not ")
+
+
+def backed(errors: list) -> list:
+    """The errors, without those of a page for the host the camp is backed up to."""
+    return [error for error in errors if not BACKED.search(error)]
 
 
 # The pictures are served apart (docs/assets.md). The one other thing a page may show from elsewhere is a game's cover,
@@ -185,7 +195,7 @@ def main() -> None:
     with ProcessPoolExecutor(2) as side:
         whole_ones = side.submit(together, out, site)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
-        found = answered(announced(misled(out, apart(counted(found)) + whole_ones.result())))
+        found = backed(answered(announced(misled(out, apart(counted(found)) + whole_ones.result()))))
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
     warnings += long

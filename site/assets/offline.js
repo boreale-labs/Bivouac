@@ -5,7 +5,7 @@
 const NAME = "bivouac-camp";
 const SCHEMA = 1;
 // Besides what the camp's page names itself: what its scripts bring, and what a sheet has of its own.
-const MORE = ["assets/slim.css", "assets/sheet.js", "assets/inflate.js", "assets/offline.js", "assets/qr.js", "assets/camp-link.js", "assets/carry.js", "assets/postcard.js", "assets/likes.js", "assets/morph.js", "assets/standin/controllers.svg", "assets/standin/emulators.svg", "assets/standin/files.svg", "assets/standin/games.svg", "assets/standin/launchers.svg", "assets/standin/media.svg", "assets/standin/mods.svg", "assets/standin/network.svg", "assets/standin/overlays.svg", "assets/standin/saves.svg", "assets/standin/stores.svg", "assets/standin/streaming.svg", "assets/standin/system.svg", "assets/standin/themes.svg"];
+const MORE = ["assets/slim.css", "assets/sheet.js", "assets/inflate.js", "assets/offline.js", "assets/qr.js", "assets/camp-link.js", "assets/carry.js", "assets/backup.js", "assets/backup-page.js", "assets/postcard.js", "assets/likes.js", "assets/morph.js", "assets/standin/controllers.svg", "assets/standin/emulators.svg", "assets/standin/files.svg", "assets/standin/games.svg", "assets/standin/launchers.svg", "assets/standin/media.svg", "assets/standin/mods.svg", "assets/standin/network.svg", "assets/standin/overlays.svg", "assets/standin/saves.svg", "assets/standin/stores.svg", "assets/standin/streaming.svg", "assets/standin/system.svg", "assets/standin/themes.svg"];
 
 const whole = (address) => new URL(address, location.href).href;
 const noteOf = (root) => whole(`${root}kept.json`);

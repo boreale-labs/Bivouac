@@ -165,5 +165,7 @@
 .bring label { font: 600 1.1875rem/1.35 var(--display); letter-spacing: -0.02em; }
 .bring p { min-height: 1.6em; color: var(--risk); font-weight: 500; }
 .apps span.tile:has(> .tent) { display: grid; place-items: center; } span.tile > .tent { width: 34px; height: 26px; }
-#carry dd p:has(> .button + .button) { display: flex; flex-wrap: wrap; gap: 10px; }
+:is(#carry, #backup) dd p:has(> .button + .button) { display: flex; flex-wrap: wrap; gap: 10px; }
 .camp-tools { flex: 1 1 100%; }
+#backup [hidden], #backup-said:empty { display: none; }
+#backup-said { color: var(--text); font-weight: 500; } #backup-said.wrong { color: var(--risk); }

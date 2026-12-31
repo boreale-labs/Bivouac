@@ -22,12 +22,48 @@
     if (camp.closed) return false;
     try { localStorage.setItem(KEY, JSON.stringify(camp)); return true; } catch { return false; }
   };
+  // How often each homebrew went in or out: odd, it is in; even, it was taken out. The backup joins two camps by these
+  // (backup.js, mark()), so that one taken out stays out.
+  const marked = (camp) => {
+    const marks = { ...camp.marks };
+    for (const key of new Set([...Object.keys(camp.apps), ...Object.keys(marks)])) {
+      if (Number(Object.hasOwn(camp.apps, key)) !== (marks[key] ?? 0) % 2) marks[key] = (marks[key] ?? 0) + 1;
+    }
+    camp.marks = marks;
+  };
   const change = (make) => {
     const camp = read();
+    marked(camp);
     make(camp.apps, camp.looked);
     for (const key of Object.keys(camp.looked)) if (!Object.hasOwn(camp.apps, key)) delete camp.looked[key];
-    return write(camp);
+    marked(camp);
+    const done = write(camp);
+    if (done) backLater();
+    return done;
   };
+
+  // ---- The backup, for who turned it on (backup.js): at each page, a moment after a change, and back on the tab.
+  const backed = () => {
+    try { return Boolean(JSON.parse(localStorage.getItem("bivouac-sync"))?.token); } catch { return false; }
+  };
+  const backup = async (what, ...given) => {
+    const own = await import("./backup.js");
+    const done = await own[what](...given);
+    if (done.changed) {
+      refresh();
+      signal();
+      document.dispatchEvent(new CustomEvent("merged"));
+    }
+    document.dispatchEvent(new CustomEvent("backup", { detail: done }));
+    return done;
+  };
+  const back = () => { if (backed() && !kept) backup("sync").catch(() => { /* At the next page. */ }); };
+  let pending = 0;
+  function backLater() {
+    clearTimeout(pending);
+    pending = setTimeout(back, 1500);
+  }
+  addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") back(); });
   const has = (key) => Object.hasOwn(read().apps, key);
   const usable = (() => {
     if (read().closed) return false;
@@ -218,8 +254,9 @@
     return Object.entries(consoles).map(([console, names]) => `${console}=${names.join(",")}`).join("&");
   };
   if (usable) signal();
+  if (usable) back();
   // For the page that reads a card (card.js): {key: version} to pitch at once, and the versions, asked for beforehand.
-  window.camp = { usable, keys: () => Object.keys(read().apps), onchange: (then) => toggles.push(then), ready: latest, take: (found) => { const kept = change((apps) => Object.assign(apps, found)); refresh(); signal(); return kept; }, has };
+  window.camp = { usable, backup, keys: () => Object.keys(read().apps), onchange: (then) => toggles.push(then), ready: latest, take: (found) => { const kept = change((apps) => Object.assign(apps, found)); refresh(); signal(); return kept; }, has };
 
   // ---- The camp itself.
   const ground = document.querySelector("#ground");
@@ -370,6 +407,7 @@
     const again = () => needed().then(draw).catch(closed);
     addEventListener("hashchange", again);
     addEventListener("storage", (event) => { if (event.key === KEY) again(); });
+    document.addEventListener("merged", again);
     try {
       copy = await copied;
       if (kept && !copy) throw new Error("no copy");

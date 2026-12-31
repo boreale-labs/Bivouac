@@ -74,7 +74,7 @@ class Pages(Building if LIBRARY else unittest.TestCase):
             page = (out / path).read_text(encoding="utf-8")
             self.assertRegex(page, rf'id="{part}" hidden data-feed="https://raw\.githubusercontent\.com/boreale-labs/Bivouac/announcements/announcements\.json"')
             self.assertIn("assets/announcements.js", page)
-            self.assertIn("connect-src 'self' https://gateway.umami.is https://raw.githubusercontent.com;", page)
+            self.assertIn("connect-src 'self' https://gateway.umami.is https://api.github.com https://raw.githubusercontent.com;", page)
             self.assertEqual("frame-src https://giscus.app;" in page, frames, path)
         self.assertNotIn("announcements.js", (out / "apps" / "index.html").read_text(encoding="utf-8"))
 

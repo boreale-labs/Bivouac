@@ -45,6 +45,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/news.js` | the news: their filters, and an author's notes when they are asked for |
 | `assets/choose.js` | on a console's list, the choice of those to compare |
 | `assets/camp.js`, `assets/camp.css` | the camp: a tent beside each homebrew, what changed since the last look, the page itself. The look is loaded there and on the news only |
+| `assets/backup.js`, `assets/backup-page.js` | the camp's optional backup to a Gist ([Backup](#backup)): the exchanges, which the tests run, and that part of the camp's page |
 | `sw.js`, `assets/offline.js` | the camp and its sheets when there is no internet ([Without internet](#without-internet)): what reads the copy, what keeps it |
 | `assets/carry.js`, `assets/camp-link.js`, `assets/qr.js`, `assets/postcard.js` | the camp taken along: that part of its page, what a camp's link holds, the QR code and the postcard, drawn in the browser. `camp-link.js` and `qr.js` have nothing of the page, so that the tests run them |
 | `api/schema/` | the JSON Schemas, checked against every file built ([for other programs](../docs/interoperability.md)) |
@@ -73,7 +74,7 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 - Each console has its own list (`apps/<console>/`), never mixed with another. One more console is a line in `CONSOLES` of `tools/site_parts.py`, `tools/sheets.py` (`FAMILIES`, which also names its folder in `apps/`) and `tools/table.py`, and its name in the proposal form.
 - “Up to date” and “may crash” are for the Switch and the Switch 2 (`MARKED`). The sheet of any other homebrew says what its file is and quotes its author on the system versions.
 - The camp's tiles start with the most downloaded (18 on a phone, 36 on a wider screen), by name; the search looks at all of them.
-- A camp stays in the visitor's browser: nothing of it is sent. The audience counter leaves out what follows a `#` and reads nothing in the camp's and the card's pages (`data-audience="private"`); that a homebrew was added to a camp is not counted either. One written by a newer site is neither shown nor written over.
+- A camp stays in the visitor's browser: nothing of it is sent, unless they turn the [backup](#backup) on, and then to their own GitHub account only. The audience counter leaves out what follows a `#` and reads nothing in the camp's and the card's pages (`data-audience="private"`); that a homebrew was added to a camp is not counted either. One written by a newer site is neither shown nor written over.
 - A list's page has its first forty rows, and shows twenty of them on a phone; the others, the filters and the camp's tiles come from `apps/<console>/rows.json` when they are asked for. The news stops at 120 homebrews, by whole days, and names every arrival of a day up to 12. More are one line that opens (`arrivals()` in `tools/news_page.py`): six names for each device, then the way to its needs in the catalogue.
 - A list's own field, its needs and its filters are one line, which stays under the menu while the rows go by; quality, state and order open from it. Its first rows come before anything else: Where to begin and Rising are after the fifth, and leave once something is asked.
 - What is long starts short, and says how many more there are: a button, never a scroll that fills itself. Without script it is all in the page, behind `<details>`.
@@ -258,6 +259,17 @@ What the maintainers write in the category **Announcements** of the Discussions,
 - **Direct**: [`announcements.yml`](../.github/workflows/announcements.yml) writes them in `announcements.json` on the branch `announcements` at each change, and the browser reads that file ([`assets/announcements.js`](assets/announcements.js)): the site is not published again, and one shows a few minutes after it is written.
 - [`tools/announcements.py`](../tools/announcements.py) keeps a few harmless tags of GitHub's rendering and https links: no picture, no table. The title and text are shown as written, in English.
 - **To write one**: Discussions › New discussion › Announcements. **To take it off the site**: close it (it leaves at the daily run, or at once with *Run workflow*), or delete it.
+
+## Backup
+
+Optional, on the camp's page: a copy of the camp in a Gist of the visitor's GitHub account, joined with the camp of their other devices. Nothing of it reaches Bivouac, and there is no server of ours: GitHub's OAuth needs a secret and answers no browser, so the visitor pastes a token of their own.
+
+- **The token** is kept in `localStorage` under `bivouac-sync` (`schema` 1), apart from the camp: never in a link, a QR code, the postcard or the copy without internet, and never read from an address. The link to make one asks for the "Gists" permission only, which opens all their Gists: the page says so, and that a secret Gist is not private.
+- **The policy** of every page lets it read `api.github.com`, since a camp changes from any list or sheet. Nothing is asked for who did not turn the backup on.
+- **When**: at each page, a moment after a change, and back on the tab. Read first (`If-None-Match`: an unchanged Gist costs nothing), join, then write only if something differs. GitHub has no conditional write: whoever is written over puts its state back at its next exchange.
+- **Joining** (`merge()`): `marks` counts how often each homebrew went in or out, odd when it is in. The higher wins, so a homebrew taken out stays out, without a clock. A first link to a Gist takes nothing out of it.
+- A file of a newer `schema`, or one that cannot be read, is never written over. A Gist deleted elsewhere stops the backup; it is not made again.
+- **Disconnect** forgets the token; **delete everything** deletes the Gist, with its history, first. The token itself is deleted on GitHub.
 
 ## Without internet
 
