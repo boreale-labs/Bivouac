@@ -706,7 +706,7 @@ def near(app: dict, index: dict, language: str, catalog: dict, home: str) -> str
 
 # ---- The two halves of a sheet (site/README.md, "Weight").
 
-TOP = ("trail", "keep", "numbers", "compare", "shots", "hand")
+TOP = ("trail", "keep", "numbers", "compare", "shots", "works", "hand")
 
 def page(app: dict, index: dict, language: str, catalog: dict, known: dict, home: str) -> dict:
     """What a page holds in its own language, for site/sheet.html: what it is, its grade, what to know first, its file, what it does
@@ -737,6 +737,8 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "keep": keep(app, catalog),
         "compare": compare_page.start(app, index, home, catalog),
         "hand": hand(app, catalog),
+        # « Works for me » has somewhere to be answered where the comments do.
+        "works": works_page.block(app, catalog) if index.get("comments") else "",
         "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + formats_page.learn(app, catalog, home) + figures(app, index, language, catalog),
         "shots": shots(app, site_root(home, language), language, catalog) or no_shot(app, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
@@ -746,7 +748,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "badge": badge(app, home, language, catalog, url),
         "notes": notes_of(app, language, catalog),
         "around": relations_page.needs(app, index, language, catalog, home),
-        "comments": comments_page.part(app, index.get("comments"), catalog, works_page.block(app, catalog)),
+        "comments": comments_page.part(app, index.get("comments"), catalog),
         "threads": talk(app, language, catalog),
         "file_facts": file_facts(app, language, catalog, home),
         "also": relations_page.similar(app, index, language, catalog, {}, home),

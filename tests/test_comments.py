@@ -66,5 +66,17 @@ class Showing(Building):
         self.assertIn(f'[href="https://github.com/{owner}" i]::after', looks)
         self.assertIn('html[lang="fr"] main { --talk-author: "Auteur"; }', (self.out / "assets" / "talk.css").read_text(encoding="utf-8"))
 
+    def test_who_is_an_author(self):
+        lamp = app("lamp")
+        owner = comments_page.owner(lamp).lower()
+        lamp["files"][0]["programs"] = [{"said": {"author": "Maker, Friend & a name with spaces"}}]
+        # A person's repository: its owner, and nobody their programs name.
+        self.assertEqual(comments_page.authors(lamp), [owner])
+        lamp["owner"] = {"kind": "organisation"}
+        self.assertEqual(comments_page.authors(lamp), sorted([owner, "friend", "maker"]))
+        self.assertEqual(comments_page.look(lamp), "_".join(comments_page.authors(lamp)))
+        lamp["authors"] = [{"login": "Second"}]
+        self.assertIn("second", comments_page.authors(lamp))
+
     def test_no_place_no_part(self):
         self.assertNotIn('id="comments"', self.built())

@@ -77,6 +77,9 @@
 /* In this order, whichever comes first: the buttons, the file and how it is opened, the numbers, where the answer comes from. */
 .sheet-get { grid-column: 2; grid-row: span 2; display: flex; flex-direction: column; margin-top: 28px; padding: 20px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); box-shadow: var(--card-shadow); scroll-margin-top: 24px; }
 .sheet-main { grid-column: 1; min-width: 0; }
+/* The card, and « Works for me » under it (sheet.js). */
+.sheet-side { grid-column: 2; grid-row: span 2; display: grid; align-content: start; gap: 20px; min-width: 0; }
+.sheet-side > * { grid-column: 1; grid-row: auto; }
 .sheet-main:not(:has(.section, p)) { display: none; }
 .sheet-main #does { padding: 40px 0 0; }
 .sheet-main #does h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); }
@@ -119,6 +122,7 @@
 @media (max-width: 56.25em) {
   .hero.sheet { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
   .sheet-get { grid-column: 1; grid-row: auto; margin-top: 20px; }
+  .hero.sheet > .wk { grid-column: 1; }
 }
 @media (max-width: 37.5em) {
   .sky.sky-own { --land-h: 218px; }
@@ -520,7 +524,7 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .wk-pole { fill: color-mix(in srgb, var(--text) 45%, transparent); }
 .wk-name { display: inline-block; min-width: 0; padding-block: 2px; color: var(--text); font-weight: 600; overflow-wrap: anywhere; }
 .wk-badge { padding: 1px 10px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 0.8125rem; font-weight: 700; }
-.wk-older > summary { min-height: 24px; margin-bottom: 14px; color: var(--link); cursor: pointer; }
+.wk-all > summary, .wk-older > summary { color: var(--link); cursor: pointer; }
 .wk-say > summary { display: inline-flex; list-style: none; cursor: pointer; }
 .wk-say > summary::-webkit-details-marker { display: none; }
 .wk-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 12px 16px; align-items: end; margin-top: 16px; }
@@ -529,18 +533,22 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .wk-field[hidden] { display: none; }
 .wk-field select { width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); color: var(--text); font: inherit; font-size: 1rem; font-weight: 400; }
 .wk-form button { justify-self: start; min-height: 44px; }
-@media (max-width: 37.5em) { .wk-none { flex-direction: column; align-items: flex-start; gap: 12px; } }
 @media (forced-colors: active) { .wk-badge { border: 1px solid CanvasText; } }
 .wk-older .wk-cards { margin-bottom: 14px; }
 @media (forced-colors: active) { .wk-card, .wk-mark { border: 1px solid CanvasText; } .wk-bar rect:not(.wk-track) { fill: CanvasText; } }
 .wk[hidden] { display: none; }
-.wk { margin-bottom: 28px; }
-.wk h3 { margin: 0 0 4px; }
-.wk .wk-lede { margin: 0 0 14px; color: var(--muted); }
-.wk-found { margin-bottom: 14px; }
+/* A card as the one over it (.sheet-get). */
+.wk { min-width: 0; margin-top: 0; padding: 20px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); box-shadow: var(--card-shadow); }
+[data-page="sheet"] main .wk h2 { margin: 0 0 4px; font-size: 1.1875rem; }
 .wk p { margin: 0; }
-.wk .wk-lede { margin-bottom: 14px; }
+.wk .wk-lede { margin-bottom: 14px; color: var(--muted); font-size: 0.9375rem; }
+.wk-found { margin-bottom: 14px; }
 .wk .wk-count { margin-bottom: 10px; }
+.wk .wk-authored { margin-bottom: 10px; font-size: 0.9375rem; font-weight: 600; }
 .wk .wk-one { margin-top: 12px; }
-.wk .talk-how { margin-top: 10px; font-size: 0.9375rem; }
+.wk-all > summary, .wk-older > summary { min-height: 44px; }
+.wk .talk-how { margin-top: 10px; color: var(--muted); font-size: 0.875rem; }
 .wk .wk-name { margin: 0; }
+.wk .wk-none { flex-direction: column; align-items: flex-start; gap: 12px; }
+@media (max-width: 56.25em) { .hero.sheet > .wk { margin-top: 20px; } }
+@media (max-width: 37.5em) { .wk { padding: 16px; border-radius: 18px; } }

@@ -31,6 +31,23 @@
     document.querySelector("#main").before(bar);
     new IntersectionObserver(([{ isIntersecting, boundingClientRect }]) => { bar.inert = isIntersecting || boundingClientRect.top > 0; }, { rootMargin: "-64px 0px 0px" }).observe(actions);
   };
+  // « Works for me » beside the sheet, under the card that leads to the file; on a narrow screen, after what it does.
+  const beside = (fragment) => {
+    const part = fragment.querySelector("#works"), get = document.querySelector(".sheet-get"), main = document.querySelector(".sheet-main");
+    const side = Object.assign(document.createElement("div"), { className: "sheet-side" });
+    const wide = matchMedia("(min-width: 56.3125em)");
+    const put = () => {
+      if (wide.matches) {
+        get.before(side);
+        side.append(get, part);
+      } else {
+        if (side.isConnected) side.replaceWith(get);
+        main.after(part);
+      }
+    };
+    wide.addEventListener("change", put);
+    put();
+  };
   // Its place in the sky: from the device whose sky the visitor comes from, and its neighbours with it in the middle.
   const neighbours = () => {
     let from = "";
@@ -63,7 +80,7 @@
     const known = Object.fromEntries([...document.querySelectorAll(".others li")].map((one) => [one.querySelector("a").pathname.split("/").at(-2), one.querySelector("span").innerHTML]));
     for (const [id, texts] of Object.entries(sheet.said ?? {})) if (texts[lang]) known[id] = texts[lang];
     // What goes in the page's own half, each at its place; not twice in a page of before, still in the browser's cache.
-    const { trail, keep, numbers, compare, shots, hand } = sheet.top ?? {};
+    const { trail, keep, numbers, compare, shots, works, hand } = sheet.top ?? {};
     const add = (there, html, put) => {
       if (!html || document.querySelector(there)) return;
       const part = made(told(html, words, known));
@@ -76,6 +93,7 @@
     add(".figures", numbers, (part) => (document.querySelector(".sheet-get .files") ?? actions).after(part));
     add(".compare-from", compare, (part) => actions.parentElement.append(part));
     add("#shots, .no-shot", shots, (part) => (document.querySelector(".sheet-media") ?? document.querySelector("#main")).prepend(part));
+    add("#works", works, beside);
     add(".at-hand", hand, (part) => atHand(part, actions));
     document.body.dataset.whole = "";
     const inside = made(told(sheet.rest, words, known));
