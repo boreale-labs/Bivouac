@@ -45,7 +45,7 @@ class Sheets(unittest.TestCase):
 
     def test_what_is_refused(self):
         changes = {"companions": ({"schema": 2}, {"id": "Lantern"}, {"summary": "Lights."}, {"serves": []}, {"serves": ["n64"]}, {"files": []}, {"files": [{"runs_on": "ps5"}]},
-                                  {"files": [{"runs_on": "web", "url": "x"}]}, {"docs": "https://example.org/"}, {"missing": ["x"]}, {"goes_with": "lamp"}, {"needs": "a@example.org"}, {"category": "lamps"}),
+                                  {"files": [{"runs_on": "web", "url": "x"}]}, {"docs": "https://example.org/"}, {"page": "https://example.org/"}, {"page": "https://other.github.io/lamp/"}, {"missing": ["x"]}, {"goes_with": "lamp"}, {"needs": "a@example.org"}, {"category": "lamps"}),
                    "lab": ({"missing": []}, {"missing": ["It ends."]}, {"quote": "x" * 201}, {"source": "https://example.org/"}, {"files": []}, {"consoles": ["pc"]}, {"reviewed": "today"})}
         for part, those in changes.items():
             for change in those:

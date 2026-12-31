@@ -179,7 +179,7 @@ Some homebrew can also be built for a PC by its own project. Bivouac then makes 
 
 ## Links
 
-A sheet links to its project on GitHub, and to the manual the project itself names. A person opens it first: a page that offers any of the files refused above gets no link.
+A sheet links to its project on GitHub, and to the manual the project itself names. A person opens it first: a page that offers any of the files refused above gets no link. A companion can also link to its ready-made web page, on the GitHub Pages of its repository's owner and nowhere else (`page`).
 
 ### Forum threads
 

@@ -96,6 +96,7 @@ A homebrew has one sheet, even for several consoles or two families: it goes in 
 | `needs` | companion | what it needs besides, in 120 characters |
 | `features` | companion | up to five things it does |
 | `docs` | companion | its manual, on GitHub |
+| `page` | companion | its ready-made web page, on the GitHub Pages of the repository's owner (`https://<owner>.github.io/…`) |
 | `goes_with` | companion | the ids of the homebrews it works with; their sheets then name it |
 | `consoles` | lab | the consoles it is meant for |
 | `works`, `missing` | lab | what works and what is missing, up to five lines each; `missing` is required |

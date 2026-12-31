@@ -18,7 +18,7 @@ COMPUTERS = tuple(console for console in sheets.CONSOLES if console != sheets.DE
 FOR = {"companions": COMPUTERS, "lab": COMPUTERS}
 COMMON = {"schema", "id", "name", "summary", "repository", "reviewed"}
 REQUIRED = {"companions": COMMON | {"serves", "files"}, "lab": COMMON | {"consoles", "missing", "quote", "source"}}
-FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "goes_with", "warns", "category"}, "lab": REQUIRED["lab"] | {"works", "know", "warns", "category"}}
+FIELDS = {"companions": REQUIRED["companions"] | {"needs", "know", "features", "docs", "page", "goes_with", "warns", "category"}, "lab": REQUIRED["lab"] | {"works", "know", "warns", "category"}}
 LINES = {"features": 5, "works": 5, "missing": 5}      # at most, each a text to translate
 QUOTE = 200
 RELEASES, BATCH = 10, 10        # what is asked of each repository at GitHub, and how many of them at once
@@ -65,6 +65,8 @@ def problems(part: str, name: str, sheet: object) -> list[str]:
     for field in ("docs", "source"):
         if field in sheet and not re.fullmatch(r"https://github\.com/[^\s\"<>]+", str(sheet[field])):
             wrong.append(f"`{field}` is an address on GitHub")
+    if "page" in sheet and not (isinstance(repository, dict) and pages(sheet["page"], str(repository.get("name", "")))):
+        wrong.append("`page` is an address on the GitHub Pages of the repository's owner")
     if "goes_with" in sheet and (not isinstance(sheet["goes_with"], list) or not all(isinstance(one, str) for one in sheet["goes_with"])):
         wrong.append("`goes_with` is a list of ids of homebrews")
     if "warns" in sheet and not sheets.warned(sheet["warns"]):
@@ -74,6 +76,12 @@ def problems(part: str, name: str, sheet: object) -> list[str]:
     if part == "companions" and (not isinstance(sheet["files"], list) or not sheet["files"] or not all(good(file) for file in sheet["files"])):
         wrong.append(f"`files` is a list of {{runs_on, file}}: `runs_on` is {', '.join(SYSTEMS)}; `file`, a pattern, is left out when no file is published")
     return wrong
+
+
+def pages(value: object, repository: str) -> bool:
+    """Whether an address is on the GitHub Pages of the repository's owner, the one host besides GitHub's a page may be on."""
+    owner = re.escape(repository.split("/")[0].lower())
+    return isinstance(value, str) and bool(re.fullmatch(rf"https://{owner}\.github\.io/[A-Za-z0-9._/-]*", value))
 
 
 def line(value: object, most: int) -> bool:
