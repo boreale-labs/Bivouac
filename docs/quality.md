@@ -13,6 +13,8 @@ What counts in the grade of a homebrew, how each answer is found, how the grade 
 
 There is no average and no opinion. Every answer has an address where anyone can check it, when there is one to give.
 
+On a sheet and in the comparison, each answer is said by its own sentence: `rule_q_<rule>` when it is met, `rule_no_<rule>` when it is missing, `rule_unknown_<rule>` when it is not known. A line that is not followed never reads as a yes, and an unknown one says that nobody knows, not that the thing is missing. A sentence that speaks of "the file" has a `_many` form for a homebrew with several. A new rule comes with these sentences in every language of `site/i18n/` (a test says so). The quality page lists what counts, so it keeps the `rule_q_` sentences alone.
+
 ## The grade out of five
 
 Eight rules count for one or two points. The grade is the share of the points followed among those answered yes or no: an answer nobody has, or a rule that makes no sense here, counts neither way.

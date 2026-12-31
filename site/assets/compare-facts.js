@@ -38,6 +38,7 @@ export const facts = (app, console, marked, downloads = null) => {
     id: app.id, name: app.name, summary: app.summary, category: app.category, icon: app.pictures?.icon?.file ?? null,
     risks, deep: Boolean(app.deep?.length),
     changes: app.touches?.changes ? [...new Set(app.touches.changes.map(({ what }) => what))] : null,
+    several: app.files.length > 1,
     reach: app.touches?.changes && REACHES.includes(app.touches.reach) ? REACHES.indexOf(app.touches.reach) : null,
     level: level < 0 ? null : level, grade: level < 0 ? null : app.quality.grade ?? 0, open: level >= 0 && open, status,
     state: state && state !== "unknown" ? state : null,
