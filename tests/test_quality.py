@@ -1,4 +1,6 @@
 """The quality scale: each rule's answers, the level they give, and the risks beside it."""
+import json
+import pathlib
 import unittest
 from unittest import mock
 
@@ -6,6 +8,7 @@ import tests.builders  # noqa: F401  (it finds tools/)
 
 import collect
 import quality
+import quality_page
 
 TODAY, READ = "2026-12-25", "a" * 40
 
@@ -159,6 +162,38 @@ class Unsaid(unittest.TestCase):
 
     def test_no_answer_concludes_nothing(self):
         self.assertEqual(self.gone(side_effect=collect.Problem("a file could not be downloaded (timed out)")), [])
+
+
+class Sentences(unittest.TestCase):
+    """An answer is said by its own sentence: what is not followed never reads as a yes."""
+
+    def told(self, rule, status, **more):
+        return quality_page.told({"id": rule, "status": status}, app(**more))
+
+    def test_each_answer_has_its_sentence(self):
+        self.assertEqual(self.told("license", "met"), "rule_q_license")
+        self.assertEqual(self.told("license", "missing"), "rule_no_license")
+        self.assertEqual(self.told("answers", "unknown"), "rule_unknown_answers")
+
+    def test_with_two_files_one_of_them_is_enough(self):
+        self.assertEqual(self.told("built", "missing", files=({}, {})), "rule_no_built_many")
+        self.assertEqual(self.told("firmware", "unknown", files=({}, {})), "rule_unknown_firmware_many")
+        self.assertEqual(self.told("license", "missing", files=({}, {})), "rule_no_license")
+
+    def test_an_archive_is_not_a_year_without_a_change(self):
+        self.assertEqual(self.told("tended", "missing"), "rule_no_tended")
+        self.assertEqual(self.told("tended", "missing", repository={"archived": True}), "rule_no_tended_archived")
+
+    def test_every_language_has_every_sentence(self):
+        keys = {quality_page.told({"id": rule, "status": status}, app(files=files, repository={"archived": archived}))
+                for rule in quality.RULES for status in ("met", "missing", "unknown") for files in (({},), ({}, {})) for archived in (False, True)}
+        # What a rule can never answer has no sentence: a fingerprint is never missing, a licence never unknown.
+        keys -= {f"rule_no_{rule}{end}" for rule in ("fingerprint", "firmware") for end in ("", "_many")}
+        keys -= {f"rule_unknown_{rule}" for rule in ("stable", "license", "notes")}
+        keys -= {"rule_unknown_stable_many"}
+        for path in sorted((pathlib.Path(__file__).parents[1] / "site" / "i18n").glob("*.json")):
+            with self.subTest(language=path.stem):
+                self.assertEqual(keys - set(json.loads(path.read_text(encoding="utf-8"))), set())
 
 
 if __name__ == "__main__":
