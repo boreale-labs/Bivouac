@@ -28,6 +28,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `home.html`, `apps.html`, `list.html`, `sheet.html`, `quality.html`, `how.html`, `author.html`, `authors.html`, `yours.html` | the home page, the choice of a console, a console's list, a homebrew's sheet, the quality grade, how we check, an author and all of them, the page for authors who want a change |
 | `news.html`, `camp.html`, `data.html` | what changed lately, the visitor's own camp, the page for other programs |
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
+| `assets/morph.js` | from one page to the next, a homebrew's icon and a collection's poster go to their place, and back ([Movement](#movement)). In the head of `template.html` and at the top of `frame.js` |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `assets/showcase.css` | a console's list as cards, the way it is first shown: the capture, or else a landscape drawn by the style sheet in the homebrew's colour. The visitor may ask for rows instead (`bivouac-view`, `site.js`). Loaded on these lists only |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
@@ -97,6 +98,14 @@ The mark and the icons (`branding/`, `assets/favicon.*`, `assets/icon-*.png`, `a
 
 - A list starts with the most popular ([how it is worked out](../docs/popularity.md)); what rises, the latest release, the name, the grade and what changes the device the least are the other orders.
 - What a file for another device is, is told by what one does with it ("To send (ELF)"), never by its format alone; the sheet says more.
+
+## Movement
+
+Small, and only where it says where something went. All of it goes away when the device asks for less motion.
+
+- From one page to the next, the icon of the homebrew opened goes to its sheet, and a collection's poster to its page, and both go back (`assets/morph.js` names them; a browser without cross-document view transitions just changes page). The page left writes its own address in `sessionStorage` (`bivouac-left`): under `no-referrer`, the history does not give it. A sheet waits for its content before its first drawing (`<link rel="expect">` in `slim.html`), or the icon would have nowhere to arrive.
+- A capture pressed grows to the whole page and goes back (`site.js`); the one chosen under the large one comes in.
+- A card gives a little under the finger.
 
 ## Collections
 
