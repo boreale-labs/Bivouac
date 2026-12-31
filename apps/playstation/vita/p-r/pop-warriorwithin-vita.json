@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. **kubridge** in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Prince-of-Persia-Warrior-Within-vita/blob/fc67e0246efef10890abed30e22b1485bfcf7c79/README.md?plain=1#L174"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "fc67e0246efef10890abed30e22b1485bfcf7c79",

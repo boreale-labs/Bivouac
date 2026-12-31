@@ -22,5 +22,15 @@
   "warns": [
     "others"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "stylemiiu"
+      ],
+      "quote": "Themiify will only work if you have the StyleMiiU aroma plugin installed and if your Wii U Menu's files on your Wii U's NAND are unmodified!",
+      "source": "https://github.com/ThemeCafe/Themiify/blob/0da29e620df82347d46e4d1dc5194df121dcd0f6/README.md?plain=1#L14"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

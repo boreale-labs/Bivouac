@@ -27,6 +27,16 @@
   "shots": [
     "docs/images/tv-control-panel.png"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Once the TV is rooted (Homebrew Channel installed, its SSH server on; see",
+      "source": "https://github.com/JulioFerrero/own-your-glass/blob/a3195d24aa7919b506abeee375b93e99893de9d5/README.md?plain=1#L32"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a3195d24aa7919b506abeee375b93e99893de9d5",

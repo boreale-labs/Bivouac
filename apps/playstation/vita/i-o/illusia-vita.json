@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- `kubridge` installed (`kubridge.skprx`). It is explicitly checked at boot (see `source/utils/init.c`).",
+      "source": "https://github.com/MetalSyntax/ILLUSIA-vita/blob/06f7bd1574450516a1a89c057f231748a77af71b/README.md?plain=1#L139"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "06f7bd1574450516a1a89c057f231748a77af71b",

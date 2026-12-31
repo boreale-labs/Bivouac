@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Download [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) and copy `kubridge.skprx` to your taiHEN plugins folder.",
+      "source": "https://github.com/Rinnegatamante/jydge_vita/blob/2c41f52c9d23e5fece2abd1679fe6035f77dbc61/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "2c41f52c9d23e5fece2abd1679fe6035f77dbc61",

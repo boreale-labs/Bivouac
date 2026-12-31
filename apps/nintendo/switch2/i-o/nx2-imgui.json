@@ -46,5 +46,15 @@
       "date": "2026-12-27"
     }
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "1. Install [kaiHEN 1.0.0](https://github.com/ouncebrew/kaihen/releases/latest) or later.",
+      "source": "https://github.com/capibawa/nx2-imgui/blob/cc693caca61be71c72090f02b5f93a9493680eb3/README.md?plain=1#L15"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -20,6 +20,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Needs a rooted TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel). I use it every day on webOS 24 (release 10.3.2) and webOS 9.2 TVs. I haven't tested other versions.",
+      "source": "https://github.com/gabrielsitta4/tv-home/blob/f82ff66e643e124035d715dc12295be99a8c7448/README.md?plain=1#L11"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f07c216e0ac150825362ba63cfb5f8803bc9f408",

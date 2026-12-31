@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Make sure `kubridge.skprx` is loaded and `libshacccg.suprx` is installed. When updating, keep your game files, saves and settings.",
+      "source": "https://github.com/Lukemcpe/supercow-vita/blob/354d6c2e89d21b4d2cc9ed831b24a2dcb9606943/README.md?plain=1#L25"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "354d6c2e89d21b4d2cc9ed831b24a2dcb9606943",

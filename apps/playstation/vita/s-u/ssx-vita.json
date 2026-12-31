@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/bythos14/kubridge/releases): put `kubridge.skprx` in",
+      "source": "https://github.com/lukebrl/ssx-vita/blob/5f21cee8bf615d6cec42a88c7873013dc0bdd278/README.md?plain=1#L24"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "5f21cee8bf615d6cec42a88c7873013dc0bdd278",

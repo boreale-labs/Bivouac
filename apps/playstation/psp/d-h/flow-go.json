@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A PSP Go with ARK-4",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4"
+      ],
+      "quote": "Native PSP Go downloader and homebrew browser for ARK-4. Russian UI and documentation.",
+      "source": "https://github.com/opyatiy/flow-go/blob/5c287f1fecadd55de9790da520a0fd8b291952c6/README.md?plain=1#L6"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

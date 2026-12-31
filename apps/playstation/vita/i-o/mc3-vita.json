@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying",
+      "source": "https://github.com/v-atamanenko/mc3-vita/blob/6fd1808dbaaa82f97fc653d1616efdcb7b856ea5/README.md?plain=1#L54"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying",
+      "source": "https://github.com/v-atamanenko/mc3-vita/blob/6fd1808dbaaa82f97fc653d1616efdcb7b856ea5/README.md?plain=1#L54"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "6fd1808dbaaa82f97fc653d1616efdcb7b856ea5",

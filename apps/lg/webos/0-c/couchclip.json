@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "A test version.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "[Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel), and a particular video encoder that only",
+      "source": "https://github.com/jubilant-slips/couchclip/blob/d185c5ac30c550587510f87b9e2414679c727c17/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d185c5ac30c550587510f87b9e2414679c727c17",

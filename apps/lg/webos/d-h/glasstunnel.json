@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "New, and tried on one TV so far, says its author.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG TV with [Homebrew Channel](https://www.webosbrew.org/) and its root access on",
+      "source": "https://github.com/Nougat00/GlassTunnel-VPN/blob/3ed00dcdaa1f869eae82345889fee717164bc4ad/README.md?plain=1#L13"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

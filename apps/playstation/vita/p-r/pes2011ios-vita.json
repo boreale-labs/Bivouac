@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita on Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/PES-2011-iOS-vita/blob/33fe78e83f9de26be1b0804b3f20574d4058e1bd/README.md?plain=1#L108"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "33fe78e83f9de26be1b0804b3f20574d4058e1bd",

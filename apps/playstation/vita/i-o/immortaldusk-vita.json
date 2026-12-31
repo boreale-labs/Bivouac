@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge.skprx**](https://github.com/TheOfficialFloW/kubridge/releases) kernel plugin installed in your taiHEN `config.txt`.",
+      "source": "https://github.com/MetalSyntax/Inmortal-Dusk-vita/blob/409fb5a11d1535ebed40baf62852a64e32b3b94e/README.md?plain=1#L159"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "409fb5a11d1535ebed40baf62852a64e32b3b94e",

@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "1. In Homebrew Channel settings, add this repository URL.",
+      "source": "https://github.com/robhannan/rewind-webos/blob/57a467277578e9263f74f3b5e7a852a3fcf3aa1c/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e9c3e4d0ec849ffd306c2fe090b7b63f1a6d319c",

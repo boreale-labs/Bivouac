@@ -20,6 +20,16 @@
   ],
   "needs": "The Bad Update exploit",
   "know": "Its author asks never to connect to Xbox Live while it runs: Microsoft would ban the console.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbox360-bad-update"
+      ],
+      "quote": "A retail Xbox 360 kernel patcher payload for use as a drop in replacement to BadUpdate's stage 3.",
+      "source": "https://github.com/ihatecompvir/BrutalBranch/blob/f08c113808b89622c5f661f7c6a868f3afa045a8/README.md?plain=1#L2"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "f08c113808b89622c5f661f7c6a868f3afa045a8",

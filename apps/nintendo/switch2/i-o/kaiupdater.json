@@ -26,6 +26,16 @@
     "Finds the homebrew already installed",
     "Checks each download"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "- Nintendo Switch 2 with kaiHEN (initial hardware checks verified on firmware `23.0.1`; full acceptance in progress)",
+      "source": "https://github.com/thedavidweng/kaiupdater/blob/3076cf5d5785c929c89e99e9e06dff9f81f47865/README.md?plain=1#L34"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/images/list-dark.png",

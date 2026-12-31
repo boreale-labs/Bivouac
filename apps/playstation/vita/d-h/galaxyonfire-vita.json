@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "| **kubridge** (`kubridge.skprx`) | Maps the game memory at the addresses the binary requires | https://github.com/bythos14/kubridge/releases |",
+      "source": "https://github.com/Alberwood/gofvita/blob/08f236a89d1f270f38702ed927c75e0058a4fe46/README.md?plain=1#L52"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "08f236a89d1f270f38702ed927c75e0058a4fe46",

@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin (`ur0:tai/config.txt` under `*KERNEL`).",
+      "source": "https://github.com/MetalSyntax/The-Sims-3-iOS-vita/blob/c40cdd99f8aafb9f689518d4e0d1ca53e1876cfe/README.md?plain=1#L120"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "c40cdd99f8aafb9f689518d4e0d1ca53e1876cfe",

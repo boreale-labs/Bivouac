@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/bythos14/kubridge/releases/) and [**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases/)",
+      "source": "https://github.com/MetalSyntax/zenonia3-psvita-port/blob/901090e386fd96df32f61f96dcba9cf13f49f16f/README.md?plain=1#L178"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/bythos14/kubridge/releases/) and [**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases/)",
+      "source": "https://github.com/MetalSyntax/zenonia3-psvita-port/blob/901090e386fd96df32f61f96dcba9cf13f49f16f/README.md?plain=1#L178"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "901090e386fd96df32f61f96dcba9cf13f49f16f",

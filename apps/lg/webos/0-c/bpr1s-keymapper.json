@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "For webOS 5 and 6.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- LG webOS TV, rooted, [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) installed",
+      "source": "https://github.com/neoscaler/webos-bpr1s-keymapper/blob/8ad425b872c5fbcc8ac085d033f43993038012bf/README.md?plain=1#L53"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8ad425b872c5fbcc8ac085d033f43993038012bf",

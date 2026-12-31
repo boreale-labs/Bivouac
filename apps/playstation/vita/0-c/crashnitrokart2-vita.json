@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita on Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Crash-Nitro-Kart-2-iOS-vita/blob/66b5c740111f38c1ab3dc1444fb38b1c093e8a86/README.md?plain=1#L111"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "66b5c740111f38c1ab3dc1444fb38b1c093e8a86",

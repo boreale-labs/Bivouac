@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "* **Права доступа:** установленный **Homebrew Channel** с активным **root-доступом** (используется для создания TUN-интерфейса и маршрутизации через `luna://org.webosbrew.hbchannel.service/exec`).",
+      "source": "https://github.com/sobolevcode/SplitRoute/blob/f6a63bc850d085cdf9e7991305392533e0b211be/README.md?plain=1#L112"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

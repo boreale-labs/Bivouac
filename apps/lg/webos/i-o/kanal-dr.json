@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Other webOS versions/models: untested (the app needs root/Homebrew Channel; SDL3 falls back to the TV's SDL2 if it can't start).",
+      "source": "https://github.com/jufa2401/kanal/blob/a08d09c3356447453f1190bf43e03b12898e52a8/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "746059537d366272f63b250ca71d29713f625954",

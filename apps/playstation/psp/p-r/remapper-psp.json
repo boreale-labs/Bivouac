@@ -19,6 +19,17 @@
     }
   ],
   "needs": "ARK-4 or ARK-5",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4",
+        "ark-5"
+      ],
+      "quote": "- A PSP running ARK-4 or ARK-5.",
+      "source": "https://github.com/light-freeze/Remapper-PSP/blob/fce92dfb68064f9b8bec61e212747d771a9b082c/README.md?plain=1#L57"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "fce92dfb68064f9b8bec61e212747d771a9b082c",

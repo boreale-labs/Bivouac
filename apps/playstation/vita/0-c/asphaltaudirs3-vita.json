@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin",
+      "source": "https://github.com/MetalSyntax/Asphalt-Audi-RS3-iOS-vita/blob/f32d9c16942da97a67a68f507e7cec79663651d2/README.md?plain=1#L151"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f32d9c16942da97a67a68f507e7cec79663651d2",

@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **kubridge**: download `kubridge.skprx` from",
+      "source": "https://github.com/noonecaresbruho/happywheels-vita/blob/0ff494c4560744bd28937dc23268869ad79c3e00/README.md?plain=1#L18"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0ff494c4560744bd28937dc23268869ad79c3e00",

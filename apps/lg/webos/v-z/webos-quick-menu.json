@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Your TV has to be rooted, with Homebrew Channel. Then all you need is the remote, on every webOS version.",
+      "source": "https://github.com/Luciano-Gert/webos-quick-menu/blob/18a0ee070fe62684df93f50bb7612f84dc9c2716/README.md?plain=1#L150"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "5c9b7ab5bc6bf70c23206666556f232ce5d09947",

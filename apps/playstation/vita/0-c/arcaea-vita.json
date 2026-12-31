@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/memory-hunter/arcaea-vita/blob/ad4f6e9b4ce6127ec807270b937bf72833b7f17c/README.md?plain=1#L39"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/memory-hunter/arcaea-vita/blob/ad4f6e9b4ce6127ec807270b937bf72833b7f17c/README.md?plain=1#L39"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "ad4f6e9b4ce6127ec807270b937bf72833b7f17c",

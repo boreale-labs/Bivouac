@@ -21,5 +21,23 @@
   ],
   "needs": "A rooted TV with Homebrew Channel and LG Input Hook",
   "know": "It needs webOS 5 or newer.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**[Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)**. The pages rely on",
+      "source": "https://github.com/1e1/lgtv-debloat/blob/fd17d6769c0fedd994379b1ee89b8a48aab3d4ea/README.md?plain=1#L69"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "lginputhook"
+      ],
+      "quote": "- For **MyHome Lite**: **[LG Input Hook](https://github.com/webosbrew/webos-input-hook)**, which",
+      "source": "https://github.com/1e1/lgtv-debloat/blob/fd17d6769c0fedd994379b1ee89b8a48aab3d4ea/README.md?plain=1#L75"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- An LG webOS TV that is rooted and has [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) installed, which gives you root SSH.",
+      "source": "https://github.com/mdmohsin7/couch/blob/e0dbb78b7764a3290a0bbba25653341a3196ab18/README.md?plain=1#L20"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e0dbb78b7764a3290a0bbba25653341a3196ab18",

@@ -20,5 +20,15 @@
   ],
   "needs": "kaiHEN",
   "know": "For developers: the file only tries the library's notifications. Tested on system 23.0.1 only.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "Requires devkitPro (devkitA64, libounce, `elf2nso`) and libkaihen from [kaiHEN](https://github.com/ouncebrew/kaihen)'s `main` branch.",
+      "source": "https://github.com/ItsNerisma/sw2-notify-lib/blob/4fe5476f520fb504411766c1199d631935687b1d/README.md?plain=1#L37"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

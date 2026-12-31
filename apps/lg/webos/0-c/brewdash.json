@@ -25,6 +25,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "A test version.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "> BrewDash runs on rooted LG TVs (webOS 4 or later) with the [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel). It is not available in the LG Content Store.",
+      "source": "https://github.com/sodasoba1/BrewDash/blob/49620b9e05df3a6c1b80e9be4bd204e179e8f90e/README.md?plain=1#L40"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "49620b9e05df3a6c1b80e9be4bd204e179e8f90e",

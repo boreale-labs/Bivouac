@@ -20,6 +20,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG webOS TV with the Homebrew Channel (SlopBro / `webosbrew`) installed.",
+      "source": "https://github.com/andreisava92-boop/webos-orchestra/blob/a58b97095a35514a57955ac9a2ef5080e0f05494/README.md?plain=1#L32"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a58b97095a35514a57955ac9a2ef5080e0f05494",

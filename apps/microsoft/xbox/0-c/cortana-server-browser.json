@@ -19,6 +19,16 @@
     }
   ],
   "needs": "The media center XBMC4Xbox",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbmc4xbox"
+      ],
+      "quote": "- **Make sure your XBMC4Xbox settings are set to \"Dashboard\"!** XBMC4Gamers users don't have to worry about this as there's a DNS1 and DNS2 option, but XBMC4XBox by default only uses DNS1, which is",
+      "source": "https://github.com/faithvoid/script.cortanaserverbrowser/blob/401b16cbe0d92b31246dc274b85af78703dc8c44/README.md?plain=1#L29"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "401b16cbe0d92b31246dc274b85af78703dc8c44",

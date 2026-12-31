@@ -32,6 +32,14 @@
       ],
       "quote": "directly on your webOS TV, so you don't need any further hardware, expect of your LED driver",
       "source": "https://github.com/TBSniller/piccap/blob/c2008cf7e8aaeb8d7a12170a1013bb423e776013/README.md?plain=1#L14"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- Latest version of [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) installed, as we take use of its elevate-service script",
+      "source": "https://github.com/TBSniller/piccap/blob/29c6932a3cf4fcdc2f2d5ca7ab7fbb65d818b893/README.md?plain=1#L25"
     }
   ],
   "shots_elsewhere": "https://github.com/TBSniller/piccap#screenshots",

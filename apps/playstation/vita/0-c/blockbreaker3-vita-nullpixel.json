@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Requires VitaSDK with vitaGL, vitashark, mathneon and kubridge (`kubridge.skprx` must be installed on the Vita).",
+      "source": "https://github.com/nullpixel-dev/BrickBreaker3-Vita-Port/blob/b004fd5836ae79324e2914fba55612865faa2955/README.md?plain=1#L17"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b004fd5836ae79324e2914fba55612865faa2955",

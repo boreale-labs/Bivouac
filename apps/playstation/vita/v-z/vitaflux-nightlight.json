@@ -19,6 +19,16 @@
     }
   ],
   "needs": "QuickMenuReborn",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "quickmenureborn"
+      ],
+      "quote": "[QuickMenuReborn](https://github.com/Ibrahim778/QuickMenuReborn) **V2.5**.",
+      "source": "https://github.com/originalflava/vitaflux/blob/06880a7061d6ceb0338411d5113f436dad7aff4b/README.md?plain=1#L38"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "06880a7061d6ceb0338411d5113f436dad7aff4b",

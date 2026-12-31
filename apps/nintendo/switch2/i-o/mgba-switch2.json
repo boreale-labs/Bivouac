@@ -27,6 +27,14 @@
       ],
       "quote": "This fork is an unofficial Switch 2 homebrew build of [mGBA](https://github.com/mgba-emu/mgba) 0.10.5",
       "source": "https://github.com/wowilookgood/mgba/blob/81fa9f4205b5c4256fe7c069540d6f3d7f399814/README.md?plain=1#L4"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "This fork is an unofficial Switch 2 homebrew build of [mGBA](https://github.com/mgba-emu/mgba) 0.10.5, not an upstream release. It adds a build for a Switch 2 running kaiHEN (release 20261113).",
+      "source": "https://github.com/wowilookgood/mgba/blob/81fa9f4205b5c4256fe7c069540d6f3d7f399814/README.md?plain=1#L4"
     }
   ],
   "reviewed": "2026-12-25",

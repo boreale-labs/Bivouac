@@ -20,6 +20,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Pré-requisito: TV com root e Homebrew Channel instalado e funcionando.",
+      "source": "https://github.com/mxruyama/webos-adblock/blob/0e7f850d53893823665a7cbb37b1995e16a80d83/README.md?plain=1#L36"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0e7f850d53893823665a7cbb37b1995e16a80d83",

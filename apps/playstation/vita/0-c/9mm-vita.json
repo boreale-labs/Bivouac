@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Install [kubridge](https://github.com/bythos14/kubridge/releases) and",
+      "source": "https://github.com/iwannagooutside/9mm-vita/blob/911ded7f585784eec6f8110db8387244909f0315/README.md?plain=1#L29"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "[FdFix](https://github.com/TheOfficialFloW/FdFix/releases): copy `kubridge.skprx`",
+      "source": "https://github.com/iwannagooutside/9mm-vita/blob/911ded7f585784eec6f8110db8387244909f0315/README.md?plain=1#L30"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "911ded7f585784eec6f8110db8387244909f0315",

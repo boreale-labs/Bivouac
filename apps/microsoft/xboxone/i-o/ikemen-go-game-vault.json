@@ -21,5 +21,15 @@
   ],
   "needs": "Game Vault",
   "know": "Made for Xbox Series X|S, as the emulator of the Game Vault launcher",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "game-vault"
+      ],
+      "quote": "| **1** | Install [Game Vault](https://github.com/skitzellez/xbox-game-vault). Press RT in Game Vault to add this app with your phone. |",
+      "source": "https://github.com/skitzellez/IkemenGO-GameVault/blob/5da4d8ccc8b0ce732b01529c7208164808728b63/README.md?plain=1#L39"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

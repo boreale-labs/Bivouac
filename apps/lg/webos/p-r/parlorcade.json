@@ -24,5 +24,15 @@
     "fetches"
   ],
   "know": "Made for webOS 11; webOS 8 to 10 is experimental and older versions are not supported yet",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- **A rooted LG TV with the [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel).** See whether yours can be rooted at [CanI.RootMy.TV](https://cani.rootmy.tv).",
+      "source": "https://github.com/parlorcade/parlorcade/blob/669fae88f363b22e3f3c1ee196a0000a551d7818/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

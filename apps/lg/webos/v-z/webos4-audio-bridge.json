@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "For webOS 4.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A **rooted** LG webOS TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)",
+      "source": "https://github.com/HiSkyZen/webOS4-Audio-Bridge/blob/6db2c5483aca0787879f2ac2f86ae8435cdba2cf/README.md?plain=1#L36"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "6db2c5483aca0787879f2ac2f86ae8435cdba2cf",

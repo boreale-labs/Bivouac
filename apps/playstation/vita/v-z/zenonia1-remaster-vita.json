@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/withLogic/zenonia1-remaster-vita/blob/9b6c1419774d5963ee503e7c2dbc33cd573ecc0a/README.md?plain=1#L47"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/withLogic/zenonia1-remaster-vita/blob/9b6c1419774d5963ee503e7c2dbc33cd573ecc0a/README.md?plain=1#L47"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "9b6c1419774d5963ee503e7c2dbc33cd573ecc0a",

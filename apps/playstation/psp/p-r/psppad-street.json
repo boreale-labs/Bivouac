@@ -19,6 +19,16 @@
     }
   ],
   "needs": "ARK-4",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4"
+      ],
+      "quote": "1. Make sure ARK-4 is active (on the Street it has to be started again after a full",
+      "source": "https://github.com/noco-not-found/PSP-street-controller/blob/d57ed6a5b39759a7291aa7727f5c4bd0ee27f41e/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d57ed6a5b39759a7291aa7727f5c4bd0ee27f41e",

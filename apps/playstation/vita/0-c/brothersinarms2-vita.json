@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "[**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) and [**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases) installed as kernel plugins in `ur0:tai/config.txt` under",
+      "source": "https://github.com/MetalSyntax/Brothers-in-Arms-2-vita/blob/2f179edc74fd0234e1799c3b131df164b1562714/README.md?plain=1#L152"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "[**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) and [**FdFix**](https://github.com/TheOfficialFloW/FdFix/releases) installed as kernel plugins in `ur0:tai/config.txt` under",
+      "source": "https://github.com/MetalSyntax/Brothers-in-Arms-2-vita/blob/2f179edc74fd0234e1799c3b131df164b1562714/README.md?plain=1#L152"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "2f179edc74fd0234e1799c3b131df164b1562714",

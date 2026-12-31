@@ -24,6 +24,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "| **[Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)** | 0.7.x, with the root service enabled |",
+      "source": "https://github.com/devic021/openhome-webos/blob/0f03072842a6235d5a088ad71582597b7fcc63c0/README.md?plain=1#L264"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0f03072842a6235d5a088ad71582597b7fcc63c0",

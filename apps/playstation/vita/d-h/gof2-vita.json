@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx`",
+      "source": "https://github.com/v-atamanenko/gof2-vita/blob/4d09f22c3930bd14c0d212b4f6e86c68e942698f/README.md?plain=1#L90"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx`",
+      "source": "https://github.com/v-atamanenko/gof2-vita/blob/4d09f22c3930bd14c0d212b4f6e86c68e942698f/README.md?plain=1#L90"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "4d09f22c3930bd14c0d212b4f6e86c68e942698f",

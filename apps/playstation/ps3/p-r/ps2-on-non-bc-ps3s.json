@@ -23,5 +23,15 @@
   "warns": [
     "discs"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webman-mod"
+      ],
+      "quote": "- **webMAN-MOD** (used to mount the ISO)",
+      "source": "https://github.com/Calyps0man/PS2-on-NON-BC-PS3s/blob/876ebc8c46e234fe3af16a132fa04d07259b039c/README.md?plain=1#L42"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

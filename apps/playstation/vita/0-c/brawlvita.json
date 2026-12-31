@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "| **kubridge** plugin | By TheOfficialFloW - the installer can add it over FTP, or [by hand](#kubridge-by-hand) |",
+      "source": "https://github.com/SnackyOfficial/BrawlVita/blob/e7171f16bc90129b7400cc5948d1897953b46ccf/README.md?plain=1#L98"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e7171f16bc90129b7400cc5948d1897953b46ccf",

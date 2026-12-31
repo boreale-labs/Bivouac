@@ -27,6 +27,16 @@
   "warns": [
     "firmware"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "game-vault"
+      ],
+      "quote": "Install it with the Game Vault setup, or press **RT** in Game Vault. Not every Vita game runs yet.",
+      "source": "https://github.com/skitzellez/Vita-GameVault/blob/443d4b807aa40569ae92c73686f190ac0540bee1/README.md?plain=1#L29"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "8b31337ee11683e76465a35a763ae2fade85ce38",

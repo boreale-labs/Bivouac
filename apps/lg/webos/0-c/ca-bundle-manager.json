@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- Homebrew Channel installed and its root execution service available.",
+      "source": "https://github.com/alpinesox/lg-homebrew-ca-bundle-updater/blob/a439da6fdb46c0f161958e3e075c33f437ba9152/README.md?plain=1#L12"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -22,6 +22,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and",
+      "source": "https://github.com/kaaass/Kero-Blaster-vita/blob/d79a01d429c76616285e25547712073e0c68a586/README.md?plain=1#L13"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "[FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx`",
+      "source": "https://github.com/kaaass/Kero-Blaster-vita/blob/d79a01d429c76616285e25547712073e0c68a586/README.md?plain=1#L14"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d79a01d429c76616285e25547712073e0c68a586",

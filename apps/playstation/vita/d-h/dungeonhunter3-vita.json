@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/bythos14/kubridge) (`kubridge.skprx` in taiHEN's `*KERNEL`).",
+      "source": "https://github.com/MetalSyntax/Dungeon-Hunter-3-Vita/blob/e1ae280e22fc54b9d7a987276ca6bbc43cdddea9/README.md?plain=1#L137"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e1ae280e22fc54b9d7a987276ca6bbc43cdddea9",

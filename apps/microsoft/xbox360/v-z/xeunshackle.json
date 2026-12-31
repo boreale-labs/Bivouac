@@ -22,6 +22,16 @@
   "needs": "The Bad Update exploit",
   "know": "Never write a modified copy of the internal memory with it: its author warns that this breaks the console.",
   "unlocks": true,
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "xbox360-bad-update"
+      ],
+      "quote": "Custom Xbox 360 application designed to be used with the [Xbox360BadUpdate](https://github.com/grimdoomer/Xbox360BadUpdate) exploit.",
+      "source": "https://github.com/Byrom90/XeUnshackle/blob/b36046fa013a7632e9b87ade13bea7550bb6da11/README.md?plain=1#L4"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "b36046fa013a7632e9b87ade13bea7550bb6da11",

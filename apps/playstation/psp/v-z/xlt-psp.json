@@ -19,6 +19,17 @@
     }
   ],
   "needs": "ARK-4 or ARK-5",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-4",
+        "ark-5"
+      ],
+      "quote": "You need a PSP with **ARK-4 or ARK-5**.",
+      "source": "https://github.com/boubounokefalos/xlt/blob/2ce2123c2ed0ff4a2b29be6d96bdb7669f5ec69d/README.md?plain=1#L68"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "2ce2123c2ed0ff4a2b29be6d96bdb7669f5ec69d",

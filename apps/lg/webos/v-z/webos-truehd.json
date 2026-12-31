@@ -21,6 +21,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for one TV, an LG G4 with webOS 11.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) and root access",
+      "source": "https://github.com/SKrissel/webos-truehd-passthrough/blob/8494b9f73b96baa0b7263ea91f6a68d6d9a4482f/README.md?plain=1#L22"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8494b9f73b96baa0b7263ea91f6a68d6d9a4482f",

@@ -19,6 +19,16 @@
     }
   ],
   "needs": "ShadowMountPlus",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "2. Extract it and copy the complete **PPSA99991** folder to your ShadowMount+ app location, commonly `/data/homebrew/PPSA99991`.",
+      "source": "https://github.com/HandshakeHackin/youtube-maxd/blob/ca4f9311cf0071123acad154f55306ea47f56f35/README.md?plain=1#L54"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/HandshakeHackin/youtube-maxd/tree/HEAD/docs/images",
   "touches": {

@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Download `kubridge.skprx` from the",
+      "source": "https://github.com/franciscoclou/vector-vita/blob/47c7f2647b21e1164b11b7f3ce9c96707ccaddea/README.md?plain=1#L59"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "47c7f2647b21e1164b11b7f3ce9c96707ccaddea",

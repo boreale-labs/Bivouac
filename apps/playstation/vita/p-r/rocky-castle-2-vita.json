@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/rocky-castle-2-vita/blob/201a31283ae213a307ac351e2bc928682ed24b96/README.md?plain=1#L24"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/Rinnegatamante/rocky-castle-2-vita/blob/201a31283ae213a307ac351e2bc928682ed24b96/README.md?plain=1#L24"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "201a31283ae213a307ac351e2bc928682ed24b96",

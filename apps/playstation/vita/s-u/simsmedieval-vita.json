@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & plugins**: PS Vita on custom firmware, with the **kubridge plugin required** (the port uses",
+      "source": "https://github.com/MetalSyntax/The-Sims-Medieval-iOS-vita/blob/8acdb0e81458665d62431b3539cc0cc97a5ac64c/README.md?plain=1#L107"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8acdb0e81458665d62431b3539cc0cc97a5ac64c",

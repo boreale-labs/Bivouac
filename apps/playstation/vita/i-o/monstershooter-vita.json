@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **Install kubridge.** Drop `kubridge.skprx` into `ur0:tai/` and add this",
+      "source": "https://github.com/Federicoilgrandebardo/MonsterShooter-Vita/blob/81dd85c4a2b8523268bd95ce746d8d355bbb60d0/README.md?plain=1#L40"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "81dd85c4a2b8523268bd95ce746d8d355bbb60d0",

@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge](https://github.com/TheOfficialFloW/kubridge) (`ur0:tai/kubridge.skprx` under `*KERNEL`).",
+      "source": "https://github.com/gmejia11/nba-jam-hd/blob/470757dd1710d89c8d3f2d285dce9e7352acee64/README.md?plain=1#L41"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "470757dd1710d89c8d3f2d285dce9e7352acee64",

@@ -17,5 +17,15 @@
   ],
   "needs": "ShadowMountPlus",
   "know": "Only tried on firmware 13.60",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "You need a PS5 with homebrew enabled, FTP access and ShadowMountPlus running.",
+      "source": "https://github.com/roieeedouek/rind-rush/blob/80e45d6488b8837751acb617866453dda10d486e/README.md?plain=1#L167"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

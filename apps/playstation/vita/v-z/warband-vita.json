@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- **The kubridge plugin by bythos14, release v0.3.1_hotfix or newer**, from",
+      "source": "https://github.com/ShadowKingPSV/warband-vita/blob/427fcabef3ae83a4e8d85880d60c1fb7a63304fe/README.md?plain=1#L63"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e5b46e80d25be906debe286d38dae5fc0fcb7d11",

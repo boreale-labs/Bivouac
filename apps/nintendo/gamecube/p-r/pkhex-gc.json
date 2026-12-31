@@ -30,5 +30,15 @@
     "Makes a checked backup before it changes a save",
     "Restores a save from its backups"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "swiss"
+      ],
+      "quote": "3. Launch it through Swiss.",
+      "source": "https://github.com/DevenMon/pkhex-gc/blob/b33cb892597bb856178cfa82278e43cb3107f886/README.md?plain=1#L128"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

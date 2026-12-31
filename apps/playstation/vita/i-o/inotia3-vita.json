@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- `kubridge.skprx` (v0.3 or newer)",
+      "source": "https://github.com/MetalSyntax/Inotia3-vita/blob/357349ef9f9c0d65934bd21593d2d42cb3c18093/README.md?plain=1#L122"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "357349ef9f9c0d65934bd21593d2d42cb3c18093",

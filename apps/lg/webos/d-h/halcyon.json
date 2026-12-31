@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Requires a rooted LG TV with the webOS Homebrew Channel.",
+      "source": "https://github.com/ipatek420/halcyon/blob/22476f67a1083aad16a2e20c55b197140d9e0f4b/README.md?plain=1#L58"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "22476f67a1083aad16a2e20c55b197140d9e0f4b",

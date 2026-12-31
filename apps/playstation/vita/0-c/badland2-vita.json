@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **[kubridge.skprx](https://github.com/TheOfficialFloW/kubridge/releases)** (v0.3.1 or higher)",
+      "source": "https://github.com/MetalSyntax/Badland-2-vita/blob/a9667cac48e74bb698d7541fc3a11e7a315bad28/README.md?plain=1#L150"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a9667cac48e74bb698d7541fc3a11e7a315bad28",

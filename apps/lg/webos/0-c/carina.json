@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel and Home Chooser",
   "know": "Install both .ipk files with its install.sh, as root. Tried on one TV, an LG CX with webOS 5.6",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Tried on one TV: an LG CX with webOS 5.6. It needs root, [Homebrew Channel](https://www.webosbrew.org) and, to open on the Home button, Home Chooser.",
+      "source": "https://github.com/vamosxp/carina/blob/57dce9ba464decef2ce2fbb3c58688e36b30d3a9/README.md?plain=1#L26"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

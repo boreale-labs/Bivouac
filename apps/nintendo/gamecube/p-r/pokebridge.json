@@ -30,5 +30,15 @@
     "Edits stats, moves, nature, shininess and held item",
     "Converts ROM hack Pokémon into .pk3 files"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "swiss"
+      ],
+      "quote": "Boot via Swiss → `sd:/apps/pokebridge/boot.dol`. The graphics menu loads directly.",
+      "source": "https://github.com/logdog2325/pokebridge/blob/9dd75fd9fcadb7346d622971b86ffdc0e1406f9b/README.md?plain=1#L98"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

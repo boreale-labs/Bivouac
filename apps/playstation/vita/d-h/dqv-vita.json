@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Install **kubridge**: copy `kubridge.skprx` ([releases](https://github.com/bythos14/kubridge/releases/)) to `ux0:tai/` and add it under `*KERNEL` in `ux0:tai/config.txt`:",
+      "source": "https://github.com/frangarcj/dqv_vita/blob/b8bfe39172811fa3d67b6a188e1ebda90910130c/README.md?plain=1#L18"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a4cf7a7150bd02cdc2e15d5771057cb09aacb058",

@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **Custom firmware & plugins**: PS Vita on custom firmware with taiHEN and kubridge. Firmware 3.60 or 3.65 (Enso) is recommended. Add kubridge in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/The-Sims-3-Ambitions-iOS-vita/blob/16cd5ba3c68b2f8c200f7f77c9c0bfc5bd4f720a/README.md?plain=1#L95"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "16cd5ba3c68b2f8c200f7f77c9c0bfc5bd4f720a",

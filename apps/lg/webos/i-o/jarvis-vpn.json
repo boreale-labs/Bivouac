@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Its interface is in Russian.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "<b>Нужны root-права и Homebrew Channel.</b><br>",
+      "source": "https://github.com/indi3773-jpg/jarvis-vpn/blob/5ccdd5a27cb2f2bf494549e30ffb911982573f75/README.md?plain=1#L13"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "5ccdd5a27cb2f2bf494549e30ffb911982573f75",

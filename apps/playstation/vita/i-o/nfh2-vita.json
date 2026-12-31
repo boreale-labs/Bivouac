@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "* `kubridge.skprx` enabled in `ur0:tai/config.txt` under `*KERNEL` (from Phase 2).",
+      "source": "https://github.com/PKpro4/NFH2Vita/blob/d42ea9d6e06f496a679769b1e0797883c450f880/README.md?plain=1#L38"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d42ea9d6e06f496a679769b1e0797883c450f880",

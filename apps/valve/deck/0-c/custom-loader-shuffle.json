@@ -15,5 +15,15 @@
     }
   ],
   "needs": "CSS Loader",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "css-loader"
+      ],
+      "quote": "- CSS Loader (2.1.2 tested with earlier builds)",
+      "source": "https://github.com/mrkingjaydee/custom-loader-shuffle/blob/e5cf85e56d329a56df64f4a5a965fd6ce48362aa/README.md?plain=1#L8"
+    }
+  ],
   "reviewed": "2026-12-26"
 }

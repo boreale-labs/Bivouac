@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 6.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- **Root** and the **[Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)**,",
+      "source": "https://github.com/tiper/webos-homenative/blob/752bfccdd75c405eeaa59d15240a5aaaf59b8ff3/README.md?plain=1#L66"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "752bfccdd75c405eeaa59d15240a5aaaf59b8ff3",

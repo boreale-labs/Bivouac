@@ -22,5 +22,15 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- [kubridge.skprx](https://github.com/bythos14/kubridge/releases)",
+      "source": "https://github.com/shaywu21/stick-hero-vita/blob/922a4ad25d241c1afb133a111f633f03139f8ffc/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

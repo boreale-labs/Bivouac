@@ -33,6 +33,14 @@
       },
       "quote": "This is a native PS5 port of [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) for the PS5.",
       "source": "https://github.com/alex-free/crispy-doom-ps5/blob/892ea261d5bed476ccf6af6c1f8bd6d123b19269/readme.md?plain=1#L5"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "websrv"
+      ],
+      "quote": "3) Make sure you have installed the [PS5 WebSrv PKG](https://github.com/ps5-payload-dev/websrv/blob/master/homebrew/IV9999-FAKE00000_00-HOMEBREWLOADER01.pkg) and sent over the",
+      "source": "https://github.com/alex-free/crispy-doom-ps5/blob/892ea261d5bed476ccf6af6c1f8bd6d123b19269/readme.md?plain=1#L97"
     }
   ]
 }

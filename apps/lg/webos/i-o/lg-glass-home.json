@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for the LG B9 with webOS 4.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Requires an already-rooted TV with a compatible, elevated **Homebrew Channel** service.",
+      "source": "https://github.com/pecrow/LG-webOS-Glass-Home/blob/68568b9502d5bebd7556523bd5afae674dcafa41/README.md?plain=1#L25"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "68568b9502d5bebd7556523bd5afae674dcafa41",

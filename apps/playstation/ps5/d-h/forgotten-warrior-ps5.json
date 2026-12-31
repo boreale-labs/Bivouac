@@ -29,6 +29,16 @@
     "Picture in 4K, in the original proportions",
     "Vibration, and settings for the speed and the brightness"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "3. Activate your usual jailbreak, kstuff and **ShadowMount+** setup. Scan for games if needed.",
+      "source": "https://github.com/youss17x/Forgotten-Warrior-PS5/blob/28ac409e6b919c6dd47edbc7d79e5fad37129d21/README.md?plain=1#L41"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots_elsewhere": "https://github.com/youss17x/Forgotten-Warrior-PS5#readme",
   "touches": {

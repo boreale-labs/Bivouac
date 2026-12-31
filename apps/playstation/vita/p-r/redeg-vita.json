@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) kernel",
+      "source": "https://github.com/lferrete/redeg-vita/blob/83e9e0b391b5f57ae2afb0fadcdc83804a357fe7/README.md?plain=1#L50"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "83e9e0b391b5f57ae2afb0fadcdc83804a357fe7",

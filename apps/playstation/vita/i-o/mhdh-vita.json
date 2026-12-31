@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- vitaGL and kubridge installed on the target Vita",
+      "source": "https://github.com/MuukalainenPuhuu/Vita-MH-DH/blob/b15a54e837570f88baa3ad1058daeeadc1d0a357/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b15a54e837570f88baa3ad1058daeeadc1d0a357",

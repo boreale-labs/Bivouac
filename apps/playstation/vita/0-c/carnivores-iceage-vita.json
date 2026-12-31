@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin",
+      "source": "https://github.com/MetalSyntax/Carnivores-Ice-Age-vita/blob/eb2e9d3ed7230306a54613e4ad5607b425c9fbb8/README.md?plain=1#L160"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "eb2e9d3ed7230306a54613e4ad5607b425c9fbb8",

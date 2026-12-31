@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Vision needs a **rooted** LG webOS TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)",
+      "source": "https://github.com/fatgue/lg-vision-launcher/blob/b87591d489df8e507deb4d7f48d73a1b2db96605/README.md?plain=1#L119"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b87591d489df8e507deb4d7f48d73a1b2db96605",

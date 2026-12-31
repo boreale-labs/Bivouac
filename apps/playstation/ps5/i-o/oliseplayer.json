@@ -24,6 +24,16 @@
     "Shows the notes as they play",
     "Chooses by genre or format"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "[ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus). Internet is",
+      "source": "https://github.com/Marice/OliSePlayer/blob/a9ad42557e1b6a85fb9f629da450f1524a1801af/README.md?plain=1#L17"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a9ad42557e1b6a85fb9f629da450f1524a1801af",

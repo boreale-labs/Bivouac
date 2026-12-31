@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- **`kubridge`** installed (`kubridge.skprx`). It is explicitly checked at boot (see `source/utils/init.c`).",
+      "source": "https://github.com/MetalSyntax/Sacred-Odyssey-vita/blob/a8f68a5eee76f3872e015e30c76b9631d115972b/README.md?plain=1#L156"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a8f68a5eee76f3872e015e30c76b9631d115972b",

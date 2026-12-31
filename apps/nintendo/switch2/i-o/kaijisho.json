@@ -26,6 +26,16 @@
     "Searches in Japanese, in Latin letters or by meaning",
     "Finds a kanji drawn with the finger"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "An offline Japanese dictionary for Switch 2 homebrew under [kaiHEN](https://github.com/ouncebrew/kaihen), a sibling of",
+      "source": "https://github.com/mizuiroame/kaijisho/blob/75b7a6f0f2218b5512660505b0c9e7db5ec97bc4/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screenshots/word.png",

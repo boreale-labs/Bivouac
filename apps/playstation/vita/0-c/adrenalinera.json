@@ -20,6 +20,16 @@
     }
   ],
   "needs": "Adrenaline and a RetroAchievements account",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "adrenaline"
+      ],
+      "quote": "- Adrenaline 8.0.2 with its PSP 6.61 firmware installed",
+      "source": "https://github.com/vhenwie/AdrenalineRA/blob/9e7bd5c6e99832c5538b8f39e751390492ff3257/README.md?plain=1#L72"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "9e7bd5c6e99832c5538b8f39e751390492ff3257",

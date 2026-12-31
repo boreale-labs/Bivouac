@@ -23,5 +23,15 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Install and load `kubridge.skprx` as a KERNEL plugin first.",
+      "source": "https://github.com/defa1lt/gangstar-vita-ports/blob/3e20f64b56185c4ae1231dcc8e4a407b456ceeb7/README.md?plain=1#L15"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

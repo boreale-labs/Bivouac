@@ -23,6 +23,16 @@
   "warns": [
     "sources"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- Homebrew Channel installed, with its root command service available.",
+      "source": "https://github.com/andy-spike/stremio-for-lg-oled55b8sdc/blob/42431d2fd6dfbe0f3ecd4c53419aa7b8c9dcb196/README.md?plain=1#L51"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "42431d2fd6dfbe0f3ecd4c53419aa7b8c9dcb196",

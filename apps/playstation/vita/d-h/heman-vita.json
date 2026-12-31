@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/bythos14/kubridge/releases/) by copying `kubridge.skprx` to your taiHEN plugins folder (usually `ux0:tai`) and adding an entry to your `config.txt` under",
+      "source": "https://github.com/gmejia11/he-man_vita/blob/5831a8739fbb1fdf5115b135cac36344c833b34b/README.md?plain=1#L47"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "5831a8739fbb1fdf5115b135cac36344c833b34b",

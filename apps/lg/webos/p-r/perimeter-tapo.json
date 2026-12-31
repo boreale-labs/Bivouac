@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs webOS 10 or later and a 64-bit TV.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel), with the root status OK in its settings.",
+      "source": "https://github.com/ByteThis/webos-tapo-camera/blob/2395974e33382534d91ff9d090574e464597f3b9/README.md?plain=1#L50"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

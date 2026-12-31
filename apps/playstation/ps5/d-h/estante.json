@@ -24,6 +24,16 @@
     "Collections and favourites",
     "The games of your emulators, with their covers"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "It requires Elf Arsenal and ShadowMountPlus;",
+      "source": "https://github.com/kauansilvalopes/estante/blob/0077695c7f197839120a6a1c2e77be25190d5099/README.md?plain=1#L6"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screenshots/home.png",

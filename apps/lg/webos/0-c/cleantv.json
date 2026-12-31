@@ -34,6 +34,14 @@
       "adds": "Blocks LG's firmware updates",
       "quote": "Blocks LG's firmware updates",
       "source": "https://github.com/leonardpitzu/cleantv/blob/45ad789b43d1021d72a421189b5d315771396400/README.md?plain=1#L24"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "| **Access** | Rooted, with the Homebrew Channel; SSH or telnet |",
+      "source": "https://github.com/leonardpitzu/cleantv/blob/38dde259808816ec9f83cfaa21eaa1cac890d2c0/README.md?plain=1#L49"
     }
   ],
   "touches": {

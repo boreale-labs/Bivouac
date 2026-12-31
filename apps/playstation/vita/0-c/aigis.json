@@ -23,5 +23,15 @@
     "game"
   ],
   "know": "Tested only on the first PS Vita model. No one has yet played it from start to finish.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "You need a Vita with homebrew enabled, the kubridge system plugin, a plain `.iso` of your disc and about 5 GB on the memory card.",
+      "source": "https://github.com/Kamefrede/Aigis/blob/e77c86a7dbcdba819daae36f7efc2e6f6be74ddd/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It also needs its add-on in Home Assistant.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Rooted TV with Homebrew Channel and a Supervisor-managed HA installation are prerequisites.",
+      "source": "https://github.com/krisztian123/magichal-tv-quick-menu/blob/8069492628313c168d71c627139b27bc7670be84/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "8069492628313c168d71c627139b27bc7670be84",

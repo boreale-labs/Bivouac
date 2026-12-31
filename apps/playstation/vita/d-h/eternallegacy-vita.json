@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge.skprx**](https://github.com/TheOfficialFloW/kubridge/releases) installed in your taiHEN `config.txt` under `*KERNEL`.",
+      "source": "https://github.com/MetalSyntax/Eternal-Legacy-vita/blob/d2037cf6e67680516fb69f7e4e95a0f00cfd4c8d/README.md?plain=1#L122"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d2037cf6e67680516fb69f7e4e95a0f00cfd4c8d",

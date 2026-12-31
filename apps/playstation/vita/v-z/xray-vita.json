@@ -22,5 +22,15 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "gameos-vita"
+      ],
+      "quote": "- GameOS and libshacccg installed on your ps vita",
+      "source": "https://github.com/Jasmine-1276/xray-vita/blob/846b01c44fec98a7c47b2ab60ac7f8330d9a60bc/README.md?plain=1#L9"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

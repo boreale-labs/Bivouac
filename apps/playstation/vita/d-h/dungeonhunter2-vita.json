@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge) installed as a kernel plugin, from `vdpm` for the build",
+      "source": "https://github.com/MetalSyntax/Dungeon-Hunter-2-vita/blob/940d2ed43236d2e0635e76582d254242a622ba5f/README.md?plain=1#L111"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "940d2ed43236d2e0635e76582d254242a622ba5f",

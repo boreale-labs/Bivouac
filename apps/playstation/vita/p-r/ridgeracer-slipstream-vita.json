@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/bythos14/kubridge/releases/) by copying `kubridge.skprx` to your taiHEN plugins folder (usually `ux0:tai`) and adding an entry to your `config.txt` under",
+      "source": "https://github.com/gmejia11/ridgeracer_slipstream_vita/blob/90bb91af4712ec90bdb17fd066f94bbf90e417c8/README.md?plain=1#L109"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "c60c6c8eda240afd4934a688c7013d564c47dd26",

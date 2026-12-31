@@ -23,6 +23,16 @@
     "MP3 and FLAC, from the console or a USB drive",
     "Lyrics and eleven visualisers"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "console running etaHEN (or another loader) with Shadow Mount+, which is what",
+      "source": "https://github.com/MrRobotto512/GUZIC/blob/88b2814a1971383e0df4e9daa7dd100cdbe30647/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screens/collection.png",

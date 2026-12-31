@@ -21,5 +21,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Tested on one TV only, an LG QNED813RE on webOS 10.3.1",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Needs a rooted TV with Homebrew Channel.",
+      "source": "https://github.com/DIGIALLL/lg-multistream/blob/17b0826e533b5c0ceaf44450b6fd38a7d139b0cb/README.md?plain=1#L5"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

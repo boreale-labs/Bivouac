@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "#### A. Install kubridge",
+      "source": "https://github.com/samicocm12/infinity-blade-vita/blob/e992c725f1ae04eae1cea0d8dc804d053df04dd5/README.md?plain=1#L31"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e75f1ace30638835e31c2fe7e967112040166ced",

@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW**: Enso 3.60 / 3.65 with `kubridge` enabled:",
+      "source": "https://github.com/MetalSyntax/Skater-Nation-vita/blob/3de7c5dd7eb69b11e8a0e7d0e317467ae2ec9a44/README.md?plain=1#L157"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3de7c5dd7eb69b11e8a0e7d0e317467ae2ec9a44",

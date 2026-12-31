@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A Windows PC, a USB cable and the author's version of vitacompanion",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "vitacompanion"
+      ],
+      "quote": "cable and vitacompanion running. It puts the program in the Start menu, installs the virtual monitor and, on the Vita,",
+      "source": "https://github.com/marcellomassardo-collab/vita-second-screen/blob/21353bc709be1cf7dd2868e6f2c5cdc998870787/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

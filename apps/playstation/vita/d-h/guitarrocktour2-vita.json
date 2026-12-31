@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **CFW & Plugins**: PS Vita / PS TV on Custom Firmware (**Enso 3.60 / 3.65** recommended) with `kubridge` under `*KERNEL` in `ur0:tai/config.txt`:",
+      "source": "https://github.com/MetalSyntax/Guitar-Rock-Tour-2-iOS-vita/blob/339309871d24a98360ac6ba42a10ccf851e650ee/README.md?plain=1#L150"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "339309871d24a98360ac6ba42a10ccf851e650ee",

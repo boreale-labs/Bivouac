@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- **kubridge** installed (`ur0:tai/kubridge.skprx` listed under `*KERNEL` in `ur0:tai/config.txt`).",
+      "source": "https://github.com/nahucirujano/deathsmiles-vita/blob/1598d9200f06cbba6cfa19aed59268b920a1df8e/README.md?plain=1#L63"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "1598d9200f06cbba6cfa19aed59268b920a1df8e",

@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Requirements: HENkaku/Ensō, `kubridge.skprx`, `libshacccg.suprx`, ~800 MB free on `ux0:`.",
+      "source": "https://github.com/Masturbeto/Angry-Birds-Go-Psvita/blob/a64dff2ab4fa106d9f8b52c63cb3863767e4b6f7/README.md?plain=1#L16"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a64dff2ab4fa106d9f8b52c63cb3863767e4b6f7",

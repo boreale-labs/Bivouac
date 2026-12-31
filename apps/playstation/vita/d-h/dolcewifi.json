@@ -19,6 +19,16 @@
     }
   ],
   "needs": "QuickMenuReborn",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "quickmenureborn"
+      ],
+      "quote": "Requires QuickMenuReborn",
+      "source": "https://github.com/Ibrahim778/DolceWiFi/blob/280c859efabf0500791f3a6368da3a41842372e8/README.md?plain=1#L7"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "280c859efabf0500791f3a6368da3a41842372e8",

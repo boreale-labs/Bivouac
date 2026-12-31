@@ -20,5 +20,15 @@
   ],
   "needs": "GTA VI 01.002.001, an ELF loader and ps5debug-NG",
   "know": "Early alpha: it can crash the game or the console, so back up your saves; story mode only",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ps5debug-ng"
+      ],
+      "quote": "- [ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG) running on the console. It is not included.",
+      "source": "https://github.com/abhi245y/ps5-panda-store/blob/036e6d23373c75d61b748960b2a02078b0943d8a/README.md?plain=1#L72"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

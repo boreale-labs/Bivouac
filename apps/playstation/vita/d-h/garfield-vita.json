@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/memory-hunter/garfield-wild-ride-vita/blob/f99432f984fb9825b52fef5541aba1a7871ff122/README.md?plain=1#L30"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install [kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) by copying `kubridge.skprx` and `fd_fix.skprx` to your",
+      "source": "https://github.com/memory-hunter/garfield-wild-ride-vita/blob/f99432f984fb9825b52fef5541aba1a7871ff122/README.md?plain=1#L30"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f99432f984fb9825b52fef5541aba1a7871ff122",

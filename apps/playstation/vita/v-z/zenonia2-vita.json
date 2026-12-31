@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx` to your taiHEN plugins folder",
+      "source": "https://github.com/MetalSyntax/Zenonia2-psvita-port/blob/b9a0180da8bd99ffe954e17fea43a9a0b977a064/README.md?plain=1#L154"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying `kubridge.skprx` to your taiHEN plugins folder",
+      "source": "https://github.com/MetalSyntax/Zenonia2-psvita-port/blob/b9a0180da8bd99ffe954e17fea43a9a0b977a064/README.md?plain=1#L154"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "b9a0180da8bd99ffe954e17fea43a9a0b977a064",

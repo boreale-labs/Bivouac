@@ -23,5 +23,23 @@
   "warns": [
     "fetches"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "- [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus), latest version",
+      "source": "https://github.com/theghostonline1/PS5-LZ4-Compression/blob/eee95ad6861c563aa4b567ee5fe0af43127525f2/README.md?plain=1#L57"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kstuff-lite"
+      ],
+      "quote": "- [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) 1.07 or later",
+      "source": "https://github.com/theghostonline1/PS5-LZ4-Compression/blob/eee95ad6861c563aa4b567ee5fe0af43127525f2/README.md?plain=1#L58"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

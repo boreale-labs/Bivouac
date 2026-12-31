@@ -22,6 +22,16 @@
     "copies"
   ],
   "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "**Nintendo Switch 2** running **FW 23.0.1** with **`kaiHEN 20261208-v14`** (our patched `20261208` build is recommended — works with both **SmileBASIC** and **Civ VII Semi-Untethered**;",
+      "source": "https://github.com/Sank-kab/KaiVesper/blob/cfee13db634c91f5baf5f38c4aa8a33db3a00047/README.md?plain=1#L73"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "cfee13db634c91f5baf5f38c4aa8a33db3a00047",

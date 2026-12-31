@@ -24,6 +24,16 @@
     "Plays C64 music files (SID)",
     "Drives a C64 Ultimate from the controller, with an on-screen keyboard"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "**PS5** (jailbroken, with [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)):",
+      "source": "https://github.com/dantaipan/PS64/blob/0cf7dcf8eb636c255d501924dfa9cc54056b61a7/README.md?plain=1#L20"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "0cf7dcf8eb636c255d501924dfa9cc54056b61a7",

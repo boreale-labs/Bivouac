@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Tested on a single TV.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "A **rooted** LG TV with the [Homebrew Channel](https://www.webosbrew.org/). Tested on an",
+      "source": "https://github.com/XerxeS2K1/webos-reticle/blob/291c56874531e1c4e86b63ec731a25435c7855bc/README.md?plain=1#L17"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "291c56874531e1c4e86b63ec731a25435c7855bc",

@@ -35,6 +35,14 @@
       },
       "quote": "A native PS5 homebrew port of [Syobon Action](https://en.wikipedia.org/wiki/Syobon_Action)",
       "source": "https://github.com/kvaps/syobon-action-ps5/blob/946936228f626412be6e962f563b10544cffe2be/README.md?plain=1#L5"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "You need a PS5 that already runs homebrew, with ShadowMountPlus (it lists titles in `/data/homebrew` on the home screen) and an FTP server.",
+      "source": "https://github.com/kvaps/syobon-action-ps5/blob/946936228f626412be6e962f563b10544cffe2be/README.md?plain=1#L19"
     }
   ],
   "shots": [

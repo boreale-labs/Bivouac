@@ -25,6 +25,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for the LG G6 of 2026.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "Wait for `state: installed`, then interrupt the subscription. Homebrew Channel must already be elevated. No system partition flashing is involved.",
+      "source": "https://github.com/andrew-kennedy/lg-webos-picture-bridge/blob/4aec28ffddf0750f798435236c1998566cd2482f/README.md?plain=1#L74"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "6a9d6dd2183aaa078d41f409897888c14a804ae2",

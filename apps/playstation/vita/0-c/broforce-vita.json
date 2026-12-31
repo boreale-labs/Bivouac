@@ -23,5 +23,15 @@
     "game"
   ],
   "know": "Tested on a PS TV, not yet on a handheld PS Vita.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "| [`kubridge.skprx`](https://github.com/bythos14/kubridge/releases) | `ur0:tai/` |",
+      "source": "https://github.com/kygol304/broforce-vita/blob/1bb7846250c9826d7b163063b9a359ebd215acb2/README.md?plain=1#L90"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [**kubridge**](https://github.com/TheOfficialFloW/kubridge/releases) installed as a kernel plugin",
+      "source": "https://github.com/MetalSyntax/Gangstar-Miami-Vindication-Vita/blob/384cf6052f860ec9303f7f7f1db1c280e86ecb6e/README.md?plain=1#L205"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "384cf6052f860ec9303f7f7f1db1c280e86ecb6e",

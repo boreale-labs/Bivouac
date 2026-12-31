@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "A test version.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "1. On the TV, open **Homebrew Channel → Settings → Add repository**.",
+      "source": "https://github.com/Nyuszo/skyline/blob/bd69dfa3639992a22442c8e16aab2e574e6ef92a/README.md?plain=1#L13"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "bd69dfa3639992a22442c8e16aab2e574e6ef92a",

@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for rooted webOS 3.x TVs. Its interface is in Russian.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- Homebrew Channel 0.8.0 (проверенная версия), SSH root для восстановления.",
+      "source": "https://github.com/SpyLive/Xray-VPN-LG-webOS/blob/adf01f361846af894d3310fa92b6e83ba543cd63/README.md?plain=1#L12"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

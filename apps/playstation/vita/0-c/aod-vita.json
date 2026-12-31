@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- **kubridge.skprx** listed under `*KERNEL` in `ur0:tai/config.txt` (or `ux0:tai/config.txt`), then a reboot.",
+      "source": "https://github.com/P1R4N351/army-of-darkness-defense-vita/blob/28afb0bf9ed90488f48475c2b351f45e1a79ffb8/README.md?plain=1#L19"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "28afb0bf9ed90488f48475c2b351f45e1a79ffb8",

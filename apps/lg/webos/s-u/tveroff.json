@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**Homebrew Channel** (the app talks to its `exec` service; boot autostart uses its `init.d` hook).",
+      "source": "https://github.com/prijkes/TVerOff/blob/43d23a9169751c46dfdb6f82942801ced77337a4/README.md?plain=1#L30"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

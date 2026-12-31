@@ -20,5 +20,15 @@
   ],
   "needs": "kaiHEN and 11 GB free on the SD card",
   "know": "Experimental: buttons and sticks do not work in Android yet. It raises the clocks when charging, unless you turn that off.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need a Switch 2 with kaiHEN, 11 GB free on its SD card, and a network with internet for the console.",
+      "source": "https://github.com/nyathea/ouncarium/blob/3449b88e09dc661d26024e7717096740c486716a/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

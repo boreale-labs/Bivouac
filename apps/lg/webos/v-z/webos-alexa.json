@@ -19,6 +19,16 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- An LG webOS TV **rooted via [webOS Homebrew](https://github.com/webosbrew)** (Homebrew Channel installed).",
+      "source": "https://github.com/amancini/webos-alexa-fauxmo/blob/a46052ae14dca679e72a0a472197cae65db27ddc/README.md?plain=1#L29"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "a46052ae14dca679e72a0a472197cae65db27ddc",

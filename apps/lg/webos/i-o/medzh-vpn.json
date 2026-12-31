@@ -20,5 +20,15 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "A test version, tried on one TV.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "**Requires a rooted LG webOS TV with Homebrew Channel reporting \"Root OK\".** Without root it cannot work: webOS does not let regular apps create a TUN device or change routes and DNS.",
+      "source": "https://github.com/steam20011972-code/tv-vpn/blob/3f9097f85135203442dc75d981aa28319c2c39f2/README.md?plain=1#L3"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

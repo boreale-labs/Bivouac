@@ -30,6 +30,16 @@
   "shots": [
     "assets/screenshot.png"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "- A rooted LG TV running **webOS 4 or newer** with the Homebrew Channel",
+      "source": "https://github.com/lewisdoesstuff/lifesgoodwithoutspying/blob/41fe589ff717f37c38ed0422d0bc13d5e1d53d7f/README.md?plain=1#L35"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "ec896c3e4f39cdf796377ee8f7b133af89c3c8a7",

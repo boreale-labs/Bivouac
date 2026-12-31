@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. Install [kubridge](https://github.com/bythos14/kubridge): copy `kubridge.skprx` to `ur0:tai/`, add it under `*KERNEL` in `ur0:tai/config.txt`, then reboot:",
+      "source": "https://github.com/vctorwei/starfront-vita/blob/3c3fd7690ec666c7428347d437086014f7a24919/README.md?plain=1#L23"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "3c3fd7690ec666c7428347d437086014f7a24919",

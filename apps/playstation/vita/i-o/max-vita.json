@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "[Install kubridge](https://github.com/TheOfficialFloW/kubridge/releases/) same way you install other `.skprx` plugins: download `kubridge.suprx`, copy it to `ux0:/tai/` and add these lines to your",
+      "source": "https://github.com/fgsfdsfgs/max_vita/blob/e92e9ad9bd6918c06a03f1ddeffa6fb758cdb3a0/README.md?plain=1#L10"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e92e9ad9bd6918c06a03f1ddeffa6fb758cdb3a0",

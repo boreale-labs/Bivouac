@@ -22,6 +22,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "1. **kubridge.skprx** (v0.8.1 or higher): Required for user-memory dynamic mapping (`kuKernelAllocMemBlock`).",
+      "source": "https://github.com/MetalSyntax/Blades-of-Fury-vita/blob/56e3d4336524764dc6aa19162e98c876a91cc859/README.md?plain=1#L142"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "56e3d4336524764dc6aa19162e98c876a91cc859",

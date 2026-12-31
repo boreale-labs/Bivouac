@@ -19,5 +19,15 @@
   ],
   "needs": "kaiHEN 1.0.0 or later",
   "know": "Redirects on the exFAT system 23.0.1 only. After removing it, restart the console before you delete /kaihen/erpt.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "**Chlorinate requires kaiHEN v1.0.0 or later.**",
+      "source": "https://github.com/Ben216k/Chlorinate/blob/c6386bb73e138da21836af6ef014a89903ae66aa/README.md?plain=1#L34"
+    }
+  ],
   "reviewed": "2026-12-30"
 }

@@ -20,6 +20,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "Made for webOS 4.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "A rooted LG TV with webOS 4.x, the Homebrew Channel, and Music Assistant 2.10.x on the same network.",
+      "source": "https://github.com/acuntex/takt/blob/6e3de72f199bba39e76560cb58e7c8422652fd15/README.md?plain=1#L83"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "6e3de72f199bba39e76560cb58e7c8422652fd15",

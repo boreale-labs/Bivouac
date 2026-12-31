@@ -32,6 +32,14 @@
       "adds": "Reads games from a network drive, and adds cheats",
       "quote": "**NAS library (SMB 2/3)**",
       "source": "https://github.com/blueshockz47/NS2xSNES9x/blob/02e03cf815499899feb7d47d106c9a8445b14cbd/README.md?plain=1#L33"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hbmenu under kaiHEN.",
+      "source": "https://github.com/blueshockz47/NS2xSNES9x/blob/02e03cf815499899feb7d47d106c9a8445b14cbd/README.md?plain=1#L7"
     }
   ],
   "shots_elsewhere": "https://github.com/blueshockz47/NS2xSNES9x#readme",

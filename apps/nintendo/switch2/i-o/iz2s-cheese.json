@@ -18,6 +18,16 @@
     }
   ],
   "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "Cheese runs on [IZ2S Platform](https://github.com/byizmysh/IZ2S-Platform) and [kaiHEN](https://github.com/ouncebrew/kaihen). Both downloads contain the same standalone NRO.",
+      "source": "https://github.com/byizmysh/iz2s-cheese/blob/3f001812558a115abeadfbd8916824c743ce1e9b/README.md?plain=1#L31"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "screenshots/catalog.png",

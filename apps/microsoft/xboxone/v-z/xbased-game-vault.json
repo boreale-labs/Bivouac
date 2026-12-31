@@ -24,6 +24,16 @@
     }
   ],
   "needs": "Game Vault",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "game-vault"
+      ],
+      "quote": "| **1** | Install [Game Vault](https://github.com/skitzellez/xbox-game-vault). Its setup adds this app, or press **RT** in Game Vault to add it with your phone. |",
+      "source": "https://github.com/skitzellez/xbased-GameVault/blob/601d5767437f4ddb557ffd6ffb257921049ba6d3/README.md?plain=1#L39"
+    }
+  ],
   "reviewed": "2026-12-26",
   "touches": {
     "read": "2fe1ddd19657153d5f663859513a186dc8f30120",

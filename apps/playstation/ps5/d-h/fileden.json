@@ -24,6 +24,16 @@
     "Undoes the last rename or move",
     "Shows pictures and edits text files"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "shadowmountplus"
+      ],
+      "quote": "Needs a jailbroken PS5 running **kstuff** and **ShadowMountPlus**.",
+      "source": "https://github.com/realLesiedd/FileDen/blob/823001eaeb586635f66dabb625ea396ef630a22a/README.md?plain=1#L38"
+    }
+  ],
   "reviewed": "2026-12-25",
   "shots": [
     "docs/screenshots/tv-browse.png"

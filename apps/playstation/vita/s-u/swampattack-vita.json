@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "- `kubridge.skprx` installed and loaded in `ur0:tai/config.txt`.",
+      "source": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/blob/6492c373d8a73ca355f5a8444cffe6b71f601b3c/README.md?plain=1#L18"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "ef2eb637f35c7ab2916921997d70cd13b5912b68",

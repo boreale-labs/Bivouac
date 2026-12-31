@@ -24,5 +24,15 @@
     "Touch screen, controllers and motion control the PC",
     "Carries the computer's sound to the console"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "- Nintendo Switch 2 with kaiHEN and ounce-hbmenu",
+      "source": "https://github.com/DarkEslariate/switch2-display/blob/74496d63cb15b66fc2e87f528ce0a553abcff837/README.md?plain=1#L45"
+    }
+  ],
   "reviewed": "2026-12-27"
 }

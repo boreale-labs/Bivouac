@@ -23,6 +23,16 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "2. [kubridge](https://github.com/TheOfficialFloW/kubridge/releases) kernel",
+      "source": "https://github.com/lferrete/brucelee-vita/blob/f713084c4881652b754757e2207d2a79cc4f11e6/README.md?plain=1#L43"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f713084c4881652b754757e2207d2a79cc4f11e6",

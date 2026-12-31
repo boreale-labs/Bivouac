@@ -19,5 +19,15 @@
     }
   ],
   "needs": "A PSP-3000 with the ARK-5 custom firmware and a video cable",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ark-5"
+      ],
+      "quote": "**対象環境:** PSP-3000 (04g) / 6.61 / ARK-5",
+      "source": "https://github.com/mayuta212/POPS-Scaling-Filter-Fix/blob/9538813c5727942926ddea4f1028ce1bd5fdfda7/README.md?plain=1#L5"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

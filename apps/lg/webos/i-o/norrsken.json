@@ -24,6 +24,16 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It needs your own NordVPN subscription.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "webos-homebrew-channel"
+      ],
+      "quote": "An LG webOS TV that is **rooted**, with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) showing *Root status: ok*.",
+      "source": "https://github.com/Zucchiniii/norrsken/blob/e8957d7f905f6de66c13792a7234dc450c6d7977/README.md?plain=1#L79"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "e8957d7f905f6de66c13792a7234dc450c6d7977",

@@ -23,6 +23,24 @@
   "warns": [
     "game"
   ],
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kubridge"
+      ],
+      "quote": "Install [kubridge](https://github.com/bythos14/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder.",
+      "source": "https://github.com/frangarcj/dqiv_vita/blob/f96ca3097e2cb8a231e0286df93574c243578541/README.md?plain=1#L15"
+    },
+    {
+      "kind": "needs",
+      "to": [
+        "fdfix"
+      ],
+      "quote": "Install [kubridge](https://github.com/bythos14/kubridge/releases/) and [FdFix](https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder.",
+      "source": "https://github.com/frangarcj/dqiv_vita/blob/f96ca3097e2cb8a231e0286df93574c243578541/README.md?plain=1#L15"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d9e797013c48e0f7474e5856d479265fae5afb7b",
