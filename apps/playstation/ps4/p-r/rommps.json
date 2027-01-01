@@ -23,7 +23,7 @@
       "kind": "app"
     }
   ],
-  "needs": "GoldHEN on a PS4, etaHEN or OnionHEN with kstuff on a PS5, and a RomM server",
+  "needs": "GoldHEN on a PS4 or a jailbroken PS5, and a RomM server",
   "know": "Back up the saves before the first sync.",
   "features": [
     "Sends saves in the background",
@@ -36,24 +36,24 @@
       "to": [
         "etahen"
       ],
-      "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
-      "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
+      "quote": "etaHen, goldHen, hyperHen allow for autostarting the RommPS background service once hen loads.",
+      "source": "https://github.com/s0liton/RommPS/blob/22b43c33ff016f4f71ca5925e5d383fe7453f8f7/README.md?plain=1#L46"
     },
     {
       "kind": "works_with",
       "to": {
         "name": "OnionHEN"
       },
-      "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
-      "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
+      "quote": "set itself to autostart with etaHen or onionHen if you're using it.",
+      "source": "https://github.com/s0liton/RommPS/blob/22b43c33ff016f4f71ca5925e5d383fe7453f8f7/README.md?plain=1#L58"
     },
     {
       "kind": "works_with",
       "to": {
         "name": "GoldHEN"
       },
-      "quote": "A PS5 running etaHEN or onionHEN, or a PS4 running GoldHEN",
-      "source": "https://github.com/s0liton/RommPS/blob/258265cbfcc571f01c3f652bb85a73f419090274/README.md?plain=1#L44"
+      "quote": "etaHen, goldHen, hyperHen allow for autostarting the RommPS background service once hen loads.",
+      "source": "https://github.com/s0liton/RommPS/blob/22b43c33ff016f4f71ca5925e5d383fe7453f8f7/README.md?plain=1#L46"
     }
   ],
   "risks": [

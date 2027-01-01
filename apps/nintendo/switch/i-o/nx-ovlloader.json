@@ -33,16 +33,16 @@
         "nx-ovlloader-werwolv"
       ],
       "adds": "Its memory can be changed without a restart",
-      "quote": "the heap size is checked before every overlay load, so a new size set in Ultrahand's System Settings applies right away.",
-      "source": "https://github.com/ppkantorski/nx-ovlloader/blob/26dbbbc51826776b656ca37b76fac1ee56d68007/README.md?plain=1#L21"
+      "quote": "**Adjustable heap:** set with Ultrahand's Overlay Memory slider (`/config/nx-ovlloader/heap_size.bin`) and applied without a reboot.",
+      "source": "https://github.com/ppkantorski/nx-ovlloader/blob/c5907cb10881ea32e84c83d56a80dd23c8edadbf/README.md?plain=1#L20"
     },
     {
       "kind": "stands_in_for",
       "to": [
         "nx-ovlloader-werwolv"
       ],
-      "quote": "**Overlay chainloading:** loads `/switch/.overlays/ovlmenu.ovl` (Ultrahand Overlay or Tesla Menu) at boot and again whenever an overlay exits.",
-      "source": "https://github.com/ppkantorski/nx-ovlloader/blob/26dbbbc51826776b656ca37b76fac1ee56d68007/README.md?plain=1#L19"
+      "quote": "**Overlay chainloading:** loads `/switch/.overlays/ovlmenu.ovl` (Ultrahand Overlay, or Tesla Menu on Switch 1) at boot and again whenever an overlay exits.",
+      "source": "https://github.com/ppkantorski/nx-ovlloader/blob/c5907cb10881ea32e84c83d56a80dd23c8edadbf/README.md?plain=1#L19"
     }
   ],
   "reviewed": "2026-12-25",

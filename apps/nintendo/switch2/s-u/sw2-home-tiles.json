@@ -17,7 +17,7 @@
       "file": "sw2-home-tiles.nso"
     }
   ],
-  "needs": "kaiHEN 1.0.0 or later",
+  "needs": "kaiHEN 1.0.0, and a Switch 2 game once",
   "know": "Experimental, system 23.0.1 only: it patches the system and writes to the console's title database. Keep backups.",
   "touches": {
     "read": "50b2574e23f238573ec71907d24cbfadda464451",
@@ -34,8 +34,8 @@
       "to": [
         "kaihen"
       ],
-      "quote": "You need a recent [kaiHEN](https://github.com/ouncebrew/kaihen) `main` build. The `20261201.1` release is too old.",
-      "source": "https://github.com/ItsNerisma/sw2-home-tiles/blob/09f9eb37b3c9970eb1544aa31ee94c3915511ca3/README.md?plain=1#L24"
+      "quote": "You need [kaiHEN 1.0.0](https://github.com/ouncebrew/kaihen/releases/tag/1.0.0). Older releases are too old",
+      "source": "https://github.com/ItsNerisma/sw2-home-tiles/blob/ad4ad566f68f2e6d477d833f9805b4ec90410bbf/README.md?plain=1#L24"
     }
   ],
   "reviewed": "2026-12-30"
