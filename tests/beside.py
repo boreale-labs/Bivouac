@@ -10,10 +10,13 @@ import os
 import re
 import subprocess
 import sys
+import time
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent      # the tests import each other from there (`from tests import builders`)
+sys.path.insert(0, str(ROOT / "tools"))
+import ci_summary  # noqa: E402
 
 
 def names(suite) -> list:
@@ -37,13 +40,18 @@ def main() -> None:
     hands = [hand for hand in (tests[at::count] for at in range(count)) if hand]
     running = [subprocess.Popen([sys.executable, "-m", "unittest", *hand], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
                for hand in hands]
-    ran, failed = 0, False
+    ran, failed, broken, began = 0, False, [], time.monotonic()
     for process in running:
         said, _ = process.communicate()
         ran += int(found.group(1)) if (found := re.search(r"^Ran (\d+) tests? in", said, re.M)) else 0
         if process.returncode:
             failed = True
+            broken += re.findall(r"^(?:ERROR|FAIL): (.+)$", said, re.M) or [f"a process stopped with code {process.returncode}"]
             print(said)
+    if ran != len(tests):
+        broken.append(f"{ran} tests ran of {len(tests)}")
+    ci_summary.add(f"{len(broken)} of {len(tests)} tests failed" if broken else f"{len(tests)} tests passed", broken,
+                   figures=(f"{len(hands)} processes", f"{time.monotonic() - began:.0f} s"))
     if ran != len(tests):
         sys.exit(f"beside: {ran} tests ran of {len(tests)}")
     if failed:
