@@ -15,10 +15,11 @@ MAP = ROOT / "site" / "assets" / "sky-map.js"
 RUN = """
 import { readFileSync } from "node:fs";
 const { module, apps, console: on, width, height } = JSON.parse(readFileSync(0));
-const { FIGURES, magnitude, map, nearest } = await import(module);
+const { FIGURES, apart, magnitude, map, nearest } = await import(module);
 const { groups, places } = map(apps, on, width, height), first = places.findIndex(Boolean);
 const see = (at) => places[at] && { ...places[at], r: 1 };
 console.log(JSON.stringify({ figures: FIGURES, groups, places, bright: [0, 1, 100, 1e9].map(magnitude),
+  moved: apart([{ x: 50, y: 100, w: 80, h: 32 }, { x: 60, y: 110, w: 80, h: 32 }, { x: 300, y: 100, w: 80, h: 32 }, { x: 55, y: 100, w: 80, h: 32 }], 400),
   touched: first < 0 ? null : nearest(apps.length, see, places[first].x + 2, places[first].y, 20) === first, far: nearest(apps.length, see, -500, -500, 20) }));
 """
 
@@ -65,6 +66,12 @@ class Map(unittest.TestCase):
     def test_nothing_at_all_and_a_need_without_a_figure(self):
         self.assertEqual(self.look([])["groups"], [])
         self.assertTrue(self.look([star(0, "gardening")])["places"][0])
+
+    def test_no_name_covers_another(self):
+        # The third is clear of the others and stays; the others are moved off one another, up or down.
+        moved = self.look([star(0)])["moved"]
+        self.assertEqual((moved[0], moved[2]), (100, 100))
+        self.assertTrue(all(abs(a - b) >= 32 for a, b in ((moved[0], moved[1]), (moved[0], moved[3]), (moved[1], moved[3]))), moved)
 
     def test_a_finger_finds_the_nearest_and_nothing_far_away(self):
         found = self.look([star(at) for at in range(3)])

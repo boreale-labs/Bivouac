@@ -9,17 +9,19 @@ against their JSON Schemas; then its weight, against what GitHub Pages takes.
 A summary with no translation is a warning, not an error: a sheet can be added in
 English, and its page says so to the browser (lang="en").
 """
+import functools
 import json
 import os
 import re
 import sys
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 import aside  # noqa: I001
 import assets
 import build_site  # noqa: I001  (it finds library/boreale-site)
+import ci_summary
 import announcements_page
 import camp_page
 import boreale_site as boreale
@@ -49,26 +51,36 @@ def untranslated() -> list:
     return [(code, sorted(wanted - set(words))) for code, words in build_site.summaries().items() if code != "en-US" and wanted - set(words)]
 
 
-def together(out: Path, site) -> list:
+def together(out: Path, site, jobs: int = 1) -> list:
     """The slim pages as a browser completes them: every sheet in English; in each other language, one."""
     # An archived homebrew's page is a whole one: nothing completes it (tools/archive_page.py).
-    errors, sheets_ = [], sorted(path.name for path in (out / "app").iterdir() if (path / "sheet.json.gz").exists())
+    sheets_ = sorted(path.name for path in (out / "app").iterdir() if (path / "sheet.json.gz").exists())
     authors = sorted(path.name for path in (out / "author").iterdir()) if (out / "author").is_dir() else []
     wanted = [("en-US", f"app/{name}/") for name in sheets_] + [(code, f"app/{sheets_[at % len(sheets_)]}/") for at, code in enumerate(build_site.CODES)]
     wanted += [("en-US", f"author/{name}/") for name in authors if "http-equiv=\"refresh\"" not in (out / "author" / name / "index.html").read_text(encoding="utf-8")]
-    for language, path in wanted:
-        # A variant with no sheets of its own is read at its closest language's address.
-        name, page = f"{boreale.folder(site_parts.SHARED.get(language, language))}{path}", check.Page(site)
-        page.feed(whole.page(out, path, language))
-        errors += [f"{name} (whole): {problem}" for problem in (*page.problems, *check.chrome_problems(page, site, True), *([] if page.tracker else ["no Umami tracker"]))]
-        for _, address in page.links:
-            url = urlparse(address)
-            if not url.scheme and url.path:
-                target = Path(os.path.normpath(out / name / unquote(url.path)))
-                if not target.exists() or target.is_dir() and not (target / "index.html").exists():
-                    errors.append(f"{name} (whole): {address} leads nowhere")
-            elif not url.scheme and url.fragment and unquote(url.fragment) not in page.ids:
-                errors.append(f"{name} (whole): #{url.fragment} is not on the page")
+    one = functools.partial(completed, out, site)
+    if jobs <= 1:
+        return [error for page in wanted for error in one(page)]
+    with ProcessPoolExecutor(jobs) as processes:
+        return [error for errors in processes.map(one, wanted, chunksize=max(1, len(wanted) // (jobs * 8))) for error in errors]
+
+
+def completed(out: Path, site, wanted: tuple) -> list:
+    """What is wrong with one slim page once completed (together()): `wanted` is its language and its path."""
+    errors = []
+    language, path = wanted
+    # A variant with no sheets of its own is read at its closest language's address.
+    name, page = f"{boreale.folder(site_parts.SHARED.get(language, language))}{path}", check.Page(site)
+    page.feed(whole.page(out, path, language))
+    errors += [f"{name} (whole): {problem}" for problem in (*page.problems, *check.chrome_problems(page, site, True), *([] if page.tracker else ["no Umami tracker"]))]
+    for _, address in page.links:
+        url = urlparse(address)
+        if not url.scheme and url.path:
+            target = Path(os.path.normpath(out / name / unquote(url.path)))
+            if not target.exists() or target.is_dir() and not (target / "index.html").exists():
+                errors.append(f"{name} (whole): {address} leads nowhere")
+        elif not url.scheme and url.fragment and unquote(url.fragment) not in page.ids:
+            errors.append(f"{name} (whole): #{url.fragment} is not on the page")
     return errors
 
 
@@ -191,10 +203,11 @@ def main() -> None:
     out = Path(given[0])
     site = build_site.site_of()
     errors = boreale.check_catalogs(build_site.SITE / "i18n")
-    # The two long ones side by side: together they read every page twice.
-    with ProcessPoolExecutor(2) as side:
-        whole_ones = side.submit(together, out, site)
-        found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET)
+    # The two long ones side by side: together they read every page twice. Each on every processor.
+    jobs = os.cpu_count() or 1
+    with ThreadPoolExecutor(1) as side:
+        whole_ones = side.submit(together, out, site, jobs)
+        found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET, jobs=jobs)
         found = backed(answered(announced(misled(out, apart(counted(found)) + whole_ones.result()))))
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
@@ -203,12 +216,12 @@ def main() -> None:
     for path in sorted((build_site.SITE / "summaries").glob("*.json")):
         words = json.loads(path.read_text(encoding="utf-8"))
         errors += [f"summaries/{path.name}: “{english}” is empty" for english, own in words.items() if not str(own).strip()]
-    for code, missing in untranslated():
-        print(f"::warning::site/summaries: {code} misses {len(missing)}: {'; '.join(missing[:3])}")
+    warnings = [f"site/summaries: {code} misses {len(missing)}: {'; '.join(missing[:3])}" for code, missing in untranslated()] + warnings
     for warning in warnings:
         print(f"::warning::{warning}")
     for error in errors[:60]:
         print(f"check_site: {error}")
+    ci_summary.add(f"The site: {len(errors)} problems" if errors else f"The site: {pages} pages, nothing wrong", errors, warnings, (line,))
     if errors:
         sys.exit(f"check_site: {len(errors)} problems")
     print(f"check_site: {pages} pages, nothing wrong; {line}")

@@ -150,9 +150,19 @@ jobs:
     runs-on: ubuntu-slim
     timeout-minutes: 5
     steps:
+      # The run's verdict first on its page: what failed, then how many passed.
       - name: Every job passed or was skipped
         env:
           RESULTS: ${{ join(needs.*.result, ' ') }}
+          NEEDS: ${{ toJSON(needs) }}
         run: |
+          jq -r '
+            to_entries as $jobs
+            | [$jobs[] | select(.value.result == "failure" or .value.result == "cancelled")] as $bad
+            | "## " + (if ($bad | length) > 0 then "❌ Not ready to merge" else "✅ Every check passed" end),
+              ($bad[] | "- `\(.key)`: \(.value.result)"),
+              "",
+              "<sub>\([$jobs[] | select(.value.result == "success")] | length) passed · \([$jobs[] | select(.value.result == "skipped")] | length) not needed</sub>"
+          ' <<< "$NEEDS" >> "$GITHUB_STEP_SUMMARY"
           echo "results: $RESULTS"
           case " $RESULTS " in *" failure "*|*" cancelled "*) exit 1 ;; esac

@@ -1,6 +1,6 @@
 // The sky (tools/sky_page.py, site/README.md, "The sky"): every homebrew is a star. Drawn on a canvas, only when something
 // moves; what it says is in the page: the constellations' names are buttons, and a star's card has its links.
-import { magnitude, map, nearest } from "./sky-map.js";
+import { apart, magnitude, map, nearest } from "./sky-map.js";
 
 const { root, home, sheets, lang, assets } = document.body.dataset;
 const stage = document.querySelector(".sky-stage");
@@ -41,7 +41,7 @@ const light = (category) => {
   return lights.get(category);
 };
 
-let halves = [];        // Half the width of each name.
+let halves = [], talls = [];        // Half the width of each name, and its height.
 let apps = [], facts = null, told = null, sky = null;
 let width = 0, height = 0, dense = 1;
 let console_ = "", chosen = -1, inside = -1, hovered = -1;
@@ -180,10 +180,15 @@ function write(labels) {
 // What is in the page over the canvas: the constellations' names and the land.
 function place(at) {
   const { groups } = sky;
-  [...names.children].forEach((button, number) => {
-    const group = groups[number], y = (group.foot - eye.y) * eye.k + at.y;
+  const boxes = groups.map((group, number) => {
+    const y = (group.foot - eye.y) * eye.k + at.y;
     let x = (group.x - eye.x) * eye.k + at.x;
     if (eye.k <= 1.02) x = Math.max(halves[number], Math.min(width - halves[number], x));
+    return { x, y, w: halves[number] * 2, h: talls[number] };
+  });
+  const tops = eye.k <= 1.02 ? apart(boxes, height - covered()) : boxes.map(({ y }) => y);
+  [...names.children].forEach((button, number) => {
+    const { x } = boxes[number], y = tops[number];
     button.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
     button.classList.toggle("away", number === inside || x < 0 || x > width || y < (eye.k > 1.02 ? 80 : 0) || y > height - covered());
   });
@@ -443,6 +448,7 @@ const chart = (from = null) => {
     button.style.maxWidth = `${w}px`;
     return button.offsetWidth / 2 + 2;
   });
+  talls = [...names.children].map((button) => button.offsetHeight);
   inside = chosen = hovered = -1;
   panel.hidden = true;
   trip = glide = null;

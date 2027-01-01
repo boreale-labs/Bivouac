@@ -104,3 +104,22 @@ export const nearest = (count, see, x, y, reach) => {
   }
   return found;
 };
+
+// The names that would cover one another, moved up or down: two buttons on top of each other leave too little of each to
+// touch. `boxes`: {x, y, w, h} about their middles, between the heights 0 and `height`. Gives each one's height.
+export const apart = (boxes, height) => {
+  const placed = [], found = boxes.map(({ y }) => y);
+  const order = boxes.map((_, at) => at).sort((a, b) => boxes[a].y - boxes[b].y || a - b);
+  for (const at of order) {
+    const { x, y, w, h } = boxes[at];
+    const beside = placed.filter((one) => Math.abs(one.x - x) < (one.w + w) / 2);
+    const free = (top) => beside.every((one) => Math.abs(one.y - top) >= (one.h + h) / 2);
+    // Where it is, or just above or below one it would cover: the nearest that is free and on the screen.
+    const could = [y, ...beside.flatMap((one) => [one.y - (one.h + h) / 2, one.y + (one.h + h) / 2])]
+      .filter((top) => free(top) && (top === y || (top >= h / 2 && top <= height - h / 2)))
+      .sort((a, b) => Math.abs(a - y) - Math.abs(b - y));
+    found[at] = could[0] ?? y;
+    placed.push({ x, y: found[at], w, h });
+  }
+  return found;
+};
