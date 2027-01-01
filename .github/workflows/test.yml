@@ -31,7 +31,7 @@ jobs:
       - run: python3 tests/beside.py
       - name: ruff
         env:
-          RUFF_VERSION: 0.16.9
+          RUFF_VERSION: 0.17.8
         run: |
           python3 -m venv "$RUNNER_TEMP/ruff"
           "$RUNNER_TEMP/ruff/bin/pip" install --quiet "ruff==${RUFF_VERSION}"
