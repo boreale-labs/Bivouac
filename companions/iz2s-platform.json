@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "iz2s-platform",
+  "name": "IZ2S",
+  "summary": "Installs the IZ2S launcher on a Switch 2 through Civilization VII, from a Linux panel",
+  "category": "launchers",
+  "repository": {
+    "id": 1431598026,
+    "name": "byizmysh/IZ2S-Platform"
+  },
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "IZ2S-*-linux-*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Switch 2 on system 23.0.1, the Switch 1 cartridge of Civilization VII 1.0.0 and a microSD card",
+  "warns": [
+    "keys"
+  ],
+  "know": "The first wireless installation needs a compatible Wi-Fi adapter and your own Switch 1 prod.keys.",
+  "reviewed": "2027-01-02"
+}

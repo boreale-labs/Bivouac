@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "openpod-ns2",
+  "name": "open-pod for Switch 2",
+  "summary": "Runs POD, Ubi Soft's 1997 racing game, from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1514325706,
+    "name": "Paskale84/port-openpod-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "openpod.nro"
+    }
+  ],
+  "purposes": [
+    "racing-game"
+  ],
+  "needs": "kaiHEN, and your own copy of POD",
+  "warns": [
+    "game"
+  ],
+  "know": "The game's films have to be converted on a computer from your copy",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "open-pod",
+        "url": "https://github.com/wberger/open-pod"
+      },
+      "quote": "A homebrew port of [open-pod](https://github.com/wberger/open-pod)",
+      "source": "https://github.com/Paskale84/port-openpod-switch2/blob/5775937bd0e86ad794978cc5f1afd6923ce66d54/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

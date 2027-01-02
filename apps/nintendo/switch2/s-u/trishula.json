@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "trishula",
+  "name": "Trishula",
+  "summary": "Runs Asura's Wrath (Xbox 360), recompiled, from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1494432054,
+    "name": "RAM-1EL/trishula"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Trishula-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, your own Xbox 360 copy of Asura's Wrath and a computer to prepare it",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental, 30 fps; not yet tested to the end of the game",
+  "reviewed": "2027-01-02"
+}

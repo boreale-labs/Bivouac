@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "oot-lichii-keyboard-mouse",
+  "name": "OOT keyboard and mouse for Lichii",
+  "summary": "Plays the Switch 2 Ocarina of Time remake on Lichii with a keyboard and mouse",
+  "category": "controllers",
+  "repository": {
+    "id": 1450024887,
+    "name": "joaobyss/oot-lichii-keyboard-mouse"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OoT-KeyboardMouse-Config-v1.4.3.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "Lichii or a fork such as Fritchii, with the game already working",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

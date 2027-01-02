@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "bedropfs-kaihen",
+  "name": "bedropFS-kaihen",
+  "summary": "Unlocks a Switch 2 to kaiHEN through a Minecraft Bedrock exploit",
+  "category": "system",
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher",
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1504326515,
+    "name": "Luminger/bedropFS-kaihen"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "bedropfs-kaihen-payload-v0.2.0-save-only.zip"
+    }
+  ],
+  "needs": "Minecraft Bedrock 1.26.62 (Switch 1 edition) and the bedROP payload runner",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "A failed attempt can write bytes at an unknown location in memory",
+      "protect": "Read BRICK_RISKS.md first, and follow its guidance on when to hard reboot",
+      "quote": "Each failed wave writes path bytes at an unknown heap address. The exploit includes abort guards, heap-counter verification, and post-wave safety checks, but the risk is not zero.",
+      "source": "https://github.com/Luminger/bedropFS-kaihen/blob/0c518907058a37b18c28a5113e1196b83df5fd3a/README.md?plain=1#L12",
+      "date": "2027-01-02"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

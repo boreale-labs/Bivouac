@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autoocarina",
+  "name": "AutoOcarina",
+  "summary": "Plays any song on the ocarina in Ocarina of Time on Switch 2, from a microcontroller",
+  "category": "controllers",
+  "repository": {
+    "id": 1465447926,
+    "name": "Frigime/AutoOcarina"
+  },
+  "files": [
+    {
+      "runs_on": "web",
+      "file": "AutoOcarina-*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "An ESP32 or an RP2040/RP2350 board",
+  "reviewed": "2027-01-02"
+}

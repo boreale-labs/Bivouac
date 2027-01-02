@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "switch2-pico",
+  "name": "Switch2-Pico",
+  "summary": "Firmware turning a Pico 2 W or nRF52840 board into a wireless dongle for the Switch 2 Pro Controller",
+  "category": "controllers",
+  "repository": {
+    "id": 1407979864,
+    "name": "joshbirnholz/switch2-pico"
+  },
+  "consoles": [
+    "switch2"
+  ],
+  "works": [
+    "Builds, and the protocol logic has unit tests"
+  ],
+  "missing": [
+    "The Bluetooth and console paths have not been run against a real controller yet"
+  ],
+  "quote": "Status: early, not yet tested on real hardware.",
+  "source": "https://github.com/joshbirnholz/switch2-pico/blob/b90bf7ac0f1d7db957a9f33240d4c899b3b91ed6/README.md?plain=1#L10",
+  "reviewed": "2027-01-02"
+}

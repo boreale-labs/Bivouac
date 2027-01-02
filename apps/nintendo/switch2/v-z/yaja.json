@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "yaja",
+  "name": "YAJA",
+  "summary": "Client for a Jellyfin media server, run through Civilization VII",
+  "category": "media",
+  "repository": {
+    "id": 1456177891,
+    "name": "porkchopkilla/YAJA-yet-another-jellyfin-app-"
+  },
+  "purposes": [
+    "video-player",
+    "media-server-client"
+  ],
+  "files": [
+    {
+      "console": "switch2",
+      "file": "yaja.civapp"
+    }
+  ],
+  "needs": "Civilization VII 1.0.0, CivSwitch with the CivHomebrew launcher, and a Jellyfin server",
+  "know": "Experimental. Its release note says 1.0 does not work with the latest CivHomebrew launcher",
+  "reviewed": "2027-01-02"
+}

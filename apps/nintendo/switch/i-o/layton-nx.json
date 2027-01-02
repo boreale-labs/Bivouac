@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "layton-nx",
+  "name": "Professor Layton: Curious Village HD",
+  "summary": "Runs the Android version of Professor Layton: Curious Village HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1267923585,
+    "name": "NaGaa95/layton_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "layton_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "layton_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.0.8; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

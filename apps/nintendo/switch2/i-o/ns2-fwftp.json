@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ns2-fwftp",
+  "name": "ns2-fwftp",
+  "summary": "Serves the console's installed system firmware to a computer over read-only FTP",
+  "category": "files",
+  "repository": {
+    "id": 1465870583,
+    "name": "onijuiku-rgb/NS2-FWFTP"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ns2-fwftp.nro"
+    }
+  ],
+  "purposes": [
+    "ftp-server"
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "firmware"
+  ],
+  "know": "The dump holds files specific to your console: don't post it. Tested by its author on system 23.0.1",
+  "reviewed": "2027-01-02"
+}

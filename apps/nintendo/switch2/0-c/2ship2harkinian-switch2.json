@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "2ship2harkinian-switch2",
+  "name": "2 Ship 2 Harkinian for Switch 2",
+  "summary": "Port of Zelda: Majora's Mask, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1450927543,
+    "name": "mysterypaintwo/2ship2harkinian-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "2s2h-switch2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and an mm.o2r made on a PC from your own copy of Majora's Mask",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

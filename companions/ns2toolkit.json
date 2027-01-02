@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ns2toolkit",
+  "name": "NS2ToolKit",
+  "summary": "Runs ns2jb from Windows, backs up your games and saves, and builds NUP packages",
+  "category": "files",
+  "repository": {
+    "id": 1447602003,
+    "name": "davidkalil10/NS2ToolKit"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NS2ToolKit-v*-win-x64.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Switch 2 on system 23.0.1, SmileBASIC 4.4.9 and a PC on the same wired network",
+  "warns": [
+    "copies",
+    "firmware"
+  ],
+  "know": "Its interface and guide are in Portuguese.",
+  "reviewed": "2027-01-02"
+}

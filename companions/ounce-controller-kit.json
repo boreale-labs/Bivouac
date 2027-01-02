@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ounce-controller-kit",
+  "name": "Ounce Controller Kit",
+  "summary": "Changes the colours of Switch 2 controllers and backs up their memory, from a computer",
+  "category": "controllers",
+  "repository": {
+    "id": 1510847782,
+    "name": "Common-Leap/ounce-controller-kit"
+  },
+  "files": [
+    {
+      "runs_on": "windows"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ounce-controllers-macos.zip"
+    },
+    {
+      "runs_on": "linux"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "USB or Bluetooth; Joy-Con 2 need a charging grip over USB",
+  "know": "It writes to the controller's memory: back it up first",
+  "reviewed": "2027-01-02"
+}

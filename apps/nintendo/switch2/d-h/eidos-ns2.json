@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "eidos-ns2",
+  "name": "eidos for Switch 2",
+  "summary": "Runs Pokémon Black and White natively from your own ROM",
+  "category": "games",
+  "repository": {
+    "id": 1495351261,
+    "name": "pirobut/eidos"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "eidos.nro"
+    }
+  ],
+  "purposes": [
+    "role-playing-game"
+  ],
+  "needs": "kaiHEN, and your own ROM of Pokémon Black or White",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "eidos",
+        "url": "https://github.com/Project-Holon/eidos"
+      },
+      "quote": "This fork adds a **Nintendo Switch 2** build for the kaiHEN homebrew environment",
+      "source": "https://github.com/pirobut/eidos/blob/1e3ae2317acda5c5c23e8e29809903b7e2c0ac26/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

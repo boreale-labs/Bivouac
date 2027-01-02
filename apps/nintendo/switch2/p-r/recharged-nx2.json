@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "recharged-nx2",
+  "name": "recharged-nx2",
+  "summary": "Plays Mario Strikers Charged from the user's own disc image",
+  "category": "games",
+  "repository": {
+    "id": 1481727973,
+    "name": "HDErick/recharged-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "recharged-switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own Mario Strikers Charged disc image",
+  "warns": [
+    "game"
+  ],
+  "shots": [
+    "docs/images/match.jpg"
+  ],
+  "reviewed": "2027-01-02"
+}

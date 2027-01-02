@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "reset-launch-version",
+  "name": "Reset Launch Version",
+  "summary": "Resets a game's launch version, so an older cartridge version starts again",
+  "category": "system",
+  "purposes": [
+    "title-manager"
+  ],
+  "repository": {
+    "id": 1465867162,
+    "name": "cainan-c/reset-launch-version"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "dist.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Only allows the lowest version on the cartridge; it installs and removes no update.",
+  "reviewed": "2027-01-02"
+}

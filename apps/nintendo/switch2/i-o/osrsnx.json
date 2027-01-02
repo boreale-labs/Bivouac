@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "osrsnx",
+  "name": "osrsnx",
+  "summary": "Runs Old School RuneScape's Android engine from your own copy of the app",
+  "category": "games",
+  "repository": {
+    "id": 1495283951,
+    "name": "peanutpckrupper/osrsnx"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "osrsnx-*[0-9].zip"
+    }
+  ],
+  "purposes": [
+    "android-games",
+    "role-playing-game"
+  ],
+  "needs": "kaiHEN, your own Old School RuneScape APKs and a Windows PC to sign in",
+  "warns": [
+    "game"
+  ],
+  "know": "Jagex has not approved it: its author says to use it at your own risk with your account",
+  "reviewed": "2027-01-02"
+}

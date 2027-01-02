@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "kaihen-game-installer",
+  "name": "KaiHEN Game Installer",
+  "summary": "Installs your own game dumps and homebrew on the Switch 2's HOME menu",
+  "category": "launchers",
+  "purposes": [
+    "package-installer",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1520064937,
+    "name": "artjsalina5/kaihen-game-installer"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kgi.nro"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0, system 23.0.1, and your own game dumps and keys",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "It can, in rare cases, stop the console from starting for good",
+      "protect": "Back up the console first",
+      "quote": "Getting FS access can brick your console.",
+      "source": "https://github.com/artjsalina5/kaihen-game-installer/blob/f88800cae85b12e17cf93325ce0a0bd76b7e41b1fd9493a27eff6053a5a9a7d8/README.md?plain=1#L14",
+      "date": "2027-01-02"
+    },
+    {
+      "kind": "security",
+      "what": "Nintendo can ban the console",
+      "protect": "Keep the console offline",
+      "quote": "Nintendo will ban your console.",
+      "source": "https://github.com/artjsalina5/kaihen-game-installer/blob/f88800cae85b12e17cf93325ce0a0bd76b7e41b1fd9493a27eff6053a5a9a7d8/README.md?plain=1#L19",
+      "date": "2027-01-02"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "seedswap"
+      ],
+      "adds": "Puts a homebrew NRO on the HOME menu with its own icon",
+      "quote": "Built on **[SeedSwap](https://github.com/Hinoaaaaaf212/SeedSwap)** by Hinoaaaaaf212 (GPL-2.0-only).",
+      "source": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+    }
+  ],
+  "shots": [
+    "images/host-games.png",
+    "images/add-to-home.png"
+  ],
+  "reviewed": "2027-01-02"
+}

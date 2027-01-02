@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "recvx-coop",
+  "name": "Code: Veronica X Co-op",
+  "summary": "Plays Resident Evil Code: Veronica X on the Switch 2 with online co-op, from your own disc",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1516172896,
+    "name": "ya-v-ia/recvx-enhanced-port"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "recvx-coop-*-switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN and your own disc image of the PS2 US release (SLUS-20184)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

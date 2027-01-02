@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "moonglass",
+  "name": "Moonglass",
+  "summary": "Runs Spotify's own player on the Switch 2, with Spotify Connect and lyrics",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1521154237,
+    "name": "appleforever11/moonglass"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Moonglass-*.zip"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0, Spotify Premium and a phone with Spotify on the same Wi-Fi",
+  "warns": [
+    "fetches"
+  ],
+  "know": "A first test version, tried on one console. It cannot play over games.",
+  "shots": [
+    "docs/images/playing.jpg",
+    "docs/images/queue.jpg"
+  ],
+  "reviewed": "2027-01-02"
+}

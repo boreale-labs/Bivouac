@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "playtrace",
+  "name": "PlayTrace",
+  "summary": "Shows play times on the Switch 2, including games started with nx2-flow and NUPlay",
+  "category": "system",
+  "purposes": [
+    "play-times"
+  ],
+  "repository": {
+    "id": 1518280975,
+    "name": "fabiiogonzalez8/PlayTrace"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "PlayTrace.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Its interface is in Spanish. The accuracy of the times has not been checked.",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "nx-activity-log"
+      ],
+      "quote": "Versión modificada para Switch 2 de [NX Activity Log](https://github.com/tallbl0nde/NX-Activity-Log) (tallbl0nde)",
+      "source": "https://github.com/fabiiogonzalez8/PlayTrace/blob/5f0f1cb1c9a58159c7757a003f0e7cf671db02cc/README.md?plain=1#L3"
+    }
+  ],
+  "shots": [
+    "Images/resumen.png",
+    "Images/juegos.png"
+  ],
+  "reviewed": "2027-01-02"
+}

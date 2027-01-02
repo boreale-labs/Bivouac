@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "kaidump-fat32",
+  "name": "KaiDump with FAT32 splitting",
+  "summary": "Copies installed games, updates and DLC, splitting large NUP files for FAT32 cards",
+  "category": "files",
+  "repository": {
+    "id": 1478163030,
+    "name": "Pyro1992/KaiDump-Fat32-support"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiDump.nro"
+    }
+  ],
+  "purposes": [
+    "game-dumper"
+  ],
+  "needs": "kaiHEN 20261117b or newer",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaidump"
+      ],
+      "quote": "NUP Splitter (FAT32 / >4000 MB Dump Split)",
+      "source": "https://github.com/Pyro1992/KaiDump-Fat32-support/blob/779ecaf63fd3b2133a460d8285fab0dab084f7cb/README.md?plain=1#L17",
+      "adds": "Splits large NUP files for FAT32 cards and cleans non-ASCII names"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "zemtest-nx2",
+  "name": "ZemTest",
+  "summary": "Tests controller sticks, buttons and hold times",
+  "category": "controllers",
+  "repository": {
+    "id": 1496654930,
+    "name": "yeenden/zemtest-nx2"
+  },
+  "reviewed": "2027-01-02",
+  "consoles": [
+    "switch2"
+  ],
+  "missing": [
+    "Checks of playback, rumble and behaviour on a physical console"
+  ],
+  "quote": "This first public debug build is a proof of concept.",
+  "source": "https://github.com/yeenden/zemtest-nx2/blob/243181f97fa71dfbc389bd0da7f87cefb6ec1579/README.md?plain=1#L30"
+}

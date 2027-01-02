@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "seedswap-ko",
+  "name": "SeedSwap (Korean)",
+  "summary": "SeedSwap with a Korean interface",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1521312426,
+    "name": "jkh0kr/SeedSwap-ko"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "seedswap.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "seedswap"
+      ],
+      "adds": "A Korean interface, and game names in the console's language",
+      "quote": "Korean edition 2.1.0-ko: Korean UI, Hangul font, console-language game names",
+      "source": "https://github.com/jkh0kr/SeedSwap-ko/commit/b36cc5bb3a8b63329a23e84eb58441e73641bd9a"
+    }
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "It can, in rare cases, stop the console from starting for good",
+      "protect": "Back up the console first",
+      "quote": "SeedSwap can brick your console.",
+      "source": "https://github.com/jkh0kr/SeedSwap-ko/blob/9432659aa363b76425b444934c46dbf97d2d70b1/README.md?plain=1#L9",
+      "date": "2027-01-02"
+    },
+    {
+      "kind": "security",
+      "what": "Nintendo can ban a console that has games it did not sign",
+      "protect": "Keep the console offline",
+      "quote": "Nintendo can ban your console.",
+      "source": "https://github.com/jkh0kr/SeedSwap-ko/blob/9432659aa363b76425b444934c46dbf97d2d70b1/README.md?plain=1#L13",
+      "date": "2027-01-02"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "images/library.png",
+    "images/convert.png",
+    "images/saves.png"
+  ]
+}

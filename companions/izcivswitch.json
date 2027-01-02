@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "izcivswitch",
+  "name": "IZCIVSwitch",
+  "summary": "Gives access to the Switch 2's file system from a computer, through Civilization VII",
+  "category": "system",
+  "repository": {
+    "id": 1453629308,
+    "name": "byizmysh/IZCIVSwitch"
+  },
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "IZCIVSwitch-*-linux-x86_64.tar.gz"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "Civilization VII, system 23.0.1, a Linux x86_64 PC, and your own prod.keys for the PC lobby",
+  "know": "It can change save data and freeze the console: back up your saves first",
+  "warns": [
+    "keys",
+    "firmware"
+  ],
+  "reviewed": "2027-01-02"
+}

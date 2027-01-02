@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "n-launcher-plus",
+  "name": "N Launcher+",
+  "summary": "N Launcher with a redesigned library, custom titles and covers",
+  "category": "launchers",
+  "purposes": [
+    "game-picker"
+  ],
+  "repository": {
+    "id": 1501673127,
+    "name": "garza-eng/n-launcher-plus"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "N-Launcher-Plus-v*-Switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "n-launcher"
+      ],
+      "adds": "A redesigned library with custom titles, cover art and play history",
+      "quote": "Library redesign, editing sidebar and PNG support",
+      "source": "https://github.com/garza-eng/n-launcher-plus/commit/a0f65c29936e304b472e60bb90f4599e8a2bb514"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/images/library.png"
+  ]
+}

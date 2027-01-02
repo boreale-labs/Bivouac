@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "mikumikuswitchplugin-nx2",
+  "name": "MikuMikuSwitchPlugin for Switch 2",
+  "summary": "Lets Hatsune Miku: Project DIVA Mega Mix load PC mods on Switch 2, through nx2-flow",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1511532854,
+    "name": "leleletus/MikuMikuSwitchPlugin"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "MikuMikuSwitchPlugin-nx2-1.1.0-switch2.zip"
+    },
+    {
+      "console": "switch",
+      "file": "MikuMikuSwitchPlugin-nx2-1.1.0-switch1.zip"
+    }
+  ],
+  "needs": "nx2-flow, and your own game exefs with update 1.0.6",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "MikuMikuSwitchPlugin",
+        "url": "https://github.com/lsmsmx/MikuMikuSwitchPlugin"
+      },
+      "adds": "Makes the plugin run on a Switch 2 with nx2-flow, and adds what eden-to-switch needs",
+      "quote": "This is a fork of lsmsmx/MikuMikuSwitchPlugin... This branch makes it run on a Switch 2 with nx2-flow too, and adds what eden-to-switch needs for Eden Project.",
+      "source": "https://github.com/leleletus/MikuMikuSwitchPlugin/blob/e104945f48a111f7508471024cee4171dd83a77d/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sloperina-gz-loader",
+  "name": "Sloperina GZ launcher",
+  "summary": "Runs the Sloperina GZ practice tool on the user's installed Ocarina of Time",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1483697529,
+    "name": "JakeButf/ns2jb-gz-loader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sloperina-stock-kaihen-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and Ocarina of Time 1.0.0 or 1.1.1 installed",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

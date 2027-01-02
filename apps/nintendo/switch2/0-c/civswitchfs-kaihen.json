@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "civswitchfs-kaihen",
+  "name": "CivSwitchFS-kaiHEN",
+  "summary": "Starts kaiHEN on a Switch 2 through Civilization VII",
+  "category": "system",
+  "repository": {
+    "id": 1458860894,
+    "name": "s8n/CivSwitchFS-kaiHEN"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiHEN-*-civswitchfs.zip",
+      "firmware": {
+        "min": "23.0.1",
+        "max": "23.0.1",
+        "source": "Nintendo Switch 2, firmware **23.0.1** (only exFAT fw tested, FAT32 should work too). Do not use on lower firmware!"
+      }
+    }
+  ],
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "needs": "Civilization VII 1.0.0 on cartridge, a Switch 2 on system 23.0.1, CivSwitch and a computer with Node.js 20",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "The exploit can corrupt saves or more, up to a console that no longer starts",
+      "protect": "Read BRICK_RISKS.md first, and follow it when a run says the state is unsafe",
+      "quote": "Beware that fs vuln can be risky to utilize and may corrupt things like your save file, or more.",
+      "source": "https://github.com/s8n/CivSwitchFS-kaiHEN/blob/63bf86f165484b282e061647209136d7f88e754b/README.md?plain=1#L22",
+      "date": "2027-01-02"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

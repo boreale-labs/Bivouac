@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "8bitdo-u2w-switch2",
+  "name": "8BitDo Ultimate 2 Wireless -> Switch 2",
+  "summary": "Third-party controller firmware adding direct Switch 2 Bluetooth pairing, flashed from a PC",
+  "category": "controllers",
+  "repository": {
+    "id": 1449378577,
+    "name": "lanstalor/8bitdo-u2w-switch2"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "8bitdo-u2w-switch2-v0.1.0-windows.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "An 8BitDo Ultimate 2 Wireless controller on firmware 1.09",
+  "know": "Experimental: reconnect after power cycling, console wake, rumble and motion are not yet fully validated",
+  "reviewed": "2027-01-02"
+}

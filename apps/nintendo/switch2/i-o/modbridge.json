@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "modbridge",
+  "name": "switch2-modbridge",
+  "summary": "Lets ns2jb-modloader install game mods on a Switch 2 running kaiHEN through CivSwitchFS",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1465330139,
+    "name": "nicholasyoannou/switch2-modbridge"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "switch2-modbridge-*-sd.zip"
+    }
+  ],
+  "needs": "CivSwitchFS-kaiHEN, ns2jb-modloader 0.3.5 and a PC with Node.js 22",
+  "know": "Early code that replaces two kaiHEN files; a failed install can restart the console",
+  "unlocks": true,
+  "reviewed": "2027-01-02"
+}

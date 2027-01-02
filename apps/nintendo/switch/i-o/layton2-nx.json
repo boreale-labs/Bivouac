@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "layton2-nx",
+  "name": "Professor Layton: Pandora's Box HD",
+  "summary": "Runs the Android version of Professor Layton: Pandora's Box HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1268966585,
+    "name": "NaGaa95/layton2_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "layton2_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "layton2_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.0.6; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

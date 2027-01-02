@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "nx2-flow-wouhliss",
+  "name": "nx2-flow (wouhliss)",
+  "summary": "Fork of nx2-flow that starts Switch 2 and Switch games from their files, with further tools",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1517949846,
+    "name": "wouhliss/nx2-flow"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-flow-*.zip"
+    },
+    {
+      "console": "switch",
+      "file": "nxflow-*-switch1.zip"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2, Atmosphère on a Switch",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "know": "Experimental: back up your saves first.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx2-flow"
+      ],
+      "adds": "Saves a game card as a NUP file, compresses NUPs and unpacks them",
+      "quote": "Save a game card as a NUP or a romfs.bin, compress NUPs, and unpack one from its options",
+      "source": "https://github.com/wouhliss/nx2-flow/commit/372662753e83fdadc0bb31f0c6e5967f7317f0f4"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/images/coverflow.png",
+    "docs/images/channels.png",
+    "docs/images/cartridges.png"
+  ]
+}

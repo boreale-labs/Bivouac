@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "engstrom",
+  "name": "Engstrom",
+  "summary": "Plays the 2005 PC racing game Juiced from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1470408909,
+    "name": "fthdgn-gh/Engstrom"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "engstrom-*-switch2.zip"
+    },
+    {
+      "console": "ps5",
+      "file": "engstrom-*-ps5.pkg",
+      "kind": "pkg"
+    },
+    {
+      "console": "vita",
+      "file": "engstrom-*-vita.vpk",
+      "kind": "vpk"
+    }
+  ],
+  "needs": "kaiHEN, etaHEN or HENkaku for your console, and your own PC copy of Juiced",
+  "warns": [
+    "game",
+    "fetches"
+  ],
+  "know": "The PS Vita build is experimental",
+  "reviewed": "2027-01-02"
+}

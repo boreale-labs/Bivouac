@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "civswitchfs-kaihen-split",
+  "name": "CivSwitchFS-Kaihen-Split",
+  "summary": "Starts kaiHEN through Civilization VII, with its payload loaded from the SD card",
+  "repository": {
+    "id": 1494171234,
+    "name": "LananaHWP/CivSwitchFS-Kaihen-Split"
+  },
+  "reviewed": "2027-01-02",
+  "category": "system",
+  "consoles": [
+    "switch2"
+  ],
+  "missing": [
+    "The split chain is still under test"
+  ],
+  "quote": "**Status:** the split chain is still under test.",
+  "source": "https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split/blob/5fb0a926c53d9d6b991ab9007c5ca4f4cb7f54a4/README.md?plain=1#L13",
+  "know": "Its author says the risk of a failed exploit wave is not zero"
+}

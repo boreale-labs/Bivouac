@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nx2phone",
+  "name": "NX2Phone",
+  "summary": "Android 17 (LineageOS) as an app on the Switch 2",
+  "category": "system",
+  "repository": {
+    "id": 1518752280,
+    "name": "EreCore/NX2Phone"
+  },
+  "purposes": [
+    "android-games"
+  ],
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NX2Phone-*.zip"
+    }
+  ],
+  "needs": "Homebrew started through a game (only Mario Kart World tested), and 8 GB free on the SD card",
+  "know": "Apps needing Google Play Services do not run. Do not use it for banking or passwords",
+  "shots": [
+    "docs/images/console-home.jpg",
+    "docs/images/fdroid.png"
+  ],
+  "reviewed": "2027-01-02"
+}

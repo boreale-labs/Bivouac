@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "audioswitch",
+  "name": "AudioSwitch",
+  "summary": "Changes the audio output from an overlay, so the speakers work while docked",
+  "category": "overlays",
+  "purposes": [
+    "volume"
+  ],
+  "repository": {
+    "id": 1518237149,
+    "name": "mrissaoussama/AudioSwitch"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "AudioSwitch-*-switch2.zip"
+    },
+    {
+      "console": "switch",
+      "file": "AudioSwitch-*-switch1.zip"
+    }
+  ],
+  "needs": "Ultrahand, and kaiHEN on a Switch 2",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "quote": "You need [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay).",
+      "source": "https://github.com/mrissaoussama/AudioSwitch/blob/4073db1c0ee6159b5e3ce96b99f4c9b470d44397/README.md?plain=1#L13"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

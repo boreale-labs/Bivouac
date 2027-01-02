@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "cutemanga-nx2",
+  "name": "CuteManga NX2",
+  "summary": "Reader for the manga and comics on the SD card, for the Switch 2",
+  "category": "media",
+  "purposes": [
+    "book-reader"
+  ],
+  "repository": {
+    "id": 1490995615,
+    "name": "MIKIDIGMON/CuteManga-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "CuteManga.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Use only English letters and numbers in folder names",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "cutemanga"
+      ],
+      "adds": "Runs on the Switch 2, with touch gestures and a settings screen",
+      "quote": "Port CuteManga to Switch 2 (libounce) with custom controls, touch gestures, and settings",
+      "source": "https://github.com/MIKIDIGMON/CuteManga-nx2/commit/e49ddeb74a908e0726e47c5c7f8e811f03b486e9"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

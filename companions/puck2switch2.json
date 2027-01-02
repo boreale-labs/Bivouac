@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "puck2switch2",
+  "name": "Puck2Switch2",
+  "summary": "Makes a Steam Controller 2 act as a Switch 2 Pro Controller through an ESP32-S3 board",
+  "category": "controllers",
+  "repository": {
+    "id": 1450096027,
+    "name": "StonedModder/Puck2Switch2"
+  },
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "Puck2Switch2-v*-full.bin"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "An ESP32-S3 board and a Steam Controller 2",
+  "reviewed": "2027-01-02"
+}

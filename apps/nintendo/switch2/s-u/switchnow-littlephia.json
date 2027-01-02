@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "switchnow-littlephia",
+  "name": "SwitchNOW (hardware decode fix)",
+  "summary": "GeForce NOW client with hardware video decoding fixed on Switch 2",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1495660996,
+    "name": "LittlePhia/Switch2NOW"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SwitchNOW-switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a GeForce NOW account",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "switch2now"
+      ],
+      "adds": "Fixes hardware video decoding and the 1080p picture on Switch 2",
+      "quote": "fix(switch2): GSV1 hardware decode, 1080p viewport, and low-latency tuning",
+      "source": "https://github.com/LittlePhia/Switch2NOW/commit/4c2e863c1ecfe91b8fdb1a3d81754edeb07b3205"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/screenshots/game-details.jpg",
+    "docs/screenshots/session-launch.jpg"
+  ]
+}

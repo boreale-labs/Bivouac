@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "kaihen-ftpd-control",
+  "name": "kaiHEN FTPD + Control",
+  "summary": "Background FTP server for the SD card, with an app that turns it on and off",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1465468878,
+    "name": "AlvaroEPena/kaihen-ftpd-plugin"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ftpd-control.nro"
+    }
+  ],
+  "needs": "kaiHEN, and ftpd.nso from the same release in /kaihen/plugins/",
+  "know": "No password: any user name is accepted. Use it only on a network you trust.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaihen-ftpd-plugin"
+      ],
+      "adds": "An app that turns the FTP server on and off and sets whether it starts with kaiHEN",
+      "quote": "Fork of [NerdsMcGee/kaihen-ftpd-plugin](https://github.com/NerdsMcGee/kaihen-ftpd-plugin), adding a native Switch 2 app for live FTP control.",
+      "source": "https://github.com/AlvaroEPena/kaihen-ftpd-plugin/blob/f6fac242c700e37f647cd81c16a149c2852b1525/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "swordigo-nx",
+  "name": "Swordigo",
+  "summary": "Runs the Android version of Swordigo, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1268809176,
+    "name": "NaGaa95/swordigo_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "swordigo_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "swordigo_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.4.12; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "kaihen-civ7",
+  "name": "kaiHEN for Civilization VII",
+  "summary": "Fork of kaiHEN that lets nx2-flow run Switch 2 games inside Civilization VII",
+  "category": "system",
+  "purposes": [
+    "custom-firmware",
+    "homebrew-enabler"
+  ],
+  "repository": {
+    "id": 1480761185,
+    "name": "superzeldalink/kaihen"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiHEN-*-civ7-*.zip"
+    }
+  ],
+  "unlocks": true,
+  "warns": [
+    "copies"
+  ],
+  "needs": "Civilization VII, and the author's fork of nx2-flow",
+  "know": "Tried on one console. A malicious homebrew could write to the system storage and brick it.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "kaiHEN (SeanHeuc)",
+        "url": "https://github.com/SeanHeuc/kaihen"
+      },
+      "adds": "Hosts Switch 2 games inside Civilization VII started holding R",
+      "quote": "This is a fork of [SeanHeuc/kaihen](https://github.com/SeanHeuc/kaihen),",
+      "source": "https://github.com/superzeldalink/kaihen/blob/ccd7d7e5a0e27a120378b866ca3cc4d9b9c4c08d/README.md?plain=1#L28"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

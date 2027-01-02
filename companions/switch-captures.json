@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch-captures",
+  "name": "Switch Captures",
+  "summary": "Copies screenshots and videos from a Switch 2 to a Mac over USB",
+  "category": "media",
+  "repository": {
+    "id": 1462612925,
+    "name": "overvalidated/switch2_captures"
+  },
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "Switch-Captures.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "macOS 14 or later and a USB data cable",
+  "reviewed": "2027-01-02"
+}

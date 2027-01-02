@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "kaidump-system",
+  "name": "KaiDump with system export",
+  "summary": "KaiDump fork that also exports the console's system programs and data",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1502408626,
+    "name": "Nm12-GH/KaiDump"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiDump.nro"
+    }
+  ],
+  "needs": "kaiHEN 20261117b or newer",
+  "know": "Experimental, says its author",
+  "warns": [
+    "firmware"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaidump"
+      ],
+      "adds": "Exports system programs and system data to the SD card",
+      "quote": "## System title export (experimental fork)",
+      "source": "https://github.com/Nm12-GH/KaiDump/blob/27564f9afffd1170267bc74b3771190564f7b3f9/README.md?plain=1#L11"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

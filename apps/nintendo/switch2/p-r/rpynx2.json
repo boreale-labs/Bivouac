@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "rpynx2",
+  "name": "rpynx2",
+  "summary": "Plays DRM-free Ren'Py visual novels on the Switch 2, from your own files",
+  "category": "games",
+  "purposes": [
+    "visual-novels"
+  ],
+  "repository": {
+    "id": 1481191881,
+    "name": "bloodrelatedgirlfriend/rpynx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "renpy-loader.nro"
+    }
+  ],
+  "needs": "kaiHEN, renpy-runtime.nro from the same release, and your own DRM-free Ren'Py games",
+  "know": "Experimental. Hold R while opening a Switch 2 game to start it with full memory.",
+  "logo": false,
+  "reviewed": "2027-01-02"
+}

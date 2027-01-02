@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ff3-3d-nx",
+  "name": "Final Fantasy III 3D",
+  "summary": "Runs the Android version of Final Fantasy III 3D, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1273872883,
+    "name": "NaGaa95/ff3_3d_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ff3_3d_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "ff3_3d_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 2.0.6; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

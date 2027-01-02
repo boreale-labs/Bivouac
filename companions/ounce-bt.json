@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ounce-bt",
+  "name": "Ounce-bt",
+  "summary": "Controls Windows and Linux with a Nintendo Switch controller over Bluetooth",
+  "category": "controllers",
+  "repository": {
+    "id": 1127541681,
+    "name": "jchu634/Ounce-bt"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Ounce-bt-windows-x64-standalone.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Ounce-bt-0.3.2-linux-x86_64.zip"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "needs": "A USB Bluetooth adapter with a RTL8761B chipset",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switch2-ethernet-offline",
+  "name": "Switch 2 Offline Ethernet",
+  "summary": "Makes a wired PC answer the Switch 2's connection test, with no internet",
+  "category": "network",
+  "repository": {
+    "id": 1455523685,
+    "name": "fernando-granco/switch2-ethernet-offline"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "switch2-offline-cli-*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A PC with a wired Ethernet port to the console",
+  "reviewed": "2027-01-02"
+}

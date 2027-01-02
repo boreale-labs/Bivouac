@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "fulldex",
+  "name": "FullDex",
+  "summary": "Plays Pokémon DS, Game Boy Advance and 3DS games from the user's own ROMs",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds",
+    "emulator-game-boy",
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1496321961,
+    "name": "InoriAizawa/fulldex_switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "pokemon-ds-wide-all-switch2.zip"
+    },
+    {
+      "console": "switch",
+      "file": "pokemon-ds-wide-all-switch.zip"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2, and your own ROMs",
+  "warns": [
+    "copies",
+    "fetches"
+  ],
+  "know": "A prerelease: 3DS support is in beta",
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/screenshots/black2-black-kyurem-battle.jpg",
+    "docs/screenshots/settings-page.png"
+  ]
+}

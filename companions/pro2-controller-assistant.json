@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pro2-controller-assistant",
+  "name": "PRO2 Controller Assistant",
+  "summary": "Uses a Switch 2 Pro or original Switch Pro controller on Windows, as Xbox or PS5",
+  "category": "controllers",
+  "repository": {
+    "id": 1249207698,
+    "name": "LeonChrome/XinHeLianSheng-Pro2-Bridge"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "PRO2ControllerAssistant-v4.6.0-win-x64.exe"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "reviewed": "2027-01-02"
+}

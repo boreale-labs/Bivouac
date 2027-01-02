@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "versionforge-hellmew",
+  "name": "VersionForge NSP",
+  "summary": "VersionForge that also saves updates, DLC and base games as NSP files",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1509945208,
+    "name": "hellmew/VersionForge"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "VersionForge_*_NSP_Dump_Install.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "versionforge"
+      ],
+      "adds": "Saves updates, DLC and base games to the SD card as NSP files",
+      "quote": "Add \"Save update to SD card (.nsp)\" action",
+      "source": "https://github.com/hellmew/VersionForge/commit/43739b9bf4387ea02768e6e183b42b650fb94788"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/screenshots/home.png",
+    "docs/screenshots/confirm.png",
+    "docs/screenshots/done.png"
+  ]
+}

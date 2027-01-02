@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switify-switch2",
+  "name": "Switify S2",
+  "summary": "Spotify client with an Ultrahand overlay and background playback",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1517598631,
+    "name": "JJTapiaXX/Switify-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Switify-Switch2-Bundle-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN, Spotify Premium, and Ultrahand for the overlay",
+  "reviewed": "2027-01-02",
+  "shots": [
+    "images/switch2/nro-now-playing.png",
+    "images/switch2/ultrahand-overlay.png"
+  ]
+}

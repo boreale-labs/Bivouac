@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "nx2-station",
+  "name": "NX2 Station",
+  "summary": "Runs local DNS and HTTP servers on a computer that answer the console's connection checks",
+  "category": "network",
+  "repository": {
+    "id": 1485910830,
+    "name": "TeslaFr/Nx2Station"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nx2-station-v*-windows-x86_64.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "nx2-station-v*-macos-*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "nx2-station-v*-linux-*.tar.gz"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "needs": "A computer on the same local network as the console",
+  "know": "Its built-in scripts download and run third-party code, exploits included, on the computer",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

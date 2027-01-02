@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ounce-dash",
+  "name": "Ounce Dash",
+  "summary": "Fan-made engine that plays Geometry Dash levels from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1470730220,
+    "name": "Organisation2-0/ounce-dash"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounce-dash.nro"
+    }
+  ],
+  "purposes": [
+    "platform-game",
+    "rhythm-game"
+  ],
+  "needs": "kaiHEN, and your own Steam copy of Geometry Dash, copied with the project's script",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "lswtcs-x360-switch2",
+  "name": "LEGO Star Wars (Xbox 360) for Switch 2",
+  "summary": "Plays LEGO Star Wars: The Complete Saga with its own code rebuilt, from your own Xbox 360 files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1517221207,
+    "name": "BobiderBob/lswtcs-nx"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "lswtcs-v*-switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own Xbox 360 copy of LEGO Star Wars: The Complete Saga (USA/Europe, Rev 1)",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "lswtcs-x360-nx"
+      ],
+      "quote": "**Unofficial Switch 2 builds.** This fork publishes native Switch 2 releases",
+      "source": "https://github.com/BobiderBob/lswtcs-nx/blob/d4ed25ee7ee6bb5a49ff5d7f0447f4d75df87160/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

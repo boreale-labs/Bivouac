@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ouncedonut",
+  "name": "ouncedonut",
+  "summary": "Draws a spinning ASCII donut, with music",
+  "category": "media",
+  "repository": {
+    "id": 1457099965,
+    "name": "Rix565/ouncedonut"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Donut.nro"
+    }
+  ],
+  "purposes": [
+    "demo"
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

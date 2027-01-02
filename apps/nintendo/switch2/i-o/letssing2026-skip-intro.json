@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "letssing2026-skip-intro",
+  "name": "Let's Sing 2026: random song, skip intro and ending",
+  "summary": "Adds random song pick, skip intro and skip ending to Let's Sing 2026 on Switch 2",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1442486313,
+    "name": "leleletus/letssing2026-skip-intro"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "letssing2026_mod_v11_switch2_nx2flow.zip"
+    }
+  ],
+  "needs": "nx2-flow, and your own copy of Let's Sing 2026 update v131072",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "stepmania-nx2",
+  "name": "STEPMANIA-NX2",
+  "summary": "StepMania 5.1 with USB dance pads",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1518205455,
+    "name": "fernandocrl/STEPMANIA-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "STEPMANIA-NX2-?.?.zip"
+    }
+  ],
+  "needs": "kaiHEN, StepMania for PC and your own songs",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "stepmania-nx"
+      ],
+      "quote": "[stepmania-nx](https://github.com/retronx-team/stepmania-nx), which this port is based on.",
+      "source": "https://github.com/fernandocrl/STEPMANIA-NX2/blob/2da74dbc88e9cb8cce8bd78400c71662195fe742/README.md?plain=1#L13"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

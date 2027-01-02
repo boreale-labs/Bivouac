@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "retro-online",
+  "name": "Retro Online",
+  "summary": "Emulator frontend for 14 systems, with a cover library, save states and netplay",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "emulator-nes",
+    "emulator-snes",
+    "emulator-mega-drive",
+    "emulator-n64",
+    "emulator-saturn",
+    "emulator-virtual-boy"
+  ],
+  "repository": {
+    "id": 1517281162,
+    "name": "Badger-projects/Retro-Online"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "retro-online-v*-switch2.nro"
+    },
+    {
+      "console": "switch",
+      "file": "retro-online-v*-switch1.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2; Dolphin NX for GameCube games",
+  "shots": [
+    "docs/screenshots/biblioteca-gamecube.png"
+  ],
+  "reviewed": "2027-01-02"
+}

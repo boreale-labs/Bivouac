@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "link-together-with-all",
+  "name": "Link Together With All",
+  "summary": "Trades Pokémon between a GBA emulator on Android and a Switch 2, over local wireless",
+  "category": "network",
+  "repository": {
+    "id": 1510201984,
+    "name": "NafixWang/link-together-with-all"
+  },
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "mGBA-LDN-android-*-zh-CN-*.apk"
+    },
+    {
+      "runs_on": "board",
+      "file": "Link-Together-With-All-*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "An ESP32-S3 board, and your own Pokémon FireRed, LeafGreen or Emerald",
+  "know": "Made for the AYANEO KONKR Pocket ADVANCE. The app and guides are in Chinese",
+  "reviewed": "2027-01-02"
+}

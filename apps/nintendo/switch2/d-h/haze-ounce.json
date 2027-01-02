@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "haze-ounce",
+  "name": "haze-ounce",
+  "summary": "Haze, Atmosphère's USB file transfer (MTP), built for the Switch 2",
+  "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1521078524,
+    "name": "jcjordyn130/haze-ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "haze-ounce.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

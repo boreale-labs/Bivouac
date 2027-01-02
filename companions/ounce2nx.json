@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ounce2nx",
+  "name": "Ounce2NX",
+  "summary": "Runs Switch 2 games natively on a Switch 1, from your own game dumps",
+  "category": "games",
+  "repository": {
+    "id": 1515876117,
+    "name": "gonplop/Ounce2NX-MacOS-x64"
+  },
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "Ounce2NX-macos-x86_64-beta.zip"
+    },
+    {
+      "runs_on": "windows",
+      "file": "Ounce2NX-windows-x86_64.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "Ounce2NX-x86_64.AppImage"
+    }
+  ],
+  "serves": [
+    "switch"
+  ],
+  "needs": "Your own Switch 2 game dumps and your console's keys",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

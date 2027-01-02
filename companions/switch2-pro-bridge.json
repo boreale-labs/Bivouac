@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switch2-pro-bridge",
+  "name": "Switch2ProBridge",
+  "summary": "Uses a Switch 2 Pro Controller on Windows over Bluetooth or USB, as an Xbox 360 pad",
+  "category": "controllers",
+  "repository": {
+    "id": 1480931169,
+    "name": "FirstRunY/Switch2ProBridge"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Switch2ProBridge-win-x64-en.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "reviewed": "2027-01-02"
+}

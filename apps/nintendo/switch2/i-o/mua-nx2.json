@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mua-nx2",
+  "name": "MUA-NX2",
+  "summary": "Runs the 2016 PC version of Marvel: Ultimate Alliance on the Switch 2, from your own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1521068555,
+    "name": "fernandocrl/MUA-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "MUA-NX2-*[0-9].zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own 2016 PC copy of Marvel: Ultimate Alliance that starts without the Steam client",
+  "warns": [
+    "game"
+  ],
+  "know": "A prerelease: much of the game has not been tried. An unmodified Steam install is not expected to start.",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "nx2-cheat",
+  "name": "NX2-Cheat",
+  "summary": "Ultrahand overlay that applies and makes cheats in a running Switch 2 game",
+  "category": "overlays",
+  "purposes": [
+    "cheats",
+    "memory-editor"
+  ],
+  "repository": {
+    "id": 1519077985,
+    "name": "yunwo-newbee/NX2-Cheat"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NX2-Cheat-*.zip"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 and Ultrahand",
+  "know": "The v1.2.0 zip only updates v1.1.1 or later: the plugin comes from an earlier release. 64-bit games only.",
+  "reviewed": "2027-01-02"
+}

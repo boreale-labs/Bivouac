@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "layton3-nx",
+  "name": "Professor Layton: Lost Future HD",
+  "summary": "Runs the Android version of Professor Layton: Lost Future HD, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "puzzle-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1269534198,
+    "name": "NaGaa95/layton3_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "layton3_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "layton3_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.0.3; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

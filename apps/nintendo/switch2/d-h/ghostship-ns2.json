@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "ghostship-ns2",
+  "name": "Ghostship for Switch 2",
+  "summary": "Runs Super Mario 64 natively from your own ROM",
+  "category": "games",
+  "repository": {
+    "id": 1511322709,
+    "name": "Pyro1992/ghostship-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SuperMario64-Switch2-*.zip"
+    }
+  ],
+  "purposes": [
+    "platform-game"
+  ],
+  "needs": "kaiHEN, your own US or Japanese ROM and Ghostship 3.0.0 on a computer",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Ghostship",
+        "url": "https://github.com/HarbourMasters/Ghostship"
+      },
+      "quote": "A native Switch 2 homebrew version of [Ghostship](https://github.com/HarbourMasters/Ghostship)",
+      "source": "https://github.com/Pyro1992/ghostship-switch2/blob/4800ec98194ecff389c0d92b4199eaacbf519e1b/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "ouncecake-kaihen-full",
+  "name": "OunceCake (full fork)",
+  "summary": "Copies the files of installed Switch 2 games, updates and DLC to the SD card",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1477274715,
+    "name": "xiangpenpendexiaoye/OunceCake-kaiHEN-full"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncecake-card.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "keys"
+  ],
+  "know": "Experimental: read dump.log after a first run. Digital titles depend on the console handing out their key.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "OunceCake-kaiHEN",
+        "url": "https://github.com/P529/OunceCake-kaiHEN"
+      },
+      "adds": "Dumps updates and DLC besides the base game, with a Chinese interface",
+      "quote": "[OunceCake-kaiHEN](https://github.com/P529/OunceCake-kaiHEN) by P529: the kaiHEN",
+      "source": "https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/blob/aa902e3de1668d77287000a838c53da434fc7432/README.md?plain=1#L55"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/screenshots/en-1-title.png",
+    "docs/screenshots/en-2-scope.png",
+    "docs/screenshots/en-3-copying.png"
+  ]
+}

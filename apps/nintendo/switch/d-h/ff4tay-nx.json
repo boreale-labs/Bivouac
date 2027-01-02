@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ff4tay-nx",
+  "name": "Final Fantasy IV: The After Years",
+  "summary": "Runs the Android version of Final Fantasy IV: The After Years, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1271612885,
+    "name": "NaGaa95/ff4tay_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ff4tay_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "ff4tay_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.0.13; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

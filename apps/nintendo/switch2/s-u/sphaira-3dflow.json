@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "sphaira-3dflow",
+  "name": "Sphaira 3DFlow",
+  "summary": "Sphaira homebrew menu with a 3D tab for games and emulators, and play statistics",
+  "category": "launchers",
+  "repository": {
+    "id": 1514267766,
+    "name": "Pyro1992/sphaira-3DFlow-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sphaira.nro"
+    }
+  ],
+  "purposes": [
+    "homebrew-menu",
+    "game-picker",
+    "file-manager"
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "fetches"
+  ],
+  "know": "Online picture search is on by default and sends the names of the marked programs to Steam",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "sphaira"
+      ],
+      "quote": "**Games & Emulators** tab: ports and emulators get a 3D cover flow of their own",
+      "source": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/blob/faad983e02987c84fc4642a91e3d7f6bc69a0a76/README.md?plain=1#L4",
+      "adds": "A Games & Emulators tab with 3D covers and play statistics"
+    }
+  ],
+  "shots": [
+    "assets/screenshots/games_flow.jpg",
+    "assets/screenshots/statistics.jpg"
+  ],
+  "reviewed": "2027-01-02"
+}

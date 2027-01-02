@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "switch2-language-experiment",
+  "name": "Switch 2 language experiment",
+  "summary": "Changes the Switch 2's system language from a PC, based on ns2jb",
+  "category": "system",
+  "repository": {
+    "id": 1450952960,
+    "name": "hrvtuirvw/switch2-language-experiment"
+  },
+  "consoles": [
+    "switch2"
+  ],
+  "works": [
+    "Writes a language setting and reads it back on real consoles, per its own evidence log"
+  ],
+  "missing": [
+    "A safe release: its author calls it an experimental prerelease, recovered by hand"
+  ],
+  "quote": "EXPERIMENTAL ALL-IN-ONE SOURCE PRERELEASE.",
+  "source": "https://github.com/hrvtuirvw/switch2-language-experiment/blob/2c9b399632b333304c226755518c3fa515393039/STATUS.txt",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fc27-switch2-60fps",
+  "name": "EA SPORTS FC 27 - 60 FPS patch",
+  "summary": "Unlocks 60 FPS in EA SPORTS FC 27 gameplay on Switch 2",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1517564826,
+    "name": "GabrielDZN/fc27-switch2-60fps"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "FC27-Switch2-60fps.zip"
+    }
+  ],
+  "needs": "kaiHEN or SeedSwap, and your own EA SPORTS FC 27 v1.8f.d0b6 dump",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

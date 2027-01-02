@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "demons-souls-nx2",
+  "name": "Demon's Souls NX2",
+  "summary": "Plays Demon's Souls on the Switch 2 with its own code rebuilt, from the user's own disc",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1518106377,
+    "name": "345688646789-ui/demons-souls-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "demons_souls_nx2_*.nro"
+    }
+  ],
+  "needs": "kaiHEN, and your own European PS3 disc of Demon's Souls (BLES00932, version 01.00), with its executable decrypted",
+  "warns": [
+    "game"
+  ],
+  "know": "Alpha: its author reports an unstable frame rate, about 25 to 36 FPS in handheld",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "demons-souls-recomp",
+        "url": "https://github.com/timboat/demons-souls-recomp"
+      },
+      "quote": "Unofficial Nintendo Switch 2 homebrew port of *Demon's Souls* (PlayStation 3, 2009), based on",
+      "source": "https://github.com/345688646789-ui/demons-souls-nx2/blob/0bdc6432bd207e0a238b81fbb116568d07510130/README.md?plain=1#L24"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

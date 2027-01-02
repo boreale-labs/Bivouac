@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "wolf4sdl-switch2",
+  "name": "Wolf4SDL for Switch 2",
+  "summary": "Plays Wolfenstein 3D on the Switch 2 with dual sticks, from your own game files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1469551012,
+    "name": "Cerebral-Context/Wolf4SDL-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Wolf3d.nro"
+    }
+  ],
+  "needs": "kaiHEN, and your own Wolfenstein 3D data (full v1.4)",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental release",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "wolf4sdl-switch"
+      ],
+      "quote": "based on Wolf4SDL and Keeganator's original Nintendo Switch port.",
+      "source": "https://github.com/Cerebral-Context/Wolf4SDL-Switch2/blob/3ec5d62f1608f27efa5b0fee4d290910542896ce/README.md?plain=1#L4"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "screen1.jpg",
+    "screen2.jpg",
+    "screen3.jpg"
+  ]
+}

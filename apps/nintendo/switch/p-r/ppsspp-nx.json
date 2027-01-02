@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ppsspp-nx",
+  "name": "PPSSPP NX",
+  "summary": "PSP emulator for the Switch and the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1373588072,
+    "name": "NaGaa95/ppsspp-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "PPSSPP.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "PPSSPP-NX2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "warns": [
+    "firmware"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "PPSSPP",
+        "url": "https://github.com/hrydgard/ppsspp"
+      },
+      "quote": "This fork runs PPSSPP on the Nintendo Switch and the Nintendo Switch 2 (kaiHEN).",
+      "source": "https://github.com/NaGaa95/ppsspp-nx/blob/79087689c93416bde1430bf021a87a81fa3777f4/README.md?plain=1#L33"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "linkpc-nx2",
+  "name": "LinkPC NX2",
+  "summary": "Receives game folders sent from a PC for GameNativePC NX2, with an FTP server",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1517525374,
+    "name": "MEGASLAVMAN/LinkPC-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "LinkPC.nro"
+    }
+  ],
+  "needs": "kaiHEN, and DropLink on a PC",
+  "know": "Local network only: traffic is not encrypted",
+  "relations": [
+    {
+      "kind": "works_with",
+      "to": [
+        "gamenativepc-nx2"
+      ],
+      "quote": "Companion tools for [GameNativePC NX2](https://github.com/MEGASLAVMAN/GameNativePC-NX2)",
+      "source": "https://github.com/MEGASLAVMAN/LinkPC-NX2/blob/30f206ffca92cd6f70984cd71799507ad6737d9c/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

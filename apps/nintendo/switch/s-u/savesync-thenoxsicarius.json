@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "savesync-thenoxsicarius",
+  "name": "SaveSync",
+  "summary": "Keeps game saves in sync between your consoles through a hub on your own network",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1502530291,
+    "name": "TheNoxsicarius/savesync"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "SaveSync-Switch1-*.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "SaveSync-Switch2-*.zip"
+    }
+  ],
+  "needs": "Its hub on a PC or NAS; Atmosphère on a Switch, kaiHEN on a Switch 2",
+  "know": "The hub speaks plain HTTP: keep it on your home network or a VPN.",
+  "reviewed": "2027-01-02"
+}

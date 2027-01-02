@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "easycon-esp-wroom-32",
+  "name": "EasyCon ESP-WROOM-32",
+  "summary": "Makes an ESP32 board act as a Pro Controller driven by EasyCon on a computer",
+  "category": "controllers",
+  "repository": {
+    "id": 1504187274,
+    "name": "QQQtsamle/EasyCon-ESP-WROOM-32-Firmware-Ecosystem"
+  },
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "esp32-wroom-EasyCon-USB-flasher-v*.zip"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "needs": "An ESP-WROOM-32 board and EasyCon on a computer",
+  "reviewed": "2027-01-02"
+}

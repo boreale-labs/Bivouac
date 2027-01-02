@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "sw2-nro-forwarder",
+  "name": "SW2 NRO Forwarder",
+  "summary": "Puts .nro homebrew on the Switch 2 HOME menu as forwarders",
+  "category": "launchers",
+  "purposes": [
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1484564255,
+    "name": "ImDella/sw2-nro-forwarder"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2-nro-forwarder.nro"
+    }
+  ],
+  "needs": "kaiHEN 20261201.1, SeedSwap and your console's prod.keys",
+  "warns": [
+    "keys"
+  ],
+  "shots": [
+    "images/nro_ui.jpg"
+  ],
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "Installing its titles can brick the console, and can get it banned if it goes online",
+      "protect": "Keep the console offline and back up your saves",
+      "quote": "Potential bricks can happen.",
+      "source": "https://github.com/ImDella/sw2-nro-forwarder/blob/cf3ae0958689d038df9c6b1d44b41e5bf489689e/README.md?plain=1#L6",
+      "date": "2027-01-02"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

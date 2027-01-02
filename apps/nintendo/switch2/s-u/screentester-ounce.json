@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "screentester-ounce",
+  "name": "ScreenTester-Ounce",
+  "summary": "Fills the Switch 2 screen with colours to find dead or stuck pixels",
+  "category": "system",
+  "purposes": [
+    "screen-test"
+  ],
+  "repository": {
+    "id": 1458124163,
+    "name": "syboxez/ScreenTester-Ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ScreenTester-Ounce.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Its rapid colour cycle flashes the screen.",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "super-file-bros",
+  "name": "Super File Bros.",
+  "summary": "Browses a Switch 2 and its SD card from a computer and transfers files",
+  "category": "files",
+  "repository": {
+    "id": 1439948386,
+    "name": "byizmysh/super-file-bros"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "super-file-bros-*-windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "super-file-bros-*-macos.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "super-file-bros-*-linux.tar.gz"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "An FS RPC session held by ns2jb2, ns2jb or IZ2S Platform",
+  "know": "Folder deletion is permanent: back up important data first",
+  "reviewed": "2027-01-02"
+}

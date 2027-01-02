@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "mua2-nx2",
+  "name": "MUA2-NX2",
+  "summary": "Plays the 2016 PC version of Marvel: Ultimate Alliance 2 from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1521098943,
+    "name": "fernandocrl/MUA2-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "MUA2-NX2-?.?.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own copy of the 2016 PC version of Marvel: Ultimate Alliance 2",
+  "warns": [
+    "game"
+  ],
+  "know": "A prerelease: most of the game is untried, and an unmodified Steam install is not expected to start",
+  "reviewed": "2027-01-02"
+}

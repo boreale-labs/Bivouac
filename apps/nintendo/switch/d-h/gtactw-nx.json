@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "gtactw-nx",
+  "name": "GTA: Chinatown Wars",
+  "summary": "Runs the Android version of Grand Theft Auto: Chinatown Wars, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1265650124,
+    "name": "NaGaa95/gtactw_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gtactw_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "gtactw_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 4.4.243; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

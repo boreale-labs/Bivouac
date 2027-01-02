@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openscreamer-rally",
+  "name": "OpenScreamer Rally",
+  "summary": "Runs Screamer 2 and Screamer Rally from your own copy, with 3D drawn by the GPU",
+  "category": "games",
+  "repository": {
+    "id": 1517204681,
+    "name": "Paskale84/openscreamer-rally-switch2-kit"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "openscreamer-rally.nro"
+    }
+  ],
+  "purposes": [
+    "racing-game"
+  ],
+  "needs": "kaiHEN, and your own copy of Screamer 2 or Screamer Rally",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "versionforge-jasdhfafdsf",
+  "name": "VersionForge (DLC and games)",
+  "summary": "VersionForge that also installs DLC and games from the SD card",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1486444518,
+    "name": "jasdhfafdsf-web/VersionForge"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "VersionForge.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "versionforge"
+      ],
+      "adds": "Installs updates, DLC and games from files on the SD card, and saves DLC",
+      "quote": "VersionForge 2.6.0: DLC, games, deleted games and step-by-step help",
+      "source": "https://github.com/jasdhfafdsf-web/VersionForge/commit/2951cf70f446f3db60fa6a5e1ff991d8bbdc2407"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/screenshots/home.png",
+    "docs/screenshots/confirm.png",
+    "docs/screenshots/done.png"
+  ]
+}

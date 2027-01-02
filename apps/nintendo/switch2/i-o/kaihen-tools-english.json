@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "kaihen-tools-english",
+  "name": "kaiHEN Tools (English)",
+  "summary": "Turns kaiHEN plugins on and off from an overlay menu, in English",
+  "category": "overlays",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1521102221,
+    "name": "DaanVanHorssen/kaihen-tools-english"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-tools.ovl"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 and Ultrahand for Switch 2",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaihen-tools"
+      ],
+      "adds": "An English interface",
+      "quote": "English fork of Pyro1992/kaihen-tools 0.2.3, whose UI is in German.",
+      "source": "https://github.com/DaanVanHorssen/kaihen-tools-english/blob/154e108a01a8adcf47540903cb90767f9f95023d/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

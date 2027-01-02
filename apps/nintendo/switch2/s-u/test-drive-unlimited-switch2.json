@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "test-drive-unlimited-switch2",
+  "name": "Test Drive Unlimited",
+  "summary": "Plays Test Drive Unlimited on the Switch 2 from your own PC copy, offline",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1490443981,
+    "name": "Stef-ZT/nx2-testdriveunlimited"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "tdu.nro"
+    }
+  ],
+  "needs": "kaiHEN, your own PC copy updated to 1.66A, and its CD key",
+  "warns": [
+    "game"
+  ],
+  "know": "Beta. Built for one exact TestDriveUnlimited.exe; about 8 GB on the SD card.",
+  "reviewed": "2027-01-02"
+}

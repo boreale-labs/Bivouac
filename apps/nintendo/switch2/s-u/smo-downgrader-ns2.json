@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "smo-downgrader-ns2",
+  "name": "SMO-Downgrader NS2",
+  "summary": "Installs Super Mario Odyssey 1.0.0 for kaiHEN from your own cartridge",
+  "category": "mods",
+  "repository": {
+    "id": 1467086858,
+    "name": "onijuiku-rgb/SMO-Downgrader-NS2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "smo-downgrader-ns2.nro"
+    }
+  ],
+  "purposes": [
+    "game-patches"
+  ],
+  "needs": "kaiHEN, your own Super Mario Odyssey cartridge and an exFAT card with 6 GB free",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

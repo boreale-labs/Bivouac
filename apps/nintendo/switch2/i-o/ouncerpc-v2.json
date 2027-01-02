@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "ouncerpc-v2",
+  "name": "OunceRPC V2",
+  "summary": "Shows the game played on the Switch 2 as your Discord activity",
+  "category": "network",
+  "repository": {
+    "id": 1521176259,
+    "name": "DaanVanHorssen/ouncerpc-v2"
+  },
+  "purposes": [
+    "discord-status"
+  ],
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncerpc-v2.zip"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0, and a computer with Discord on the same home network",
+  "know": "Its main install method patches the Discord app with Vencord",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ouncerpc"
+      ],
+      "adds": "Works on kaiHEN 1.0.0, with a Vencord plugin and auto-repair",
+      "quote": "The original OunceRPC stopped working on kaiHEN 1.0.0. This version fixes it and puts everything in one download.",
+      "source": "https://github.com/DaanVanHorssen/ouncerpc-v2/blob/fde3d8156814daf5ad7bfe686dc3b4e739497717/README.md?plain=1#L9"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

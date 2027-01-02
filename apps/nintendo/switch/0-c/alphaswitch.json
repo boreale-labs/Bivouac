@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "alphaswitch",
+  "name": "AlphaSwitch",
+  "summary": "A remake of Minecraft Java Alpha 1.1.2 that ships no Mojang content",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1433512722,
+    "name": "Grisu-FTP/AlphaSwitch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "AlphaSwitchR*.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "AlphaSwitch2R*.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "know": "Textures and sounds are optional and supplied by the player",
+  "reviewed": "2027-01-02"
+}

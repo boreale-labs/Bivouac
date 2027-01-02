@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "infam2-ounce",
+  "name": "Infam2-Ounce",
+  "summary": "Rebuilds inFAMOUS 2 as a native Switch 2 homebrew, built on your PC",
+  "category": "games",
+  "repository": {
+    "id": 1520011082,
+    "name": "GabrielDZN/Infam2-Ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Infam2-Ounce-Setup.zip"
+    }
+  ],
+  "needs": "A Switch 2 with kaiHEN, a Windows PC to build it, and your own copy of inFAMOUS 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/shots/hero.jpg",
+    "docs/shots/fight-charger.jpg",
+    "docs/shots/cathedral-battery.jpg"
+  ]
+}

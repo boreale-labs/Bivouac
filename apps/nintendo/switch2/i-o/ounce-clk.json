@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ounce-clk",
+  "name": "Ounce-clk",
+  "summary": "Sets the CPU, GPU and memory clocks and the fan for each game",
+  "category": "overlays",
+  "purposes": [
+    "clocks",
+    "fan-control"
+  ],
+  "repository": {
+    "id": 1520037913,
+    "name": "NaGaa95/Ounce-clk"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Ounce-clk-*.zip"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 or later and Ultrahand 2.7.0 or later",
+  "know": "Do not use it with another plugin that changes the clocks",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "sys-clk"
+      ],
+      "quote": "based on [sys-clk](https://github.com/retronx-team/sys-clk).",
+      "source": "https://github.com/NaGaa95/Ounce-clk/blob/97fb25f386d485eef98a0fc26f99b88976cf1ec0/README.md?plain=1#L5"
+    }
+  ],
+  "shots": [
+    "images/profile.png",
+    "images/governor.png"
+  ],
+  "reviewed": "2027-01-02"
+}
