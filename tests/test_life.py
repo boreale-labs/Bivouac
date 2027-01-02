@@ -91,6 +91,10 @@ class Pictures(unittest.TestCase):
         self.assertIsNone(self.make({"logo": False}, self.red))
         self.assertIsNone(self.make({}, b"\xff\xd8 no picture"))
 
+    def test_captures_without_a_license_but_no_icon(self):
+        made = self.make({"shots": ["a.png"]}, self.red, answer=self.red, license=None)
+        self.assertEqual((made["icon"], len(made["shots"])), (None, 1))
+
     def test_the_last_run_s_when_it_cannot_be_read_today(self):
         made = self.make({"shots": ["a.png"]}, self.red, answer=self.red, out=self.last)
         self.assertEqual(self.make({"shots": ["a.png"]}, None, made), made)
