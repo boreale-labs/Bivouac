@@ -44,7 +44,7 @@ def facts(app: dict) -> dict:
                          for console, name in CONSOLES.items() if (versions := current(app, console))]}
 
 
-def block(app: dict, catalog: dict) -> str:
+def block(app: dict, catalog: dict, home: str) -> str:
     """The block, hidden until the answers are read and there is somewhere to answer. sheet.js puts it with the card that
     leads to the file: beside the sheet on a wide screen, after what it does on a narrow one."""
     words = "".join(f'<span data-w="{key}">{catalog[f"works_{key}"]}</span>' for key in WORDS)
@@ -55,4 +55,4 @@ def block(app: dict, catalog: dict) -> str:
            f'<form class="wk-form" data-new="{link(new_report(app))}" data-said="{text(json.dumps(answers(), ensure_ascii=False, separators=(",", ":")))}"></form></details></div>')
     return (f'<div class="wk" id="works" hidden data-app="{text(json.dumps(facts(app), ensure_ascii=False, separators=(",", ":")))}" data-answers="{ANSWERS}">'
             f'<h2>{catalog["works_title"]}</h2><p class="wk-lede">{catalog["works_text"]}</p>'
-            f'<template class="wk-words">{words}</template><template class="wk-art">{EMPTY}</template><div class="wk-found" aria-live="polite"></div>{way}</div>')
+            f'<template class="wk-words">{words}</template><template class="wk-art">{EMPTY}</template><div class="wk-found" aria-live="polite"></div>{way}<p class="wk-help"><a href="{home}help/">{catalog["help_sheet"]}</a></p></div>')

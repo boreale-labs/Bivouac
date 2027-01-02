@@ -66,6 +66,9 @@ jobs:
         curl -fsS -m 60 --retry 3 "https://assets.bivouac.boreale.dev/have.json" -o "$RUNNER_TEMP/have.json" \
           || { rm -f "$RUNNER_TEMP/have.json"; echo "::warning::have.json could not be read: the pages name every picture of the data."; }
         mv comments/comments.json "$RUNNER_TEMP/data/" && rmdir comments
+        # The answers of "Works for me", for the missions of help/. Out of reach, none asks for a try.
+        curl -fsS -m 60 --retry 3 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/works/works.json" -o "$RUNNER_TEMP/data/works.json" \
+          || { rm -f "$RUNNER_TEMP/data/works.json"; echo "::warning::works.json could not be read: no mission asks to try a homebrew."; }
         if [ "$GITHUB_EVENT_NAME" = pull_request ]; then python3 tools/expected.py "$RUNNER_TEMP/data"; fi
         python3 -m venv "$RUNNER_TEMP/pillow"
         "$RUNNER_TEMP/pillow/bin/pip" install --quiet --only-binary :all: pillow==13.0.0
