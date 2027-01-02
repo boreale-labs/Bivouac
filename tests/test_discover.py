@@ -34,6 +34,12 @@ class Files(unittest.TestCase):
         self.assertEqual([one["name"] for one in discover.files(facts, {"ps5"})], ["lamp.elf"])
         self.assertEqual(discover.files(repository(release("v1", "lamp.exe")), {"switch", "ps4"}), [])
 
+    def test_an_archive_of_a_project_that_says_switch_2(self):
+        facts = repository(release("v1", "quake-1.0.zip", "quake-windows.zip", "quake-macos.7z"), name="a/ounze-quake")
+        self.assertEqual([one["name"] for one in discover.files(facts, {"switch2"})], ["quake-1.0.zip"])
+        self.assertEqual(discover.files(facts, {"switch"}), [])
+        self.assertEqual(discover.files(repository(release("v1", "quake-1.0.zip")), {"switch2"}), [])
+
 
 class Discover(unittest.TestCase):
     FACTS = {"a/lamp": repository(release("v1", "lamp.nro")), "a/desk": repository(release("v1", "desk.exe"), number=3, name="a/desk"),

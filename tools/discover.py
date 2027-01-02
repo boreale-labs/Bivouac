@@ -106,6 +106,10 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),
          "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE),
          "deck": re.compile(r"decky.*\.zip$", re.IGNORECASE)}
+# A project that says it is for the Switch 2 often names its archive after itself alone: then any archive counts, but
+# one named for a computer or a phone.
+SWITCH2 = re.compile(r"switch[ _-]?2|(?<![a-z])(ns2|nx2|oun[cz]e)|kaihen", re.IGNORECASE)
+ARCHIVE = re.compile(r"^(?!.*(win(dows|32|64)?|linux|mac(os)?|osx|android)(?![a-z])).*\.(zip|7z)$", re.IGNORECASE)
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
 nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}"""
 QUERY = "r%d:repository(owner:%s,name:%s){" + FACTS + "}"
@@ -196,11 +200,14 @@ def forks(listed: list[dict], known: set[int], since: datetime.date | None, only
 
 def files(repository: dict, consoles: set[str], like: str = "") -> list[dict]:
     """The files for these consoles in the newest release that has one. `like`: the pattern of another file that is for them."""
+    patterns = [FILES[console] for console in consoles]
+    if "switch2" in consoles and SWITCH2.search(f"{repository['nameWithOwner']} {repository['description']}"):
+        patterns.append(ARCHIVE)
     for release in filter(None, repository["releases"]["nodes"]):
         if release["isDraft"] or not release["publishedAt"]:
             continue
         kept = [{"name": asset["name"], "size": asset["size"], "downloads": asset["downloadCount"], "version": release["tagName"], "date": release["publishedAt"][:10]}
-                for asset in filter(None, release["releaseAssets"]["nodes"]) if fnmatchcase(asset["name"], like) or any(FILES[console].search(asset["name"]) for console in consoles)]
+                for asset in filter(None, release["releaseAssets"]["nodes"]) if fnmatchcase(asset["name"], like) or any(pattern.search(asset["name"]) for pattern in patterns)]
         if kept:
             return kept
     return []
