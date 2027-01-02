@@ -55,6 +55,7 @@ import relations_page  # noqa: E402
 import journal  # noqa: E402
 import lists  # noqa: E402
 import news_page  # noqa: E402
+import pulse_page  # noqa: E402
 import once  # noqa: E402
 import releases  # noqa: E402
 import search_index  # noqa: E402
@@ -165,6 +166,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
         "devices": devices.symbols(), "find": finds.today(index, language, catalog, known, home),
         "picks": picks_page.section(index, language, catalog, known, home, site_parts.site_root(home, language)),
         "help": help_page.invite(catalog, home),
+        "life": pulse_page.section(catalog, home, site_parts.site_root(home, language)),
         "facts": landscape.facts((catalog[f"fact_{key}"], catalog[f"fact_{key}_text"]) for key in ("host", "account", "same")),
         "new": by_console(apps, language, catalog, known, home),
         "needs": needs(apps, language, catalog, home), "mine": attribute(catalog["mine_new"]),
@@ -366,7 +368,7 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         # A sheet reads the answers of "Works for me" (assets/works.js) and, as a list does, the recommendations
         # (assets/likes.js); a page of ANNOUNCING, the announcements.
         "answers": f" {works_page.HOST}" if page in ("sheet", "list", "campers") else f" {announcements_page.HOST}" if page in ANNOUNCING else "", "framed": ANNOUNCING.get(page, ""),
-        "extra": values.get("extra", "") + "".join(f'\n<script src="{root}assets/{name}.js" defer></script>' for name in (["talk", "announcements"] if page == "news" else ["announcements"] if page == "home" else ["likes"] if page in ("list", "sheet") else ["campers"] if page == "campers" else [])), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
+        "extra": values.get("extra", "") + "".join(f'\n<script src="{root}assets/{name}.js" defer></script>' for name in (["talk", "announcements"] if page == "news" else ["pulse", "announcements"] if page == "home" else ["likes"] if page in ("list", "sheet") else ["campers"] if page == "campers" else [])), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
     }

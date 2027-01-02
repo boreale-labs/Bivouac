@@ -22,6 +22,7 @@ import issues
 NAMED = re.compile(r"(?m)^\s*- \[[xX]\] Name me on Bivouac")       # the forms' and the PR template's box
 LEAVE = "unname"                                                   # the label of unname.yml
 LOGIN = re.compile(r"[A-Za-z0-9-]{3,39}")
+ARRIVED = 12                # of the sheets that came thanks to someone, the last ones kept
 KINDS = ("tested", "proposed", "corrected", "collections")
 TRANSLATIONS = ("site/summaries/", "site/i18n/", "site/purposes/")
 SHEET = re.compile(r"apps/[\w/-]+/([a-z0-9-]+)\.json")
@@ -48,16 +49,17 @@ def named(body: str | None) -> bool:
     return bool(NAMED.search((body or "").replace("\r\n", "\n")))
 
 
-def gather(entries: list, apps: dict, reports: dict, files, collections: dict) -> list:
+def gather(entries: list, apps: dict, reports: dict, files, collections: dict, arrived: list | None = None) -> list:
     """[{login, tested?, proposed?, corrected?, collections?, translated?}], by login. `entries` is the issues and
     pull requests as GitHub lists them, `apps` {id: its entry of index.json}, `reports` works.json's `sheets`,
-    `files` gives a pull request's files by its number, `collections` is {id: its title}."""
+    `files` gives a pull request's files by its number, `collections` is {id: its title}. `arrived` receives
+    {sheet, login, at} for each sheet that came thanks to one of them, `at` being when its request was done."""
     entries = sorted(entries, key=lambda one: one.get("created_at") or "")
     left = {one["user"]["login"].lower(): one["created_at"] for one in entries
             if one.get("user") and any(label["name"] == LEAVE for label in one.get("labels", []))}
     found = {}
 
-    def add(login: str, at: str, kind: str, name: str = "") -> None:
+    def add(login: str, at: str, kind: str, name: str = "", done: str | None = None) -> None:
         low = login.lower()
         if at <= left.get(low, "") or (name in apps and low in authors(apps[name])):
             return
@@ -66,6 +68,8 @@ def gather(entries: list, apps: dict, reports: dict, files, collections: dict) -
             one[kind] = True
         elif name in (collections if kind == "collections" else apps):
             one.setdefault(kind, set()).add(name)
+            if done and kind == "proposed" and arrived is not None:
+                arrived.append({"sheet": name, "login": login, "at": done})
 
     for name, answers in reports.items():
         for answer in answers:
@@ -83,7 +87,7 @@ def gather(entries: list, apps: dict, reports: dict, files, collections: dict) -
             for file in files(one["number"]):
                 path, new = file["filename"], file["status"] == "added"
                 if sheet := SHEET.fullmatch(path):
-                    add(login, at, "proposed" if new else "corrected", sheet[1])
+                    add(login, at, "proposed" if new else "corrected", sheet[1], one["pull_request"]["merged_at"])
                 elif collection := COLLECTION.fullmatch(path):
                     add(login, at, "collections", collection[1])
                 elif path.startswith(TRANSLATIONS):
@@ -95,7 +99,8 @@ def gather(entries: list, apps: dict, reports: dict, files, collections: dict) -
             repository = (issues.repository_of(said.get(issues.REPOSITORY, "")) or "").lower()
             for app in known:
                 if app["repository"]["name"].lower() == repository:
-                    add(login, at, "proposed", app["id"])
+                    done = one.get("closed_at") if one.get("state_reason") == "completed" else None
+                    add(login, at, "proposed", app["id"], done)
         elif "correction" in labels and one.get("state_reason") == "completed":
             if app := issues.sheet_of(said.get(issues.HOMEBREW, ""), known):
                 add(login, at, "corrected", app["id"])
@@ -130,8 +135,10 @@ def main() -> None:
         return
     apps = {one["id"]: one for one in [*index.get("archived", []), *index.get("apps", [])] if "files" in one}
     chosen = titles()
-    people = gather(listed("issues?state=all"), apps, held.get("sheets", {}), lambda number: listed(f"pulls/{number}/files"), chosen)
+    arrived = []
+    people = gather(listed("issues?state=all"), apps, held.get("sheets", {}), lambda number: listed(f"pulls/{number}/files"), chosen, arrived)
     held["campers"] = people
+    held["arrived"] = sorted(arrived, key=lambda one: one["at"], reverse=True)[:ARRIVED]
     held["collections"] = {name: chosen[name] for one in people for name in one.get("collections", [])}
     Path(options.works).write_text(json.dumps(held, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     print(f"campers: {len(people)}")

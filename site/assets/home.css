@@ -77,3 +77,13 @@
 .to-sky span { max-width: 44ch; color: #c3d0e6; }
 @media (hover: hover) { .to-sky:hover svg { scale: 1.04; } .to-sky:hover strong { text-decoration: underline; text-underline-offset: 0.14em; text-decoration-thickness: 2px; } }
 @media (max-width: 37.5em) { .to-sky { min-height: 276px; } .to-sky svg { inset: 0 0 auto; width: 100%; height: 54%; } }
+
+/* Life around the camp (assets/pulse.js): one card a thing done, a coloured edge for what it was. */
+.pulse[hidden] { display: none; }
+.pulse-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+.pulse-one { padding: .7rem .9rem; border-radius: var(--round-card); border: 1px solid var(--line); border-inline-start: .3rem solid var(--accent); background: var(--surface); overflow-wrap: anywhere; }
+.pulse-partly { border-inline-start-color: var(--risk); }
+.pulse-fails { border-inline-start-color: var(--muted); }
+.pulse-one a { display: block; font-weight: 600; min-height: 24px; }
+.pulse-one p { margin: 0; }
+.pulse-when { font-size: .85em; color: var(--muted); }

@@ -19,7 +19,7 @@ def thread(title, many):
 class Likes(unittest.TestCase):
     def test_counts_the_sheets_with_one_at_least(self):
         found = likes.kept([thread("app/jksv", 3), thread("app/none", 0), thread("Hello", 9), thread("app/twice", 2), thread("app/twice", 1)])
-        self.assertEqual(found, {"schema": 1, "sheets": {"jksv": 3, "twice": 2}})
+        self.assertEqual(found, {"schema": 1, "sheets": {"jksv": 3, "twice": 2}, "last": {}})
 
     def test_nothing_without_the_category(self):
         with mock.patch.object(likes.comments, "fetch", return_value=None):
