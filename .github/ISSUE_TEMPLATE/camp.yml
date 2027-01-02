@@ -1,0 +1,17 @@
+name: Show my camp
+description: Publish your camp in the gallery. Open your camp on the site first, which fills this in.
+title: "Camp"
+labels: [camp]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** The [gallery](https://bivouac.boreale.dev/camps/) shows your GitHub name, the homebrews below and the day. Nothing else you write here is shown. **To take your camp down, close this issue.**
+  - type: textarea
+    id: camp
+    attributes:
+      label: Camp
+      description: The homebrews of your camp, as its link writes them. Filled in by your camp's page.
+      placeholder: "switch=jksv,sphaira&ps5=websrv"
+    validations:
+      required: true

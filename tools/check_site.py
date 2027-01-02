@@ -24,6 +24,7 @@ import build_site  # noqa: I001  (it finds library/boreale-site)
 import ci_summary
 import announcements_page
 import camp_page
+import camps_page
 import boreale_site as boreale
 from boreale_site import check
 import open_data
@@ -125,6 +126,15 @@ def announced(errors: list) -> list:
     return [error for error in errors if not ANNOUNCED.match(error)]
 
 
+# The camps' gallery reads the camps (assets/camps.js): that host, there, and nothing more.
+GALLERY = re.compile(rf"^([\w-]+/)?camps/index\.html: its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)} {re.escape(camps_page.HOST)}, not ")
+
+
+def galleried(errors: list) -> list:
+    """The errors, without those of the gallery for the host its camps come from."""
+    return [error for error in errors if not GALLERY.match(error)]
+
+
 # Every page may back the camp up, for who turned that on (assets/backup.js): that host, and nothing more.
 BACKED = re.compile(rf": its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)}, not ")
 
@@ -208,7 +218,7 @@ def main() -> None:
     with ThreadPoolExecutor(1) as side:
         whole_ones = side.submit(together, out, site, jobs)
         found, pages = check.pages(out, site, chrome=True, bare=SLIM, budget=BUDGET, jobs=jobs)
-        found = backed(answered(announced(misled(out, apart(counted(found)) + whole_ones.result()))))
+        found = backed(galleried(answered(announced(misled(out, apart(counted(found)) + whole_ones.result())))))
     heavy, warnings, line = weight(out)
     found, long = longer(found, strict)
     warnings += long
