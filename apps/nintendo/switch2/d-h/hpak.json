@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hpak",
+  "name": "hpak",
+  "summary": "Package manager that installs and updates homebrew from repositories",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store",
+    "package-installer"
+  ],
+  "repository": {
+    "id": 1465887655,
+    "name": "ouncebrew/hpak"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "hpak.nro"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

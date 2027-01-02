@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ppsspp-nx2-xitrix",
+  "name": "PPSSPP-NX2 (XITRIX)",
+  "summary": "PSP emulator for the Switch 2, built on PPSSPP",
+  "category": "emulators",
+  "purposes": [
+    "emulator-psp"
+  ],
+  "repository": {
+    "id": 1464522924,
+    "name": "XITRIX/ppsspp-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "PPSSPP-NX2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Its author confirms one game runs with sound; speed and long sessions are not verified",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2027-01-02"
+}

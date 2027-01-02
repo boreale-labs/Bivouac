@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ounce-the-spire-2",
+  "name": "Ounce the Spire 2",
+  "summary": "Port of Slay the Spire 2, from your own Steam copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1475573666,
+    "name": "asuasu/ounce-the-spire-2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ots2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and the macOS files of your own Steam copy of Slay the Spire 2 0.111.1",
+  "know": "Only the Steam macOS 0.111.1 files are supported. No mods or multiplayer.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

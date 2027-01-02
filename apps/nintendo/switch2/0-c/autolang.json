@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "autolang",
+  "name": "AutoLang",
+  "summary": "kaiHEN plugin that switches a Japanese-only Switch 2 to another language when it starts",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1511644921,
+    "name": "Jecced/kaihen-auto-lang"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "AutoLang-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "For the Japanese-language-only Switch 2. The HOME Menu stays in Japanese",
+  "reviewed": "2027-01-02"
+}

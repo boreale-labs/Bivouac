@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tsuki",
+  "name": "Tsuki",
+  "summary": "Homebrew menu for the Switch 2 with a file manager and an FTP server",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-manager",
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1466814635,
+    "name": "TaoEffects/tsuki"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "tsuki.nro"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

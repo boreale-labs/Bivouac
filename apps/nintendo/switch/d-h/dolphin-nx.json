@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "dolphin-nx",
+  "name": "Dolphin-nx",
+  "summary": "GameCube and Wii emulator for the Switch and the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-gamecube",
+    "emulator-wii"
+  ],
+  "repository": {
+    "id": 1312593117,
+    "name": "NaGaa95/dolphin-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "dolphin.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "dolphin-nx2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "reviewed": "2027-01-02"
+}

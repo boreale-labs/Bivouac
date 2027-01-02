@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "netsurf-switch2",
+  "name": "NetSurf for Switch 2",
+  "summary": "Web browser for the Switch 2 and the Switch, built on NetSurf",
+  "category": "network",
+  "purposes": [
+    "web-browser"
+  ],
+  "repository": {
+    "id": 1462126716,
+    "name": "davidkalil10/netsurf-switch2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "netsurf-switch1.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "netsurf-switch2.nro"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "netsurf-switch"
+      ],
+      "quote": "creator of the original **[netsurf-switch](https://github.com/etonedemid/netsurf-switch)** port",
+      "source": "https://github.com/davidkalil10/netsurf-switch2/blob/f8d1b316757d232275b8b25b4bd60f2148a409af/README.md?plain=1#L8",
+      "adds": "Also runs on the Switch 2"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

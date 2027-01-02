@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nx2-autodev",
+  "name": "nx2-autodev",
+  "summary": "kaiHEN plugin that takes screenshots and presses buttons on command from a computer over USB",
+  "category": "system",
+  "purposes": [
+    "remote-control"
+  ],
+  "repository": {
+    "id": 1515231926,
+    "name": "cyberpunkych/nx2-autodev"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-autodev-*-sdcard.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

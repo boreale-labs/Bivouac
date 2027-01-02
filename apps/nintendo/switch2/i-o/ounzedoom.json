@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ounzedoom",
+  "name": "oUnZeDoom",
+  "summary": "Doom, Heretic, Hexen, Strife and mods on the UZDoom engine, with a launcher",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1489868398,
+    "name": "nealcobu-1989/oUnZeDoom"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounzedoom-*-freedoom.zip"
+    }
+  ],
+  "needs": "The data files of Doom or another supported game; this download has the Freedoom ones",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

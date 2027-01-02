@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "unleashedrecomp-nx2",
+  "name": "UnleashedRecomp-NX2",
+  "summary": "Plays Sonic Unleashed, recompiled for the console, from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1458135179,
+    "name": "Lightmaxifrvr/UnleashedRecomp-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "UnleashedRecomp.nro"
+    }
+  ],
+  "needs": "Your own copy of Sonic Unleashed for Xbox 360 (US or EU), with its title update",
+  "know": "The author says the videos still show some artifacts",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

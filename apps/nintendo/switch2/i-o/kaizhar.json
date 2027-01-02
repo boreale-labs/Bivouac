@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "kaizhar",
+  "name": "Kaizhar",
+  "summary": "3DS emulator for the Switch 2, based on Azahar",
+  "category": "emulators",
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "repository": {
+    "id": 1457277255,
+    "name": "wowilookgood/kaizhar"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaizhar.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Encrypted .cia files are refused. Online play through Pretendo needs your own 3DS once",
+  "warns": [
+    "firmware"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ouncetato",
+  "name": "ouncetato",
+  "summary": "Plays Brotato on the Switch 2's Godot engine port, from the user's own Steam copy",
+  "category": "games",
+  "repository": {
+    "id": 1464083336,
+    "name": "asuasu/ouncetato"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncetato_*.zip"
+    }
+  ],
+  "needs": "Your own copy of Brotato 1.2.0.3 from Steam (Brotato.pck), and kaiHEN",
+  "know": "Only version 1.2.0.3 from Steam. No online services or mods",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

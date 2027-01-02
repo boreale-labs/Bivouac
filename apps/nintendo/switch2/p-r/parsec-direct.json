@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "parsec-direct",
+  "name": "Parsec Direct",
+  "summary": "Streams a computer to the Switch 2 with a Parsec account",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1487964273,
+    "name": "acronmd/parsec-direct"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "parsec-direct-*-native.nro"
+    }
+  ],
+  "needs": "A Parsec account and a host computer that gives you access",
+  "know": "Needs a direct UDP path to the host: relay fallback is not available in this version",
+  "reviewed": "2027-01-02"
+}

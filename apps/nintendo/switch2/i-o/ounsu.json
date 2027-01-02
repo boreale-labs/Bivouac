@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ounsu",
+  "name": "ounsu!",
+  "summary": "Unofficial port of osu! lazer, the rhythm game, to the Switch 2",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1457463670,
+    "name": "NoelleTGS/ounsu"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounsu-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Experimental. It signs in to the official osu! servers; score submission and multiplayer are off",
+  "warns": [
+    "borrowed",
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "localsend-nx-johnuzoka",
+  "name": "LocalSend NX by JohnUzoka",
+  "summary": "Exchanges files and text messages with LocalSend apps",
+  "category": "files",
+  "purposes": [
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1477161742,
+    "name": "JohnUzoka/localsend-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "localsend.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "localsend-switch2.nro"
+    }
+  ],
+  "needs": "LocalSend on another device; kaiHEN on a Switch 2",
+  "know": "The Switch 2 build has not been run on a Switch 2, says its author",
+  "reviewed": "2027-01-02"
+}

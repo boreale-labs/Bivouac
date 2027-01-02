@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "nas-game-shelf-switch2",
+  "name": "NAS Game Shelf for Switch 2",
+  "summary": "Moves converted games and their saves between the SD card and a NAS",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1511439707,
+    "name": "bawanag/nas-game-shelf-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nasgameshelf.nro"
+    }
+  ],
+  "needs": "kaiHEN, games made with nx2-relink or nx2-flow, and a NAS with SMB or FTP",
+  "know": "Its author says the console's network must have no internet access.",
+  "warns": [
+    "copies"
+  ],
+  "reviewed": "2027-01-02"
+}

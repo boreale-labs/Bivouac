@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "cemu-nx2",
+  "name": "Cemu NX2",
+  "summary": "Wii U emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1460296571,
+    "name": "TheAJLive/Cemu-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "cemu-switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Disc images other than WUA need their disc keys in keys.txt",
+  "warns": [
+    "keys",
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "hbmenu-pro-max",
+  "name": "HBmenu-PRO MAX",
+  "summary": "Homebrew menu for the Switch 2 with new layouts, FTP and USB file transfer",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1496434934,
+    "name": "blueshockz47/HBMenu-PRO-MAX"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "hbmenu.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "It replaces hbmenu.nro at the root of the SD card: back that file up first.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx-hbmenu"
+      ],
+      "adds": "A Switch 2 build, new layouts, and FTP and USB file transfer",
+      "quote": "HBmenu-PRO MAX is a customized Nintendo Switch 2 homebrew launcher based on **nx-hbmenu**",
+      "source": "https://github.com/blueshockz47/HBMenu-PRO-MAX/blob/d0d9c639ed214e9e8539023cdf0664259fa418a9/README.md?plain=1#L21"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

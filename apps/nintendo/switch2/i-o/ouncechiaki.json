@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ouncechiaki",
+  "name": "OunceChiaki",
+  "summary": "Plays a PS5 or a PS4 on the Switch 2, with PlayStation Remote Play",
+  "category": "streaming",
+  "purposes": [
+    "remote-play"
+  ],
+  "repository": {
+    "id": 1467083798,
+    "name": "itsPLK/OunceChiaki"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceChiaki.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a PS5 or a PS4",
+  "know": "Tested on PS5. PS4 support is implemented but untested.",
+  "reviewed": "2027-01-02"
+}

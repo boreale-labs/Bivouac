@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "halflife-switch2",
+  "name": "Half-Life for Switch 2",
+  "summary": "Plays Half-Life with Xash3D FWGS, from your own Steam copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1464135455,
+    "name": "OverkillLabs3/halflife-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "halflife-switch2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and the valve folder of your own Steam copy of Half-Life",
+  "know": "Only the version from before the 25th Anniversary update is supported (Steam beta steam_legacy).",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

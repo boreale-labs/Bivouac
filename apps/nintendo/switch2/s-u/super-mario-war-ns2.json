@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "super-mario-war-ns2",
+  "name": "Super Mario War",
+  "summary": "Fights for several players in the style of Super Mario Bros., made by fans",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1463179207,
+    "name": "HunterMario/supermariowar-oz"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "supermariowar-oz.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Playing over the network is experimental, says its author",
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2027-01-02"
+}

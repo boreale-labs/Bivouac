@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "local-update-tool",
+  "name": "Local Update Tool",
+  "summary": "Installs game updates from another console that Match Version With Local Users would normally refuse",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1471207080,
+    "name": "AlexTech01/local-update-tool"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "local-update-tool.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a second console that has the update",
+  "know": "Meant for two consoles and games you own, says its author",
+  "reviewed": "2027-01-02"
+}

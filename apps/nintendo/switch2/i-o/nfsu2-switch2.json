@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "nfsu2-switch2",
+  "name": "NFSU2 for Switch 2",
+  "summary": "Need for Speed: Underground 2, rebuilt from its Xbox code for the Switch 2, from your own disc",
+  "category": "games",
+  "repository": {
+    "id": 1488101505,
+    "name": "Pyro1992/nfsu2-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nfsu2x-eu-vulkan.nro"
+    }
+  ],
+  "needs": "kaiHEN and your own copy of Need for Speed: Underground 2 (PAL, Xbox), extracted",
+  "know": "Start it by holding R while launching a game: applet mode leaves too little memory",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "nfsu2-nx"
+      ],
+      "quote": "Original recompilation & base port by **antoxa2584x** ([nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw)).",
+      "source": "https://github.com/Pyro1992/nfsu2-Switch2/blob/7d6f28d5674f3cf87bbab09f262c20ba43fb49ee/README.md?plain=1#L342"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

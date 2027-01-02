@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "usbs2",
+  "name": "USBS2",
+  "summary": "Shows the SD card and game saves on a computer over USB (MTP)",
+  "category": "files",
+  "purposes": [
+    "usb-transfer",
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1462646239,
+    "name": "magi009/USBS2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "USBS2-Switch1.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "USBS2.nro"
+    }
+  ],
+  "needs": "Atmosphère on a Switch, kaiHEN on a Switch 2",
+  "know": "Close a game before touching its saves, and back them up first",
+  "reviewed": "2027-01-02"
+}

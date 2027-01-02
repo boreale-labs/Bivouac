@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "cemu-nx",
+  "name": "Cemu NX",
+  "summary": "Wii U emulator for the Switch and the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1302446562,
+    "name": "NaGaa95/Cemu-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "cemu.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "cemu-nx2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "warns": [
+    "fetches",
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

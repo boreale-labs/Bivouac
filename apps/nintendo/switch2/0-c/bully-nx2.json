@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bully-nx2",
+  "name": "Bully NX2",
+  "summary": "Runs the Android version of Bully: Anniversary Edition on the Switch 2, from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1493244907,
+    "name": "irolup/bully-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Bully.NX2.v*.zip"
+    }
+  ],
+  "needs": "kaiHEN and the files of your own copy of Bully: Anniversary Edition (Android, v1.4.311)",
+  "know": "Shadows are off by default: the Medium level runs at about 8 fps",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

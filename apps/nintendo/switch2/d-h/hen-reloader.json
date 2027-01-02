@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hen-reloader",
+  "name": "Hen Reloader",
+  "summary": "Reloads kaiHEN and its plugins without restarting the console",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1507051078,
+    "name": "FerreiraPablo/kaihen-henreloader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "HenReloader-v*.zip"
+    }
+  ],
+  "needs": "A kaiHEN that can reload itself (protocol version 14)",
+  "reviewed": "2027-01-02"
+}

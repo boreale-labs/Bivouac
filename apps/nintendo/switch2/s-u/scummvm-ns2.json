@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "scummvm-ns2",
+  "name": "ScummVM-S2",
+  "summary": "ScummVM for the Switch 2, with Joy-Con 2 mouse input",
+  "category": "games",
+  "purposes": [
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1458302755,
+    "name": "Netfreak25/scummvm-s2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "scummvm-s2-*-default-engines.zip"
+    }
+  ],
+  "needs": "kaiHEN, and the files of a game that ScummVM supports",
+  "know": "A pre-release: its author reports only a first start with Day of the Tentacle. Other engines are not checked.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

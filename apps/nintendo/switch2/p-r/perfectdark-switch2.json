@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "perfectdark-switch2",
+  "name": "Perfect Dark for Switch 2",
+  "summary": "Perfect Dark on the Switch 2, built from its PC port, from your own ROM",
+  "category": "games",
+  "repository": {
+    "id": 1464135842,
+    "name": "OverkillLabs3/perfectdark-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "perfectdark-switch2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN and your own Perfect Dark (USA) ROM",
+  "know": "Only the USA ROM is supported",
+  "warns": [
+    "game"
+  ],
+  "docs": "https://github.com/OverkillLabs3/perfectdark-switch2/blob/HEAD/INSTALL.md",
+  "reviewed": "2027-01-02"
+}

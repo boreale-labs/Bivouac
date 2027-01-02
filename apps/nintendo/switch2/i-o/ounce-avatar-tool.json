@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ounce-avatar-tool",
+  "name": "Ounce Avatar Tool",
+  "summary": "Sets a JPG from the SD card as a profile's picture",
+  "category": "system",
+  "purposes": [
+    "profile-pictures"
+  ],
+  "repository": {
+    "id": 1472757013,
+    "name": "0400c3f00006e000/ounce-avatar-tool"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounce-avatar-tool.nro"
+    }
+  ],
+  "know": "The author warns that a custom picture gets the console banned if it goes online",
+  "reviewed": "2027-01-02"
+}

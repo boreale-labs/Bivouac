@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ns2xn64-enhanced",
+  "name": "NS2xN64-Enhanced",
+  "summary": "Nintendo 64 emulator with two cores, cheats and games from a network share",
+  "category": "emulators",
+  "purposes": [
+    "emulator-n64"
+  ],
+  "repository": {
+    "id": 1485647272,
+    "name": "blueshockz47/NS2xN64-Enhanced"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NS2xN64-v*-Install.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

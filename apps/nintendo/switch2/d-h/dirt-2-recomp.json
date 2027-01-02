@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "dirt-2-recomp",
+  "name": "DiRT 2 Recompiled",
+  "summary": "Plays Colin McRae: DiRT 2 (PC) with its own code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1424485539,
+    "name": "XITRIX/Dirt-2-Recomp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Dirt2.nro"
+    }
+  ],
+  "needs": "Your own copy of Colin McRae: DiRT 2 (PC, version 1.1)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

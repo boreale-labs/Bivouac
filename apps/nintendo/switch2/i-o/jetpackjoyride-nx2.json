@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "jetpackjoyride-nx2",
+  "name": "Jetpack Joyride for Switch 2",
+  "summary": "Runs the Android version of Jetpack Joyride, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1459318279,
+    "name": "githubuser77777/jetpackjoyride_nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "jetpackjoyride_nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Jetpack Joyride 1.104.1 (ARM64 library and assets.zip), and kaiHEN",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

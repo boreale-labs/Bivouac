@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "sharebridge",
+  "name": "ShareBridge",
+  "summary": "Transfers game updates between consoles and a computer",
+  "category": "files",
+  "purposes": [
+    "game-updates",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1495617270,
+    "name": "Cristonimus/ShareBridge"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ShareBridge-*-Switch1.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "ShareBridge-*-Switch2.zip"
+    }
+  ],
+  "needs": "Atmosphère or kaiHEN; a computer with Python 3.9 or newer unless both consoles share a network",
+  "know": "Only updates, and only for games the receiving console already has",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

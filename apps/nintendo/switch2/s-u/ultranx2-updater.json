@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ultranx2-updater",
+  "name": "UltraNX2 Updater",
+  "summary": "Installs and updates the UltraNX2 custom firmware and reloads kaiHEN without a restart",
+  "category": "system",
+  "purposes": [
+    "custom-firmware",
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1512055206,
+    "name": "Ultra-NX/UltraNX2-Updater"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ultranx2-updater.nro"
+    }
+  ],
+  "needs": "A kaiHEN with hot reload",
+  "unlocks": true,
+  "warns": [
+    "fetches"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaihen-updater"
+      ],
+      "adds": "Installs and updates the UltraNX2 custom firmware",
+      "quote": "is a fork of [ouncebrew/kaihen-updater](https://github.com/ouncebrew/kaihen-updater).",
+      "source": "https://github.com/Ultra-NX/UltraNX2-Updater/blob/d8deccc0f31707c9fbe1cc27c92cb1a9bdf648a9/README.md?plain=1#L6"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}
