@@ -19,16 +19,5 @@
     }
   ],
   "know": "H.265 video is decoded in software",
-  "relations": [
-    {
-      "kind": "fork_of",
-      "to": [
-        "switchfin"
-      ],
-      "adds": "Runs on the Switch 2, with hardware video decoding",
-      "quote": "This is a fork of switchfin",
-      "source": "https://github.com/souldbminerr/ouncefin/blob/4293b176d5de685b67438ef01121fa4b9ae434a7/README.md?plain=1#L14"
-    }
-  ],
   "reviewed": "2027-01-02"
 }
