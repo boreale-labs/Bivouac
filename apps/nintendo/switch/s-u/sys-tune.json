@@ -31,7 +31,14 @@
       "source": "https://github.com/HookedBehemoth/sys-tune/blob/24132cfa26e569011a2028790575cd474f32cf95/README.md?plain=1#L9"
     }
   ],
-  "shots_elsewhere": "https://github.com/HookedBehemoth/sys-tune#readme",
+  "shots": [
+    {
+      "path": "sample/libtesla_1586882452.jpg",
+      "version": "1.0.0"
+    },
+    "sample/libtesla_1586882672.jpg",
+    "sample/libtesla_1586882735.jpg"
+  ],
   "touches": {
     "read": "24132cfa26e569011a2028790575cd474f32cf95",
     "changes": [],

@@ -33,7 +33,11 @@
       "source": "https://github.com/ppkantorski/sys-tune/releases/tag/v2.1.0%2Br2"
     }
   ],
-  "shots_elsewhere": "https://github.com/ppkantorski/sys-tune#readme",
+  "shots": [
+    "sample/libtesla_1586882452.jpg",
+    "sample/libtesla_1586882672.jpg",
+    "sample/libtesla_1586882735.jpg"
+  ],
   "touches": {
     "read": "8abe20c01c90c896f299de8bf09e2f0804028e4c",
     "changes": [],

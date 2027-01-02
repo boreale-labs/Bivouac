@@ -25,7 +25,12 @@
     "Gives the remote's buttons another use",
     "Removes LG's apps and background services"
   ],
-  "shots_elsewhere": "https://github.com/ihtisham1211/native-tv#readme",
+  "shots": [
+    "docs/screenshots/tv-home-google-tv.jpg",
+    "docs/screenshots/tv-home-oled-care.jpg",
+    "docs/screenshots/tv-home-apple-tv.jpg",
+    "docs/screenshots/phone-privacy.png"
+  ],
   "relations": [
     {
       "kind": "needs",

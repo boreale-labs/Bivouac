@@ -28,7 +28,13 @@
     "Sign-in with a QR code",
     "Interface in Chinese, English and Spanish"
   ],
-  "shots_elsewhere": "https://github.com/asdf17128/bili-webos#readme",
+  "shots": [
+    "docs/screenshots/v2/search.png",
+    {
+      "path": "docs/screenshots/v2/settings.png",
+      "version": "2.0.0"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "cf88af66050742358d41e931f481d9cc84d4f95c",

@@ -24,6 +24,11 @@
     "Turns the screen off and keeps the sound",
     "Actions of your choice on the remote's buttons"
   ],
-  "shots_elsewhere": "https://github.com/RF1705/youtube-webos-cobalt-adfree#readme",
+  "shots": [
+    {
+      "path": "docs/images/settings.webp",
+      "version": "2.1.0-dev"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

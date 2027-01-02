@@ -23,7 +23,15 @@
     "Interface in six languages",
     "Works on TVs from 2016 on"
   ],
-  "shots_elsewhere": "https://github.com/wrongsounds/chiaki-for-samsung-tv#readme",
+  "shots": [
+    {
+      "path": "docs/images/home.png",
+      "version": "0.6.0"
+    },
+    "docs/images/demo.gif",
+    "docs/images/menu.png",
+    "docs/images/welcome.png"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "76d5a33a0bf68297d86c201aa344dc86f3b09ccb",

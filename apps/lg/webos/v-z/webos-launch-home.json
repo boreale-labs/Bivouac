@@ -23,7 +23,13 @@
     "Number keys open the first apps",
     "Saves its settings to a USB drive"
   ],
-  "shots_elsewhere": "https://github.com/gprot42/webos-launch-home#readme",
+  "shots": [
+    "docs/screenshots/screengrab1.jpg",
+    {
+      "path": "docs/screenshots/screengrab2.jpg",
+      "version": "0.0.119"
+    }
+  ],
   "relations": [
     {
       "kind": "needs",

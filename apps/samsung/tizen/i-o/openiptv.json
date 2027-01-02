@@ -25,7 +25,12 @@
   ],
   "needs": "Developer Mode on the TV or a rooted TV, and a computer to install it from",
   "know": "It comes without any channel. The version for LG TVs is experimental.",
-  "shots_elsewhere": "https://github.com/shayanline/OpenIPTV#readme",
+  "shots": [
+    "docs/screenshots/episode-playback.png",
+    "docs/screenshots/movies.png",
+    "docs/screenshots/series-details.png",
+    "docs/screenshots/02-channels.png"
+  ],
   "warns": [
     "sources"
   ],

@@ -24,7 +24,12 @@
     "Comes back when an app closes",
     "Opens with the Home button and when the TV starts"
   ],
-  "shots_elsewhere": "https://github.com/SaudSatopay/skylight-tizen#readme",
+  "shots": [
+    "docs/images/a-day-on-skylight.webp",
+    "docs/screenshots/night.jpg",
+    "docs/screenshots/move-or-hide.jpg",
+    "docs/screenshots/dawn.jpg"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "f21e8e4db768d85c0d9aa0d2cd35f42db59104ef",
