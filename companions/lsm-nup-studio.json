@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lsm-nup-studio",
+  "name": "LSM NUP Studio",
+  "summary": "Checks, extracts and creates .nup files, and turns Switch 1 games into them",
+  "category": "files",
+  "repository": {
+    "id": 1494081310,
+    "name": "MakerLS/LSM-NUP-Studio"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NUP_Studio_v*_Windows_x64.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "warns": [
+    "copies",
+    "keys"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nup-tool-android",
+  "name": "NUP Tool",
+  "summary": "Extracts and packs .nup game files",
+  "category": "files",
+  "repository": {
+    "id": 1451373566,
+    "name": "deivid22srk/nup-tool-android"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "nup-tool.apk"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

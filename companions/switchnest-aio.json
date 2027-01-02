@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchnest-aio",
+  "name": "SwitchNest AIO",
+  "summary": "Sends files and homebrew to a Switch 2 from Windows, with a local hotspot",
+  "category": "files",
+  "repository": {
+    "id": 1469264861,
+    "name": "blueshockz47/SwitchNest-AIO-Windows"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SwitchNest-AIO-v*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "know": "A beta version"
+}

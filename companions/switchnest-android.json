@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchnest-android",
+  "name": "SwitchNest Android",
+  "summary": "Turns a phone into a local hotspot to send files and homebrew to a Switch 2",
+  "category": "files",
+  "repository": {
+    "id": 1470861980,
+    "name": "blueshockz47/SwitchNest-Android"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "SwitchNest-Android-*.apk"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "know": "A beta version: check that its hotspot has no internet access before you connect"
+}

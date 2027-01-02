@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "nup-tool",
+  "name": "nup tool",
+  "summary": "Packs, opens, checks and extracts .nup game files",
+  "category": "files",
+  "repository": {
+    "id": 1456726862,
+    "name": "TheGreatAion/nup-tool"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nup-tool-setup-*.exe"
+    },
+    {
+      "runs_on": "windows",
+      "file": "nup-tool-*-portable.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

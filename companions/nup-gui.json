@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nup-gui",
+  "name": "NUP GUI",
+  "summary": "Packs a game folder into a .nup file",
+  "category": "files",
+  "repository": {
+    "id": 1450370447,
+    "name": "voluptuary/nup-gui"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nup-gui-windows-x64.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

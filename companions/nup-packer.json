@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "nup-packer",
+  "name": "NUP Packer",
+  "summary": "Packs a game folder into a .nup file",
+  "category": "files",
+  "repository": {
+    "id": 1442183867,
+    "name": "PastaLaPate/NUPPacker"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nuppacker-windows-portable.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "NUP-Packer-macos-arm64.dmg"
+    },
+    {
+      "runs_on": "macos",
+      "file": "NUP-Packer-macos-x86_64.dmg"
+    },
+    {
+      "runs_on": "linux",
+      "file": "NUP-Packer-x86_64.AppImage"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}
