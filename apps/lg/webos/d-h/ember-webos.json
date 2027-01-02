@@ -28,7 +28,13 @@
     "Number keys open the first apps",
     "Saves its settings to a USB drive"
   ],
-  "shots_elsewhere": "https://github.com/anned20/ember#readme",
+  "shots": [
+    "docs/screenshots/screengrab1.jpg",
+    {
+      "path": "docs/screenshots/screengrab2.jpg",
+      "version": "0.9.1"
+    }
+  ],
   "relations": [
     {
       "kind": "needs",

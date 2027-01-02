@@ -42,7 +42,18 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/JJBurtenshaw/TurboStation-PS5#readme",
+  "shots": [
+    {
+      "path": "systems/pce/docs/screenshots/shelf.jpg",
+      "version": "1.0.0-rc8"
+    },
+    {
+      "path": "systems/pce/docs/screenshots/open-case.jpg",
+      "version": "1.0.0-rc8"
+    },
+    "systems/pce/docs/screenshots/details.jpg",
+    "systems/pce/docs/screenshots/game-menu.jpg"
+  ],
   "touches": {
     "read": "f5924fe66b56d6825d2b6f2a72dc165bc63e00eb",
     "changes": []

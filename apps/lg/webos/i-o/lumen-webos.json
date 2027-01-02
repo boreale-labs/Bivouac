@@ -27,7 +27,12 @@
     "Two rows of apps, and the recent ones",
     "Quick settings panel"
   ],
-  "shots_elsewhere": "https://github.com/ammar027/lumen-webos#screenshots",
+  "shots": [
+    "docs/screenshots/home.jpg",
+    "docs/screenshots/control-center.jpg",
+    "docs/screenshots/settings.jpg",
+    "docs/screenshots/settings-appearance.jpg"
+  ],
   "relations": [
     {
       "kind": "needs",

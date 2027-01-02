@@ -23,6 +23,19 @@
     "Stays after a restart",
     "Can also block firmware updates"
   ],
-  "shots_elsewhere": "https://github.com/ohmybahgosh/LG-USB-2-ETH0#readme",
+  "shots": [
+    {
+      "path": "assets/screenshots/app-home.png",
+      "version": "2.11.46"
+    },
+    {
+      "path": "assets/screenshots/app-block.png",
+      "version": "2.11.46"
+    },
+    {
+      "path": "assets/app-tv.gif",
+      "version": "2.4.14"
+    }
+  ],
   "reviewed": "2026-12-25"
 }

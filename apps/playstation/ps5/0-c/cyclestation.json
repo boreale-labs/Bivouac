@@ -42,7 +42,18 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/JJBurtenshaw/CycleStation-PS5#readme",
+  "shots": [
+    {
+      "path": "systems/snes/docs/screenshots/shelf.jpg",
+      "version": "1.0.0-rc8"
+    },
+    {
+      "path": "systems/snes/docs/screenshots/open-box.jpg",
+      "version": "1.0.0-rc8"
+    },
+    "systems/snes/docs/screenshots/yoshis-island.jpg",
+    "systems/snes/docs/screenshots/game-menu.jpg"
+  ],
   "touches": {
     "read": "056f78079cbe21399af9ff450a34b673b6eda783",
     "changes": []

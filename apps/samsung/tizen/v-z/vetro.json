@@ -28,6 +28,17 @@
     "Can block firmware updates"
   ],
   "unlocks": true,
-  "shots_elsewhere": "https://github.com/andrearicci93/vetro#readme",
+  "shots": [
+    "app/docs/images/control-center-0.7.jpg",
+    {
+      "path": "app/docs/images/vetro-ui-0.7.jpg",
+      "version": "0.7.0"
+    },
+    {
+      "path": "app/docs/images/task-manager-0.5.jpg",
+      "version": "0.5.1"
+    },
+    "app/docs/images/remapper-0.5.jpg"
+  ],
   "reviewed": "2026-12-25"
 }

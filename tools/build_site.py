@@ -50,6 +50,7 @@ import open_data  # noqa: E402
 import own_source  # noqa: E402
 import picks_page  # noqa: E402
 import help_page  # noqa: E402
+import month_page  # noqa: E402
 import quality  # noqa: E402
 import quality_page  # noqa: E402
 import relations_page  # noqa: E402
@@ -165,7 +166,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
                 + landscape.scene(art.camp(), catalog["scene_label"]),
         "devices": devices.symbols(), "find": finds.today(index, language, catalog, known, home),
         "picks": picks_page.section(index, language, catalog, known, home, site_parts.site_root(home, language)),
-        "help": help_page.invite(catalog, home),
+        "help": help_page.invite(catalog, home) + month_page.invite(catalog, home),
         "camps": camps_page.invite(catalog, home),
         "facts": landscape.facts((catalog[f"fact_{key}"], catalog[f"fact_{key}_text"]) for key in ("host", "account", "same")),
         "new": by_console(apps, language, catalog, known, home),
@@ -302,7 +303,7 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
                             cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "compare": "nav_apps", "authors": "nav_apps", "aside": "nav_apps", "picks": "nav_apps", "pick": "nav_apps", "notlisted": "nav_apps", "sky": "nav_apps", "news": "nav_new", "camp": "nav_camp", "card": "nav_camp", "how": "nav_how", "formats": "nav_how"}.get(page)), search_index.button(catalog, home)), \
         landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"],
                          takedown=(catalog["chrome_takedown"], f"{home}takedown/"), columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["picks_title"], f"{home}collections/"), (catalog["help_title"], f"{home}help/"), (catalog["camps_title"], f"{home}camps/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["out_title"], f"{home}not-listed/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["cp_title"], f"{home}campers/"), (catalog["arch_title"], f"{home}archive/"), (catalog["nav_add"], f"{home}yours/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["picks_title"], f"{home}collections/"), (catalog["help_title"], f"{home}help/"), (catalog["mo_title"], f"{home}month/"), (catalog["camps_title"], f"{home}camps/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["out_title"], f"{home}not-listed/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["cp_title"], f"{home}campers/"), (catalog["arch_title"], f"{home}archive/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
                                          (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
 
@@ -326,7 +327,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
 
 
 # The looks a page has of its own, after the site's.
-STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp", "camps"), "camps": ("camps",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks", "showcase"), "sheet": ("sheet",), "archived": ("home", "sheet"), "aside": ("aside",), "notlisted": ("aside",), "sky": ("sky",), "help": ("help",), "campers": ("campers",)}
+STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp", "camps"), "camps": ("camps",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks", "showcase"), "sheet": ("sheet",), "archived": ("home", "sheet"), "aside": ("aside",), "notlisted": ("aside",), "sky": ("sky",), "help": ("help",), "month": ("help",), "campers": ("campers",)}
 
 
 # What a slim page loads in one file, slim.css, in this order.
@@ -524,6 +525,7 @@ def in_language(language: str) -> None:
               f'{words.get(one["title"], one["title"])} · Bivouac', words.get(one["summary"], one["summary"]))   # noqa: B023
     write("help", "help/", lambda home: help_page.page(index, language, catalog, words, home, root(home)), f'{catalog["help_title"]} · Bivouac', catalog["help_invite"])
     write("camps", "camps/", lambda home: camps_page.page(catalog), f'{catalog["camps_title"]} · Bivouac', catalog["camps_invite"])
+    write("month", "month/", lambda home: month_page.page(index, language, catalog, words, home, root(home)), f'{catalog["mo_title"]} · Bivouac', catalog["mo_invite"])
     write("sky", "sky/", lambda home: sky_page.page(index, language, catalog, home), f'{catalog["sky_title"]} · Bivouac', catalog["sky_invite"])
     write("campers", "campers/", lambda home: campers_page.page(catalog, home, root(home)), f'{catalog["cp_title"]} · Bivouac', catalog["cp_lede"])
     write("news", "news/", lambda home: news_page.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"], extra=news)
@@ -660,7 +662,7 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
     count = len(slim_pages(index))
     beside(lambda run: sum(run(near_pages, [(at, at + SOME) for at in range(0, count, SOME)])))
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), "lab/", "not-listed/", "help/", "camps/", "collections/", *(f"collections/{held[0]['id']}/" for held in picks_page.shown(index)), "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "takedown/", "authors/", "campers/", "archive/",
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), "lab/", "not-listed/", "help/", "month/", "camps/", "collections/", *(f"collections/{held[0]['id']}/" for held in picks_page.shown(index)), "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "takedown/", "authors/", "campers/", "archive/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{entry['id']}/" for entry in [*index["apps"], *index.get("archived", [])])]
     sitemaps(out, site, paths)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")

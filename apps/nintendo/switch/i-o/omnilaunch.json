@@ -24,7 +24,12 @@
     "Returns to the last version by itself if it fails to start"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/ncarvalho99/omnilaunch#readme",
+  "shots": [
+    "screenshots/1.4.0/game-cover-gallery.jpg",
+    "screenshots/1.4.0/game-mod-manager.jpg",
+    "screenshots/1.4.0/original-platform-picker.jpg",
+    "screenshots/1.4.0/home-and-audio-options.jpg"
+  ],
   "touches": {
     "read": "cef4ee14cad4efccd7f4459e02191432514940d7",
     "changes": [

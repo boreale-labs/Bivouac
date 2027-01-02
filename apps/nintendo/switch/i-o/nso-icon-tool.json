@@ -18,7 +18,15 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/dslatt/nso-icon-tool#readme",
+  "shots": [
+    "screenshots/2.jpg",
+    "screenshots/3.jpg",
+    "screenshots/5.jpg",
+    {
+      "path": "screenshots/7.jpg",
+      "version": "0.2.0"
+    }
+  ],
   "touches": {
     "read": "2dedb2b9a0456fa9fe8f3e0376a3ffaa016b305d",
     "changes": [

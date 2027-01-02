@@ -23,7 +23,21 @@
     "Adds the key of a computer or phone with a short code",
     "Changes the root password and the port"
   ],
-  "shots_elsewhere": "https://github.com/ohmybahgosh/LG-WEBOS-SSH-DOCTOR#readme",
+  "shots": [
+    {
+      "path": "assets/screenshots/tv-messy.png",
+      "version": "0.6.0"
+    },
+    {
+      "path": "assets/screenshots/tv-settings-main.png",
+      "version": "0.6.0"
+    },
+    {
+      "path": "assets/screenshots/tv-settings.png",
+      "version": "0.6.0"
+    },
+    "assets/screenshots/tv-logins.png"
+  ],
   "relations": [
     {
       "kind": "needs",

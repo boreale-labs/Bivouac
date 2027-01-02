@@ -40,7 +40,18 @@
       "source": "https://github.com/JJBurtenshaw/YmirStation-PS5/blob/013ab8db6aa39270b9ce6ed293bb69cc427ee33f/README.md?plain=1#L116"
     }
   ],
-  "shots_elsewhere": "https://github.com/JJBurtenshaw/YmirStation-PS5#readme",
+  "shots": [
+    {
+      "path": "systems/saturn/docs/screenshots/shelf.jpg",
+      "version": "1.0.0-rc8"
+    },
+    {
+      "path": "systems/saturn/docs/screenshots/grid.jpg",
+      "version": "1.0.0-rc8"
+    },
+    "systems/saturn/docs/screenshots/game-menu.jpg",
+    "systems/saturn/docs/screenshots/virtua-gun.jpg"
+  ],
   "touches": {
     "read": "660c820aad3fe1d6fc7e575121f82c0de369d83f",
     "changes": []
