@@ -285,6 +285,16 @@
     return Boolean(field);
   };
 
+  // "Help the camp": the missions of one device at a time, the one kept; without script, all of them.
+  const help = page === "help" ? document.querySelector(".help-devices") : null;
+  if (help?.elements.console) {
+    const show = () => { for (const one of all(".help-of")) one.hidden = one.dataset.console !== help.elements.console.value; };
+    if (!choose(help, "console", new URLSearchParams(location.search).get("console"))) choose(help, "console", kept.get());
+    help.addEventListener("change", () => { kept.set(help.elements.console.value); show(); });
+    show();
+    inSight(help.querySelector(".devices-row"), false);
+  }
+
   // The home page's search: the last console, and an address without what was not chosen.
   const finder = page !== "lost" && document.querySelector(".finder:not(.own)");
   if (finder) {
