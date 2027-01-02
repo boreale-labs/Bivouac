@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "convertidor-nup",
+  "name": "Convertidor NUP",
+  "summary": "Packs a game folder into a .nup file",
+  "category": "files",
+  "repository": {
+    "id": 1448786647,
+    "name": "AbadXDev/convertidor-nup"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Convertidor-NUP-Windows-v*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "Convertidor-NUP-Mac-v*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

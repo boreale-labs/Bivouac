@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nup-extract",
+  "name": "nup_extract",
+  "summary": "Extracts and packs .nup game files",
+  "category": "files",
+  "repository": {
+    "id": 1448872029,
+    "name": "darkxex/nup_extract"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nup_extract.exe"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

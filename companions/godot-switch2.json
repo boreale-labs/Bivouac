@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "godot-switch2",
+  "name": "Godot 4.7 for Switch 2",
+  "summary": "Makes Switch 2 games with a version of the Godot engine",
+  "category": "games",
+  "repository": {
+    "id": 1468086015,
+    "name": "LananaHWP/godot-switch2"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "GodotNX47-Switch2-*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "kaiHEN to run what it exports",
+  "know": "Its author calls it an early release: much is untested"
+}

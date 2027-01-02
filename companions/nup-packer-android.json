@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nup-packer-android",
+  "name": "NUPPacker Android",
+  "summary": "Packs a game folder into a .nup file",
+  "category": "files",
+  "repository": {
+    "id": 1447810411,
+    "name": "nepotira/nuppacker-android"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "app-debug.apk"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies"
+  ]
+}

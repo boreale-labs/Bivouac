@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kaidrop",
+  "name": "KaiDrop",
+  "summary": "Sends music, videos and files from Windows to a Switch 2 that runs kaiHEN",
+  "category": "files",
+  "repository": {
+    "id": 1459588645,
+    "name": "mizuiroame/kaidrop"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "KaiDrop.exe"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "kaiHEN, with FTP or SW2Transfer on the console"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "switchnest-hotspot",
+  "name": "SwitchNest Hotspot",
+  "summary": "Connects a Switch 2 to a SteamOS computer over an offline hotspot, to send files",
+  "category": "network",
+  "repository": {
+    "id": 1462021055,
+    "name": "blueshockz47/SwitchNest-Hotspot-Linux"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "SwitchNest-Hotspot-Linux-v*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "SteamOS"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "ns2-homebrew-manager",
+  "name": "NS2 Homebrew Manager",
+  "summary": "Downloads Switch 2 homebrew on a computer and copies it to the console",
+  "category": "stores",
+  "repository": {
+    "id": 1512774237,
+    "name": "fsmirne/ns2-homebrew-manager"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "ns2-hbmgr-windows-x64.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ns2-hbmgr-macos-arm64"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ns2-hbmgr-linux-x64"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ]
+}
