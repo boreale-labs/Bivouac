@@ -33,6 +33,7 @@ import sheets  # noqa: E402
 import assets  # noqa: E402
 import boreale_site as boreale  # noqa: E402
 import camp_page  # noqa: E402
+import campers_page  # noqa: E402
 import card_page  # noqa: E402
 import comments  # noqa: E402
 import comments_page  # noqa: E402
@@ -47,6 +48,7 @@ import not_listed  # noqa: E402
 import open_data  # noqa: E402
 import own_source  # noqa: E402
 import picks_page  # noqa: E402
+import help_page  # noqa: E402
 import quality  # noqa: E402
 import quality_page  # noqa: E402
 import relations_page  # noqa: E402
@@ -112,6 +114,11 @@ def read(data: Path) -> dict:
     index["archived"] = [entry for entry in index.get("archived") or [] if entry["id"] not in listed and re.fullmatch(r"[a-z0-9-]+", entry["id"])]
     index["journal"] = journal.read(data, index)
     index["comments"] = once.clean(comments.read(data))
+    # The answers of "Works for me" (branch `works`): out of reach, no mission asks for a try (help_page.py).
+    try:
+        index["works"] = once.clean(json.loads((data / "works.json").read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        index["works"] = None
     return index
 
 
@@ -157,6 +164,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
                 + landscape.scene(art.camp(), catalog["scene_label"]),
         "devices": devices.symbols(), "find": finds.today(index, language, catalog, known, home),
         "picks": picks_page.section(index, language, catalog, known, home, site_parts.site_root(home, language)),
+        "help": help_page.invite(catalog, home),
         "facts": landscape.facts((catalog[f"fact_{key}"], catalog[f"fact_{key}_text"]) for key in ("host", "account", "same")),
         "new": by_console(apps, language, catalog, known, home),
         "needs": needs(apps, language, catalog, home), "mine": attribute(catalog["mine_new"]),
@@ -292,7 +300,7 @@ def chrome(site: boreale.Site, versions: dict, language: str, catalog: dict, roo
                             cta=("nav_add", f"{home}yours/"), current={"apps": "nav_apps", "list": "nav_apps", "all": "nav_apps", "compare": "nav_apps", "authors": "nav_apps", "aside": "nav_apps", "picks": "nav_apps", "pick": "nav_apps", "notlisted": "nav_apps", "sky": "nav_apps", "news": "nav_new", "camp": "nav_camp", "card": "nav_camp", "how": "nav_how", "formats": "nav_how"}.get(page)), search_index.button(catalog, home)), \
         landscape.footer(site, language, catalog, root, about=[catalog["footer_about"]], fine=catalog["footer_trademarks"],
                          takedown=(catalog["chrome_takedown"], f"{home}takedown/"), columns=[
-            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["picks_title"], f"{home}collections/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["out_title"], f"{home}not-listed/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["arch_title"], f"{home}archive/"), (catalog["nav_add"], f"{home}yours/")]),
+            (catalog["footer_index"], [(catalog["nav_apps"], f"{home}apps/"), (catalog["sky_title"], f"{home}sky/"), (catalog["picks_title"], f"{home}collections/"), (catalog["help_title"], f"{home}help/"), (catalog["mates_title"], f"{home}companions/"), (catalog["lab_title"], f"{home}lab/"), (catalog["out_title"], f"{home}not-listed/"), (catalog["cmp_title"], f"{home}compare/"), (catalog["nav_new"], f"{home}news/"), (catalog["nav_camp"], f"{home}camp/"), (catalog["nav_card"], f"{home}card/"), (catalog["nav_how"], f"{home}how/"), (catalog["gd_name"], f"{home}formats/"), (catalog["qual_title"], f"{home}quality/"), (catalog["aut_title"], f"{home}authors/"), (catalog["cp_title"], f"{home}campers/"), (catalog["arch_title"], f"{home}archive/"), (catalog["nav_add"], f"{home}yours/")]),
             (catalog["footer_project"], [("GitHub", GITHUB), (catalog["footer_rules"], f"{GITHUB}/blob/main/docs/rules.md"),
                                          (catalog["data_title"], f"{home}data/"), (catalog["footer_issue"], f"{GITHUB}/issues")])])
 
@@ -316,7 +324,7 @@ def frame_script(site: boreale.Site, versions: dict, language: str, catalog: dic
 
 
 # The looks a page has of its own, after the site's.
-STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks", "showcase"), "sheet": ("sheet",), "archived": ("home", "sheet"), "aside": ("aside",), "notlisted": ("aside",), "sky": ("sky",)}
+STYLES = {"picks": ("picks",), "pick": ("picks",), "home": ("home", "picks", "announcements"), "apps": ("home",), "camp": ("camp",), "news": ("camp", "announcements"), "card": ("camp", "card"), "formats": ("camp", "formats"), "compare": ("camp", "compare"), "list": ("compare", "picks", "showcase"), "sheet": ("sheet",), "archived": ("home", "sheet"), "aside": ("aside",), "notlisted": ("aside",), "sky": ("sky",), "help": ("help",), "campers": ("campers",)}
 
 
 # What a slim page loads in one file, slim.css, in this order.
@@ -357,8 +365,8 @@ def frame(site: boreale.Site, versions: dict, page: str, path: str, language: st
         "before": f'<script src="{root}assets/lost.js" data-shared="{" ".join(f"{folder(code)[:-1]}={folder(near)[:-1]}" for code, near in SHARED.items())}"></script>\n' if lost and not folder(language) else "",
         # A sheet reads the answers of "Works for me" (assets/works.js) and, as a list does, the recommendations
         # (assets/likes.js); a page of ANNOUNCING, the announcements.
-        "answers": f" {works_page.HOST}" if page in ("sheet", "list") else f" {announcements_page.HOST}" if page in ANNOUNCING else "", "framed": ANNOUNCING.get(page, ""),
-        "extra": values.get("extra", "") + "".join(f'\n<script src="{root}assets/{name}.js" defer></script>' for name in (["talk", "announcements"] if page == "news" else ["announcements"] if page == "home" else ["likes"] if page in ("list", "sheet") else [])), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
+        "answers": f" {works_page.HOST}" if page in ("sheet", "list", "campers") else f" {announcements_page.HOST}" if page in ANNOUNCING else "", "framed": ANNOUNCING.get(page, ""),
+        "extra": values.get("extra", "") + "".join(f'\n<script src="{root}assets/{name}.js" defer></script>' for name in (["talk", "announcements"] if page == "news" else ["announcements"] if page == "home" else ["likes"] if page in ("list", "sheet") else ["campers"] if page == "campers" else [])), "lang_script": f'<script src="{root}assets/lang.js"></script>' if slim and language == "en-US" else "",
         # The visitor's own camp and card: nothing done there is counted (boreale-site's umami.js).
         "main_audience": ' data-audience="private"' if page in ("camp", "card") else "", "camp_toggle": attribute(catalog["camp_toggle"]), "camp_dot": attribute(catalog["camp_dot"]), "camp_dot_risk": attribute(catalog["camp_dot_risk"]), "camp_kept": attribute(catalog["camp_kept"]), "camp_kept_again": attribute(catalog["camp_kept_again"]),
     }
@@ -512,7 +520,9 @@ def in_language(language: str) -> None:
         one = held[0]
         write("pick", f"collections/{one['id']}/", lambda home: picks_page.page(index, held, language, catalog, words, home, root(home)),   # noqa: B023
               f'{words.get(one["title"], one["title"])} · Bivouac', words.get(one["summary"], one["summary"]))   # noqa: B023
+    write("help", "help/", lambda home: help_page.page(index, language, catalog, words, home, root(home)), f'{catalog["help_title"]} · Bivouac', catalog["help_invite"])
     write("sky", "sky/", lambda home: sky_page.page(index, language, catalog, home), f'{catalog["sky_title"]} · Bivouac', catalog["sky_invite"])
+    write("campers", "campers/", lambda home: campers_page.page(catalog, home, root(home)), f'{catalog["cp_title"]} · Bivouac', catalog["cp_lede"])
     write("news", "news/", lambda home: news_page.page(index, language, catalog, words, home, site), f'{catalog["nav_new"]} · Bivouac', catalog["news_lede"], extra=news)
     write("card", "card/", lambda home: card_page.page(catalog, home), f'{catalog["nav_card"]} · Bivouac', catalog["card_lede"])
     write("formats", "formats/", lambda home: formats_page.page(index, language, catalog, home), f'{catalog["gd_name"]} · Bivouac', catalog["gd_lede"])
@@ -647,7 +657,7 @@ def build(out: Path, index: dict, data: Path, url: str = None, held: dict | None
     count = len(slim_pages(index))
     beside(lambda run: sum(run(near_pages, [(at, at + SOME) for at in range(0, count, SOME)])))
     consoles = [console for console in CONSOLES if on(index["apps"], console)]
-    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), "lab/", "not-listed/", "collections/", *(f"collections/{held[0]['id']}/" for held in picks_page.shown(index)), "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "takedown/", "authors/", "archive/",
+    paths = ["", "apps/", *(f"apps/{console}/" for console in consoles), *(f"apps/{console}/all/" for console in consoles), "companions/", *(f"companions/{console}/" for console in aside_page.served(index)), "lab/", "not-listed/", "help/", "collections/", *(f"collections/{held[0]['id']}/" for held in picks_page.shown(index)), "sky/", "news/", "camp/", "card/", "compare/", "how/", "formats/", "quality/", "data/", "yours/", "takedown/", "authors/", "campers/", "archive/",
              *(f"author/{name}/" for name in relations_page.paged(index)), *(f"app/{entry['id']}/" for entry in [*index["apps"], *index.get("archived", [])])]
     sitemaps(out, site, paths)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site.url}sitemap.xml\n", encoding="utf-8")

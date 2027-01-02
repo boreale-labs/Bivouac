@@ -30,6 +30,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
 | `assets/morph.js` | from one page to the next, a homebrew's icon and a collection's poster go to their place, and back ([Movement](#movement)). In the head of `template.html` and at the top of `frame.js` |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
+| `help.html`, `assets/help.css` | the missions ([Help the camp](#help-the-camp)) |
 | `assets/showcase.css` | a console's list as cards, the way it is first shown: the capture, or else a landscape drawn by the style sheet in the homebrew's colour. The visitor may ask for rows instead (`bivouac-view`, `site.js`). Loaded on these lists only |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
@@ -249,6 +250,31 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 - The version the sheet shows today is counted on its own; others are listed apart and never added to it.
 - The form's free text is not copied to the sheet: each answer leads to GitHub.
 - **Moderation**: delete the discussion and it leaves within minutes; close it and it leaves with the daily run.
+
+## Help the camp
+
+[`help/`](../tools/help_page.py) lists small missions, per device, drawn at each build from what the catalogue lacks. Nobody writes them.
+
+| Mission | Drawn from | Where it leads |
+| --- | --- | --- |
+| Say if it works | `works.json` (branch `works`, fetched by `site-build.yml`): nobody answered for this device, or not for today's version, or not on the latest system | the sheet's « Works for me », open on that device (`?tried=`) |
+| Find a picture | a project under a licence whose sheet has no capture and points to none | the project, then the correction form, filled in |
+| Translate a line | a summary the language has no translation of; the part is absent while none is missing | the correction form, filled in |
+
+- **Nothing risky is asked to be tried** (`safe()`): only a program opened by hand, up to date, whose code was read, that unlocks nothing, changes no system file and carries no warning nor risk. System tools, launchers, mods and overlays are never asked for.
+- Three of each a day, drawn from the forty most followed, so that the page moves and everyone is not sent to the same ones; a homebrew with an older answer comes first.
+- Without `works.json`, or without the sheets' comments, no mission asks for a try. No count is shown, and nothing that is empty.
+- GitHub's forms are in English and need an account: the page says so where one leaves from.
+
+## Campers
+
+`campers/` thanks those who help build Bivouac **and asked to be named**; a sheet's « Works for me » part says « Tried by » and « Proposed by » with the same names ([`tools/campers.py`](../tools/campers.py)).
+
+- **The box**, never ticked in advance, is on the forms that propose, correct and answer « Works for me », and in the pull request template (collections, translations, sheets). It names the contribution it is ticked on: a merged pull request, an issue that proposed a homebrew now listed, a correction closed as completed, an answer that still counts.
+- **Taking a name off**: untick the box, or open the form [`unname.yml`](../.github/ISSUE_TEMPLATE/unname.yml), which covers everything opened before it.
+- A homebrew's author is not thanked for their own: their page and badge already say who they are. Names are in alphabetical order, with no count and no ranking.
+- **No publication**: [`works.yml`](../.github/workflows/works.yml) adds `campers` and `collections` to `works.json` on the branch `works`, which the browser reads ([`assets/campers.js`](assets/campers.js)).
+- A « Works for me » answer shows its account on the sheet whether the box is ticked or not, as it is a public message of GitHub.
 
 ## Announcements
 

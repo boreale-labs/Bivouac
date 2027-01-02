@@ -21,4 +21,10 @@ docs(readme): …): CI checks it, and the squash merge makes it the commit subje
 - [ ] Every new sheet follows [the rules](docs/rules.md): public source, a file published by its author, nothing on the refused list
 - [ ] Every fact comes from the project's own repository, and nothing is copied from another catalogue
 
+## Campers page
+
+<!-- Optional, unticked by default: tick it to be thanked by name on the site. -->
+
+- [ ] Name me on Bivouac's campers page
+
 Merge: squash

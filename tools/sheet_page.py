@@ -738,7 +738,7 @@ def rest(app: dict, index: dict, language: str, catalog: dict, home: str, url: s
         "compare": compare_page.start(app, index, home, catalog),
         "hand": hand(app, catalog),
         # « Works for me » has somewhere to be answered where the comments do.
-        "works": works_page.block(app, catalog) if index.get("comments") else "",
+        "works": works_page.block(app, catalog, home) if index.get("comments") else "",
         "numbers": ("" if many(app) else file_names(app, language, catalog)) + opens(app, catalog) + formats_page.learn(app, catalog, home) + figures(app, index, language, catalog),
         "shots": shots(app, site_root(home, language), language, catalog) or no_shot(app, catalog),
         "quality": quality_page.scale(app, language, catalog, home),
