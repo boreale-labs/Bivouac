@@ -166,7 +166,7 @@ def home_page(index: dict, language: str, catalog: dict, known: dict, home: str)
         "devices": devices.symbols(), "find": finds.today(index, language, catalog, known, home),
         "picks": picks_page.section(index, language, catalog, known, home, site_parts.site_root(home, language)),
         "help": help_page.invite(catalog, home),
-        "life": pulse_page.section(catalog, home, site_parts.site_root(home, language)),
+        "life": pulse_page.section(catalog, site_parts.site_root(home, language)),
         "facts": landscape.facts((catalog[f"fact_{key}"], catalog[f"fact_{key}_text"]) for key in ("host", "account", "same")),
         "new": by_console(apps, language, catalog, known, home),
         "needs": needs(apps, language, catalog, home), "mine": attribute(catalog["mine_new"]),
