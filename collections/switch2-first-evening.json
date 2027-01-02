@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "switch2-first-evening",
+  "title": "First evening on Switch 2",
+  "summary": "Check your DNS, back up your saves, then a menu, updates and a first emulator",
+  "homebrews": [
+    {
+      "id": "90dns-tester-ns2",
+      "why": "Check that your DNS blocks Nintendo's servers; it does not promise to spare you a ban"
+    },
+    {
+      "id": "jksv-ns2",
+      "why": "Back up your game saves before trying anything else"
+    },
+    {
+      "id": "sphaira",
+      "why": "A menu with a file browser, that also takes files from your computer"
+    },
+    {
+      "id": "kaiupdater",
+      "why": "Finds the homebrew on your SD card and updates it, checking each download"
+    },
+    {
+      "id": "mgba-switch2",
+      "why": "Play your own Game Boy games: one file to copy, and no games come with it"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}
