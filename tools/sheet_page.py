@@ -19,6 +19,7 @@ import formats_page
 import quality
 import sheets
 import quality_page
+import month_page
 import picks_page
 import relations_page
 import site_art as art
@@ -287,7 +288,7 @@ def hero(app: dict, index: dict, language: str, catalog: dict, known: dict, home
     <p class="trail"></p>
     <div class="who">{tile(app, root, "large")}<div><h1>{breakable(app["name"])}</h1>
       <p>{author(app, catalog, relations_page.to(relations_page.login_of(app), index, home))}{relations_page.co_authors(app, index, catalog, home)}{early} <span class="who-for">{" ".join(f"""<b data-draw="dv-{one["console"]}">{CONSOLES[one["console"]]}</b>""" for one in app["files"])}</span></p>{relations_page.versions(app, index, catalog, home)}</div></div>
-    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{in_collections(app, index, language, catalog, known, home)}{after}</div>
+    <div class="sheet-what"><p class="lede">{said(app, known, language)}</p>{relations_page.fork_of(app, index, language, catalog, known, home)}{needs}{games(app, catalog)}{answer(app, language, catalog, own_level(app, catalog, home))}{in_collections(app, index, language, catalog, known, home)}{this_month(app, index, catalog, home)}{after}</div>
     <div class="sheet-get">{before}{quality_page.before(app, language, catalog, known)}{f"""<p class="get-for">{catalog["download"]}</p>""" if many(app) else ""}<div class="actions">{downloads(app, catalog)}<a class="button" href="{link(app["repository"]["url"])}">{catalog["source"]}</a></div>{file_names(app, language, catalog) if many(app) else ""}{built_mark(app, catalog)}{read_on(app, index, language, catalog)}</div>
     <div class="sheet-main"><div class="sheet-media{" has" if (app.get("pictures") or {}).get("shots") else ""}"></div>{does(app, known, language, catalog, split=False)}</div>
   </section>'''
@@ -611,6 +612,18 @@ def in_collections(app: dict, index: dict, language: str, catalog: dict, known: 
     """At the end of what it is: the ways to the collections that picked it."""
     ways = "".join(f'<a href="{home}collections/{one["id"]}/">{said(one, known, language, "title")}</a>' for one in collected(index).get(app["id"], []))
     return f'<p class="in-colls"><span>{catalog["picks_in"]}</span>{ways}</p>' if ways else ""
+
+
+@kept
+def monthly(index: dict) -> dict:
+    return {"ids": month_page.chosen(index)}
+
+
+def this_month(app: dict, index: dict, catalog: dict, home: str) -> str:
+    """After the collections: the way to the month's meet-up, on the sheets of its homebrews."""
+    if app["id"] not in monthly(index)["ids"]:
+        return ""
+    return f'<p class="in-colls"><span>{catalog["mo_in"]}</span><a href="{home}month/">{catalog["mo_title"]}</a></p>'
 
 
 @kept
