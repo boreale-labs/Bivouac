@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kaihen-ftpd-plugin",
+  "name": "kaihen-ftpd-plugin",
+  "summary": "FTP server for the SD card, as a kaiHEN plugin that starts at boot",
+  "category": "network",
+  "purposes": [
+    "ftp-server"
+  ],
+  "repository": {
+    "id": 1457152014,
+    "name": "NerdsMcGee/kaihen-ftpd-plugin"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-ftpd-plugin-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "No password: any user name is accepted. Use it only on a network you trust.",
+  "reviewed": "2027-01-02"
+}

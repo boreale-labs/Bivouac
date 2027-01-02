@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kaicards",
+  "name": "KaiCards",
+  "summary": "Flashcards that study your Anki decks",
+  "category": "media",
+  "repository": {
+    "id": 1476146617,
+    "name": "mizuiroame/kaicards"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiCards.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

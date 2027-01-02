@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx2-amiibo",
+  "name": "NX2 Amiibo",
+  "summary": "Creates, collects and scans virtual amiibo for games to read",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 1505599040,
+    "name": "Pyro1992/nx2-amiibo"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-amiibo.nro"
+    }
+  ],
+  "needs": "kaiHEN; the optional overlay needs Ultrahand for Switch 2",
+  "know": "Only works with games started from the HOME menu, not through the homebrew menu",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

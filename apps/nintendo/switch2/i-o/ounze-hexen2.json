@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ounze-hexen2",
+  "name": "oUnZe Hexen II",
+  "summary": "Hexen II and Portal of Praevus on the Switch 2, from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1511770702,
+    "name": "nealcobu-1989/oUnZe-Hexen2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounze-hexen2-*.zip"
+    }
+  ],
+  "needs": "The data1 folder of your own copy of Hexen II",
+  "warns": [
+    "game"
+  ],
+  "docs": "https://github.com/nealcobu-1989/oUnZe-Hexen2/blob/HEAD/docs/GAME-FILES.md",
+  "reviewed": "2027-01-02"
+}

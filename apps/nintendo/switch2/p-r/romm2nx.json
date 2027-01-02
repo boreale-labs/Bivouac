@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "romm2nx",
+  "name": "romM2NX",
+  "summary": "Client for RomM, your own game server, with save sync",
+  "category": "network",
+  "purposes": [
+    "rom-library"
+  ],
+  "repository": {
+    "id": 1506849349,
+    "name": "porkchopkilla/romM2NX-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "romM2NX.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a RomM server of your own",
+  "know": "The project provides no games",
+  "reviewed": "2027-01-02"
+}

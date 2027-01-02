@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ouncedvr",
+  "name": "OunceDVR",
+  "summary": "Streams the Switch 2's picture and sound to a computer over the network or USB",
+  "category": "streaming",
+  "purposes": [
+    "live-broadcast",
+    "screen-capture"
+  ],
+  "repository": {
+    "id": 1464957968,
+    "name": "calbeeb/OunceDVR"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN 20261201.1 and the project's program on a computer",
+  "know": "Replaces some of kaiHEN's files: back up the kaihen folder first",
+  "unlocks": true,
+  "reviewed": "2027-01-02"
+}

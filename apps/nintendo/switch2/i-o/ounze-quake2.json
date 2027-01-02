@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ounze-quake2",
+  "name": "oUnZe Quake II",
+  "summary": "Plays Quake II, the 2023 re-release and the original, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1511770596,
+    "name": "nealcobu-1989/oUnZe-Quake2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounze-quake2-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Quake II",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

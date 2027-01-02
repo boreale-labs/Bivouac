@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kaijam",
+  "name": "KaiJam",
+  "summary": "Metronome, reference tones, string tuner, piano, drum pads and MIDI player",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1479751403,
+    "name": "mizuiroame/kaijam"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiJam.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The tuner is a work in progress: the console's voice filtering can silence repeated plucks and held sounds",
+  "reviewed": "2027-01-02"
+}

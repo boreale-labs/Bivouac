@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kaikart",
+  "name": "KaiKart",
+  "summary": "Plays Mario Kart Wii and Retro Rewind, rebuilt for the console, from your own disc image",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1447834787,
+    "name": "6rimson/KaiKart"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiKart-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Mario Kart Wii (PAL, RMCP01) as a disc image, and kaiHEN",
+  "know": "About 6 GB free on the SD card, and the internet at the first start unless the files are copied by hand",
+  "warns": [
+    "game",
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

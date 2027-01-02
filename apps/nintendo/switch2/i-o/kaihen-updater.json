@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kaihen-updater",
+  "name": "KaiHEN Updater",
+  "summary": "Updates or reloads kaiHEN without restarting the console",
+  "category": "system",
+  "purposes": [
+    "module-manager"
+  ],
+  "repository": {
+    "id": 1486547558,
+    "name": "ouncebrew/kaihen-updater"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-updater.nro"
+    }
+  ],
+  "needs": "kaiHEN with hot reload",
+  "reviewed": "2027-01-02"
+}

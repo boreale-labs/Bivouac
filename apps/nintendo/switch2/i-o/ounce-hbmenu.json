@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "ounce-hbmenu",
+  "name": "ounce-hbmenu",
+  "summary": "Homebrew menu for the Switch 2 with a HOME-style interface and shortcuts",
+  "category": "launchers",
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "repository": {
+    "id": 1475590383,
+    "name": "Doofenshmirtz-Homebrew-Incorporated/ounce-hbmenu"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "hbmenu.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "switch2-hbmenu-home"
+      ],
+      "adds": "Adds more Switch 2 and PS4 interface styles",
+      "quote": "* Switch 2 HOME UI, Settings and tactile SFX: [ImDella](https://github.com/ImDella), from [Switch2-HBmenu-Home](https://github.com/ImDella/Switch2-HBmenu-Home).",
+      "source": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/ounce-hbmenu/blob/5479d73ca5596be0778b3ec998ce5aff51758b19/README.md?plain=1#L62"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

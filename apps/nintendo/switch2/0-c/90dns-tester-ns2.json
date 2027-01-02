@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "90dns-tester-ns2",
+  "name": "90DNS Tester for Switch 2",
+  "summary": "Tests whether the console's DNS blocks Nintendo's servers",
+  "category": "network",
+  "purposes": [
+    "dns-tester"
+  ],
+  "repository": {
+    "id": 1457097069,
+    "name": "souldbminerr/90DNS-Tester"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Switch_90DNS_tester.nro"
+    }
+  ],
+  "know": "Its author says a blocked result does not guarantee protection from bans.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "90dns-tester"
+      ],
+      "adds": "Also tests the asynchronous DNS lookup of firmware 23",
+      "quote": "A modified version of [Switch 90DNS Tester](https://github.com/meganukebmp/Switch_90DNS_tester), retaining the original application name.",
+      "source": "https://github.com/souldbminerr/90DNS-Tester/blob/34f39a2fa98e07d40b67edbdace417becd1eeef9/README.MD?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

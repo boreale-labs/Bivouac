@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx2-mercedesworldracing",
+  "name": "Mercedes-Benz World Racing for Switch 2",
+  "summary": "Plays Mercedes-Benz World Racing (PC, 2003) with its code rebuilt, from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1476991126,
+    "name": "Stef-ZT/nx2-mercedesworldracing"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "mwr-1.1.7.nro"
+    }
+  ],
+  "needs": "Your own copy of Mercedes-Benz World Racing for PC, with mbwr_pc.exe version 1.1.7, and kaiHEN",
+  "know": "Beta. No online or LAN play",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

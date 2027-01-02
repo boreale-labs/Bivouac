@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sdbench-nx2",
+  "name": "SD Bench",
+  "summary": "Measures the speed of the microSD card in the Switch 2",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1467004607,
+    "name": "OverkillLabs3/sdbench-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sdbench-nx2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Needs about 512 MB free on the card",
+  "reviewed": "2027-01-02"
+}

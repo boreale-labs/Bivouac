@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "nfsmw-nx2",
+  "name": "Need for Speed: Most Wanted for Switch 2",
+  "summary": "The Xbox 360 version of Need for Speed: Most Wanted rebuilt for the Switch 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1492677855,
+    "name": "Pyro1992/nfsmw-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nfsmw-nx2_drako3d.nro"
+    }
+  ],
+  "needs": "The files of your own copy of the Xbox 360 game (USA or PAL German)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nfsmw-nx"
+      ],
+      "adds": "A Switch 2 version",
+      "quote": "Original Switch 1 port by [StevensND](https://github.com/StevensND/nfsmw-nx).",
+      "source": "https://github.com/Pyro1992/nfsmw-Switch2/blob/d6fe2c22c1abb76e2dcae814eed9ef2c8f6851d1/README.md?plain=1#L302"
+    }
+  ]
+}

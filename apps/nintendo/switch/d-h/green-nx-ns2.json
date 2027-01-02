@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "green-nx-ns2",
+  "name": "green-nx for Switch 2",
+  "summary": "Client for Xbox cloud gaming, for the Switch and the Switch 2",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1460320934,
+    "name": "davidkalil10/green-nx_switch-2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "green-nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "green-nx-switch2.nro"
+    }
+  ],
+  "needs": "A Microsoft account, with Game Pass for its games, and kaiHEN on a Switch 2",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "green-nx"
+      ],
+      "adds": "Runs on the Switch 2 too",
+      "quote": "**Nintendo Switch 2 support** added by **David Kalil Braga** ([@davidkalil10](https://github.com/davidkalil10))",
+      "source": "https://github.com/davidkalil10/green-nx_switch-2/blob/713e5ee71063ceb224c3c08248e8bee9d1d5246e/README.md?plain=1#L14"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

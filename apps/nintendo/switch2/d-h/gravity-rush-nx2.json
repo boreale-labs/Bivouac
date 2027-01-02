@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gravity-rush-nx2",
+  "name": "Gravity Rush for Switch 2",
+  "summary": "Plays Gravity Rush with a PS Vita emulator built for that game, from the user's own files",
+  "category": "games",
+  "repository": {
+    "id": 1462679092,
+    "name": "Bryce4643/Gravity-Rush-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "GravityRush-NX2-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN, your own copy of Gravity Rush (USA, PCSA00011) and the PS Vita firmware",
+  "know": "The game is installed with Vita3K on a computer first",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

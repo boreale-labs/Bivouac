@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "jksv-ounce",
+  "name": "JKSV (jksv-ounce)",
+  "summary": "Backs up and restores game saves on the Switch 2",
+  "category": "saves",
+  "purposes": [
+    "save-manager"
+  ],
+  "repository": {
+    "id": 1482978060,
+    "name": "OkBruh/jksv-ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "JKSV.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

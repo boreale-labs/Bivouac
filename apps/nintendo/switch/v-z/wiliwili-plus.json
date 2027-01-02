@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "wiliwili-plus",
+  "name": "wiliwili (thedavidweng)",
+  "summary": "Client for the video site Bilibili, with smoother scrolling comments",
+  "category": "media",
+  "purposes": [
+    "video-sites"
+  ],
+  "repository": {
+    "id": 1469714884,
+    "name": "thedavidweng/wiliwili-plus"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "wiliwili-NintendoSwitch-*-deko3d.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "wiliwili-switch2-sd.zip"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "reviewed": "2027-01-02",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "wiliwili"
+      ],
+      "adds": "A Switch 2 version, smoother comments and optional multi-CDN loading",
+      "quote": "基于 [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili)（v1.6.0）的统一增强分支",
+      "source": "https://github.com/thedavidweng/wiliwili-plus/blob/ec3584109971c11a9c40de9662447517943e136f/README.md?plain=1#L3"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ounze-quake",
+  "name": "oUnZe Quake",
+  "summary": "Quake on the Switch 2 with vkQuake, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1511770490,
+    "name": "nealcobu-1989/oUnZe-Quake"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounze-quake-*.zip"
+    }
+  ],
+  "needs": "The data files of your own copy of Quake",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

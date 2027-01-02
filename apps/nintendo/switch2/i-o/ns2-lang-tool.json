@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ns2-lang-tool",
+  "name": "NS2 Language Tool",
+  "summary": "Changes the Switch 2 system language and region separately",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1475279872,
+    "name": "SeanHeuc/ns2-lang-tool"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ns2-lang-tool-*.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "After a change most system menus keep the old language. On Japan-only consoles on 23.0.1, a restart brings Japanese back",
+  "reviewed": "2027-01-02"
+}

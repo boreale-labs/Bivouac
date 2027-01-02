@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kai-mtp",
+  "name": "Kai-MTP",
+  "summary": "Copies files between a computer and the Switch 2's SD card, over USB and the network",
+  "category": "files",
+  "purposes": [
+    "usb-transfer",
+    "file-transfer"
+  ],
+  "repository": {
+    "id": 1482777797,
+    "name": "Sank-kab/Kai-MTP"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kai-mtp.nro"
+    }
+  ],
+  "know": "Files over 4 GiB need an exFAT card. The full-speed desktop app is for Windows",
+  "reviewed": "2027-01-02"
+}

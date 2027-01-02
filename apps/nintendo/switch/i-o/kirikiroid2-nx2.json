@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "kirikiroid2-nx2",
+  "name": "Kirikiroid2-NX2",
+  "summary": "Plays your own visual novels made with KiriKiri",
+  "category": "games",
+  "purposes": [
+    "visual-novels",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1474216042,
+    "name": "pdapandapda/Kirikiroid2-NX2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "kirikiroid2-nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "kirikiroid2-nx2.nro"
+    }
+  ],
+  "needs": "A game made with KiriKiri",
+  "know": "On the first Switch, to be opened from a game, not from the album, to have all the memory",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kirikiroid2-nx"
+      ],
+      "adds": "Adds a file built for the Switch 2",
+      "quote": "**Erige005** (from Vietnam) — Kirikiroid2-NX creator & maintainer",
+      "source": "https://github.com/pdapandapda/Kirikiroid2-NX2/blob/1463b8b5c763b3014556b690d1a4a7ceb64f9345/README.md?plain=1#L100"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

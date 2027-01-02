@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "melonds-switch2",
+  "name": "melonDS Switch 2",
+  "summary": "Experimental Nintendo DS emulator for the Switch 2, based on melonDS",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ds"
+  ],
+  "repository": {
+    "id": 1462204494,
+    "name": "ac1dburnz/melonDS-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "melonds-switch2-experimental.zip"
+    }
+  ],
+  "know": "Experimental, says its author: game compatibility and speed are not verified",
+  "reviewed": "2027-01-02"
+}

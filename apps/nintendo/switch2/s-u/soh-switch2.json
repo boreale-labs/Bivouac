@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "soh-switch2",
+  "name": "Ship of Harkinian for Switch 2",
+  "summary": "Port of The Legend of Zelda: Ocarina of Time, from the user's own copy",
+  "category": "games",
+  "repository": {
+    "id": 1450917499,
+    "name": "mysterypaintwo/Shipwright-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "soh-switch2-*.zip"
+    }
+  ],
+  "needs": "The files of your own copy of Ocarina of Time (Nintendo 64)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

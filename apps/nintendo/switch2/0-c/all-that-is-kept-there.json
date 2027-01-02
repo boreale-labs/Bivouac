@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "all-that-is-kept-there",
+  "name": "All That Is Kept There",
+  "summary": "Reads and exports the error reports, play history, news and factory records kept on a Switch 2",
+  "category": "system",
+  "purposes": [
+    "system-log",
+    "console-details"
+  ],
+  "repository": {
+    "id": 1510226520,
+    "name": "CriticalThinkingHorizon/AllThatIsKeptThereNX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "AllThatIsKeptThere.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lswtcs-sx2",
+  "name": "LEGO Star Wars: The Complete Saga for Switch 2",
+  "summary": "Port of LEGO Star Wars: The Complete Saga, from your own Android copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1465441802,
+    "name": "AlvaroEPena/lswtcs_sx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "lswtcs-sx2.nro"
+    }
+  ],
+  "needs": "kaiHEN, and your own Android copy of the game, version 2.0.2.02",
+  "know": "A full playthrough has not been validated.",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

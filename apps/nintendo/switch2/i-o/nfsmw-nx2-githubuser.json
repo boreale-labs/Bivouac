@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "nfsmw-nx2-githubuser",
+  "name": "Need for Speed: Most Wanted for Switch 2",
+  "summary": "The Xbox 360 version of Need for Speed: Most Wanted rebuilt for the Switch 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1467442757,
+    "name": "githubuser77777/nfsmw-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nfsmw-nx-usa.nro"
+    }
+  ],
+  "needs": "The files of your own copy of the Xbox 360 game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

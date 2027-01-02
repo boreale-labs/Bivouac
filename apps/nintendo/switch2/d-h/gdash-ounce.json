@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "gdash-ounce",
+  "name": "Geometry Dash for Switch 2",
+  "summary": "Runs the Android version of Geometry Dash on the Switch 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1472131710,
+    "name": "bigbigrat18/gdash_ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "gdash_ounce.nro"
+    }
+  ],
+  "needs": "The files of your own copy of Geometry Dash for Android (arm64, 2.2.14x), and kaiHEN",
+  "warns": [
+    "game",
+    "fetches"
+  ],
+  "reviewed": "2027-01-02",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "gdash-nx"
+      ],
+      "adds": "A Switch 2 version with the Geode mod loader",
+      "quote": "naga (NaGaa95) for the original Geometry Dash Switch port this fork builds on.",
+      "source": "https://github.com/bigbigrat18/gdash_ounce/blob/e1d2ef6fe4b6901c944597882d0d601792a9a10d/README.md?plain=1#L173"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "simple-mod-manager-ns2",
+  "name": "SimpleModManager S2",
+  "summary": "Turns game mods on and off on the Switch 2",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1497103659,
+    "name": "thefriendlyhedgehog/SimpleModManager-S2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SimpleModManager-S2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "simple-mod-manager"
+      ],
+      "quote": "build of [nadrino/SimpleModManager](https://github.com/nadrino/SimpleModManager) (`v2.1.4`), configured for **kaiHEN**",
+      "source": "https://github.com/thefriendlyhedgehog/SimpleModManager-S2/blob/2d68b06f6b14bb135c6037b5b3ee12f1da4c32ae/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

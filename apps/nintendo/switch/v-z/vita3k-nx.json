@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "vita3k-nx",
+  "name": "Vita3K NX",
+  "summary": "PS Vita emulator",
+  "category": "emulators",
+  "purposes": [
+    "emulator-vita"
+  ],
+  "repository": {
+    "id": 1302447413,
+    "name": "NaGaa95/Vita3K-nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Vita3K.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "Vita3K-NX2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "know": "Experimental, says its author: expect crashes, low compatibility and poor performance",
+  "warns": [
+    "firmware",
+    "keys",
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

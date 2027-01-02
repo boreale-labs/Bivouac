@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ouncerpc",
+  "name": "ouncerpc",
+  "summary": "Shows the game running on the Switch 2 as your Discord activity, through a companion app on a computer",
+  "category": "network",
+  "purposes": [
+    "discord-status"
+  ],
+  "repository": {
+    "id": 1465655498,
+    "name": "WeWaffles/ouncerpc"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncerpc-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and a computer signed into the Discord app that runs the companion",
+  "know": "Restart the console once after copying the plugin",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sierra-s2",
+  "name": "Sierra S2",
+  "summary": "Runs Grand Theft Auto: San Andreas natively from the user's own PC game files",
+  "category": "games",
+  "repository": {
+    "id": 1496979319,
+    "name": "coldbreathAI/Sierra-S2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Sierra-S2-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Grand Theft Auto: San Andreas for PC, classic version 1.0",
+  "know": "Public beta: version 0.4.1 was not tested for gameplay on a Switch 2. The PS2 HD style needs your own PAL disc",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "starship-switch2",
+  "name": "Starship for Switch 2",
+  "summary": "Port of Star Fox 64, from your own ROM",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1457959203,
+    "name": "mysterypaintwo/Starship-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "starship-switch2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own US Star Fox 64 ROM",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

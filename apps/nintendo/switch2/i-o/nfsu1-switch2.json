@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nfsu1-switch2",
+  "name": "Need for Speed: Underground for Switch 2",
+  "summary": "Plays Need for Speed: Underground with its Xbox code rebuilt for the console, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1487489304,
+    "name": "Pyro1992/nfsu1-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nfsu1x-vulkan.nro"
+    }
+  ],
+  "needs": "Your own copy of Need for Speed: Underground (Xbox, NTSC-U)",
+  "know": "A first port: the author says to expect rough edges. To be started from a game, not from the album",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

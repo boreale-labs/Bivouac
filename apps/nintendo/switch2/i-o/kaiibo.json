@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kaiibo",
+  "name": "kaiibo",
+  "summary": "Makes Switch 2 games read virtual amiibo figures from your own dumps",
+  "category": "mods",
+  "purposes": [
+    "figure-emulation"
+  ],
+  "repository": {
+    "id": 1506364351,
+    "name": "WolfThatMoos/kaiibo"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiibo-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, your own amiibo dumps, and Ultrahand to choose a figure",
+  "know": "Experimental. Switch 2 games only",
+  "reviewed": "2027-01-02"
+}
