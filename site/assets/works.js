@@ -166,7 +166,15 @@
       if (file.schema !== 1 || !file.open) return;
       show(part, app, file.sheets[app.id], file.systems, file.campers);
       part.hidden = false;
-      if (location.hash === "#works") {
+      const asked = new URLSearchParams(location.search).get("tried");
+      // A mission of "Help the camp" leads here for one console (`?tried=`): the choices open on it.
+      const select = part.querySelector('[name="console"]');
+      if (select && app.consoles.some((one) => one.id === asked)) {
+        part.querySelector(".wk-say").open = true;
+        select.value = asked;
+        select.dispatchEvent(new Event("change"));
+      }
+      if (location.hash === "#works" || asked) {
         for (let one = part.closest("details"); one; one = one.parentElement.closest("details")) one.open = true;
         part.scrollIntoView();
       }
