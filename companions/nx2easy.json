@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nx2easy",
+  "name": "nx2-relink Easy",
+  "summary": "Turns a Switch 2 game you own into a homebrew file, from your browser",
+  "category": "launchers",
+  "repository": {
+    "id": 1471919715,
+    "name": "kreturns2/Nx2easy"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nx2easy.exe"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "Python, devkitPro and ounce-devkit",
+  "know": "Its author calls it experimental: crashes, data loss and a ban are possible",
+  "warns": [
+    "copies"
+  ]
+}

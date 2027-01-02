@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "picoswitch2",
+  "name": "PicoSwitch2",
+  "summary": "Connects Bluetooth controllers to the Switch 2 through a Raspberry Pi Pico W",
+  "category": "controllers",
+  "repository": {
+    "id": 1284238698,
+    "name": "notsosaelin/PicoSwitch2"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "PicoSwitchWGA-pico_w.uf2"
+    },
+    {
+      "runs_on": "board",
+      "file": "PicoSwitchWGA-pico2_w.uf2"
+    },
+    {
+      "runs_on": "windows",
+      "file": "PicoSwitch2-Companion-Setup-*-x64.exe"
+    },
+    {
+      "runs_on": "linux",
+      "file": "PicoSwitch2Companion-v*-linux-x64"
+    },
+    {
+      "runs_on": "android",
+      "file": "PicoSwitch2-Companion-*-android.apk"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Raspberry Pi Pico W or Pico 2 W"
+}

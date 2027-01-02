@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "linkpulse",
+  "name": "LinkPulse",
+  "summary": "Shows the Switch game you pick on your Discord profile",
+  "category": "network",
+  "repository": {
+    "id": 1507652092,
+    "name": "RyLayn/LinkPulse"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "LinkPulse-Setup-*.exe"
+    },
+    {
+      "runs_on": "android",
+      "file": "LinkPulse-Android-*.apk"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "fetches"
+  ]
+}

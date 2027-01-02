@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "switch2-input-display",
+  "name": "Switch 2 Input Display",
+  "summary": "Shows on Windows the buttons pressed on the controller of a Switch 2",
+  "category": "controllers",
+  "repository": {
+    "id": 1514499162,
+    "name": "yuri-wo-taisetuni/switch2-input-display"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "switch2-input-display-v*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Raspberry Pi Pico 2 W between the controller and the console",
+  "know": "Its interface is in Japanese"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nup-editor",
+  "name": "NupEditor",
+  "summary": "Edits, repairs, extracts and packs .nup game files",
+  "category": "files",
+  "repository": {
+    "id": 1508130798,
+    "name": "xbcyl813/NupEditor"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NupEditor.exe"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": ".NET 8 Desktop Runtime",
+  "warns": [
+    "copies",
+    "fetches"
+  ]
+}

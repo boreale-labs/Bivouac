@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "nx2-flow-companion",
+  "name": "nx2-flow companion",
+  "summary": "Prepares the card of nx2-flow from a computer: pictures, styles and games",
+  "category": "launchers",
+  "repository": {
+    "id": 1477671449,
+    "name": "Olmectron/nx2-flow-companion"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "nx2-flow-companion-windows-setup.exe"
+    },
+    {
+      "runs_on": "macos",
+      "file": "nx2-flow-companion-macos.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "nx2-flow-companion-linux-x86_64.AppImage"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "nx2-flow on the console",
+  "warns": [
+    "copies",
+    "fetches"
+  ],
+  "goes_with": [
+    "nx2-flow"
+  ]
+}

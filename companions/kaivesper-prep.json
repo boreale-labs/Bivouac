@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "kaivesper-prep",
+  "name": "KaiVesper Prep",
+  "summary": "Prepares the SD card for KaiVesper from Windows, with your own unencrypted games",
+  "category": "launchers",
+  "repository": {
+    "id": 1473703837,
+    "name": "Sank-kab/KaiVesper-Prep"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "KaiVesper-Prep-v*-win.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "kaiHEN",
+  "know": "A beta version",
+  "warns": [
+    "copies",
+    "fetches"
+  ],
+  "goes_with": [
+    "kaivesper"
+  ]
+}

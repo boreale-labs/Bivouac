@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "tethersnap",
+  "name": "Tethersnap",
+  "summary": "Copies the captures of a console to a Mac",
+  "category": "media",
+  "repository": {
+    "id": 1353230214,
+    "name": "Luminoid/Tethersnap"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "Tethersnap-*.dmg"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch",
+    "ps5",
+    "ps4"
+  ]
+}

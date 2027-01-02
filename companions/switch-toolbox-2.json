@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "switch-toolbox-2",
+  "name": "Switch Toolbox 2",
+  "summary": "Views and edits the files of Nintendo games",
+  "category": "mods",
+  "repository": {
+    "id": 1443501788,
+    "name": "realTimexo/Switch-Toolbox-2"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SwitchToolbox2-*.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2",
+    "wiiu",
+    "n3ds"
+  ],
+  "know": "Keep a copy of a file before you edit it",
+  "warns": [
+    "copies",
+    "keys"
+  ]
+}

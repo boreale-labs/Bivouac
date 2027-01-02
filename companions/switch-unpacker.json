@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "switch-unpacker",
+  "name": "Switch Unpacker",
+  "summary": "Extracts XCI, NSP and .nup game files",
+  "category": "files",
+  "repository": {
+    "id": 1487309189,
+    "name": "luismarcondesmed-art/switch-unpacker"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "SwitchUnpacker-Setup-*.exe"
+    },
+    {
+      "runs_on": "windows",
+      "file": "SwitchUnpacker-Portable-*.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "needs": "Your console's prod.keys, for XCI and NSP files",
+  "warns": [
+    "copies",
+    "keys"
+  ]
+}

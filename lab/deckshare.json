@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "deckshare",
+  "name": "DeckShare",
+  "summary": "Joins a Switch 2's GameShare from a Steam Deck or a Linux computer",
+  "category": "streaming",
+  "repository": {
+    "id": 1512293891,
+    "name": "mdogwoop/DeckShare"
+  },
+  "reviewed": "2027-01-02",
+  "consoles": [
+    "switch2"
+  ],
+  "missing": [
+    "GameShare with the shared passphrase is not yet validated on a Steam Deck"
+  ],
+  "quote": "live GameShare validation with shared passphrase pending.",
+  "source": "https://github.com/mdogwoop/DeckShare/blob/9464259ba1624f3408969555d123188b07f840af/README.md",
+  "warns": [
+    "firmware",
+    "keys"
+  ]
+}
