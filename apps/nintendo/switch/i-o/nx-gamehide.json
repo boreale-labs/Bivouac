@@ -27,10 +27,11 @@
     {
       "kind": "needs",
       "to": [
-        "tesla-menu"
+        "tesla-menu",
+        "ultrahand-overlay"
       ],
-      "quote": "[Tesla Menu](https://github.com/WerWolv/Tesla-Menu) and [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader).",
-      "source": "https://github.com/chuthree/nx-gamehide/blob/33855bd3b50d37a8bc07b6be5575547aa24743b7/README.md?plain=1#L18"
+      "quote": "overlay menu ([Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay), or [Tesla Menu](https://github.com/WerWolv/Tesla-Menu)",
+      "source": "https://github.com/chuthree/nx-gamehide/blob/d800a98b7b31125cd55186b7d018c4fd1929641b/README.md?plain=1#L15"
     },
     {
       "kind": "needs",
@@ -38,11 +39,13 @@
         "nx-ovlloader-werwolv",
         "nx-ovlloader"
       ],
-      "quote": "[Tesla Menu](https://github.com/WerWolv/Tesla-Menu) and [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader).",
-      "source": "https://github.com/chuthree/nx-gamehide/blob/33855bd3b50d37a8bc07b6be5575547aa24743b7/README.md?plain=1#L18"
+      "quote": "[Tesla Menu](https://github.com/WerWolv/Tesla-Menu) + [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader)",
+      "source": "https://github.com/chuthree/nx-gamehide/blob/d800a98b7b31125cd55186b7d018c4fd1929641b/README.md?plain=1#L15"
     }
   ],
-  "shots_elsewhere": "https://github.com/chuthree/nx-gamehide#readme",
+  "shots": [
+    "assets/demo.gif"
+  ],
   "touches": {
     "read": "33855bd3b50d37a8bc07b6be5575547aa24743b7",
     "changes": [

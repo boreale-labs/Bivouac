@@ -42,7 +42,21 @@
     }
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/JJBurtenshaw/MegaStation-PS5#readme",
+  "shots": [
+    {
+      "path": "systems/md/docs/screenshots/shelf.jpg",
+      "version": "1.0.0-rc8"
+    },
+    {
+      "path": "systems/md/docs/screenshots/32x-cd.jpg",
+      "version": "1.0.0-rc8"
+    },
+    {
+      "path": "systems/md/docs/screenshots/box-back.jpg",
+      "version": "1.0.0-rc8"
+    },
+    "systems/md/docs/screenshots/game-menu.jpg"
+  ],
   "touches": {
     "read": "7aa4f37e1f7c5cbf710d9ba50c1d210e9a23af7d",
     "changes": []

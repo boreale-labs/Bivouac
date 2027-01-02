@@ -24,7 +24,15 @@
     "Switches the TV to the PC, over HDMI or Moonlight",
     "Comes back when you quit the game"
   ],
-  "shots_elsewhere": "https://github.com/gfooky/couchnite-webOS#screenshots",
+  "shots": [
+    "docs/screenshots/home.jpg",
+    "docs/screenshots/game.jpg",
+    "docs/screenshots/library.jpg",
+    {
+      "path": "docs/screenshots/settings.jpg",
+      "version": "0.7.0"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "c68d126c6667cb7750df98fe7c2c8b85acfdd72d",

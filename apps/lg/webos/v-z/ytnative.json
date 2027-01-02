@@ -28,7 +28,14 @@
     "Skips sponsored segments, with SponsorBlock",
     "Videos decoded by the TV itself"
   ],
-  "shots_elsewhere": "https://github.com/danzig666/ytnative#screenshots",
+  "shots": [
+    "docs/screenshots/player-smarttube.jpg",
+    {
+      "path": "docs/screenshots/settings.jpg",
+      "version": "0.2.67"
+    },
+    "docs/screenshots/keyboard.jpg"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d53b604618fe3c36b936661af5413c39708424b5",

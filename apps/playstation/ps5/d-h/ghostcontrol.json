@@ -21,7 +21,15 @@
   ],
   "needs": "An ELF loader",
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher#readme",
+  "shots": [
+    "media/screenshots/02-controllers.png",
+    "media/screenshots/03-profiles.png",
+    "media/screenshots/04-guided-setup.png",
+    {
+      "path": "media/screenshots/01-beta-disclaimer.png",
+      "version": "2.0"
+    }
+  ],
   "touches": {
     "read": "34b0c72662542aec28336ae5e2dc5c6551543071",
     "changes": [

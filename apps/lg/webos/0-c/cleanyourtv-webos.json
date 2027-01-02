@@ -29,7 +29,15 @@
     "TV channels from your own playlist",
     "Removing it brings LG's home screen back"
   ],
-  "shots_elsewhere": "https://github.com/lasharor/cleanyourtv-WebOS#screenshots",
+  "shots": [
+    "docs/screenshots/menu.gif",
+    "docs/screenshots/live.jpg",
+    "docs/screenshots/picker.jpg",
+    {
+      "path": "docs/screenshots/manager.jpg",
+      "version": "1.4.2"
+    }
+  ],
   "relations": [
     {
       "kind": "needs",
