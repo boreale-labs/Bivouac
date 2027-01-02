@@ -38,7 +38,12 @@
       "does": "Finish writing and quit"
     }
   ],
-  "shots_elsewhere": "https://github.com/ignotusbucius/usbtool-ns2#readme",
+  "shots": [
+    "docs/img/usb-tool-file-browser.png",
+    "docs/img/usb-tool-hold-to-copy.png",
+    "docs/img/usb-tool-move-progress.png",
+    "docs/img/usb-tool-no-drive.png"
+  ],
   "touches": {
     "read": "259379ec03f262c0031169040f869d508718f458",
     "changes": [],

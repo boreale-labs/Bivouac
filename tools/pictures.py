@@ -3,8 +3,8 @@ project's logo, the captures a person chose among its author's, and Bivouac's
 own (tools/capture.py), each with its source, its date and its version.
 
 Needs Pillow; without it no picture is made and the site draws its own tile.
-Taken only from a repository with a license, credited on the sheet, removed
-when its author asks (docs/rules.md).
+Each is credited on the sheet and removed when asked (docs/rules.md). The icon
+is taken only from a repository with a license; captures are taken from any.
 """
 import datetime
 import email.utils
@@ -259,8 +259,7 @@ def make(sheet: dict, app: dict, carried: bytes | None, commit: str | None, out:
     """The sheet's pictures, written in <out>/pictures/<id>/: {icon, shots} and maybe `elsewhere`, None when it has none.
     One that cannot be read today is the last run's. `days` are dates() of this sheet, `own` its captured()."""
     elsewhere = {"elsewhere": sheet["shots_elsewhere"]} if "shots_elsewhere" in sheet else {}
-    if not app["repository"]["license"]:
-        return {"icon": None, "shots": [], **elsewhere} if elsewhere else None
+    licensed = app["repository"]["license"]                  # Only the icon asks for one.
     folder, name = f"pictures/{sheet['id']}", app["repository"]["name"]
     kept, days = before or {}, days or {}
 
@@ -302,7 +301,9 @@ def make(sheet: dict, app: dict, carried: bytes | None, commit: str | None, out:
         return {**made, "source": source, "page": page, "by": "author", "version": one.get("version"), "taken": day or (old or {}).get("taken")}
 
     logo, chosen = sheet.get("logo"), None
-    if not Image:
+    if not licensed:
+        pass
+    elif not Image:
         chosen = again(kept.get("icon"))
     elif logo is not False:
         data = there(logo) if logo else carried
