@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "autopad",
+  "name": "AutoPad",
+  "summary": "Plays the Switch 2 with a computer's Bluetooth controller through an ESP32-S3 board",
+  "category": "controllers",
+  "repository": {
+    "id": 1497900622,
+    "name": "sgalla26/AutoPad"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "linux",
+      "file": "AutoPad-x86_64.AppImage"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "Fedora Linux and an ESP32-S3 board with 4 MB of flash or more"
+}

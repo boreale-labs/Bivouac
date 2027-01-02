@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "ns-pc-control",
+  "name": "NS PC Control",
+  "summary": "Controls a Switch or a Switch 2 from a computer or a phone through a Raspberry Pi",
+  "category": "controllers",
+  "repository": {
+    "id": 1256066557,
+    "name": "Dycool/NS-PC-Control"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "ns-pc-control-raspberry-pi.zip"
+    },
+    {
+      "runs_on": "windows",
+      "file": "ns-pc-control-windows.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "ns-pc-control-mac.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "ns-pc-control-linux.zip"
+    },
+    {
+      "runs_on": "android",
+      "file": "ns-pc-control-android.zip"
+    },
+    {
+      "runs_on": "ios",
+      "file": "ns-pc-control-ios.zip"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "needs": "A Raspberry Pi with USB gadget mode"
+}

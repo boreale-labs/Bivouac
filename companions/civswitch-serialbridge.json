@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "civswitch-serialbridge",
+  "name": "CivSwitch Serial Bridge",
+  "summary": "Sends code to CivSwitch through an ESP32, without moving the computer to another network",
+  "category": "system",
+  "repository": {
+    "id": 1449777975,
+    "name": "jackspence7/CivSwitch-SerialBridge"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "civswitch-cardputer-app-v*.zip"
+    },
+    {
+      "runs_on": "board",
+      "file": "m5cardputerzero-civswitch-bridge_*_arm64.deb"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "needs": "An ESP32 board, and CivSwitch already set up"
+}

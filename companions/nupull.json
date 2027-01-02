@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "nupull",
+  "name": "Nupull",
+  "summary": "Turns game dumps into .nup files and applies mods to them",
+  "category": "files",
+  "repository": {
+    "id": 1456580624,
+    "name": "m7kor/nupull"
+  },
+  "reviewed": "2027-01-02",
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Nupull.exe"
+    }
+  ],
+  "serves": [
+    "switch",
+    "switch2"
+  ],
+  "warns": [
+    "copies",
+    "keys"
+  ]
+}
