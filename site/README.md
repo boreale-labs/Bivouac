@@ -30,6 +30,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/site.css`, `assets/site.js` | what is Bivouac's own over boreale-site's look; the filters, the console remembered, the dates, the captures opened whole, a row that a finger moves |
 | `assets/morph.js` | from one page to the next, a homebrew's icon and a collection's poster go to their place, and back ([Movement](#movement)). In the head of `template.html` and at the top of `frame.js` |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
+| `camps.html`, `assets/camps.js`, `assets/camps.css` | the camps' gallery, and what publishes one from the camp's page ([Camps](#camps)) |
 | `help.html`, `assets/help.css` | the missions ([Help the camp](#help-the-camp)) |
 | `month.html` | the month's choice, with the look of the missions ([The month's meet-up](#the-months-meet-up)) |
 | `assets/showcase.css` | a console's list as cards, the way it is first shown: the capture, or else a landscape drawn by the style sheet in the homebrew's colour. The visitor may ask for rows instead (`bivouac-view`, `site.js`). Loaded on these lists only |
@@ -266,6 +267,16 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 - Three of each a day, drawn from the forty most followed, so that the page moves and everyone is not sent to the same ones; a homebrew with an older answer comes first.
 - Without `works.json`, or without the sheets' comments, no mission asks for a try. No count is shown, and nothing that is empty.
 - GitHub's forms are in English and need an account: the page says so where one leaves from.
+
+## Camps
+
+[`camps/`](../tools/camps_page.py) shows the camps that visitors chose to publish. A camp stays private until its owner sends GitHub's form, which the camp's page fills in ([`camp.yml`](../.github/ISSUE_TEMPLATE/camp.yml)) after saying what will be seen: the account's name, the day, the homebrews.
+
+- **Nothing written by a person is shown** ([`tools/camps.py`](../tools/camps.py)): only the homebrews the catalogue lists, named as the catalogue names them, so nothing is left to moderate. A camp needs three of them (`FEWEST`); one account has one camp, its latest.
+- **To take a camp down**, its owner closes the issue. The maintainers close any issue the same way: its author cannot open it again.
+- **Direct**: [`camps.yml`](../.github/workflows/camps.yml) answers the issue, closes one that shows nothing or is replaced, and writes `camps.json` (`schema` 1) on the branch `camps`, which the browser reads: the site is not published again.
+- **Preferred** homebrews are counted from the camps shown, and only once there are ten (`ENOUGH`); each is in three at least (`SHARED_BY`). No count is shown before.
+- The form applies the label `camp`, which has to exist in the repository.
 
 ## The month's meet-up
 

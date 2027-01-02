@@ -1,0 +1,16 @@
+  {{symbols}}
+  <noscript><section class="section"><p class="section-text">{{camps_noscript}}</p></section></noscript>
+  <section class="section" id="preferred" hidden>
+    <div class="section-head"><h2>{{camps_preferred}}</h2><p>{{camps_preferred_text}}</p></div>
+    <ol class="preferred" data-in="{{camps_in}}"></ol>
+  </section>
+  <section class="section" id="gallery" data-words="{{words}}" hidden>
+    <ul class="camp-gallery"></ul>
+    <p class="gallery-said" role="status"></p>
+    <div class="actions"><button class="button" type="button" hidden>{{s_rest}}</button></div>
+  </section>
+  <section class="section" id="yours">
+    <div class="section-head"><h2>{{camps_yours}}</h2><p>{{camps_yours_text}}</p></div>
+    <div class="actions"><a class="button primary" href="{{home}}camp/">{{camps_go}}</a><a class="button" href="{{withdraw}}" rel="noreferrer">{{camps_withdraw}}</a></div>
+  </section>
+  <script src="{{root}}assets/camps.js" defer></script>
