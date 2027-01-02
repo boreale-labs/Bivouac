@@ -27,7 +27,15 @@
     "Receives the game's files from a browser"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/lowbit/ps5-openrct2#readme",
+  "shots": [
+    "screenshots/coaster.png",
+    "screenshots/track-building.png",
+    "screenshots/park-menu.png",
+    {
+      "path": "screenshots/title.png",
+      "version": "0.5.5"
+    }
+  ],
   "touches": {
     "read": "e2d9a826846f8c706360df794d5ccc850a1c1ef0",
     "changes": []

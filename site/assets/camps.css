@@ -1,0 +1,18 @@
+/* The camps' gallery (tools/camps_page.py, assets/camps.js), and on the camp's page what publishes one. */
+.camp-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.camp-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 16px; border-radius: var(--round-card); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.camp-by { display: grid; gap: 2px; margin: 0; overflow-wrap: anywhere; }
+.camp-by a { font-weight: 700; color: var(--text); }
+.camp-by span { color: var(--muted); }
+.camp-names { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.camp-names li { padding: 4px 10px; border-radius: 99px; box-shadow: inset 0 0 0 1px var(--line); overflow-wrap: anywhere; }
+.camp-names a { color: var(--text); }
+.camp-names .camp-more { color: var(--muted); box-shadow: none; }
+.camp-card .button { margin: auto 0 0; }
+.gallery-said:empty { display: none; }
+.gallery-said { margin: 0; color: var(--muted); }
+.preferred { display: grid; gap: 8px; max-width: 40rem; margin: 0; padding-left: 1.4em; }
+.preferred li span { margin-left: 10px; color: var(--muted); }
+.publish-what p { margin: 0 0 12px; }
+.publish-apps { color: var(--muted); overflow-wrap: anywhere; }
+#gallery .button[hidden] { display: none; }

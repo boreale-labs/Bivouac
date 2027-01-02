@@ -19,7 +19,10 @@
     }
   ],
   "needs": "A rooted TV with Homebrew Channel",
-  "shots_elsewhere": "https://github.com/depau/webos-sound-mode-fix#readme",
+  "shots": [
+    "screenshots/screenshot1.jpg",
+    "screenshots/screenshot2.jpg"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "31430dd534c7f24d72f8fb4fac949b365974e039",

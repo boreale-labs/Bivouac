@@ -20,7 +20,24 @@
   ],
   "needs": "A rooted TV with Homebrew Channel",
   "know": "It turns on an output that LG hides. The change can stay after you remove the app.",
-  "shots_elsewhere": "https://github.com/ohmybahgosh/WEBOS-USB-AUDIO#readme",
+  "shots": [
+    {
+      "path": "assets/screenshots/tv-playing.png",
+      "version": "1.0.0"
+    },
+    {
+      "path": "assets/screenshots/tv-on.png",
+      "version": "1.0.0"
+    },
+    {
+      "path": "assets/screenshots/tv-plugged.png",
+      "version": "1.0.0"
+    },
+    {
+      "path": "assets/screenshots/tv-test.png",
+      "version": "1.0.0"
+    }
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "7031eb264f551ac27ec0c897230387013f1cf430",

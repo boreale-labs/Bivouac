@@ -28,7 +28,12 @@
     "Subtitles drawn by the TV, not by the server",
     "Skips intros, recaps and credits"
   ],
-  "shots_elsewhere": "https://github.com/seluce/OcenFin#screenshots",
+  "shots": [
+    "docs/screenshots/home.webp",
+    "docs/screenshots/details.webp",
+    "docs/screenshots/library.webp",
+    "docs/screenshots/profiles.webp"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "52dcbae5293c0970ffc9637dfc746318a40ef7e9",

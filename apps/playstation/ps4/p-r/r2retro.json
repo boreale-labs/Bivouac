@@ -27,7 +27,21 @@
     "Downloads the covers"
   ],
   "reviewed": "2026-12-25",
-  "shots_elsewhere": "https://github.com/R2two/R2RETRO#readme",
+  "shots": [
+    "docs/media/n64-gpu-hle-v051.png",
+    {
+      "path": "docs/media/xmb-v042.png",
+      "version": "0.4.2"
+    },
+    {
+      "path": "docs/images/home-room-preview.png",
+      "version": "0.5.2+dev"
+    },
+    {
+      "path": "docs/images/updater-confirm-preview.png",
+      "version": "0.5.3"
+    }
+  ],
   "touches": {
     "read": "6881d53f78f2de6cba99b26064817c3311cc7c08",
     "changes": [

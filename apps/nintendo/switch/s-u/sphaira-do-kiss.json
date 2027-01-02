@@ -35,7 +35,15 @@
       "source": "https://github.com/do-kiss/sphaira-Update/releases/tag/v1.4.0"
     }
   ],
-  "shots_elsewhere": "https://github.com/do-kiss/sphaira-Update#readme",
+  "shots": [
+    {
+      "path": "assets/screenshots/homebrew.jpg",
+      "version": "0.11.3"
+    },
+    "assets/screenshots/games.jpg",
+    "assets/screenshots/appstore.jpg",
+    "assets/screenshots/file_browser.jpg"
+  ],
   "touches": {
     "read": "724bf43e300da67e6f81df49f3bdd5db20ae18f5",
     "changes": [

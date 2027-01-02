@@ -36,7 +36,18 @@
       "source": "https://github.com/jolissipo/PS5SavePlus/blob/c4a11d3add0705cf8b3b541fbc3d86d647719a10/README.md?plain=1#L15"
     }
   ],
-  "shots_elsewhere": "https://github.com/jolissipo/PS5SavePlus#readme",
+  "shots": [
+    {
+      "path": "docs/screenshots/dashboard-overview.webp",
+      "version": "0.2b"
+    },
+    "docs/screenshots/settings-preferences.webp",
+    {
+      "path": "docs/screenshots/backups-current.webp",
+      "version": "0.2b"
+    },
+    "docs/screenshots/pldmgr-repository.webp"
+  ],
   "touches": {
     "read": "c4a11d3add0705cf8b3b541fbc3d86d647719a10",
     "changes": [

@@ -24,7 +24,15 @@
     "Several accounts",
     "Resumes a video begun on a phone"
   ],
-  "shots_elsewhere": "https://github.com/titlog/bilibili-tizen#readme",
+  "shots": [
+    "docs/screenshots/06-settings.jpg",
+    {
+      "path": "docs/screenshots/08-bar.jpg",
+      "version": "1.2.3"
+    },
+    "docs/screenshots/07-live.jpg",
+    "docs/screenshots/03-player-danmaku.jpg"
+  ],
   "reviewed": "2026-12-25",
   "touches": {
     "read": "d49024b82aefea854c66e14596230b2ffab8b575",

@@ -30,7 +30,18 @@
       "source": "https://github.com/Vld439/PS4Mount-PS4/blob/a5eadb64e16dfbbd78ff46d8218660a68d30b9e8/README.md?plain=1#L11"
     }
   ],
-  "shots_elsewhere": "https://github.com/Vld439/PS4Mount-PS4#readme",
+  "shots": [
+    {
+      "path": "docs/panel-main-es.png",
+      "version": "0.2.0-beta"
+    },
+    "docs/panel-game-es.png",
+    "docs/panel-send-es.png",
+    {
+      "path": "docs/console-home-es.jpg",
+      "version": "0.2.0-beta"
+    }
+  ],
   "touches": {
     "read": "a5eadb64e16dfbbd78ff46d8218660a68d30b9e8",
     "changes": [

@@ -1,0 +1,76 @@
+# The camps' gallery (site/README.md, "Camps"): answers the issue that publishes a camp, then writes every camp
+# shown in one file on the branch `camps`, which a visitor's browser reads. No build, no publication of the site.
+name: camps
+
+on:
+  issues:
+    types: [opened, edited, reopened, closed, deleted, transferred, labeled, unlabeled]
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [main]
+    paths: [ "tools/camps.py", ".github/workflows/camps.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  answer:
+    if: >-
+      github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'camp') &&
+      contains(fromJSON('["opened", "edited", "reopened"]'), github.event.action)
+    concurrency:
+      group: camps-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git fetch -q --depth 1 origin data
+          git show FETCH_HEAD:index.json > "$RUNNER_TEMP/index.json"
+          python3 tools/camps.py answer "$NUMBER" --index "$RUNNER_TEMP/index.json"
+
+  gallery:
+    # After the answer, which may close an issue: what GITHUB_TOKEN closes starts no run.
+    needs: answer
+    if: >-
+      !cancelled() && (github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'camp') ||
+      github.event.label.name == 'camp')
+    # The latest of those that wait reads everything: none before it is missed.
+    concurrency:
+      group: camps
+      cancel-in-progress: false
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q --depth 1 origin data
+          git show FETCH_HEAD:index.json > "$RUNNER_TEMP/index.json"
+          if git fetch -q --depth 1 origin camps; then git show FETCH_HEAD:camps.json > "$RUNNER_TEMP/before.json"; fi
+          python3 tools/camps.py gather "$RUNNER_TEMP/camps.json" --index "$RUNNER_TEMP/index.json" --before "$RUNNER_TEMP/before.json"
+      # One commit, replaced each time, and left alone when nothing changed.
+      - run: |
+          blob=$(git hash-object -w "$RUNNER_TEMP/camps.json")
+          tree=$(printf '100644 blob %s\tcamps.json\n' "$blob" | git mktree)
+          if git fetch -q --depth 1 origin camps 2>/dev/null && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            echo "nothing changed"
+            exit 0
+          fi
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$tree" -m "camps: the gallery")
+          git push --force origin "$commit:refs/heads/camps"
