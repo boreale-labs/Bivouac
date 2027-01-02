@@ -31,6 +31,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `assets/morph.js` | from one page to the next, a homebrew's icon and a collection's poster go to their place, and back ([Movement](#movement)). In the head of `template.html` and at the top of `frame.js` |
 | `assets/search.js`, `assets/search-engine.js`, `assets/search.css` | the search over every console, on each page: its window; how it finds, with nothing of the page so that the tests run it; its look |
 | `help.html`, `assets/help.css` | the missions ([Help the camp](#help-the-camp)) |
+| `month.html` | the month's choice, with the look of the missions ([The month's meet-up](#the-months-meet-up)) |
 | `assets/showcase.css` | a console's list as cards, the way it is first shown: the capture, or else a landscape drawn by the style sheet in the homebrew's colour. The visitor may ask for rows instead (`bivouac-view`, `site.js`). Loaded on these lists only |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
@@ -265,6 +266,15 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 - Three of each a day, drawn from the forty most followed, so that the page moves and everyone is not sent to the same ones; a homebrew with an older answer comes first.
 - Without `works.json`, or without the sheets' comments, no mission asks for a try. No count is shown, and nothing that is empty.
 - GitHub's forms are in English and need an account: the page says so where one leaves from.
+
+## The month's meet-up
+
+`month/` ([`tools/month_page.py`](../tools/month_page.py)) gives each month, for each device, a few homebrews to try together. Nobody writes it and nothing is published outside the site: there is no vote, no sign-up and no discussion to open.
+
+- **The choice** holds from the first day of a month to its last: three of each device, from the sixty most followed of those that [Help the camp](#help-the-camp) may ask to try (`safe()`). A homebrew's turn comes one month in six, so none is back the month after. It answers to « Works for me » as usual.
+- **What was tried** is said only when someone did: the number of answers of the month beside a homebrew, and below it what was tried the month before. With no answer, the page is the choice and the date of the next one.
+- **Names** are those of the [campers](#campers) list, which knows who took their name off. The page is built once a day: an answer, or a name taken off, shows there the next day.
+- The home page, the foot of every page and the sheet of each homebrew of the month lead to it.
 
 ## Campers
 

@@ -17,3 +17,4 @@
   .mission-to { grid-column: 1 / -1; }
   .mission-to .button { flex: 1; justify-content: center; text-align: center; }
 }
+.month-heard { display: block; margin-top: 4px; color: var(--text); }
