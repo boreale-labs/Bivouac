@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "gb-link-companion",
+  "name": "GB-Link Companion",
+  "summary": "Plays real Game Boy cartridges in mGBA through a GB-Link adapter, and links online",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy",
+    "pokemon-tools"
+  ],
+  "repository": {
+    "id": 1485191057,
+    "name": "Shinygati/GB-Link-Companion-NX"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "gb-link-companion-nx-*.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "gb-link-companion-switch2-*.zip"
+    }
+  ],
+  "needs": "A GB-Link USB adapter, and kaiHEN on a Switch 2",
+  "know": "It runs only with GB-Link firmware 3.0.0, which it can install on the adapter.",
+  "reviewed": "2027-01-02"
+}

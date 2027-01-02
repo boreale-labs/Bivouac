@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kailocale",
+  "name": "KaiLocale",
+  "summary": "Changes the Switch 2's system language",
+  "category": "system",
+  "purposes": [
+    "console-language"
+  ],
+  "repository": {
+    "id": 1471176328,
+    "name": "thedavidweng/kailocale"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiLocale.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Experimental. The HOME Menu changes language only after a restart",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "miiport-ns2",
+  "name": "MiiPort for Switch 2",
+  "summary": "Imports and exports Mii characters, as files, QR codes and images",
+  "category": "system",
+  "purposes": [
+    "mii-editor"
+  ],
+  "repository": {
+    "id": 1477419640,
+    "name": "ariankordi/MiiPortS2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "MiiPort.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "MiiPort-Switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "miiport"
+      ],
+      "adds": "Switch 2 support, Switch-coloured QR codes and Mii image export",
+      "quote": "Support to run on the Switch 2 with KaiHEN.",
+      "source": "https://github.com/ariankordi/MiiPortS2/blob/d52eaee098a49ed77eafa24ab97ce1a8bfdc91da/README.md?plain=1#L6"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -126,6 +126,15 @@ class Site(Building):
         self.assertIn("“Series consoles &lt;only&gt;.”", sheet)
         self.assertNotIn('name="model"', (self.build(xbox("lamp")) / "apps" / "xboxone" / "index.html").read_text(encoding="utf-8"))
 
+    def test_a_list_can_keep_only_what_asks_for_a_game_s_files(self):
+        port = app("port", category="games", warns=["game"])
+        out = self.build(port, app("engine", category="games", warns=["borrowed"], needs="The files of the game"), app())
+        page = (out / "apps" / "switch" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('name="asks" value="game"', page)
+        rows = whole.read(out / "apps" / "switch" / "rows.json")["apps"]
+        self.assertEqual({row["id"]: row.get("asks", False) for row in rows}, {"port": True, "engine": True, "lamp": False})
+        self.assertNotIn('name="asks"', (self.build(app()) / "apps" / "switch" / "index.html").read_text(encoding="utf-8"))
+
     def test_a_list_starts_with_homebrews_then_says_where_to_begin(self):
         many = [app(f"app{at}", category="saves" if at % 2 else "media", purposes=["save-manager" if at % 2 else "video-player"], quality=graded("ridge"),
                     life={**self.LIFE, "downloads": 9000 - at}) for at in range(12)]

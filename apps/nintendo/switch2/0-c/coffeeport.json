@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "coffeeport",
+  "name": "CoffeePort Launcher",
+  "summary": "Manages and starts the Wii U game ports that CoffeePort Desktop builds for the Switch 2",
+  "category": "launchers",
+  "repository": {
+    "id": 1499430048,
+    "name": "coldbreathAI/CoffeePort"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "CoffeePort-Launcher-*.zip"
+    }
+  ],
+  "needs": "Ports built with CoffeePort Desktop on a Windows PC from your own Wii U game files",
+  "know": "Open it in application mode. Compatibility varies by game edition and runtime version",
+  "warns": [
+    "copies"
+  ],
+  "docs": "https://github.com/coldbreathAI/CoffeePort/blob/HEAD/docs/START.md",
+  "reviewed": "2027-01-02"
+}

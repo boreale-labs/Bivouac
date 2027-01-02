@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "mf2-nx2",
+  "name": "MF2 NX2",
+  "summary": "Plays Mafia II with its code rebuilt for the Switch 2, from your own Xbox 360 copy",
+  "category": "games",
+  "repository": {
+    "id": 1518691370,
+    "name": "cyberpunkych/mf2_nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "mf2_nx2-switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN and your own copy of Mafia II (Xbox 360, title ID 545407E6) with its Title Update 4",
+  "know": "Needs about 9 GB on the SD card. Docked mode and the game after Chapter 1 are untested",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

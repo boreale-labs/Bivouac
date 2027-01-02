@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "nxcloud-gaming",
+  "name": "NXCloud Gaming",
+  "summary": "Client for Xbox cloud gaming with library styles and a menu over the game",
+  "category": "streaming",
+  "purposes": [
+    "cloud-gaming"
+  ],
+  "repository": {
+    "id": 1503363732,
+    "name": "viejunerd/nxcloud_gaming"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "nxcloud-gaming.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "nxcloud-gaming-switch2.nro"
+    }
+  ],
+  "needs": "A Microsoft account, with Game Pass for its games, and kaiHEN on a Switch 2",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "green-nx"
+      ],
+      "adds": "Library styles and a menu over the game, and a Switch 2 build",
+      "quote": "It is based on [green-nx](https://github.com/rmrf404/green-nx) and its",
+      "source": "https://github.com/viejunerd/nxcloud_gaming/blob/602c64d73af7a6f14dc8d3b5627ee35b972a75ec/README.md?plain=1#L11"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

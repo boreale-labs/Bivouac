@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "s2xfer",
+  "name": "s2xfer",
+  "summary": "Moves files between a computer and the SD card over a USB-C cable or Wi-Fi",
+  "category": "files",
+  "purposes": [
+    "file-transfer",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1491688605,
+    "name": "imsynapse/s2xfer"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "s2xfer.nro"
+    }
+  ],
+  "needs": "A computer with Python 3.8 or newer",
+  "reviewed": "2027-01-02"
+}

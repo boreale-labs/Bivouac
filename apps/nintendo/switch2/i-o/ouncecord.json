@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ouncecord",
+  "name": "OunceCord",
+  "summary": "Discord client with messages and voice",
+  "category": "network",
+  "purposes": [
+    "chat"
+  ],
+  "repository": {
+    "id": 1461764572,
+    "name": "nyathea/OunceCord"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceCord.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a Discord account",
+  "know": "A work in progress, says its author",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "webmanager-nx2",
+  "name": "webmanager-nx2",
+  "summary": "Web file manager for the SD card, as a kaiHEN plugin that starts at boot",
+  "category": "files",
+  "purposes": [
+    "file-manager",
+    "file-server"
+  ],
+  "repository": {
+    "id": 1467168549,
+    "name": "OverkillLabs3/webmanager-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "webmanager-nx2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "There is no password: use it only on a network you trust",
+  "reviewed": "2027-01-02"
+}

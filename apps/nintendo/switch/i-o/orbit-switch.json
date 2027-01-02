@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "orbit-switch",
+  "name": "Orbit",
+  "summary": "Console side of the Orbit desktop app: battery, microSD space, theme previews and file exchange",
+  "category": "system",
+  "purposes": [
+    "console-details",
+    "file-transfer",
+    "storage-space"
+  ],
+  "repository": {
+    "id": 1505139254,
+    "name": "appleforever11/orbit-switch"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "Orbit-Switch1.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "Orbit-Switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2; a Mac or Linux computer with Orbit for its desktop features",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "abreloaded-nx2",
+  "name": "Angry Birds Reloaded for Switch 2",
+  "summary": "Runs the Android version of Angry Birds Reloaded, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "android-games"
+  ],
+  "repository": {
+    "id": 1458259483,
+    "name": "githubuser77777/abreloaded_nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "abreloaded_nx.nro"
+    }
+  ],
+  "needs": "Your own copy of Angry Birds Reloaded for Android (2.2.16218 or 4.8.27809)",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "abreloaded-nx"
+      ],
+      "adds": "Runs on the Switch 2",
+      "quote": "Angry Birds Reloaded on Nintendo Switch and Switch 2",
+      "source": "https://github.com/githubuser77777/abreloaded_nx2/blob/6fc02cfccd332c8ce18cd9d0f00aff0f3e213cc6/README.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

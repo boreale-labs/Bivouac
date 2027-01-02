@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "files-nx2",
+  "name": "Files",
+  "summary": "File manager for the Switch 2, with viewers, ZIP extraction and an FTP client",
+  "category": "files",
+  "purposes": [
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1511504022,
+    "name": "FerreiraPablo/FilesNX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "FileExplorerPremium.nro"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

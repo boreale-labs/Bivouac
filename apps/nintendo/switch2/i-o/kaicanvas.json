@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kaicanvas",
+  "name": "KaiCanvas",
+  "summary": "Notebooks for notes and drawing, with layers, by finger, sticks or Joy-Con 2 as a mouse",
+  "category": "media",
+  "purposes": [
+    "drawing"
+  ],
+  "repository": {
+    "id": 1479762399,
+    "name": "mizuiroame/kaicanvas"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiCanvas.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

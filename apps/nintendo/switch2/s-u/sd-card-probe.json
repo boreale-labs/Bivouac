@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sd-card-probe",
+  "name": "SDCardProbe",
+  "summary": "Measures the speed of the microSD card in the Switch 2, with a log per card",
+  "category": "system",
+  "purposes": [
+    "benchmark"
+  ],
+  "repository": {
+    "id": 1510846331,
+    "name": "kazumogux/sd-card-probe-ns2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sd-card-probe-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

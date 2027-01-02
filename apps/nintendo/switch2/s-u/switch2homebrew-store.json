@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "switch2homebrew-store",
+  "name": "Switch2Homebrew Store",
+  "summary": "Homebrew catalogue and store for the Switch 2",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1469454319,
+    "name": "coldbreathAI/Switch2Homebrew-Store"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Switch2Homebrew-Store-*.nro"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

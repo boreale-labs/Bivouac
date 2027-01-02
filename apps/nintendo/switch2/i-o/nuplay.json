@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "nuplay",
+  "name": "NUPlay Aurora",
+  "summary": "Launcher for games and emulators that also dumps Switch 2 cartridges and installs other homebrew",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "rom-library",
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1501795919,
+    "name": "amariscalc/NUPlay"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NUPlay-Aurora-*-SD.zip",
+      "programs": "switch/NUPlay/NUPlay.nro"
+    }
+  ],
+  "know": "Its FTP server accepts any login in plain text: use it on a trusted network only, says its author",
+  "warns": [
+    "copies",
+    "keys",
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

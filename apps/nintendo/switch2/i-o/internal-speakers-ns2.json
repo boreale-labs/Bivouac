@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "internal-speakers-ns2",
+  "name": "Internal Speakers for Switch 2",
+  "summary": "Keeps the console's own speakers on when it is docked",
+  "category": "system",
+  "purposes": [
+    "docked-mode",
+    "volume"
+  ],
+  "repository": {
+    "id": 1455863427,
+    "name": "souldbminerr/switch_internal_speakers_nro"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "switch_internal_speakers_nro.nro"
+    }
+  ],
+  "know": "The setting resets when you undock the console.",
+  "reviewed": "2027-01-02"
+}

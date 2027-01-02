@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "uzdoom-nx2",
+  "name": "UZDoom NX2",
+  "summary": "Port of UZDoom for the Switch 2, with a launcher for Doom game files and mods",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1469199143,
+    "name": "DidierSardine/UZDoom-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "UZDoom-NX2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Experimental: compatibility and performance vary by game and mod. Freedoom is included.",
+  "reviewed": "2027-01-02"
+}

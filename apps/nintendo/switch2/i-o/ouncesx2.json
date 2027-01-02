@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ouncesx2",
+  "name": "OunceSX2",
+  "summary": "PlayStation 2 emulator for the Switch 2, based on PCSX2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-ps2"
+  ],
+  "repository": {
+    "id": 1457445040,
+    "name": "nyathea/OunceSX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceSX2.nro"
+    }
+  ],
+  "know": "Some games may still crash or run slowly",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "stremnx2",
+  "name": "StremNX2",
+  "summary": "Unofficial Stremio player with a torrent engine and downloads, using the add-ons you install",
+  "category": "media",
+  "purposes": [
+    "video-player",
+    "torrent-client"
+  ],
+  "repository": {
+    "id": 1461971483,
+    "name": "davidkalil10/StremNX2"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "stremnx-switch1.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "stremnx-switch2.nro"
+    }
+  ],
+  "know": "Open the homebrew menu in title mode: applet mode lacks the memory for video",
+  "warns": [
+    "sources"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "stremnx"
+      ],
+      "adds": "A build for the Switch 2",
+      "quote": "> Special thanks to **[denpingus](https://github.com/denpingus)**, creator of the original **[StremNX](https://github.com/denpingus/StremNX)** project.",
+      "source": "https://github.com/davidkalil10/StremNX2/blob/db10105ba99318a782b897b3644513f46d4ede95/README.md?plain=1#L8"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

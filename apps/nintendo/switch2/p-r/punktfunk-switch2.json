@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "punktfunk-switch2",
+  "name": "punktfunk for Switch 2",
+  "summary": "Streams games from a PC to the Switch 2, with Punktfunk",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming"
+  ],
+  "repository": {
+    "id": 1463570873,
+    "name": "d0vere/punktfunk-client-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "punktfunk-switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a PC with the Punktfunk host",
+  "reviewed": "2027-01-02"
+}

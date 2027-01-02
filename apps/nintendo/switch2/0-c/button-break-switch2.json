@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "button-break-switch2",
+  "name": "Button Break for Switch 2",
+  "summary": "Counts how many buttons you can mash, alone or with others",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1469345825,
+    "name": "StrongEnough295/ButtonBreakSwitch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ButtonBreakSwitch2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "same_project",
+      "to": [
+        "button-break-switch"
+      ],
+      "quote": "Button Break for the Switch 2, is a port of the switch 1 version.",
+      "source": "https://github.com/StrongEnough295/ButtonBreakSwitch2/blob/26170a0d993bd2bf4aa34c54e1d9bb5631ff9d7d/README.md?plain=1#L1"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

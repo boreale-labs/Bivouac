@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ring-racers-ns2",
+  "name": "Dr. Robotnik's Ring Racers",
+  "summary": "Kart racing game made by fans of Sonic",
+  "category": "games",
+  "purposes": [
+    "racing-game"
+  ],
+  "repository": {
+    "id": 1456095596,
+    "name": "misshexa66/RingRacers-Ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Dr.Robotnik.s-Ring-Racers-*-Ounce.zip"
+    }
+  ],
+  "warns": [
+    "borrowed"
+  ],
+  "reviewed": "2027-01-02"
+}

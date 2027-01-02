@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ounze-rtcw",
+  "name": "oUnZe RTCW",
+  "summary": "Return to Castle Wolfenstein's single player on the Switch 2, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1511770794,
+    "name": "nealcobu-1989/oUnZe-RTCW"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounze-rtcw-*.zip"
+    }
+  ],
+  "needs": "The data files of your own copy of Return to Castle Wolfenstein",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ouncemtp",
+  "name": "OunceMTP",
+  "summary": "Moves files between a computer and the Switch 2's SD card over USB",
+  "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1461512088,
+    "name": "venustrikes/ouncemtp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncemtp.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

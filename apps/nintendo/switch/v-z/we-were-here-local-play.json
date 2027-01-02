@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "we-were-here-local-play",
+  "name": "We Were Here: local play",
+  "summary": "Lets two consoles in the same room play the We Were Here games together, without internet or game servers",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "local-play"
+  ],
+  "repository": {
+    "id": 1509553136,
+    "name": "brendongl/we-were-here-local-play"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "we-were-here-local-play-*-local-wireless.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "we-were-here-local-play-*-local-wireless.zip"
+    }
+  ],
+  "needs": "Your own copy of each game on each console, with the update its author lists; Atmosphère, or kaiHEN on a Switch 2",
+  "know": "Online play and in-game voice chat do not work while the mod is installed",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

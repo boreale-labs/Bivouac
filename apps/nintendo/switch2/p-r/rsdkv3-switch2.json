@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "rsdkv3-switch2",
+  "name": "RSDKv3 for Switch 2",
+  "summary": "Plays Sonic CD on the decompiled Retro Engine, from the user's own game files",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1468183725,
+    "name": "oracleofseasons/RSDKv3-Decompilation-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SonicCD-Switch2.zip"
+    }
+  ],
+  "needs": "The Data.rsdk file and videos folder of your copy of Sonic CD, and kaiHEN",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

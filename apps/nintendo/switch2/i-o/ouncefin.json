@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ouncefin",
+  "name": "Ouncefin",
+  "summary": "Client for a Jellyfin media server",
+  "category": "media",
+  "purposes": [
+    "media-server-client",
+    "video-player"
+  ],
+  "repository": {
+    "id": 1454576103,
+    "name": "souldbminerr/ouncefin"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncefin.nro"
+    }
+  ],
+  "know": "H.265 video is decoded in software",
+  "reviewed": "2027-01-02"
+}

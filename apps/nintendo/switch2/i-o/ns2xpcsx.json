@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ns2xpcsx",
+  "name": "NS2xPCSX",
+  "summary": "PlayStation emulator for the Switch 2, powered by PCSX ReARMed",
+  "category": "emulators",
+  "purposes": [
+    "emulator-playstation"
+  ],
+  "repository": {
+    "id": 1483013198,
+    "name": "blueshockz47/NS2xPCSX-Enhanced"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NS2xPCSX-*-Stable.zip"
+    }
+  ],
+  "needs": "kaiHEN, and a PlayStation BIOS dump from your own console",
+  "reviewed": "2027-01-02"
+}

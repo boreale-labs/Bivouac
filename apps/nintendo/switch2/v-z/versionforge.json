@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "versionforge",
+  "name": "VersionForge",
+  "summary": "Takes installed games back to version 1.0.0 and puts their updates back later",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1485481411,
+    "name": "MaxLiebe/VersionForge"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "VersionForge.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Back up your saves first: a save made with a newer version may not load on 1.0.0",
+  "reviewed": "2027-01-02"
+}

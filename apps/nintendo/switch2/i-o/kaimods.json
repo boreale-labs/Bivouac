@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kaimods",
+  "name": "KaiMods",
+  "summary": "Mod manager for the Switch 2 that downloads mods from GameBanana and Nexus Mods and turns them on and off",
+  "category": "mods",
+  "purposes": [
+    "game-mods",
+    "game-dumper",
+    "file-manager"
+  ],
+  "repository": {
+    "id": 1486383502,
+    "name": "jasdhfafdsf-web/KaiMods"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiMods-*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "While it is open, its FTP server takes any user name with no password",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "s2-loader",
+  "name": "S2 Loader",
+  "summary": "Runs Switch and Switch 2 games from your own dumps on the SD card",
+  "category": "launchers",
+  "repository": {
+    "id": 1480087644,
+    "name": "flex36ty/S2-Loader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "s2loader.nro"
+    }
+  ],
+  "needs": "Your own game dumps, and your console's keys for NSP and XCI files",
+  "know": "Experimental: some games run, many don't yet, and those that do may be slow or crash",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

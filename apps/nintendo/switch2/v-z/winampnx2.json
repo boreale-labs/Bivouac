@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "winampnx2",
+  "name": "WinampNX2",
+  "summary": "Plays music from the SD card, in the style of Winamp",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1467041439,
+    "name": "amariscalc/WinampNX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "WinampNX2-v*-SD.zip"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

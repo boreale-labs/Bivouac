@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "chocolate-doom-ns2",
+  "name": "Chocolate Doom for Switch 2",
+  "summary": "Doom as it was in 1993, on the Chocolate Doom engine",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1457294666,
+    "name": "kurumuz/chocolate-doom-nx"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "doom.nro"
+    }
+  ],
+  "needs": "Your own copy of Doom (doom.wad, doom1.wad or doom2.wad)",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "chocolate-doom-nx"
+      ],
+      "quote": "This port also runs on the Switch 2 as homebrew, rendering at 1920x1080",
+      "source": "https://github.com/kurumuz/chocolate-doom-nx/blob/b7a8d100d986e9c43a6622c0df38034547538914/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

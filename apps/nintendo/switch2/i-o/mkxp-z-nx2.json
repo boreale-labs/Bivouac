@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "mkxp-z-nx2",
+  "name": "mkxp-z NX2",
+  "summary": "Plays RPG Maker XP, VX and VX Ace games, Pokémon fangames included",
+  "category": "games",
+  "purposes": [
+    "game-engine",
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1495761309,
+    "name": "RAM-1EL/mkxp-z-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "mkxp-z-nx2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN and your own RPG Maker games",
+  "know": "Beta: many games are playable, others are untested",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

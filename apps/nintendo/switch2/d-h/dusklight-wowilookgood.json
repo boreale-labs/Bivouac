@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dusklight-wowilookgood",
+  "name": "Dusklight for Switch 2",
+  "summary": "Plays The Legend of Zelda: Twilight Princess with its code rebuilt for the Switch 2, from your own disc image",
+  "category": "games",
+  "repository": {
+    "id": 1457277863,
+    "name": "wowilookgood/dusklight"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "dusklight.nro"
+    }
+  ],
+  "needs": "kaiHEN and a disc image of your own copy of The Legend of Zelda: Twilight Princess (GameCube)",
+  "know": "Wii discs and RVZ images don't work",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

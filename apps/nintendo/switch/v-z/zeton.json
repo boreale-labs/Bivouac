@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "zeton",
+  "name": "Zeton",
+  "summary": "Lists your games by system with box art and starts them on its own builds of RetroArch's cores",
+  "category": "emulators",
+  "purposes": [
+    "rom-library",
+    "game-picker"
+  ],
+  "repository": {
+    "id": 1490475891,
+    "name": "slobodan-rs/zeton"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "zeton-*-switch1.zip",
+      "programs": "switch/zeton.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "zeton-*-switch2.zip",
+      "programs": "switch/zeton.nro"
+    }
+  ],
+  "needs": "kaiHEN on a Switch 2, and the console BIOS for some systems",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

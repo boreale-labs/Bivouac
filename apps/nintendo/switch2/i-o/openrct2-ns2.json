@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openrct2-ns2",
+  "name": "OpenRCT2 for Switch 2",
+  "summary": "RollerCoaster Tycoon 2 on a rebuilt engine, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1459269358,
+    "name": "souldbminerr/OpenRCT2-Switch"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "openrct2.nro"
+    }
+  ],
+  "needs": "kaiHEN on a system older than 23.0.1, and the files of RollerCoaster Tycoon 2",
+  "know": "The sprite files and content packs are added by hand",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

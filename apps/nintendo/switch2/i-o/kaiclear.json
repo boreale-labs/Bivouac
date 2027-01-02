@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kaiclear",
+  "name": "KaiClear",
+  "summary": "Lists, backs up and deletes the Switch 2's stored error reports",
+  "category": "system",
+  "purposes": [
+    "system-log"
+  ],
+  "repository": {
+    "id": 1487448989,
+    "name": "Sank-kab/KaiClear"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiclear.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "Beta. Not protection against a ban, says its author: play logs and other records stay",
+  "reviewed": "2027-01-02"
+}

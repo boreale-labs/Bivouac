@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kai-menu-music",
+  "name": "Kai Menu Music",
+  "summary": "Plays your own WAV files as music on the Switch 2 HOME Menu and system menus",
+  "category": "media",
+  "purposes": [
+    "music-player"
+  ],
+  "repository": {
+    "id": 1465476404,
+    "name": "WeWaffles/kai-menu-music"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kai-menu-music.nso"
+    }
+  ],
+  "needs": "kaiHEN and your own WAV files (48 kHz stereo PCM16, under 96 MB)",
+  "know": "Restart the console after copying the files. The song picker is a second file of the release, kai-menu-music-selector.nro",
+  "reviewed": "2027-01-02"
+}

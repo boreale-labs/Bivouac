@@ -71,6 +71,14 @@ WARNS = ("game", "copies", "emulates", "fetches", "firmware", "keys", "borrowed"
 OWN_COPY = re.compile(r"\b(?:data |original game's )?files? (?:of|from) (?!a solarus)|\b(?:data files|your (?:own )?(?:pc )?copy)\b", re.IGNORECASE)
 FREE = re.compile(r"\bfree\b|its page links to", re.IGNORECASE)
 COPIED = ("game", "copies", "discs", "borrowed")
+
+
+def asks_game(sheet: dict) -> bool:
+    """Whether it is a port, an engine or a mod that does nothing without the files of the game it was made for: it says
+    `game`, or its `needs` asks for them and another warn already says whose they are. False says nothing is known."""
+    warns, needs = sheet.get("warns") or [], sheet.get("needs") or ""
+    return "game" in warns or (sheet.get("category") in ("games", "mods") and any(kind in COPIED for kind in warns)
+                               and bool(OWN_COPY.search(needs)) and not FREE.search(needs))
 SUMMARY = 120
 REQUIRED = {"schema", "id", "name", "summary", "category", "repository", "files", "reviewed"}
 # What a sheet may say besides, read in its project's repository; `told` lists what is translated.

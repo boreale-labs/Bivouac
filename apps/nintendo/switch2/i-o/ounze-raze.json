@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "ounze-raze",
+  "name": "oUnZe Raze",
+  "summary": "Plays Blood, Duke Nukem 3D, Shadow Warrior and other Build games with Raze, from the user's own files",
+  "category": "games",
+  "purposes": [
+    "shooter-game",
+    "game-engine"
+  ],
+  "repository": {
+    "id": 1511770377,
+    "name": "nealcobu-1989/oUnZe-Raze"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounze-raze-*.zip"
+    }
+  ],
+  "needs": "Your own copy of Blood, Duke Nukem 3D, Shadow Warrior, Redneck Rampage, Exhumed, NAM or World War II GI",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

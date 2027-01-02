@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "torchlight-rekindled",
+  "name": "Torchlight Rekindled",
+  "summary": "Plays Torchlight on an engine that follows the Xbox 360 release, from your own copy of the game",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1426694716,
+    "name": "GreenSwampDweller/torchlight-rekindled"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "TorchlightRekindled-*-switch.zip"
+    },
+    {
+      "console": "switch2",
+      "file": "TorchlightRekindled-*-switch2.zip"
+    }
+  ],
+  "needs": "Your own copy of Torchlight (PC or Xbox 360), and kaiHEN on a Switch 2",
+  "know": "The Switch 2 build is experimental. Its author says to play it in airplane mode",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

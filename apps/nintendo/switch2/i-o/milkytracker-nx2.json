@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "milkytracker-nx2",
+  "name": "MilkyTracker NX2",
+  "summary": "Makes music in the MOD and XM formats",
+  "category": "media",
+  "purposes": [
+    "music-maker"
+  ],
+  "repository": {
+    "id": 1472556891,
+    "name": "Lucaspec72/MilkyTrackerNX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "MilkyTrackerNX2.nro"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "milkytracker-nx"
+      ],
+      "quote": "**Unofficial Nintendo Switch 2 port of MilkyTrackerNX, the Switch port of",
+      "source": "https://github.com/Lucaspec72/MilkyTrackerNX2/blob/9c88f851dfc8004b7dcc99c085a4ebe5f59faaa8/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

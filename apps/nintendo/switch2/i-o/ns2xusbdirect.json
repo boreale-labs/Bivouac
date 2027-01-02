@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ns2xusbdirect",
+  "name": "NS2xUSBDirect",
+  "summary": "Copies files between a computer and the Switch 2 SD card over USB",
+  "category": "files",
+  "purposes": [
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1482704233,
+    "name": "blueshockz47/NS2xUSBDirect"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "NS2xUSBDirect-v*[0-9].zip"
+    }
+  ],
+  "needs": "kaiHEN, a computer and a USB data cable",
+  "reviewed": "2027-01-02"
+}

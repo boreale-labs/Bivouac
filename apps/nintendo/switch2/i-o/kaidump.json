@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kaidump",
+  "name": "KaiDump",
+  "summary": "Copies installed games, updates and DLC to the SD card, over FTP or over USB",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1463288260,
+    "name": "BlafKing/KaiDump"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiDump.nro"
+    }
+  ],
+  "needs": "kaiHEN 20261117b or newer",
+  "know": "Updates of Switch 1 games cannot be dumped; those of Switch 2 games only when kaiHEN was started through the game",
+  "reviewed": "2027-01-02"
+}

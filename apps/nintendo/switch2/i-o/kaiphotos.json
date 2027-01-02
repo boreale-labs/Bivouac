@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kaiphotos",
+  "name": "KaiPhotos",
+  "summary": "Photo viewer for the SD card and a network folder, by date, album and folder",
+  "category": "media",
+  "purposes": [
+    "picture-viewer"
+  ],
+  "repository": {
+    "id": 1479729981,
+    "name": "mizuiroame/kaiphotos"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiPhotos.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "reviewed": "2027-01-02"
+}

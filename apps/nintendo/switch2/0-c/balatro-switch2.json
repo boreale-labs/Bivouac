@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "balatro-switch2",
+  "name": "Balatro for Switch 2",
+  "summary": "Plays Balatro, from your own Steam copy",
+  "category": "games",
+  "purposes": [
+    "strategy-game"
+  ],
+  "repository": {
+    "id": 1464136161,
+    "name": "OverkillLabs3/balatro-switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "balatro-switch2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own Steam copy of Balatro",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}
