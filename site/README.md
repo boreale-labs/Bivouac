@@ -33,6 +33,7 @@ python3 library/boreale-site/tools/site_layout.py build --skip app --extra app/s
 | `camps.html`, `assets/camps.js`, `assets/camps.css` | the camps' gallery, and what publishes one from the camp's page ([Camps](#camps)) |
 | `help.html`, `assets/help.css` | the missions ([Help the camp](#help-the-camp)) |
 | `month.html` | the month's choice, with the look of the missions ([The month's meet-up](#the-months-meet-up)) |
+| `assets/pulse.js` | « Life around the camp » on the home page ([Life around the camp](#life-around-the-camp)): what is kept and shown, which the tests run, and that part of the page |
 | `assets/showcase.css` | a console's list as cards, the way it is first shown: the capture, or else a landscape drawn by the style sheet in the homebrew's colour. The visitor may ask for rows instead (`bivouac-view`, `site.js`). Loaded on these lists only |
 | `assets/sheet.css` | a sheet's own look, loaded there only |
 | `assets/home.css` | the day's find and the catalogue's cards, loaded on these two pages only |
@@ -294,8 +295,16 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 - **The box**, never ticked in advance, is on the forms that propose, correct and answer « Works for me », and in the pull request template (collections, translations, sheets). It names the contribution it is ticked on: a merged pull request, an issue that proposed a homebrew now listed, a correction closed as completed, an answer that still counts.
 - **Taking a name off**: untick the box, or open the form [`unname.yml`](../.github/ISSUE_TEMPLATE/unname.yml), which covers everything opened before it.
 - A homebrew's author is not thanked for their own: their page and badge already say who they are. Names are in alphabetical order, with no count and no ranking.
-- **No publication**: [`works.yml`](../.github/workflows/works.yml) adds `campers` and `collections` to `works.json` on the branch `works`, which the browser reads ([`assets/campers.js`](assets/campers.js)).
+- **No publication**: [`works.yml`](../.github/workflows/works.yml) adds `campers`, `arrived` and `collections` to `works.json` on the branch `works`, which the browser reads ([`assets/campers.js`](assets/campers.js)).
 - A « Works for me » answer shows its account on the sheet whether the box is ticked or not, as it is a public message of GitHub.
+
+## Life around the camp
+
+The home page shows what visitors did lately, before the way to [the missions](#help-the-camp): a try of « Works for me », a message under a sheet, a 👍, a sheet that came thanks to someone. Newest first, six at most, one of a kind for a homebrew. [`tools/pulse_page.py`](../tools/pulse_page.py) writes the empty part, [`assets/pulse.js`](assets/pulse.js) fills it in the browser when the visitor gets near.
+
+- **Only when there is matter**: under three things in the last thirty days, or with nothing to read, the part stays hidden. No count, no zero, nothing made up.
+- **Names** follow [Campers](#campers): a try or an arrival is named only when its account is on that list. A message and a 👍 are never named.
+- **Where it comes from**: the tries and `arrived` (the sheets that came thanks to someone who asked to be named, [`tools/campers.py`](../tools/campers.py)) from `works.json`; the dates of the last 👍 and message of each sheet (`last`) from `likes.json`, so a message shows within the hour. Nothing is published again.
 
 ## Announcements
 
